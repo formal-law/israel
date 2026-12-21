@@ -32,6 +32,12 @@ const common={
     ועדה:{agreement:'f',afterPrefix:'וועדה'}
   },
   frames:{
+    'אדם,חשבון':{words:{בעל:{counted:{slot:1,text:'בעלי ה{2}'}}}},
+    'אדם,רכב,חשבון':{words:{חשבון_בפיגור:{counted:{slot:3,text:'החשבונות שבפיגור ל{1} בקשר ל{2}'}}}},
+    'לוח.יום':{words:{
+      מועד_התחלה:{counted:{slot:1,text:'מועדי ההתחלה'}},
+      מועד_סיום:{counted:{slot:1,text:'מועדי הסיום'}}
+    }},
     'אדם,ישיבה':{words:{השתתף:attends}},
     'אדם,מסמך':{words:{חתם:signs,מחזיק:holds,מסר:action('מסר')}},
     'אדם,פעולה':{words:{ביצע:executes,הסכים:agrees,אישר:approves,השתתף:attends}},

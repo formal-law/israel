@@ -111,3 +111,8 @@ immediately below the figures they qualify. When every row has the same
 section links they appear once above the table. Heading numbers, line
 identifiers and amounts keep their original scale. Only values of the
 declared amount type receive digit grouping.
+
+Selecting a count shows exactly which variable it ranges over. For a sum
+the inspector also shows the fields that distinguish contributions of the
+same amount. A count of account holders uses the position of the owner
+in the formal relation, independently of the wording of the provision.
