@@ -1,0 +1,27 @@
+{
+  "title": "חוק-יסוד: הכנסת (תיקון מס' 41)",
+  "enacted": "2014-05-19",
+  "published": "2014-05-22",
+  "citation": "ספר החוקים 2452, עמ׳ 554",
+  "source": "https://fs.knesset.gov.il/19/law/19_lsr_303800.PDF",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:12:31+00:00",
+  "scope": "§3",
+  "indexedBills": [
+    77986,
+    77997,
+    150124,
+    159641,
+    164940,
+    171252,
+    478162,
+    479138,
+    540974
+  ],
+  "reviewPack": {
+    "wave": "wave21",
+    "receipt": "7724f356841406340552ad11354bea114603ef984cab86fd61e6d265250ce07a",
+    "commit": "8d1f70193161c180845ce1ad318b75c1c52ac35d",
+    "event": "2014-05-22-2452-0554"
+  }
+}

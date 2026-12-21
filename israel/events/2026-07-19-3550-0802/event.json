@@ -1,0 +1,21 @@
+{
+  "title": "חוק היועץ המשפטי לממשלה (חוות דעת, ייצוג ופיקוח), התשפ\"ו-2026",
+  "enacted": "2026-07-15",
+  "published": "2026-07-19",
+  "citation": "ספר החוקים 3550, עמ׳ 802",
+  "source": "https://fs.knesset.gov.il/25/law/25_lsr_14184818.pdf",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:09:02+00:00",
+  "scope": "§§1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20",
+  "indexedBills": [
+    2006777,
+    2197909
+  ],
+  "extends": "e3c6a8c350b7be769952bffba654c69f6e4decde",
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "c44828a5bc1fe46677d008ed54dba1ab9a0a5c2b",
+    "event": "2026-07-19-3550-0802"
+  }
+}

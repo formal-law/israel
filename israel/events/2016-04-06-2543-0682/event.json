@@ -1,0 +1,20 @@
+{
+  "title": "חוק לקידום הבנייה במתחמים מועדפים לדיור (הוראת שעה) (תיקון מס׳ 3), התשע\"ו-2016",
+  "enacted": "2016-03-29",
+  "published": "2016-04-06",
+  "citation": "ספר החוקים 2543, עמ׳ 682",
+  "source": "https://fs.knesset.gov.il/20/law/20_lsr_338725.pdf",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:12:31+00:00",
+  "indexedBills": [
+    76027,
+    148016,
+    556498
+  ],
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "1ba39a9d808d103c6e1a12f5c57672d8b4f53250",
+    "event": "2016-04-06-2543-0682"
+  }
+}

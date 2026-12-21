@@ -1,0 +1,21 @@
+{
+  "title": "חוק הזכות לעבודה בישיבה (תיקון מס' 3), התשע\"ז-2017",
+  "enacted": "2017-03-21",
+  "published": "2017-04-03",
+  "citation": "ספר החוקים 2628, עמ׳ 596",
+  "source": "https://fs.knesset.gov.il/20/law/20_lsr_382421.pdf",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:12:31+00:00",
+  "scope": "§§1–7, 12",
+  "indexedBills": [
+    132458,
+    318557,
+    566812
+  ],
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "ce096564b92707864e999e3bc8a8082047e201ef",
+    "event": "2017-04-03-2628-0596"
+  }
+}

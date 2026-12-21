@@ -1,0 +1,19 @@
+{
+  "title": "חוק-יסוד: ירושלים בירת ישראל (תיקון מס' 3)",
+  "enacted": "2024-10-29",
+  "published": "2024-10-30",
+  "citation": "ספר החוקים 3299, עמ׳ 10",
+  "source": "https://fs.knesset.gov.il/25/law/25_lsr_5106966.pdf",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:09:02+00:00",
+  "indexedBills": [
+    2018487,
+    2201428
+  ],
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "fbefab3f1608d2db3b3c19b9cecaf14d1f184986",
+    "event": "2024-10-30-3299-0010"
+  }
+}

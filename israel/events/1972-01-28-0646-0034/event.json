@@ -1,0 +1,15 @@
+{
+  "title": "תיקון טעות",
+  "enacted": "1972-01-28",
+  "published": "1972-01-28",
+  "citation": "ספר החוקים 646, עמ׳ 34",
+  "source": "https://fs.knesset.gov.il/7/law/7_lsr_ec_317334.pdf",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T22:35:00+00:00",
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "6194309747bbe255fbd1d4511d68fed0e166fb57",
+    "event": "1972-01-28-0646-0034"
+  }
+}

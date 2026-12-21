@@ -1,0 +1,22 @@
+{
+  "title": "חוק גיל הנישואין (תיקון מס' 6), התשע\"ד-2013",
+  "enacted": "2013-11-04",
+  "published": "2013-12-02",
+  "citation": "ספר החוקים 2416, עמ׳ 58",
+  "source": "https://fs.knesset.gov.il/19/law/19_lsr_301240.pdf",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:12:31+00:00",
+  "indexedBills": [
+    147162,
+    147163,
+    150282,
+    164265,
+    366770
+  ],
+  "reviewPack": {
+    "wave": "wave21",
+    "receipt": "7724f356841406340552ad11354bea114603ef984cab86fd61e6d265250ce07a",
+    "commit": "5dce05988ec1336fa3fd9ce046c5b7c8e09370f9",
+    "event": "2013-12-02-2416-0058"
+  }
+}

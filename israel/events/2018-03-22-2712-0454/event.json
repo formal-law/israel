@@ -1,0 +1,25 @@
+{
+  "title": "חוק התכנית הכלכלית (תיקוני חקיקה ליישום המדיניות הכלכלית לשנת התקציב 2019), התשע\"ח-2018",
+  "enacted": "2018-03-14",
+  "published": "2018-03-22",
+  "citation": "ספר החוקים 2712, עמ׳ 454",
+  "source": "https://fs.knesset.gov.il/20/law/20_lsr_491979.pdf",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:09:02+00:00",
+  "scope": "Full enactment including incorporated provisions",
+  "indexedBills": [
+    158399,
+    159626,
+    174368,
+    174376,
+    433692,
+    2065304
+  ],
+  "extends": "9427fa2c717c88fd06cf5b857934d1c65b6e9b80",
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "95fcb2de740e0e9d2c0c338f4530e1833f73b5fb",
+    "event": "2018-03-22-2712-0454"
+  }
+}

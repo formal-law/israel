@@ -1,0 +1,17 @@
+{
+  "title": "תיקון טעות דפוס",
+  "enacted": "1967-07-06",
+  "published": "1967-07-06",
+  "citation": "ספר החוקים 500, עמ׳ 78",
+  "source": "https://fs.knesset.gov.il/6/law/6_lsr_ec_317341.pdf",
+  "commencement": "1967-10-01",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T22:35:00+00:00",
+  "scope": "§10(c)",
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "6d467b0fba9f4de1d27980d30407ecb97e060ad7",
+    "event": "1967-07-06-0500-0078"
+  }
+}

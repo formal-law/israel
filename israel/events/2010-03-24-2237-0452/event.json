@@ -1,0 +1,23 @@
+{
+  "title": "חוק בנק ישראל, התש\"ע-2010",
+  "enacted": "2010-03-16",
+  "published": "2010-03-24",
+  "citation": "ספר החוקים 2237, עמ׳ 452",
+  "source": "https://fs.knesset.gov.il/18/law/18_lsr_301176.pdf",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:09:02+00:00",
+  "scope": "§§92, 93, 96",
+  "extends": "566ee5f62a58bdd6c96850779fc4f0149a11bcaa",
+  "indexedBills": [
+    153135,
+    157284,
+    159640,
+    162971
+  ],
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "1ad9c42a77577766e64389b1fc7e799f0558d27a",
+    "event": "2010-03-24-2237-0452"
+  }
+}

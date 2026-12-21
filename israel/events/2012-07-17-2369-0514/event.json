@@ -1,0 +1,20 @@
+{
+  "title": "חוק המחשבים (תיקון), התשע\"ב-2012",
+  "enacted": "2012-07-10",
+  "published": "2012-07-17",
+  "citation": "ספר החוקים 2369, עמ׳ 514",
+  "source": "https://fs.knesset.gov.il/18/law/18_lsr_301405.pdf",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:12:31+00:00",
+  "scope": "§1",
+  "indexedBills": [
+    174481,
+    421693
+  ],
+  "reviewPack": {
+    "wave": "wave21",
+    "receipt": "7724f356841406340552ad11354bea114603ef984cab86fd61e6d265250ce07a",
+    "commit": "7d1bebb47c49c962315fd0c49b18992271368281",
+    "event": "2012-07-17-2369-0514"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "title": "חוק תשלומים לחיילים בשירות סדיר (הגנה על תשלומים) (תיקון מס' 2), התשפ\"ג-2023",
+  "enacted": "2023-08-16",
+  "published": "2023-08-17",
+  "citation": "ספר החוקים 3089, עמ׳ 820",
+  "source": "https://fs.knesset.gov.il/25/law/25_lsr_3156956.pdf",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:09:02+00:00",
+  "scope": "§1",
+  "indexedBills": [
+    2190785
+  ],
+  "relocated": {
+    "commit": "2ed3cb21352caa155184de1dc6e66b9abd83531b",
+    "before": "חוק",
+    "after": "חוק-תשלומים-לחיילים-בשירות-סדיר-הגנה-על-תשלומים"
+  }
+}

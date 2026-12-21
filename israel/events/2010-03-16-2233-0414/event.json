@@ -1,0 +1,16 @@
+{
+  "title": "חוק רישום שיכונים ציבוריים (הוראת שעה) (תיקון מס' 6), התש\"ע-2010",
+  "enacted": "2010-03-02",
+  "published": "2010-03-16",
+  "citation": "ספר החוקים 2233, עמ׳ 414",
+  "source": "https://fs.knesset.gov.il/18/law/18_lsr_301075.pdf",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:09:02+00:00",
+  "scope": "§§1–4, 6",
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "70cf583c893e179daa99d0096f46ce9df77a6d18",
+    "event": "2010-03-16-2233-0414"
+  }
+}

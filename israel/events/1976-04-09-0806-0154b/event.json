@@ -1,0 +1,24 @@
+{
+  "title": "חוק אזורי נמל חפשיים (תיקון), תשל\"ו-1976",
+  "enacted": "1976-03-31",
+  "published": "1976-04-09",
+  "citation": "ספר החוקים 806, עמ׳ 154",
+  "source": "https://fs.knesset.gov.il/8/law/8_lsr_206360.TIF",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:24:42+00:00",
+  "scope": "§§1–2",
+  "indexedBills": [
+    150228,
+    150229
+  ],
+  "readingRevision": {
+    "commit": "1b2ef81d45d157d2897cb17891cda6733695590a",
+    "event": "1976-04-09-0806-0154b",
+    "path": "חוק-אזורי-נמל-חופשיים/rules.law",
+    "before": "a5e5ac3d9bdde178d6780bed5e3b9ca787603ccf39e0687481069ab0e13dc546",
+    "after": "a0c553a71ed78760ca2f6715dc5faf979101488ee575d9c5e790300d8f3acd2c",
+    "source": "abfc857b037744cbcc6ad8f0a2dce4c2f4b51d9be00f86d68c91e683fff7ba80",
+    "tests": 8,
+    "reason": "Distinguish ownership of an enterprise, zone and licensing, including a near miss with a different owner."
+  }
+}

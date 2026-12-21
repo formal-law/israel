@@ -1,0 +1,27 @@
+{
+  "title": "חוק הגנת הסביבה (סמכויות פיקוח ואכיפה), התשע\"א-2011",
+  "enacted": "2011-03-28",
+  "published": "2011-04-05",
+  "citation": "ספר החוקים 2290, עמ׳ 738",
+  "source": "https://fs.knesset.gov.il/18/law/18_lsr_301171.pdf",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:12:31+00:00",
+  "scope": "§§27, 30, 39, 40, 42",
+  "indexedBills": [
+    138381,
+    140670,
+    152945,
+    186367,
+    188181,
+    262959,
+    320264,
+    336239
+  ],
+  "extends": "b5723014b21b332836c31ecdece3689e48bc1478",
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "eb667589146e50b70421c6741b47320e51ef845c",
+    "event": "2011-04-05-2290-0738"
+  }
+}

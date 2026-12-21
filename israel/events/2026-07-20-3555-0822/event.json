@@ -1,0 +1,17 @@
+{
+  "title": "חוק ההתיישנות (תיקון מס' 10), התשפ״ו–2026",
+  "enacted": "2026-07-17",
+  "published": "2026-07-20",
+  "citation": "ספר החוקים 3555, עמ׳ 822",
+  "source": "https://fs.knesset.gov.il/25/law/25_lsr_14184819.pdf",
+  "commencement": "2026-07-20",
+  "transition": "§2",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T22:45:00+00:00",
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "d976aac57554a711113dd439b24c7d5837ed0602",
+    "event": "2026-07-20-3555-0822"
+  }
+}

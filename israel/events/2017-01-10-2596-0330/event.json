@@ -1,0 +1,17 @@
+{
+  "title": "חוק להחלפת המונח מפגר (תיקוני חקיקה), התשע\"ז-2017",
+  "enacted": "2017-01-03",
+  "published": "2017-01-10",
+  "citation": "ספר החוקים 2596, עמ׳ 330",
+  "source": "https://fs.knesset.gov.il/20/law/20_lsr_366910.pdf",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:12:31+00:00",
+  "indexedBills": [
+    136539,
+    148332,
+    550047,
+    576762
+  ],
+  "extends": "4ef5db85e733bf12ba15a36814b1b8c03c9278c0",
+  "scope": "§§2, 22"
+}

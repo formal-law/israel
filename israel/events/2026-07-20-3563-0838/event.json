@@ -1,0 +1,22 @@
+{
+  "title": "חוק הרשות לפיתוח הנגב (תיקון מס' 4) (תיקון מס' 2), התשפ\"ו-2026",
+  "enacted": "2026-07-17",
+  "published": "2026-07-20",
+  "citation": "ספר החוקים 3563, עמ׳ 838",
+  "source": "https://fs.knesset.gov.il/25/law/25_lsr_14184825.pdf",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:12:31+00:00",
+  "indexedBills": [
+    152827,
+    154090,
+    317634,
+    567164,
+    2206757
+  ],
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "bba26dba32eb52cbdbadb4341229ad6c50c33f7f",
+    "event": "2026-07-20-3563-0838"
+  }
+}

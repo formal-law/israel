@@ -1,0 +1,24 @@
+{
+  "title": "חוק הבזק (תיקון מס' 4), התשמ\"ו-1986",
+  "enacted": "1986-07-29",
+  "published": "1986-08-13",
+  "citation": "ספר החוקים 1192, עמ׳ 224",
+  "source": "https://fs.knesset.gov.il/11/law/11_lsr_206536.TIF",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:24:42+00:00",
+  "scope": "§§2–4",
+  "indexedBills": [
+    148544,
+    151411
+  ],
+  "readingRevision": {
+    "commit": "6f6baef7397f20b4813d7688dbb0d6c57a204205",
+    "event": "1986-08-13-1192-0224",
+    "path": "חוק-הרשויות-המקומיות-תרנים-לאנטנות-טלוויזיה-ורדיו/rules.law",
+    "before": "4c26ad7f2814afb69e54869353b36c4d38262ff77ac8629a57bd58b75d7c0b7e",
+    "after": "2fa52dc796c6fa836321cde5a93376feed93b1a5b3f7b83f191a0858616bd4ae",
+    "source": "86e127219a650ccd94962d2877e3dff1f924c50415ec4dec2ad2063e9f27e34f",
+    "tests": 8,
+    "reason": "Bind authority, owner and occupier to the same house. Preserve earlier tests and check the distinct roles."
+  }
+}

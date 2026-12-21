@@ -1,0 +1,27 @@
+{
+  "title": "חוק המים (תיקון מס׳ 27), התשע\"ז-2017",
+  "enacted": "2017-01-30",
+  "published": "2017-02-13",
+  "citation": "ספר החוקים 2604, עמ׳ 394",
+  "source": "https://fs.knesset.gov.il/20/law/20_lsr_369440.pdf",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:12:31+00:00",
+  "indexedBills": [
+    142584,
+    147955,
+    148361,
+    148362,
+    149841,
+    171078,
+    174368,
+    575299
+  ],
+  "extends": "9470696277e2aa157f3d2aa59a5373a29abaa874",
+  "scope": "§§32, 33, 37, 38",
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "3fc082fde3d588b6f175eec59923f687468413ed",
+    "event": "2017-02-13-2604-0394"
+  }
+}

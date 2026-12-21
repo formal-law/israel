@@ -1,0 +1,23 @@
+{
+  "title": "חוק איסור נהיגה ברכב בחוף הים (תיקון מס' 5), התשע\"ו–2016",
+  "enacted": "2016-02-08",
+  "published": "2016-02-11",
+  "citation": "ספר החוקים 2530, עמ׳ 546",
+  "source": "https://fs.knesset.gov.il/20/law/20_lsr_321442.pdf",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:12:31+00:00",
+  "scope": "§§1–2",
+  "indexedBills": [
+    161530,
+    186367,
+    188181,
+    336239,
+    562992
+  ],
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "5233dcfcdc00064a61cb1fd9dee7297381276f29",
+    "event": "2016-02-11-2530-0546"
+  }
+}

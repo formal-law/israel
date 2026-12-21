@@ -1,0 +1,29 @@
+{
+  "title": "חוק צער בעלי חיים (הגנה על בעלי חיים) (תיקון מס' 10), התשע\"ו-2015",
+  "enacted": "2015-12-14",
+  "published": "2015-12-23",
+  "citation": "ספר החוקים 2516, עמ׳ 296",
+  "source": "https://fs.knesset.gov.il/20/law/20_lsr_318726.pdf",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:12:31+00:00",
+  "scope": "§§25, 26",
+  "indexedBills": [
+    16127,
+    147220,
+    147325,
+    147326,
+    151661,
+    152151,
+    162281,
+    162971,
+    164212,
+    568258
+  ],
+  "extends": "31ef6027d9ac3bad1373b2876d9a93c0a6434228",
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "fd86b057d95e3f6b3bdbd8c087c2da1b033a73fc",
+    "event": "2015-12-23-2516-0296"
+  }
+}

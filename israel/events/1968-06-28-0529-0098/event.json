@@ -1,0 +1,17 @@
+{
+  "title": "חוק המכר, תשכ\"ח-1968",
+  "enacted": "1968-06-19",
+  "published": "1968-06-28",
+  "citation": "ספר החוקים 529, עמ׳ 98",
+  "source": "https://fs.knesset.gov.il/6/law/6_lsr_208564.pdf",
+  "commencement": "1968-10-01",
+  "transition": "§37",
+  "message": "files/חוק-המכר/text.he.txt",
+  "recorded": "2026-12-19T17:18:38+00:00",
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "167d97b263fceba3fcd65d868c3e1a1792e26c5f",
+    "event": "1968-06-28-0529-0098"
+  }
+}

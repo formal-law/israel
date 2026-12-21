@@ -1,0 +1,24 @@
+{
+  "title": "חוק הסדרת מקומות רחצה (תיקון מס' 5), התשס\"ח-2008",
+  "enacted": "2008-06-10",
+  "published": "2008-06-16",
+  "citation": "ספר החוקים 2157, עמ׳ 568",
+  "source": "https://fs.knesset.gov.il/17/law/17_lsr_300777.pdf",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:12:31+00:00",
+  "scope": "§1",
+  "indexedBills": [
+    75332,
+    147312,
+    147313,
+    159662,
+    252999,
+    320264
+  ],
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "6c6fa0febd4733c3045c0beff18696ed1d5a0dc6",
+    "event": "2008-06-16-2157-0568"
+  }
+}

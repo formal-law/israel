@@ -1,0 +1,16 @@
+{
+  "title": "חוק־יסוד: השפיטה (תיקון מס' 4)",
+  "enacted": "2025-03-27",
+  "published": "2025-04-01",
+  "citation": "ספר החוקים 3388, עמ׳ 434",
+  "source": "https://fs.knesset.gov.il/25/law/25_lsr_6165425.pdf",
+  "transition": "§3",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T17:18:38+00:00",
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "f4f554832cdddb81fe439fcbbc40e5778c7e6776",
+    "event": "2025-04-01-3388-0434"
+  }
+}

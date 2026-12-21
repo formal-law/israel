@@ -1,0 +1,16 @@
+{
+  "title": "תיקון טעויות דפוס",
+  "enacted": "1976-07-15",
+  "published": "1976-07-15",
+  "citation": "ספר החוקים 820, עמ׳ 241",
+  "source": "https://fs.knesset.gov.il/8/law/8_lsr_ec_317271.PDF",
+  "scope": "חוק־יסוד: הצבא, סעיף 2(ב)",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T22:25:00+00:00",
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "d90dba26d34f432c91c500a66fd6a9a2318fb8cf",
+    "event": "1976-07-15-0820-0241"
+  }
+}

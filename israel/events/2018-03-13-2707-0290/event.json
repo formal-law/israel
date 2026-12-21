@@ -1,0 +1,18 @@
+{
+  "title": "חוק לימוד עזרה ראשונה בבתי ספר (תיקון), התשע\"ח-2018",
+  "enacted": "2018-03-06",
+  "published": "2018-03-13",
+  "citation": "ספר החוקים 2707, עמ׳ 290",
+  "source": "https://fs.knesset.gov.il/20/law/20_lsr_491924.pdf",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:09:02+00:00",
+  "indexedBills": [
+    2010735
+  ],
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "e027436d0ae4b242be3aa5ee023e7a4a25799837",
+    "event": "2018-03-13-2707-0290"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "חוק סדר הדין הפלילי, תשכ\"ה-1965",
+  "enacted": "1965-07-06",
+  "published": "1965-07-15",
+  "citation": "ספר החוקים 458, עמ׳ 161",
+  "source": "https://fs.knesset.gov.il/5/law/5_lsr_211740.PDF",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:09:02+00:00",
+  "scope": "§§217(א), 226(16), 228",
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "70d73bad9508ec8004215f308808c0e77eaaef23",
+    "event": "1965-07-15-0458-0161"
+  }
+}

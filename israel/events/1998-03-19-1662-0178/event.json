@@ -1,0 +1,16 @@
+{
+  "title": "חוק-יסוד: חופש העיסוק (תיקון מס' 2)",
+  "enacted": "1998-03-18",
+  "published": "1998-03-19",
+  "citation": "ספר החוקים 1662, עמ׳ 178",
+  "source": "https://fs.knesset.gov.il/14/law/14_lsr_211484.PDF",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:09:02+00:00",
+  "scope": "§§1–2",
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "8d27ca1ab95e3f2c098d2eda5ef897e58ea84f04",
+    "event": "1998-03-19-1662-0178"
+  }
+}

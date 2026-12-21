@@ -1,0 +1,23 @@
+{
+  "title": "חוק לעידוד מחקר ופיתוח בתעשייה (תיקון מס' 7), התשע\"ה-2015",
+  "enacted": "2015-07-29",
+  "published": "2015-08-10",
+  "citation": "ספר החוקים 2501, עמ׳ 256",
+  "source": "https://fs.knesset.gov.il/20/law/20_lsr_313651.pdf",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:12:31+00:00",
+  "indexedBills": [
+    152067,
+    152584,
+    153305,
+    173045,
+    423210,
+    566989
+  ],
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "cedf3e32dbcbe1c380c2552a40abb30f434deed1",
+    "event": "2015-08-10-2501-0256"
+  }
+}

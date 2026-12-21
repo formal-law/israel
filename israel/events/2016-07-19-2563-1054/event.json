@@ -1,0 +1,20 @@
+{
+  "title": "חוק חובת גילוי לגבי מי שנתמך על ידי ישות מדינית זרה (תיקון), התשע\"ו-2016",
+  "enacted": "2016-07-11",
+  "published": "2016-07-19",
+  "citation": "ספר החוקים 2563, עמ׳ 1054",
+  "source": "https://fs.knesset.gov.il/20/law/20_lsr_346561.pdf",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:12:31+00:00",
+  "scope": "§§1–4, 7",
+  "indexedBills": [
+    332516,
+    574745
+  ],
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "5229d1bebf557aa32bc502a79009593b0e441fd1",
+    "event": "2016-07-19-2563-1054"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "title": "חוק ההתייעלות הכלכלית (תיקוני חקיקה להשגת יעדי התקציב לשנות התקציב 2015 ו-2016), התשע\"ו-2015",
+  "enacted": "2015-11-19",
+  "published": "2015-11-30",
+  "citation": "ספר החוקים 2511, עמ׳ 219",
+  "source": "https://fs.knesset.gov.il/20/law/20_lsr_316719.pdf",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:09:02+00:00",
+  "scope": "§§6, 7, 55, 56, 58",
+  "extends": "8ae667d5f4ee6bb5b535a77ee47e0de8d614d190",
+  "indexedBills": [
+    481584
+  ],
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "0ad99036cdb1d7170080bb1c13dccc344701b422",
+    "event": "2015-11-30-2511-0219"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "title": "חוק השלכות מגדריות בחקיקה (תיקוני חקיקה), התשס\"ח-2007",
+  "enacted": "2007-11-20",
+  "published": "2007-11-25",
+  "citation": "ספר החוקים 2118, עמ׳ 35",
+  "source": "https://fs.knesset.gov.il/17/law/17_lsr_300128.pdf",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:12:31+00:00",
+  "scope": "§§2, 3",
+  "indexedBills": [
+    140672,
+    163379
+  ],
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "df8ba3358ac3e943525b9e5f75058be5a7e95d68",
+    "event": "2007-11-25-2118-0035"
+  }
+}

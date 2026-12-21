@@ -1,0 +1,23 @@
+{
+  "title": "חוק הפיקוח על מעונות יום לפעוטות, התשע\"ט-2018",
+  "enacted": "2018-10-22",
+  "published": "2018-10-31",
+  "citation": "ספר החוקים 2753, עמ׳ 14",
+  "source": "https://fs.knesset.gov.il/20/law/20_lsr_518940.pdf",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:12:31+00:00",
+  "indexedBills": [
+    169001,
+    170346,
+    174368,
+    576762,
+    2071784,
+    2073729
+  ],
+  "reviewPack": {
+    "wave": "wave21",
+    "receipt": "7724f356841406340552ad11354bea114603ef984cab86fd61e6d265250ce07a",
+    "commit": "6b96bd62faa712303047adab3b583dfdaece03da",
+    "event": "2018-10-31-2753-0014"
+  }
+}

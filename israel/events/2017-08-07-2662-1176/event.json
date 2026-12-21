@@ -1,0 +1,38 @@
+{
+  "title": "חוק העיצובים, התשע\"ז-2017",
+  "enacted": "2017-07-26",
+  "published": "2017-08-07",
+  "citation": "ספר החוקים 2662, עמ׳ 1176",
+  "source": "https://fs.knesset.gov.il/20/law/20_lsr_390481.pdf",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:12:31+00:00",
+  "scope": "Entire Designs Law as printed, including §§128(b)(2) and 131. Restores original sequence and corrects duplicated and mistranscribed passages.",
+  "indexedBills": [
+    87930,
+    107278,
+    113653,
+    148340,
+    148341,
+    148342,
+    148343,
+    152588,
+    158630,
+    163087,
+    166864,
+    166865,
+    169498,
+    173292,
+    364734,
+    408663,
+    414548,
+    435009,
+    567248
+  ],
+  "extends": "757cd2c536293fc13bbaf3f1995017428e5b6dc5",
+  "sourceComparison": {
+    "event": "2017-08-07-2662-1176",
+    "prior": "19a0ac4fb7117ca36151d776c6f80213d218a9546c8ed6f9b7ffd7725404f646",
+    "replacement": "be634f50793be10365dee21b7da017db46d02b3a0b38445b63f80354c16f0f2e",
+    "basis": "SH 2662 pp.1202–1203 §§128 and 131, full reviewed enactment."
+  }
+}

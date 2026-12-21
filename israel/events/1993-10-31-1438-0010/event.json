@@ -1,0 +1,26 @@
+{
+  "title": "חוק המניות הבנקאיות שבהסדר (הוראת שעה), התשנ\"ד-1993",
+  "enacted": "1993-10-27",
+  "published": "1993-10-31",
+  "citation": "ספר החוקים 1438, עמ׳ 10",
+  "source": "https://fs.knesset.gov.il/13/law/13_lsr_211020.pdf",
+  "message": "files/חוק-המניות-הבנקאיות-שבהסדר-הוראת-שעה/text.he.txt",
+  "recorded": "2026-12-20T16:01:16+00:00",
+  "indexedBills": [
+    155115
+  ],
+  "readingRevision": {
+    "commit": "909b38b6b1b3b7685aa3de779c3cc5001e8ac64a",
+    "event": "1993-10-31-1438-0010",
+    "path": "חוק-המניות-הבנקאיות-שבהסדר-הוראת-שעה/rules.law",
+    "before": "dec6e8c09d4a583db3448475273724b694e798367d42845cad7e32569779e0be",
+    "after": "bb18a151f8856ef3a7e0f2e0d4886db8515c7507581ba690baae768e9db69591",
+    "source": "7991dca7811bb58d6856455885173bd8b6ec6e950efc15c10126db5bc43a6fdc",
+    "tests": 25,
+    "reason": "Independent audit 03. Tie the notice recipient, meeting, appointment and thirty-day interval to the same bank and the designated committee in both printed editions.",
+    "fixture": "1993-10-31",
+    "contract": "fa2fecac3f10ee1acf296d15b9e2c57efb38574f8541a66a7a83004bd4def579",
+    "record": "215966cd475f3b2a00a6d6d6902f304cf418db5805b938bf457cb6d7789093f6",
+    "review": "b7b34a9cdb0eb70923898af44f0d43e75c79dc5e4b961b37167f87e46b90900c"
+  }
+}

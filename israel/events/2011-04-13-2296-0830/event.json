@@ -1,0 +1,29 @@
+{
+  "title": "חוק הטיס, התשע\"א-2011",
+  "enacted": "2011-03-30",
+  "published": "2011-04-13",
+  "citation": "ספר החוקים 2296, עמ׳ 830",
+  "source": "https://fs.knesset.gov.il/18/law/18_lsr_301172.pdf",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:12:31+00:00",
+  "scope": "§§182, 186, 187, 189, 194",
+  "indexedBills": [
+    140670,
+    147433,
+    147434,
+    148213,
+    149818,
+    153715,
+    159669,
+    174376,
+    336239,
+    336240
+  ],
+  "extends": "dbad67d424da8370bfe89b0f1d9966d8cc346850",
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "f6ff1d99d763e3781b6b76786d794bfb6eea2a9d",
+    "event": "2011-04-13-2296-0830"
+  }
+}

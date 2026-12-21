@@ -1,0 +1,16 @@
+{
+  "title": "חוק מימי חופין (תיקון), התש\"ן-1990",
+  "enacted": "1990-02-05",
+  "published": "1990-02-14",
+  "citation": "ספר החוקים 1305, עמ׳ 90",
+  "source": "https://fs.knesset.gov.il/12/law/12_lsr_210794.PDF",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:09:02+00:00",
+  "scope": "§§1–2",
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "f8a95ad1b48a9d99c04477f101f6fce7da6f7134",
+    "event": "1990-02-14-1305-0090"
+  }
+}

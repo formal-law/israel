@@ -1,0 +1,16 @@
+{
+  "title": "חוק יסודות המשפט (תיקון), התשע\"ח-2018",
+  "enacted": "2018-05-01",
+  "published": "2018-05-02",
+  "citation": "ספר החוקים 2715, עמ׳ 638",
+  "source": "https://fs.knesset.gov.il/20/law/20_lsr_499371.pdf",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:09:02+00:00",
+  "scope": "§1",
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "2541faab28f209c5e1f1d99af98de2579c474908",
+    "event": "2018-05-02-2715-0638"
+  }
+}

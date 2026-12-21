@@ -1,0 +1,21 @@
+{
+  "title": "חוק התובלה האווירית (תיקון מס' 2), התש\"ע-2009",
+  "enacted": "2009-12-07",
+  "published": "2009-12-16",
+  "citation": "ספר החוקים 2218, עמ׳ 278",
+  "source": "https://fs.knesset.gov.il/18/law/18_lsr_301107.pdf",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:12:31+00:00",
+  "scope": "§§1–11",
+  "indexedBills": [
+    148968,
+    162642,
+    329270
+  ],
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "432d5926ff3962e4bafb7f8c235952db9deeaa0f",
+    "event": "2009-12-16-2218-0278"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "title": "חוק האקדמיה הלאומית הישראלית למדעים (תיקון מס' 2), התש\"ע-2010",
+  "enacted": "2010-07-21",
+  "published": "2010-07-29",
+  "citation": "ספר החוקים 2256, עמ׳ 649",
+  "source": "https://fs.knesset.gov.il/18/law/18_lsr_301187.pdf",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:12:31+00:00",
+  "scope": "§§1–2",
+  "indexedBills": [
+    146898,
+    146899,
+    340439
+  ],
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "d47a4dc682966dc398a7f804f2dcaa9dc0be28b5",
+    "event": "2010-07-29-2256-0649"
+  }
+}

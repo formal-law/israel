@@ -1,0 +1,16 @@
+{
+  "title": "חוק החוזים (חלק כללי) (תיקון מס' 3), התשפ\"ו-2026",
+  "enacted": "2026-01-05",
+  "published": "2026-01-07",
+  "citation": "ספר החוקים 3481, עמ׳ 212",
+  "source": "https://fs.knesset.gov.il/25/law/25_lsr_10622519.pdf",
+  "transition": "§2",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T17:18:38+00:00",
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "50efaa7e289ea9872b1c502ba7f3e7edb80f78a5",
+    "event": "2026-01-07-3481-0212"
+  }
+}

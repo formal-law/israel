@@ -1,0 +1,20 @@
+{
+  "title": "חוק הצלילה הספורטיבית (תיקון מס' 3), התשפ\"ג-2023",
+  "enacted": "2023-07-25",
+  "published": "2023-07-31",
+  "citation": "ספר החוקים 3069, עמ׳ 558",
+  "source": "https://fs.knesset.gov.il/25/law/25_lsr_3012716.pdf",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:12:31+00:00",
+  "indexedBills": [
+    148396,
+    157922,
+    2202411
+  ],
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "6523ce70ebac02338f67938182d4e648c1027fa7",
+    "event": "2023-07-31-3069-0558"
+  }
+}

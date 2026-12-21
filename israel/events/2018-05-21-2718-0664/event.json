@@ -1,0 +1,20 @@
+{
+  "title": "חוק אמנות הבנקים הבין-לאומיים לפיתוח (תיקוני חקיקה), התשע\"ח-2018",
+  "enacted": "2018-05-14",
+  "published": "2018-05-21",
+  "citation": "ספר החוקים 2718, עמ׳ 664",
+  "source": "https://fs.knesset.gov.il/20/law/20_lsr_501303.pdf",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:09:02+00:00",
+  "scope": "§§1–7. Section 7 is retained for the Bank of Israel backfill.",
+  "indexedBills": [
+    146880,
+    146882,
+    149802,
+    149803,
+    165790,
+    273355,
+    2024675
+  ],
+  "extends": "7594cb68b4d4ba6d3f2dbbd3542e0d17eff487af"
+}

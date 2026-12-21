@@ -1,0 +1,35 @@
+{
+  "title": "חוק מינהל מקרקעי ישראל (תיקון מס' 7), התשס\"ט-2009",
+  "enacted": "2009-08-03",
+  "published": "2009-08-10",
+  "citation": "ספר החוקים 2209, עמ׳ 318",
+  "source": "https://fs.knesset.gov.il/18/law/18_lsr_301074.pdf",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:09:02+00:00",
+  "extends": "ee92d5ec3f3800691cc7035146b738847167c5a4",
+  "indexedBills": [
+    30331,
+    147306,
+    148556,
+    150173,
+    150179,
+    152024,
+    152319,
+    156241,
+    157668,
+    158641,
+    190590,
+    253109
+  ],
+  "scope": "§§18, 19, 25, 28, 34, 36, 38, 40, 46, 49 SH 2209 §§41 and 49. The §3(10) substitution is subject to the printed commencement provisions.",
+  "readingRevision": {
+    "commit": "84faa27efe4c85ca6346dbd65834c71b6e131d8b",
+    "event": "2009-08-10-2209-0318",
+    "path": "חוק-לקידום-יישובם-של-מפוני-גוש-קטיף-חבל-עזה-וצפון-השומרון/rules.law",
+    "before": "ca5b9f56375958f88218edc5d47fc42a3aaa179f7a07327830a0cd324875991f",
+    "after": "04f140e5d68680ed35ce47b0e504425f0f5d7871b5f15c3bd3dc997437be471e",
+    "source": "d999bb2dfd35ce711fa480f86bc0681d249ee925506324d1086ac9adf79dad8c",
+    "tests": 11,
+    "reason": "Independent audit 02, §3(c). Link extension months to the settlement and to the same approved order."
+  }
+}

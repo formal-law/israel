@@ -1,0 +1,19 @@
+{
+  "title": "חוק ההוצאה לפועל (תיקון מס' 29), התשס\"ט-2008",
+  "enacted": "2008-11-04",
+  "published": "2008-11-16",
+  "citation": "ספר החוקים 2188, עמ׳ 42",
+  "source": "https://fs.knesset.gov.il/17/law/17_lsr_300665.pdf",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:12:31+00:00",
+  "indexedBills": [
+    74963,
+    182824
+  ],
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "f8898958f7d9d17e1e6a4bfec019437a2697937b",
+    "event": "2008-11-16-2188-0042"
+  }
+}

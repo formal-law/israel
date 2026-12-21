@@ -1,0 +1,18 @@
+{
+  "title": "חוק המדיניות הכלכלית לשנים 2011 ו-2012 (תיקוני חקיקה), התשע\"א-2011",
+  "enacted": "2010-12-29",
+  "published": "2011-01-06",
+  "citation": "ספר החוקים 2271, עמ׳ 138",
+  "source": "https://fs.knesset.gov.il/18/law/18_lsr_301268.pdf",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:12:31+00:00",
+  "indexedBills": [
+    98056
+  ],
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "d502dde4ec31adff48389b050fc03e700d209870",
+    "event": "2011-01-06-2271-0138"
+  }
+}

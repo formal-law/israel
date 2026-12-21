@@ -1,0 +1,29 @@
+{
+  "title": "חוק סדר הדין הפלילי (תיקון מס' 78), התשע\"ז-2017",
+  "enacted": "2017-03-20",
+  "published": "2017-03-28",
+  "citation": "ספר החוקים 2614, עמ׳ 500",
+  "source": "https://fs.knesset.gov.il/20/law/20_lsr_382381.pdf",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:12:31+00:00",
+  "scope": "§§9, 12, 17",
+  "indexedBills": [
+    77726,
+    140670,
+    148528,
+    148529,
+    148919,
+    171867,
+    190607,
+    336239,
+    2007976,
+    2009840
+  ],
+  "extends": "3fd0dad00413956334dfd7af2026b1723ca085e8",
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "c1664fc5fc352399ce0de686e3ae9a37e40f517b",
+    "event": "2017-03-28-2614-0500"
+  }
+}

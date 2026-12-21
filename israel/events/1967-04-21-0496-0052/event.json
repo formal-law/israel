@@ -1,0 +1,17 @@
+{
+  "title": "חוק השומרים, תשכ\"ז-1967",
+  "enacted": "1967-04-12",
+  "published": "1967-04-21",
+  "citation": "ספר החוקים 496, עמ׳ 52",
+  "source": "https://fs.knesset.gov.il/6/law/6_lsr_209701.pdf",
+  "commencement": "1967-10-01",
+  "transition": "§16",
+  "message": "files/חוק-השומרים/text.he.txt",
+  "recorded": "2026-12-19T17:18:38+00:00",
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "a333b35ab0809db7d8abc6928c93869c7c047e5d",
+    "event": "1967-04-21-0496-0052"
+  }
+}

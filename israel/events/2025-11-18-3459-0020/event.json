@@ -1,0 +1,25 @@
+{
+  "title": "חוק שיפוט בתי דין רבניים (נישואין וגירושין) (תיקון מס' 6 - הוראת שעה), התשפ\"ו-2025",
+  "enacted": "2025-11-17",
+  "published": "2025-11-18",
+  "citation": "ספר החוקים 3459, עמ׳ 20",
+  "source": "https://fs.knesset.gov.il/25/law/25_lsr_9835045.pdf",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:12:31+00:00",
+  "scope": "§§1–2",
+  "indexedBills": [
+    75210,
+    77958,
+    148700,
+    157543,
+    2066389,
+    2159954,
+    2229723
+  ],
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "6d9cf514b914aae86e3dc20b14c13d19695f57ad",
+    "event": "2025-11-18-3459-0020"
+  }
+}

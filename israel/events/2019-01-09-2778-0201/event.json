@@ -1,0 +1,25 @@
+{
+  "title": "חוק שירותי תשלום, התשע\"ט-2019",
+  "enacted": "2018-12-31",
+  "published": "2019-01-09",
+  "citation": "ספר החוקים 2778, עמ׳ 201",
+  "source": "https://fs.knesset.gov.il/20/law/20_lsr_528386.pdf",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:12:31+00:00",
+  "scope": "§56; §77(a)–(d); §78(a), (b)(1)",
+  "indexedBills": [
+    137688,
+    147090,
+    147104,
+    153626,
+    170264,
+    570375,
+    2073541
+  ],
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "e65a0b62cd767302d5eaa3b2b252994fc29b2ad1",
+    "event": "2019-01-09-2778-0201"
+  }
+}

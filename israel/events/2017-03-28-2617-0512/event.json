@@ -1,0 +1,21 @@
+{
+  "title": "חוק הוקרה לאזרחים במערכות ישראל, התשע״ז–2017",
+  "enacted": "2017-03-20",
+  "published": "2017-03-28",
+  "citation": "ספר החוקים 2617, עמ׳ 512",
+  "source": "https://fs.knesset.gov.il/20/law/20_lsr_382384.pdf",
+  "message": "files/חוק-הוקרה-לאזרחים-במערכות-ישראל/text.he.txt",
+  "recorded": "2026-12-19T22:39:00+00:00",
+  "extends": "1d759a55a0594f36286e87fa8b60a54cce990fb5",
+  "indexedBills": [
+    148092,
+    148093,
+    148096
+  ],
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "96162291f7e9dbdfa582c1a29922a6028e4d9332",
+    "event": "2017-03-28-2617-0512"
+  }
+}

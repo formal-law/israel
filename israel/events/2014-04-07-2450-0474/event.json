@@ -1,0 +1,25 @@
+{
+  "title": "חוק התכנון והבנייה (תיקון מס' 101), התשע\"ד-2014",
+  "enacted": "2014-03-18",
+  "published": "2014-04-07",
+  "citation": "ספר החוקים 2450, עמ׳ 474",
+  "source": "https://fs.knesset.gov.il/19/law/19_lsr_301600.pdf",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:12:31+00:00",
+  "scope": "§§79, 80, 81",
+  "indexedBills": [
+    136543,
+    152086,
+    152542,
+    165090,
+    416080,
+    488357
+  ],
+  "extends": "e163fb6f8eea3ab9ed0c168eff01267c9f878c81",
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "410731d9c35e7da61e62d4ee97c0180d292bd41d",
+    "event": "2014-04-07-2450-0474"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "title": "חוק דמי מחלה (תיקון מס' 6), התשפ\"ב-2022",
+  "enacted": "2022-05-10",
+  "published": "2022-05-11",
+  "citation": "ספר החוקים 2970, עמ׳ 840",
+  "source": "https://fs.knesset.gov.il/24/law/24_lsr_624894.pdf",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:12:31+00:00",
+  "scope": "§§1–2",
+  "indexedBills": [
+    147219,
+    404232,
+    416082,
+    2159065
+  ],
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "e1934b1453f7fb799dd4f21433b9f7bc17839aa4",
+    "event": "2022-05-11-2970-0840"
+  }
+}

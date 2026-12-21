@@ -1,0 +1,20 @@
+{
+  "title": "חוק הרשויות המקומיות (מנהל יחידת נוער ומועצת תלמידים ונוער) (תיקון), התשע\"ח-2018",
+  "enacted": "2018-03-06",
+  "published": "2018-03-13",
+  "citation": "ספר החוקים 2704, עמ׳ 282",
+  "source": "https://fs.knesset.gov.il/20/law/20_lsr_491912.pdf",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:12:31+00:00",
+  "scope": "§§1–5",
+  "indexedBills": [
+    406228,
+    2063556
+  ],
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "228cf11597223c2bb1b62a088403cded3e567cf7",
+    "event": "2018-03-13-2704-0282"
+  }
+}

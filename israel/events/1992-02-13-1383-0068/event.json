@@ -1,0 +1,16 @@
+{
+  "title": "חוק בתי המשפט (תיקון מס' 15), התשנ\"ב-1992",
+  "enacted": "1992-02-04",
+  "published": "1992-02-13",
+  "citation": "ספר החוקים 1383, עמ׳ 68",
+  "source": "https://fs.knesset.gov.il/12/law/12_lsr_211794.pdf",
+  "scope": "§18",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T17:18:38+00:00",
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "60977b10b331fa4068385339ef52d6e13e21339f",
+    "event": "1992-02-13-1383-0068"
+  }
+}

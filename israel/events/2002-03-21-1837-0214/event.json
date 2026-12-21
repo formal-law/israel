@@ -1,0 +1,16 @@
+{
+  "title": "חוק הגנה על נוטלי הלוואות לדיור (תיקוני חקיקה), התשס\"ב-2002",
+  "enacted": "2002-03-13",
+  "published": "2002-03-21",
+  "citation": "ספר החוקים 1837, עמ׳ 214",
+  "source": "https://fs.knesset.gov.il/15/law/15_lsr_300478.pdf",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:09:02+00:00",
+  "scope": "§§2, 4(b)",
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "38da84d88512d0787c5a79c5cea896a7b8aca291",
+    "event": "2002-03-21-1837-0214"
+  }
+}

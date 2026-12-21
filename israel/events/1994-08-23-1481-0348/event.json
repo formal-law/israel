@@ -1,0 +1,19 @@
+{
+  "title": "חוק העונשין (תיקון מס׳ 39) (חלק מקדמי וחלק כללי), התשנ״ד–1994",
+  "published": "1994-08-23",
+  "enacted": "1994-07-25",
+  "citation": "ספר החוקים 1481, עמ׳ 348",
+  "source": "https://fs.knesset.gov.il/13/law/13_lsr_203772.PDF",
+  "scope": "סעיפים 8 ו־12, עמ׳ 358 §9 omission of §16(2), effective under §12 of Penal Law amendment 39",
+  "commencement": "1995-08-23",
+  "transition": "§12 deferred commencement one year after publication",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T22:48:00+00:00",
+  "extends": "a41a442798d12468dc19f6b6f7836b52b52d2e93",
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "2e4c91663ed14d5411fae5f26b471ae3f570b1d5",
+    "event": "1994-08-23-1481-0348"
+  }
+}

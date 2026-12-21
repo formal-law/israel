@@ -1,0 +1,16 @@
+{
+  "title": "חוק יום הניצחון על גרמניה הנאצית, התשע״ז–2017",
+  "enacted": "2017-07-26",
+  "published": "2017-08-07",
+  "citation": "ספר החוקים 2659, עמ׳ 1147",
+  "source": "https://fs.knesset.gov.il/20/law/20_lsr_390429.pdf",
+  "message": "files/חוק-יום-הניצחון-על-גרמניה-הנאצית/text.he.txt",
+  "recorded": "2026-12-19T22:38:00+00:00",
+  "extends": "1ebce23d3f8a07977594743e4bc65886f437edbf",
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "a95efb815fba990881029be94b4ef210a61f68f5",
+    "event": "2017-08-07-2659-1147"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "title": "חוק התפזרות הכנסת העשרים וארבע ומימון מפלגות, התשפ\"ב-2022",
+  "enacted": "2022-06-30",
+  "published": "2022-06-30",
+  "citation": "ספר החוקים 2981, עמ׳ 898",
+  "source": "https://fs.knesset.gov.il/24/law/24_lsr_628948.pdf",
+  "message": "files/חוק-התפזרות-הכנסת-העשרים-וארבע-ומימון-מפלגות/text.he.txt",
+  "recorded": "2026-12-19T23:03:56+00:00",
+  "extends": "6644a150cf7feabe3bc42900bfd13ac00c4dbf5d",
+  "indexedBills": [
+    2150934
+  ],
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "b202f5fb1c745fab9c7c8c5529fb5577de9fdee1",
+    "event": "2022-06-30-2981-0898"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "title": "חוק הביטוח הלאומי (תיקון מס' 19), התשנ\"ח-1998",
+  "enacted": "1998-01-05",
+  "published": "1998-01-15",
+  "citation": "ספר החוקים 1646, עמ׳ 96",
+  "source": "https://fs.knesset.gov.il/14/law/14_lsr_211642.PDF",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:12:31+00:00",
+  "scope": "§§15, 19–20",
+  "indexedBills": [
+    157652,
+    174424
+  ],
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "fdff73ca645f6826fb148d0577d0a7cb10af6b36",
+    "event": "1998-01-15-1646-0096"
+  }
+}

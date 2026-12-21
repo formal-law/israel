@@ -1,0 +1,16 @@
+{
+  "title": "חוק עשיית עושר ולא במשפט, תשל״ט–1979",
+  "enacted": "1979-01-22",
+  "published": "1979-02-01",
+  "citation": "ספר החוקים 924, עמ׳ 42",
+  "source": "https://fs.knesset.gov.il/9/law/9_lsr_209223.PDF",
+  "message": "files/חוק-עשיית-עושר-ולא-במשפט/text.he.txt",
+  "recorded": "2026-12-19T22:20:00+00:00",
+  "extends": "85aa5b84a288e0f4781129f7c3237ddd5702da01",
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "adaa6a04327f161b7207f403d51ad13128e79705",
+    "event": "1979-02-01-0924-0042"
+  }
+}

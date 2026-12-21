@@ -1,0 +1,24 @@
+{
+  "title": "תיקון טעות בחוק המניות הבנקאיות שבהסדר (הוראת שעה), התשנ\"ד–1993",
+  "enacted": "1993-11-10",
+  "published": "1993-11-21",
+  "citation": "ספר החוקים 1440, עמ׳ 26",
+  "source": "https://fs.knesset.gov.il/13/law/13_lsr_ec_317339.PDF",
+  "scope": "§34(a) securities claims",
+  "message": "update.he.txt",
+  "recorded": "2026-12-20T16:47:39+00:00",
+  "readingRevision": {
+    "commit": "2fb797b061e4a9dbe4afe060c57c7ac6aa7cfac0",
+    "event": "1993-11-21-1440-0026",
+    "path": "חוק-המניות-הבנקאיות-שבהסדר-הוראת-שעה/rules.law",
+    "before": "2ccbc3fac4cd513e7d6d4aa93d2e06d6abff889fc40aaa6d84b274b770f30837",
+    "after": "640be75eac71b8b6d56932a512d47122f7521c4b64568d9058a774d090d285a7",
+    "source": "6fcd9522213c67226c3254aa4ffb4e7a2a54b9d55c3e4ed8cbc868b53dae5241",
+    "tests": 25,
+    "reason": "Independent audit 03. Tie the notice recipient, meeting, appointment and thirty-day interval to the same bank and the designated committee in both printed editions.",
+    "fixture": "il2000392",
+    "contract": "1f02b28021175cef3fe9d1f8a30343d53cb358ed88880cc2c9ddda5d70b8d367",
+    "record": "215966cd475f3b2a00a6d6d6902f304cf418db5805b938bf457cb6d7789093f6",
+    "review": "b7b34a9cdb0eb70923898af44f0d43e75c79dc5e4b961b37167f87e46b90900c"
+  }
+}

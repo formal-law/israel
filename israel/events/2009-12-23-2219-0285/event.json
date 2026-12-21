@@ -1,0 +1,21 @@
+{
+  "title": "חוק שיפוט בענייני התרת נישואין (מקרים מיוחדים וסמכות בין-לאומית) (תיקון מס' 3), התש\"ע-2009",
+  "enacted": "2009-12-14",
+  "published": "2009-12-23",
+  "citation": "ספר החוקים 2219, עמ׳ 285",
+  "source": "https://fs.knesset.gov.il/18/law/18_lsr_301099.pdf",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:12:31+00:00",
+  "scope": "§1",
+  "indexedBills": [
+    77958,
+    148699,
+    328401
+  ],
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "21f491ba20db9afd01a8c3c2ad986187ee3a0b30",
+    "event": "2009-12-23-2219-0285"
+  }
+}

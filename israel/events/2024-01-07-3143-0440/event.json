@@ -1,0 +1,22 @@
+{
+  "title": "חוק רשות התעופה האזרחית (תיקון מס' 3), התשפ\"ד-2024",
+  "enacted": "2024-01-03",
+  "published": "2024-01-07",
+  "citation": "ספר החוקים 3143, עמ׳ 440",
+  "source": "https://fs.knesset.gov.il/25/law/25_lsr_3900690.pdf",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:12:31+00:00",
+  "scope": "§§1–3",
+  "indexedBills": [
+    23024,
+    326279,
+    336240,
+    2203069
+  ],
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "ae30314a620cc61730336ef7135425e55d13c71a",
+    "event": "2024-01-07-3143-0440"
+  }
+}

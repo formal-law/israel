@@ -1,0 +1,21 @@
+{
+  "title": "חוק לביטול פקודת העיתונות, התשע״ז–2017",
+  "enacted": "2017-05-29",
+  "published": "2017-06-08",
+  "citation": "ספר החוקים 2643, עמ׳ 986",
+  "source": "https://fs.knesset.gov.il/20/law/20_lsr_387463.pdf",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T22:47:00+00:00",
+  "extends": "3da053e1007ad672c5762e76dcc6d57b42928c5b",
+  "indexedBills": [
+    28914,
+    95083,
+    169947
+  ],
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "86852cd32575353b9c0b8ec334370e6c0bc87dca",
+    "event": "2017-06-08-2643-0986"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "title": "חוק לעידוד מחקר, פיתוח וחדשנות טכנולוגית בתעשייה (תיקון מס' 8), התשפ\"ב-2022",
+  "enacted": "2022-06-30",
+  "published": "2022-07-05",
+  "citation": "ספר החוקים 2991, עמ׳ 990",
+  "source": "https://fs.knesset.gov.il/24/law/24_lsr_644553.pdf",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:12:31+00:00",
+  "scope": "§15",
+  "indexedBills": [
+    174316,
+    260870,
+    2190420
+  ],
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "32a87fa8ee99eb35234055678fcd525ea48ae730",
+    "event": "2022-07-05-2991-0990"
+  }
+}

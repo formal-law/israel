@@ -1,0 +1,19 @@
+{
+  "title": "חוק שדה התעופה דב הוז (הוראות מיוחדות) (תיקון), התשע\"ט-2019",
+  "enacted": "2019-01-01",
+  "published": "2019-01-01",
+  "citation": "ספר החוקים 2768, עמ׳ 106",
+  "source": "https://fs.knesset.gov.il/20/law/20_lsr_528214.pdf",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:09:02+00:00",
+  "scope": "§§1–7",
+  "indexedBills": [
+    2076983
+  ],
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "eb77f47719ae26c2176d2c09ec1fbbaaad0c0f6f",
+    "event": "2019-01-01-2768-0106"
+  }
+}

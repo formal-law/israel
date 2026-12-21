@@ -1,0 +1,27 @@
+{
+  "title": "חוק להחלפת המונח פקיד סעד (תיקוני חקיקה), התשע\"א-2010",
+  "enacted": "2010-11-29",
+  "published": "2010-12-09",
+  "citation": "ספר החוקים 2264, עמ׳ 74",
+  "source": "https://fs.knesset.gov.il/18/law/18_lsr_301220.pdf",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:09:02+00:00",
+  "extends": "f3ecc59969374f8b91735f0b85f7cbc45207b4f7",
+  "indexedBills": [
+    147327,
+    148049,
+    153146,
+    159631,
+    171255,
+    174494,
+    260413,
+    291197
+  ],
+  "scope": "§§3, 9, 12, 17, 23, 25",
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "7c74894114a41e967a8ac56c85df6e9af93a4f25",
+    "event": "2010-12-09-2264-0074"
+  }
+}

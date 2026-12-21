@@ -1,0 +1,16 @@
+{
+  "title": "תיקון טעות דפוס",
+  "enacted": "1972-11-02",
+  "published": "1972-11-02",
+  "citation": "ספר החוקים 670, עמ׳ 6",
+  "source": "https://fs.knesset.gov.il/7/law/7_lsr_ec_317369.pdf",
+  "scope": "חוק הרשויות המקומיות (מכרזים משותפים), סעיף 3(ב)",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T22:23:00+00:00",
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "e3bcd25fcb0ac236e8cf1912471321ca52ab8d46",
+    "event": "1972-11-02-0670-0006"
+  }
+}

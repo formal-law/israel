@@ -1,0 +1,24 @@
+{
+  "title": "חוק תשלומים לפדויי שבי (תיקון מס' 6), התשפ\"ד-2024",
+  "enacted": "2024-06-04",
+  "published": "2024-06-06",
+  "citation": "ספר החוקים 3220, עמ׳ 934",
+  "source": "https://fs.knesset.gov.il/25/law/25_lsr_4546317.pdf",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T23:12:31+00:00",
+  "indexedBills": [
+    100094,
+    145294,
+    329355,
+    340089,
+    429388,
+    2210669,
+    2217770
+  ],
+  "reviewPack": {
+    "wave": "wave22",
+    "receipt": "f25424527988c77bee1e986834ccd66a016d8f8ea4ae38439af238e5e0968ddb",
+    "commit": "15c38dd5322dd4b692e756824bb8882ebc88ed71",
+    "event": "2024-06-06-3220-0934"
+  }
+}

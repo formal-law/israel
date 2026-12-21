@@ -1,0 +1,17 @@
+{
+  "title": "חוק השכירות והשאילה (תיקון), התשע\"ז-2017",
+  "enacted": "2017-07-17",
+  "published": "2017-07-19",
+  "citation": "ספר החוקים 2649, עמ׳ 1028",
+  "source": "https://fs.knesset.gov.il/20/law/20_lsr_389390.pdf",
+  "commencement": "2017-09-17",
+  "transition": "§16",
+  "message": "update.he.txt",
+  "recorded": "2026-12-19T17:18:38+00:00",
+  "reviewPack": {
+    "wave": "wave21",
+    "receipt": "7724f356841406340552ad11354bea114603ef984cab86fd61e6d265250ce07a",
+    "commit": "44c5011535c471ea24c442b4493c58260613a68e",
+    "event": "2017-07-19-2649-1028"
+  }
+}
