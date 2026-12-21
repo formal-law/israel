@@ -36,7 +36,12 @@ function prepare(data){
 let index, books, current, doc, edition, view, serial=0, calls=[], expressions=[], relations, inputs;
 let page=0, lex, roles, notes, compounds, positions, review;
 const fluent=()=>$('style').value!=='explicit';
-const vocabulary=data=>lexicon(data,$('style').value==='reading'?vocabularyFor(data.id):undefined,()=>roles.keys);
+function vocabulary(data){
+  const style=$('style').value;
+  const words=style==='reading'||style==='shared'?
+    vocabularyFor(data.id,data.edition,{sharedOnly:style==='shared'}):undefined;
+  return lexicon(data,words,()=>roles.keys);
+}
 function toggle(closed){
   document.body.classList.toggle('closed',closed);
   $('toggle').setAttribute('aria-expanded',String(!closed));
@@ -64,7 +69,7 @@ dialog.addEventListener('click',e=>{
   if(e.target.closest('a'))dialog.close();
 });
 $('info').onclick=()=>info('<h2>על המהדורה</h2>'+
-  '<p>הכללים מוצגים ישירות ממבנה הפורמליזציה. בנוסח הקריאה, כאשר כל התנאים מתייחסים לאותם משתתפים באותו סדר, הם מוזכרים פעם אחת. בחלק מהמקרים מילון עברי מספק את שמות המושגים ואת הטיותיהם. בחרו ״ללא מילון״ כדי לראות את סידור התנאים בלי אוצר המילים המקומי, או ״מפורש״ כדי לראות את השמות וכל המשתתפים שבקוד.</p>'+
+  '<p>הכללים מוצגים ישירות ממבנה הפורמליזציה. בנוסח הקריאה אפשר להזכיר פעם אחת משתתפים משותפים. חלק מהשמות והמשפטים נכתבו במילון של החוק. בחרו ״מילון כללי״ כדי לוותר על ניסוחים אלה, ״ללא מילון״ כדי לראות רק את סידור התנאים, או ״מפורש״ כדי לראות את השמות וכל המשתתפים שבקוד.</p>'+
   '<p>לחיצה על מושג מציגה את התפקידים והקישור להגדרה. ההדגשה מבחינה בין מושגים לבין פעולות לוגיות. אפשר לבחור מילת קישור מסומנת או השוואה כדי לעיין בתנאי המלא. הסימון ״נתון אחד״ מופיע כשהמילה ״או״ כלולה בשם של נתון יחיד. חלופות לאותה הגדרה מוצגות בנפרד.</p>'+
   '<p>זו קריאה מחקרית. התצוגה אינה בודקת שהכללים ניתנים להרצה או שהמודל שלם. תאריך הפרסום אינו בהכרח מועד התחילה.</p>'+
   '<p>גרסת המאגר <bdi>'+esc(index.pin.slice(0,12))+'</bdi></p>'+
@@ -124,6 +129,21 @@ function direction(entry,syntax){
       '. סדר הארגומנטים קבוע בקוד.'+(syntax?' בחירת הנושא הדקדוקי מבוססת על המילון.':'')+'</p>';
   }).join('');
 }
+function variants(label){
+  const names=lex.contexts(label);
+  if(!names.length)return '';
+  const rows=names.map(({caller,positive})=>
+    '<li><a href="'+esc(url('rules',{rule:caller}))+'">'+name(caller)+'</a> – '+esc(positive)+'</li>');
+  return '<div class="variants"><p>ניסוחים לפי הקשר לאותו מושג</p><ol>'+rows.join('')+'</ol></div>';
+}
+function conclusion(r){
+  const row=lex.statement(r.name);
+  const formal=name(r.name)+'('+bindings(r.roles)+')';
+  const note=wordingNotes(r,{wording:{kind:'statement',source:row.source}});
+  info('<h2>'+esc(row.positive)+'</h2><div>'+formal+'</div>'+
+    note.map(text=>'<p class="wording">'+esc(text)+'</p>').join('')+notes.category(r.name)+
+    variants(r.name)+signature(r)+'<a href="'+esc(url('code',{section:r.line}))+'">לקוד ההגדרה ←</a>');
+}
 function reveal(key,position){
   const {node:[,label,args],context,origin}=calls[key];
   const r=relations.get(label), input=inputs.get(label);
@@ -161,7 +181,7 @@ function reveal(key,position){
   info('<h2>'+esc(phrase)+'</h2><p>'+(r?'מושג מוגדר · '+r.clauses.length+' חלופות':input?mode[input.mode]:'הפניה חיצונית. במסמך זה אין הגדרה מקומית.')+
     '</p><code>'+esc(label+'('+args.map(([kind,x])=>kind==='value'?'@'+x:x).join(', ')+')')+'</code>'+
     notes.category(label)+wordingNotes(target,origin).map(note=>'<p class="wording">'+esc(note)+'</p>').join('')+
-    signature(r)+(target?roles.facts(label,target,origin?.assumption):'')+
+    signature(r)+variants(label)+(target?roles.facts(label,target,origin?.assumption):'')+
     (origin?.coverage?'<p>זהו תנאי לתחולת ההגדרה. מחוץ לתחום זה נדרשת תשובה חיצונית.</p>':'')+
     (purpose?'<p>'+purpose+'</p>':'')+
     (applied!==undefined?'<p>נבדקת החלופה ״'+esc(applied)+'״ בלבד.</p>':'')+
@@ -171,6 +191,7 @@ function reveal(key,position){
     (phrase!==label&&fluent()?'<small>התפקידים מוצגים להלן לפי סדרם בקוד.</small>':'')+
     direction(positions.get(label),origin?.syntax)+
     (compounds.has(label)?'<p>הפורמליזציה דורשת נתון אחד. המילה ״או״ מופיעה בשם הנתון. אין כאן שני תנאים שאפשר לבחון בנפרד.</p>':'')+
+    (!compounds.has(label)&&lexicalOr(phrase)?'<p>המילה ״או״ שייכת לניסוח של מושג אחד. כאן יש קריאה אחת למושג. אפשר לבדוק את מבנהו בנפרד.</p>':'')+
     (slots.length?'<ol>'+slots.join('')+'</ol>':'')+
     (other?'<p>חוק קשור: '+other+'</p>':'')+
     (target?'<a href="'+esc(url(r?'rules':'inputs',destination))+'">'+(r?'מעבר להגדרה':'מעבר לנתון')+' ←</a>':''));
@@ -281,7 +302,10 @@ function rule(r){
     annotate,{tables:true});
   const guard=text=>'<div class="bound" data-coverage>תחום ההגדרה – '+text+
     '. מחוץ לתחום זה התשובה תלויה בקביעה חיצונית לגבי הצירוף הנבדק.</div>';
-  const title='<a class="head" href="'+esc(url('code',{section:r.line}))+'" title="'+esc(r.name)+'">״'+name(lex.term(r.name))+'״</a>'+notes.category(r.name,true)+
+  const statement=result&&lex.statement(r.name);
+  const caption=statement?esc(statement.positive):'״'+name(lex.term(r.name))+'״';
+  const display=statement?' data-statement="'+esc(r.name)+'"':'';
+  const title='<a class="head"'+display+' href="'+esc(url('code',{section:r.line}))+'" title="'+esc(r.name)+'">'+caption+'</a>'+notes.category(r.name,true)+
     (result?.coverage?guard(result.coverage)+'בתחום זה':'');
   const groups=result?.groups;
   if(groups){
@@ -297,7 +321,8 @@ function rule(r){
   const text=result?.text;
   if(text){
     const c=r.clauses[0];
-    return '<div class="definition">'+title+' – '+text+(text.endsWith('</ol>')?'':'.')+
+    const separator=statement&&!result.coverage&&text.startsWith('אם ')?' ':' – ';
+    return '<div class="definition">'+title+separator+text+(text.endsWith('</ol>')?'':'.')+
       (c.sections.length===1&&c.label.split(' ')[0]===c.sections[0]?'':' '+cite(c))+signature(r)+'</div>';
   }
   const clauses=r.clauses.map((c,i)=>{
@@ -338,6 +363,15 @@ function navigate(n){
     '<span><bdi dir="ltr">'+num(page*pageSize+1)+'–'+num(Math.min(n,(page+1)*pageSize))+'</bdi> מתוך '+num(n)+'</span>'+
     ((page+1)*pageSize<n?'<a href="'+esc(at(page+2))+'">הבא ←</a>':'<span></span>')+'</div>';
 }
+const lexicalOr=text=>/(^|[\s״(])או([\s״)]|$)/u.test(text);
+function matches(row,query){
+  if(norm(JSON.stringify(row)).includes(query))return true;
+  if(!row.name)return false;
+  if(norm(lex.term(row.name)).includes(query))return true;
+  const base=lex.statement(row.name);
+  return base&&[base,...lex.contexts(row.name)].some(w=>
+    [w.positive,w.negative].some(s=>s&&norm(s).includes(query)));
+}
 function render(target){
   calls=[];
   expressions=[];
@@ -371,13 +405,17 @@ function render(target){
       const args=new URLSearchParams(location.hash.split('?')[1]);
       tools+=notes.overview(args.get('declarations')==='1')+roles.overview(args.get('joins')==='1');
     }
-    html=r=>'<h2>'+heading({...r,roles:r.roles||[]})+'</h2><p>'+(r.f?expr(r.f,[]):mode[r.mode])+'</p>'+
-      (r.f?'':roles.facts(r.name,r))+usage(r);
+    html=r=>{
+      const words=lex.statement(r.name);
+      return '<h2>'+heading({...r,roles:r.roles||[]})+'</h2>'+
+        (words?'<p>'+esc(words.positive)+'</p>'+variants(r.name):'')+
+        '<p>'+(r.f?expr(r.f,[]):mode[r.mode])+'</p>'+(r.f?'':roles.facts(r.name,r))+usage(r);
+    };
   }else{
     rows=doc.source.split('\n').map((line,i)=>({line,id:String(i+1)}));
     html=r=>'<pre><small>'+r.id+'　</small>'+esc(r.line)+'</pre>';
   }
-  if(q)rows=rows.filter(r=>norm(JSON.stringify(r)).includes(q)||(r.name&&norm(lex.term(r.name)).includes(q)));
+  if(q)rows=rows.filter(r=>matches(r,q));
   const pos=target?rows.findIndex(r=>(r.name||r.id)===target):-1;
   if(target&&pos<0){$('page').textContent='הפריט לא נמצא בנוסח זה';return}
   if(pos>=0)page=Math.floor(pos/pageSize);
@@ -404,6 +442,7 @@ function render(target){
       {rule:label,...(ground>=0?{ground}:{})});
     else {a.href=url('code');a.classList.add('external')}
     if(compounds.has(label))a.classList.add('compound');
+    else if(lexicalOr(a.textContent))a.classList.add(inputs.has(label)?'compound':'lexical');
     const origin=calls[a.dataset.call].origin;
     const implicit=origin?.implicit??(origin?.syntax?.relative?origin.syntax.subject:undefined);
     if(implicit!==undefined&&origin.identities?.[implicit]!=null){
@@ -461,6 +500,12 @@ $('page').onkeydown=e=>{
   }
 };
 $('page').onclick=e=>{
+  const head=e.target.closest('[data-statement]');
+  if(head&&!e.ctrlKey&&!e.metaKey){
+    e.preventDefault();
+    conclusion(relations.get(head.dataset.statement));
+    return;
+  }
   const type=e.target.closest('[data-sort]');
   if(type){showType(type);return}
   const op=e.target.closest('[data-logic]');

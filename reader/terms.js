@@ -1,5 +1,6 @@
 import {hebrewTerms} from './hebrew-terms.js';
-import {composeVocabulary} from './vocabulary.js';
+import {composeVocabulary,statements} from './vocabulary.js';
+import {assertions} from './assertions.js';
 
 // Lexical choices scoped by book and signature. No clause bodies, connectors
 // between calls, or section text. A label is never used as a relation ID.
@@ -152,7 +153,15 @@ const terms = {
 
 // An entry scoped to a book can replace a shared lexical entry. A new
 // clause can never enter through this layer.
-export function vocabularyFor(id){
+export function vocabularyFor(id,edition,{sharedOnly=false}={}){
+  const layers=[['shared',hebrewTerms],['shared',common]];
+  if(sharedOnly)return composeVocabulary(...layers);
+  const book=Object.hasOwn(assertions.books,id)&&assertions.books[id];
+  if(book&&Object.hasOwn(book.versions,edition)){
+    const contexts=book.versions[edition];
+    layers.push(['register',statements('מקרה',assertions.common,contexts)],
+      ['book',statements('מקרה',book.forms,contexts)]);
+  }
   const local=Object.hasOwn(terms,id)?terms[id]:{};
-  return composeVocabulary(['shared',hebrewTerms],['shared',common],['book',local]);
+  return composeVocabulary(...layers,['book',local]);
 }

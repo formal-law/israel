@@ -12,6 +12,7 @@ from tempfile import TemporaryDirectory
 from history import BOOK, ROOT, publications, require
 from register_adapter import verified_history
 from sections import TITLES, sections, definitions, references
+from compile_terms import compile_terms
 
 ENGINE = ROOT.parent/'hereby'
 PIN = 'a2d6973da15815d0463f90da77a3e706636e7131'
@@ -88,6 +89,7 @@ def build(destination,law,lexicon):
         shutil.copyfile(ROOT.parent/'lawbook-tools'/script,destination/script)
     for script in ['structure.js','plan.js','declarations.js','layout.js','atom.js','vocabulary.js','hebrew-terms.js','descriptions.js','measurements.js','hebrew.js','inflection.js','verbs.js']:
         shutil.copyfile(ROOT.parent/'reader/register'/script,destination/script)
+    compile_terms(destination,books)
     (destination/'index.json').write_bytes(encode(index))
     print(len(books),'documents',len(tasks),'editions')
 

@@ -9,9 +9,9 @@ export const mode = {
 
 // The words can be more specific than the information supplied to a
 // call. Keep the account of how we got them outside the reading itself.
-const source={grammar:'דקדוק עברי',book:'מילון החוק',shared:'מילון משותף',vocabulary:'מילון'};
+const source={grammar:'דקדוק עברי',book:'מילון החוק',register:'מילון החוקים',shared:'מילון משותף',vocabulary:'מילון'};
 const construction={
-  pattern:'תבנית לפי שדות',phrase:'ניסוח מילוני',label:'שם חלופי',
+  pattern:'תבנית לפי שדות',phrase:'ניסוח מילוני',statement:'טענה על המקרה',label:'שם חלופי',
   class:'שם או תואר',abbreviation:'קיצור שם',nominal:'צירוף שמני',
   counted:'שם הקבוצה הנספרת',relative:'פסוקית זיקה',qualifier:'תיאור של אותו נושא',negation:'שלילת הפועל'
 };
@@ -27,6 +27,9 @@ export function wordingNotes(target,origin){
     const kind=syntax?.form==='class'?'שם או תואר · '+agreement[syntax.agreement]:syntax?('הטיית ״'+syntax.lemma+'״ · '+tense[syntax.tense]+' · '+agreement[syntax.agreement]):
       construction[plan.kind];
     notes.push(source[plan.source]+' · '+kind);
+    if(plan.caller)
+      notes.push('בכלל ״'+plan.caller.replaceAll('_',' ')+'״ נבחר ניסוח מיוחד. הניסוח הרגיל הוא ״'+plan.base+
+        '״. בשני המקומות נבדק אותו מושג. לגבי אותו מקרה התשובה אחת.');
     for(const text of new Set([...(syntax?.fixed??[]),...(plan.fixed??[])]))
       notes.push('״'+text+'״ הוא חלק קבוע מניסוח המושג. אין לו שדה משלו בקריאה זו.');
   }

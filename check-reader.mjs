@@ -12,6 +12,7 @@ const {words}=await load('he.js');
 const {definition,lexicon,reading,alternatives,sentence,groundSentences}=await load('hebrew.js');
 const {matchesClause}=await load('layout.js');
 const {vocabularyFor}=await load('terms.js');
+const {assertions}=await load('assertions.js');
 const {cardinality,reviewJoins}=await load('keys.mjs');
 const {reviewInputs}=await load('distinctions.mjs');
 const {review:reviewRoles}=await load('roles.js');
@@ -24,10 +25,20 @@ let positional=0, positionalDocs=0, flagged=0, documents=0;
 let inflected=0, mentions=0, quantified=0;
 // Wording coverage and structural coverage answer different questions.
 let current=false;
+let statementEditions=0, statementHeads=0, statementInputs=0, contextual=0;
 const kinds={},sources={};
 function checkMentions(node,origin){
   assert(origin.wording?.kind&&origin.wording.source);
   const {kind,source}=origin.wording;
+  if(kind==='statement'){
+    assert.equal(node[2].length,1);
+    assert.equal(node[2][0][0],'role');
+    assert.deepEqual(origin.identities,[0]);
+    if(origin.wording.caller){
+      assert(origin.wording.base);
+      contextual++;
+    }
+  }
   if(current){
     kinds[kind]=(kinds[kind]??0)+1;
     sources[source]=(sources[source]??0)+1;
@@ -124,7 +135,7 @@ for(const book of index.books)for(const edition of book.editions){
   if(joins.some(j=>j.left.inline||j.right.inline)){
     const review=reviewRoles(doc,()=> '#');
     const explicit=printer(words,undefined,review.binder);
-    const lex=lexicon(doc,vocabularyFor(doc.id),()=>keysReview);
+    const lex=lexicon(doc,vocabularyFor(doc.id,doc.edition),()=>keysReview);
     const rendered=new Map();
     for(const j of joins){
       const rule=names.get(j.relation);
@@ -152,8 +163,33 @@ for(const book of index.books)for(const edition of book.editions){
     joinPairs+=joins.length;
     jointKeys+=joins.filter(j=>j.common).length;
   }
-  const lex=lexicon(doc,vocabularyFor(doc.id),()=>keysReview);
+  const lex=lexicon(doc,vocabularyFor(doc.id,doc.edition),()=>keysReview);
   const automatic=lexicon(doc);
+  const terms=assertions.books[book.id];
+  if(terms){
+    const contexts=terms.versions[doc.edition];
+    assert(contexts);
+    statementEditions++;
+    const unpinned=lexicon(doc,vocabularyFor(book.id,'unlisted'));
+    for(const [id,r] of names){
+      assert.equal(unpinned.statement(id),null);
+      const expected=r.roles.length===1&&r.roles[0][1]==='מקרה'&&
+        (terms.forms[id]??assertions.common[id]);
+      const words=lex.statement(id);
+      if(!expected){assert.equal(words,null);continue}
+      assert.equal(words.positive,expected[0]);
+      assert.equal(words.negative,expected[1]);
+      if(current){
+        if(r.clauses)statementHeads++;
+        else statementInputs++;
+      }
+      for(const note of lex.contexts(id)){
+        assert(names.has(note.caller));
+        assert.equal(note.positive,contexts[note.caller][id][0]);
+        assert.deepEqual(note.base,expected);
+      }
+    }
+  }
   const print=printer(words,([,name,args],env)=>{
     if(counts.has(name))counts.set(name,counts.get(name)+1);
     const rel=names.get(name);
@@ -268,5 +304,6 @@ for(const book of index.books)for(const edition of book.editions){
   for(const [key,n] of counts)assert.equal(found.get(key).uses.length,n,key);
   editions++;
 }
-console.log({latest:{kinds,sources,fixed,fixedSites},categories,domains,sorts});
+console.log({latest:{kinds,sources,fixed,fixedSites,statementHeads,statementInputs},
+  statementEditions,contextual,categories,domains,sorts});
 console.log({guarded,tables,rows,positional,positionalDocs,quantified,inflected,mentions,definite,calendar,joinPairs,jointKeys,inlinePairs,separate,flagged,documents,editions,rules,clauses,local,external,max,comparisons,bound,grouped,grounds,factored,shortened});

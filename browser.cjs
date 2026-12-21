@@ -35,6 +35,35 @@ async function check(browser, root){
   await page.reload();
   await page.locator('article.rules').waitFor();
   assert.equal(await page.inputValue('#edition'),old);
+  await page.goto(root+'#lease?rule=שלילת_פיצויים');
+  const damages=page.locator('#target .definition');
+  await damages.locator('[data-statement="שלילת_פיצויים"]').click();
+  assert((await page.locator('dialog .wording').first().innerText()).includes('טענה על המקרה'));
+  assert((await page.locator('dialog').innerText()).includes('אין בו שדה נפרד לזהות האדם'));
+  await page.keyboard.press('Escape');
+  const lender=damages.locator('.predicate').filter({hasText:'המשאיל ידע'});
+  await lender.click();
+  assert.equal(await page.locator('dialog code').innerText(),'משכיר_ידע_בכריתה(מ)');
+  const explanation=await page.locator('dialog').innerText();
+  assert(explanation.includes('המשכיר ידע על הפגם בעת הכריתה'));
+  assert(explanation.includes('לגבי אותו מקרה התשובה אחת'));
+  await page.keyboard.press('Escape');
+  for(const reading of ['shared','plain','explicit','reading']){
+    await page.selectOption('#style',reading);
+    assert.equal(await lender.count(),Number(reading==='reading'));
+    assert.equal(await page.locator('#target [title$="משכיר_ידע_בכריתה(מ)"]').count(),1);
+  }
+  await page.goto(root+'#lease?rule=חייב_משכיר_לתקן&edition=2017-07-19');
+  await page.locator('#target .predicate').filter({hasText:'מתקיימים התנאים לתיקון ליקוי'}).waitFor();
+  await page.goto(root+'#lease?rule=חייב_משכיר_לתקן&edition=1971-08-05');
+  await page.waitForFunction(()=>document.querySelector('#edition').value===document.querySelector('#edition option:last-child').value);
+  await page.locator('#target [data-statement="חייב_משכיר_לתקן"]').waitFor();
+  assert(!(await page.locator('#target').innerText()).includes('מתקיימים התנאים לתיקון ליקוי'));
+  await page.goto(root+'#contracts?rule=הצעה');
+  await page.locator('#target .head').filter({hasText:'הפנייה היא הצעה'}).waitFor();
+  await page.goto(root+'#holy?view=inputs&rule=הצעה');
+  await page.locator('#target').filter({hasText:'התקנות הן לפי הצעת נציגי'}).waitFor();
+  assert(!(await page.locator('#target').innerText()).includes('הפנייה היא הצעה'));
   await page.setViewportSize({width:390,height:800});
   await page.goto(root+'#il2000111');
   await page.locator('article.rules').waitFor();
