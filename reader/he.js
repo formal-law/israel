@@ -23,7 +23,7 @@ export const mode = {
 const source={grammar:'דקדוק עברי',book:'מילון החוק',register:'מילון החוקים',shared:'מילון משותף',vocabulary:'מילון'};
 const construction={
   pattern:'תבנית לפי שדות',phrase:'ניסוח מילוני',statement:'טענה על המקרה',label:'שם חלופי',
-  class:'שם או תואר',abbreviation:'קיצור שם',nominal:'צירוף שמני',
+  class:'שם או תואר',abbreviation:'קיצור שם',qualified:'שם בצירוף מספר הסעיף',nominal:'צירוף שמני',
   counted:'שם הקבוצה הנספרת',relative:'פסוקית זיקה',qualifier:'תיאור של אותו נושא',negation:'שלילת הפועל'
 };
 const tense={past:'עבר',present:'הווה',future:'עתיד'};
@@ -38,6 +38,7 @@ export function wordingNotes(target,origin){
     const kind=syntax?.form==='class'?'שם או תואר · '+agreement[syntax.agreement]:syntax?('הטיית ״'+syntax.lemma+'״ · '+tense[syntax.tense]+' · '+agreement[syntax.agreement]):
       construction[plan.kind];
     notes.push(source[plan.source]+' · '+kind);
+    if(plan.kind==='qualified')notes.push('מספר הסעיף מבדיל בין מושגים ששמם המקוצר זהה.');
     if(plan.unit)notes.push('המילה ״'+plan.unit+'״ בניסוח הכמות נבחרה לפי המילון של המושג.');
     if(plan.caller)
       notes.push('בכלל ״'+plan.caller.replaceAll('_',' ')+'״ נבחר ניסוח מיוחד. הניסוח הרגיל הוא ״'+plan.base+

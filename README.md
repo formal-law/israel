@@ -37,6 +37,19 @@ For mixed signatures the reader can use lexical patterns with numbered slots. Hi
 
 In the seating example, the exclusions for the guard are separate negative calls on the same case. The increased ceiling instead depends on one open assessment involving severity or circumstances. Neither consideration can be varied independently in that edition. Describing a factor as something the court considers and asking whether it justifies a particular result are different modeling choices.
 
+For a namespace example, compare נוסח קריאה and ללא מילון at
+`#il2000111`. The vocabulary declares the literal prefix `מביס_` and the
+sort name `מבאירוע` for this book. They have no effect elsewhere. At
+`#il2000944` several definitions would all be called חברה. The reader
+adds the section number when all grounds agree on it. Follow
+`#il2000944?rule=מסגד_חברה` to see the definition associated with section
+104. Select the phrase in a call to see its full identifier and fields.
+
+These choices affect display only. The tests check each edition for
+duplicate visible names and verify each disambiguating section against
+the actual grounds. An abbreviated identifier can still describe a
+single assessment, even if it contains the word או.
+
 Under נתונים, select נתונים ששמם כולל ״או״ to inspect inputs with a possible
 internal distinction. Expand an entry to see its identifier and follow its
 direct uses. A logical disjunction enclosing a call is marked separately.

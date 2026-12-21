@@ -30,6 +30,7 @@ let current=false;
 let statementEditions=0, statementHeads=0, statementInputs=0, contextual=0;
 let variables=0, references=0, operands=0, unused=0, ignoredBooks=0;
 const kinds={},sources={};
+const labels={total:0,short:0,qualified:0};
 // How much of the remaining vocabulary could a dictionary keyed by
 // spelling and ordered sorts even reach in a second book? Count a key
 // even if its other declaration never appears in a rendered call.
@@ -201,8 +202,35 @@ for(const book of index.books)for(const edition of book.editions){
     joinPairs+=joins.length;
     jointKeys+=joins.filter(j=>j.common).length;
   }
-  const lex=lexicon(doc,vocabularyFor(doc.id,doc.edition),()=>keysReview);
+  const chosenTerms=vocabularyFor(doc.id,doc.edition);
+  const lex=lexicon(doc,chosenTerms,()=>keysReview);
   const automatic=lexicon(doc);
+  const displayed=new Map();
+  for(const [name,row] of names){
+    const text=lex.term(name).replaceAll('_',' ').normalize('NFC').replace(/\s+/gu,' ').trim();
+    assert(text&&!displayed.has(text),doc.id+' · '+name+' / '+displayed.get(text));
+    displayed.set(text,name);
+    const wording=lex.wording(name);
+    if(wording.kind==='qualified'){
+      assert(keys.has(wording.section));
+      assert(row.clauses.length&&row.clauses.every(c=>c.sections.length===1&&c.sections[0]===wording.section));
+      assert(text.endsWith('(סעיף '+wording.section+')'));
+    }
+    if(current){
+      labels.total++;
+      if(wording.kind==='abbreviation')labels.short++;
+      if(wording.kind==='qualified')labels.qualified++;
+    }
+  }
+  if(current&&Array.isArray(chosenTerms.namespace)){
+    for(const prefix of chosenTerms.namespace){
+      assert(prefix.endsWith('_'));
+      assert([...names.keys()].some(name=>name.startsWith(prefix)),doc.id+' · '+prefix);
+    }
+    for(const sort of Object.keys(chosenTerms.sorts)){
+      assert([...names.values()].some(r=>r.roles.some(x=>x[1]===sort)),doc.id+' · '+sort);
+    }
+  }
   let skips=false;
   const terms=assertions.books[book.id];
   if(terms){
@@ -427,6 +455,7 @@ for(const {books,raw} of signatures.values()){
   if(books===1)identifiers.oneBook+=raw;
 }
 assert.equal(rawCalls,kinds.identifier??0);
+console.log({labels});
 console.log({latest:{books:index.books.length,rawCalls,identifiers}});
 console.log({latest:{variables,references,operands,unused,ignoredBooks}});
 console.log({latest:{kinds,sources,fixed,fixedSites,statementHeads,statementInputs},
