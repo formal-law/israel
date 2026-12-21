@@ -75,7 +75,7 @@ async function check(browser, root){
   await guard.waitFor();
   assert.equal(await guard.locator('.predicate').count(),4);
   await guard.locator('.predicate').filter({hasText:'שוטר'}).click();
-  assert((await page.locator('dialog').innerText()).includes('לא יתקיים'));
+  assert((await page.locator('dialog').innerText()).includes('מופיע בשלילה'));
   await page.locator('#close').click();
   await page.goto(root+'#il2000285?rule=תקרה_מוגדלת_מאתיים_אלף_לפני_הצמדה');
   const atomic=page.locator('#target .compound').filter({hasText:'חומרת ההפרה'});
@@ -94,6 +94,18 @@ async function check(browser, root){
   await review.locator('summary').click();
   await review.locator('a[href*="'+encodeURIComponent('תקרה_מוגדלת_מאתיים_אלף_לפני_הצמדה')+'"]').first().click();
   await atomic.waitFor();
+  for(const [route,phrase] of [
+    ['keepers?rule=תחולה','לא מתקיים אף אחד מאלה'],
+    ['pledge?rule=נושה_נוסף_נדחה_עד_סילוק_קודמו','ובלבד שלא יתקיים אף אחד מאלה'],
+    ['il2001197?rule=רשאי_להגיש_תביעה_נוספת','לפחות אחד מהתנאים הבאים אינו מתקיים']
+  ]){
+    await page.goto(root+'#'+route);
+    const group=page.locator('#target').filter({hasText:phrase});
+    await group.waitFor();
+    await group.locator('.predicate').last().click();
+    assert((await page.locator('dialog').innerText()).includes('מופיע בשלילה'));
+    await page.locator('#close').click();
+  }
   assert.deepEqual(errors,[]);
   console.log('Register, role inspection, source links, historical edition, mobile and pagination passed.');
 }
