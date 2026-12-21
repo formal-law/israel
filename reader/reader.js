@@ -2,7 +2,8 @@ import {compoundInputs} from './distinctions.mjs';
 import {printer, escape as esc, name, bindings} from './structure.js';
 import {meaning} from './layout.js';
 import {lexicon, reading, alternatives} from './hebrew.js';
-import {terms} from './terms.js';
+import {vocabularyFor} from './terms.js';
+import {review as reviewRoles} from './roles.js';
 import {words, mode} from './he.js';
 
 const $ = id => document.getElementById(id);
@@ -19,6 +20,7 @@ const bySection = new Map();
 const ordering = r=>r.clauses.reduce((best,c)=>Math.min(best,...c.sections.map(k=>bySection.get(k).order)),Infinity);
 function prepare(data){
   compounds=compoundInputs(data,['או']);
+  roles=reviewRoles(data,url);
   lex=vocabulary(data);
   bySection.clear();
   data.sections.forEach((item,order)=>bySection.set(item.id,{order,item,rules:new Set()}));
@@ -30,9 +32,9 @@ function prepare(data){
 }
 
 let index, books, current, doc, edition, view, serial=0, calls=[], expressions=[], relations, inputs;
-let page=0, lex, compounds, review=false;
+let page=0, lex, roles, compounds, review=false;
 const fluent=()=>$('style').value!=='explicit';
-const vocabulary=data=>lexicon(data,$('style').value==='reading'?terms[data.id]:undefined);
+const vocabulary=data=>lexicon(data,$('style').value==='reading'?vocabularyFor(data.id):undefined,()=>roles.keys);
 function toggle(closed){
   document.body.classList.toggle('closed',closed);
   $('toggle').setAttribute('aria-expanded',String(!closed));
@@ -115,7 +117,7 @@ function reveal(key){
   const phrase=document.querySelector('[data-call="'+key+'"]').textContent;
   info('<h2>'+esc(phrase)+'</h2><p>'+(r?'מושג מוגדר · '+r.clauses.length+' חלופות':input?mode[input.mode]:'הפניה חיצונית. במסמך זה אין הגדרה מקומית.')+
     '</p><code>'+esc(label+'('+args.map(([kind,x])=>kind==='value'?'@'+x:x).join(', ')+')')+'</code>'+
-    signature(r)+
+    signature(r)+(target?roles.facts(label,target,origin?.assumption):'')+
     (origin?.ground?'<p>חלופה: '+esc(origin.ground)+'</p>':'')+
     (origin?.negative?'<p>התנאי מופיע בשלילה. כדי לברר אם הוא הכרחי, יש לבדוק את החלופות בכלל.</p>':'')+
     (phrase!==label&&fluent()?'<small>התפקידים מוצגים להלן לפי סדרם בקוד.</small>':'')+
@@ -248,7 +250,9 @@ function render(target){
       tools='<div class="audit"><a href="'+esc(link)+'">'+(review?'כל הנתונים':'נתונים ששמם כולל ״או״ ('+num(compounds.size)+')')+'</a>'+
         (review?'<p>האם אפשר לבחון כל שיקול בנפרד? האם חשוב לדעת איזה מהם הכריע?</p>':'')+'</div>';
     }
-    html=r=>'<h2>'+heading({...r,roles:r.roles||[]})+'</h2><p>'+(r.f?expr(r.f,[]):mode[r.mode])+'</p>'+usage(r);
+    if(!review&&page===0&&!q)tools+=roles.overview(new URLSearchParams(location.hash.split('?')[1]).get('joins')==='1');
+    html=r=>'<h2>'+heading({...r,roles:r.roles||[]})+'</h2><p>'+(r.f?expr(r.f,[]):mode[r.mode])+'</p>'+
+      (r.f?'':roles.facts(r.name,r))+usage(r);
   }else{
     rows=doc.source.split('\n').map((line,i)=>({line,id:String(i+1)}));
     html=r=>'<pre><small>'+r.id+'　</small>'+esc(r.line)+'</pre>';

@@ -182,6 +182,17 @@ async function check(browser, root){
   assert((await page.locator('dialog').innerText()).includes('שווה לו'));
   await page.locator('#close').click();
   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+  await page.locator('#target .predicate').filter({hasText:'מועד הבדיקה'}).click();
+  assert((await page.locator('dialog .bound').innerText()).includes('ערך אחד בדיוק'));
+  await page.locator('dialog .bound a').first().click();
+  await page.locator('#target').filter({hasText:'הנחה 1'}).waitFor();
+  await page.goto(root+'#lost?view=inputs&joins=1');
+  await page.locator('details.joins[open]').waitFor();
+  assert((await page.locator('details.joins').innerText()).includes('חייב להיות זהה'));
+  await page.locator('details.joins a').filter({hasText:'הנחה 2'}).first().click();
+  await page.locator('#target').filter({hasText:'מצא ונטל'}).waitFor();
+  await page.goto(root+'#il2000228?view=inputs&joins=1');
+  await page.locator('details.joins[open]').filter({hasText:'האם נדרש אותו ערך'}).waitFor();
   assert.deepEqual(errors,[]);
   console.log('Register, role inspection, source links, historical edition, mobile and pagination passed.');
 }

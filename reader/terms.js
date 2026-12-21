@@ -1,18 +1,26 @@
 // Lexical choices scoped by book and signature. No clause bodies, connectors
 // between calls, or section text. A label is never used as a relation ID.
-const reviewDate={nominal:{slot:2,text:'מועד בדיקה ל{1} זה'}};
-const datedCase={calendar:['תאריך'],frames:{
-  'מקרה,תאריך':{words:{מועד_הבדיקה:reviewDate}}
-}};
-export const terms = {
-  // Only books with a known YYYYMMDD convention opt in.
-  assignment:datedCase,
-  keepers:{calendar:['תאריך'],frames:{
-    'מקרה,תאריך':{words:{תחילת_השמירה:{nominal:{slot:2,text:'מועד לתחילת השמירה ב{1} זה'}}}}
-  }},
-  pledge:datedCase,
-  lost:{calendar:['תאריך'],frames:{
-    'נכס,תאריך':{words:{מועד_הבדיקה:reviewDate}},
+// Shared vocabulary of the register. The date convention is restricted
+// to the exact sort and checked calendar literals. Similar names, integer
+// identifiers and other clocks do not get that convention.
+const moment=(text,definite)=>({nominal:{slot:2,text,definite}});
+const dates={
+  מועד_הבדיקה:moment('מועד בדיקה ל{1} זה','מועד הבדיקה ב{1} זה'),
+  מועד_הכריתה:moment('מועד כריתה ב{1} זה','מועד הכריתה ב{1} זה'),
+  מועד_העסקה:moment('מועד לעסקה ב{1} זה','מועד העסקה ב{1} זה'),
+  תחילת_השמירה:moment('מועד לתחילת השמירה ב{1} זה','מועד תחילת השמירה ב{1} זה'),
+  מועד_יצירת_היחסים:moment('מועד ליצירת היחסים ב{1} זה','מועד יצירת היחסים ב{1} זה'),
+  מועד_יצירת_המישכון:moment('מועד ליצירת המישכון ב{1} זה','מועד יצירת המישכון ב{1} זה')
+};
+const common={
+  calendar:['תאריך'],
+  frames:{
+    'מקרה,תאריך':{words:dates},
+    'נכס,תאריך':{words:{מועד_הבדיקה:moment('מועד בדיקה ל{1} זה','מועד הבדיקה של ה{1}')}}
+  }
+};
+const terms = {
+  lost:{frames:{
     'נכס,אדם,אדם':{words:{
       מסר:{pattern:'{2} מסר את ה{1} ל{3}'},
       הודיע_לאדם:{pattern:'{2} הודיע ל{3} על ה{1}'},
@@ -90,3 +98,15 @@ export const terms = {
     }
   }
 };
+
+// An entry scoped to a book can replace a shared lexical entry. A new
+// clause can never enter through this layer.
+export function vocabularyFor(id){
+  const local=Object.hasOwn(terms,id)?terms[id]:{};
+  const frames={...common.frames};
+  for(const [signature,frame] of Object.entries(local.frames||{})){
+    const base=frames[signature];
+    frames[signature]={...base,...frame,words:{...base?.words,...frame.words}};
+  }
+  return {...common,...local,frames};
+}

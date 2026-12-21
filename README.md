@@ -47,7 +47,9 @@ variables of a projected clause. A shorter question may have several
 successful witnesses. A named participant in the explanation does not
 become an additional argument of the question.
 
-Calendar presentation is opt-in for the date sort in selected books.
+The register vocabulary opts the sort `תאריך` into Gregorian YYYYMMDD
+presentation. Other clocks and invalid dates (including year-only codes
+with zero months) remain numeric.
 The uncustomized reading keeps the original number. The register check
 compares each projected comparison operator and call in source order.
 The browser check exercises both strict and inclusive dates.
@@ -56,3 +58,15 @@ In a projected sentence, click a logical cue such as למעט or a comparison
 to see its expanded condition and ground. Keyboard users can focus it and
 press Enter or Space. This follows the structure of the generated sentence.
 Words inside a predicate label do not introduce additional logical tests.
+
+Under נתונים, the optional בדיקת זהות בין כללים lists pairs of separately
+bound variables of the same type. It uses the structural analysis in
+lawbook-tools, including the restriction to matching argument lists.
+A link to an assumption explains when a shared bound forces agreement.
+Other pairs are prompts for an author. The reader cannot establish that a
+record distinguishing the variables actually exists.
+
+Click an input to see its recognized bounds. When a shared lexical entry
+uses a definite description such as מועד הבדיקה, the inspection panel
+links the exact-one constraint authorizing that choice. The source text
+and the current record are never used to infer uniqueness.

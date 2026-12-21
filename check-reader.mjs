@@ -11,9 +11,11 @@ const {printer}=await load('structure.js');
 const {words}=await load('he.js');
 const {lexicon,reading,alternatives,sentence,groundSentences}=await load('hebrew.js');
 const {matchesClause}=await load('layout.js');
-const {terms}=await load('terms.js');
+const {vocabularyFor}=await load('terms.js');
+const {cardinality,reviewJoins}=await load('keys.mjs');
 const {compoundInputs}=await load('distinctions.mjs');
 let flagged=0, documents=0;
+let definite=0, joinPairs=0, jointKeys=0, calendar=0;
 let comparisons=0, bound=0, grouped=0, grounds=0, factored=0, shortened=0;
 
 const index=JSON.parse(readFileSync(resolve(root,'index.json')));
@@ -32,7 +34,17 @@ for(const book of index.books)for(const edition of book.editions){
   const counts=new Map(doc.inputs.filter(i=>i.name.includes('_או_')).map(i=>[i.name,0]));
   assert.deepEqual([...found.keys()],[...counts.keys()]);
   if(edition===book.editions.at(-1)&&found.size){flagged+=found.size;documents++}
-  const lex=lexicon(doc,terms[doc.id]);
+  const keysReview=cardinality(doc);
+  const joins=reviewJoins(doc,keysReview);
+  for(const j of joins){
+    assert.equal(j.left.sort,j.right.sort);
+    if(j.common)assert(doc.assumptions[j.common.assumption]);
+  }
+  if(edition===book.editions.at(-1)){
+    joinPairs+=joins.length;
+    jointKeys+=joins.filter(j=>j.common).length;
+  }
+  const lex=lexicon(doc,vocabularyFor(doc.id),()=>keysReview);
   const automatic=lexicon(doc);
   const print=printer(words,([,name,args],env)=>{
     if(counts.has(name))counts.set(name,counts.get(name)+1);
@@ -68,6 +80,11 @@ for(const book of index.books)for(const edition of book.editions){
     const calls=[];
     const wording=reading(r,lex,(node,env,origin)=>{
       assert.deepEqual(env,r.roles.concat(r.clauses[0].witnesses));
+      if(origin.assumption!==undefined){
+        assert(keysReview.forRelation(node[1]).some(f=>f.total&&f.bound.assumption===origin.assumption&&
+          origin.witnesses[f.value]&&f.keys.every(i=>!origin.witnesses[i])));
+        definite++;
+      }
       if(origin.references){
         bound++;
         assert.deepEqual(origin.slots.map(i=>env[i][0]),node[2].map(a=>a[1]));
@@ -77,6 +94,7 @@ for(const book of index.books)for(const edition of book.editions){
       return calls.length;
     });
     if(wording){
+      calendar+=(wording.match(/<bdi title="[0-9]{8}">/g)||[]).length;
       const original=[];
       const record=printer(words,node=>original.push(node));
       record(r.clauses[0].body,r.roles.concat(r.clauses[0].witnesses));
@@ -111,4 +129,4 @@ for(const book of index.books)for(const edition of book.editions){
   for(const [key,n] of counts)assert.equal(found.get(key).uses.length,n,key);
   editions++;
 }
-console.log({flagged,documents,editions,rules,clauses,local,external,max,comparisons,bound,grouped,grounds,factored,shortened});
+console.log({definite,calendar,joinPairs,jointKeys,flagged,documents,editions,rules,clauses,local,external,max,comparisons,bound,grouped,grounds,factored,shortened});
