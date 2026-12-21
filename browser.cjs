@@ -60,6 +60,30 @@ async function check(browser, root){
   await page.locator('#close').click();
   await page.selectOption('#style','plain');
   assert.equal(await operator.locator('li').count(),3);
+  await page.selectOption('#style','reading');
+  await page.goto(root+'#il2000289?rule=חב01בעל_איגרת');
+  const holder=page.locator('#target').filter({hasText:'בעל איגרת חוב'});
+  await holder.waitFor();
+  assert.equal(await holder.locator('li').count(),3);
+  for(let i=0;i<3;i++){
+    await holder.locator('li .predicate').nth(i).click();
+    assert.equal(await page.locator('dialog li').count(),i+1);
+    await page.locator('#close').click();
+  }
+  await page.goto(root+'#il2000285?rule=מאבטח');
+  const guard=page.locator('#target').filter({hasText:'למעט'});
+  await guard.waitFor();
+  assert.equal(await guard.locator('.predicate').count(),4);
+  await guard.locator('.predicate').filter({hasText:'שוטר'}).click();
+  assert((await page.locator('dialog').innerText()).includes('לא יתקיים'));
+  await page.locator('#close').click();
+  await page.goto(root+'#il2000285?rule=תקרה_מוגדלת_מאתיים_אלף_לפני_הצמדה');
+  const atomic=page.locator('#target .compound').filter({hasText:'חומרת ההפרה'});
+  await atomic.waitFor();
+  await page.locator('#highlight').click();
+  assert((await atomic.evaluate(a=>getComputedStyle(a,'::after').content)).includes('נתון אחד'));
+  await atomic.click();
+  assert((await page.locator('dialog code').innerText()).includes('חומרה_או_נסיבות_מצדיקות'));
   assert.deepEqual(errors,[]);
   console.log('Register, role inspection, source links, historical edition, mobile and pagination passed.');
 }

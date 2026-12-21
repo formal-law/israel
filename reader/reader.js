@@ -46,7 +46,7 @@ dialog.addEventListener('click',e=>{
 });
 $('info').onclick=()=>info('<h2>על המהדורה</h2>'+
   '<p>הכללים מוצגים ישירות ממבנה הפורמליזציה. בנוסח הקריאה, כאשר כל התנאים מתייחסים לאותם משתתפים באותו סדר, הם מוזכרים פעם אחת. בחלק מהמקרים מילון עברי מספק את שמות המושגים ואת הטיותיהם. בחרו ״ללא מילון״ כדי לראות את סידור התנאים בלי אוצר המילים המקומי, או ״מפורש״ כדי לראות את השמות וכל המשתתפים שבקוד.</p>'+
-  '<p>לחיצה על מושג מציגה את התפקידים והקישור להגדרה. ההדגשה מבחינה בין מושגים לבין פעולות לוגיות. חלופות לאותה הגדרה מוצגות בנפרד.</p>'+
+  '<p>לחיצה על מושג מציגה את התפקידים והקישור להגדרה. ההדגשה מבחינה בין מושגים לבין פעולות לוגיות. הסימון ״נתון אחד״ מופיע כשהמילה ״או״ כלולה בשם של נתון יחיד. חלופות לאותה הגדרה מוצגות בנפרד.</p>'+
   '<p>זו קריאה מחקרית. התצוגה אינה בודקת שהכללים ניתנים להרצה או שהמודל שלם. תאריך הפרסום אינו בהכרח מועד התחילה.</p>'+
   '<p>גרסת המאגר <bdi>'+esc(index.pin.slice(0,12))+'</bdi></p>'+
   (edition?'<p>'+esc(edition.act)+'</p><p><a target="_blank" rel="noopener" href="'+esc(edition.url)+'">'+esc(edition.citation)+'</a></p><code>'+esc(edition.sha)+'</code>':''));
@@ -85,7 +85,7 @@ function home(){
   $('choose').onclick=()=>{toggle(false);$('find').focus()};
 }
 function reveal(key){
-  const {node:[,label,args],context}=calls[key];
+  const {node:[,label,args],context,origin}=calls[key];
   const r=relations.get(label), input=inputs.get(label);
   const target=r||input, env=new Map(context);
   const ext=label.split('.');
@@ -100,14 +100,15 @@ function reveal(key){
   const phrase=document.querySelector('[data-call="'+key+'"]').textContent;
   info('<h2>'+esc(phrase)+'</h2><p>'+(r?'מושג מוגדר · '+r.clauses.length+' חלופות':input?mode[input.mode]:'הפניה חיצונית. במסמך זה אין הגדרה מקומית.')+
     '</p><code>'+esc(label+'('+args.map(([kind,x])=>kind==='value'?'@'+x:x).join(', ')+')')+'</code>'+
-    (phrase!==label&&fluent()?'<small>הניסוח מוצג במקום הקריאה המלאה שלעיל. סדר התפקידים נשמר.</small>':'')+
-    (input&&label.includes('_או_')?'<p>זהו נתון אחד. המילה ״או״ היא חלק משמו.</p>':'')+
+    (origin?.negative?'<p>הכלל דורש שתנאי זה לא יתקיים.</p>':'')+
+    (phrase!==label&&fluent()?'<small>התפקידים מוצגים להלן לפי סדרם בקוד.</small>':'')+
+    (input&&label.includes('_או_')?'<p>הפורמליזציה דורשת נתון אחד. המילה ״או״ מופיעה בשם הנתון. אין כאן שני תנאים שאפשר לבחון בנפרד.</p>':'')+
     (slots.length?'<ol>'+slots.join('')+'</ol>':'')+
     (other?'<p>חוק קשור: '+other+'</p>':'')+
     (target?'<a href="'+esc(url(r?'rules':'inputs',{rule:label}))+'">'+(r?'מעבר להגדרה':'מעבר לנתון')+' ←</a>':''));
 }
-function register(node,context){
-  const key=calls.push({node,context})-1;
+function register(node,context,origin){
+  const key=calls.push({node,context,origin})-1;
   return key;
 }
 const expr=printer(words,register);
@@ -183,7 +184,8 @@ function render(target){
     const [,label,args]=calls[a.dataset.call].node;
     if(relations.has(label)||inputs.has(label))a.href=url(relations.has(label)?'rules':'inputs',{rule:label});
     else {a.href=url('code');a.classList.add('external')}
-    a.title=label+'('+args.map(([kind,x])=>kind==='value'?'@'+x:x).join(', ')+')';
+    if(inputs.has(label)&&label.includes('_או_'))a.classList.add('compound');
+    a.title=(calls[a.dataset.call].origin?.negative?'שלילה · ':'')+(a.classList.contains('compound')?'נתון אחד · ':'')+label+'('+args.map(([kind,x])=>kind==='value'?'@'+x:x).join(', ')+')';
   }
   if($('target'))$('target').scrollIntoView();
 }
