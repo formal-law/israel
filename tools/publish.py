@@ -1,0 +1,98 @@
+"""Build per-edition reading data from an independently verified publication journal."""
+import argparse
+from concurrent.futures import ThreadPoolExecutor
+from hashlib import sha256
+import gzip
+import json
+from pathlib import Path
+import shutil
+import subprocess
+from tempfile import TemporaryDirectory
+
+from history import BOOK, ROOT, publications, require
+from register_adapter import verified_history
+from sections import TITLES, sections, definitions, references
+
+ENGINE = ROOT.parent/'hereby'
+PIN = 'a2d6973da15815d0463f90da77a3e706636e7131'
+
+
+def encode(data):
+    return json.dumps(data,ensure_ascii=False,separators=(',',':')).encode()
+
+
+def edition(job, law, lexicon, dest):
+    slug, sha, text, rules = job
+    try:
+        title, items = sections(text.decode())
+        keys = [row['id'] for row in items]
+        source = rules.decode()
+        with TemporaryDirectory() as tmp:
+            path = Path(tmp)/'rules.law'
+            path.write_bytes(rules)
+            result = subprocess.run([law,'--lexicon',lexicon,'structure',path],capture_output=True)
+        require(not result.returncode, result.stderr.decode()[:300] or result.stdout.decode()[:300])
+        doc = json.loads(result.stdout)
+        require(doc['format']=='hereby.structure/1','Unexpected document version')
+        rows = definitions(source,keys)
+        require([r['name'] for r in rows]==[r['name'] for r in doc['relations']], 'Heading mismatch')
+        for rel,row in zip(doc['relations'],rows):
+            rel['line'] = row['line']
+            for clause in rel['clauses']:
+                clause['sections'] = references(clause['label'].split()[0], keys)
+        doc.update(title=title, sections=items, source=source, text=text.decode(), edition=sha, id=slug)
+        data = gzip.compress(encode(doc),compresslevel=5,mtime=0)
+        digest = sha256(data).hexdigest()
+        (dest/(digest+'.gz')).write_bytes(data)
+        return dict(file=digest,title=title,rules=len(rows),sections=len(items))
+    except Exception as exc:
+        raise ValueError(f'{slug} {sha[:8]}: {exc}') from exc
+
+
+def build(destination,law,lexicon):
+    require(not destination.exists(), 'Use a new destination')
+    mapping = json.loads((ROOT/'israel/inventory/mapping.json').read_text())
+    names = {k:v[0] for k,v in TITLES.items()} | mapping['folders']
+    require(len(names)==len(set(names.values())), 'Duplicate reader identity')
+    books = {}
+    tasks = []
+    history = verified_history(BOOK,publications(),PIN)
+    for sha,(info,_,files) in history:
+        for folder in sorted({path.parent for path in files}):
+            key = names[folder.name]
+            book = books.setdefault(key,dict(id=key,folder=folder.name,
+                supplement=mapping['supplements'].get(key),editions=[]))
+            book['editions'].append(dict(sha=sha,date=info['published'],citation=info['citation'],
+                                         url=info['source'],act=info['title']))
+            tasks.append((key,sha,files[folder/'text.he.txt'],files[folder/'rules.law']))
+    require(set(books)==set(names.values()),'Unpublished title')
+    dest = destination/'data'
+    dest.mkdir(parents=True,exist_ok=True)
+    failed = []
+    with ThreadPoolExecutor(4) as pool:
+        jobs = [(job,pool.submit(edition,job,law,lexicon,dest)) for job in tasks]
+        for i,((key,sha,_,_),future) in enumerate(jobs,1):
+            try:
+                record = next(e for e in books[key]['editions'] if e['sha']==sha)
+                record.update(future.result())
+            except ValueError as exc:
+                print(exc,flush=True)
+                failed.append(key)
+            if i%200==0:print(i,'editions processed',flush=True)
+    require(not failed,f'{len(failed)} editions failed')
+    index = dict(pin=PIN,publications=len(history),books=list(books.values()))
+    for asset in (ROOT/'reader').iterdir():
+        if asset.suffix in {'.js','.html','.css','.ttf'} or asset.name=='OFL.txt':
+            shutil.copyfile(asset,destination/asset.name)
+    shutil.copyfile(ROOT.parent/'reader/register/structure.js',destination/'structure.js')
+    (destination/'index.json').write_bytes(encode(index))
+    print(len(books),'documents',len(tasks),'editions')
+
+
+if __name__=='__main__':
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('destination',type=Path)
+    parser.add_argument('--law',type=Path,default=ENGINE/'.lake/build/bin/law')
+    parser.add_argument('--lexicon',type=Path,default=ENGINE/'lexicons/he.txt')
+    args=parser.parse_args()
+    build(args.destination,args.law,args.lexicon)

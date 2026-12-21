@@ -1,0 +1,46 @@
+// Exercise the renderer on every condition, including those off the first page.
+import {readFileSync} from 'node:fs';
+import {gunzipSync} from 'node:zlib';
+import {createHash} from 'node:crypto';
+import assert from 'node:assert/strict';
+import {pathToFileURL} from 'node:url';
+import {resolve} from 'node:path';
+const root=resolve(process.argv[2]);
+const load=file=>import(pathToFileURL(resolve(root,file)));
+const {printer}=await load('structure.js');
+const {words}=await load('he.js');
+const index=JSON.parse(readFileSync(resolve(root,'index.json')));
+let editions=0, rules=0, clauses=0, local=0, external=0, max=0;
+for(const book of index.books)for(const edition of book.editions){
+  const data=readFileSync(resolve(root,'data',edition.file+'.gz'));
+  assert.equal(createHash('sha256').update(data).digest('hex'),edition.file);
+  const doc=JSON.parse(gunzipSync(data));
+  assert.equal(doc.edition,edition.sha);
+  assert.equal(doc.id,book.id);
+  assert.equal(doc.sections.length,edition.sections);
+  assert.equal(doc.relations.length,edition.rules);
+  const keys=new Set(doc.sections.map(s=>s.id));
+  const names=new Map([...doc.inputs,...doc.relations].map(r=>[r.name,r]));
+  const print=printer(words,([,name,args],env)=>{
+    const rel=names.get(name);
+    if(rel){
+      assert.equal(args.length,rel.roles.length,book.id+' '+name);
+      local++;
+    }else external++;
+    for(const [k,x] of args)if(k==='role')assert(new Map(env).has(x),book.id+' '+x);
+    return 1;
+  });
+  for(const r of doc.relations){
+    max=Math.max(max,r.clauses.length);
+    if(r.coverage)assert(print(r.coverage,r.roles));
+    for(const c of r.clauses){
+      assert(c.sections.every(id=>keys.has(id)));
+      assert(print(c.body,r.roles.concat(c.witnesses)));
+      clauses++;
+    }
+    rules++;
+  }
+  for(const q of doc.assumptions)assert(print(q,[]));
+  editions++;
+}
+console.log({editions,rules,clauses,local,external,max});

@@ -1,0 +1,255 @@
+import {printer, escape as esc, name, bindings} from './structure.js';
+import {words, mode} from './he.js';
+
+const $ = id => document.getElementById(id);
+const dialog = document.querySelector('dialog');
+const mobile = matchMedia('(max-width:760px)');
+const views = {rules:'כללים', text:'נוסח החוק', inputs:'נתונים', code:'קוד'};
+const latest = b => b.editions.at(-1);
+const title = e => e.title.split('\n')[0];
+const norm = s => s.replace(/[״׳"'.,־_–-]/g,' ').replace(/\s+/g,' ').trim().toLowerCase();
+const num = n => n.toLocaleString('he');
+const date = s => s.split('-').reverse().join('.');
+const pageSize = 30;
+const bySection = new Map();
+const ordering = r=>r.clauses.reduce((best,c)=>Math.min(best,...c.sections.map(k=>bySection.get(k).order)),Infinity);
+function prepare(data){
+  bySection.clear();
+  data.sections.forEach((item,order)=>bySection.set(item.id,{order,item,rules:new Set()}));
+  for(const r of data.relations){
+    for(const clause of r.clauses)for(const id of clause.sections)bySection.get(id).rules.add(r);
+    r.order=ordering(r);
+  }
+  data.relations.sort((a,b)=>a.order-b.order);
+}
+
+let index, books, current, doc, edition, view, serial=0, calls=[], relations, inputs;
+let page=0;
+function toggle(closed){
+  document.body.classList.toggle('closed',closed);
+  $('toggle').setAttribute('aria-expanded',String(!closed));
+}
+$('toggle').onclick=()=>toggle(!document.body.classList.contains('closed'));
+toggle(mobile.matches);
+function info(html){
+  $('detail').innerHTML=html;
+  dialog.showModal();
+}
+$('close').onclick=()=>dialog.close();
+dialog.addEventListener('click',e=>{
+  if(e.target.closest('a'))dialog.close();
+});
+$('info').onclick=()=>info('<h2>על המהדורה</h2>'+
+  '<p>הכללים מוצגים ישירות ממבנה הפורמליזציה. שמות המושגים לקוחים מן הקוד ורווחים מחליפים קווים תחתיים. האותיות בסוגריים מזהות את המשתתפים בכל תנאי.</p>'+
+  '<p>לחיצה על מושג מציגה את התפקידים והקישור להגדרה. ההדגשה מבחינה בין מושגים לבין פעולות לוגיות. חלופות לאותה הגדרה מוצגות בנפרד.</p>'+
+  '<p>זו קריאה מחקרית. התצוגה אינה בודקת שהכללים ניתנים להרצה או שהמודל שלם. תאריך הפרסום אינו בהכרח מועד התחילה.</p>'+
+  '<p>גרסת המאגר <bdi>'+esc(index.pin.slice(0,12))+'</bdi></p>'+
+  (edition?'<p>'+esc(edition.act)+'</p><p><a target="_blank" rel="noopener" href="'+esc(edition.url)+'">'+esc(edition.citation)+'</a></p><code>'+esc(edition.sha)+'</code>':''));
+function url(tab='rules',options={}){
+  const q=new URLSearchParams({view:tab});
+  if(edition!==latest(current))q.set('edition',edition.sha);
+  for(const [k,v] of Object.entries(options))q.set(k,v);
+  return '#'+encodeURIComponent(current.id)+'?'+q;
+}
+const link=(id,label)=>'<a href="#'+encodeURIComponent(id)+'"'+(current?.id===id?' aria-current="page"':'')+'>'+label+'</a>';
+function list(){
+  const query=norm($('find').value);
+  const found=books.filter(b=>b.search.includes(query));
+  $('count').textContent=query?num(found.length)+' תוצאות':num(books.length)+' מסמכים';
+  $('results').innerHTML=found.map(b=>link(b.id,esc(title(latest(b))))).join('')||'אין תוצאות';
+  if(!query)$('results').querySelector('[aria-current]')?.scrollIntoView({block:'nearest'});
+}
+$('find').oninput=list;
+$('find').onkeydown=e=>{if(e.key==='Enter')document.querySelector('#results a')?.click()};
+$('results').onclick=e=>{if(mobile.matches&&e.target.closest('a'))toggle(true)};
+function home(){
+  document.title='ספר החוקים · ישראל';
+  const primary=books.filter(b=>!b.supplement);
+  const total=books.reduce((n,b)=>n+b.editions.length,0);
+  const choices=['lost','gift','lease','agency','time','judiciary'].map(id=>books.find(b=>b.id===id)).filter(Boolean);
+  $('page').innerHTML='<div class="landing"><div class="eyebrow">ישראל · מהדורת מחקר</div><h1>ספר החוקים</h1>'+
+    '<p class="intro">'+num(primary.length)+' חוקים, '+num(books.length-primary.length)+' הוראות שעה ו־'+num(total)+' נוסחים. בחרו חוק כדי לקרוא את הכללים, לעיין בנתונים שעליהם הם נשענים ולהשוות לנוסח החוק.</p>'+
+    '<button id="choose">חיפוש בכל החוקים</button><div class="shelf">'+choices.map(b=>link(b.id,esc(title(latest(b)))+
+    '<small>'+num(latest(b).rules)+' הגדרות ←</small>')).join('')+'</div></div>';
+  if(document.querySelector('meta[name=archive]')){
+    const archive=document.createElement('a');
+    archive.href='./archive/';
+    archive.textContent='למהדורה המאוירת הקודמת ולשאלות לדוגמה ←';
+    $('page').append(archive);
+  }
+  $('choose').onclick=()=>{toggle(false);$('find').focus()};
+}
+function reveal(key){
+  const {node:[,label,args],context}=calls[key];
+  const r=relations.get(label), input=inputs.get(label);
+  const target=r||input, env=new Map(context);
+  const ext=label.split('.');
+  const parent=index.books.find(b=>b.id===current.supplement);
+  const other=parent&&ext[0]==='זמן'?link(parent.id+'',esc(title(latest(parent)))):'';
+
+  const slots=args.map(([kind,x],i)=>{
+    const field=target?.roles[i];
+    const slot=field?(field[0]?name(field[0])+' · ':'')+name(field[1]):'ארגומנט '+(i+1);
+    return '<li>'+slot+' ← '+name(x)+' ('+(kind==='value'?'ערך קבוע':name(env.get(x)||'תפקיד'))+')</li>';
+  });
+  info('<h2>'+name(label)+'</h2><p>'+(r?'מושג מוגדר · '+r.clauses.length+' חלופות':input?mode[input.mode]:'הפניה חיצונית. במסמך זה אין הגדרה מקומית.')+
+    '</p><code>'+esc(label+'('+args.map(([kind,x])=>kind==='value'?'@'+x:x).join(', ')+')')+'</code>'+
+    (slots.length?'<ol>'+slots.join('')+'</ol>':'')+
+    (other?'<p>חוק קשור: '+other+'</p>':'')+
+    (target?'<a href="'+esc(url(r?'rules':'inputs',{rule:label}))+'">'+(r?'מעבר להגדרה':'מעבר לנתון')+' ←</a>':''));
+}
+function register(node,context){
+  const key=calls.push({node,context})-1;
+  return key;
+}
+const expr=printer(words,register);
+function heading(r){
+  return name(r.name)+(r.roles.length?' <span class="args">('+bindings(r.roles)+')</span>':'');
+}
+function rule(r){
+  const variable=r.roles;
+  const clauses=r.clauses.map((c,i)=>{
+    const citation=c.sections.length
+      ? '<a class="citation" title="'+esc(c.label)+'" href="'+esc(url('text',{section:c.sections[0]}))+'">סעיף <bdi>'+esc(c.label.split(' ')[0])+'</bdi></a>'
+      : '<small>'+esc(c.label)+'</small>';
+    const witnesses=c.witnesses.length?(c.witnesses.length===1?'קיים ':'קיימים ')+bindings(c.witnesses)+' כך שמתקיים ':'';
+    return '<p>'+citation+' '+(i?'או אם ':'אם ')+witnesses+
+      expr(c.body,variable.concat(c.witnesses))+'.</p>';
+  });
+  return '<h2><a class="head" href="'+esc(url('code',{section:r.line}))+'" title="לקוד ההגדרה">'+heading(r)+'</a></h2>'+(r.coverage?'<p>תחום ההגדרה: '+expr(r.coverage,variable)+'</p>':'')+clauses.join('');
+}
+function navigate(n){
+  return '<div class="browse">'+(page?'<a href="'+esc(url(view,{p:page,q:$('filter').value}))+'">→ הקודם</a>':'<span></span>')+
+    '<span><bdi dir="ltr">'+num(page*pageSize+1)+'–'+num(Math.min(n,(page+1)*pageSize))+'</bdi> מתוך '+num(n)+'</span>'+
+    ((page+1)*pageSize<n?'<a href="'+esc(url(view,{p:page+2,q:$('filter').value}))+'">הבא ←</a>':'<span></span>')+'</div>';
+}
+function render(target){
+  calls=[];
+  if(!doc)return;
+  const q=norm($('filter').value);
+  let rows,html;
+  if(view==='rules'){
+    rows=doc.relations;
+    html=rule;
+  }else if(view==='text'){
+    rows=doc.sections;
+    html=r=>(r.group?.length?'<small>'+r.group.map(esc).join(' · ')+'</small>':'')+'<h2><bdi class="serial">'+esc(r.id)+'</bdi>'+esc(r.title)+'</h2>'+
+      r.body.map(s=>'<p>'+esc(s)+'</p>').join('')+
+      Array.from(bySection.get(r.id).rules).map(x=>
+        '<a class="citation" href="'+esc(url('rules',{rule:x.name}))+'">'+name(x.name)+' ←</a>').join(' ');
+  }else if(view==='inputs'){
+    rows=[...doc.assumptions.map((f,i)=>({f,name:'הנחה '+(i+1)})),...doc.inputs];
+    html=r=>'<h2>'+heading({...r,roles:r.roles||[]})+'</h2><p>'+(r.f?expr(r.f,[]):mode[r.mode])+'</p>';
+  }else{
+    rows=doc.source.split('\n').map((line,i)=>({line,id:String(i+1)}));
+    html=r=>'<pre><small>'+r.id+'　</small>'+esc(r.line)+'</pre>';
+  }
+  if(q)rows=rows.filter(r=>norm(JSON.stringify(r)).includes(q));
+  const pos=target?rows.findIndex(r=>(r.name||r.id)===target):-1;
+  if(target&&pos<0){$('page').textContent='הפריט לא נמצא בנוסח זה';return}
+  if(pos>=0)page=Math.floor(pos/pageSize);
+  if(page*pageSize>=rows.length)page=0;
+  const nav=rows.length>pageSize?navigate(rows.length):'';
+  let previous=-1;
+  const body=rows.slice(page*pageSize,(page+1)*pageSize).map((r,i)=>{
+    let marker='';
+    if(view==='rules'&&Number.isFinite(r.order)&&r.order!==previous){
+      previous=r.order;
+      const item=doc.sections[r.order];
+      marker='<h3><a href="'+esc(url('text',{section:item.id}))+'">סעיף <bdi>'+esc(item.id)+'</bdi> · '+esc(item.title)+'</a></h3>';
+    }
+    return '<section'+(i+page*pageSize===pos?' id="target"':'')+'>'+marker+html(r)+'</section>';
+  }).join('');
+  const extra=view==='text'&&page===0&&!q?doc.title.split('\n').slice(1).map(x=>'<p>'+esc(x)+'</p>').join(''):'';
+  $('page').innerHTML=nav+'<article class="'+view+'"><h1>'+esc(title(edition))+'</h1>'+extra+body+
+    (!body?'<p>אין תוצאות</p>':'')+'</article>'+nav;
+  for(const a of document.querySelectorAll('[data-call]')){
+    const label=calls[a.dataset.call].node[1];
+    if(relations.has(label)||inputs.has(label))a.href=url(relations.has(label)?'rules':'inputs',{rule:label});
+    else {a.href=url('code');a.classList.add('external')}
+    a.title=label;
+  }
+  if($('target'))$('target').scrollIntoView();
+}
+$('page').onclick=e=>{
+  const a=e.target.closest('[data-call]');
+  if(a&&!e.ctrlKey&&!e.metaKey){e.preventDefault();reveal(a.dataset.call)}
+};
+$('highlight').onclick=()=>{
+  const on=$('page').classList.toggle('show');
+  $('highlight').setAttribute('aria-pressed',String(on));
+};
+$('filter').oninput=()=>{page=0;render()};
+$('edition').onchange=()=>{location.hash=url(view,{edition:$('edition').value})};
+async function fetchDoc(e){
+  if(!/^[0-9a-f]{64}$/.test(e.file))throw Error('Invalid edition');
+  const res=await fetch('data/'+e.file+'.gz');
+  if(!res.ok)throw Error(String(res.status));
+  const bytes=await res.arrayBuffer();
+  if(globalThis.crypto?.subtle){
+    const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),x=>x.toString(16).padStart(2,'0')).join('');
+    if(hash!==e.file)throw Error('Digest mismatch');
+  }
+  const raw=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
+  const data=await new Response(raw).json();
+  if(data.format!=='hereby.structure/1'||data.edition!==e.sha)throw Error('Wrong edition');
+  return data;
+}
+async function route(){
+  const token=++serial;
+  const [path,search]=location.hash.slice(1).split('?');
+  const [key,section]=path.split('/').map(decodeURIComponent);
+  const args=new URLSearchParams(search);
+  const book=books.find(b=>b.id===key);
+  current=book;
+  edition=undefined;
+  $('tabs').hidden=$('toolbar').hidden=!book;
+  document.body.classList.toggle('home',!book);
+  if(mobile.matches)toggle(true);
+  dialog.close();
+  list();
+  window.scrollTo(0,0);
+  if(!book){
+    doc=null;
+    if(['publications','questions','coverage'].includes(key)&&document.querySelector('meta[name=archive]')){
+      location.replace('./archive/'+location.search+location.hash);return
+    }
+    if(key==='library'){home();toggle(false);$('find').focus();return}
+    if(key){$('page').textContent='החוק לא נמצא';return}
+    return home();
+  }
+  const pin=args.get('edition');
+  edition=pin?book.editions.find(e=>e.sha===pin||e.date===pin):latest(book);
+  if(!edition)throw Error('Unknown edition');
+  view=Object.hasOwn(views,args.get('view'))?args.get('view'):section?'text':'rules';
+  document.title=title(edition)+' · ספר החוקים';
+  $('tabs').innerHTML=Object.keys(views).map(k=>'<a '+(k===view?'aria-current="page" ':'')+'href="'+esc(url(k))+'">'+views[k]+'</a>').join('');
+  $('edition').innerHTML=book.editions.slice().reverse().map(e=>'<option '+(edition===e?'selected ':'')+'value="'+e.sha+'">'+
+    (e===latest(book)?'אחרון · ':'')+date(e.date)+'</option>').join('');
+  if(doc?.edition!==edition.sha||doc?.id!==key){
+    doc=null;
+    $('page').textContent='טעינת נוסח…';
+    let data;
+    try{data=await fetchDoc(edition)}catch(e){if(token===serial)throw e;return}
+    if(serial!==token)return;
+    if(data.id!==key)throw Error('Wrong title');
+    doc=data;
+    prepare(data);
+    relations=new Map(doc.relations.map(r=>[r.name,r]));
+    inputs=new Map(doc.inputs.map(r=>[r.name,r]));
+  }
+  $('filter').value=args.get('q')||'';
+  page=Math.max(1,parseInt(args.get('p'),10)||1)-1;
+  render(args.get('section')||args.get('rule')||section);
+}
+function failure(error){
+  $('page').textContent='לא ניתן להציג את הנוסח · '+error.message;
+  console.error(error);
+}
+fetch('index.json').then(r=>r.json()).then(data=>{
+  index=data;
+  books=index.books.sort((a,b)=>title(latest(a)).localeCompare(title(latest(b)),'he'));
+  for(const b of books)b.search=norm(title(latest(b))+' '+b.folder+' '+b.id);
+  addEventListener('hashchange',()=>route().catch(failure));
+  return route();
+}).catch(failure);

@@ -1,0 +1,31 @@
+<!doctype html>
+<html dir="rtl" lang="he">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ספר החוקים · ישראל</title>
+<link rel="stylesheet" href="reader.css">
+<header>
+<button id="toggle" aria-label="תפריט" aria-expanded="true">☰</button>
+<a class="brand" href="#">ספר החוקים <small>ישראל</small></a>
+<nav hidden id="tabs" aria-label="תצוגה"></nav>
+<button id="info">על המהדורה</button>
+</header>
+<div id="layout">
+<aside>
+<label for="find">חיפוש בספר החוקים</label>
+<input type="search" id="find" placeholder="שם החוק או הפקודה" autocomplete="off">
+<div id="count"></div>
+<div id="results"></div>
+</aside>
+<main>
+<div id="toolbar" hidden>
+<select id="edition" aria-label="מהדורת פרסום"></select>
+<input type="search" id="filter" aria-label="חיפוש בחוק" placeholder="איתור בחוק">
+<button id="highlight" aria-pressed="false">הדגשה</button>
+</div>
+<div id="page" aria-live="polite">טעינת המאגר…</div>
+</main>
+</div>
+<dialog><button autofocus id="close" aria-label="סגירה">×</button><div id="detail"></div></dialog>
+<script type="module" src="reader.js"></script>
+</html>

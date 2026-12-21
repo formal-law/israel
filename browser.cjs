@@ -1,0 +1,51 @@
+const {chromium}=require('playwright');
+const assert=require('node:assert/strict');
+async function check(browser, root){
+  const page=await browser.newPage();
+  const errors=[];
+  page.on('pageerror',e=>errors.push(e.message));
+  page.on('response',r=>{if(r.status()>=400)errors.push(r.url())});
+  await page.goto(root);
+  await page.locator('.landing').waitFor();
+  assert.equal(await page.locator('#results a').count(),1088);
+  await page.fill('#find','השבת אבידה');
+  await page.locator('#results a[href="#lost"]').click();
+  await page.locator('article.rules').waitFor();
+  const first=page.locator('a.predicate').first();
+  const label=await first.getAttribute('title');
+  const target=await first.getAttribute('href');
+  await first.click();
+  assert((await page.locator('dialog code').innerText()).includes(label));
+  await page.locator('dialog a').last().click();
+  await page.locator('#target').waitFor();
+  assert(page.url().endsWith(target));
+  await page.goto(root+'#lost?view=rules&rule=בעל_האבידה');
+  await page.locator('#target h2 a').filter({hasText:'בעל האבידה'}).click();
+  await page.locator('article.code #target').waitFor();
+  assert((await page.locator('#target').innerText()).includes('הגדרה בעל_האבידה'));
+  await page.goto(root+'#lost/2');
+  await page.locator('article.text #target').waitFor();
+  assert((await page.locator('#target').innerText()).includes('חובת המוצא'));
+  await page.goto(root+'#lease');
+  await page.locator('article.rules').waitFor();
+  const old=await page.locator('#edition option').last().getAttribute('value');
+  await page.selectOption('#edition',old);
+  await page.waitForURL('**/*edition='+old);
+  await page.locator('article.rules').waitFor();
+  await page.reload();
+  await page.locator('article.rules').waitFor();
+  assert.equal(await page.inputValue('#edition'),old);
+  await page.setViewportSize({width:390,height:800});
+  await page.goto(root+'#il2000111');
+  await page.locator('article.rules').waitFor();
+  assert((await page.locator('.browse').first().innerText()).includes('2,575'));
+  assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+  await page.locator('.browse a').first().click();
+  await page.waitForURL('**/*p=2*');
+  assert.deepEqual(errors,[]);
+  console.log('Register, role inspection, source links, historical edition, mobile and pagination passed.');
+}
+(async()=>{
+  const browser=await chromium.launch({executablePath:process.env.CHROMIUM});
+  try{await check(browser,process.argv[2])}finally{await browser.close()}
+})().catch(e=>{console.error(e);process.exitCode=1});
