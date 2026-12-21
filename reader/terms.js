@@ -1,3 +1,6 @@
+import {hebrewTerms} from './hebrew-terms.js';
+import {composeVocabulary} from './vocabulary.js';
+
 // Lexical choices scoped by book and signature. No clause bodies, connectors
 // between calls, or section text. A label is never used as a relation ID.
 // Shared vocabulary of the register. The date convention is restricted
@@ -12,25 +15,12 @@ const dates={
   מועד_יצירת_היחסים:moment('מועד ליצירת היחסים ב{1} זה','מועד יצירת היחסים ב{1} זה'),
   מועד_יצירת_המישכון:moment('מועד ליצירת המישכון ב{1} זה','מועד יצירת המישכון ב{1} זה')
 };
-// Case frames say which field a verb governs. There is no default
-// transitive reading for a pair of people, or for a legal case.
-const action=(lemma,prep='את',tense='past')=>({verb:{
-  lemma,tense,subject:1,complements:[[prep,2]]
-}});
 const transfer=(lemma,...complements)=>({verb:{
   lemma,tense:'past',subject:2,complements,columns:['','','']
 }});
-const signs=action('חתם','על'), agrees=action('הסכים','ל');
-const holds=action('החזיק','ב','present'), attends=action('השתתף','ב');
-const executes=action('ביצע'), approves=action('אישר');
 const common={
   calendar:['תאריך'],
   groupDigits:['סכום'],
-  nouns:{
-    אדם:'m',נכס:'m',מסמך:'m',מקום:'m',פריט:'m',רישיון:'m',צו:'m',הליך:'m',צד:'m',שטר:'m',
-    בקשה:'f',הצהרה:'f',ישיבה:'f',פעולה:'f',בדיקה:'f',הודעה:'f',רשות:'f',תקנה:'f',
-    ועדה:{agreement:'f',afterPrefix:'וועדה'}
-  },
   frames:{
     'אדם,חשבון':{words:{בעל:{counted:{slot:1,text:'בעלי ה{2}'}}}},
     'אדם,רכב,חשבון':{words:{חשבון_בפיגור:{counted:{slot:3,text:'החשבונות שבפיגור ל{1} בקשר ל{2}'}}}},
@@ -38,23 +28,6 @@ const common={
       מועד_התחלה:{counted:{slot:1,text:'מועדי ההתחלה'}},
       מועד_סיום:{counted:{slot:1,text:'מועדי הסיום'}}
     }},
-    'אדם,ישיבה':{words:{השתתף:attends}},
-    'אדם,מסמך':{words:{חתם:signs,מחזיק:holds,מסר:action('מסר')}},
-    'אדם,פעולה':{words:{ביצע:executes,הסכים:agrees,אישר:approves,השתתף:attends}},
-    'אדם,צו':{words:{קיבל:action('קיבל'),ביצע:executes}},
-    'אדם,הליך':{words:{הסכים:agrees}},
-    'אדם,בדיקה':{words:{הסכים:agrees}},
-    'אדם,בקשה':{words:{הגיש:action('הגיש')}},
-    'אדם,מקום':{words:{מחזיק:holds}},
-    'אדם,פריט':{words:{מחזיק:holds}},
-    'אדם,נכס':{words:{מחזיק:holds}},
-    'אדם,רישיון':{words:{מחזיק:holds}},
-    'אדם,הצהרה':{words:{חתם:signs}},
-    'אדם,הודעה':{words:{חתם:signs}},
-    'ועדה,תקנה':{words:{אישרה:approves}},
-    'ועדה,מסמך':{words:{אישרה:approves}},
-    'רשות,צו':{words:{חתמה:signs}},
-    'צד,שטר':{words:{חתם:signs,מחזיק:holds}},
     'מקרה,תאריך':{words:dates},
     'נכס,תאריך':{words:{מועד_הבדיקה:moment('מועד בדיקה ל{1} זה','מועד הבדיקה של ה{1}')}}
   }
@@ -143,14 +116,5 @@ const terms = {
 // clause can never enter through this layer.
 export function vocabularyFor(id){
   const local=Object.hasOwn(terms,id)?terms[id]:{};
-  const tagged=(words,source)=>Object.fromEntries(Object.entries(words).map(([name,entry])=>
-    [name,{...entry,source}]));
-  const frames={};
-  for(const [signature,frame] of Object.entries(common.frames))
-    frames[signature]={...frame,words:tagged(frame.words,'shared')};
-  for(const [signature,frame] of Object.entries(local.frames||{})){
-    const base=frames[signature];
-    frames[signature]={...base,...frame,words:{...base?.words,...tagged(frame.words,'book')}};
-  }
-  return {...common,...local,namespaceSource:'book',frames};
+  return composeVocabulary(['shared',hebrewTerms],['shared',common],['book',local]);
 }

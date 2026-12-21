@@ -254,6 +254,16 @@ async function check(browser, root){
   assert.equal(await page.locator('dialog code').innerText(),'תחולה(מ)');
   assert((await page.locator('dialog').innerText()).includes('מחוץ לתחום'));
   await page.locator('#close').click();
+  await page.goto(root+'#il2001205?rule=מפעיל');
+  const operatorClass=page.locator('#target .definition').filter({hasText:'אם התאגיד הוא חברת נמל או תאגיד מורשה'});
+  await operatorClass.locator('.predicate').last().click();
+  const subject=page.locator('dialog [data-description]');
+  assert.equal(await subject.innerText(),'״התאגיד הוא חברת נמל״');
+  await page.locator('#close').click();
+  await page.goto(root+'#il2000291?rule=תעודת_יציאה');
+  await page.locator('#target .predicate').filter({hasText:'החברה אינה ממשלתית'}).click();
+  assert((await page.locator('dialog').innerText()).includes('נקבה יחידה'));
+  await page.locator('#close').click();
   await page.goto(root+'#il2001237?rule=משותף');
   const owners=page.locator('#target').filter({hasText:'מספר בעלי החשבון עולה על 1'});
   await owners.locator('[data-logic]').filter({hasText:/^מספר$/}).click();

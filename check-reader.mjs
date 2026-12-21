@@ -29,7 +29,7 @@ function checkMentions(node,origin){
   }
   if(!origin.mentions)return;
   if(origin.syntax){
-    inflected++;
+    if(origin.syntax.form!=='class')inflected++;
     assert(node[2][origin.syntax.subject]);
     assert(origin.syntax.word);
   }

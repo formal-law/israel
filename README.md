@@ -129,3 +129,9 @@ the current clause. In a case-only declaration the inspector points out
 that the reader cannot select an individual independently of the case.
 The register check reports the sources of the wording in the latest
 editions separately from the structural totals across all editions.
+
+The register opts into the reader's Hebrew noun and verb conventions.
+Its own terms add calendars, amount grouping, local senses and naming
+conventions. The style ללא מילון omits both layers of optional vocabulary.
+An entry describing a company or person applies only to the declared
+type and cannot introduce an actor into a rule taking a case alone.

@@ -24,7 +24,7 @@ export function wordingNotes(target,origin){
   if(plan?.kind==='identifier')notes.push('המילים לקוחות משם המושג בקוד.');
   else if(plan){
     const syntax=origin.syntax;
-    const kind=syntax?('הטיית ״'+syntax.lemma+'״ · '+tense[syntax.tense]+' · '+agreement[syntax.agreement]):
+    const kind=syntax?.form==='class'?'שם או תואר · '+agreement[syntax.agreement]:syntax?('הטיית ״'+syntax.lemma+'״ · '+tense[syntax.tense]+' · '+agreement[syntax.agreement]):
       construction[plan.kind];
     notes.push(source[plan.source]+' · '+kind);
     for(const text of syntax?.fixed??[])
