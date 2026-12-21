@@ -7,7 +7,7 @@ import {pathToFileURL} from 'node:url';
 import {resolve} from 'node:path';
 const root=resolve(process.argv[2]);
 const load=file=>import(pathToFileURL(resolve(root,file)));
-const {printer}=await load('structure.js');
+const {printer,escape}=await load('structure.js');
 const {words}=await load('he.js');
 const {definition,lexicon,reading,alternatives,sentence,groundSentences}=await load('hebrew.js');
 const {matchesClause}=await load('layout.js');
@@ -28,6 +28,25 @@ let current=false;
 let statementEditions=0, statementHeads=0, statementInputs=0, contextual=0;
 let variables=0, references=0, unused=0, ignoredBooks=0;
 const kinds={},sources={};
+// Compare the visible spans with the callback's ordered fields. A
+// lexical entry can permute them or leave a shared subject implicit.
+function checkOutput(fragments,registered){
+  const text=fragments.flatMap(item=>item?.cells?[...item.cells,item.condition]:item).join('');
+  const anchors=text.matchAll(/<a class="predicate" data-call="(\d+)"[^>]*>(.*?)<\/a>/gs);
+  let count=0;
+  for(const [,key,body] of anchors){
+    assert.equal(Number(key),++count);
+    const fields=registered[count-1]?.mentions??[];
+    const visible=new Map();
+    for(const [,i,word] of body.matchAll(/<span data-argument="(\d+)">([^<]+)<\/span>/g)){
+      assert(!visible.has(Number(i)));
+      visible.set(Number(i),word);
+    }
+    assert.equal(visible.size,fields.filter(Boolean).length);
+    for(const [i,word] of visible)assert.equal(word,escape(fields[i]));
+  }
+  assert.equal(count,registered.length);
+}
 function checkMentions(node,origin){
   assert(origin.wording?.kind&&origin.wording.source);
   const {kind,source}=origin.wording;
@@ -230,13 +249,15 @@ for(const book of index.books)for(const edition of book.editions){
       }
     }
     if(r.coverage){
-      const events=[],trace=[];
+      const events=[],trace=[],registered=[];
       const report=definition(r,lex,(node,env,o)=>{
         checkMentions(node,o);
+        registered.push(o);
         return events.push([node,env,!!o.coverage]);
       });
       if(report){
         assert(report.coverage);
+        checkOutput([report.coverage,report.text,...(report.groups?.items??[])],registered);
         trace.push([r.coverage,r.roles,true]);
         for(const c of r.clauses)printer(words,(n,env)=>trace.push([n,env,false]))(c.body,r.roles.concat(c.witnesses));
         assert.deepEqual(events,trace);
@@ -247,12 +268,14 @@ for(const book of index.books)for(const edition of book.editions){
     for(const [i,phrase] of phrases.entries()){
       if(phrase)assert(matchesClause(phrase,r.clauses[i]),book.id+' '+r.name+' '+r.clauses[i].label);
     }
-    const sites=[];
+    const sites=[],registered=[];
     const groups=alternatives(r,lex,(node,env,origin)=>{
       checkMentions(node,origin);
+      registered.push(origin);
       return sites.push([origin.clause,node,env]);
     },undefined,{tables:true});
     if(groups){
+      checkOutput(groups.items,registered);
       const expected=[];
       assert.equal(groups.items.length,r.clauses.length);
       if(groups.headings){
@@ -272,8 +295,10 @@ for(const book of index.books)for(const edition of book.editions){
       grouped++;
       grounds+=groups.items.length;
     }else assert.equal(sites.length,0);
+    registered.length=0;
     const calls=[],contexts=[];
     const wording=reading(r,lex,(node,env,origin)=>{
+      registered.push(origin);
       contexts.push(env);
       if(env.length>r.roles.length+r.clauses[0].witnesses.length)quantified++;
       checkMentions(node,origin);
@@ -298,6 +323,7 @@ for(const book of index.books)for(const edition of book.editions){
       return calls.length;
     });
     if(wording){
+      checkOutput([wording],registered);
       calendar+=(wording.match(/<bdi title="[0-9]{8}">/g)||[]).length;
       const original=[],scopes=[];
       const record=printer(words,(node,env)=>{

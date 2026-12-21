@@ -268,6 +268,19 @@ async function check(browser, root){
   await routed.waitFor();
   assert.equal(await routed.getAttribute('title'),'בעל_האבידה(מ, ב)');
   assert.equal(await routed.getAttribute('data-traced'),'1');
+  // An ordinary label without a verb frame can use a subset of the
+  // heading. The second field here is the first in the other call.
+  await page.goto(root+'#il2000931?rule=אוחז');
+  const party=page.locator('#target .predicate[title^="נפרע("]');
+  await party.locator('[data-argument="1"]').click();
+  assert.equal(await page.locator('dialog code').innerText(),'נפרע(א, ש)');
+  assert((await page.locator('dialog .chosen-role').innerText()).includes('השטר'));
+  await trace(1).click();
+  await links.filter({hasText:'למוכז'}).click();
+  await routed.waitFor();
+  assert.equal(await routed.getAttribute('title'),'למוכז(ש)');
+  assert.equal(await routed.locator('.selected-role').innerText(),'השטר');
+  assert.equal(await routed.getAttribute('data-traced'),'0');
   await page.goto(root+'#il2000508?view=inputs&unused=1');
   const unused=page.locator('details.unused[open]');
   await unused.getByRole('link',{name:'חוק בתוקף',exact:true}).click();
