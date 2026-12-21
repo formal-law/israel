@@ -292,7 +292,26 @@ async function check(browser, root){
   const routeBody=await steps.innerText();
   assert(routeBody.includes('19790101'));
   assert(!routeBody.includes('19800708'));
-  await page.locator('#close').click();
+  await steps.getByRole('link').filter({hasText:'19790101'}).click();
+  const test=page.locator('#target .selected-use[data-logic]');
+  await test.waitFor();
+  for(const mode of ['shared','plain','explicit','reading']){
+    await page.selectOption('#style',mode);
+    await test.press('Enter');
+    const comparison=await page.locator('dialog .expression').innerText();
+    assert(comparison.includes('19790101'));
+    assert(!comparison.includes('19800708'));
+    assert((await page.locator('dialog').innerText()).includes('יום ז'));
+    if(mode!=='reading')await page.locator('#close').click();
+  }
+  await page.locator('dialog .route summary').click();
+  const citation=page.locator('dialog bdi.reference');
+  assert.equal(await citation.innerText(),'8,a2,a3');
+  assert.equal(await citation.evaluate(el=>getComputedStyle(el).direction),'ltr');
+  await page.locator('dialog .route a').filter({hasText:'החזקה קובעת'}).click();
+  await routed.waitFor();
+  assert.equal(await routed.getAttribute('data-traced'),'2');
+  assert.equal(await routed.evaluate(el=>el===document.querySelector('#target .predicate[title^="החזקה_קובעת("]')),true);
   await page.goto(root+'#il2194944?rule=רשאי_להתקין');
   const vote=page.locator('#target .predicate').filter({hasText:'הוועדה אישרה את התקנה'}).first();
   await vote.locator('[data-argument="0"]').click();

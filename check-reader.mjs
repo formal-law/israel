@@ -17,6 +17,7 @@ const {cardinality,reviewJoins}=await load('keys.mjs');
 const {reviewInputs}=await load('distinctions.mjs');
 const {review:reviewRoles}=await load('roles.js');
 const {annotations}=await load('annotations.js');
+const {operandSource}=await load('arguments.js');
 const {valueUses,bindingIndex}=await load('scope.mjs');
 const {declarations}=await load('declarations.js');
 let categories=0, domains=0, sorts=0, fixed=0, fixedSites=0;
@@ -26,7 +27,7 @@ let inflected=0, mentions=0, quantified=0;
 // Wording coverage and structural coverage answer different questions.
 let current=false;
 let statementEditions=0, statementHeads=0, statementInputs=0, contextual=0;
-let variables=0, references=0, unused=0, ignoredBooks=0;
+let variables=0, references=0, operands=0, unused=0, ignoredBooks=0;
 const kinds={},sources={};
 // Compare the visible spans with the callback's ordered fields. A
 // lexical entry can permute them or leave a shared subject implicit.
@@ -224,6 +225,16 @@ for(const book of index.books)for(const edition of book.editions){
   for(const r of doc.relations){
     const index=bindingIndex(r);
     assert.equal(index.unresolved.length,0,r.name);
+    const rawTests=new Set(),readingTests=new Set();
+    const record=piece=>{
+      const test=operandSource(piece);
+      if(test&&['equal','compare','add','sub','mul'].includes(test[0])){
+        assert(rawTests.has(test),r.name);
+        readingTests.add(test);
+      }
+      return 0;
+    };
+    let projected=false;
     let total=0;
     const verify=printer(words,(node,env)=>{
       const k=index.indexOf(node);
@@ -237,7 +248,7 @@ for(const book of index.books)for(const edition of book.editions){
         assert(field.sites.some(s=>s.node===node&&s.position===p&&s.call===k));
       }
       return ++total;
-    });
+    },undefined,node=>rawTests.add(node).size);
     if(r.coverage)verify(r.coverage,r.roles);
     for(const c of r.clauses)verify(c.body,r.roles.concat(c.witnesses));
     assert.equal(index.calls.length,total,r.name);
@@ -254,8 +265,9 @@ for(const book of index.books)for(const edition of book.editions){
         checkMentions(node,o);
         registered.push(o);
         return events.push([node,env,!!o.coverage]);
-      });
+      },record);
       if(report){
+        projected=true;
         assert(report.coverage);
         checkOutput([report.coverage,report.text,...(report.groups?.items??[])],registered);
         trace.push([r.coverage,r.roles,true]);
@@ -273,8 +285,9 @@ for(const book of index.books)for(const edition of book.editions){
       checkMentions(node,origin);
       registered.push(origin);
       return sites.push([origin.clause,node,env]);
-    },undefined,{tables:true});
+    },record,{tables:true});
     if(groups){
+      projected=true;
       checkOutput(groups.items,registered);
       const expected=[];
       assert.equal(groups.items.length,r.clauses.length);
@@ -321,8 +334,9 @@ for(const book of index.books)for(const edition of book.editions){
       }
       calls.push(node);
       return calls.length;
-    });
+    },record);
     if(wording){
+      projected=true;
       checkOutput([wording],registered);
       calendar+=(wording.match(/<bdi title="[0-9]{8}">/g)||[]).length;
       const original=[],scopes=[];
@@ -350,6 +364,12 @@ for(const book of index.books)for(const edition of book.editions){
       factored++;
       shortened+=calls.length;
     }else assert.equal(calls.length,0);
+    for(const field of index.fields)for(const site of field.sites){
+      if(site.call!==undefined)continue;
+      assert(rawTests.has(site.node),book.id+' '+r.name);
+      if(projected)assert(readingTests.has(site.node),book.id+' '+r.name+' '+site.node[0]);
+      if(current)operands++;
+    }
     max=Math.max(max,r.clauses.length);
     if(r.coverage){assert(print(r.coverage,r.roles));if(positions.size)checkUses(r.coverage,r.roles)}
     for(const c of r.clauses){
@@ -365,7 +385,7 @@ for(const book of index.books)for(const edition of book.editions){
   if(skips)ignoredBooks++;
   editions++;
 }
-console.log({latest:{variables,references,unused,ignoredBooks}});
+console.log({latest:{variables,references,operands,unused,ignoredBooks}});
 console.log({latest:{kinds,sources,fixed,fixedSites,statementHeads,statementInputs},
   statementEditions,contextual,categories,domains,sorts});
 console.log({guarded,tables,rows,positional,positionalDocs,quantified,inflected,mentions,definite,singleCounts,calendar,joinPairs,jointKeys,inlinePairs,separate,flagged,documents,editions,rules,clauses,local,external,max,comparisons,bound,grouped,grounds,factored,shortened});

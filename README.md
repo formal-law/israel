@@ -112,6 +112,14 @@ selects that field in either case. Selecting another reading style
 keeps the reference. These links show mentions, including alternatives.
 They do not establish that a condition succeeds or affects an answer.
 
+A role can also occur in a comparison or an arithmetic expression.
+The parameters `field` and `site` select the variable and one of its
+occurrences in that definition. Selecting the highlighted operation
+opens its exact expression. Expand מעקב אחר המשתנה to reach the other
+uses of that binding. In `#il2001198?rule=קרקע_מזכה`, following the day
+in the first החזקה קובעת leads only to its own comparison. The second
+day has the same variable name and a separate scope.
+
 The נתונים view also lists heading fields with no mention in the
 definition or its coverage. For example, see
 `#il2000508?view=inputs&unused=1`. A common signature may require such

@@ -155,6 +155,8 @@ dialog .trace{font-size:.9em;padding:.14rem .4rem;margin-block:.2rem;color:var(-
 .route h2{margin:.7rem 0;font-weight:normal;font-size:1.2em}
 .route h3{margin-block:.9em .2em;color:var(--green)}
 .route h4{margin-block:.5em .3em}
+.route summary{cursor:pointer;color:var(--green);margin-block:.7rem}
+.route a{text-decoration:underline;text-underline-offset:.2em}
 .route ol{margin-block:.4em;padding-inline-start:1.5rem}
 .route li{margin-bottom:.45rem}
 .route .where{font-size:.85em;color:var(--muted)}

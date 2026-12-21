@@ -3,6 +3,7 @@
 import {valueUses} from './scope.mjs';
 import {escape as esc,name} from './structure.js';
 import {declarations} from './declarations.js';
+import {groundLabel} from './he.js';
 
 const classifications=new Map([['Obligation','חובה'],['Permission','רשות'],['Event','אירוע']]);
 const classified=value=>classifications.has(value)?classifications.get(value)+' ('+name(value)+')':name(value);
@@ -44,7 +45,7 @@ export function annotations(doc,url){
     const params={rule,...(u.clause!==undefined?{ground:u.clause}:{})};
     const location=target(assumption?'inputs':'rules',params,name(rule));
     const job=u.node[0]==='call'?name(u.node[1])+' · שדה '+(u.position+1):'בדיקת זהות';
-    const note=u.coverage?'תחום ההגדרה':u.label?esc(u.label):'';
+    const note=u.coverage?'תחום ההגדרה':u.label?groundLabel(u.label):'';
     return '<li>'+location+(note?' · '+note:'')+'<br>'+job+' ('+name(u.sort)+')</li>';
   }
   function field(sort,value){

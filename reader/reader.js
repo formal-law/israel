@@ -4,9 +4,9 @@ import {meaning} from './layout.js';
 import {lexicon, definition} from './hebrew.js';
 import {vocabularyFor} from './terms.js';
 import {annotations} from './annotations.js';
-import {argumentLinks} from './arguments.js';
+import {argumentLinks, operandSource} from './arguments.js';
 import {review as reviewRoles} from './roles.js';
-import {words, mode, wordingNotes} from './he.js';
+import {words, mode, wordingNotes, groundLabel} from './he.js';
 
 const $ = id => document.getElementById(id);
 const dialog = document.querySelector('dialog');
@@ -124,7 +124,7 @@ function signature(r){
   if(!r?.clauses.some(c=>c.witnesses.length))return '';
   const head=r.roles.length?bindings(r.roles):'ללא ארגומנטים';
   return '<div class="signature"><div>השאלה נשאלת לפי '+head+'</div>'+
-    r.clauses.map(c=>c.witnesses.length?'<div>'+(r.clauses.length>1?esc(c.label)+' · ':'')+
+    r.clauses.map(c=>c.witnesses.length?'<div>'+(r.clauses.length>1?groundLabel(c.label)+' · ':'')+
       'משתנים מקומיים: '+bindings(c.witnesses)+'</div>':'').join('')+
     '<div>בקריאה לכלל אפשר לציין רק את משתני הכותרת. משתנה מקומי מזוהה בתוך החלופה שלו בלבד.</div></div>';
 }
@@ -194,8 +194,8 @@ function reveal(key,position){
     signature(r)+variants(label)+(target?roles.facts(label,target,origin?.assumption,origin?.single):'')+
     (origin?.coverage?'<p>זהו תנאי לתחולת ההגדרה. מחוץ לתחום זה נדרשת תשובה חיצונית.</p>':'')+
     (purpose?'<p>'+purpose+'</p>':'')+
-    (applied!==undefined?'<p>נבדקת החלופה ״'+esc(applied)+'״ בלבד.</p>':'')+
-    (origin?.ground?'<p>חלופה: '+esc(origin.ground)+'</p>':'')+
+    (applied!==undefined?'<p>נבדקת החלופה ״'+groundLabel(applied)+'״ בלבד.</p>':'')+
+    (origin?.ground?'<p>חלופה: '+groundLabel(origin.ground)+'</p>':'')+
     (origin?.antecedent?'<p>זו הרישה של תנאי. הכלל אינו דורש שיהיה מי שעומד בה. אם היא מתקיימת, נדרש גם ההמשך.</p>':'')+
     (origin?.negative?'<p>התנאי מופיע בשלילה. כדי לברר אם הוא הכרחי, יש לבדוק את החלופות בכלל.</p>':'')+
     (phrase!==label&&fluent()?'<small>התפקידים מוצגים להלן לפי סדרם בקוד.</small>':'')+
@@ -253,10 +253,10 @@ function operation(piece){
   return piece.kind==='compare'?['השוואה',comparisonNotes[piece.value]]:operations[piece.kind];
 }
 function explain(key){
-  const {rule,piece,clause}=expressions[key];
+  const {rule,piece,clause,context}=expressions[key];
   const [title,description]=operation(piece);
-  const formula=meaning(piece);
-  const locals=clause.witnesses.concat(piece.outer||[]);
+  const formula=context?piece.source:meaning(piece);
+  const locals=context?context.slice(rule.roles.length):clause.witnesses.concat(piece.outer||[]);
   const body=explicit(formula,rule.roles.concat(locals));
   const equality=piece.kind==='not'?piece.parts.find(x=>x.kind==='equal'):piece;
   const type=piece.member??equality?.member;
@@ -267,13 +267,14 @@ function explain(key){
   info('<h2>'+esc(title)+'</h2><p>'+esc(description)+'</p>'+
     '<div class="expression" dir="rtl">'+body+'</div>'+lexical+roster+roles.choices(piece.source)+
     (locals.length?'<p>משתנים מקומיים: '+bindings(locals)+'</p>':'')+
-    '<p>'+esc(clause.label)+'</p><a href="'+esc(url('code',{section:rule.line}))+'">לקוד ההגדרה ←</a>');
+    paths.operands(rule,piece)+'<p>'+groundLabel(clause?.label??'תחום ההגדרה')+'</p>'+
+    '<a href="'+esc(url('code',{section:rule.line}))+'">לקוד ההגדרה ←</a>');
 }
 function heading(r){
   return name(fluent()?lex.term(r.name):r.name)+(r.roles.length?' <span class="args">('+bindings(r.roles)+')</span>':'');
 }
 function cite(c){
-  if(!c.sections.length)return '<small>'+esc(c.label)+'</small>';
+  if(!c.sections.length)return '<small>'+groundLabel(c.label)+'</small>';
   const marker=c.label.split(' ')[0];
   return [...new Set(c.sections)].map(id=>{
     const display=c.sections.length===1?marker:id;
@@ -298,14 +299,18 @@ function schedule(r,groups,title){
     const span=' colspan="'+headers.length+'"';
     const extra=condition?'<tr class="row-condition"><td'+span+'>תנאי נוסף לשורה זו – '+condition+'</td></tr>':'';
     return '<tbody data-ground="'+i+'"><tr>'+values+(common?'':'<td>'+cite(c)+'</td>')+'</tr>'+
-      extra+'<tr class="ground-label"><td'+span+'>'+esc(c.label)+'</td></tr></tbody>';
+      extra+'<tr class="ground-label"><td'+span+'>'+groundLabel(c.label)+'</td></tr></tbody>';
   }).join('');
   return '<div class="definition">'+title+' – '+groups.lead+'. '+links+
     '<div class="schedule" role="region" aria-label="'+esc(lex.term(r.name))+'" tabindex="0">'+
     '<table><thead><tr>'+header+'</tr></thead>'+rows+'</table></div></div>';
 }
 function rule(r){
-  const expr=printer(words,(node,env)=>register(node,env,null,r),node=>roles.binder(node));
+  function expr(root,env,clause){
+    const operator=(source,context)=>expressions.push({rule:r,clause,context,
+      piece:{kind:source[0],value:source[1],source}})-1;
+    return printer(words,(node,ctx)=>register(node,ctx,null,r),node=>roles.binder(node),operator)(root,env);
+  }
   const annotate=(piece,_,index=0)=>expressions.push({rule:r,piece,clause:r.clauses[index]})-1;
   const variable=r.roles;
   const result=fluent()&&definition(r,lex,(node,env,origin)=>
@@ -323,7 +328,7 @@ function rule(r){
     if(groups.headings)return schedule(r,groups,title);
     const items=groups.items.map((body,i)=>{
       const c=r.clauses[i];
-      const detail=c.sections.length?'<small class="ground-label">'+esc(c.label)+'</small>':'';
+      const detail=c.sections.length?'<small class="ground-label">'+groundLabel(c.label)+'</small>':'';
       return '<li data-ground="'+i+'">'+body+' '+cite(c)+detail+'</li>';
     });
     const intro='<div class="definition">'+title+' – '+groups.lead+':';
@@ -340,7 +345,7 @@ function rule(r){
     const citation=cite(c);
     const witnesses=c.witnesses.length?(c.witnesses.length===1?'קיים ':'קיימים ')+bindings(c.witnesses)+' כך שמתקיים ':'';
     return '<p data-ground="'+i+'">'+citation+' '+(i?'או אם ':'אם ')+witnesses+
-      expr(c.body,variable.concat(c.witnesses))+'.</p>';
+      expr(c.body,variable.concat(c.witnesses),c)+'.</p>';
   });
   return '<h2><a class="head" href="'+esc(url('code',{section:r.line}))+'" title="לקוד ההגדרה">'+heading(r)+'</a>'+notes.category(r.name,true)+'</h2>'+(r.coverage?guard(expr(r.coverage,variable)):'')+clauses.join('');
 }
@@ -359,7 +364,7 @@ function usage(r){
     const note=u.coverage?'תחום ההגדרה':u.label;
     const outer=u.path.some(([op])=>op==='or');
     return '<li><a href="'+esc(link)+'">'+name(fluent()&&!assumption?lex.term(label):label)+'</a>'+
-      (note?' · '+esc(note):'')+(outer?' · מופיע בתוך ביטוי ״או״ לוגי':'')+
+      (note?' · '+groundLabel(note):'')+(outer?' · מופיע בתוך ביטוי ״או״ לוגי':'')+
       (fields.length?'<div class="arguments">'+fields.join(' · ')+'</div>':'')+'</li>';
   });
   const title=entry.groups.length?'תפקידים לפי מיקום':'נתון אחד';
@@ -499,6 +504,9 @@ function render(target){
         view==='rules'&&u.relation===target&&(u.coverage?query.get('coverage')==='1':
           query.get('coverage')!=='1'&&u.clause===Number(index))));
     const traced=view==='rules'&&paths.find(relations.get(target),query.get('at'),query.get('arg'));
+    const test=view==='rules'&&paths.operand(relations.get(target),query.get('field'),query.get('site'));
+    const operator=test&&Array.from(targetRow.querySelectorAll('[data-logic]'))
+      .find(el=>operandSource(expressions[el.dataset.logic].piece)===test);
     const followed=traced&&Array.from(targetRow.querySelectorAll('[data-call]'))
       .find(a=>calls[a.dataset.call].node===traced);
     if(followed){
@@ -507,7 +515,7 @@ function render(target){
       const part=followed.querySelector('[data-argument="'+position+'"]');
       if(part)part.classList.add('selected-role');
     }
-    const hit=followed||region&&source&&Array.from(region.querySelectorAll('[data-call]'))
+    const hit=operator||followed||region&&source&&Array.from(region.querySelectorAll('[data-call]'))
       .find(a=>calls[a.dataset.call].node[2]===source.args);
     if(hit||selected)(hit||selected).classList.add('selected-use');
     else if(item)item.classList.add('selected-ground');

@@ -3,7 +3,7 @@
 // questions separate even for a recursive call.
 import {bindingIndex} from './scope.mjs';
 import {escape as esc, name, printer} from './structure.js';
-import {words} from './he.js';
+import {words,groundLabel} from './he.js';
 
 const explicit=printer(words);
 const descriptions={
@@ -11,7 +11,12 @@ const descriptions={
   every:'משתנה בכמת לכל',count:'משתנה בספירה',sum:'משתנה בסכימה'
 };
 const title=f=>name(f.sort)+' '+name(f.variable);
-const origin=location=>location.coverage?'תחום ההגדרה':esc(location.label);
+const origin=location=>location.coverage?'תחום ההגדרה':groundLabel(location.label);
+// "Is not X" can be one word group in a reading. In the explicit
+// printer the variable is an operand of the equality inside the sign.
+export function operandSource({source}){
+  return source?.[0]==='not'&&source[1][0]==='equal'?source[1]:source;
+}
 function signature(node,i){
   const args=node[2].map(([tag,x],position)=>{
     const text=(tag==='value'?'@':'')+name(x);
@@ -31,6 +36,11 @@ export function argumentLinks(doc,url){
     const call=of(r).calls[Number(at)];
     return call?.args[Number(position)]?call.node:null;
   }
+  function operand(r,field,site){
+    if(!r||!/^\d+$/.test(field)||!/^\d+$/.test(site))return null;
+    const use=of(r).fields[Number(field)]?.sites[Number(site)];
+    return use&&use.call===undefined?use.node:null;
+  }
   function position(r,node,i){
     if(!r)return null;
     const data=of(r);
@@ -44,20 +54,32 @@ export function argumentLinks(doc,url){
     const where=location.coverage?{coverage:1}:{ground:location.clause};
     return '<a href="'+esc(url('rules',{rule:r.name,...where,...more}))+'">'+content+'</a>';
   }
-  function use(r,site){
+  function use(r,field,site){
     const {node,location,call,position}=site;
-    const details=call===undefined?link(r,location,{},explicit(node,[])):
+    const details=call===undefined?link(r,location,
+      {field:of(r).fields.indexOf(field),site:field.sites.indexOf(site)},explicit(node,[])):
       link(r,location,{at:call,arg:position},signature(node,position))+' · שדה '+(position+1);
-    return '<li>'+details+'<div class="where">'+origin(location)+'</div></li>';
+    // A local binding has a single ground, identified in the panel.
+    const where=field.location?'':'<div class="where">'+origin(location)+'</div>';
+    return '<li>'+details+where+'</li>';
   }
   function places(r,field,exclude){
-    const sites=field.sites.filter(s=>!exclude||s.node!==exclude.node||s.position!==exclude.position);
+    const sites=field.sites.filter(s=>!exclude||s.node!==exclude.node||
+      (exclude.position!==undefined&&s.position!==exclude.position));
     if(!sites.length)return '<p>'+(exclude?'אין עוד אזכורים של המשתנה בכלל זה.':
       'השדה אינו מוזכר בתנאים של ההגדרה הזאת.')+'</p>';
-    const list=(slice,start=1)=>'<ol start="'+start+'">'+slice.map(s=>use(r,s)).join('')+'</ol>';
+    const list=(slice,start=1)=>'<ol start="'+start+'">'+slice.map(s=>use(r,field,s)).join('')+'</ol>';
     const n=8;
     return list(sites.slice(0,n))+(sites.length>n?'<details><summary>שאר המופעים ('+
       (sites.length-n)+')</summary>'+list(sites.slice(n),n+1)+'</details>':'');
+  }
+  function operands(rule,piece){
+    const node=operandSource(piece);
+    if(!node||!['equal','compare','mul','add','sub'].includes(node[0]))return '';
+    const vars=of(rule).fields.filter(f=>f.sites.some(s=>s.node===node));
+    return vars.map(f=>'<details class="route"><summary>מעקב אחר המשתנה · '+title(f)+'</summary>'+
+      '<p>'+descriptions[f.scope]+'</p>'+
+      places(rule,f,{node})+'</details>').join('');
   }
   function button(call,key,i){
     const {rule,node}=call;
@@ -98,5 +120,5 @@ export function argumentLinks(doc,url){
       unused.length+')</summary><p>השדה נדרש בשאלה, אך אינו מופיע בגוף ההגדרה או בתנאי התחולה שלה. ייתכן שהשדה נשמר כדי להתאים לכללים אחרים. תשובה שמתקבלת מחוץ להגדרה עשויה להיות תלויה בו.</p>'+
       '<ol>'+rows.join('')+'</ol></details>';
   }
-  return {overview,button,trace,find,slot};
+  return {overview,button,trace,find,slot,operand,operands};
 }

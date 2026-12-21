@@ -1,3 +1,14 @@
+import {escape as esc} from './structure.js';
+
+// The first token in a ground is its reference in this register.
+// Isolate a list such as 8,a2,a3 from the Hebrew title that follows.
+export function groundLabel(label){
+  const ref=label.match(/^\S+/u)?.[0];
+  if(!ref||!/[0-9]/u.test(ref))return esc(label);
+  const direction=/[א-ת]/u.test(ref)?'rtl':'ltr';
+  return '<bdi class="reference" dir="'+direction+'">'+esc(ref)+'</bdi>'+esc(label.slice(ref.length));
+}
+
 export const words = {and:'וגם',or:'או',not:'לא מתקיים',every:'לכל',some:'קיים',count:'מספר הערכים של',
   where:'כך שמתקיים',applies:'חלה ההוראה',for:'לגבי',allRecords:'בכל החלופות',someRecords:'בחלופה כלשהי',
   vary:'בשינוי',matching:'בהתאמה בין',sum:'סכום הערכים של',size:'גודל הקבוצה',add:'ועוד',mul:'כפול',sub:'פחות',
