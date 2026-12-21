@@ -99,7 +99,7 @@ function signature(r){
       'משתנים מקומיים: '+bindings(c.witnesses)+'</div>':'').join('')+
     '<div>בקריאה לכלל אפשר לציין רק את משתני הכותרת. משתנה מקומי מזוהה בתוך החלופה שלו בלבד.</div></div>';
 }
-function reveal(key){
+function reveal(key,position){
   const {node:[,label,args],context,origin}=calls[key];
   const r=relations.get(label), input=inputs.get(label);
   const target=r||input, env=new Map(context);
@@ -112,7 +112,13 @@ function reveal(key){
     const slot=field?(field[0]?name(field[0])+' · ':'')+name(field[1]):'ארגומנט '+(i+1);
     const reference=origin?.references?.[i];
     const note=reference?' · '+name(reference)+(origin.witnesses[i]?' (משתנה קיומי)':' (בכותרת הכלל)'):'';
-    return '<li>'+slot+' ← '+name(x)+' ('+(kind==='value'?'ערך קבוע':name(env.get(x)||'תפקיד'))+')'+note+'</li>';
+    const mention=origin?.mentions?.[i];
+    const syntax=origin?.syntax;
+    const subject=syntax?.subject===i;
+    const printed=mention?'״'+esc(mention)+'״ · ':subject&&syntax.relative?'נושא משותף · ':'';
+    const grammar=subject&&!syntax.relative?'נושא דקדוקי · ':'';
+    return '<li'+(i===position?' class="chosen-role"':'')+'>'+printed+grammar+slot+' ← '+name(x)+
+      ' ('+(kind==='value'?'ערך קבוע':name(env.get(x)||'תפקיד'))+')'+note+'</li>';
   });
   const phrase=document.querySelector('[data-call="'+key+'"]').textContent;
   info('<h2>'+esc(phrase)+'</h2><p>'+(r?'מושג מוגדר · '+r.clauses.length+' חלופות':input?mode[input.mode]:'הפניה חיצונית. במסמך זה אין הגדרה מקומית.')+
@@ -281,6 +287,11 @@ function render(target){
     if(relations.has(label)||inputs.has(label))a.href=url(relations.has(label)?'rules':'inputs',{rule:label});
     else {a.href=url('code');a.classList.add('external')}
     if(compounds.has(label))a.classList.add('compound');
+    for(const part of a.querySelectorAll('[data-argument]')){
+      const i=Number(part.dataset.argument);
+      part.title=label+' · ארגומנט '+(i+1)+' · '+args[i][1];
+      part.dataset.binding=calls[a.dataset.call].origin.slots[i];
+    }
     a.title=(calls[a.dataset.call].origin?.negative?'שלילה · ':'')+(a.classList.contains('compound')?'נתון אחד · ':'')+label+'('+args.map(([kind,x])=>kind==='value'?'@'+x:x).join(', ')+')';
   }
   for(const el of $('page').querySelectorAll('[data-logic]')){
@@ -306,8 +317,28 @@ $('page').onclick=e=>{
   const op=e.target.closest('[data-logic]');
   if(op){explain(op.dataset.logic);return}
   const a=e.target.closest('[data-call]');
-  if(a&&!e.ctrlKey&&!e.metaKey){e.preventDefault();reveal(a.dataset.call)}
+  if(a&&!e.ctrlKey&&!e.metaKey){
+    e.preventDefault();
+    reveal(a.dataset.call,Number(e.target.closest('[data-argument]')?.dataset.argument));
+  }
 };
+// A slot is meaningful only in its own clause. Highlight repeated uses
+// of one binding without asserting that different bindings are unequal.
+let related=[];
+function clearRelated(){
+  for(const el of related)el.classList.remove('same-binding');
+  related=[];
+}
+$('page').onpointerover=e=>{
+  clearRelated();
+  const mention=e.target.closest?.('[data-binding]');
+  if(!mention)return;
+  const scope=mention.closest('[data-ground],.definition');
+  if(!scope)return;
+  related=scope.querySelectorAll('[data-binding="'+mention.dataset.binding+'"]');
+  for(const el of related)el.classList.add('same-binding');
+};
+$('page').onpointerleave=clearRelated;
 $('style').onchange=()=>{
   if(!doc)return;
   lex=vocabulary(doc);

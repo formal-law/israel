@@ -146,7 +146,10 @@ async function check(browser, root){
   await page.selectOption('#style','reading');
   await page.goto(root+'#lost?rule=חובת_מסירה_למחזיק');
   const request=page.locator('#target .predicate').filter({hasText:'אדם ב׳ דרש מאדם א׳'});
-  await request.click();
+  const recipient=request.locator('[data-argument="2"]');
+  assert.equal(await recipient.innerText(),'מאדם א׳');
+  await recipient.click();
+  assert((await page.locator('dialog .chosen-role').innerText()).includes('מאדם א׳'));
   assert.equal(await page.locator('dialog code').innerText(),'דרש_מאדם(מ, ב, א)');
   assert((await page.locator('dialog li').nth(1).innerText()).includes('אדם ב׳'));
   await page.locator('#close').click();
@@ -167,6 +170,13 @@ async function check(browser, root){
   assert((await witness.locator('.signature').innerText()).includes('משתנים מקומיים: אדם א'));
   await witness.locator('.predicate').last().click();
   assert((await page.locator('dialog code').innerText()).includes('דיווח_למשטרה(מ, א)'));
+  assert((await page.locator('dialog li').last().innerText()).includes('נושא משותף'));
+  await page.locator('#close').click();
+  await page.goto(root+'#il2194944?rule=רשאי_להתקין');
+  const vote=page.locator('#target .predicate').filter({hasText:'הוועדה אישרה את התקנה'}).first();
+  await vote.locator('[data-argument="0"]').click();
+  assert((await page.locator('dialog .chosen-role').innerText()).includes('נושא דקדוקי'));
+  assert((await page.locator('dialog code').innerText()).includes('אישרה('));
   await page.locator('#close').click();
   await page.goto(root+'#keepers?rule=חל_דין_קודם');
   await page.locator('#target').filter({hasText:'1 באוקטובר 1967'}).waitFor();

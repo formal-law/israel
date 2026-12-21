@@ -70,3 +70,16 @@ Click an input to see its recognized bounds. When a shared lexical entry
 uses a definite description such as מועד הבדיקה, the inspection panel
 links the exact-one constraint authorizing that choice. The source text
 and the current record are never used to infer uniqueness.
+
+The vocabulary also supplies reviewed verb frames for exact signatures.
+For example `חתם(אדם,מסמך)` and `חתמה(רשות,צו)` use one verb with
+different subjects. For anonymous inputs with two people the order of the
+fields is a book-specific convention. Inspect a phrase to see which
+argument each participant represents. Select the participant itself
+to emphasize that row. With highlighting on, hovering a participant
+also shows other marked mentions of the same variable within that clause.
+A grammatical subject can be the recipient of an action.
+
+The inflection tables and the optional authoring comparison with rootem
+are documented in the reader. A published register loads only static
+assets and its edition data.

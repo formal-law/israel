@@ -15,6 +15,19 @@ const {vocabularyFor}=await load('terms.js');
 const {cardinality,reviewJoins}=await load('keys.mjs');
 const {compoundInputs}=await load('distinctions.mjs');
 let flagged=0, documents=0;
+let inflected=0, mentions=0;
+function checkMentions(node,origin){
+  if(!origin.syntax)return;
+  inflected++;
+  assert.equal(origin.mentions.length,node[2].length);
+  assert(node[2][origin.syntax.subject]);
+  assert(origin.syntax.word);
+  for(const [position,text] of origin.mentions.entries()){
+    assert.equal(typeof text,'string');
+    assert.equal(!text,origin.syntax.relative&&position===origin.syntax.subject);
+    if(text)mentions++;
+  }
+}
 let definite=0, joinPairs=0, jointKeys=0, calendar=0;
 let comparisons=0, bound=0, grouped=0, grounds=0, factored=0, shortened=0;
 
@@ -64,6 +77,7 @@ for(const book of index.books)for(const edition of book.editions){
     const sites=[];
     const groups=alternatives(r,lex,(node,env,origin)=>{
       assert.equal(env,r.roles);
+      checkMentions(node,origin);
       return sites.push([origin.clause,node]);
     });
     if(groups){
@@ -80,6 +94,7 @@ for(const book of index.books)for(const edition of book.editions){
     const calls=[];
     const wording=reading(r,lex,(node,env,origin)=>{
       assert.deepEqual(env,r.roles.concat(r.clauses[0].witnesses));
+      checkMentions(node,origin);
       if(origin.assumption!==undefined){
         assert(keysReview.forRelation(node[1]).some(f=>f.total&&f.bound.assumption===origin.assumption&&
           origin.witnesses[f.value]&&f.keys.every(i=>!origin.witnesses[i])));
@@ -129,4 +144,4 @@ for(const book of index.books)for(const edition of book.editions){
   for(const [key,n] of counts)assert.equal(found.get(key).uses.length,n,key);
   editions++;
 }
-console.log({definite,calendar,joinPairs,jointKeys,flagged,documents,editions,rules,clauses,local,external,max,comparisons,bound,grouped,grounds,factored,shortened});
+console.log({inflected,mentions,definite,calendar,joinPairs,jointKeys,flagged,documents,editions,rules,clauses,local,external,max,comparisons,bound,grouped,grounds,factored,shortened});

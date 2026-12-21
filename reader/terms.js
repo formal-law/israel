@@ -12,9 +12,42 @@ const dates={
   מועד_יצירת_היחסים:moment('מועד ליצירת היחסים ב{1} זה','מועד יצירת היחסים ב{1} זה'),
   מועד_יצירת_המישכון:moment('מועד ליצירת המישכון ב{1} זה','מועד יצירת המישכון ב{1} זה')
 };
+// Case frames say which field a verb governs. There is no default
+// transitive reading for a pair of people, or for a legal case.
+const action=(lemma,prep='את',tense='past')=>({verb:{
+  lemma,tense,subject:1,complements:[[prep,2]]
+}});
+const transfer=(lemma,...complements)=>({verb:{
+  lemma,tense:'past',subject:2,complements,columns:['','','']
+}});
+const signs=action('חתם','על'), agrees=action('הסכים','ל');
+const holds=action('החזיק','ב','present'), attends=action('השתתף','ב');
+const executes=action('ביצע'), approves=action('אישר');
 const common={
   calendar:['תאריך'],
+  nouns:{
+    אדם:'m',נכס:'m',מסמך:'m',מקום:'m',פריט:'m',רישיון:'m',צו:'m',הליך:'m',צד:'m',שטר:'m',
+    בקשה:'f',הצהרה:'f',ישיבה:'f',פעולה:'f',בדיקה:'f',הודעה:'f',רשות:'f',תקנה:'f',
+    ועדה:{agreement:'f',afterPrefix:'וועדה'}
+  },
   frames:{
+    'אדם,ישיבה':{words:{השתתף:attends}},
+    'אדם,מסמך':{words:{חתם:signs,מחזיק:holds,מסר:action('מסר')}},
+    'אדם,פעולה':{words:{ביצע:executes,הסכים:agrees,אישר:approves,השתתף:attends}},
+    'אדם,צו':{words:{קיבל:action('קיבל'),ביצע:executes}},
+    'אדם,הליך':{words:{הסכים:agrees}},
+    'אדם,בדיקה':{words:{הסכים:agrees}},
+    'אדם,בקשה':{words:{הגיש:action('הגיש')}},
+    'אדם,מקום':{words:{מחזיק:holds}},
+    'אדם,פריט':{words:{מחזיק:holds}},
+    'אדם,נכס':{words:{מחזיק:holds}},
+    'אדם,רישיון':{words:{מחזיק:holds}},
+    'אדם,הצהרה':{words:{חתם:signs}},
+    'אדם,הודעה':{words:{חתם:signs}},
+    'ועדה,תקנה':{words:{אישרה:approves}},
+    'ועדה,מסמך':{words:{אישרה:approves}},
+    'רשות,צו':{words:{חתמה:signs}},
+    'צד,שטר':{words:{חתם:signs,מחזיק:holds}},
     'מקרה,תאריך':{words:dates},
     'נכס,תאריך':{words:{מועד_הבדיקה:moment('מועד בדיקה ל{1} זה','מועד הבדיקה של ה{1}')}}
   }
@@ -22,9 +55,9 @@ const common={
 const terms = {
   lost:{frames:{
     'נכס,אדם,אדם':{words:{
-      מסר:{pattern:'{2} מסר את ה{1} ל{3}'},
-      הודיע_לאדם:{pattern:'{2} הודיע ל{3} על ה{1}'},
-      דרש_מאדם:{pattern:'{2} דרש מ{3} למסור את ה{1}'},
+      מסר:transfer('מסר',['את',1],['ל',3]),
+      הודיע_לאדם:transfer('הודיע',['ל',3],['על',1]),
+      דרש_מאדם:transfer('דרש',['מ',3],'למסור',['את',1]),
       חובת_הודעה_למחזיק:{pattern:'על {2} להודיע ל{3} על ה{1}'},
       השיב_לבעלים:{pattern:'{2} השיב את ה{1} ל{3}, שהוא בעל האבידה'},
       חובת_מסירה_למחזיק:{pattern:'על {2} למסור את ה{1} ל{3}'}
@@ -34,10 +67,10 @@ const terms = {
       מצא_ונטל:{pattern:'{2} מצא את ה{1} ונטל אותו'},
       נמצא_ברשות:{pattern:'ה{1} נמצא ברשותו של {2}'},
       בעל_האבידה:{pattern:'{2} הוא בעל האבידה לעניין ה{1}'},
-      דיווח_למשטרה:{relative:{slot:2,text:'דיווח למשטרה על אותו {1}'},pattern:'{2} דיווח למשטרה על ה{1}'},
-      קיבל:{pattern:'{2} קיבל את ה{1}'},
+      דיווח_למשטרה:{verb:{lemma:'דיווח',tense:'past',subject:2,complements:['למשטרה',['על',1]]}},
+      קיבל:{verb:{lemma:'קיבל',tense:'past',subject:2,complements:[['את',1]]}},
       דרישת_משטרה:{pattern:'המשטרה דרשה מ{2} למסור את ה{1}'},
-      מסר_למשטרה:{pattern:'{2} מסר את ה{1} למשטרה'}
+      מסר_למשטרה:{verb:{lemma:'מסר',tense:'past',subject:2,complements:[['את',1],'למשטרה']}}
     }}
   }},
   il2000289: {
