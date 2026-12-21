@@ -8,6 +8,12 @@ This local reconstruction contains the inventory, replay inputs and reading tool
 
 ## Reading every published rule
 
+The register packages the reader's shared subject planner alongside the
+Hebrew vocabulary and inflection module. It can introduce a committee
+once when both actions have the same bound actor. Two independent
+choices stay separate. This depends on declared argument fields and
+vocabulary coverage. Unrecognized predicates keep their explicit slots.
+
 With the sibling engine, reader, register tools and legislative checkout available, run:
 
 ```sh
