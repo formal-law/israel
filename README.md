@@ -121,3 +121,11 @@ Where a rule has a coverage condition, תחום ההגדרה precedes the ground
 Its inspector explains when the provider must answer. An input link goes
 to the same call in all three styles, even when a comparison between
 records puts the reports before the condition they restrict.
+
+The inspector identifies the source of the wording for each projected
+predicate. Literal complements in a verb frame have no field of their own.
+A referenced subject links to the phrase that introduced that variable in
+the current clause. In a case-only declaration the inspector points out
+that the reader cannot select an individual independently of the case.
+The register check reports the sources of the wording in the latest
+editions separately from the structural totals across all editions.

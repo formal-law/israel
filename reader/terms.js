@@ -65,9 +65,9 @@ const terms = {
       מסר:transfer('מסר',['את',1],['ל',3]),
       הודיע_לאדם:transfer('הודיע',['ל',3],['על',1]),
       דרש_מאדם:transfer('דרש',['מ',3],'למסור',['את',1]),
-      חובת_הודעה_למחזיק:{pattern:'על {2} להודיע ל{3} על ה{1}'},
-      השיב_לבעלים:{pattern:'{2} השיב את ה{1} ל{3}, שהוא בעל האבידה'},
-      חובת_מסירה_למחזיק:{pattern:'על {2} למסור את ה{1} ל{3}'}
+      חובת_הודעה_למחזיק:{pattern:'על {א} להודיע ל{ב} על ה{מ}'},
+      השיב_לבעלים:{pattern:'{א} השיב את ה{מ} ל{ב}, שהוא בעל האבידה'},
+      חובת_מסירה_למחזיק:{pattern:'על {א} למסור את ה{מ} ל{ב}'}
     }},
     'נכס,אדם':{words:{
       מוצא_מזוהה:{nominal:{slot:2,text:'מוצא ל{1}'},pattern:'{2} הוא מוצא ה{1}'},
@@ -143,10 +143,14 @@ const terms = {
 // clause can never enter through this layer.
 export function vocabularyFor(id){
   const local=Object.hasOwn(terms,id)?terms[id]:{};
-  const frames={...common.frames};
+  const tagged=(words,source)=>Object.fromEntries(Object.entries(words).map(([name,entry])=>
+    [name,{...entry,source}]));
+  const frames={};
+  for(const [signature,frame] of Object.entries(common.frames))
+    frames[signature]={...frame,words:tagged(frame.words,'shared')};
   for(const [signature,frame] of Object.entries(local.frames||{})){
     const base=frames[signature];
-    frames[signature]={...base,...frame,words:{...base?.words,...frame.words}};
+    frames[signature]={...base,...frame,words:{...base?.words,...tagged(frame.words,'book')}};
   }
-  return {...common,...local,frames};
+  return {...common,...local,namespaceSource:'book',frames};
 }

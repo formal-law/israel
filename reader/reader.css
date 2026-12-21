@@ -143,7 +143,7 @@ section+section{border-top:0;margin-top:1.1rem}
 .show .same-binding,dialog .chosen-role{background:#ffe1a8;color:#472c08}
 dialog .chosen-role{border-radius:.25em}
 
-.direction,.arguments{font:.9rem/1.7 ui,sans-serif;color:#4a535d}
+.wording,.direction,.arguments{font:.9rem/1.7 ui,sans-serif;color:#4a535d}
 .uses li+li{margin-top:.55rem}
 .selected-use{background:#ffe1a8;outline:.15em solid #c27724;color:#472c08}
 
@@ -168,3 +168,5 @@ dialog .chosen-role{border-radius:.25em}
 .schedule table{font-size:.85em}
 .schedule th{font-size:.84rem}
 }
+
+dialog .description{color:var(--green);font:inherit;background:none;border:none;padding:0;text-decoration:underline;text-underline-offset:.22em}

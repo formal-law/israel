@@ -84,6 +84,8 @@ async function check(browser, root){
   assert(await except.evaluate(a=>a===document.activeElement));
   await guard.locator('.predicate').filter({hasText:'שוטר'}).click();
   assert((await page.locator('dialog').innerText()).includes('מופיע בשלילה'));
+  assert((await page.locator('dialog').innerText()).includes('לפי המקרה בלבד'));
+  assert((await page.locator('dialog').innerText()).includes('מילון החוק'));
   await page.locator('#close').click();
   await page.goto(root+'#il2000285?rule=תקרה_מוגדלת_מאתיים_אלף_לפני_הצמדה');
   const atomic=page.locator('#target .compound').filter({hasText:'חומרת ההפרה'});
@@ -188,12 +190,19 @@ async function check(browser, root){
   await witness.locator('.predicate').last().click();
   assert((await page.locator('dialog code').innerText()).includes('דיווח_למשטרה(מ, א)'));
   assert((await page.locator('dialog li').last().innerText()).includes('נושא משותף'));
+  assert((await page.locator('dialog').innerText()).includes('״למשטרה״ הוא חלק קבוע מניסוח המושג'));
+  const source=page.locator('dialog [data-description]');
+  assert.equal(await source.innerText(),'״מוצא לנכס״');
+  await source.press('Enter');
+  assert.equal(await page.locator('dialog code').innerText(),'מוצא_מזוהה(מ, א)');
+  assert((await page.locator('dialog .chosen-role').innerText()).includes('משתנה קיומי'));
   await page.locator('#close').click();
   await page.goto(root+'#il2194944?rule=רשאי_להתקין');
   const vote=page.locator('#target .predicate').filter({hasText:'הוועדה אישרה את התקנה'}).first();
   await vote.locator('[data-argument="0"]').click();
   assert((await page.locator('dialog .chosen-role').innerText()).includes('נושא דקדוקי'));
   assert((await page.locator('dialog code').innerText()).includes('אישרה('));
+  assert.equal(await page.locator('dialog .wording').innerText(),'מילון משותף · הטיית ״אישר״ · עבר · נקבה יחידה');
   await page.locator('#close').click();
   await page.goto(root+'#il2000897?rule=העתק_ללויד');
   const value=page.locator('#target').filter({hasText:'יש ל״שווי״ (נכס) ערך שגדול מ־20'});

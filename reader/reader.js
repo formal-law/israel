@@ -4,7 +4,7 @@ import {meaning} from './layout.js';
 import {lexicon, definition} from './hebrew.js';
 import {vocabularyFor} from './terms.js';
 import {review as reviewRoles} from './roles.js';
-import {words, mode} from './he.js';
+import {words, mode, wordingNotes} from './he.js';
 
 const $ = id => document.getElementById(id);
 const dialog = document.querySelector('dialog');
@@ -47,6 +47,12 @@ function info(html){
 }
 $('close').onclick=()=>dialog.close();
 dialog.addEventListener('click',e=>{
+  const link=e.target.closest('[data-description]');
+  if(link){
+    reveal(link.dataset.description,Number(link.dataset.position));
+    $('close').focus();
+    dialog.scrollTop=0;
+  }
   if(e.target.closest('a'))dialog.close();
 });
 $('info').onclick=()=>info('<h2>על המהדורה</h2>'+
@@ -124,6 +130,10 @@ function reveal(key,position){
     const reference=origin?.references?.[i];
     const scope={head:'בכותרת הכלל',witness:'משתנה קיומי',some:'משתנה קיומי בתנאי זה',
       every:'לכל ערך בתנאי זה',count:'משתנה בספירה',sum:'משתנה בסכימה'}[origin?.scopes?.[i]];
+    const earlier=origin?.describedBy?.[i];
+    const description=earlier?document.querySelector('[data-call="'+earlier.key+'"]').textContent:'';
+    const same=earlier?'<div>אותו משתנה כמו ב<button type="button" class="description" data-description="'+
+      earlier.key+'" data-position="'+earlier.position+'">״'+esc(description)+'״</button></div>':'';
     const note=reference?' · '+name(reference)+' ('+scope+')':'';
     const mention=origin?.mentions?.[i];
     const syntax=origin?.syntax;
@@ -131,7 +141,7 @@ function reveal(key,position){
     const printed=mention?'״'+esc(mention)+'״ · ':subject&&syntax.relative?'נושא משותף · ':'';
     const grammar=subject&&!syntax.relative?'נושא דקדוקי · ':'';
     return '<li'+(i===position?' class="chosen-role"':'')+'>'+printed+grammar+slot+' ← '+name(x)+
-      ' ('+(kind==='value'?'ערך קבוע':name(env.get(x)||'תפקיד'))+')'+note+'</li>';
+      ' ('+(kind==='value'?'ערך קבוע':name(env.get(x)||'תפקיד'))+')'+note+same+'</li>';
   });
   const phrase=document.querySelector('[data-call="'+key+'"]').textContent;
   const applied=origin?.appliedGround;
@@ -141,6 +151,7 @@ function reveal(key,position){
     alternative:'דיווח מן החלופה הנבדקת'}[origin?.purpose];
   info('<h2>'+esc(phrase)+'</h2><p>'+(r?'מושג מוגדר · '+r.clauses.length+' חלופות':input?mode[input.mode]:'הפניה חיצונית. במסמך זה אין הגדרה מקומית.')+
     '</p><code>'+esc(label+'('+args.map(([kind,x])=>kind==='value'?'@'+x:x).join(', ')+')')+'</code>'+
+    wordingNotes(target,origin).map(note=>'<p class="wording">'+esc(note)+'</p>').join('')+
     signature(r)+(target?roles.facts(label,target,origin?.assumption):'')+
     (origin?.coverage?'<p>זהו תנאי לתחולת ההגדרה. מחוץ לתחום זה נדרשת תשובה חיצונית.</p>':'')+
     (purpose?'<p>'+purpose+'</p>':'')+
@@ -374,6 +385,12 @@ function render(target){
       {rule:label,...(ground>=0?{ground}:{})});
     else {a.href=url('code');a.classList.add('external')}
     if(compounds.has(label))a.classList.add('compound');
+    const origin=calls[a.dataset.call].origin;
+    const implicit=origin?.implicit??(origin?.syntax?.relative?origin.syntax.subject:undefined);
+    if(implicit!==undefined&&origin.identities?.[implicit]!=null){
+      a.dataset.binding=origin.identities[implicit];
+      a.dataset.implicit=implicit;
+    }
     for(const part of a.querySelectorAll('[data-argument]')){
       const i=Number(part.dataset.argument);
       part.title=label+' · ארגומנט '+(i+1)+' · '+args[i][1];
@@ -424,7 +441,7 @@ $('page').onclick=e=>{
   const a=e.target.closest('[data-call]');
   if(a&&!e.ctrlKey&&!e.metaKey){
     e.preventDefault();
-    reveal(a.dataset.call,Number(e.target.closest('[data-argument]')?.dataset.argument));
+    reveal(a.dataset.call,Number(e.target.closest('[data-argument]')?.dataset.argument??a.dataset.implicit));
   }
 };
 // A slot is meaningful only in its own clause. Highlight repeated uses

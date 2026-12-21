@@ -17,7 +17,16 @@ const {reviewInputs}=await load('distinctions.mjs');
 let guarded=0, tables=0, rows=0;
 let positional=0, positionalDocs=0, flagged=0, documents=0;
 let inflected=0, mentions=0, quantified=0;
+// Wording coverage and structural coverage answer different questions.
+let current=false;
+const kinds={},sources={};
 function checkMentions(node,origin){
+  assert(origin.wording?.kind&&origin.wording.source);
+  const {kind,source}=origin.wording;
+  if(current){
+    kinds[kind]=(kinds[kind]??0)+1;
+    sources[source]=(sources[source]??0)+1;
+  }
   if(!origin.mentions)return;
   if(origin.syntax){
     inflected++;
@@ -39,6 +48,7 @@ let comparisons=0, bound=0, grouped=0, grounds=0, factored=0, shortened=0;
 const index=JSON.parse(readFileSync(resolve(root,'index.json')));
 let editions=0, rules=0, clauses=0, local=0, external=0, max=0;
 for(const book of index.books)for(const edition of book.editions){
+  current=edition===book.editions.at(-1);
   const data=readFileSync(resolve(root,'data',edition.file+'.gz'));
   assert.equal(createHash('sha256').update(data).digest('hex'),edition.file);
   const doc=JSON.parse(gunzipSync(data));
@@ -98,7 +108,10 @@ for(const book of index.books)for(const edition of book.editions){
   for(const r of doc.relations){
     if(r.coverage){
       const events=[],trace=[];
-      const report=definition(r,lex,(node,env,o)=>events.push([node,env,!!o.coverage]));
+      const report=definition(r,lex,(node,env,o)=>{
+        checkMentions(node,o);
+        return events.push([node,env,!!o.coverage]);
+      });
       if(report){
         assert(report.coverage);
         trace.push([r.coverage,r.roles,true]);
@@ -196,4 +209,5 @@ for(const book of index.books)for(const edition of book.editions){
   for(const [key,n] of counts)assert.equal(found.get(key).uses.length,n,key);
   editions++;
 }
+console.log({latest:{kinds,sources}});
 console.log({guarded,tables,rows,positional,positionalDocs,quantified,inflected,mentions,definite,calendar,joinPairs,jointKeys,flagged,documents,editions,rules,clauses,local,external,max,comparisons,bound,grouped,grounds,factored,shortened});

@@ -6,3 +6,33 @@ export const mode = {
   open:'נתון פתוח. אם אין דיווח, הערך נותר לא ידוע.',
   closed:'נתון סגור. צירוף שלא נרשם נחשב לשלילי.',
   required:'נתון נדרש. יש לספק ערך לכל צירוף.'};
+
+// The words can be more specific than the information supplied to a
+// call. Keep the account of how we got them outside the reading itself.
+const source={grammar:'דקדוק עברי',book:'מילון החוק',shared:'מילון משותף',vocabulary:'מילון'};
+const construction={
+  pattern:'תבנית לפי שדות',phrase:'ניסוח מילוני',label:'שם חלופי',
+  class:'שם או תואר',abbreviation:'קיצור שם',nominal:'צירוף שמני',
+  counted:'שם הקבוצה הנספרת',relative:'פסוקית זיקה',negation:'שלילת הפועל'
+};
+const tense={past:'עבר',present:'הווה',future:'עתיד'};
+const agreement={m:'זכר יחיד',f:'נקבה יחידה',mp:'זכר רבים',fp:'נקבה רבות'};
+
+export function wordingNotes(target,origin){
+  const notes=[];
+  const plan=origin?.wording;
+  if(plan?.kind==='identifier')notes.push('המילים לקוחות משם המושג בקוד.');
+  else if(plan){
+    const syntax=origin.syntax;
+    const kind=syntax?('הטיית ״'+syntax.lemma+'״ · '+tense[syntax.tense]+' · '+agreement[syntax.agreement]):
+      construction[plan.kind];
+    notes.push(source[plan.source]+' · '+kind);
+    for(const text of syntax?.fixed??[])
+      notes.push('״'+text+'״ הוא חלק קבוע מניסוח המושג. אין לו שדה משלו בקריאה זו.');
+  }
+  if(target?.roles.length===0)
+    notes.push('למושג אין שדות. אי אפשר לציין בקריאה אליו אדם או עצם מסוים.');
+  if(target?.roles.length===1&&target.roles[0][1]==='מקרה')
+    notes.push('המושג נבדק לפי המקרה בלבד. אין בו שדה נפרד לזהות האדם.');
+  return notes;
+}
