@@ -3,6 +3,7 @@ import {printer, escape as esc, name, bindings} from './structure.js';
 import {meaning} from './layout.js';
 import {lexicon, definition} from './hebrew.js';
 import {vocabularyFor} from './terms.js';
+import {annotations} from './annotations.js';
 import {review as reviewRoles} from './roles.js';
 import {words, mode, wordingNotes} from './he.js';
 
@@ -21,6 +22,7 @@ const ordering = r=>r.clauses.reduce((best,c)=>Math.min(best,...c.sections.map(k
 function prepare(data){
   ({compounds,positions}=reviewInputs(data,['או']));
   roles=reviewRoles(data,url);
+  notes=annotations(data,url);
   lex=vocabulary(data);
   bySection.clear();
   data.sections.forEach((item,order)=>bySection.set(item.id,{order,item,rules:new Set()}));
@@ -32,7 +34,7 @@ function prepare(data){
 }
 
 let index, books, current, doc, edition, view, serial=0, calls=[], expressions=[], relations, inputs;
-let page=0, lex, roles, compounds, positions, review;
+let page=0, lex, roles, notes, compounds, positions, review;
 const fluent=()=>$('style').value!=='explicit';
 const vocabulary=data=>lexicon(data,$('style').value==='reading'?vocabularyFor(data.id):undefined,()=>roles.keys);
 function toggle(closed){
@@ -44,14 +46,20 @@ toggle(mobile.matches);
 function info(html){
   $('detail').innerHTML=html;
   dialog.showModal();
+  dialog.scrollTop=0;
 }
 $('close').onclick=()=>dialog.close();
+function showType(element){
+  info(notes.describe(element.dataset.sort,element.dataset.value));
+  $('close').focus();
+}
 dialog.addEventListener('click',e=>{
+  const type=e.target.closest('[data-sort]');
+  if(type){showType(type);return}
   const link=e.target.closest('[data-description]');
   if(link){
     reveal(link.dataset.description,Number(link.dataset.position));
     $('close').focus();
-    dialog.scrollTop=0;
   }
   if(e.target.closest('a'))dialog.close();
 });
@@ -126,7 +134,7 @@ function reveal(key,position){
 
   const slots=args.map(([kind,x],i)=>{
     const field=target?.roles[i];
-    const slot=field?(field[0]?name(field[0])+' · ':'')+name(field[1]):'ארגומנט '+(i+1);
+    const slot=field?(field[0]?name(field[0])+' · ':'')+notes.field(field[1],kind==='value'?x:undefined):'ארגומנט '+(i+1);
     const reference=origin?.references?.[i];
     const scope={head:'בכותרת הכלל',witness:'משתנה קיומי',some:'משתנה קיומי בתנאי זה',
       every:'לכל ערך בתנאי זה',count:'משתנה בספירה',sum:'משתנה בסכימה'}[origin?.scopes?.[i]];
@@ -151,7 +159,7 @@ function reveal(key,position){
     alternative:'דיווח מן החלופה הנבדקת'}[origin?.purpose];
   info('<h2>'+esc(phrase)+'</h2><p>'+(r?'מושג מוגדר · '+r.clauses.length+' חלופות':input?mode[input.mode]:'הפניה חיצונית. במסמך זה אין הגדרה מקומית.')+
     '</p><code>'+esc(label+'('+args.map(([kind,x])=>kind==='value'?'@'+x:x).join(', ')+')')+'</code>'+
-    wordingNotes(target,origin).map(note=>'<p class="wording">'+esc(note)+'</p>').join('')+
+    notes.category(label)+wordingNotes(target,origin).map(note=>'<p class="wording">'+esc(note)+'</p>').join('')+
     signature(r)+(target?roles.facts(label,target,origin?.assumption):'')+
     (origin?.coverage?'<p>זהו תנאי לתחולת ההגדרה. מחוץ לתחום זה נדרשת תשובה חיצונית.</p>':'')+
     (purpose?'<p>'+purpose+'</p>':'')+
@@ -217,8 +225,14 @@ function explain(key){
   const formula=meaning(piece);
   const locals=clause.witnesses.concat(piece.outer||[]);
   const body=explicit(formula,rule.roles.concat(locals));
+  const equality=piece.kind==='not'?piece.parts.find(x=>x.kind==='equal'):piece;
+  const type=piece.member??equality?.member;
+  const typedName=type?.wording;
+  const lexical=typedName?'<p class="wording">'+
+    (typedName.source==='book'?'מילון החוק':'מילון משותף')+' · השם ״'+esc(typedName.text)+'״</p>':'';
+  const roster=type?'<p>הערך '+name(type.value)+' בסוג '+notes.field(type.sort,type.value)+'</p>':'';
   info('<h2>'+esc(title)+'</h2><p>'+esc(description)+'</p>'+
-    '<div class="expression" dir="rtl">'+body+'</div>'+roles.choices(piece.source)+
+    '<div class="expression" dir="rtl">'+body+'</div>'+lexical+roster+roles.choices(piece.source)+
     (locals.length?'<p>משתנים מקומיים: '+bindings(locals)+'</p>':'')+
     '<p>'+esc(clause.label)+'</p><a href="'+esc(url('code',{section:rule.line}))+'">לקוד ההגדרה ←</a>');
 }
@@ -265,7 +279,7 @@ function rule(r){
     annotate,{tables:true});
   const guard=text=>'<div class="bound" data-coverage>תחום ההגדרה – '+text+
     '. מחוץ לתחום זה התשובה תלויה בקביעה חיצונית לגבי הצירוף הנבדק.</div>';
-  const title='<a class="head" href="'+esc(url('code',{section:r.line}))+'" title="'+esc(r.name)+'">״'+name(lex.term(r.name))+'״</a>'+
+  const title='<a class="head" href="'+esc(url('code',{section:r.line}))+'" title="'+esc(r.name)+'">״'+name(lex.term(r.name))+'״</a>'+notes.category(r.name,true)+
     (result?.coverage?guard(result.coverage)+'בתחום זה':'');
   const groups=result?.groups;
   if(groups){
@@ -290,7 +304,7 @@ function rule(r){
     return '<p data-ground="'+i+'">'+citation+' '+(i?'או אם ':'אם ')+witnesses+
       expr(c.body,variable.concat(c.witnesses))+'.</p>';
   });
-  return '<h2><a class="head" href="'+esc(url('code',{section:r.line}))+'" title="לקוד ההגדרה">'+heading(r)+'</a></h2>'+(r.coverage?guard(expr(r.coverage,variable)):'')+clauses.join('');
+  return '<h2><a class="head" href="'+esc(url('code',{section:r.line}))+'" title="לקוד ההגדרה">'+heading(r)+'</a>'+notes.category(r.name,true)+'</h2>'+(r.coverage?guard(expr(r.coverage,variable)):'')+clauses.join('');
 }
 function usage(r){
   const entry=compounds.get(r.name)??positions.get(r.name);
@@ -351,7 +365,10 @@ function render(target){
       if(selected)links.unshift('<a href="'+esc(url('inputs'))+'">כל הנתונים</a>');
       tools='<div class="audit">'+links.join(' · ')+(selected?'<p>'+selected[3]+'</p>':'')+'</div>';
     }
-    if(!review&&page===0&&!q)tools+=roles.overview(new URLSearchParams(location.hash.split('?')[1]).get('joins')==='1');
+    if(!review&&page===0&&!q){
+      const args=new URLSearchParams(location.hash.split('?')[1]);
+      tools+=notes.overview(args.get('declarations')==='1')+roles.overview(args.get('joins')==='1');
+    }
     html=r=>'<h2>'+heading({...r,roles:r.roles||[]})+'</h2><p>'+(r.f?expr(r.f,[]):mode[r.mode])+'</p>'+
       (r.f?'':roles.facts(r.name,r))+usage(r);
   }else{
@@ -442,6 +459,8 @@ $('page').onkeydown=e=>{
   }
 };
 $('page').onclick=e=>{
+  const type=e.target.closest('[data-sort]');
+  if(type){showType(type);return}
   const op=e.target.closest('[data-logic]');
   if(op){explain(op.dataset.logic);return}
   const a=e.target.closest('[data-call]');

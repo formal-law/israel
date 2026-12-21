@@ -134,10 +134,10 @@ section+section{border-top:0;margin-top:1.1rem}
 [data-logic]:is(:hover,:focus-visible){color:#813b13;background:#f7ead2;text-decoration:underline dotted;text-underline-offset:.2em}
 .expression{font:1.03rem/1.8 book,serif;margin-block:1rem;padding:.75rem 1rem;background:#f6f3ed;border-inline-start:.2rem solid var(--accent);overflow-wrap:anywhere}
 .expression .args{color:inherit}
-.joins{margin:1rem auto;max-width:42rem;font-size:.92rem;padding:0 1rem}
-.joins p,.joins li{margin-block:.75rem}
-.joins summary{cursor:pointer;color:var(--green)}
-.joins a,.bound a{text-decoration:underline;text-underline-offset:.2em}
+:is(.joins,.declarations){margin:1rem auto;max-width:42rem;font-size:.92rem;padding:0 1rem}
+:is(.joins,.declarations) p,:is(.joins,.declarations) li{margin-block:.75rem}
+:is(.joins,.declarations) summary{cursor:pointer;color:var(--green)}
+:is(.joins,.declarations) a,.bound a{text-decoration:underline;text-underline-offset:.2em}
 .bound{font:normal .9rem/1.65 ui,sans-serif;padding:.7rem 1rem;margin:.6rem 0;background:#eff4f3;border-inline-start:2px solid var(--green)}
 
 .show .same-binding,dialog .chosen-role{background:#ffe1a8;color:#472c08}
@@ -170,3 +170,11 @@ dialog .chosen-role{border-radius:.25em}
 }
 
 dialog .description{color:var(--green);font:inherit;background:none;border:none;padding:0;text-decoration:underline;text-underline-offset:.22em}
+
+.category{display:none}
+.show .category{display:inline-block;padding:0 .55em;background:#edf4f0;border-radius:.3em;color:var(--green)}
+.type{background:none;border:none;color:var(--green);padding:0;text-decoration:underline;text-underline-offset:.2em}
+.roster summary{cursor:pointer;color:var(--green)}
+.roster details,.roster>div,.declarations>div{margin:.55em 0}
+.roster details[open]{background:#f1f5f1;padding:.6em .9em;border-inline-start:2px solid var(--green)}
+.roster li{margin-top:.45em}

@@ -15,6 +15,10 @@ const {vocabularyFor}=await load('terms.js');
 const {cardinality,reviewJoins}=await load('keys.mjs');
 const {reviewInputs}=await load('distinctions.mjs');
 const {review:reviewRoles}=await load('roles.js');
+const {annotations}=await load('annotations.js');
+const {valueUses}=await load('scope.mjs');
+const {declarations}=await load('declarations.js');
+let categories=0, domains=0, sorts=0, fixed=0, fixedSites=0;
 let guarded=0, tables=0, rows=0;
 let positional=0, positionalDocs=0, flagged=0, documents=0;
 let inflected=0, mentions=0, quantified=0;
@@ -59,6 +63,33 @@ for(const book of index.books)for(const edition of book.editions){
   assert.equal(doc.relations.length,edition.rules);
   const keys=new Set(doc.sections.map(s=>s.id));
   const names=new Map([...doc.inputs,...doc.relations].map(r=>[r.name,r]));
+  const catalog=declarations(doc);
+  const metadata=annotations(doc,()=>'#');
+  const overview=metadata.overview(true);
+  for(const [id,kind] of doc.types.categories){
+    assert.equal(catalog.category(id),kind);
+    assert(names.has(id));
+    assert(overview.includes(kind));
+    categories++;
+  }
+  for(const [sort,spec] of doc.types.sorts){
+    assert.deepEqual(catalog.sort(sort),spec);
+    assert(metadata.field(sort).includes('data-sort'));
+    sorts++;
+  }
+  for(const [sort,roster] of doc.types.domains){
+    assert.deepEqual(catalog.domain(sort),roster);
+    assert(metadata.field(sort).includes('data-sort'));
+    domains++;
+  }
+  const sites=valueUses(doc);
+  for(const u of sites){
+    assert(overview&&metadata.field(u.sort,u.value).includes('data-value'));
+    const site=u.node[0]==='call'?u.node[2][u.position]:u.node[u.position+1];
+    assert.deepEqual(site,['value',u.value]);
+    if(u.node[0]==='call')assert.equal(u.sort,names.get(u.node[1]).roles[u.position][1]);
+  }
+  if(current&&sites.length){fixed+=sites.length;fixedSites++}
   const {compounds:found,positions}=reviewInputs(doc,['או']);
   const repeated=doc.inputs.filter(i=>i.roles.some(([name,sort],j)=>
     !name&&i.roles.some(([,s],k)=>k!==j&&sort===s)));
@@ -237,5 +268,5 @@ for(const book of index.books)for(const edition of book.editions){
   for(const [key,n] of counts)assert.equal(found.get(key).uses.length,n,key);
   editions++;
 }
-console.log({latest:{kinds,sources}});
+console.log({latest:{kinds,sources,fixed,fixedSites},categories,domains,sorts});
 console.log({guarded,tables,rows,positional,positionalDocs,quantified,inflected,mentions,definite,calendar,joinPairs,jointKeys,inlinePairs,separate,flagged,documents,editions,rules,clauses,local,external,max,comparisons,bound,grouped,grounds,factored,shortened});

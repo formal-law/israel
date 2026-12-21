@@ -148,3 +148,19 @@ day called ז. The two literal comparisons force different values. In
 `il2001345` the review of ימ02 דרישה instead asks an open question about
 the two parties. The structural test cannot decide whether either
 provision applies in a particular record.
+
+Under נתונים, open סוגים וסיווגים בפורמליזציה to inspect the declarations
+of a fragment. A direct link can use `view=inputs&declarations=1`.
+Select a category entry to reach a rule, or a type to see its roster,
+unit or named uses. The roster can include values that no condition
+mentions. A fragment can also refer to a member of an external roster.
+Only explicit calls and identity tests enter this index. A fixed word
+in a Hebrew phrase does not.
+
+For example, `gift` classifies two permissions and one obligation.
+`il2000107` distinguishes the roster of ministers from the specific
+reference to the Minister of Justice. Select the minister in the rule
+רשאי להתקין תקנות to inspect the original equality and follow its type.
+`il2000283` declares the unit of תעריף as money per duration. The reader
+uses declarations supplied by Hereby. It assigns no default legal force,
+date convention or conversion rate to those labels.

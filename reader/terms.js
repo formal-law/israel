@@ -18,7 +18,21 @@ const dates={
 const transfer=(lemma,...complements)=>({verb:{
   lemma,tense:'past',subject:2,complements,columns:['','','']
 }});
+// Office names are values, never rules. Identical portfolio names in
+// other rosters retain their own meaning and spelling.
+const office=(text,agreement='m')=>({text,agreement});
+const portfolios=Object.fromEntries(
+  'משפטים אוצר פנים בריאות חקלאות חינוך עבודה רווחה ביטחון בטחון חוץ תחבורה דתות תקשורת משטרה כלכלה'
+    .split(' ').map(id=>[id,office('שר ה'+id)]));
 const common={
+  nouns:{שר:'m'},
+  values:{
+    שר:{...portfolios,עבודה_ורווחה:office('שר העבודה והרווחה'),
+      חינוך_ותרבות:office('שר החינוך והתרבות'),כלכלה_ותעשייה:office('שר הכלכלה והתעשייה'),
+      חינוך_תרבות_וספורט:office('שר החינוך, התרבות והספורט')},
+    גוף:{ממשלה:office('הממשלה','f'),צבא:office('הצבא'),אוצר:office('האוצר'),
+      בנק_ישראל:office('בנק ישראל'),שר_האוצר:office('שר האוצר')}
+  },
   calendar:['תאריך'],
   groupDigits:['סכום'],
   frames:{
