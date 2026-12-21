@@ -90,3 +90,16 @@ surrounding local variables. Two adjacent existential conditions can bind
 different individuals even if the author gave the variables the same name.
 The register check compares the entire visible environment at each call
 with an independent traversal of the syntax.
+
+Under נתונים, תפקידים לפי מיקום selects inputs in which the same sort
+occurs more than once and at least one such position has no name. Expand
+an entry to compare the arguments actually supplied by each call. An
+occurrence link selects a particular call even when the same predicate
+occurs twice in a clause with its arguments reversed. In the reader the
+field numbers start at one. The direct link uses zero-based occurrence
+and clause indices in the chosen edition.
+
+Selecting a phrase in the reading also reports these unnamed positions.
+Assigning one of them as a grammatical subject belongs to the vocabulary
+and does not change the input declaration. The register history is
+unchanged by this review.

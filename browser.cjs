@@ -95,13 +95,30 @@ async function check(browser, root){
   await page.locator('dialog a').click();
   await page.locator('#target .uses summary').click();
   assert.equal(await page.locator('#target .uses code').innerText(),'חומרה_או_נסיבות_מצדיקות');
-  await page.locator('.audit a').click();
+  await page.locator('.audit a[href*="compound=1"]').click();
   await page.locator('.audit p').waitFor();
   assert.equal(await page.locator('.inputs section:not(:has(.uses))').count(),0);
   const review=page.locator('.uses').filter({hasText:'חומרה_או_נסיבות_מצדיקות'});
   await review.locator('summary').click();
   await review.locator('a[href*="'+encodeURIComponent('תקרה_מוגדלת_מאתיים_אלף_לפני_הצמדה')+'"]').first().click();
   await atomic.waitFor();
+  assert.equal(await page.locator('#target .compound.selected-use').count(),1);
+  await page.goto(root+'#il2001060?view=inputs&rule=שולט');
+  await page.locator('#target .uses summary').click();
+  assert((await page.locator('#target .direction').innerText()).includes('שמות תפקידים'));
+  await page.locator('.audit a[href*="positions=1"]').click();
+  const unnamed=page.locator('section').filter({has:page.locator('h2 bdi').filter({hasText:/^שולט$/})}).first();
+  await unnamed.locator('.uses summary').click();
+  const swapped=unnamed.locator('.uses a[href*="use=1"]').first();
+  await swapped.click();
+  const chosen=page.locator('#target .selected-use');
+  await chosen.waitFor();
+  assert.equal(await chosen.getAttribute('title'),'שולט(ה, א)');
+  await chosen.click();
+  assert.equal(await page.locator('dialog code').innerText(),'שולט(ה, א)');
+  assert((await page.locator('dialog .direction').innerText()).includes('מאותו')||
+    (await page.locator('dialog .direction').innerText()).includes('מסוג'));
+  await page.locator('#close').click();
   for(const [route,phrase] of [
     ['keepers?rule=תחולה','לא מתקיים אף אחד מאלה'],
     ['pledge?rule=נושה_נוסף_נדחה_עד_סילוק_קודמו','ובלבד שלא יתקיים אף אחד מאלה'],

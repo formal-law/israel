@@ -1,4 +1,4 @@
-import {compoundInputs} from './distinctions.mjs';
+import {reviewInputs} from './distinctions.mjs';
 import {printer, escape as esc, name, bindings} from './structure.js';
 import {meaning} from './layout.js';
 import {lexicon, reading, alternatives} from './hebrew.js';
@@ -19,7 +19,7 @@ const pageSize = 30;
 const bySection = new Map();
 const ordering = r=>r.clauses.reduce((best,c)=>Math.min(best,...c.sections.map(k=>bySection.get(k).order)),Infinity);
 function prepare(data){
-  compounds=compoundInputs(data,['או']);
+  ({compounds,positions}=reviewInputs(data,['או']));
   roles=reviewRoles(data,url);
   lex=vocabulary(data);
   bySection.clear();
@@ -32,7 +32,7 @@ function prepare(data){
 }
 
 let index, books, current, doc, edition, view, serial=0, calls=[], expressions=[], relations, inputs;
-let page=0, lex, roles, compounds, review=false;
+let page=0, lex, roles, compounds, positions, review;
 const fluent=()=>$('style').value!=='explicit';
 const vocabulary=data=>lexicon(data,$('style').value==='reading'?vocabularyFor(data.id):undefined,()=>roles.keys);
 function toggle(closed){
@@ -99,6 +99,17 @@ function signature(r){
       'משתנים מקומיים: '+bindings(c.witnesses)+'</div>':'').join('')+
     '<div>בקריאה לכלל אפשר לציין רק את משתני הכותרת. משתנה מקומי מזוהה בתוך החלופה שלו בלבד.</div></div>';
 }
+function direction(entry,syntax){
+  if(!entry)return '';
+  return entry.groups.map(g=>{
+    const fields=g.positions.map(i=>'<bdi>'+(i+1)+'</bdi>').join(', ');
+    const unknown=g.unnamed.map(i=>'<bdi>'+(i+1)+'</bdi>').join(', ');
+    const missing=g.positions.length===g.unnamed.length?'אינם נושאים שמות תפקידים':
+      'כוללים שדות ללא שם ('+unknown+')';
+    return '<p class="direction">השדות '+fields+' מסוג '+name(g.sort)+' '+missing+
+      '. סדר הארגומנטים קבוע בקוד.'+(syntax?' בחירת הנושא הדקדוקי מבוססת על המילון.':'')+'</p>';
+  }).join('');
+}
 function reveal(key,position){
   const {node:[,label,args],context,origin}=calls[key];
   const r=relations.get(label), input=inputs.get(label);
@@ -130,6 +141,7 @@ function reveal(key,position){
     (origin?.antecedent?'<p>זו הרישה של תנאי. הכלל אינו דורש שיהיה מי שעומד בה. אם היא מתקיימת, נדרש גם ההמשך.</p>':'')+
     (origin?.negative?'<p>התנאי מופיע בשלילה. כדי לברר אם הוא הכרחי, יש לבדוק את החלופות בכלל.</p>':'')+
     (phrase!==label&&fluent()?'<small>התפקידים מוצגים להלן לפי סדרם בקוד.</small>':'')+
+    direction(positions.get(label),origin?.syntax)+
     (compounds.has(label)?'<p>הפורמליזציה דורשת נתון אחד. המילה ״או״ מופיעה בשם הנתון. אין כאן שני תנאים שאפשר לבחון בנפרד.</p>':'')+
     (slots.length?'<ol>'+slots.join('')+'</ol>':'')+
     (other?'<p>חוק קשור: '+other+'</p>':'')+
@@ -216,26 +228,34 @@ function rule(r){
     return '<p data-ground="'+i+'">'+citation+' '+(i?'או אם ':'אם ')+witnesses+
       expr(c.body,variable.concat(c.witnesses))+'.</p>';
   });
-  return '<h2><a class="head" href="'+esc(url('code',{section:r.line}))+'" title="לקוד ההגדרה">'+heading(r)+'</a></h2>'+(r.coverage?'<p>תחום ההגדרה: '+expr(r.coverage,variable)+'</p>':'')+clauses.join('');
+  return '<h2><a class="head" href="'+esc(url('code',{section:r.line}))+'" title="לקוד ההגדרה">'+heading(r)+'</a></h2>'+(r.coverage?'<p data-coverage>תחום ההגדרה: '+expr(r.coverage,variable)+'</p>':'')+clauses.join('');
 }
 function usage(r){
-  const entry=compounds.get(r.name);
+  const entry=compounds.get(r.name)??positions.get(r.name);
   if(!entry)return '';
   const links=entry.uses.map(u=>{
     const assumption=u.assumption!==undefined;
     const label=assumption?'הנחה '+(u.assumption+1):u.relation;
-    const link=url(assumption?'inputs':'rules',{rule:label,...(u.clause===undefined?{}:{ground:u.clause})});
+    const link=url(assumption?'inputs':'rules',{rule:label,input:r.name,use:u.occurrence,
+      ...(u.coverage?{coverage:1}:{}),...(u.clause===undefined?{}:{ground:u.clause})});
+    const fields=entry.groups.flatMap(g=>g.positions).toSorted((a,b)=>a-b).map(i=>{
+      const [kind,x]=u.args[i]||[];
+      return 'שדה '+(i+1)+' ← '+(x===undefined?'?':name((kind==='value'?'@':'')+x));
+    });
     const note=u.coverage?'תחום ההגדרה':u.label;
     const outer=u.path.some(([op])=>op==='or');
     return '<li><a href="'+esc(link)+'">'+name(fluent()&&!assumption?lex.term(label):label)+'</a>'+
-      (note?' · '+esc(note):'')+(outer?' · מופיע בתוך ביטוי ״או״ לוגי':'')+'</li>';
+      (note?' · '+esc(note):'')+(outer?' · מופיע בתוך ביטוי ״או״ לוגי':'')+
+      (fields.length?'<div class="arguments">'+fields.join(' · ')+'</div>':'')+'</li>';
   });
-  return '<details class="uses"><summary>נתון אחד · '+(links.length?'מופעים ישירים ('+num(links.length)+')':'אין מופעים ישירים')+
-    '</summary><code>'+esc(r.name)+'</code><p>המילה ״או״ היא חלק משם הנתון. לכל צירוף של ערכים מתקבלת תשובה אחת.</p>'+
+  const title=entry.groups.length?'תפקידים לפי מיקום':'נתון אחד';
+  return '<details class="uses"><summary>'+title+' · '+(links.length?'מופעים ישירים ('+num(links.length)+')':'אין מופעים ישירים')+
+    '</summary><code>'+esc(r.name)+'</code>'+direction(positions.get(r.name))+
+    (entry.markers.length?'<p>המילה ״או״ היא חלק משם הנתון. לכל צירוף של ערכים מתקבלת תשובה אחת.</p>':'')+
     (links.length?'<ol>'+links.join('')+'</ol>':'')+'</details>';
 }
 function navigate(n){
-  const at=p=>url(view,{p,q:$('filter').value,...(review?{compound:1}:{})});
+  const at=p=>url(view,{p,q:$('filter').value,...(review?{[review]:1}:{})});
   return '<div class="browse">'+(page?'<a href="'+esc(at(page))+'">→ הקודם</a>':'<span></span>')+
     '<span><bdi dir="ltr">'+num(page*pageSize+1)+'–'+num(Math.min(n,(page+1)*pageSize))+'</bdi> מתוך '+num(n)+'</span>'+
     ((page+1)*pageSize<n?'<a href="'+esc(at(page+2))+'">הבא ←</a>':'<span></span>')+'</div>';
@@ -257,11 +277,17 @@ function render(target){
         '<a class="citation" href="'+esc(url('rules',{rule:x.name}))+'">'+name(x.name)+' ←</a>').join(' ');
   }else if(view==='inputs'){
     rows=[...doc.assumptions.map((f,i)=>({f,name:'הנחה '+(i+1)})),...doc.inputs];
-    if(review)rows=rows.filter(r=>compounds.has(r.name));
-    if(compounds.size||review){
-      const link=url('inputs',review?{}:{compound:1});
-      tools='<div class="audit"><a href="'+esc(link)+'">'+(review?'כל הנתונים':'נתונים ששמם כולל ״או״ ('+num(compounds.size)+')')+'</a>'+
-        (review?'<p>האם אפשר לבחון כל שיקול בנפרד? האם חשוב לדעת איזה מהם הכריע?</p>':'')+'</div>';
+    const filters=[
+      ['compound',compounds,'נתונים ששמם כולל ״או״','האם אפשר לבחון כל שיקול בנפרד? האם חשוב לדעת איזה מהם הכריע?'],
+      ['positions',positions,'תפקידים לפי מיקום','אותו סוג מופיע בכמה שדות ולפחות אחד מהם ללא שם. מה ישתנה אם נחליף בין המשתתפים?']
+    ];
+    const selected=filters.find(([id])=>id===review);
+    if(selected)rows=rows.filter(r=>selected[1].has(r.name));
+    if(selected||filters.some(([,m])=>m.size)){
+      const links=filters.filter(([id,m])=>m.size&&id!==review).map(([id,m,label])=>
+        '<a href="'+esc(url('inputs',{[id]:1}))+'">'+label+' ('+num(m.size)+')</a>');
+      if(selected)links.unshift('<a href="'+esc(url('inputs'))+'">כל הנתונים</a>');
+      tools='<div class="audit">'+links.join(' · ')+(selected?'<p>'+selected[3]+'</p>':'')+'</div>';
     }
     if(!review&&page===0&&!q)tools+=roles.overview(new URLSearchParams(location.hash.split('?')[1]).get('joins')==='1');
     html=r=>'<h2>'+heading({...r,roles:r.roles||[]})+'</h2><p>'+(r.f?expr(r.f,[]):mode[r.mode])+'</p>'+
@@ -309,10 +335,16 @@ function render(target){
   }
   const targetRow=$('target');
   if(targetRow){
-    const index=new URLSearchParams(location.hash.split('?')[1]).get('ground');
+    const query=new URLSearchParams(location.hash.split('?')[1]);
+    const index=query.get('ground');
     const item=view==='rules'&&/^\d+$/.test(index)&&targetRow.querySelector('[data-ground="'+index+'"]');
-    if(item)item.classList.add('selected-ground');
-    (item||targetRow).scrollIntoView();
+    const region=query.get('coverage')==='1'?targetRow.querySelector('[data-coverage]'):item||targetRow;
+    const use=query.get('use');
+    const hit=region&&/^\d+$/.test(use)&&Array.from(region.querySelectorAll('[data-call]'))
+      .filter(a=>calls[a.dataset.call].node[1]===query.get('input'))[Number(use)];
+    if(hit)hit.classList.add('selected-use');
+    else if(item)item.classList.add('selected-ground');
+    (hit||item||targetRow).scrollIntoView({block:hit?'center':'start'});
   }
 }
 $('page').onkeydown=e=>{
@@ -400,7 +432,7 @@ async function route(){
   edition=pin?book.editions.find(e=>e.sha===pin||e.date===pin):latest(book);
   if(!edition)throw Error('Unknown edition');
   view=Object.hasOwn(views,args.get('view'))?args.get('view'):section?'text':'rules';
-  review=view==='inputs'&&args.get('compound')==='1';
+  review=view==='inputs'&&['compound','positions'].find(id=>args.get(id)==='1');
   document.title=title(edition)+' · ספר החוקים';
   $('tabs').innerHTML=Object.keys(views).map(k=>'<a '+(k===view?'aria-current="page" ':'')+'href="'+esc(url(k))+'">'+views[k]+'</a>').join('');
   $('edition').innerHTML=book.editions.slice().reverse().map(e=>'<option '+(edition===e?'selected ':'')+'value="'+e.sha+'">'+

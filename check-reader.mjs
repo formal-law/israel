@@ -13,8 +13,8 @@ const {lexicon,reading,alternatives,sentence,groundSentences}=await load('hebrew
 const {matchesClause}=await load('layout.js');
 const {vocabularyFor}=await load('terms.js');
 const {cardinality,reviewJoins}=await load('keys.mjs');
-const {compoundInputs}=await load('distinctions.mjs');
-let flagged=0, documents=0;
+const {reviewInputs}=await load('distinctions.mjs');
+let positional=0, positionalDocs=0, flagged=0, documents=0;
 let inflected=0, mentions=0, quantified=0;
 function checkMentions(node,origin){
   if(!origin.syntax)return;
@@ -43,7 +43,24 @@ for(const book of index.books)for(const edition of book.editions){
   assert.equal(doc.relations.length,edition.rules);
   const keys=new Set(doc.sections.map(s=>s.id));
   const names=new Map([...doc.inputs,...doc.relations].map(r=>[r.name,r]));
-  const found=compoundInputs(doc,['או']);
+  const {compounds:found,positions}=reviewInputs(doc,['או']);
+  const repeated=doc.inputs.filter(i=>i.roles.some(([name,sort],j)=>
+    !name&&i.roles.some(([,s],k)=>k!==j&&sort===s)));
+  assert.deepEqual([...positions.keys()],repeated.map(r=>r.name));
+  if(edition===book.editions.at(-1)&&positions.size){positional+=positions.size;positionalDocs++}
+  const occurrences=new Map();
+  function checkUses(node,env){
+    occurrences.clear();
+    printer(words,([,id,args])=>{
+      const hit=positions.get(id);
+      if(hit){
+        const n=occurrences.get(id)||0;
+        assert(hit.uses.some(u=>u.args===args&&u.occurrence===n));
+        occurrences.set(id,n+1);
+      }
+      return 1;
+    })(node,env);
+  }
   const counts=new Map(doc.inputs.filter(i=>i.name.includes('_או_')).map(i=>[i.name,0]));
   assert.deepEqual([...found.keys()],[...counts.keys()]);
   if(edition===book.editions.at(-1)&&found.size){flagged+=found.size;documents++}
@@ -137,16 +154,17 @@ for(const book of index.books)for(const edition of book.editions){
       shortened+=calls.length;
     }else assert.equal(calls.length,0);
     max=Math.max(max,r.clauses.length);
-    if(r.coverage)assert(print(r.coverage,r.roles));
+    if(r.coverage){assert(print(r.coverage,r.roles));if(positions.size)checkUses(r.coverage,r.roles)}
     for(const c of r.clauses){
       assert(c.sections.every(id=>keys.has(id)));
       assert(print(c.body,r.roles.concat(c.witnesses)));
+      if(positions.size)checkUses(c.body,r.roles.concat(c.witnesses));
       clauses++;
     }
     rules++;
   }
-  for(const q of doc.assumptions)assert(print(q,[]));
+  for(const q of doc.assumptions){assert(print(q,[]));if(positions.size)checkUses(q,[])}
   for(const [key,n] of counts)assert.equal(found.get(key).uses.length,n,key);
   editions++;
 }
-console.log({quantified,inflected,mentions,definite,calendar,joinPairs,jointKeys,flagged,documents,editions,rules,clauses,local,external,max,comparisons,bound,grouped,grounds,factored,shortened});
+console.log({positional,positionalDocs,quantified,inflected,mentions,definite,calendar,joinPairs,jointKeys,flagged,documents,editions,rules,clauses,local,external,max,comparisons,bound,grouped,grounds,factored,shortened});
