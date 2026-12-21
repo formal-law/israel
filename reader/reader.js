@@ -1,4 +1,6 @@
 import {printer, escape as esc, name, bindings} from './structure.js';
+import {lexicon, reading} from './hebrew.js';
+import {terms} from './terms.js';
 import {words, mode} from './he.js';
 
 const $ = id => document.getElementById(id);
@@ -14,6 +16,7 @@ const pageSize = 30;
 const bySection = new Map();
 const ordering = r=>r.clauses.reduce((best,c)=>Math.min(best,...c.sections.map(k=>bySection.get(k).order)),Infinity);
 function prepare(data){
+  lex=vocabulary(data);
   bySection.clear();
   data.sections.forEach((item,order)=>bySection.set(item.id,{order,item,rules:new Set()}));
   for(const r of data.relations){
@@ -24,7 +27,9 @@ function prepare(data){
 }
 
 let index, books, current, doc, edition, view, serial=0, calls=[], relations, inputs;
-let page=0;
+let page=0, lex;
+const fluent=()=>$('style').value!=='explicit';
+const vocabulary=data=>lexicon(data,$('style').value==='reading'?terms[data.id]:undefined);
 function toggle(closed){
   document.body.classList.toggle('closed',closed);
   $('toggle').setAttribute('aria-expanded',String(!closed));
@@ -40,7 +45,7 @@ dialog.addEventListener('click',e=>{
   if(e.target.closest('a'))dialog.close();
 });
 $('info').onclick=()=>info('<h2>על המהדורה</h2>'+
-  '<p>הכללים מוצגים ישירות ממבנה הפורמליזציה. שמות המושגים לקוחים מן הקוד ורווחים מחליפים קווים תחתיים. האותיות בסוגריים מזהות את המשתתפים בכל תנאי.</p>'+
+  '<p>הכללים מוצגים ישירות ממבנה הפורמליזציה. בנוסח הקריאה, כאשר כל התנאים מתייחסים לאותם משתתפים באותו סדר, הם מוזכרים פעם אחת. בחלק מהמקרים מילון עברי מספק את שמות המושגים ואת הטיותיהם. בחרו ״ללא מילון״ כדי לראות את סידור התנאים בלי אוצר המילים המקומי, או ״מפורש״ כדי לראות את השמות וכל המשתתפים שבקוד.</p>'+
   '<p>לחיצה על מושג מציגה את התפקידים והקישור להגדרה. ההדגשה מבחינה בין מושגים לבין פעולות לוגיות. חלופות לאותה הגדרה מוצגות בנפרד.</p>'+
   '<p>זו קריאה מחקרית. התצוגה אינה בודקת שהכללים ניתנים להרצה או שהמודל שלם. תאריך הפרסום אינו בהכרח מועד התחילה.</p>'+
   '<p>גרסת המאגר <bdi>'+esc(index.pin.slice(0,12))+'</bdi></p>'+
@@ -92,8 +97,11 @@ function reveal(key){
     const slot=field?(field[0]?name(field[0])+' · ':'')+name(field[1]):'ארגומנט '+(i+1);
     return '<li>'+slot+' ← '+name(x)+' ('+(kind==='value'?'ערך קבוע':name(env.get(x)||'תפקיד'))+')</li>';
   });
-  info('<h2>'+name(label)+'</h2><p>'+(r?'מושג מוגדר · '+r.clauses.length+' חלופות':input?mode[input.mode]:'הפניה חיצונית. במסמך זה אין הגדרה מקומית.')+
+  const phrase=document.querySelector('[data-call="'+key+'"]').textContent;
+  info('<h2>'+esc(phrase)+'</h2><p>'+(r?'מושג מוגדר · '+r.clauses.length+' חלופות':input?mode[input.mode]:'הפניה חיצונית. במסמך זה אין הגדרה מקומית.')+
     '</p><code>'+esc(label+'('+args.map(([kind,x])=>kind==='value'?'@'+x:x).join(', ')+')')+'</code>'+
+    (phrase!==label&&fluent()?'<small>הניסוח מוצג במקום הקריאה המלאה שלעיל. סדר התפקידים נשמר.</small>':'')+
+    (input&&label.includes('_או_')?'<p>זהו נתון אחד. המילה ״או״ היא חלק משמו.</p>':'')+
     (slots.length?'<ol>'+slots.join('')+'</ol>':'')+
     (other?'<p>חוק קשור: '+other+'</p>':'')+
     (target?'<a href="'+esc(url(r?'rules':'inputs',{rule:label}))+'">'+(r?'מעבר להגדרה':'מעבר לנתון')+' ←</a>':''));
@@ -104,10 +112,18 @@ function register(node,context){
 }
 const expr=printer(words,register);
 function heading(r){
-  return name(r.name)+(r.roles.length?' <span class="args">('+bindings(r.roles)+')</span>':'');
+  return name(fluent()?lex.term(r.name):r.name)+(r.roles.length?' <span class="args">('+bindings(r.roles)+')</span>':'');
 }
 function rule(r){
   const variable=r.roles;
+  const text=fluent()&&reading(r,lex,register);
+  if(text){
+    const c=r.clauses[0];
+    const title='<a class="head" href="'+esc(url('code',{section:r.line}))+'" title="'+esc(r.name)+'">״'+name(lex.term(r.name))+'״</a>';
+    const cite=c.sections.length?'<a class="citation" title="'+esc(c.label)+'" href="'+esc(url('text',{section:c.sections[0]}))+'">סעיף '+esc(c.label.split(' ')[0])+'</a>':'<small>'+esc(c.label)+'</small>';
+    return '<div class="definition">'+title+' – '+text+(text.endsWith('</ol>')?'':'.')+
+      (c.sections.length===1&&c.label.split(' ')[0]===c.sections[0]?'':' '+cite)+'</div>';
+  }
   const clauses=r.clauses.map((c,i)=>{
     const citation=c.sections.length
       ? '<a class="citation" title="'+esc(c.label)+'" href="'+esc(url('text',{section:c.sections[0]}))+'">סעיף <bdi>'+esc(c.label.split(' ')[0])+'</bdi></a>'
@@ -144,7 +160,7 @@ function render(target){
     rows=doc.source.split('\n').map((line,i)=>({line,id:String(i+1)}));
     html=r=>'<pre><small>'+r.id+'　</small>'+esc(r.line)+'</pre>';
   }
-  if(q)rows=rows.filter(r=>norm(JSON.stringify(r)).includes(q));
+  if(q)rows=rows.filter(r=>norm(JSON.stringify(r)).includes(q)||(r.name&&norm(lex.term(r.name)).includes(q)));
   const pos=target?rows.findIndex(r=>(r.name||r.id)===target):-1;
   if(target&&pos<0){$('page').textContent='הפריט לא נמצא בנוסח זה';return}
   if(pos>=0)page=Math.floor(pos/pageSize);
@@ -164,16 +180,21 @@ function render(target){
   $('page').innerHTML=nav+'<article class="'+view+'"><h1>'+esc(title(edition))+'</h1>'+extra+body+
     (!body?'<p>אין תוצאות</p>':'')+'</article>'+nav;
   for(const a of document.querySelectorAll('[data-call]')){
-    const label=calls[a.dataset.call].node[1];
+    const [,label,args]=calls[a.dataset.call].node;
     if(relations.has(label)||inputs.has(label))a.href=url(relations.has(label)?'rules':'inputs',{rule:label});
     else {a.href=url('code');a.classList.add('external')}
-    a.title=label;
+    a.title=label+'('+args.map(([kind,x])=>kind==='value'?'@'+x:x).join(', ')+')';
   }
   if($('target'))$('target').scrollIntoView();
 }
 $('page').onclick=e=>{
   const a=e.target.closest('[data-call]');
   if(a&&!e.ctrlKey&&!e.metaKey){e.preventDefault();reveal(a.dataset.call)}
+};
+$('style').onchange=()=>{
+  if(!doc)return;
+  lex=vocabulary(doc);
+  render();
 };
 $('highlight').onclick=()=>{
   const on=$('page').classList.toggle('show');
@@ -238,6 +259,7 @@ async function route(){
     relations=new Map(doc.relations.map(r=>[r.name,r]));
     inputs=new Map(doc.inputs.map(r=>[r.name,r]));
   }
+  $('style').hidden=!['rules','inputs'].includes(view);
   $('filter').value=args.get('q')||'';
   page=Math.max(1,parseInt(args.get('p'),10)||1)-1;
   render(args.get('section')||args.get('rule')||section);

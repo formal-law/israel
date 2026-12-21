@@ -84,7 +84,8 @@ def build(destination,law,lexicon):
     for asset in (ROOT/'reader').iterdir():
         if asset.suffix in {'.js','.html','.css','.ttf'} or asset.name=='OFL.txt':
             shutil.copyfile(asset,destination/asset.name)
-    shutil.copyfile(ROOT.parent/'reader/register/structure.js',destination/'structure.js')
+    for script in ['structure.js','hebrew.js']:
+        shutil.copyfile(ROOT.parent/'reader/register'/script,destination/script)
     (destination/'index.json').write_bytes(encode(index))
     print(len(books),'documents',len(tasks),'editions')
 

@@ -20,7 +20,7 @@ async function check(browser, root){
   await page.locator('#target').waitFor();
   assert(page.url().endsWith(target));
   await page.goto(root+'#lost?view=rules&rule=בעל_האבידה');
-  await page.locator('#target h2 a').filter({hasText:'בעל האבידה'}).click();
+  await page.locator('#target .head').filter({hasText:'בעל האבידה'}).click();
   await page.locator('article.code #target').waitFor();
   assert((await page.locator('#target').innerText()).includes('הגדרה בעל_האבידה'));
   await page.goto(root+'#lost/2');
@@ -42,6 +42,24 @@ async function check(browser, root){
   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
   await page.locator('.browse a').first().click();
   await page.waitForURL('**/*p=2*');
+  await page.goto(root+'#il2000289');
+  await page.locator('.definition').filter({hasText:'חברת חוץ'}).first().waitFor();
+  const company=page.locator('.definition').filter({hasText:'חברה ציבורית'}).first();
+  assert.equal(await company.locator('li').count(),3);
+  assert(!(await company.innerText()).includes('חב01'));
+  await page.selectOption('#style','explicit');
+  assert((await page.locator('article').innerText()).includes('חב01ציבורית'));
+  await page.selectOption('#style','reading');
+  await page.goto(root+'#il2000297');
+  const operator=page.locator('.definition').filter({hasText:'״עוסק״'}).first();
+  await operator.waitFor();
+  assert.equal(await operator.locator('li').count(),3);
+  await operator.locator('li').nth(1).locator('.predicate').click();
+  assert((await page.locator('dialog code').innerText()).includes('מחזיק_או_שולט(א, ע)'));
+  assert.equal(await page.locator('dialog li').count(),2);
+  await page.locator('#close').click();
+  await page.selectOption('#style','plain');
+  assert.equal(await operator.locator('li').count(),3);
   assert.deepEqual(errors,[]);
   console.log('Register, role inspection, source links, historical edition, mobile and pagination passed.');
 }

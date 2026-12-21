@@ -9,6 +9,10 @@ const root=resolve(process.argv[2]);
 const load=file=>import(pathToFileURL(resolve(root,file)));
 const {printer}=await load('structure.js');
 const {words}=await load('he.js');
+const {lexicon,reading}=await load('hebrew.js');
+const {terms}=await load('terms.js');
+let factored=0, shortened=0;
+
 const index=JSON.parse(readFileSync(resolve(root,'index.json')));
 let editions=0, rules=0, clauses=0, local=0, external=0, max=0;
 for(const book of index.books)for(const edition of book.editions){
@@ -21,6 +25,8 @@ for(const book of index.books)for(const edition of book.editions){
   assert.equal(doc.relations.length,edition.rules);
   const keys=new Set(doc.sections.map(s=>s.id));
   const names=new Map([...doc.inputs,...doc.relations].map(r=>[r.name,r]));
+  const lex=lexicon(doc,terms[doc.id]);
+  const automatic=lexicon(doc);
   const print=printer(words,([,name,args],env)=>{
     const rel=names.get(name);
     if(rel){
@@ -31,6 +37,24 @@ for(const book of index.books)for(const edition of book.editions){
     return 1;
   });
   for(const r of doc.relations){
+    const calls=[];
+    const wording=reading(r,lex,(node,env)=>{
+      assert.equal(env,r.roles);
+      calls.push(node);
+      return calls.length;
+    });
+    if(wording){
+      const original=[];
+      const record=printer(words,node=>original.push(node));
+      record(r.clauses[0].body,r.roles);
+      assert.deepEqual(calls,original,r.name);
+      const withoutTerms=[];
+      assert(reading(r,automatic,n=>withoutTerms.push(n)));
+      assert.deepEqual(withoutTerms,original,r.name);
+      assert.equal(wording.split('data-call=').length-1,calls.length);
+      factored++;
+      shortened+=calls.length;
+    }else assert.equal(calls.length,0);
     max=Math.max(max,r.clauses.length);
     if(r.coverage)assert(print(r.coverage,r.roles));
     for(const c of r.clauses){
@@ -43,4 +67,4 @@ for(const book of index.books)for(const edition of book.editions){
   for(const q of doc.assumptions)assert(print(q,[]));
   editions++;
 }
-console.log({editions,rules,clauses,local,external,max});
+console.log({editions,rules,clauses,local,external,max,factored,shortened});
