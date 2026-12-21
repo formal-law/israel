@@ -84,6 +84,16 @@ async function check(browser, root){
   assert((await atomic.evaluate(a=>getComputedStyle(a,'::after').content)).includes('נתון אחד'));
   await atomic.click();
   assert((await page.locator('dialog code').innerText()).includes('חומרה_או_נסיבות_מצדיקות'));
+  await page.locator('dialog a').click();
+  await page.locator('#target .uses summary').click();
+  assert.equal(await page.locator('#target .uses code').innerText(),'חומרה_או_נסיבות_מצדיקות');
+  await page.locator('.audit a').click();
+  await page.locator('.audit p').waitFor();
+  assert.equal(await page.locator('.inputs section:not(:has(.uses))').count(),0);
+  const review=page.locator('.uses').filter({hasText:'חומרה_או_נסיבות_מצדיקות'});
+  await review.locator('summary').click();
+  await review.locator('a[href*="'+encodeURIComponent('תקרה_מוגדלת_מאתיים_אלף_לפני_הצמדה')+'"]').first().click();
+  await atomic.waitFor();
   assert.deepEqual(errors,[]);
   console.log('Register, role inspection, source links, historical edition, mobile and pagination passed.');
 }

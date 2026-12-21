@@ -27,3 +27,10 @@ The initial vocabulary in `reader/terms.js` covers selected predicates in the Co
 For mixed signatures the reader can use lexical patterns with numbered slots. Highlighting identifies an input whose name includes the word ״או״. Such a name can be appropriate for an assessment supplied as a whole. If each alternative needs separate findings, the formalization needs separate calls and a disjunction. Changing a Hebrew phrase cannot introduce that distinction.
 
 In the seating example, the exclusions for the guard are separate negative calls on the same case. The increased ceiling instead depends on one open assessment involving severity or circumstances. Neither consideration can be varied independently in that edition. Describing a factor as something the court considers and asking whether it justifies a particular result are different modeling choices.
+
+Under נתונים, select נתונים ששמם כולל ״או״ to inspect inputs with a possible
+internal distinction. Expand an entry to see its identifier and follow its
+direct uses. A logical disjunction enclosing a call is marked separately.
+The input still supplies a single answer per tuple. The review uses the
+sibling lawbook-tools module on the selected edition and leaves the text
+and formalization unchanged.

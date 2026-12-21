@@ -11,6 +11,8 @@ const {printer}=await load('structure.js');
 const {words}=await load('he.js');
 const {lexicon,reading}=await load('hebrew.js');
 const {terms}=await load('terms.js');
+const {compoundInputs}=await load('distinctions.mjs');
+let flagged=0, documents=0;
 let factored=0, shortened=0;
 
 const index=JSON.parse(readFileSync(resolve(root,'index.json')));
@@ -25,9 +27,14 @@ for(const book of index.books)for(const edition of book.editions){
   assert.equal(doc.relations.length,edition.rules);
   const keys=new Set(doc.sections.map(s=>s.id));
   const names=new Map([...doc.inputs,...doc.relations].map(r=>[r.name,r]));
+  const found=compoundInputs(doc,['או']);
+  const counts=new Map(doc.inputs.filter(i=>i.name.includes('_או_')).map(i=>[i.name,0]));
+  assert.deepEqual([...found.keys()],[...counts.keys()]);
+  if(edition===book.editions.at(-1)&&found.size){flagged+=found.size;documents++}
   const lex=lexicon(doc,terms[doc.id]);
   const automatic=lexicon(doc);
   const print=printer(words,([,name,args],env)=>{
+    if(counts.has(name))counts.set(name,counts.get(name)+1);
     const rel=names.get(name);
     if(rel){
       assert.equal(args.length,rel.roles.length,book.id+' '+name);
@@ -65,6 +72,7 @@ for(const book of index.books)for(const edition of book.editions){
     rules++;
   }
   for(const q of doc.assumptions)assert(print(q,[]));
+  for(const [key,n] of counts)assert.equal(found.get(key).uses.length,n,key);
   editions++;
 }
-console.log({editions,rules,clauses,local,external,max,factored,shortened});
+console.log({flagged,documents,editions,rules,clauses,local,external,max,factored,shortened});
