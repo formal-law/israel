@@ -1,6 +1,6 @@
 import {compoundInputs} from './distinctions.mjs';
 import {printer, escape as esc, name, bindings} from './structure.js';
-import {lexicon, reading} from './hebrew.js';
+import {lexicon, reading, alternatives} from './hebrew.js';
 import {terms} from './terms.js';
 import {words, mode} from './he.js';
 
@@ -102,6 +102,7 @@ function reveal(key){
   const phrase=document.querySelector('[data-call="'+key+'"]').textContent;
   info('<h2>'+esc(phrase)+'</h2><p>'+(r?'מושג מוגדר · '+r.clauses.length+' חלופות':input?mode[input.mode]:'הפניה חיצונית. במסמך זה אין הגדרה מקומית.')+
     '</p><code>'+esc(label+'('+args.map(([kind,x])=>kind==='value'?'@'+x:x).join(', ')+')')+'</code>'+
+    (origin?.ground?'<p>חלופה: '+esc(origin.ground)+'</p>':'')+
     (origin?.negative?'<p>התנאי מופיע בשלילה. כדי לברר אם הוא הכרחי, יש לבדוק את החלופות בכלל.</p>':'')+
     (phrase!==label&&fluent()?'<small>התפקידים מוצגים להלן לפי סדרם בקוד.</small>':'')+
     (compounds.has(label)?'<p>הפורמליזציה דורשת נתון אחד. המילה ״או״ מופיעה בשם הנתון. אין כאן שני תנאים שאפשר לבחון בנפרד.</p>':'')+
@@ -117,22 +118,38 @@ const expr=printer(words,register);
 function heading(r){
   return name(fluent()?lex.term(r.name):r.name)+(r.roles.length?' <span class="args">('+bindings(r.roles)+')</span>':'');
 }
+function cite(c){
+  if(!c.sections.length)return '<small>'+esc(c.label)+'</small>';
+  const marker=c.label.split(' ')[0];
+  return c.sections.map(id=>{
+    const display=c.sections.length===1?marker:id;
+    return '<a class="citation" title="'+esc(c.label)+'" href="'+
+      esc(url('text',{section:id}))+'">סעיף <bdi>'+esc(display)+'</bdi></a>';
+  }).join(' ');
+}
 function rule(r){
   const variable=r.roles;
+  const title='<a class="head" href="'+esc(url('code',{section:r.line}))+'" title="'+esc(r.name)+'">״'+name(lex.term(r.name))+'״</a>';
+  const groups=fluent()&&alternatives(r,lex,(node,env,origin)=>
+    register(node,env,{...origin,ground:r.clauses[origin.clause].label}));
+  if(groups){
+    const items=groups.items.map((body,i)=>{
+      const c=r.clauses[i];
+      const detail=c.sections.length?'<small class="ground-label">'+esc(c.label)+'</small>':'';
+      return '<li data-ground="'+i+'">'+body+' '+cite(c)+detail+'</li>';
+    });
+    return '<div class="definition">'+title+' – '+groups.lead+':<ol class="grounds">'+items.join('')+'</ol></div>';
+  }
   const text=fluent()&&reading(r,lex,register);
   if(text){
     const c=r.clauses[0];
-    const title='<a class="head" href="'+esc(url('code',{section:r.line}))+'" title="'+esc(r.name)+'">״'+name(lex.term(r.name))+'״</a>';
-    const cite=c.sections.length?'<a class="citation" title="'+esc(c.label)+'" href="'+esc(url('text',{section:c.sections[0]}))+'">סעיף '+esc(c.label.split(' ')[0])+'</a>':'<small>'+esc(c.label)+'</small>';
     return '<div class="definition">'+title+' – '+text+(text.endsWith('</ol>')?'':'.')+
-      (c.sections.length===1&&c.label.split(' ')[0]===c.sections[0]?'':' '+cite)+'</div>';
+      (c.sections.length===1&&c.label.split(' ')[0]===c.sections[0]?'':' '+cite(c))+'</div>';
   }
   const clauses=r.clauses.map((c,i)=>{
-    const citation=c.sections.length
-      ? '<a class="citation" title="'+esc(c.label)+'" href="'+esc(url('text',{section:c.sections[0]}))+'">סעיף <bdi>'+esc(c.label.split(' ')[0])+'</bdi></a>'
-      : '<small>'+esc(c.label)+'</small>';
+    const citation=cite(c);
     const witnesses=c.witnesses.length?(c.witnesses.length===1?'קיים ':'קיימים ')+bindings(c.witnesses)+' כך שמתקיים ':'';
-    return '<p>'+citation+' '+(i?'או אם ':'אם ')+witnesses+
+    return '<p data-ground="'+i+'">'+citation+' '+(i?'או אם ':'אם ')+witnesses+
       expr(c.body,variable.concat(c.witnesses))+'.</p>';
   });
   return '<h2><a class="head" href="'+esc(url('code',{section:r.line}))+'" title="לקוד ההגדרה">'+heading(r)+'</a></h2>'+(r.coverage?'<p>תחום ההגדרה: '+expr(r.coverage,variable)+'</p>':'')+clauses.join('');
@@ -143,7 +160,7 @@ function usage(r){
   const links=entry.uses.map(u=>{
     const assumption=u.assumption!==undefined;
     const label=assumption?'הנחה '+(u.assumption+1):u.relation;
-    const link=url(assumption?'inputs':'rules',{rule:label});
+    const link=url(assumption?'inputs':'rules',{rule:label,...(u.clause===undefined?{}:{ground:u.clause})});
     const note=u.coverage?'תחום ההגדרה':u.label;
     const outer=u.path.some(([op])=>op==='or');
     return '<li><a href="'+esc(link)+'">'+name(fluent()&&!assumption?lex.term(label):label)+'</a>'+
@@ -212,7 +229,13 @@ function render(target){
     if(compounds.has(label))a.classList.add('compound');
     a.title=(calls[a.dataset.call].origin?.negative?'שלילה · ':'')+(a.classList.contains('compound')?'נתון אחד · ':'')+label+'('+args.map(([kind,x])=>kind==='value'?'@'+x:x).join(', ')+')';
   }
-  if($('target'))$('target').scrollIntoView();
+  const targetRow=$('target');
+  if(targetRow){
+    const index=new URLSearchParams(location.hash.split('?')[1]).get('ground');
+    const item=view==='rules'&&/^\d+$/.test(index)&&targetRow.querySelector('[data-ground="'+index+'"]');
+    if(item)item.classList.add('selected-ground');
+    (item||targetRow).scrollIntoView();
+  }
 }
 $('page').onclick=e=>{
   const a=e.target.closest('[data-call]');
@@ -221,7 +244,8 @@ $('page').onclick=e=>{
 $('style').onchange=()=>{
   if(!doc)return;
   lex=vocabulary(doc);
-  render();
+  const args=new URLSearchParams(location.hash.split('?')[1]);
+  render($('target')?args.get('rule'):null);
 };
 $('highlight').onclick=()=>{
   const on=$('page').classList.toggle('show');

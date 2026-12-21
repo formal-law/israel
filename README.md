@@ -34,3 +34,10 @@ direct uses. A logical disjunction enclosing a call is marked separately.
 The input still supplies a single answer per tuple. The review uses the
 sibling lawbook-tools module on the selected edition and leaves the text
 and formalization unchanged.
+
+For a rule with separate grounds, the reading can list each alternative
+with its own citation. Enable highlighting to see the exact clause labels.
+Input uses link to the relevant clause with a zero-based `ground` parameter
+in that edition. The number identifies a position within the rule, so pin
+the edition when citing a historical ground. A subsection citation can link
+to a whole section when the source only has section anchors.

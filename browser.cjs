@@ -106,6 +106,30 @@ async function check(browser, root){
     assert((await page.locator('dialog').innerText()).includes('מופיע בשלילה'));
     await page.locator('#close').click();
   }
+  await page.goto(root+'#assignment?rule=הפטר&ground=1');
+  const alternatives=page.locator('#target .grounds>li');
+  await page.locator('.selected-ground').waitFor();
+  assert.equal(await alternatives.count(),2);
+  assert.deepEqual(await alternatives.locator('.citation bdi').allTextContents(),['2(ב)','2(ג)']);
+  const second=page.locator('#target .selected-ground');
+  assert((await second.innerText()).includes('לפחות אחד'));
+  await second.locator('.predicate').first().click();
+  assert((await page.locator('dialog').innerText()).includes('2(ג)'));
+  await page.locator('#close').click();
+  await page.selectOption('#style','explicit');
+  assert.equal(await second.evaluate(el=>el.tagName),'P');
+  await page.selectOption('#style','reading');
+  assert.equal(await second.evaluate(el=>el.tagName),'LI');
+  await second.locator('.citation').click();
+  await page.locator('article.text #target').waitFor();
+  assert(page.url().endsWith('section=2'));
+  await page.goto(root+'#excise?rule=בוטל_בחוק_זה');
+  await page.locator('#target .grounds .constant').first().waitFor();
+  assert.equal(await page.locator('#target .grounds .constant').count(),4);
+  assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+  await page.selectOption('#style','explicit');
+  assert.equal(await page.locator('article .grounds').count(),0);
+  assert((await page.locator('article').innerText()).includes('='));
   assert.deepEqual(errors,[]);
   console.log('Register, role inspection, source links, historical edition, mobile and pagination passed.');
 }

@@ -9,11 +9,11 @@ const root=resolve(process.argv[2]);
 const load=file=>import(pathToFileURL(resolve(root,file)));
 const {printer}=await load('structure.js');
 const {words}=await load('he.js');
-const {lexicon,reading}=await load('hebrew.js');
+const {lexicon,reading,alternatives}=await load('hebrew.js');
 const {terms}=await load('terms.js');
 const {compoundInputs}=await load('distinctions.mjs');
 let flagged=0, documents=0;
-let factored=0, shortened=0;
+let grouped=0, grounds=0, factored=0, shortened=0;
 
 const index=JSON.parse(readFileSync(resolve(root,'index.json')));
 let editions=0, rules=0, clauses=0, local=0, external=0, max=0;
@@ -44,6 +44,22 @@ for(const book of index.books)for(const edition of book.editions){
     return 1;
   });
   for(const r of doc.relations){
+    const sites=[];
+    const groups=alternatives(r,lex,(node,env,origin)=>{
+      assert.equal(env,r.roles);
+      return sites.push([origin.clause,node]);
+    });
+    if(groups){
+      const expected=[];
+      assert.equal(groups.items.length,r.clauses.length);
+      r.clauses.forEach((c,i)=>{
+        printer(words,node=>expected.push([i,node]))(c.body,r.roles);
+        assert.equal(groups.items[i].split('data-call=').length-1,expected.filter(([j])=>i===j).length);
+      });
+      assert.deepEqual(sites,expected,r.name);
+      grouped++;
+      grounds+=groups.items.length;
+    }else assert.equal(sites.length,0);
     const calls=[];
     const wording=reading(r,lex,(node,env)=>{
       assert.equal(env,r.roles);
@@ -75,4 +91,4 @@ for(const book of index.books)for(const edition of book.editions){
   for(const [key,n] of counts)assert.equal(found.get(key).uses.length,n,key);
   editions++;
 }
-console.log({flagged,documents,editions,rules,clauses,local,external,max,factored,shortened});
+console.log({flagged,documents,editions,rules,clauses,local,external,max,grouped,grounds,factored,shortened});
