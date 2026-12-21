@@ -214,7 +214,7 @@ function rule(r){
       const detail=c.sections.length?'<small class="ground-label">'+esc(c.label)+'</small>':'';
       return '<li data-ground="'+i+'">'+body+' '+cite(c)+detail+'</li>';
     });
-    return '<div class="definition">'+title+' – '+groups.lead+':<ol class="grounds">'+items.join('')+'</ol></div>';
+    return '<div class="definition">'+title+' – '+groups.lead+':<ol class="grounds">'+items.join('')+'</ol>'+signature(r)+'</div>';
   }
   const text=fluent()&&reading(r,lex,register,annotate);
   if(text){
@@ -324,7 +324,8 @@ function render(target){
       const i=Number(part.dataset.argument);
       part.title=label+' · ארגומנט '+(i+1)+' · '+args[i][1];
       const {identities,slots}=calls[a.dataset.call].origin;
-      part.dataset.binding=(identities??slots)[i];
+      const slot=(identities??slots)[i];
+      if(slot!==null)part.dataset.binding=slot;
     }
     a.title=(calls[a.dataset.call].origin?.negative?'שלילה · ':'')+(a.classList.contains('compound')?'נתון אחד · ':'')+label+'('+args.map(([kind,x])=>kind==='value'?'@'+x:x).join(', ')+')';
   }

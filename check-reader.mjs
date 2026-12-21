@@ -17,14 +17,18 @@ const {reviewInputs}=await load('distinctions.mjs');
 let positional=0, positionalDocs=0, flagged=0, documents=0;
 let inflected=0, mentions=0, quantified=0;
 function checkMentions(node,origin){
-  if(!origin.syntax)return;
-  inflected++;
+  if(!origin.mentions)return;
+  if(origin.syntax){
+    inflected++;
+    assert(node[2][origin.syntax.subject]);
+    assert(origin.syntax.word);
+  }
   assert.equal(origin.mentions.length,node[2].length);
-  assert(node[2][origin.syntax.subject]);
-  assert(origin.syntax.word);
   for(const [position,text] of origin.mentions.entries()){
     assert.equal(typeof text,'string');
-    assert.equal(!text,origin.syntax.relative&&position===origin.syntax.subject);
+    const implicit=origin.implicit===position||!!origin.syntax?.relative&&position===origin.syntax.subject;
+    assert.equal(!text,implicit);
+    if(node[2][position][0]==='value')assert(text);
     if(text)mentions++;
   }
 }
@@ -93,15 +97,14 @@ for(const book of index.books)for(const edition of book.editions){
     }
     const sites=[];
     const groups=alternatives(r,lex,(node,env,origin)=>{
-      assert.equal(env,r.roles);
       checkMentions(node,origin);
-      return sites.push([origin.clause,node]);
+      return sites.push([origin.clause,node,env]);
     });
     if(groups){
       const expected=[];
       assert.equal(groups.items.length,r.clauses.length);
       r.clauses.forEach((c,i)=>{
-        printer(words,node=>expected.push([i,node]))(c.body,r.roles);
+        printer(words,(node,env)=>expected.push([i,node,env]))(c.body,r.roles.concat(c.witnesses));
         assert.equal(groups.items[i].split('data-call=').length-1,expected.filter(([j])=>i===j).length);
       });
       assert.deepEqual(sites,expected,r.name);
@@ -120,8 +123,9 @@ for(const book of index.books)for(const edition of book.editions){
       }
       if(origin.references){
         bound++;
-        assert.deepEqual(origin.slots.map(i=>env[i][0]),node[2].map(a=>a[1]));
-        assert.deepEqual(origin.witnesses,origin.slots.map(i=>i>=r.roles.length));
+        assert.deepEqual(origin.slots.map(i=>i===null?null:env[i][0]),
+          node[2].map(([tag,v])=>tag==='role'?v:null));
+        assert.deepEqual(origin.witnesses,origin.slots.map(i=>i!==null&&i>=r.roles.length));
       }
       calls.push(node);
       return calls.length;
