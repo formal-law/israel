@@ -97,7 +97,9 @@ function reveal(key){
   const slots=args.map(([kind,x],i)=>{
     const field=target?.roles[i];
     const slot=field?(field[0]?name(field[0])+' · ':'')+name(field[1]):'ארגומנט '+(i+1);
-    return '<li>'+slot+' ← '+name(x)+' ('+(kind==='value'?'ערך קבוע':name(env.get(x)||'תפקיד'))+')</li>';
+    const reference=origin?.references?.[i];
+    const note=reference?' · '+name(reference)+(origin.witnesses[i]?' (משתנה קיומי)':' (בכותרת הכלל)'):'';
+    return '<li>'+slot+' ← '+name(x)+' ('+(kind==='value'?'ערך קבוע':name(env.get(x)||'תפקיד'))+')'+note+'</li>';
   });
   const phrase=document.querySelector('[data-call="'+key+'"]').textContent;
   info('<h2>'+esc(phrase)+'</h2><p>'+(r?'מושג מוגדר · '+r.clauses.length+' חלופות':input?mode[input.mode]:'הפניה חיצונית. במסמך זה אין הגדרה מקומית.')+
@@ -121,7 +123,7 @@ function heading(r){
 function cite(c){
   if(!c.sections.length)return '<small>'+esc(c.label)+'</small>';
   const marker=c.label.split(' ')[0];
-  return c.sections.map(id=>{
+  return [...new Set(c.sections)].map(id=>{
     const display=c.sections.length===1?marker:id;
     return '<a class="citation" title="'+esc(c.label)+'" href="'+
       esc(url('text',{section:id}))+'">סעיף <bdi>'+esc(display)+'</bdi></a>';

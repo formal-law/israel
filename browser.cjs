@@ -130,6 +130,25 @@ async function check(browser, root){
   await page.selectOption('#style','explicit');
   assert.equal(await page.locator('article .grounds').count(),0);
   assert((await page.locator('article').innerText()).includes('='));
+  await page.selectOption('#style','reading');
+  await page.goto(root+'#lost?rule=חובת_מסירה_למחזיק');
+  const request=page.locator('#target .predicate').filter({hasText:'אדם ב׳ דרש מאדם א׳'});
+  await request.click();
+  assert.equal(await page.locator('dialog code').innerText(),'דרש_מאדם(מ, ב, א)');
+  assert((await page.locator('dialog li').nth(1).innerText()).includes('אדם ב׳'));
+  await page.locator('#close').click();
+  await page.selectOption('#style','plain');
+  assert((await page.locator('#target').innerText()).includes('נכס, אדם ב׳, אדם א׳'));
+  await page.selectOption('#style','reading');
+  await page.goto(root+'#lost?rule=חובת_הודעה_למחזיק');
+  await page.locator('#target').filter({hasText:'אין זהות בין אדם א׳ לבין אדם ב׳'}).waitFor();
+  await page.goto(root+'#lost?rule=השיב_המוצא');
+  await page.locator('#target .predicate').filter({hasText:'אדם א׳ השיב את הנכס לאדם ב׳'}).click();
+  assert.equal(await page.locator('dialog li').filter({hasText:'משתנה קיומי'}).count(),2);
+  await page.locator('#close').click();
+  await page.goto(root+'#lost?rule=המוצא_הודיע_למשטרה');
+  await page.locator('#target').filter({hasText:'אדם זה דיווח למשטרה על הנכס'}).waitFor();
+  assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
   assert.deepEqual(errors,[]);
   console.log('Register, role inspection, source links, historical edition, mobile and pagination passed.');
 }

@@ -13,7 +13,7 @@ const {lexicon,reading,alternatives}=await load('hebrew.js');
 const {terms}=await load('terms.js');
 const {compoundInputs}=await load('distinctions.mjs');
 let flagged=0, documents=0;
-let grouped=0, grounds=0, factored=0, shortened=0;
+let bound=0, grouped=0, grounds=0, factored=0, shortened=0;
 
 const index=JSON.parse(readFileSync(resolve(root,'index.json')));
 let editions=0, rules=0, clauses=0, local=0, external=0, max=0;
@@ -61,15 +61,20 @@ for(const book of index.books)for(const edition of book.editions){
       grounds+=groups.items.length;
     }else assert.equal(sites.length,0);
     const calls=[];
-    const wording=reading(r,lex,(node,env)=>{
-      assert.equal(env,r.roles);
+    const wording=reading(r,lex,(node,env,origin)=>{
+      assert.deepEqual(env,r.roles.concat(r.clauses[0].witnesses));
+      if(origin.references){
+        bound++;
+        assert.deepEqual(origin.slots.map(i=>env[i][0]),node[2].map(a=>a[1]));
+        assert.deepEqual(origin.witnesses,origin.slots.map(i=>i>=r.roles.length));
+      }
       calls.push(node);
       return calls.length;
     });
     if(wording){
       const original=[];
       const record=printer(words,node=>original.push(node));
-      record(r.clauses[0].body,r.roles);
+      record(r.clauses[0].body,r.roles.concat(r.clauses[0].witnesses));
       assert.deepEqual(calls,original,r.name);
       const withoutTerms=[];
       assert(reading(r,automatic,n=>withoutTerms.push(n)));
@@ -91,4 +96,4 @@ for(const book of index.books)for(const edition of book.editions){
   for(const [key,n] of counts)assert.equal(found.get(key).uses.length,n,key);
   editions++;
 }
-console.log({flagged,documents,editions,rules,clauses,local,external,max,grouped,grounds,factored,shortened});
+console.log({flagged,documents,editions,rules,clauses,local,external,max,bound,grouped,grounds,factored,shortened});

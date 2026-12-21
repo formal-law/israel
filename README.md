@@ -22,7 +22,7 @@ The publisher verifies the journal before parsing the rules from each event. The
 
 The Hebrew reader has three styles. **נוסח קריאה** combines the shared grammar with optional local terms. **ללא מילון** runs the same grammar without local lexical choices. **מפורש** shows the argument lists throughout. A predicate containing the Hebrew word for “or” stays one occurrence. Selecting a phrase reveals its identity and ordered arguments.
 
-The initial vocabulary in `reader/terms.js` covers selected predicates in the Companies, Hazardous Substances and seating examples. It contains editorial interpretations of abbreviated identifiers and needs separate review. The renderer cannot reconstruct a test that the model omitted, type check a whole assembly or decide a case. Calendar dependencies can remain external. The earlier illustrated release and its interactive fixtures are separate publications.
+The initial vocabulary in `reader/terms.js` covers selected predicates in the Companies, Hazardous Substances, lost-property and seating examples. It contains editorial interpretations of abbreviated identifiers and needs separate review. The renderer cannot reconstruct a test that the model omitted, type check a whole assembly or decide a case. Calendar dependencies can remain external. The earlier illustrated release and its interactive fixtures are separate publications.
 
 For mixed signatures the reader can use lexical patterns with numbered slots. Highlighting identifies an input whose name includes the word ״או״. Such a name can be appropriate for an assessment supplied as a whole. If each alternative needs separate findings, the formalization needs separate calls and a disjunction. Changing a Hebrew phrase cannot introduce that distinction.
 
