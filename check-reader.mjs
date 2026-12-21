@@ -15,7 +15,7 @@ const {vocabularyFor}=await load('terms.js');
 const {cardinality,reviewJoins}=await load('keys.mjs');
 const {compoundInputs}=await load('distinctions.mjs');
 let flagged=0, documents=0;
-let inflected=0, mentions=0;
+let inflected=0, mentions=0, quantified=0;
 function checkMentions(node,origin){
   if(!origin.syntax)return;
   inflected++;
@@ -91,9 +91,10 @@ for(const book of index.books)for(const edition of book.editions){
       grouped++;
       grounds+=groups.items.length;
     }else assert.equal(sites.length,0);
-    const calls=[];
+    const calls=[],contexts=[];
     const wording=reading(r,lex,(node,env,origin)=>{
-      assert.deepEqual(env,r.roles.concat(r.clauses[0].witnesses));
+      contexts.push(env);
+      if(env.length>r.roles.length+r.clauses[0].witnesses.length)quantified++;
       checkMentions(node,origin);
       if(origin.assumption!==undefined){
         assert(keysReview.forRelation(node[1]).some(f=>f.total&&f.bound.assumption===origin.assumption&&
@@ -110,10 +111,14 @@ for(const book of index.books)for(const edition of book.editions){
     });
     if(wording){
       calendar+=(wording.match(/<bdi title="[0-9]{8}">/g)||[]).length;
-      const original=[];
-      const record=printer(words,node=>original.push(node));
+      const original=[],scopes=[];
+      const record=printer(words,(node,env)=>{
+        scopes.push(env);
+        return original.push(node);
+      });
       record(r.clauses[0].body,r.roles.concat(r.clauses[0].witnesses));
       assert.deepEqual(calls,original,r.name);
+      assert.deepEqual(contexts,scopes,r.name);
       const withoutTerms=[];
       assert(reading(r,automatic,n=>withoutTerms.push(n)));
       assert.deepEqual(withoutTerms,original,r.name);
@@ -121,7 +126,7 @@ for(const book of index.books)for(const edition of book.editions){
       const operators=[];
       function collect(node){
         if(node[0]==='compare')operators.push(node[1]);
-        if(node[0]==='and'||node[0]==='or'){collect(node[1]);collect(node[2])}
+        for(const child of node)if(Array.isArray(child))collect(child);
       }
       collect(r.clauses[0].body);
       const actual=Array.from(wording.matchAll(/data-comparison="([^"]+)"/g),m=>
@@ -144,4 +149,4 @@ for(const book of index.books)for(const edition of book.editions){
   for(const [key,n] of counts)assert.equal(found.get(key).uses.length,n,key);
   editions++;
 }
-console.log({inflected,mentions,definite,calendar,joinPairs,jointKeys,flagged,documents,editions,rules,clauses,local,external,max,comparisons,bound,grouped,grounds,factored,shortened});
+console.log({quantified,inflected,mentions,definite,calendar,joinPairs,jointKeys,flagged,documents,editions,rules,clauses,local,external,max,comparisons,bound,grouped,grounds,factored,shortened});

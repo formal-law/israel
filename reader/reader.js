@@ -111,7 +111,9 @@ function reveal(key,position){
     const field=target?.roles[i];
     const slot=field?(field[0]?name(field[0])+' · ':'')+name(field[1]):'ארגומנט '+(i+1);
     const reference=origin?.references?.[i];
-    const note=reference?' · '+name(reference)+(origin.witnesses[i]?' (משתנה קיומי)':' (בכותרת הכלל)'):'';
+    const scope={head:'בכותרת הכלל',witness:'משתנה קיומי',some:'משתנה קיומי בתנאי זה',
+      every:'לכל ערך בתנאי זה',count:'משתנה בספירה'}[origin?.scopes?.[i]];
+    const note=reference?' · '+name(reference)+' ('+scope+')':'';
     const mention=origin?.mentions?.[i];
     const syntax=origin?.syntax;
     const subject=syntax?.subject===i;
@@ -125,6 +127,7 @@ function reveal(key,position){
     '</p><code>'+esc(label+'('+args.map(([kind,x])=>kind==='value'?'@'+x:x).join(', ')+')')+'</code>'+
     signature(r)+(target?roles.facts(label,target,origin?.assumption):'')+
     (origin?.ground?'<p>חלופה: '+esc(origin.ground)+'</p>':'')+
+    (origin?.antecedent?'<p>זו הרישה של תנאי. הכלל אינו דורש שיהיה מי שעומד בה. אם היא מתקיימת, נדרש גם ההמשך.</p>':'')+
     (origin?.negative?'<p>התנאי מופיע בשלילה. כדי לברר אם הוא הכרחי, יש לבדוק את החלופות בכלל.</p>':'')+
     (phrase!==label&&fluent()?'<small>התפקידים מוצגים להלן לפי סדרם בקוד.</small>':'')+
     (compounds.has(label)?'<p>הפורמליזציה דורשת נתון אחד. המילה ״או״ מופיעה בשם הנתון. אין כאן שני תנאים שאפשר לבחון בנפרד.</p>':'')+
@@ -145,6 +148,9 @@ const operations={
   none:['שלילת כל החלופות','אף אחד מהתנאים בקבוצה אינו מתקיים.'],
   notAll:['לפחות תנאי אחד אינו מתקיים','די בכך שתנאי אחד ייכשל, גם אם האחרים מתקיימים.'],
   except:['סייגים','נדרש התנאי הראשון, ונוסף עליו נדרש שכל אחד מהסייגים לא יתקיים.'],
+  implies:['תנאי','אם התנאי הראשון מתקיים, גם השני צריך להתקיים. בניסוח המפורש, די בכך שהראשון אינו מתקיים או שהשני מתקיים.'],
+  some:['קיום','די בערך אחד מהסוג המצוין המקיים את כל התנאי שבתחום הכמת. ייתכנו כמה ערכים כאלה.'],
+  every:['לכל ערך','התנאי נדרש לכל ערך מהסוג המצוין. אם אין ערכים כאלה, התנאי הכללי מתקיים.'],
   relative:['משתנה משותף','שני התנאים נבדקים לגבי אותו ערך. נדרשת התאמה אחת לפחות.'],
   equal:['זהות','שתי ההפניות מציינות את אותו ערך.'],
   add:['חיבור','מחברים את שני הערכים.'],
@@ -165,10 +171,11 @@ function explain(key){
   const {rule,piece,clause}=expressions[key];
   const [title,description]=operation(piece);
   const formula=meaning(piece);
-  const body=explicit(formula,rule.roles.concat(clause.witnesses));
+  const locals=clause.witnesses.concat(piece.outer||[]);
+  const body=explicit(formula,rule.roles.concat(locals));
   info('<h2>'+esc(title)+'</h2><p>'+esc(description)+'</p>'+
     '<div class="expression" dir="rtl">'+body+'</div>'+
-    (clause.witnesses.length?'<p>משתנים מקומיים: '+bindings(clause.witnesses)+'</p>':'')+
+    (locals.length?'<p>משתנים מקומיים: '+bindings(locals)+'</p>':'')+
     '<p>'+esc(clause.label)+'</p><a href="'+esc(url('code',{section:rule.line}))+'">לקוד ההגדרה ←</a>');
 }
 function heading(r){
@@ -290,7 +297,8 @@ function render(target){
     for(const part of a.querySelectorAll('[data-argument]')){
       const i=Number(part.dataset.argument);
       part.title=label+' · ארגומנט '+(i+1)+' · '+args[i][1];
-      part.dataset.binding=calls[a.dataset.call].origin.slots[i];
+      const {identities,slots}=calls[a.dataset.call].origin;
+      part.dataset.binding=(identities??slots)[i];
     }
     a.title=(calls[a.dataset.call].origin?.negative?'שלילה · ':'')+(a.classList.contains('compound')?'נתון אחד · ':'')+label+'('+args.map(([kind,x])=>kind==='value'?'@'+x:x).join(', ')+')';
   }

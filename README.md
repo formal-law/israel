@@ -83,3 +83,10 @@ A grammatical subject can be the recipient of an action.
 The inflection tables and the optional authoring comparison with rootem
 are documented in the reader. A published register loads only static
 assets and its edition data.
+
+A nested condition can introduce its own variable. Select יש, אין or לכל
+to see the scope of that test. Select a comparison inside it to see the
+surrounding local variables. Two adjacent existential conditions can bind
+different individuals even if the author gave the variables the same name.
+The register check compares the entire visible environment at each call
+with an independent traversal of the syntax.
