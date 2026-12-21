@@ -9,7 +9,8 @@ const root=resolve(process.argv[2]);
 const load=file=>import(pathToFileURL(resolve(root,file)));
 const {printer}=await load('structure.js');
 const {words}=await load('he.js');
-const {lexicon,reading,alternatives}=await load('hebrew.js');
+const {lexicon,reading,alternatives,sentence,groundSentences}=await load('hebrew.js');
+const {matchesClause}=await load('layout.js');
 const {terms}=await load('terms.js');
 const {compoundInputs}=await load('distinctions.mjs');
 let flagged=0, documents=0;
@@ -44,6 +45,10 @@ for(const book of index.books)for(const edition of book.editions){
     return 1;
   });
   for(const r of doc.relations){
+    const phrases=groundSentences(r,lex)?.items||[sentence(r,lex)];
+    for(const [i,phrase] of phrases.entries()){
+      if(phrase)assert(matchesClause(phrase,r.clauses[i]),book.id+' '+r.name+' '+r.clauses[i].label);
+    }
     const sites=[];
     const groups=alternatives(r,lex,(node,env,origin)=>{
       assert.equal(env,r.roles);

@@ -74,6 +74,14 @@ async function check(browser, root){
   const guard=page.locator('#target').filter({hasText:'למעט'});
   await guard.waitFor();
   assert.equal(await guard.locator('.predicate').count(),4);
+  const except=guard.locator('[data-logic]').filter({hasText:'למעט'});
+  await except.press('Enter');
+  assert.equal(await page.locator('dialog h2').innerText(),'סייגים');
+  const expanded=page.locator('dialog .expression');
+  assert.equal(((await expanded.innerText()).match(/לא מתקיים/g)||[]).length,3);
+  assert((await expanded.innerText()).includes('תפקיד שמירה או אבטחה'));
+  await page.keyboard.press('Escape');
+  assert(await except.evaluate(a=>a===document.activeElement));
   await guard.locator('.predicate').filter({hasText:'שוטר'}).click();
   assert((await page.locator('dialog').innerText()).includes('מופיע בשלילה'));
   await page.locator('#close').click();
@@ -113,6 +121,11 @@ async function check(browser, root){
   assert.deepEqual(await alternatives.locator('.citation bdi').allTextContents(),['2(ב)','2(ג)']);
   const second=page.locator('#target .selected-ground');
   assert((await second.innerText()).includes('לפחות אחד'));
+  await second.locator('[data-logic]').filter({hasText:'לפחות אחד'}).click();
+  assert((await page.locator('dialog').innerText()).includes('2(ג)'));
+  assert(!(await expanded.innerText()).includes('פרע לנמחה'));
+  assert((await expanded.innerText()).includes('הודעה לפני פירעון'));
+  await page.locator('#close').click();
   await second.locator('.predicate').first().click();
   assert((await page.locator('dialog').innerText()).includes('2(ג)'));
   await page.locator('#close').click();
@@ -164,6 +177,10 @@ async function check(browser, root){
   await page.goto(root+'#assignment?rule=לאחר_תחילה');
   await page.locator('#target').filter({hasText:'1 בינואר 1970'}).waitFor();
   assert.equal(await page.locator('#target [data-comparison]').getAttribute('data-comparison'),'≥');
+  await page.locator('#target [data-comparison]').press('Space');
+  assert((await expanded.innerText()).includes('19700101'));
+  assert((await page.locator('dialog').innerText()).includes('שווה לו'));
+  await page.locator('#close').click();
   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
   assert.deepEqual(errors,[]);
   console.log('Register, role inspection, source links, historical edition, mobile and pagination passed.');

@@ -51,3 +51,8 @@ Calendar presentation is opt-in for the date sort in selected books.
 The uncustomized reading keeps the original number. The register check
 compares each projected comparison operator and call in source order.
 The browser check exercises both strict and inclusive dates.
+
+In a projected sentence, click a logical cue such as למעט or a comparison
+to see its expanded condition and ground. Keyboard users can focus it and
+press Enter or Space. This follows the structure of the generated sentence.
+Words inside a predicate label do not introduce additional logical tests.

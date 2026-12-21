@@ -85,7 +85,7 @@ def build(destination,law,lexicon):
         if asset.suffix in {'.js','.html','.css','.ttf'} or asset.name=='OFL.txt':
             shutil.copyfile(asset,destination/asset.name)
     shutil.copyfile(ROOT.parent/'lawbook-tools/distinctions.mjs',destination/'distinctions.mjs')
-    for script in ['structure.js','hebrew.js']:
+    for script in ['structure.js','plan.js','layout.js','hebrew.js']:
         shutil.copyfile(ROOT.parent/'reader/register'/script,destination/script)
     (destination/'index.json').write_bytes(encode(index))
     print(len(books),'documents',len(tasks),'editions')

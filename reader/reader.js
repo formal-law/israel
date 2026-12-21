@@ -1,5 +1,6 @@
 import {compoundInputs} from './distinctions.mjs';
 import {printer, escape as esc, name, bindings} from './structure.js';
+import {meaning} from './layout.js';
 import {lexicon, reading, alternatives} from './hebrew.js';
 import {terms} from './terms.js';
 import {words, mode} from './he.js';
@@ -28,7 +29,7 @@ function prepare(data){
   data.relations.sort((a,b)=>a.order-b.order);
 }
 
-let index, books, current, doc, edition, view, serial=0, calls=[], relations, inputs;
+let index, books, current, doc, edition, view, serial=0, calls=[], expressions=[], relations, inputs;
 let page=0, lex, compounds, review=false;
 const fluent=()=>$('style').value!=='explicit';
 const vocabulary=data=>lexicon(data,$('style').value==='reading'?terms[data.id]:undefined);
@@ -48,7 +49,7 @@ dialog.addEventListener('click',e=>{
 });
 $('info').onclick=()=>info('<h2>על המהדורה</h2>'+
   '<p>הכללים מוצגים ישירות ממבנה הפורמליזציה. בנוסח הקריאה, כאשר כל התנאים מתייחסים לאותם משתתפים באותו סדר, הם מוזכרים פעם אחת. בחלק מהמקרים מילון עברי מספק את שמות המושגים ואת הטיותיהם. בחרו ״ללא מילון״ כדי לראות את סידור התנאים בלי אוצר המילים המקומי, או ״מפורש״ כדי לראות את השמות וכל המשתתפים שבקוד.</p>'+
-  '<p>לחיצה על מושג מציגה את התפקידים והקישור להגדרה. ההדגשה מבחינה בין מושגים לבין פעולות לוגיות. הסימון ״נתון אחד״ מופיע כשהמילה ״או״ כלולה בשם של נתון יחיד. חלופות לאותה הגדרה מוצגות בנפרד.</p>'+
+  '<p>לחיצה על מושג מציגה את התפקידים והקישור להגדרה. ההדגשה מבחינה בין מושגים לבין פעולות לוגיות. אפשר לבחור מילת קישור מסומנת או השוואה כדי לעיין בתנאי המלא. הסימון ״נתון אחד״ מופיע כשהמילה ״או״ כלולה בשם של נתון יחיד. חלופות לאותה הגדרה מוצגות בנפרד.</p>'+
   '<p>זו קריאה מחקרית. התצוגה אינה בודקת שהכללים ניתנים להרצה או שהמודל שלם. תאריך הפרסום אינו בהכרח מועד התחילה.</p>'+
   '<p>גרסת המאגר <bdi>'+esc(index.pin.slice(0,12))+'</bdi></p>'+
   (edition?'<p>'+esc(edition.act)+'</p><p><a target="_blank" rel="noopener" href="'+esc(edition.url)+'">'+esc(edition.citation)+'</a></p><code>'+esc(edition.sha)+'</code>':''));
@@ -128,6 +129,40 @@ function register(node,context,origin){
   return key;
 }
 const expr=printer(words,register);
+const explicit=printer(words);
+const operations={
+  and:['תנאים מצטברים','כל התנאים בקבוצה זו צריכים להתקיים.'],
+  or:['חלופות','די בתנאי אחד בקבוצה זו. ייתכן שיתקיימו כמה מהם יחד.'],
+  not:['שלילה','הביטוי שולל את התנאי שבתחומו.'],
+  none:['שלילת כל החלופות','אף אחד מהתנאים בקבוצה אינו מתקיים.'],
+  notAll:['לפחות תנאי אחד אינו מתקיים','די בכך שתנאי אחד ייכשל, גם אם האחרים מתקיימים.'],
+  except:['סייגים','נדרש התנאי הראשון, ונוסף עליו נדרש שכל אחד מהסייגים לא יתקיים.'],
+  relative:['משתנה משותף','שני התנאים נבדקים לגבי אותו ערך. נדרשת התאמה אחת לפחות.'],
+  equal:['זהות','שתי ההפניות מציינות את אותו ערך.'],
+  add:['חיבור','מחברים את שני הערכים.'],
+  sub:['חיסור','מפחיתים את הערך השני מן הראשון.'],
+  mul:['כפל','מכפילים את שני הערכים.']
+};
+const comparisonNotes={
+  '<':'נדרש ערך קטן ממש. ערך הסף אינו נכלל.',
+  '>':'נדרש ערך גדול ממש. ערך הסף אינו נכלל.',
+  '≤':'נדרש ערך קטן מערך הסף או שווה לו.',
+  '≥':'נדרש ערך גדול מערך הסף או שווה לו.',
+  '=':'שני הערכים צריכים להיות שווים.'
+};
+function operation(piece){
+  return piece.kind==='compare'?['השוואה',comparisonNotes[piece.value]]:operations[piece.kind];
+}
+function explain(key){
+  const {rule,piece,clause}=expressions[key];
+  const [title,description]=operation(piece);
+  const formula=meaning(piece);
+  const body=explicit(formula,rule.roles.concat(clause.witnesses));
+  info('<h2>'+esc(title)+'</h2><p>'+esc(description)+'</p>'+
+    '<div class="expression" dir="rtl">'+body+'</div>'+
+    (clause.witnesses.length?'<p>משתנים מקומיים: '+bindings(clause.witnesses)+'</p>':'')+
+    '<p>'+esc(clause.label)+'</p><a href="'+esc(url('code',{section:rule.line}))+'">לקוד ההגדרה ←</a>');
+}
 function heading(r){
   return name(fluent()?lex.term(r.name):r.name)+(r.roles.length?' <span class="args">('+bindings(r.roles)+')</span>':'');
 }
@@ -141,10 +176,11 @@ function cite(c){
   }).join(' ');
 }
 function rule(r){
+  const annotate=(piece,_,index=0)=>expressions.push({rule:r,piece,clause:r.clauses[index]})-1;
   const variable=r.roles;
   const title='<a class="head" href="'+esc(url('code',{section:r.line}))+'" title="'+esc(r.name)+'">״'+name(lex.term(r.name))+'״</a>';
   const groups=fluent()&&alternatives(r,lex,(node,env,origin)=>
-    register(node,env,{...origin,ground:r.clauses[origin.clause].label}));
+    register(node,env,{...origin,ground:r.clauses[origin.clause].label}),annotate);
   if(groups){
     const items=groups.items.map((body,i)=>{
       const c=r.clauses[i];
@@ -153,7 +189,7 @@ function rule(r){
     });
     return '<div class="definition">'+title+' – '+groups.lead+':<ol class="grounds">'+items.join('')+'</ol></div>';
   }
-  const text=fluent()&&reading(r,lex,register);
+  const text=fluent()&&reading(r,lex,register,annotate);
   if(text){
     const c=r.clauses[0];
     return '<div class="definition">'+title+' – '+text+(text.endsWith('</ol>')?'':'.')+
@@ -191,6 +227,7 @@ function navigate(n){
 }
 function render(target){
   calls=[];
+  expressions=[];
   if(!doc)return;
   const q=norm($('filter').value);
   let rows,html,tools='';
@@ -242,6 +279,11 @@ function render(target){
     if(compounds.has(label))a.classList.add('compound');
     a.title=(calls[a.dataset.call].origin?.negative?'שלילה · ':'')+(a.classList.contains('compound')?'נתון אחד · ':'')+label+'('+args.map(([kind,x])=>kind==='value'?'@'+x:x).join(', ')+')';
   }
+  for(const el of $('page').querySelectorAll('[data-logic]')){
+    const [label]=operation(expressions[el.dataset.logic].piece);
+    el.title=label+' · הצגת התנאי המלא';
+    el.setAttribute('aria-label',el.textContent.trim()+' · '+el.title);
+  }
   const targetRow=$('target');
   if(targetRow){
     const index=new URLSearchParams(location.hash.split('?')[1]).get('ground');
@@ -250,7 +292,15 @@ function render(target){
     (item||targetRow).scrollIntoView();
   }
 }
+$('page').onkeydown=e=>{
+  if((e.key==='Enter'||e.key===' ')&&e.target.matches('[data-logic]')){
+    e.preventDefault();
+    explain(e.target.dataset.logic);
+  }
+};
 $('page').onclick=e=>{
+  const op=e.target.closest('[data-logic]');
+  if(op){explain(op.dataset.logic);return}
   const a=e.target.closest('[data-call]');
   if(a&&!e.ctrlKey&&!e.metaKey){e.preventDefault();reveal(a.dataset.call)}
 };

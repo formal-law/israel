@@ -130,3 +130,7 @@ section+section{border-top:0;margin-top:1.1rem}
 .signature{font:normal .85rem/1.6 ui,sans-serif;color:var(--muted);border-inline-start:2px solid var(--rule);padding-inline-start:.7rem;margin-block:.7rem}
 #page:not(.show) .signature{display:none}
 .show [data-comparison]{text-decoration:underline dotted;text-underline-offset:.25em}
+[data-logic]{cursor:help}
+[data-logic]:is(:hover,:focus-visible){color:#813b13;background:#f7ead2;text-decoration:underline dotted;text-underline-offset:.2em}
+.expression{font:1.03rem/1.8 book,serif;margin-block:1rem;padding:.75rem 1rem;background:#f6f3ed;border-inline-start:.2rem solid var(--accent);overflow-wrap:anywhere}
+.expression .args{color:inherit}
