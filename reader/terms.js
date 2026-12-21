@@ -19,6 +19,9 @@ const dates={
 const transfer=(lemma,...complements)=>({verb:{
   lemma,tense:'past',subject:2,complements,columns:['','','']
 }});
+const payment=object=>({verb:{
+  lemma:'שילם',tense:'past',subject:1,complements:[object,['בשל',2]]
+}});
 // Office names are values, never rules. Identical portfolio names in
 // other rosters retain their own meaning and spelling.
 const office=(text,agreement='m')=>({text,agreement});
@@ -51,6 +54,13 @@ const common={
 // Similar spelling in another book or another segment has no effect.
 const segments=names=>names.split(' ').map(id=>id+'_');
 const terms = {
+  il2000330:{
+    nouns:{תכנית:'f'},
+    frames:{'אדם,תכנית':{words:{
+      שילם_פיצויים:payment('פיצויים'),
+      שילם_היטל:payment('היטל')
+    }}}
+  },
   il2000111:{
     namespace:segments('מביס משינ ממימ מחלצ מניה משקד מתלו ממעב מנויר מתזונ'),
     sorts:{מבאדם:'אדם',מבאירוע:'אירוע',מבגוף:'גוף',מבסכום:'סכום',מבמועד:'מועד'}
@@ -115,6 +125,18 @@ const terms = {
     }}
   }},
   lost:{frames:{
+    נכס:{words:{
+      אבידה:{classNoun:'אבידה'},
+      אבידה_בפועל:{classNoun:'אבידה בפועל'},
+      נכס_שהוזנח:{classNoun:'נכס שהוזנח'},
+      הנכס_הוא_מיטלטלין:{classNoun:'מיטלטלין'},
+      הנכס_הוא_בעל_חיים:{classNoun:'בעל חיים'},
+      תחולה:{pattern:'הוראות חוק זה חלות על {1:definite}'},
+      דין_מיוחד:{pattern:'בחוק אחר יש הוראות מיוחדות לעניין {1:definite}',
+        negativePattern:'אין בחוק אחר הוראות מיוחדות לעניין {1:definite}'},
+      הנכס_אבד_לבעליו:{pattern:'{1:definite} אבד לבעליו',embedded:['לבעליו']},
+      יש_להניח_שהנכס_יצא_משליטת_בעליו:{pattern:'יש להניח ש{1:definite} יצא משליטת בעליו',embedded:['בעליו']}
+    }},
     'נכס,אדם,אדם':{words:{
       מסר:transfer('מסר',['את',1],['ל',3]),
       הודיע_לאדם:transfer('הודיע',['ל',3],['על',1]),

@@ -21,10 +21,64 @@ async function check(browser, root){
   assert(page.url().endsWith(target));
   await page.goto(root+'#lost?view=rules&rule=בעל_האבידה');
   await page.locator('#target .head').filter({hasText:'בעל האבידה'}).click();
+  assert.match(await page.locator('dialog .usage').innerText(),/כאן מוגדר המושג/);
   await page.locator('dialog .route[data-field="1"]').waitFor();
   await page.locator('dialog').getByText('לקוד ההגדרה ←',{exact:true}).click();
   await page.locator('article.code #target').waitFor();
   assert((await page.locator('#target').innerText()).includes('הגדרה בעל_האבידה'));
+  // One asset can be a subject in a classification and the complement
+  // of a scope test. Neither wording licenses a new role or operator.
+  await page.goto(root+'#lost?rule=אבידה');
+  const classification=page.locator('#target .definition');
+  assert.equal(await classification.locator('.head').innerText(),'הנכס הוא אבידה');
+  const noun=classification.locator('.predicate').first();
+  const alternative=classification.locator('.predicate').last();
+  assert.equal(await noun.innerText(),'הנכס הוא אבידה בפועל');
+  assert.equal(await alternative.innerText(),'נכס שהוזנח');
+  assert.equal((await classification.locator('[data-logic]').innerText()).trim(),'או');
+  assert.equal(await alternative.getAttribute('data-binding'),
+    await noun.locator('[data-argument]').getAttribute('data-binding'));
+  await alternative.click();
+  assert.equal(await page.locator('dialog code').innerText(),'נכס_שהוזנח(מ)');
+  assert.match(await page.locator('dialog').innerText(),/מושג המוגדר בכלל אחד/);
+  assert.match(await page.locator('dialog .usage').innerText(),/בהגדרת ״אבידה״/);
+  assert.match(await page.locator('dialog .wording').first().innerText(),/שם עצם כנשוא/);
+  assert.match(await page.locator('dialog').innerText(),/נושא משותף/);
+  await page.locator('dialog [data-description]').click();
+  assert.equal(await page.locator('dialog code').innerText(),'אבידה_בפועל(מ)');
+  await page.locator('#close').click();
+  await page.goto(root+'#lost?rule=מוצא_מזוהה');
+  const loss=page.locator('#target .predicate[title="אבידה(מ)"]');
+  assert.equal(await loss.innerText(),'הנכס הוא אבידה');
+  const lossId=await loss.getAttribute('data-occurrence');
+  for(const [style,phrase] of [['shared','״אבידה״ לגבי הנכס'],['plain','״אבידה״ לגבי נכס']]){
+    await page.selectOption('#style',style);
+    assert.equal(await loss.getAttribute('data-occurrence'),lossId);
+    assert.equal(await loss.innerText(),phrase);
+  }
+  await page.selectOption('#style','reading');
+  assert.equal(await loss.getAttribute('data-occurrence'),lossId);
+  await page.goto(root+'#lost?rule=בעל_האבידה');
+  const scopeTest=page.locator('#target .predicate[title="תחולה(מ)"]');
+  assert.equal(await scopeTest.innerText(),'הוראות חוק זה חלות על הנכס');
+  assert.equal(await scopeTest.locator('[data-argument="0"]').innerText(),'הנכס');
+  await page.goto(root+'#lost?rule=אבידה_בפועל');
+  await page.locator('#target .predicate[title="הנכס_אבד_לבעליו(מ)"]').click();
+  assert.match(await page.locator('dialog').innerText(),/״לבעליו״ הוא חלק קבוע/);
+  await page.locator('#close').click();
+  await page.goto(root+'#il2000330?rule=השבה_מלאה');
+  const paid=page.locator('#target .predicate[title^="שילם_פיצויים("]');
+  const levy=page.locator('#target .predicate[title^="שילם_היטל("]');
+  assert.equal(await paid.innerText(),'האדם שילם פיצויים בשל התכנית');
+  assert.equal(await levy.innerText(),'שילם היטל בשל התכנית');
+  assert.equal(await levy.getAttribute('data-implicit'),'0');
+  assert.equal(await levy.getAttribute('data-binding'),await paid.locator('[data-argument="0"]').getAttribute('data-binding'));
+  assert.equal(await levy.locator('[data-argument="1"]').innerText(),'בשל התכנית');
+  await levy.click();
+  assert.match(await page.locator('dialog').innerText(),/נושא משותף/);
+  await page.locator('dialog [data-description]').click();
+  assert.equal(await page.locator('dialog code').innerText(),'שילם_פיצויים(א, ת)');
+  await page.locator('#close').click();
   await page.goto(root+'#lost/2');
   await page.locator('article.text #target').waitFor();
   assert((await page.locator('#target').innerText()).includes('חובת המוצא'));

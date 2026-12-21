@@ -78,6 +78,22 @@ different order from the signature. In `#lost?rule=בעלים_קיבל` select
 when the reader has no full sentence for the conclusion. Ctrl-click or
 Command-click on the heading to open its formal definition directly.
 
+In `#lost?rule=אבידה` the subject of the second alternative appears
+only in the first. Click נכס שהוזנח and follow the shared subject to
+the asset in the first alternative. In `#lost?rule=מוצא_מזוהה` the same
+classification is a condition on the item. Compare the applicability
+test in `#lost?rule=בעל_האבידה`. The two definitions can take the same
+item while using different grammatical constructions. The lexical
+note describes the subject's grammatical agreement. When the wording
+mentions an owner without a separate owner argument, as in אבד לבעליו,
+the inspector identifies the fixed words.
+
+In `#il2000330?rule=השבה_מלאה`, click שילם היטל בשל התכנית. The subject
+comes from the alternative about compensation. The plan has a separate
+field in each call. The vocabulary describes the payments in the model.
+It leaves open the legal question whether the person who paid must also
+be the person entitled to reimbursement.
+
 The register vocabulary opts the sort `תאריך` into Gregorian YYYYMMDD
 presentation. Other clocks and invalid dates (including year-only codes
 with zero months) remain numeric.

@@ -98,7 +98,7 @@ const link=(id,label)=>'<a href="#'+encodeURIComponent(id)+'"'+(current?.id===id
 function list(){
   const query=norm($('find').value);
   const found=books.filter(b=>b.search.includes(query));
-  $('count').textContent=query?num(found.length)+' תוצאות':num(books.length)+' מסמכים';
+  $('count').textContent=query?(found.length===1?'תוצאה אחת':num(found.length)+' תוצאות'):num(books.length)+' מסמכים';
   $('results').innerHTML=found.map(b=>link(b.id,esc(title(latest(b))))).join('')||'אין תוצאות';
   if(!query)$('results').querySelector('[aria-current]')?.scrollIntoView({block:'nearest'});
 }
@@ -157,13 +157,13 @@ function conclusion(r,head,selected){
   const mentions=[];
   for(const el of head.closest('.definition').querySelectorAll('[data-heading-field]'))
     mentions[el.dataset.headingField]=el.textContent;
-  info('<h2>'+esc(head.textContent)+'</h2><div>'+formal+'</div>'+
+  info('<h2>'+esc(head.textContent)+'</h2><div class="usage">כאן מוגדר המושג '+formal+'</div>'+
     note.map(text=>'<p class="wording">'+esc(text)+'</p>').join('')+notes.category(r.name)+
     variants(r.name)+signature(r)+paths.heading(r,mentions,selected)+
     '<a href="'+esc(url('code',{section:r.line}))+'">לקוד ההגדרה ←</a>');
 }
 function reveal(key,position){
-  const {node:[,label,args],context,origin,site}=calls[key];
+  const {node:[,label,args],context,origin,site,rule}=calls[key];
   const r=relations.get(label), input=inputs.get(label);
   const target=r||input, env=new Map(context);
   const ext=label.split('.');
@@ -185,9 +185,9 @@ function reveal(key,position){
     const mention=origin?.mentions?.[i];
     const syntax=origin?.syntax;
     const subject=syntax?.subject===i;
-    const shared=subject&&syntax.relative||origin?.inherited&&origin.implicit===i;
+    const shared=subject&&syntax.relative||(subject||origin?.inherited)&&origin.implicit===i;
     const printed=mention?'״'+esc(mention)+'״ · ':shared?'נושא משותף · ':'';
-    const grammar=subject&&!syntax.relative?'נושא דקדוקי · ':'';
+    const grammar=subject&&!shared?'נושא דקדוקי · ':'';
     return '<li'+(i===position?' class="chosen-role"':'')+'>'+printed+grammar+slot+' ← '+name(x)+
       ' ('+(kind==='value'?'ערך קבוע':name(env.get(x)||'תפקיד'))+')'+note+same+paths.button(calls[key],key,i)+'</li>';
   });
@@ -197,14 +197,17 @@ function reveal(key,position){
   const destination={rule:label,...(ground>=0?{ground}:{})};
   const purpose={source:'נתון שממצאיו עשויים להשתנות',current:'דיווח מן הרשומה הנוכחית',
     alternative:'דיווח מן החלופה הנבדקת'}[origin?.purpose];
-  info('<h2>'+esc(phrase)+'</h2><p>'+(r?'מושג מוגדר · '+r.clauses.length+' חלופות':input?mode[input.mode]:'הפניה חיצונית. במסמך זה אין הגדרה מקומית.')+
+  const defined=r&&(r.clauses.length===1?'מושג המוגדר בכלל אחד':'מושג המוגדר ב־'+num(r.clauses.length)+' כללים');
+  const use=rule?'בהגדרת ״'+name(fluent()?lex.term(rule.name):rule.name)+'״':'';
+  const cause=origin?.ground?groundLabel(origin.ground):'';
+  info('<h2>'+esc(phrase)+'</h2><p>'+(defined||(input?mode[input.mode]:'הפניה חיצונית. במסמך זה אין הגדרה מקומית.'))+
     '</p><code>'+esc(label+'('+args.map(([kind,x])=>kind==='value'?'@'+x:x).join(', ')+')')+'</code>'+
     notes.category(label)+wordingNotes(target,origin).map(note=>'<p class="wording">'+esc(note)+'</p>').join('')+
     signature(r)+variants(label)+(target?roles.facts(label,target,origin?.assumption,origin?.single):'')+
     (origin?.coverage?'<p>זהו תנאי לתחולת ההגדרה. מחוץ לתחום זה נדרשת תשובה חיצונית.</p>':'')+
     (purpose?'<p>'+purpose+'</p>':'')+
     (applied!==undefined?'<p>נבדקת החלופה ״'+groundLabel(applied)+'״ בלבד.</p>':'')+
-    (origin?.ground?'<p>חלופה: '+groundLabel(origin.ground)+'</p>':'')+
+    (use||cause?'<p class="usage">'+[use,cause].filter(Boolean).join(' · ')+'</p>':'')+
     (origin?.antecedent?'<p>זו הרישה של תנאי. הכלל אינו דורש שיהיה מי שעומד בה. אם היא מתקיימת, נדרש גם ההמשך.</p>':'')+
     (origin?.negative?'<p>התנאי מופיע בשלילה. כדי לברר אם הוא הכרחי, יש לבדוק את החלופות בכלל.</p>':'')+
     (phrase!==label&&fluent()?'<small>התפקידים מוצגים להלן לפי סדרם בקוד.</small>':'')+

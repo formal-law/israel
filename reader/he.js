@@ -35,7 +35,9 @@ export function wordingNotes(target,origin){
   if(plan?.kind==='identifier')notes.push('המילים לקוחות משם המושג בקוד.');
   else if(plan){
     const syntax=origin.syntax;
-    const kind=syntax?.form==='class'?'שם או תואר · '+agreement[syntax.agreement]:syntax?('הטיית ״'+syntax.lemma+'״ · '+tense[syntax.tense]+' · '+agreement[syntax.agreement]):
+    const kind=syntax?.form==='class'?
+      (syntax.complement==='noun'?'שם עצם':'שם תואר')+' כנשוא · הנושא בלשון '+agreement[syntax.agreement]:
+      syntax?('הטיית ״'+syntax.lemma+'״ · '+tense[syntax.tense]+' · '+agreement[syntax.agreement]):
       construction[plan.kind];
     notes.push(source[plan.source]+' · '+kind);
     if(plan.kind==='qualified')notes.push('מספר הסעיף מבדיל בין מושגים ששמם המקוצר זהה.');
