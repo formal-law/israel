@@ -135,3 +135,16 @@ Its own terms add calendars, amount grouping, local senses and naming
 conventions. The style ללא מילון omits both layers of optional vocabulary.
 An entry describing a company or person applies only to the declared
 type and cannot introduce an actor into a rule taking a case alone.
+
+The choice review includes inline existential tests. A number beside an
+inline choice links to that particular binder, even when the variable
+name is repeated. The link uses the zero-based position among `some`
+expressions of this clause in source order. Selecting the quantifier
+shows the other conditions compared with it. At most three are shown
+inside the inspector, with a link to the full review.
+
+For example, in `il2001198`, the two tests in קרקע מזכה each choose a
+day called ז. The two literal comparisons force different values. In
+`il2001345` the review of ימ02 דרישה instead asks an open question about
+the two parties. The structural test cannot decide whether either
+provision applies in a particular record.

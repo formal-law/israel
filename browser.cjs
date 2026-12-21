@@ -246,7 +246,28 @@ async function check(browser, root){
   await page.locator('details.joins a').filter({hasText:'הנחה 2'}).first().click();
   await page.locator('#target').filter({hasText:'מצא ונטל'}).waitFor();
   await page.goto(root+'#il2000228?view=inputs&joins=1');
-  await page.locator('details.joins[open]').filter({hasText:'האם נדרש אותו ערך'}).waitFor();
+  const joins=page.locator('details.joins[open]');
+  await joins.filter({hasText:'ההשוואות מחייבות ערכים שונים'}).waitFor();
+  assert((await joins.innerText()).includes('19640205'));
+  await page.goto(root+'#il2001345?view=inputs&joins=1');
+  await joins.filter({hasText:'האם נדרש אותו ערך'}).waitFor();
+  await page.goto(root+'#il2001198?view=inputs&joins=1');
+  const field=joins.locator('li').filter({hasText:'קרקע מזכה'});
+  assert((await field.innerText()).includes('19790101'));
+  assert((await field.innerText()).includes('19800708'));
+  await field.locator('a[href*="choice=1"]').click();
+  const occurrence=page.locator('#target [data-binder].selected-use');
+  await occurrence.waitFor();
+  for(const style of ['reading','plain','explicit','reading']){
+    await page.selectOption('#style',style);
+    assert.equal(await occurrence.getAttribute('data-binder'),'1');
+  }
+  await occurrence.click();
+  assert((await page.locator('dialog .expression').innerText()).includes('19800708'));
+  await page.locator('dialog a[href*="choice=0"]').click();
+  await page.locator('#target [data-binder="0"].selected-use').press('Enter');
+  assert((await page.locator('dialog .expression').innerText()).includes('19790101'));
+  await page.locator('#close').click();
   await page.goto(root+'#agency?rule=הדין_המיוחד_נשמר');
   const covered=page.locator('#target .definition [data-coverage]');
   await covered.filter({hasText:'תלויה בקביעה חיצונית'}).waitFor();

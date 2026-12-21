@@ -1,6 +1,8 @@
 // Structural review for the selected edition. Keep data assertions out
 // of the reading. A common bound is meaningful only on admitted records.
-import {escape as esc, name} from './structure.js';
+import {escape as esc, name, printer} from './structure.js';
+import {words} from './he.js';
+import {walkExpression} from './scope.mjs';
 import {cardinality, reviewJoins} from './keys.mjs';
 
 export function review(doc, url) {
@@ -11,20 +13,72 @@ export function review(doc, url) {
     const title='הנחה '+(i+1);
     return link('inputs',{rule:title},title);
   };
-  const call=arm=>link('rules',{rule:arm.relation},name(arm.relation))+' ('+name(arm.variable)+')';
+  // Index by the binder in the source, never by the printed name or by
+  // the number of preceding links. Numbering restarts in each clause.
+  const numbers=new WeakMap(),related=new WeakMap(),indexed=new Set();
+  const rules=new Map(doc.relations.map(r=>[r.name,r]));
+  for(const p of pairs)for(const arm of [p.left,p.right]){
+    if(!arm.inline)continue;
+    const clause=rules.get(p.relation).clauses[p.clause];
+    if(!indexed.has(clause)){
+      indexed.add(clause);
+      let number=0;
+      walkExpression(clause.body,node=>{if(node[0]==='some')numbers.set(node,number++)});
+    }
+    if(!related.has(arm.inline))related.set(arm.inline,[]);
+    related.get(arm.inline).push(p);
+  }
+  const binder=node=>numbers.get(node);
+  const choice=(p,arm)=>{
+    if(!arm.inline)return link('rules',{rule:arm.relation},name(arm.relation))+' ('+name(arm.variable)+')';
+    const n=binder(arm.inline);
+    return link('rules',{rule:p.relation,ground:p.clause,choice:n},
+      'בחירה '+(n+1)+' ('+name(arm.variable)+')');
+  };
+  const explicit=printer(words);
+  function explanation(p){
+    let text='';
+    if(p.common)text+='אם שני התנאים מתקיימים, הערך חייב להיות זהה לפי '+assumption(p.common.assumption)+'.';
+    if(p.disjoint){
+      text+=(text?'<br>':'')+'ההשוואות מחייבות ערכים שונים. '+
+        '<span class="restrictions">'+explicit(p.disjoint.left,[])+' לעומת '+explicit(p.disjoint.right,[])+'</span>.';
+      if(p.common)text+='<br>בהנחה זו שני התנאים אינם יכולים להתקיים יחד.';
+    }
+    return text||'האם נדרש אותו ערך בשני התנאים? בבדיקה זו לא נמצא אילוץ משותף שמבטיח זאת.';
+  }
   function pair(p){
     const target=link('rules',{rule:p.relation,ground:p.clause},name(p.relation));
-    const text=p.common?'אם יש התאמה בשניהם, הערך חייב להיות זהה לפי '+assumption(p.common.assumption)+'.':
-      'האם נדרש אותו ערך בשתי ההגדרות? בבדיקה זו לא נמצא אילוץ משותף שמבטיח זאת.';
-    return '<li>'+target+' · '+name(p.left.sort)+'<br>'+call(p.left)+' וכן '+call(p.right)+
-      '<br>'+text+'</li>';
+    return '<li>'+target+' · '+name(p.left.sort)+'<br>'+choice(p,p.left)+' וכן '+choice(p,p.right)+
+      '<br>'+explanation(p)+'</li>';
   }
   function overview(open){
     if(!pairs.length)return '';
-    return '<details class="joins"'+(open?' open':'')+'><summary>בדיקת זהות בין כללים ('+pairs.length+')</summary>'+
-      '<p>בכל זוג להלן שני כללים בוחרים בנפרד ערך מקומי מאותו סוג. גם אם שם המשתנה חוזר, הבחירות עשויות להיות שונות. לעיתים זה מכוון.</p>'+
-      '<p>הבדיקה עוסקת בצירופים ישירים ובהפניות פשוטות בלבד. היא אינה בודקת אם אפשר לבנות מקרה שבו הבחירות שונות.</p>'+
-      '<ol>'+pairs.map(pair).join('')+'</ol></details>';
+    const groups=[
+      ['תנאים שאינם מתיישבים',p=>p.common&&p.disjoint],
+      ['זהות נדרשת',p=>p.common&&!p.disjoint],
+      ['נדרשים ערכים שונים',p=>!p.common&&p.disjoint],
+      ['שאלות פתוחות',p=>!p.common&&!p.disjoint]
+    ];
+    const content=groups.map(([title,select])=>{
+      const items=pairs.filter(select);
+      if(!items.length)return '';
+      const list='<ol>'+items.map(pair).join('')+'</ol>';
+      return pairs.length>8?'<details><summary>'+title+' ('+items.length+')</summary>'+list+'</details>':list;
+    });
+    return '<details class="joins"'+(open?' open':'')+'><summary>בדיקת זהות בין תנאים ('+pairs.length+')</summary>'+
+      '<p>כל זוג תנאים בוחר בנפרד ערך מאותו סוג. גם כשהשם זהה בשני המקומות, מדובר בשתי בחירות. התוצאות עשויות להיות זהות או שונות.</p>'+
+      '<p>הבדיקה נעזרת באילוצי יחידות ובהשוואות למספרים. היא אינה קובעת אם קיים מקרה שמקיים את שני התנאים.</p>'+
+      content.join('')+'</details>';
+  }
+  function choices(node){
+    const rows=related.get(node);
+    if(!rows)return '';
+    const a=rows.slice(0,3).map(p=>{
+      const other=p.left.inline===node?p.right:p.left;
+      return '<div class="bound">בחירה נפרדת מאותו סוג – '+choice(p,other)+'.<br>'+explanation(p)+'</div>';
+    });
+    if(rows.length>3)a.push(link('inputs',{joins:1},'לכל בדיקות הזהות'));
+    return a.join('');
   }
   function facts(label,rel,reliesOn){
     return keys.forRelation(label).map(f=>{
@@ -37,5 +91,5 @@ export function review(doc, url) {
         ' לפי '+assumption(f.bound.assumption)+path+'.'+why+'</div>';
     }).join('');
   }
-  return {keys,overview,facts};
+  return {keys,overview,facts,binder,choices};
 }

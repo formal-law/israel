@@ -14,6 +14,7 @@ const {matchesClause}=await load('layout.js');
 const {vocabularyFor}=await load('terms.js');
 const {cardinality,reviewJoins}=await load('keys.mjs');
 const {reviewInputs}=await load('distinctions.mjs');
+const {review:reviewRoles}=await load('roles.js');
 let guarded=0, tables=0, rows=0;
 let positional=0, positionalDocs=0, flagged=0, documents=0;
 let inflected=0, mentions=0, quantified=0;
@@ -42,7 +43,7 @@ function checkMentions(node,origin){
     if(text)mentions++;
   }
 }
-let definite=0, joinPairs=0, jointKeys=0, calendar=0;
+let definite=0, joinPairs=0, jointKeys=0, separate=0, inlinePairs=0, calendar=0;
 let comparisons=0, bound=0, grouped=0, grounds=0, factored=0, shortened=0;
 
 const index=JSON.parse(readFileSync(resolve(root,'index.json')));
@@ -89,7 +90,34 @@ for(const book of index.books)for(const edition of book.editions){
     assert.equal(j.left.sort,j.right.sort);
     if(j.common)assert(doc.assumptions[j.common.assumption]);
   }
+  if(joins.some(j=>j.left.inline||j.right.inline)){
+    const review=reviewRoles(doc,()=> '#');
+    const explicit=printer(words,undefined,review.binder);
+    const lex=lexicon(doc,vocabularyFor(doc.id),()=>keysReview);
+    const rendered=new Map();
+    for(const j of joins){
+      const rule=names.get(j.relation);
+      if(!rendered.has(rule)){
+        const markers=new Set();
+        const reading=definition(rule,lex,()=>0,piece=>{
+          if(piece.kind==='some')markers.add(piece.source);
+        },{tables:true});
+        rendered.set(rule,reading&&markers);
+      }
+      for(const arm of [j.left,j.right])if(arm.inline){
+        const n=review.binder(arm.inline);
+        assert(Number.isSafeInteger(n));
+        const clause=rule.clauses[j.clause];
+        assert(explicit(clause.body,rule.roles.concat(clause.witnesses)).includes('data-binder="'+n+'"'));
+        const markers=rendered.get(rule);
+        if(markers)assert(markers.has(arm.inline),rule.name);
+        assert(review.choices(arm.inline));
+      }
+    }
+  }
   if(edition===book.editions.at(-1)){
+    separate+=joins.filter(j=>j.disjoint).length;
+    inlinePairs+=joins.filter(j=>j.left.inline||j.right.inline).length;
     joinPairs+=joins.length;
     jointKeys+=joins.filter(j=>j.common).length;
   }
@@ -210,4 +238,4 @@ for(const book of index.books)for(const edition of book.editions){
   editions++;
 }
 console.log({latest:{kinds,sources}});
-console.log({guarded,tables,rows,positional,positionalDocs,quantified,inflected,mentions,definite,calendar,joinPairs,jointKeys,flagged,documents,editions,rules,clauses,local,external,max,comparisons,bound,grouped,grounds,factored,shortened});
+console.log({guarded,tables,rows,positional,positionalDocs,quantified,inflected,mentions,definite,calendar,joinPairs,jointKeys,inlinePairs,separate,flagged,documents,editions,rules,clauses,local,external,max,comparisons,bound,grouped,grounds,factored,shortened});

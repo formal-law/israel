@@ -170,7 +170,7 @@ function register(node,context,origin){
   const key=calls.push({node,context,origin})-1;
   return key;
 }
-const expr=printer(words,register);
+const expr=printer(words,register,node=>roles.binder(node));
 const explicit=printer(words);
 const operations={
   and:['תנאים מצטברים','כל התנאים בקבוצה זו צריכים להתקיים.'],
@@ -218,7 +218,7 @@ function explain(key){
   const locals=clause.witnesses.concat(piece.outer||[]);
   const body=explicit(formula,rule.roles.concat(locals));
   info('<h2>'+esc(title)+'</h2><p>'+esc(description)+'</p>'+
-    '<div class="expression" dir="rtl">'+body+'</div>'+
+    '<div class="expression" dir="rtl">'+body+'</div>'+roles.choices(piece.source)+
     (locals.length?'<p>משתנים מקומיים: '+bindings(locals)+'</p>':'')+
     '<p>'+esc(clause.label)+'</p><a href="'+esc(url('code',{section:rule.line}))+'">לקוד ההגדרה ←</a>');
 }
@@ -401,7 +401,10 @@ function render(target){
     a.title=(calls[a.dataset.call].origin?.negative?'שלילה · ':'')+(a.classList.contains('compound')?'נתון אחד · ':'')+label+'('+args.map(([kind,x])=>kind==='value'?'@'+x:x).join(', ')+')';
   }
   for(const el of $('page').querySelectorAll('[data-logic]')){
-    const [label]=operation(expressions[el.dataset.logic].piece);
+    const {piece}=expressions[el.dataset.logic];
+    const [label]=operation(piece);
+    const choice=roles.binder(piece.source);
+    if(choice!==undefined)el.dataset.binder=choice;
     el.title=label+' · הצגת התנאי המלא';
     el.setAttribute('aria-label',el.textContent.trim()+' · '+el.title);
   }
@@ -411,6 +414,9 @@ function render(target){
     const index=query.get('ground');
     const item=view==='rules'&&/^\d+$/.test(index)&&targetRow.querySelector('[data-ground="'+index+'"]');
     const region=query.get('coverage')==='1'?targetRow.querySelector('[data-coverage]'):item||targetRow;
+    const choice=query.get('choice');
+    const selected=region&&view==='rules'&&/^\d+$/.test(choice)&&
+      region.querySelector('[data-binder="'+choice+'"]');
     const use=query.get('use');
     // The syntax index visits the body of "across" before its reports.
     // Both printers put reports first. Follow the actual argument array
@@ -424,9 +430,9 @@ function render(target){
           query.get('coverage')!=='1'&&u.clause===Number(index))));
     const hit=region&&source&&Array.from(region.querySelectorAll('[data-call]'))
       .find(a=>calls[a.dataset.call].node[2]===source.args);
-    if(hit)hit.classList.add('selected-use');
+    if(hit||selected)(hit||selected).classList.add('selected-use');
     else if(item)item.classList.add('selected-ground');
-    (hit||item||targetRow).scrollIntoView({block:hit?'center':'start'});
+    (hit||selected||item||targetRow).scrollIntoView({block:hit||selected?'center':'start'});
   }
 }
 $('page').onkeydown=e=>{
