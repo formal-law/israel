@@ -77,6 +77,17 @@ export function argumentLinks(doc,url){
       '<p>'+descriptions[f.scope]+'</p>'+
       places(rule,f,{node})+'</details>').join('');
   }
+  // Start at the declared field, before choosing a ground. An occurrence
+  // in the coverage test is distinct from a use in a particular ground.
+  function heading(r,mentions=[],selected){
+    return of(r).heading.map((f,i)=>{
+      const chosen=selected===i;
+      const spoken=mentions[i]?'״'+esc(mentions[i])+'״ · ':'';
+      return '<details class="route" data-field="'+i+'"'+(chosen?' open':'')+'>'+
+        '<summary'+(chosen?' class="chosen-role"':'')+'>'+spoken+'שדה '+(i+1)+' · '+title(f)+
+        ' ('+f.sites.length+')</summary>'+places(r,f)+'</details>';
+    }).join('');
+  }
   function button(call,key,i){
     const {rule,node}=call;
     if(!rules.has(node[1])&&!position(rule,node,i))return '';
@@ -116,5 +127,5 @@ export function argumentLinks(doc,url){
       unused.length+')</summary><p>השדה נדרש בשאלה, אך אינו מופיע בגוף ההגדרה או בתנאי התחולה שלה. ייתכן שהשדה נשמר כדי להתאים לכללים אחרים. תשובה שמתקבלת מחוץ להגדרה עשויה להיות תלויה בו.</p>'+
       '<ol>'+rows.join('')+'</ol></details>';
   }
-  return {overview,button,trace,find,operand,operands};
+  return {overview,button,trace,find,operand,operands,heading};
 }

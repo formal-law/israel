@@ -19,7 +19,7 @@ const norm = s => s.replace(/[״׳"'.,־_–-]/g,' ').replace(/\s+/g,' ').trim()
 const num = n => n.toLocaleString('he');
 const date = s => s.split('-').reverse().join('.');
 const pageSize = 30;
-const bySection = new Map();
+const bySection = new Map(), conclusions = new Map();
 const ordering = r=>r.clauses.reduce((best,c)=>Math.min(best,...c.sections.map(k=>bySection.get(k).order)),Infinity);
 function prepare(data){
   // Assign occurrence IDs before arranging the definitions by citation.
@@ -83,7 +83,8 @@ dialog.addEventListener('click',e=>{
 $('info').onclick=()=>info('<h2>על המהדורה</h2>'+
   '<p>הכללים מוצגים ישירות ממבנה הפורמליזציה. בנוסח הקריאה אפשר להזכיר פעם אחת משתתפים משותפים. חלק מהשמות והמשפטים נכתבו במילון של החוק. בחרו ״מילון כללי״ כדי לוותר על ניסוחים אלה, ״ללא מילון״ כדי לראות רק את סידור התנאים, או ״מפורש״ כדי לראות את השמות וכל המשתתפים שבקוד.</p>'+
   '<p>לחיצה על מושג מציגה את התפקידים והקישור להגדרה. ההדגשה מבחינה בין מושגים לבין פעולות לוגיות. אפשר לבחור מילת קישור מסומנת או השוואה כדי לעיין בתנאי המלא. הסימון ״נתון אחד״ מופיע כשהמילה ״או״ כלולה בשם של נתון יחיד. חלופות לאותה הגדרה מוצגות בנפרד.</p>'+
-  '<p>כדי לברר אם שני תנאים עוסקים באותו אדם או באותו חפץ, בחרו ביטוי ובתוכו ״מעקב אחר השדה״. הקישורים מציגים היכן מופיע אותו משתנה וכיצד הוא משמש בהגדרה שאליה מפנה הביטוי.</p>'+
+  '<p>כדי לברר אם שני תנאים עוסקים באותו אדם או באותו חפץ, בחרו משתתף בכותרת או ברשימה שאחרי ״לעניין״. תוכלו לעקוב אחריו בכל אחת מהחלופות. לחיצה על כותרת עם Ctrl או ⌘ פותחת את הקוד.</p>'+
+  '<p>בתוך תנאי אפשר לבחור ביטוי ואחר כך ״מעקב אחר השדה״. הקישורים מציגים היכן מופיע אותו משתנה וכיצד הוא משמש בהגדרה שאליה מפנה הביטוי.</p>'+
   '<p>זו קריאה מחקרית. התצוגה אינה בודקת שהכללים ניתנים להרצה או שהמודל שלם. תאריך הפרסום אינו בהכרח מועד התחילה.</p>'+
   '<p>גרסת המאגר <bdi>'+esc(index.pin.slice(0,12))+'</bdi></p>'+
   (edition?'<p>'+esc(edition.act)+'</p><p><a target="_blank" rel="noopener" href="'+esc(edition.url)+'">'+esc(edition.citation)+'</a></p><code>'+esc(edition.sha)+'</code>':''));
@@ -149,13 +150,17 @@ function variants(label){
     '<li><a href="'+esc(url('rules',{rule:caller}))+'">'+name(caller)+'</a> – '+esc(positive)+'</li>');
   return '<div class="variants"><p>ניסוחים לפי הקשר לאותו מושג</p><ol>'+rows.join('')+'</ol></div>';
 }
-function conclusion(r){
-  const row=lex.statement(r.name);
+function conclusion(r,head,selected){
+  const origin=conclusions.get(r);
   const formal=name(r.name)+'('+bindings(r.roles)+')';
-  const note=wordingNotes(r,{wording:{kind:'statement',source:row.source}});
-  info('<h2>'+esc(row.positive)+'</h2><div>'+formal+'</div>'+
+  const note=wordingNotes(r,origin);
+  const mentions=[];
+  for(const el of head.closest('.definition').querySelectorAll('[data-heading-field]'))
+    mentions[el.dataset.headingField]=el.textContent;
+  info('<h2>'+esc(head.textContent)+'</h2><div>'+formal+'</div>'+
     note.map(text=>'<p class="wording">'+esc(text)+'</p>').join('')+notes.category(r.name)+
-    variants(r.name)+signature(r)+'<a href="'+esc(url('code',{section:r.line}))+'">לקוד ההגדרה ←</a>');
+    variants(r.name)+signature(r)+paths.heading(r,mentions,selected)+
+    '<a href="'+esc(url('code',{section:r.line}))+'">לקוד ההגדרה ←</a>');
 }
 function reveal(key,position){
   const {node:[,label,args],context,origin,site}=calls[key];
@@ -282,6 +287,12 @@ function explain(key){
 function heading(r){
   return name(fluent()?lex.term(r.name):r.name)+(r.roles.length?' <span class="args">('+bindings(r.roles)+')</span>':'');
 }
+function phrasedHeading(phrase){
+  return phrase.parts.map(p=>{
+    if(typeof p==='string')return esc(p);
+    return '<span data-heading-field="'+p.position+'">'+esc(p.text)+'</span>';
+  }).join(esc(phrase.separator));
+}
 function cite(c){
   if(!c.sections.length)return '<small>'+groundLabel(c.label)+'</small>';
   const marker=c.label.split(' ')[0];
@@ -324,12 +335,15 @@ function rule(r){
   const variable=r.roles;
   const result=fluent()&&definition(r,lex,(node,env,origin)=>
     register(node,env,origin,r),
-    annotate,{tables:true});
+    annotate,{tables:true,conclusions:true});
   const guard=text=>'<div class="bound" data-coverage>תחום ההגדרה – '+text+
     '. מחוץ לתחום זה התשובה תלויה בקביעה חיצונית לגבי הצירוף הנבדק.</div>';
   const statement=result&&lex.statement(r.name);
-  const caption=statement?esc(statement.positive):'״'+name(lex.term(r.name))+'״';
-  const display=statement?' data-statement="'+esc(r.name)+'"':'';
+  const phrased=result?.conclusion;
+  const caption=phrased?phrasedHeading(phrased):statement?esc(statement.positive):'״'+name(lex.term(r.name))+'״';
+  if(result)conclusions.set(r,phrased||{wording:statement?
+    {kind:'statement',source:statement.source}:lex.wording(r.name)});
+  const display=' data-conclusion="'+esc(r.name)+'"'+(statement?' data-statement="'+esc(r.name)+'"':'');
   const title='<a class="head"'+display+' href="'+esc(url('code',{section:r.line}))+'" title="'+esc(r.name)+'">'+caption+'</a>'+notes.category(r.name,true)+
     (result?.coverage?guard(result.coverage)+'בתחום זה':'');
   const groups=result?.groups;
@@ -340,13 +354,13 @@ function rule(r){
       const detail=c.sections.length?'<small class="ground-label">'+groundLabel(c.label)+'</small>':'';
       return '<li data-ground="'+i+'">'+body+' '+cite(c)+detail+'</li>';
     });
-    const intro='<div class="definition">'+title+' – '+groups.lead+':';
+    const intro='<div class="definition">'+title+(phrased?' ':' – ')+groups.lead+':';
     return intro+'<ol class="grounds">'+items.join('')+'</ol>'+signature(r)+'</div>';
   }
   const text=result?.text;
   if(text){
     const c=r.clauses[0];
-    const separator=statement&&!result.coverage&&text.startsWith('אם ')?' ':' – ';
+    const separator=(phrased||statement)&&!result.coverage&&text.startsWith('אם ')?' ':' – ';
     return '<div class="definition">'+title+separator+text+(text.endsWith('</ol>')?'':'.')+
       (c.sections.length===1&&c.label.split(' ')[0]===c.sections[0]?'':' '+cite(c))+signature(r)+'</div>';
   }
@@ -398,6 +412,7 @@ function matches(row,query){
     [w.positive,w.negative].some(s=>s&&norm(s).includes(query)));
 }
 function render(target){
+  conclusions.clear();
   calls=[];
   expressions=[];
   if(!doc)return;
@@ -460,6 +475,18 @@ function render(target){
   const extra=view==='text'&&page===0&&!q?doc.title.split('\n').slice(1).map(x=>'<p>'+esc(x)+'</p>').join(''):'';
   $('page').innerHTML=tools+nav+'<article class="'+view+'"><h1>'+esc(title(edition))+'</h1>'+extra+body+
     (!body?'<p>אין תוצאות</p>':'')+'</article>'+nav;
+  for(const head of $('page').querySelectorAll('[data-conclusion]')){
+    const symbol=occurrences.declaration(head.dataset.conclusion);
+    for(const el of head.closest('.definition').querySelectorAll('[data-heading-field]')){
+      const i=Number(el.dataset.headingField), field=symbol.binders[i];
+      el.dataset.binding=field.id;
+      el.title=field.name+' · '+field.sort+' · שדה '+(i+1);
+      if(!head.contains(el)){
+        el.setAttribute('role','button');
+        el.tabIndex=0;
+      }
+    }
+  }
   for(const a of document.querySelectorAll('[data-call]')){
     const [,label,args]=calls[a.dataset.call].node;
     const {site}=calls[a.dataset.call];
@@ -542,16 +569,22 @@ function render(target){
   }
 }
 $('page').onkeydown=e=>{
+  if((e.key==='Enter'||e.key===' ')&&e.target.matches('[data-heading-field]')){
+    e.preventDefault();
+    e.target.click();
+    return;
+  }
   if((e.key==='Enter'||e.key===' ')&&e.target.matches('[data-logic]')){
     e.preventDefault();
     explain(e.target.dataset.logic);
   }
 };
 $('page').onclick=e=>{
-  const head=e.target.closest('[data-statement]');
-  if(head&&!e.ctrlKey&&!e.metaKey){
+  const field=e.target.closest('[data-heading-field]');
+  const head=e.target.closest('[data-conclusion]')||field?.closest('.definition').querySelector('[data-conclusion]');
+  if(head&&(!(e.ctrlKey||e.metaKey)||field&&!head.contains(field))){
     e.preventDefault();
-    conclusion(relations.get(head.dataset.statement));
+    conclusion(relations.get(head.dataset.conclusion),head,Number(field?.dataset.headingField));
     return;
   }
   const type=e.target.closest('[data-sort]');

@@ -11,6 +11,7 @@ const {printer,escape}=await load('structure.js');
 const {words}=await load('he.js');
 const {definition,lexicon,reading,alternatives,sentence,groundSentences}=await load('hebrew.js');
 const {matchesClause}=await load('layout.js');
+const {matchesConclusion}=await load('atom.js');
 const {vocabularyFor}=await load('terms.js');
 const {assertions}=await load('assertions.js');
 const {cardinality,reviewJoins}=await load('keys.mjs');
@@ -29,6 +30,7 @@ let inflected=0, mentions=0, quantified=0;
 let current=false;
 let statementEditions=0, statementHeads=0, statementInputs=0, contextual=0;
 let variables=0, references=0, operands=0, unused=0, ignoredBooks=0;
+const conclusions={latest:0,allEditions:0,fields:0,mentionsOutOfOrder:0,lists:0,listedFields:0};
 const kinds={},sources={};
 const labels={total:0,short:0,qualified:0};
 // How much of the remaining vocabulary could a dictionary keyed by
@@ -304,6 +306,38 @@ for(const book of index.books)for(const edition of book.editions){
     if(r.coverage)verify(r.coverage,r.roles);
     for(const c of r.clauses)verify(c.body,r.roles.concat(c.witnesses));
     assert.equal(index.calls.length,total,r.name);
+    {
+      const calls=[];
+      const report=definition(r,lex,node=>calls.push(node),record,{tables:true,conclusions:true});
+      const scope=report?.text||report?.groups?.lead||'';
+      const labels=Array.from(scope.matchAll(/data-heading-field="([0-9]+)"/g),m=>Number(m[1]));
+      if(labels.length){
+        assert(!report.conclusion);
+        assert.deepEqual(labels,r.roles.map((_,i)=>i),book.id+' · '+r.name);
+        if(current){
+          conclusions.lists++;
+          conclusions.listedFields+=labels.length;
+        }
+      }
+      if(report)assert.deepEqual(calls,index.calls.map(x=>x.node),book.id+' · '+r.name);
+      if(report?.conclusion){
+        assert(!r.coverage&&matchesConclusion(report.conclusion,r));
+        const fields=syntax.declaration(r.name).binders;
+        const mentions=report.conclusion.parts.filter(p=>typeof p!=='string');
+        assert.equal(mentions.length,fields.length);
+        for(const {variable,sort,position} of mentions){
+          assert.equal(fields[position].name,variable);
+          assert.equal(fields[position].sort,sort);
+          assert.equal(index.heading[position].variable,variable);
+        }
+        conclusions.allEditions++;
+        if(current){
+          conclusions.latest++;
+          conclusions.fields+=fields.length;
+          if(mentions.some((p,i)=>p.position!==i))conclusions.mentionsOutOfOrder++;
+        }
+      }
+    }
     if(current){
       variables+=index.fields.length;
       for(const f of index.fields){
@@ -455,7 +489,7 @@ for(const {books,raw} of signatures.values()){
   if(books===1)identifiers.oneBook+=raw;
 }
 assert.equal(rawCalls,kinds.identifier??0);
-console.log({labels});
+console.log({labels,conclusions});
 console.log({latest:{books:index.books.length,rawCalls,identifiers}});
 console.log({latest:{variables,references,operands,unused,ignoredBooks}});
 console.log({latest:{kinds,sources,fixed,fixedSites,statementHeads,statementInputs},

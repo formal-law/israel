@@ -69,6 +69,15 @@ variables of a projected clause. A shorter question may have several
 successful witnesses. A named participant in the explanation does not
 become an additional argument of the question.
 
+In a projected rule, select its heading to inspect its fields. In
+`#lost?rule=השיב_לבעלים` select לאדם ב׳. The recipient appears in the
+handover and the ownership test. The sender appears only in the handover.
+The heading uses the call's vocabulary and can mention fields in a
+different order from the signature. In `#lost?rule=בעלים_קיבל` select
+אדם after לעניין. The same links work with an explicit list of fields
+when the reader has no full sentence for the conclusion. Ctrl-click or
+Command-click on the heading to open its formal definition directly.
+
 The register vocabulary opts the sort `תאריך` into Gregorian YYYYMMDD
 presentation. Other clocks and invalid dates (including year-only codes
 with zero months) remain numeric.
