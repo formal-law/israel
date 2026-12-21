@@ -116,3 +116,8 @@ Selecting a count shows exactly which variable it ranges over. For a sum
 the inspector also shows the fields that distinguish contributions of the
 same amount. A count of account holders uses the position of the owner
 in the formal relation, independently of the wording of the provision.
+
+Where a rule has a coverage condition, תחום ההגדרה precedes the grounds.
+Its inspector explains when the provider must answer. An input link goes
+to the same call in all three styles, even when a comparison between
+records puts the reports before the condition they restrict.

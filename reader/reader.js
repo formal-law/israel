@@ -1,7 +1,7 @@
 import {reviewInputs} from './distinctions.mjs';
 import {printer, escape as esc, name, bindings} from './structure.js';
 import {meaning} from './layout.js';
-import {lexicon, reading, alternatives} from './hebrew.js';
+import {lexicon, definition} from './hebrew.js';
 import {vocabularyFor} from './terms.js';
 import {review as reviewRoles} from './roles.js';
 import {words, mode} from './he.js';
@@ -134,9 +134,17 @@ function reveal(key,position){
       ' ('+(kind==='value'?'ערך קבוע':name(env.get(x)||'תפקיד'))+')'+note+'</li>';
   });
   const phrase=document.querySelector('[data-call="'+key+'"]').textContent;
+  const applied=origin?.appliedGround;
+  const ground=applied!==undefined?r?.clauses.findIndex(c=>c.label===applied):-1;
+  const destination={rule:label,...(ground>=0?{ground}:{})};
+  const purpose={source:'נתון שממצאיו עשויים להשתנות',current:'דיווח מן הרשומה הנוכחית',
+    alternative:'דיווח מן החלופה הנבדקת'}[origin?.purpose];
   info('<h2>'+esc(phrase)+'</h2><p>'+(r?'מושג מוגדר · '+r.clauses.length+' חלופות':input?mode[input.mode]:'הפניה חיצונית. במסמך זה אין הגדרה מקומית.')+
     '</p><code>'+esc(label+'('+args.map(([kind,x])=>kind==='value'?'@'+x:x).join(', ')+')')+'</code>'+
     signature(r)+(target?roles.facts(label,target,origin?.assumption):'')+
+    (origin?.coverage?'<p>זהו תנאי לתחולת ההגדרה. מחוץ לתחום זה נדרשת תשובה חיצונית.</p>':'')+
+    (purpose?'<p>'+purpose+'</p>':'')+
+    (applied!==undefined?'<p>נבדקת החלופה ״'+esc(applied)+'״ בלבד.</p>':'')+
     (origin?.ground?'<p>חלופה: '+esc(origin.ground)+'</p>':'')+
     (origin?.antecedent?'<p>זו הרישה של תנאי. הכלל אינו דורש שיהיה מי שעומד בה. אם היא מתקיימת, נדרש גם ההמשך.</p>':'')+
     (origin?.negative?'<p>התנאי מופיע בשלילה. כדי לברר אם הוא הכרחי, יש לבדוק את החלופות בכלל.</p>':'')+
@@ -145,7 +153,7 @@ function reveal(key,position){
     (compounds.has(label)?'<p>הפורמליזציה דורשת נתון אחד. המילה ״או״ מופיעה בשם הנתון. אין כאן שני תנאים שאפשר לבחון בנפרד.</p>':'')+
     (slots.length?'<ol>'+slots.join('')+'</ol>':'')+
     (other?'<p>חוק קשור: '+other+'</p>':'')+
-    (target?'<a href="'+esc(url(r?'rules':'inputs',{rule:label}))+'">'+(r?'מעבר להגדרה':'מעבר לנתון')+' ←</a>':''));
+    (target?'<a href="'+esc(url(r?'rules':'inputs',destination))+'">'+(r?'מעבר להגדרה':'מעבר לנתון')+' ←</a>':''));
 }
 function register(node,context,origin){
   const key=calls.push({node,context,origin})-1;
@@ -161,6 +169,7 @@ const operations={
   notAll:['לפחות תנאי אחד אינו מתקיים','די בכך שתנאי אחד ייכשל, גם אם האחרים מתקיימים.'],
   except:['סייגים','נדרש התנאי הראשון, ונוסף עליו נדרש שכל אחד מהסייגים לא יתקיים.'],
   implies:['תנאי','אם התנאי הראשון מתקיים, גם השני צריך להתקיים. בניסוח המפורש, די בכך שהראשון אינו מתקיים או שהשני מתקיים.'],
+  applies:['תחולת חלופה','נבדק אם החלופה הנקובה חלה על המשתתפים האלה. תחולת חלופה אחרת של אותה הגדרה אינה מספיקה.'],
   count:['ספירה','כל ערך מתאים נספר פעם אחת, גם אם כמה טעמים מבססים את התנאי.'],
   sum:['סכימה','הערך בשדה האחרון מתווסף פעם אחת לכל צירוף מתאים. שני צירופים שונים עשויים לתרום אותו סכום.'],
   size:['גודל הקבוצה','מספר הערכים מהסוג שצוין, בלי תנאי נוסף.'],
@@ -181,6 +190,14 @@ const comparisonNotes={
   '=':'שני הערכים צריכים להיות שווים.'
 };
 function operation(piece){
+  if(piece.kind==='across'){
+    const whole=piece.parts.some(x=>x.kind==='record');
+    const extent=whole?'נבחנות כל ההכרעות הפתוחות, לרבות תשובות חיצוניות.':
+      'ניתן לשנות רק את הממצאים הפתוחים שעליהם נשענים הנתונים המפורטים.';
+    const quantifier=piece.value?'התנאי נדרש בכל החלופות המתאימות. אם אין חלופה מתאימה, הדרישה מתקיימת.':
+      'חייבת להיות לפחות חלופה מתאימה אחת המקיימת את התנאי.';
+    return ['בדיקת חלופות',extent+' ההנחות ממשיכות לחול. '+quantifier];
+  }
   return piece.kind==='compare'?['השוואה',comparisonNotes[piece.value]]:operations[piece.kind];
 }
 function explain(key){
@@ -232,9 +249,14 @@ function schedule(r,groups,title){
 function rule(r){
   const annotate=(piece,_,index=0)=>expressions.push({rule:r,piece,clause:r.clauses[index]})-1;
   const variable=r.roles;
-  const title='<a class="head" href="'+esc(url('code',{section:r.line}))+'" title="'+esc(r.name)+'">״'+name(lex.term(r.name))+'״</a>';
-  const groups=fluent()&&alternatives(r,lex,(node,env,origin)=>
-    register(node,env,{...origin,ground:r.clauses[origin.clause].label}),annotate,{tables:true});
+  const result=fluent()&&definition(r,lex,(node,env,origin)=>
+    register(node,env,origin.clause===undefined?origin:{...origin,ground:r.clauses[origin.clause].label}),
+    annotate,{tables:true});
+  const guard=text=>'<div class="bound" data-coverage>תחום ההגדרה – '+text+
+    '. מחוץ לתחום זה התשובה תלויה בקביעה חיצונית לגבי הצירוף הנבדק.</div>';
+  const title='<a class="head" href="'+esc(url('code',{section:r.line}))+'" title="'+esc(r.name)+'">״'+name(lex.term(r.name))+'״</a>'+
+    (result?.coverage?guard(result.coverage)+'בתחום זה':'');
+  const groups=result?.groups;
   if(groups){
     if(groups.headings)return schedule(r,groups,title);
     const items=groups.items.map((body,i)=>{
@@ -245,7 +267,7 @@ function rule(r){
     const intro='<div class="definition">'+title+' – '+groups.lead+':';
     return intro+'<ol class="grounds">'+items.join('')+'</ol>'+signature(r)+'</div>';
   }
-  const text=fluent()&&reading(r,lex,register,annotate);
+  const text=result?.text;
   if(text){
     const c=r.clauses[0];
     return '<div class="definition">'+title+' – '+text+(text.endsWith('</ol>')?'':'.')+
@@ -257,7 +279,7 @@ function rule(r){
     return '<p data-ground="'+i+'">'+citation+' '+(i?'או אם ':'אם ')+witnesses+
       expr(c.body,variable.concat(c.witnesses))+'.</p>';
   });
-  return '<h2><a class="head" href="'+esc(url('code',{section:r.line}))+'" title="לקוד ההגדרה">'+heading(r)+'</a></h2>'+(r.coverage?'<p data-coverage>תחום ההגדרה: '+expr(r.coverage,variable)+'</p>':'')+clauses.join('');
+  return '<h2><a class="head" href="'+esc(url('code',{section:r.line}))+'" title="לקוד ההגדרה">'+heading(r)+'</a></h2>'+(r.coverage?guard(expr(r.coverage,variable)):'')+clauses.join('');
 }
 function usage(r){
   const entry=compounds.get(r.name)??positions.get(r.name);
@@ -346,7 +368,10 @@ function render(target){
     (!body?'<p>אין תוצאות</p>':'')+'</article>'+nav;
   for(const a of document.querySelectorAll('[data-call]')){
     const [,label,args]=calls[a.dataset.call].node;
-    if(relations.has(label)||inputs.has(label))a.href=url(relations.has(label)?'rules':'inputs',{rule:label});
+    const applied=calls[a.dataset.call].origin?.appliedGround;
+    const ground=applied!==undefined?relations.get(label)?.clauses.findIndex(c=>c.label===applied):-1;
+    if(relations.has(label)||inputs.has(label))a.href=url(relations.has(label)?'rules':'inputs',
+      {rule:label,...(ground>=0?{ground}:{})});
     else {a.href=url('code');a.classList.add('external')}
     if(compounds.has(label))a.classList.add('compound');
     for(const part of a.querySelectorAll('[data-argument]')){
@@ -370,8 +395,18 @@ function render(target){
     const item=view==='rules'&&/^\d+$/.test(index)&&targetRow.querySelector('[data-ground="'+index+'"]');
     const region=query.get('coverage')==='1'?targetRow.querySelector('[data-coverage]'):item||targetRow;
     const use=query.get('use');
-    const hit=region&&/^\d+$/.test(use)&&Array.from(region.querySelectorAll('[data-call]'))
-      .filter(a=>calls[a.dataset.call].node[1]===query.get('input'))[Number(use)];
+    // The syntax index visits the body of "across" before its reports.
+    // Both printers put reports first. Follow the actual argument array
+    // in this parsed document, even for two identical calls in one clause.
+    const input=query.get('input');
+    const entry=compounds.get(input)??positions.get(input);
+    const source=entry&&/^\d+$/.test(use)&&entry.uses.find(u=>
+      u.occurrence===Number(use)&&(u.assumption!==undefined?
+        view==='inputs'&&target==='הנחה '+(u.assumption+1):
+        view==='rules'&&u.relation===target&&(u.coverage?query.get('coverage')==='1':
+          query.get('coverage')!=='1'&&u.clause===Number(index))));
+    const hit=region&&source&&Array.from(region.querySelectorAll('[data-call]'))
+      .find(a=>calls[a.dataset.call].node[2]===source.args);
     if(hit)hit.classList.add('selected-use');
     else if(item)item.classList.add('selected-ground');
     (hit||item||targetRow).scrollIntoView({block:hit?'center':'start'});

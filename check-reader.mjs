@@ -9,12 +9,12 @@ const root=resolve(process.argv[2]);
 const load=file=>import(pathToFileURL(resolve(root,file)));
 const {printer}=await load('structure.js');
 const {words}=await load('he.js');
-const {lexicon,reading,alternatives,sentence,groundSentences}=await load('hebrew.js');
+const {definition,lexicon,reading,alternatives,sentence,groundSentences}=await load('hebrew.js');
 const {matchesClause}=await load('layout.js');
 const {vocabularyFor}=await load('terms.js');
 const {cardinality,reviewJoins}=await load('keys.mjs');
 const {reviewInputs}=await load('distinctions.mjs');
-let tables=0, rows=0;
+let guarded=0, tables=0, rows=0;
 let positional=0, positionalDocs=0, flagged=0, documents=0;
 let inflected=0, mentions=0, quantified=0;
 function checkMentions(node,origin){
@@ -59,12 +59,16 @@ for(const book of index.books)for(const edition of book.editions){
     printer(words,([,id,args])=>{
       const hit=positions.get(id);
       if(hit){
-        const n=occurrences.get(id)||0;
-        assert(hit.uses.some(u=>u.args===args&&u.occurrence===n));
-        occurrences.set(id,n+1);
+        const use=hit.uses.find(u=>u.args===args);
+        assert(use);
+        if(!occurrences.has(id))occurrences.set(id,new Set());
+        const seen=occurrences.get(id);
+        assert(!seen.has(use.occurrence));
+        seen.add(use.occurrence);
       }
       return 1;
     })(node,env);
+    for(const seen of occurrences.values())for(const i of seen)assert(i>=0&&i<seen.size);
   }
   const counts=new Map(doc.inputs.filter(i=>i.name.includes('_או_')).map(i=>[i.name,0]));
   assert.deepEqual([...found.keys()],[...counts.keys()]);
@@ -92,6 +96,17 @@ for(const book of index.books)for(const edition of book.editions){
     return 1;
   });
   for(const r of doc.relations){
+    if(r.coverage){
+      const events=[],trace=[];
+      const report=definition(r,lex,(node,env,o)=>events.push([node,env,!!o.coverage]));
+      if(report){
+        assert(report.coverage);
+        trace.push([r.coverage,r.roles,true]);
+        for(const c of r.clauses)printer(words,(n,env)=>trace.push([n,env,false]))(c.body,r.roles.concat(c.witnesses));
+        assert.deepEqual(events,trace);
+        guarded++;
+      }else assert(!events.length);
+    }
     const phrases=groundSentences(r,lex,{tables:true})?.items||[sentence(r,lex)];
     for(const [i,phrase] of phrases.entries()){
       if(phrase)assert(matchesClause(phrase,r.clauses[i]),book.id+' '+r.name+' '+r.clauses[i].label);
@@ -181,4 +196,4 @@ for(const book of index.books)for(const edition of book.editions){
   for(const [key,n] of counts)assert.equal(found.get(key).uses.length,n,key);
   editions++;
 }
-console.log({tables,rows,positional,positionalDocs,quantified,inflected,mentions,definite,calendar,joinPairs,jointKeys,flagged,documents,editions,rules,clauses,local,external,max,comparisons,bound,grouped,grounds,factored,shortened});
+console.log({guarded,tables,rows,positional,positionalDocs,quantified,inflected,mentions,definite,calendar,joinPairs,jointKeys,flagged,documents,editions,rules,clauses,local,external,max,comparisons,bound,grouped,grounds,factored,shortened});

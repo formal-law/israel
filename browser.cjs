@@ -238,6 +238,13 @@ async function check(browser, root){
   await page.locator('#target').filter({hasText:'מצא ונטל'}).waitFor();
   await page.goto(root+'#il2000228?view=inputs&joins=1');
   await page.locator('details.joins[open]').filter({hasText:'האם נדרש אותו ערך'}).waitFor();
+  await page.goto(root+'#agency?rule=הדין_המיוחד_נשמר');
+  const covered=page.locator('#target .definition [data-coverage]');
+  await covered.filter({hasText:'תלויה בקביעה חיצונית'}).waitFor();
+  await covered.locator('[data-call]').click();
+  assert.equal(await page.locator('dialog code').innerText(),'תחולה(מ)');
+  assert((await page.locator('dialog').innerText()).includes('מחוץ לתחום'));
+  await page.locator('#close').click();
   await page.goto(root+'#il2001237?rule=משותף');
   const owners=page.locator('#target').filter({hasText:'מספר בעלי החשבון עולה על 1'});
   await owners.locator('[data-logic]').filter({hasText:/^מספר$/}).click();
@@ -274,7 +281,42 @@ async function check(browser, root){
   assert.deepEqual(errors,[]);
   console.log('Register, role inspection, source links, historical edition, mobile and pagination passed.');
 }
+// A minimal additional edition exercises roles the historical register
+// does not use. Four identical calls have different jobs. The syntax
+// index orders them differently from each of the three display styles.
+async function checkAlternatives(browser,root){
+  const {gzipSync}=require('node:zlib');
+  const {createHash}=require('node:crypto');
+  const page=await browser.newPage();
+  const id='test',sha='test-edition',title='בדיקה';
+  const name='זכאי_או_פטור',roles=[['א','אדם']];
+  const call=()=>['call',name,[['role','א']]];
+  const body=['across',true,[call()],call(),[[call(),call()]]];
+  const doc={id,title,edition:sha,format:'hereby.structure/1',source:'',sections:[],assumptions:[],
+    inputs:[{name,roles,mode:'open'}],relations:[{name:'תוצאה',roles,coverage:call(),
+      clauses:[{label:'טעם',witnesses:[],body,sections:[]}]}]};
+  const data=gzipSync(JSON.stringify(doc));
+  const file=createHash('sha256').update(data).digest('hex');
+  const edition={sha,title,file,date:'2020-01-01',rules:1};
+  await page.route(root+'index.json',r=>r.fulfill({json:{books:[{id,folder:id,editions:[edition]}]}}));
+  await page.route(root+'data/'+file+'.gz',r=>r.fulfill({body:data}));
+  await page.goto(root+'#test?view=inputs&rule='+name);
+  await page.locator('#target .uses summary').click();
+  const links=await page.locator('#target .uses a').evaluateAll(as=>as.map(a=>a.href));
+  assert.equal(links.length,5);
+  const displayOrder=[0,1,4,2,3];
+  for(const [i,href] of links.entries()){
+    await page.goto(href);
+    for(const style of ['reading','plain','explicit']){
+      await page.selectOption('#style',style);
+      const selected=page.locator('#target .selected-use');
+      await selected.waitFor();
+      assert.equal(await selected.evaluate(a=>[...document.querySelectorAll('#target [data-call]')].indexOf(a)),displayOrder[i]);
+    }
+  }
+  await page.close();
+}
 (async()=>{
   const browser=await chromium.launch({executablePath:process.env.CHROMIUM});
-  try{await check(browser,process.argv[2])}finally{await browser.close()}
+  try{await check(browser,process.argv[2]);await checkAlternatives(browser,process.argv[2])}finally{await browser.close()}
 })().catch(e=>{console.error(e);process.exitCode=1});
