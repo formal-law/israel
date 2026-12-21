@@ -146,7 +146,8 @@ function reveal(key,position){
     const mention=origin?.mentions?.[i];
     const syntax=origin?.syntax;
     const subject=syntax?.subject===i;
-    const printed=mention?'״'+esc(mention)+'״ · ':subject&&syntax.relative?'נושא משותף · ':'';
+    const shared=subject&&syntax.relative||origin?.inherited&&origin.implicit===i;
+    const printed=mention?'״'+esc(mention)+'״ · ':shared?'נושא משותף · ':'';
     const grammar=subject&&!syntax.relative?'נושא דקדוקי · ':'';
     return '<li'+(i===position?' class="chosen-role"':'')+'>'+printed+grammar+slot+' ← '+name(x)+
       ' ('+(kind==='value'?'ערך קבוע':name(env.get(x)||'תפקיד'))+')'+note+same+'</li>';
@@ -195,7 +196,8 @@ const operations={
   measured:['יחידות מידה','המספר נמדד ביחידות של הסוג הנקוב. בתצוגה לא נעשתה המרה.'],
   some:['קיום','די בערך אחד מהסוג המצוין המקיים את כל התנאי שבתחום הכמת. ייתכנו כמה ערכים כאלה.'],
   every:['לכל ערך','התנאי נדרש לכל ערך מהסוג המצוין. אם אין ערכים כאלה, התנאי הכללי מתקיים.'],
-  relative:['משתנה משותף','שני התנאים נבדקים לגבי אותו ערך. נדרשת התאמה אחת לפחות.'],
+  witness:['משתנה מקומי','נדרש לפחות ערך אחד שמקיים את התיאור כולו. ייתכנו כמה ערכים מתאימים.'],
+  relative:['משתנה משותף','כל התנאים בתיאור נבדקים לגבי אותו ערך.'],
   equal:['זהות','שתי ההפניות מציינות את אותו ערך.'],
   add:['חיבור','מחברים את שני הערכים.'],
   sub:['חיסור','מפחיתים את הערך השני מן הראשון.'],

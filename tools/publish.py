@@ -86,7 +86,7 @@ def build(destination,law,lexicon):
             shutil.copyfile(asset,destination/asset.name)
     for script in ['distinctions.mjs','keys.mjs','scope.mjs']:
         shutil.copyfile(ROOT.parent/'lawbook-tools'/script,destination/script)
-    for script in ['structure.js','plan.js','declarations.js','layout.js','atom.js','vocabulary.js','hebrew-terms.js','measurements.js','hebrew.js','inflection.js','verbs.js']:
+    for script in ['structure.js','plan.js','declarations.js','layout.js','atom.js','vocabulary.js','hebrew-terms.js','descriptions.js','measurements.js','hebrew.js','inflection.js','verbs.js']:
         shutil.copyfile(ROOT.parent/'reader/register'/script,destination/script)
     (destination/'index.json').write_bytes(encode(index))
     print(len(books),'documents',len(tasks),'editions')

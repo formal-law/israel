@@ -59,6 +59,13 @@ to see its expanded condition and ground. Keyboard users can focus it and
 press Enter or Space. This follows the structure of the generated sentence.
 Words inside a predicate label do not introduce additional logical tests.
 
+In the second ground of `#gift?rule=רשאי_לחזור`, select או between the
+two phrases starting with כלפי. It shows the two predicates on one
+transaction and one event. Selecting either alternative links those fields
+to their earlier description. The donor and family member are mentioned
+in the vocabulary. This edition has no separate fields for them in these
+predicates. Switching to ללא מילון makes the repeated arguments visible.
+
 Under נתונים, the optional בדיקת זהות בין כללים lists pairs of separately
 bound variables of the same type. It uses the structural analysis in
 lawbook-tools, including the restriction to matching argument lists.

@@ -13,7 +13,7 @@ const source={grammar:'דקדוק עברי',book:'מילון החוק',shared:'�
 const construction={
   pattern:'תבנית לפי שדות',phrase:'ניסוח מילוני',label:'שם חלופי',
   class:'שם או תואר',abbreviation:'קיצור שם',nominal:'צירוף שמני',
-  counted:'שם הקבוצה הנספרת',relative:'פסוקית זיקה',negation:'שלילת הפועל'
+  counted:'שם הקבוצה הנספרת',relative:'פסוקית זיקה',qualifier:'תיאור של אותו נושא',negation:'שלילת הפועל'
 };
 const tense={past:'עבר',present:'הווה',future:'עתיד'};
 const agreement={m:'זכר יחיד',f:'נקבה יחידה',mp:'זכר רבים',fp:'נקבה רבות'};
@@ -27,7 +27,7 @@ export function wordingNotes(target,origin){
     const kind=syntax?.form==='class'?'שם או תואר · '+agreement[syntax.agreement]:syntax?('הטיית ״'+syntax.lemma+'״ · '+tense[syntax.tense]+' · '+agreement[syntax.agreement]):
       construction[plan.kind];
     notes.push(source[plan.source]+' · '+kind);
-    for(const text of syntax?.fixed??[])
+    for(const text of new Set([...(syntax?.fixed??[]),...(plan.fixed??[])]))
       notes.push('״'+text+'״ הוא חלק קבוע מניסוח המושג. אין לו שדה משלו בקריאה זו.');
   }
   if(target?.roles.length===0)
