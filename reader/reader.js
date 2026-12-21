@@ -86,6 +86,16 @@ function home(){
   }
   $('choose').onclick=()=>{toggle(false);$('find').focus()};
 }
+// A caller supplies only the head tuple. Local witnesses do not cross
+// that boundary even when two clauses use the same spelling.
+function signature(r){
+  if(!r?.clauses.some(c=>c.witnesses.length))return '';
+  const head=r.roles.length?bindings(r.roles):'ללא ארגומנטים';
+  return '<div class="signature"><div>השאלה נשאלת לפי '+head+'</div>'+
+    r.clauses.map(c=>c.witnesses.length?'<div>'+(r.clauses.length>1?esc(c.label)+' · ':'')+
+      'משתנים מקומיים: '+bindings(c.witnesses)+'</div>':'').join('')+
+    '<div>בקריאה לכלל אפשר לציין רק את משתני הכותרת. משתנה מקומי מזוהה בתוך החלופה שלו בלבד.</div></div>';
+}
 function reveal(key){
   const {node:[,label,args],context,origin}=calls[key];
   const r=relations.get(label), input=inputs.get(label);
@@ -104,6 +114,7 @@ function reveal(key){
   const phrase=document.querySelector('[data-call="'+key+'"]').textContent;
   info('<h2>'+esc(phrase)+'</h2><p>'+(r?'מושג מוגדר · '+r.clauses.length+' חלופות':input?mode[input.mode]:'הפניה חיצונית. במסמך זה אין הגדרה מקומית.')+
     '</p><code>'+esc(label+'('+args.map(([kind,x])=>kind==='value'?'@'+x:x).join(', ')+')')+'</code>'+
+    signature(r)+
     (origin?.ground?'<p>חלופה: '+esc(origin.ground)+'</p>':'')+
     (origin?.negative?'<p>התנאי מופיע בשלילה. כדי לברר אם הוא הכרחי, יש לבדוק את החלופות בכלל.</p>':'')+
     (phrase!==label&&fluent()?'<small>התפקידים מוצגים להלן לפי סדרם בקוד.</small>':'')+
@@ -146,7 +157,7 @@ function rule(r){
   if(text){
     const c=r.clauses[0];
     return '<div class="definition">'+title+' – '+text+(text.endsWith('</ol>')?'':'.')+
-      (c.sections.length===1&&c.label.split(' ')[0]===c.sections[0]?'':' '+cite(c))+'</div>';
+      (c.sections.length===1&&c.label.split(' ')[0]===c.sections[0]?'':' '+cite(c))+signature(r)+'</div>';
   }
   const clauses=r.clauses.map((c,i)=>{
     const citation=cite(c);

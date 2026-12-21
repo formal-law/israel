@@ -13,7 +13,7 @@ const {lexicon,reading,alternatives}=await load('hebrew.js');
 const {terms}=await load('terms.js');
 const {compoundInputs}=await load('distinctions.mjs');
 let flagged=0, documents=0;
-let bound=0, grouped=0, grounds=0, factored=0, shortened=0;
+let comparisons=0, bound=0, grouped=0, grounds=0, factored=0, shortened=0;
 
 const index=JSON.parse(readFileSync(resolve(root,'index.json')));
 let editions=0, rules=0, clauses=0, local=0, external=0, max=0;
@@ -80,6 +80,16 @@ for(const book of index.books)for(const edition of book.editions){
       assert(reading(r,automatic,n=>withoutTerms.push(n)));
       assert.deepEqual(withoutTerms,original,r.name);
       assert.equal(wording.split('data-call=').length-1,calls.length);
+      const operators=[];
+      function collect(node){
+        if(node[0]==='compare')operators.push(node[1]);
+        if(node[0]==='and'||node[0]==='or'){collect(node[1]);collect(node[2])}
+      }
+      collect(r.clauses[0].body);
+      const actual=Array.from(wording.matchAll(/data-comparison="([^"]+)"/g),m=>
+        m[1].replace('&lt;','<').replace('&gt;','>'));
+      assert.deepEqual(actual,operators,r.name);
+      comparisons+=actual.length;
       factored++;
       shortened+=calls.length;
     }else assert.equal(calls.length,0);
@@ -96,4 +106,4 @@ for(const book of index.books)for(const edition of book.editions){
   for(const [key,n] of counts)assert.equal(found.get(key).uses.length,n,key);
   editions++;
 }
-console.log({flagged,documents,editions,rules,clauses,local,external,max,bound,grouped,grounds,factored,shortened});
+console.log({flagged,documents,editions,rules,clauses,local,external,max,comparisons,bound,grouped,grounds,factored,shortened});

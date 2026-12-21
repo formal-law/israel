@@ -126,3 +126,7 @@ section+section{border-top:0;margin-top:1.1rem}
 .selected-ground{background:#ffe69a;outline:.2rem solid #ffe69a;scroll-margin-top:8rem}
 .ground-label{display:none}
 .show .ground-label{display:block;overflow-wrap:anywhere}
+
+.signature{font:normal .85rem/1.6 ui,sans-serif;color:var(--muted);border-inline-start:2px solid var(--rule);padding-inline-start:.7rem;margin-block:.7rem}
+#page:not(.show) .signature{display:none}
+.show [data-comparison]{text-decoration:underline dotted;text-underline-offset:.25em}

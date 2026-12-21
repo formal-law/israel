@@ -1,7 +1,18 @@
 // Lexical choices scoped by book and signature. No clause bodies, connectors
 // between calls, or section text. A label is never used as a relation ID.
+const reviewDate={nominal:{slot:2,text:'מועד בדיקה ל{1} זה'}};
+const datedCase={calendar:['תאריך'],frames:{
+  'מקרה,תאריך':{words:{מועד_הבדיקה:reviewDate}}
+}};
 export const terms = {
-  lost:{frames:{
+  // Only books with a known YYYYMMDD convention opt in.
+  assignment:datedCase,
+  keepers:{calendar:['תאריך'],frames:{
+    'מקרה,תאריך':{words:{תחילת_השמירה:{nominal:{slot:2,text:'מועד לתחילת השמירה ב{1} זה'}}}}
+  }},
+  pledge:datedCase,
+  lost:{calendar:['תאריך'],frames:{
+    'נכס,תאריך':{words:{מועד_הבדיקה:reviewDate}},
     'נכס,אדם,אדם':{words:{
       מסר:{pattern:'{2} מסר את ה{1} ל{3}'},
       הודיע_לאדם:{pattern:'{2} הודיע ל{3} על ה{1}'},
@@ -11,11 +22,11 @@ export const terms = {
       חובת_מסירה_למחזיק:{pattern:'על {2} למסור את ה{1} ל{3}'}
     }},
     'נכס,אדם':{words:{
-      מוצא_מזוהה:{pattern:'{2} הוא מוצא ה{1}'},
+      מוצא_מזוהה:{nominal:{slot:2,text:'מוצא ל{1}'},pattern:'{2} הוא מוצא ה{1}'},
       מצא_ונטל:{pattern:'{2} מצא את ה{1} ונטל אותו'},
       נמצא_ברשות:{pattern:'ה{1} נמצא ברשותו של {2}'},
       בעל_האבידה:{pattern:'{2} הוא בעל האבידה לעניין ה{1}'},
-      דיווח_למשטרה:{pattern:'{2} דיווח למשטרה על ה{1}'},
+      דיווח_למשטרה:{relative:{slot:2,text:'דיווח למשטרה על אותו {1}'},pattern:'{2} דיווח למשטרה על ה{1}'},
       קיבל:{pattern:'{2} קיבל את ה{1}'},
       דרישת_משטרה:{pattern:'המשטרה דרשה מ{2} למסור את ה{1}'},
       מסר_למשטרה:{pattern:'{2} מסר את ה{1} למשטרה'}

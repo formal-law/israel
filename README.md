@@ -41,3 +41,13 @@ Input uses link to the relevant clause with a zero-based `ground` parameter
 in that edition. The number identifies a position within the rule, so pin
 the edition when citing a historical ground. A subsection citation can link
 to a whole section when the source only has section anchors.
+
+Enable הדגשה to distinguish the arguments a caller supplies from the local
+variables of a projected clause. A shorter question may have several
+successful witnesses. A named participant in the explanation does not
+become an additional argument of the question.
+
+Calendar presentation is opt-in for the date sort in selected books.
+The uncustomized reading keeps the original number. The register check
+compares each projected comparison operator and call in source order.
+The browser check exercises both strict and inclusive dates.
