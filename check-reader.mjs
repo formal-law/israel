@@ -29,6 +29,11 @@ let current=false;
 let statementEditions=0, statementHeads=0, statementInputs=0, contextual=0;
 let variables=0, references=0, operands=0, unused=0, ignoredBooks=0;
 const kinds={},sources={};
+// How much of the remaining vocabulary could a dictionary keyed by
+// spelling and ordered sorts even reach in a second book? Count a key
+// even if its other declaration never appears in a rendered call.
+const signatures=new Map();
+const identifiers={declarations:0,singleUse:0,unnamedRepeated:0,oneBook:0};
 // Compare the visible spans with the callback's ordered fields. A
 // lexical entry can permute them or leave a shared subject implicit.
 function checkOutput(fragments,registered){
@@ -48,7 +53,7 @@ function checkOutput(fragments,registered){
   }
   assert.equal(count,registered.length);
 }
-function checkMentions(node,origin){
+function checkMentions(node,origin,uses){
   assert(origin.wording?.kind&&origin.wording.source);
   const {kind,source}=origin.wording;
   if(kind==='statement'){
@@ -63,6 +68,10 @@ function checkMentions(node,origin){
   if(current){
     kinds[kind]=(kinds[kind]??0)+1;
     sources[source]=(sources[source]??0)+1;
+    const use=uses.get(node[1])??{calls:0,raw:0};
+    use.calls++;
+    if(kind==='identifier')use.raw++;
+    uses.set(node[1],use);
   }
   if(!origin.mentions)return;
   if(origin.syntax){
@@ -83,6 +92,7 @@ let definite=0, singleCounts=0, joinPairs=0, jointKeys=0, separate=0, inlinePair
 let comparisons=0, bound=0, grouped=0, grounds=0, factored=0, shortened=0;
 
 const index=JSON.parse(readFileSync(resolve(root,'index.json')));
+assert.equal(new Set(index.books.map(b=>b.id)).size,index.books.length);
 let editions=0, rules=0, clauses=0, local=0, external=0, max=0;
 for(const book of index.books)for(const edition of book.editions){
   current=edition===book.editions.at(-1);
@@ -95,6 +105,7 @@ for(const book of index.books)for(const edition of book.editions){
   assert.equal(doc.relations.length,edition.rules);
   const keys=new Set(doc.sections.map(s=>s.id));
   const names=new Map([...doc.inputs,...doc.relations].map(r=>[r.name,r]));
+  const uses=new Map();
   const catalog=declarations(doc);
   const metadata=annotations(doc,()=>'#');
   const overview=metadata.overview(true);
@@ -262,7 +273,7 @@ for(const book of index.books)for(const edition of book.editions){
     if(r.coverage){
       const events=[],trace=[],registered=[];
       const report=definition(r,lex,(node,env,o)=>{
-        checkMentions(node,o);
+        checkMentions(node,o,uses);
         registered.push(o);
         return events.push([node,env,!!o.coverage]);
       },record);
@@ -282,7 +293,7 @@ for(const book of index.books)for(const edition of book.editions){
     }
     const sites=[],registered=[];
     const groups=alternatives(r,lex,(node,env,origin)=>{
-      checkMentions(node,origin);
+      checkMentions(node,origin,uses);
       registered.push(origin);
       return sites.push([origin.clause,node,env]);
     },record,{tables:true});
@@ -314,7 +325,7 @@ for(const book of index.books)for(const edition of book.editions){
       registered.push(origin);
       contexts.push(env);
       if(env.length>r.roles.length+r.clauses[0].witnesses.length)quantified++;
-      checkMentions(node,origin);
+      checkMentions(node,origin,uses);
       if(origin.assumption!==undefined){
         assert(keysReview.forRelation(node[1]).some(f=>f.total&&f.bound.assumption===origin.assumption&&
           origin.witnesses[f.value]&&f.keys.every(i=>!origin.witnesses[i])));
@@ -382,9 +393,28 @@ for(const book of index.books)for(const edition of book.editions){
   }
   for(const q of doc.assumptions){assert(print(q,[]));if(positions.size)checkUses(q,[])}
   for(const [key,n] of counts)assert.equal(found.get(key).uses.length,n,key);
+  if(current)for(const {name,roles} of names.values()){
+    const key=JSON.stringify([name,roles.map(([,sort])=>sort)]);
+    const group=signatures.get(key)??{books:0,raw:0};
+    group.books++;
+    signatures.set(key,group);
+    const use=uses.get(name);
+    if(!use?.raw)continue;
+    group.raw+=use.raw;
+    identifiers.declarations++;
+    if(use.calls===1)identifiers.singleUse++;
+    if(positions.has(name))identifiers.unnamedRepeated+=use.raw;
+  }
   if(skips)ignoredBooks++;
   editions++;
 }
+let rawCalls=0;
+for(const {books,raw} of signatures.values()){
+  rawCalls+=raw;
+  if(books===1)identifiers.oneBook+=raw;
+}
+assert.equal(rawCalls,kinds.identifier??0);
+console.log({latest:{books:index.books.length,rawCalls,identifiers}});
 console.log({latest:{variables,references,operands,unused,ignoredBooks}});
 console.log({latest:{kinds,sources,fixed,fixedSites,statementHeads,statementInputs},
   statementEditions,contextual,categories,domains,sorts});

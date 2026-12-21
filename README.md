@@ -175,6 +175,19 @@ that the reader cannot select an individual independently of the case.
 The register check reports the sources of the wording in the latest
 editions separately from the structural totals across all editions.
 
+Use the `rawCalls` report to budget vocabulary work. It counts calls
+rendered with identifiers in the latest projected conditions, including
+coverage. It excludes headings, assumptions and definitions that fall
+back to the explicit printer. Under `identifiers`, `declarations` counts
+book-local predicates with such calls. Of these, `singleUse` counts those
+called just once across those projections, including other wording.
+`unnamedRepeated` counts identifier calls to inputs with a repeated
+sort and an unnamed field of that sort. `oneBook` counts identifier
+calls whose name and ordered sorts appear in only one book, checking
+all declarations even when unused. A match across books still needs a
+review of meaning and argument order. These counts measure potential
+reuse of vocabulary. Assess the quality of the Hebrew separately.
+
 The register opts into the reader's Hebrew noun and verb conventions.
 Its own terms add calendars, amount grouping, local senses and naming
 conventions. The style ללא מילון omits both layers of optional vocabulary.
