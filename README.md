@@ -55,6 +55,14 @@ The uncustomized reading keeps the original number. The register check
 compares each projected comparison operator and call in source order.
 The browser check exercises both strict and inclusive dates.
 
+In `#judiciary?rule=לפחות_שבעה_חברים`, both limits apply to a single
+membership count. Select the population to see the entire test or a
+comparison to inspect its endpoint. The noun links to the assumption
+allowing at most one count for the case. This still permits a missing
+count, which cannot satisfy the existential. In the lease book the same
+period vocabulary reads the 60 and 90 day thresholds from different
+rules.
+
 In a projected sentence, click a logical cue such as למעט or a comparison
 to see its expanded condition and ground. Keyboard users can focus it and
 press Enter or Space. This follows the structure of the generated sentence.

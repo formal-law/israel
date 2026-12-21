@@ -27,6 +27,7 @@ export function wordingNotes(target,origin){
     const kind=syntax?.form==='class'?'שם או תואר · '+agreement[syntax.agreement]:syntax?('הטיית ״'+syntax.lemma+'״ · '+tense[syntax.tense]+' · '+agreement[syntax.agreement]):
       construction[plan.kind];
     notes.push(source[plan.source]+' · '+kind);
+    if(plan.unit)notes.push('המילה ״'+plan.unit+'״ בניסוח הכמות נבחרה לפי המילון של המושג.');
     if(plan.caller)
       notes.push('בכלל ״'+plan.caller.replaceAll('_',' ')+'״ נבחר ניסוח מיוחד. הניסוח הרגיל הוא ״'+plan.base+
         '״. בשני המקומות נבדק אותו מושג. לגבי אותו מקרה התשובה אחת.');

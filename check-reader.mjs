@@ -58,7 +58,7 @@ function checkMentions(node,origin){
     if(text)mentions++;
   }
 }
-let definite=0, joinPairs=0, jointKeys=0, separate=0, inlinePairs=0, calendar=0;
+let definite=0, singleCounts=0, joinPairs=0, jointKeys=0, separate=0, inlinePairs=0, calendar=0;
 let comparisons=0, bound=0, grouped=0, grounds=0, factored=0, shortened=0;
 
 const index=JSON.parse(readFileSync(resolve(root,'index.json')));
@@ -254,6 +254,12 @@ for(const book of index.books)for(const edition of book.editions){
           origin.witnesses[f.value]&&f.keys.every(i=>!origin.witnesses[i])));
         definite++;
       }
+      if(origin.single!==undefined){
+        assert(keysReview.forRelation(node[1]).some(f=>f.bound.assumption===origin.single&&
+          f.value===origin.introduces&&origin.witnesses[f.value]));
+        assert.equal(origin.assumption,undefined);
+        singleCounts++;
+      }
       if(origin.references){
         bound++;
         assert.deepEqual(origin.slots.map(i=>i===null?null:env[i][0]),
@@ -306,4 +312,4 @@ for(const book of index.books)for(const edition of book.editions){
 }
 console.log({latest:{kinds,sources,fixed,fixedSites,statementHeads,statementInputs},
   statementEditions,contextual,categories,domains,sorts});
-console.log({guarded,tables,rows,positional,positionalDocs,quantified,inflected,mentions,definite,calendar,joinPairs,jointKeys,inlinePairs,separate,flagged,documents,editions,rules,clauses,local,external,max,comparisons,bound,grouped,grounds,factored,shortened});
+console.log({guarded,tables,rows,positional,positionalDocs,quantified,inflected,mentions,definite,singleCounts,calendar,joinPairs,jointKeys,inlinePairs,separate,flagged,documents,editions,rules,clauses,local,external,max,comparisons,bound,grouped,grounds,factored,shortened});

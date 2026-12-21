@@ -80,12 +80,13 @@ export function review(doc, url) {
     if(rows.length>3)a.push(link('inputs',{joins:1},'לכל בדיקות הזהות'));
     return a.join('');
   }
-  function facts(label,rel,reliesOn){
+  function facts(label,rel,reliesOn,single){
     return keys.forRelation(label).map(f=>{
       const field=i=>name(rel.roles[i][1])+' ('+(i+1)+')';
       const scope=f.keys.length?'לכל '+f.keys.map(field).join(', ')+' ':'';
       const limit=f.total?'נדרש ערך אחד בדיוק':'מותר לכל היותר ערך אחד';
-      const why=f.bound.assumption===reliesOn?' הניסוח כאן נשען על היחידות והקיום שבהנחה זו.':'';
+      const why=f.bound.assumption===reliesOn?' הניסוח כאן נשען על היחידות והקיום שבהנחה זו.':
+        f.bound.assumption===single?' הניסוח כאן נשען על כך שלכל מקרה יש לכל היותר מניין אחד. הכלל עצמו דורש שיהיה מניין מתאים.':'';
       const path=f.via.length?' דרך '+f.via.map(s=>link('rules',{rule:s},name(s))).join(', '):'';
       return '<div class="bound">'+scope+limit+' בשדה '+field(f.value)+
         ' לפי '+assumption(f.bound.assumption)+path+'.'+why+'</div>';

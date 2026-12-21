@@ -64,6 +64,18 @@ async function check(browser, root){
   await page.goto(root+'#holy?view=inputs&rule=הצעה');
   await page.locator('#target').filter({hasText:'התקנות הן לפי הצעת נציגי'}).waitFor();
   assert(!(await page.locator('#target').innerText()).includes('הפנייה היא הצעה'));
+  await page.goto(root+'#judiciary?rule=לפחות_שבעה_חברים');
+  const limit=page.locator('#target .definition').filter({hasText:'לפחות 7 ולכל היותר 9 חברים'});
+  await limit.waitFor();
+  assert.equal(await limit.locator('[data-comparison]').count(),2);
+  await limit.locator('.predicate').click();
+  assert((await page.locator('dialog .bound').innerText()).includes('לכל היותר מניין אחד'));
+  assert.equal(await page.locator('dialog code').innerText(),'מספר_חברים(מ, נ)');
+  await page.keyboard.press('Escape');
+  await limit.locator('[data-logic]').filter({hasText:'חברים'}).click();
+  const thresholds=await page.locator('dialog .expression').innerText();
+  assert(thresholds.includes('מספר חברים')&&thresholds.includes('7')&&thresholds.includes('9'));
+  await page.keyboard.press('Escape');
   await page.setViewportSize({width:390,height:800});
   await page.goto(root+'#il2000111');
   await page.locator('article.rules').waitFor();

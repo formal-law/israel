@@ -181,7 +181,7 @@ function reveal(key,position){
   info('<h2>'+esc(phrase)+'</h2><p>'+(r?'מושג מוגדר · '+r.clauses.length+' חלופות':input?mode[input.mode]:'הפניה חיצונית. במסמך זה אין הגדרה מקומית.')+
     '</p><code>'+esc(label+'('+args.map(([kind,x])=>kind==='value'?'@'+x:x).join(', ')+')')+'</code>'+
     notes.category(label)+wordingNotes(target,origin).map(note=>'<p class="wording">'+esc(note)+'</p>').join('')+
-    signature(r)+variants(label)+(target?roles.facts(label,target,origin?.assumption):'')+
+    signature(r)+variants(label)+(target?roles.facts(label,target,origin?.assumption,origin?.single):'')+
     (origin?.coverage?'<p>זהו תנאי לתחולת ההגדרה. מחוץ לתחום זה נדרשת תשובה חיצונית.</p>':'')+
     (purpose?'<p>'+purpose+'</p>':'')+
     (applied!==undefined?'<p>נבדקת החלופה ״'+esc(applied)+'״ בלבד.</p>':'')+

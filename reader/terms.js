@@ -48,6 +48,18 @@ const common={
   }
 };
 const terms = {
+  judiciary:{frames:{
+    'מקרה,מניין':{words:{
+      מספר_חברים:{nominal:{slot:2,text:'בוועדה שב{1} זה',quantity:{plural:'חברים'}}},
+      תומכים:{nominal:{slot:2,text:'ב{1} זה',quantity:{plural:'תומכים'}}},
+      נוכחים:{nominal:{slot:2,text:'ב{1} זה',quantity:{plural:'נוכחים'}}}
+    }}
+  }},
+  lease:{frames:{
+    'מקרה,ימים':{words:{
+      ימי_הודעה:{nominal:{slot:2,text:'ב{1} זה תקופת הודעה',quantity:{unit:'ימים'}}}
+    }}
+  }},
   gift:{frames:{
     'עסקה':{words:{
       חל_חוק_המתנה:{pattern:'חוק המתנה חל על ה{1}'},
