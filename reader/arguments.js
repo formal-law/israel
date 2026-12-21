@@ -46,10 +46,6 @@ export function argumentLinks(doc,url){
     const data=of(r);
     return data.calls[data.indexOf(node)]?.args[i]??null;
   }
-  function slot(r,node,i){
-    const field=position(r,node,i);
-    return field?of(r).fields.indexOf(field):null;
-  }
   function link(r,location,more,content){
     const where=location.coverage?{coverage:1}:{ground:location.clause};
     return '<a href="'+esc(url('rules',{rule:r.name,...where,...more}))+'">'+content+'</a>';
@@ -120,5 +116,5 @@ export function argumentLinks(doc,url){
       unused.length+')</summary><p>השדה נדרש בשאלה, אך אינו מופיע בגוף ההגדרה או בתנאי התחולה שלה. ייתכן שהשדה נשמר כדי להתאים לכללים אחרים. תשובה שמתקבלת מחוץ להגדרה עשויה להיות תלויה בו.</p>'+
       '<ol>'+rows.join('')+'</ol></details>';
   }
-  return {overview,button,trace,find,slot,operand,operands};
+  return {overview,button,trace,find,operand,operands};
 }

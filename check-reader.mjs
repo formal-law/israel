@@ -19,6 +19,7 @@ const {review:reviewRoles}=await load('roles.js');
 const {annotations}=await load('annotations.js');
 const {operandSource}=await load('arguments.js');
 const {valueUses,bindingIndex}=await load('scope.mjs');
+const {readingIndex}=await load('reading.mjs');
 const {declarations}=await load('declarations.js');
 let categories=0, domains=0, sorts=0, fixed=0, fixedSites=0;
 let guarded=0, tables=0, rows=0;
@@ -105,6 +106,11 @@ for(const book of index.books)for(const edition of book.editions){
   assert.equal(doc.relations.length,edition.rules);
   const keys=new Set(doc.sections.map(s=>s.id));
   const names=new Map([...doc.inputs,...doc.relations].map(r=>[r.name,r]));
+  const syntax=readingIndex(doc);
+  for(const missing of syntax.unresolved){
+    assert.equal(missing.kind,'predicate');
+    assert(!names.has(missing.name));
+  }
   const uses=new Map();
   const catalog=declarations(doc);
   const metadata=annotations(doc,()=>'#');
@@ -235,6 +241,7 @@ for(const book of index.books)for(const edition of book.editions){
   });
   for(const r of doc.relations){
     const index=bindingIndex(r);
+    const fields=new Map(), reverse=new Map();
     assert.equal(index.unresolved.length,0,r.name);
     const rawTests=new Set(),readingTests=new Set();
     const record=piece=>{
@@ -251,11 +258,17 @@ for(const book of index.books)for(const edition of book.editions){
       const k=index.indexOf(node);
       assert.notEqual(k,null);
       const item=index.calls[k];
+      const site=syntax.at(node);
       assert.equal(item.node,node);
       for(const [p,[kind,name]] of node[2].entries()){
         const field=item.args[p];
-        if(kind==='value'){assert.equal(field,null);continue}
+        const binder=site.args[p].target;
+        if(kind==='value'){assert.equal(field,null);assert.equal(binder,undefined);continue}
         assert(field&&field.variable===name&&field.sort===new Map(env).get(name));
+        assert.equal(syntax.byId.get(binder).scope,field.scope);
+        if(!fields.has(field)){fields.set(field,binder);reverse.set(binder,field)}
+        assert.equal(fields.get(field),binder);
+        assert.equal(reverse.get(binder),field);
         assert(field.sites.some(s=>s.node===node&&s.position===p&&s.call===k));
       }
       return ++total;

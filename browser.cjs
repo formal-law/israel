@@ -401,6 +401,15 @@ async function check(browser, root){
   await page.locator('#target .category').waitFor();
   const incident=page.locator('#target [data-ground="1"]');
   assert((await incident.innerText()).includes('כלפי הנותן או כלפי בן משפחתו של הנותן'));
+  const shared=page.locator('#target [data-binding$=".head.1"]');
+  assert(await shared.count()>=2);
+  await shared.first().hover();
+  assert((await page.locator('#target [data-ground]:has(.same-binding)').count())>1);
+  const id=await shared.first().getAttribute('data-binding');
+  assert.equal(await page.locator('.same-binding:not([data-binding="'+id+'"],[data-inherited~="'+id+'"])').count(),0);
+  const callSites=await page.locator('#target [data-call]').evaluateAll(els=>els.map(x=>x.dataset.occurrence));
+  assert(callSites.length && callSites.every(Boolean));
+  assert.equal(new Set(callSites).size,callSites.length);
   await incident.locator('[data-logic]').filter({hasText:/או/}).click();
   const targets=(await page.locator('dialog .expression').innerText());
   assert(targets.includes('כלפי הנותן')&&targets.includes('כלפי בן משפחתו'));
@@ -409,6 +418,8 @@ async function check(browser, root){
   const family=incident.locator('[data-call]').filter({hasText:'בן משפחתו'});
   await family.hover();
   assert.equal(await incident.locator('.same-binding').count(),4);
+  assert.equal(await page.locator('.same-binding').count(),4);
+  assert.match(await family.getAttribute('data-binding'),/\.c1\.w\.0$/);
   await family.click();
   assert.equal(await page.locator('dialog code').innerText(),'כלפי_בן_משפחתו(ע, מ)');
   assert((await page.locator('dialog .chosen-role').innerText()).includes('משתנה קיומי'));

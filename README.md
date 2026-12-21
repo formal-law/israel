@@ -23,6 +23,14 @@ The publisher verifies the journal before parsing the rules from each event. The
 
 The Hebrew reader has four styles. **נוסח קריאה** combines the grammar with book vocabulary. **מילון כללי** keeps only the shared Hebrew conventions. **ללא מילון** groups the conditions without the vocabulary. **מפורש** shows the argument lists throughout. A predicate containing the Hebrew word for “or” stays one occurrence. Selecting a phrase reveals its identity and ordered arguments.
 
+The reader assigns occurrence IDs with the shared `readingIndex` before
+sorting the rules by citation. A heading participant belongs to every
+ground and its coverage test. A local witness belongs to just its own
+ground. Hovering highlights the same binding across those boundaries
+only when the rule actually shares it. The structural check compares
+these IDs with the independent field traces in each publication. Even an
+external predicate can have locally bound arguments.
+
 The vocabulary in `reader/terms.js` covers selected predicates, including those of the Companies, Gift, Hazardous Substances, lost-property and seating examples. The [case vocabulary](terms/README.md) supplies statements in 17 other books. All these editorial interpretations need separate review. The renderer cannot reconstruct a test that the model omitted, type check a whole assembly or decide a case. Calendar dependencies can remain external. The earlier illustrated release and its interactive fixtures are separate publications.
 
 For mixed signatures the reader can use lexical patterns with numbered slots. Highlighting identifies an input whose name includes the word ״או״. Such a name can be appropriate for an assessment supplied as a whole. If each alternative needs separate findings, the formalization needs separate calls and a disjunction. Changing a Hebrew phrase cannot introduce that distinction.

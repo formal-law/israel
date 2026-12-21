@@ -1,4 +1,5 @@
 import {reviewInputs} from './distinctions.mjs';
+import {readingIndex} from './reading.mjs';
 import {printer, escape as esc, name, bindings} from './structure.js';
 import {meaning} from './layout.js';
 import {lexicon, definition} from './hebrew.js';
@@ -21,6 +22,8 @@ const pageSize = 30;
 const bySection = new Map();
 const ordering = r=>r.clauses.reduce((best,c)=>Math.min(best,...c.sections.map(k=>bySection.get(k).order)),Infinity);
 function prepare(data){
+  // Assign occurrence IDs before arranging the definitions by citation.
+  occurrences=readingIndex(data);
   ({compounds,positions}=reviewInputs(data,['או']));
   roles=reviewRoles(data,url);
   paths=argumentLinks(data,url);
@@ -36,7 +39,7 @@ function prepare(data){
 }
 
 let index, books, current, doc, edition, view, serial=0, calls=[], expressions=[], relations, inputs;
-let page=0, lex, roles, paths, notes, compounds, positions, review;
+let page=0, lex, roles, paths, notes, compounds, positions, review, occurrences;
 const fluent=()=>$('style').value!=='explicit';
 function vocabulary(data){
   const style=$('style').value;
@@ -155,7 +158,7 @@ function conclusion(r){
     variants(r.name)+signature(r)+'<a href="'+esc(url('code',{section:r.line}))+'">לקוד ההגדרה ←</a>');
 }
 function reveal(key,position){
-  const {node:[,label,args],context,origin}=calls[key];
+  const {node:[,label,args],context,origin,site}=calls[key];
   const r=relations.get(label), input=inputs.get(label);
   const target=r||input, env=new Map(context);
   const ext=label.split('.');
@@ -166,13 +169,14 @@ function reveal(key,position){
     const field=target?.roles[i];
     const slot=field?(field[0]?name(field[0])+' · ':'')+notes.field(field[1],kind==='value'?x:undefined):'ארגומנט '+(i+1);
     const reference=origin?.references?.[i];
+    const binding=occurrences.byId.get(site.args[i].target);
     const scope={head:'בכותרת הכלל',witness:'משתנה קיומי',some:'משתנה קיומי בתנאי זה',
-      every:'לכל ערך בתנאי זה',count:'משתנה בספירה',sum:'משתנה בסכימה'}[origin?.scopes?.[i]];
+      every:'לכל ערך בתנאי זה',count:'משתנה בספירה',sum:'משתנה בסכימה'}[binding?.scope];
     const earlier=origin?.describedBy?.[i];
     const description=earlier?document.querySelector('[data-call="'+earlier.key+'"]').textContent:'';
     const same=earlier?'<div>אותו משתנה כמו ב<button type="button" class="description" data-description="'+
       earlier.key+'" data-position="'+earlier.position+'">״'+esc(description)+'״</button></div>':'';
-    const note=reference?' · '+name(reference)+' ('+scope+')':'';
+    const note=reference&&scope?' · '+name(reference)+' ('+scope+')':scope?' · '+scope:'';
     const mention=origin?.mentions?.[i];
     const syntax=origin?.syntax;
     const subject=syntax?.subject===i;
@@ -207,8 +211,13 @@ function reveal(key,position){
     (target?'<a href="'+esc(url(r?'rules':'inputs',destination))+'">'+(r?'מעבר להגדרה':'מעבר לנתון')+' ←</a>':''));
 }
 function register(node,context,origin,rule){
-  const key=calls.push({node,context,origin,rule})-1;
-  return key;
+  const site=occurrences.at(node);
+  if(site?.op!=='call')throw Error('Expected one source occurrence');
+  const parent=occurrences.byId.get(site.parent);
+  const ground=occurrences.byId.get(site.source.origin);
+  const details={...origin,purpose:site.purpose,coverage:rule?.coverage===node,
+    ground:ground?.label?.name,appliedGround:parent?.op==='applies'?parent.node[1]:undefined};
+  return calls.push({node,context,origin:details,rule,site})-1;
 }
 const expr=printer(words,register,node=>roles.binder(node));
 const explicit=printer(words);
@@ -314,7 +323,7 @@ function rule(r){
   const annotate=(piece,_,index=0)=>expressions.push({rule:r,piece,clause:r.clauses[index]})-1;
   const variable=r.roles;
   const result=fluent()&&definition(r,lex,(node,env,origin)=>
-    register(node,env,origin.clause===undefined?origin:{...origin,ground:r.clauses[origin.clause].label},r),
+    register(node,env,origin,r),
     annotate,{tables:true});
   const guard=text=>'<div class="bound" data-coverage>תחום ההגדרה – '+text+
     '. מחוץ לתחום זה התשובה תלויה בקביעה חיצונית לגבי הצירוף הנבדק.</div>';
@@ -453,6 +462,8 @@ function render(target){
     (!body?'<p>אין תוצאות</p>':'')+'</article>'+nav;
   for(const a of document.querySelectorAll('[data-call]')){
     const [,label,args]=calls[a.dataset.call].node;
+    const {site}=calls[a.dataset.call];
+    a.dataset.occurrence=site.id;
     const applied=calls[a.dataset.call].origin?.appliedGround;
     const ground=applied!==undefined?relations.get(label)?.clauses.findIndex(c=>c.label===applied):-1;
     if(relations.has(label)||inputs.has(label))a.href=url(relations.has(label)?'rules':'inputs',
@@ -462,17 +473,25 @@ function render(target){
     else if(lexicalOr(a.textContent))a.classList.add(inputs.has(label)?'compound':'lexical');
     const origin=calls[a.dataset.call].origin;
     const implicit=origin?.implicit??(origin?.syntax?.relative?origin.syntax.subject:undefined);
-    if(implicit!==undefined&&origin.identities?.[implicit]!=null){
-      a.dataset.binding=origin.identities[implicit];
+    if(implicit!==undefined&&site.args[implicit]?.target){
+      a.dataset.binding=site.args[implicit].target;
       a.dataset.implicit=implicit;
     }
+    const spoken=new Set();
     for(const part of a.querySelectorAll('[data-argument]')){
       const i=Number(part.dataset.argument);
       part.title=label+' · ארגומנט '+(i+1)+' · '+args[i][1];
-      const site=calls[a.dataset.call];
-      const slot=origin?origin.identities[i]:paths.slot(site.rule,site.node,i);
-      if(slot!==null)part.dataset.binding=slot;
+      const argument=site.args[i];
+      part.dataset.occurrence=argument.id;
+      if(argument.target)part.dataset.binding=argument.target;
+      spoken.add(i);
     }
+    // A short statement can carry a whole tuple. Include every omitted
+    // variable when following it, but offer a single hover target only
+    // when the phrase can refer to just one of them.
+    const inherited=new Set(site.args.flatMap((arg,i)=>arg.target&&!spoken.has(i)?[arg.target]:[]));
+    if(inherited.size)a.dataset.inherited=[...inherited].join(' ');
+    if(inherited.size===1&&!a.dataset.binding)a.dataset.binding=[...inherited][0];
     a.title=(calls[a.dataset.call].origin?.negative?'שלילה · ':'')+(a.classList.contains('compound')?'נתון אחד · ':'')+label+'('+args.map(([kind,x])=>kind==='value'?'@'+x:x).join(', ')+')';
   }
   for(const el of $('page').querySelectorAll('[data-logic]')){
@@ -545,8 +564,8 @@ $('page').onclick=e=>{
     reveal(a.dataset.call,Number(e.target.closest('[data-argument]')?.dataset.argument??a.dataset.traced??a.dataset.implicit));
   }
 };
-// A slot is meaningful only in its own clause. Highlight repeated uses
-// of one binding without asserting that different bindings are unequal.
+// Head roles are shared by coverage and every ground of the definition.
+// Witnesses and quantified roles keep their own declaration identities.
 let related=[];
 function clearRelated(){
   for(const el of related)el.classList.remove('same-binding');
@@ -556,9 +575,8 @@ $('page').onpointerover=e=>{
   clearRelated();
   const mention=e.target.closest?.('[data-binding]');
   if(!mention)return;
-  const scope=mention.closest('[data-ground],.definition');
-  if(!scope)return;
-  related=scope.querySelectorAll('[data-binding="'+mention.dataset.binding+'"]');
+  const id=CSS.escape(mention.dataset.binding);
+  related=$('page').querySelectorAll('[data-binding="'+id+'"],[data-inherited~="'+id+'"]');
   for(const el of related)el.classList.add('same-binding');
 };
 $('page').onpointerleave=clearRelated;
