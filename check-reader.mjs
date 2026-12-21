@@ -14,6 +14,7 @@ const {matchesClause}=await load('layout.js');
 const {vocabularyFor}=await load('terms.js');
 const {cardinality,reviewJoins}=await load('keys.mjs');
 const {reviewInputs}=await load('distinctions.mjs');
+let tables=0, rows=0;
 let positional=0, positionalDocs=0, flagged=0, documents=0;
 let inflected=0, mentions=0, quantified=0;
 function checkMentions(node,origin){
@@ -91,7 +92,7 @@ for(const book of index.books)for(const edition of book.editions){
     return 1;
   });
   for(const r of doc.relations){
-    const phrases=groundSentences(r,lex)?.items||[sentence(r,lex)];
+    const phrases=groundSentences(r,lex,{tables:true})?.items||[sentence(r,lex)];
     for(const [i,phrase] of phrases.entries()){
       if(phrase)assert(matchesClause(phrase,r.clauses[i]),book.id+' '+r.name+' '+r.clauses[i].label);
     }
@@ -99,13 +100,22 @@ for(const book of index.books)for(const edition of book.editions){
     const groups=alternatives(r,lex,(node,env,origin)=>{
       checkMentions(node,origin);
       return sites.push([origin.clause,node,env]);
-    });
+    },undefined,{tables:true});
     if(groups){
       const expected=[];
       assert.equal(groups.items.length,r.clauses.length);
+      if(groups.headings){
+        tables++;
+        rows+=groups.items.length;
+        for(const row of groups.items){
+          assert.equal(row.cells.length,groups.headings.length);
+          assert(row.cells.every(cell=>cell.includes('data-comparison=')));
+        }
+      }
       r.clauses.forEach((c,i)=>{
         printer(words,(node,env)=>expected.push([i,node,env]))(c.body,r.roles.concat(c.witnesses));
-        assert.equal(groups.items[i].split('data-call=').length-1,expected.filter(([j])=>i===j).length);
+        const content=groups.headings?groups.items[i].condition||'':groups.items[i];
+        assert.equal(content.split('data-call=').length-1,expected.filter(([j])=>i===j).length);
       });
       assert.deepEqual(sites,expected,r.name);
       grouped++;
@@ -171,4 +181,4 @@ for(const book of index.books)for(const edition of book.editions){
   for(const [key,n] of counts)assert.equal(found.get(key).uses.length,n,key);
   editions++;
 }
-console.log({positional,positionalDocs,quantified,inflected,mentions,definite,calendar,joinPairs,jointKeys,flagged,documents,editions,rules,clauses,local,external,max,comparisons,bound,grouped,grounds,factored,shortened});
+console.log({tables,rows,positional,positionalDocs,quantified,inflected,mentions,definite,calendar,joinPairs,jointKeys,flagged,documents,editions,rules,clauses,local,external,max,comparisons,bound,grouped,grounds,factored,shortened});

@@ -25,6 +25,7 @@ const holds=action('החזיק','ב','present'), attends=action('השתתף','ב
 const executes=action('ביצע'), approves=action('אישר');
 const common={
   calendar:['תאריך'],
+  groupDigits:['סכום'],
   nouns:{
     אדם:'m',נכס:'m',מסמך:'m',מקום:'m',פריט:'m',רישיון:'m',צו:'m',הליך:'m',צד:'m',שטר:'m',
     בקשה:'f',הצהרה:'f',ישיבה:'f',פעולה:'f',בדיקה:'f',הודעה:'f',רשות:'f',תקנה:'f',

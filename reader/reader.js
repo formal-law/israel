@@ -202,19 +202,44 @@ function cite(c){
       esc(url('text',{section:id}))+'">סעיף <bdi>'+esc(display)+'</bdi></a>';
   }).join(' ');
 }
+function schedule(r,groups,title){
+  const source=r.clauses[0].sections;
+  const common=source.length>0&&r.clauses.every(c=>
+    c.sections.length===source.length&&c.sections.every((s,i)=>s===source[i]));
+  const links=common?[...new Set(source)].map(id=>{
+    const description=bySection.get(id).item.title;
+    const label=/^[a-z]/i.test(id)&&description?esc(description):'סעיף <bdi>'+esc(id)+'</bdi>';
+    return '<a class="citation" href="'+esc(url('text',{section:id}))+'">'+label+'</a>';
+  }).join(' '):'';
+  const headers=groups.headings.concat(common?[]:['מקור']);
+  const header=headers.map(s=>'<th scope="col">'+esc(s)+'</th>').join('');
+  const rows=groups.items.map(({cells,condition},i)=>{
+    const c=r.clauses[i];
+    const values=cells.map(cell=>'<td>'+cell+'</td>').join('');
+    const span=' colspan="'+headers.length+'"';
+    const extra=condition?'<tr class="row-condition"><td'+span+'>תנאי נוסף לשורה זו – '+condition+'</td></tr>':'';
+    return '<tbody data-ground="'+i+'"><tr>'+values+(common?'':'<td>'+cite(c)+'</td>')+'</tr>'+
+      extra+'<tr class="ground-label"><td'+span+'>'+esc(c.label)+'</td></tr></tbody>';
+  }).join('');
+  return '<div class="definition">'+title+' – '+groups.lead+'. '+links+
+    '<div class="schedule" role="region" aria-label="'+esc(lex.term(r.name))+'" tabindex="0">'+
+    '<table><thead><tr>'+header+'</tr></thead>'+rows+'</table></div></div>';
+}
 function rule(r){
   const annotate=(piece,_,index=0)=>expressions.push({rule:r,piece,clause:r.clauses[index]})-1;
   const variable=r.roles;
   const title='<a class="head" href="'+esc(url('code',{section:r.line}))+'" title="'+esc(r.name)+'">״'+name(lex.term(r.name))+'״</a>';
   const groups=fluent()&&alternatives(r,lex,(node,env,origin)=>
-    register(node,env,{...origin,ground:r.clauses[origin.clause].label}),annotate);
+    register(node,env,{...origin,ground:r.clauses[origin.clause].label}),annotate,{tables:true});
   if(groups){
+    if(groups.headings)return schedule(r,groups,title);
     const items=groups.items.map((body,i)=>{
       const c=r.clauses[i];
       const detail=c.sections.length?'<small class="ground-label">'+esc(c.label)+'</small>':'';
       return '<li data-ground="'+i+'">'+body+' '+cite(c)+detail+'</li>';
     });
-    return '<div class="definition">'+title+' – '+groups.lead+':<ol class="grounds">'+items.join('')+'</ol>'+signature(r)+'</div>';
+    const intro='<div class="definition">'+title+' – '+groups.lead+':';
+    return intro+'<ol class="grounds">'+items.join('')+'</ol>'+signature(r)+'</div>';
   }
   const text=fluent()&&reading(r,lex,register,annotate);
   if(text){

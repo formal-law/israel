@@ -103,3 +103,11 @@ Selecting a phrase in the reading also reports these unnamed positions.
 Assigning one of them as a grammatical subject belongs to the vocabulary
 and does not change the input declaration. The register history is
 unchanged by this review.
+
+Regular schedules such as budget ceilings use a table. The operator in a
+column heading applies to every cell beneath it. Click a number to see
+its precise comparison and clause label. Any additional conditions appear
+immediately below the figures they qualify. When every row has the same
+section links they appear once above the table. Heading numbers, line
+identifiers and amounts keep their original scale. Only values of the
+declared amount type receive digit grouping.

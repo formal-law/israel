@@ -238,6 +238,25 @@ async function check(browser, root){
   await page.locator('#target').filter({hasText:'מצא ונטל'}).waitFor();
   await page.goto(root+'#il2000228?view=inputs&joins=1');
   await page.locator('details.joins[open]').filter({hasText:'האם נדרש אותו ערך'}).waitFor();
+  await page.goto(root+'#il2222476?rule=פירוט_הוצאה_ראשונה&ground=180');
+  const table=page.locator('#target .schedule');
+  const line=table.locator('.selected-ground');
+  await line.waitFor();
+  assert.equal(await table.locator('tbody').count(),647);
+  assert.equal(await table.locator('.row-condition').count(),8);
+  assert.deepEqual(await table.locator('th').allTextContents(),['שנה','שורה','סכום (לכל היותר)']);
+  assert((await line.innerText()).includes('תנאי נוסף לשורה זו'));
+  const cap=line.locator('[data-comparison="≤"]');
+  assert((await cap.innerText()).includes('39,044,105,000'));
+  assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+  assert(await table.evaluate(el=>el.scrollWidth<=el.clientWidth));
+  await cap.press('Enter');
+  assert((await page.locator('dialog .expression').innerText()).includes('39044105000'));
+  assert((await page.locator('dialog').innerText()).includes('153702'));
+  await page.locator('#close').click();
+  await page.locator('#target a.citation').filter({hasText:'תוספת ראשונה'}).first().click();
+  await page.locator('article.text #target').waitFor();
+  assert(page.url().includes('section=a1'));
   assert.deepEqual(errors,[]);
   console.log('Register, role inspection, source links, historical edition, mobile and pagination passed.');
 }
