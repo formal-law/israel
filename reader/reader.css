@@ -150,6 +150,15 @@ dialog .chosen-role{border-radius:.25em}
 .wording,.direction,.arguments{font:.9rem/1.7 ui,sans-serif;color:#4a535d}
 .uses li+li{margin-top:.55rem}
 .selected-use{background:#ffe1a8;outline:.15em solid #c27724;color:#472c08}
+.selected-use .selected-role{text-decoration:underline .15em #754526;text-underline-offset:.18em}
+dialog .trace{font-size:.9em;padding:.14rem .4rem;margin-block:.2rem;color:var(--green)}
+.route h2{margin:.7rem 0;font-weight:normal;font-size:1.2em}
+.route h3{margin-block:.9em .2em;color:var(--green)}
+.route h4{margin-block:.5em .3em}
+.route ol{margin-block:.4em;padding-inline-start:1.5rem}
+.route li{margin-bottom:.45rem}
+.route .where{font-size:.85em;color:var(--muted)}
+.route b{background:#ffe1a8;color:#472c08;padding:0 .1em}
 
 .schedule{overflow:auto;max-block-size:56vh;margin-block:.7em;overscroll-behavior-inline:contain}
 .schedule table{width:100%;font-size:.9em;line-height:1.55;border-spacing:0;font-variant-numeric:tabular-nums}

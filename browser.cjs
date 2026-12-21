@@ -237,6 +237,48 @@ async function check(browser, root){
   await source.press('Enter');
   assert.equal(await page.locator('dialog code').innerText(),'מוצא_מזוהה(מ, א)');
   assert((await page.locator('dialog .chosen-role').innerText()).includes('משתנה קיומי'));
+  const trace=i=>page.locator('dialog [data-trace][data-position="'+i+'"]');
+  await trace(1).click();
+  const steps=page.locator('dialog .route');
+  const links=steps.locator('a[href*="at="]');
+  assert.equal(await links.count(),3);
+  assert((await links.first().innerText()).includes('דיווח למשטרה'));
+  await steps.locator('[data-description]').click();
+  assert.equal(await page.locator('dialog code').innerText(),'מוצא_מזוהה(מ, א)');
+  await trace(1).click();
+  await links.filter({hasText:'מצא ונטל'}).click();
+  const routed=page.locator('#target .selected-use[data-traced]');
+  await routed.waitFor();
+  for(const mode of ['reading','shared','plain','explicit','reading']){
+    await page.selectOption('#style',mode);
+    assert.equal(await routed.getAttribute('title'),'מצא_ונטל(מ, א)');
+    assert.equal(await routed.getAttribute('data-traced'),'1');
+    if(mode==='explicit'||mode==='reading')assert.equal(await routed.locator('.selected-role').count(),1);
+  }
+  await routed.press('Enter');
+  assert((await page.locator('dialog .chosen-role').innerText()).includes('אדם'));
+  await page.locator('#close').click();
+  await page.goto(root+'#lost?rule=השיב_המוצא');
+  await page.locator('#target .predicate[title^="השיב_לבעלים("]').click();
+  await trace(1).click();
+  assert.equal(await links.filter({hasText:'בעל האבידה'}).count(),0);
+  await steps.locator('[data-description]').click();
+  await trace(2).click();
+  await links.filter({hasText:'בעל האבידה'}).click();
+  await routed.waitFor();
+  assert.equal(await routed.getAttribute('title'),'בעל_האבידה(מ, ב)');
+  assert.equal(await routed.getAttribute('data-traced'),'1');
+  await page.goto(root+'#il2000508?view=inputs&unused=1');
+  const unused=page.locator('details.unused[open]');
+  await unused.getByRole('link',{name:'חוק בתוקף',exact:true}).click();
+  await page.locator('#target .head').filter({hasText:'חוק בתוקף'}).waitFor();
+  await page.goto(root+'#il2001198?rule=קרקע_מזכה');
+  await page.locator('#target .predicate[title^="החזקה_קובעת("]').first().click();
+  await trace(2).click();
+  // Both sibling choices are named ז. Only the first day occurs here.
+  const routeBody=await steps.innerText();
+  assert(routeBody.includes('19790101'));
+  assert(!routeBody.includes('19800708'));
   await page.locator('#close').click();
   await page.goto(root+'#il2194944?rule=רשאי_להתקין');
   const vote=page.locator('#target .predicate').filter({hasText:'הוועדה אישרה את התקנה'}).first();

@@ -96,6 +96,27 @@ to emphasize that row. With highlighting on, hovering a participant
 also shows other marked mentions of the same variable within that clause.
 A grammatical subject can be the recipient of an action.
 
+Select מעקב אחר השדה beside an argument to see where the calling
+rule uses that variable and where the definition uses the field in
+that position. In `#lost?rule=המוצא_הודיע_למשטרה`, select לנכס מוצא
+and follow the second field. The same person occurs in the report.
+The two grounds of the finder definition use their own local names.
+In `#lost?rule=השיב_המוצא`, follow the two people in the return.
+Only the recipient is the person in the ownership test.
+
+The link parameters `at` and `arg` identify a call in the syntax of the
+definition and a field in the call. Both start at zero and refer to a
+particular edition. A link selects the argument when it is visible or
+the enclosing phrase when it is implicit. Opening the explanation
+selects that field in either case. Selecting another reading style
+keeps the reference. These links show mentions, including alternatives.
+They do not establish that a condition succeeds or affects an answer.
+
+The נתונים view also lists heading fields with no mention in the
+definition or its coverage. For example, see
+`#il2000508?view=inputs&unused=1`. A common signature may require such
+a field. Outside the coverage a provider may still use its value.
+
 The inflection tables and the optional authoring comparison with rootem
 are documented in the reader. A published register loads only static
 assets and its edition data.

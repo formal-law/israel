@@ -17,7 +17,7 @@ const {cardinality,reviewJoins}=await load('keys.mjs');
 const {reviewInputs}=await load('distinctions.mjs');
 const {review:reviewRoles}=await load('roles.js');
 const {annotations}=await load('annotations.js');
-const {valueUses}=await load('scope.mjs');
+const {valueUses,bindingIndex}=await load('scope.mjs');
 const {declarations}=await load('declarations.js');
 let categories=0, domains=0, sorts=0, fixed=0, fixedSites=0;
 let guarded=0, tables=0, rows=0;
@@ -26,6 +26,7 @@ let inflected=0, mentions=0, quantified=0;
 // Wording coverage and structural coverage answer different questions.
 let current=false;
 let statementEditions=0, statementHeads=0, statementInputs=0, contextual=0;
+let variables=0, references=0, unused=0, ignoredBooks=0;
 const kinds={},sources={};
 function checkMentions(node,origin){
   assert(origin.wording?.kind&&origin.wording.source);
@@ -165,6 +166,7 @@ for(const book of index.books)for(const edition of book.editions){
   }
   const lex=lexicon(doc,vocabularyFor(doc.id,doc.edition),()=>keysReview);
   const automatic=lexicon(doc);
+  let skips=false;
   const terms=assertions.books[book.id];
   if(terms){
     const contexts=terms.versions[doc.edition];
@@ -201,6 +203,32 @@ for(const book of index.books)for(const edition of book.editions){
     return 1;
   });
   for(const r of doc.relations){
+    const index=bindingIndex(r);
+    assert.equal(index.unresolved.length,0,r.name);
+    let total=0;
+    const verify=printer(words,(node,env)=>{
+      const k=index.indexOf(node);
+      assert.notEqual(k,null);
+      const item=index.calls[k];
+      assert.equal(item.node,node);
+      for(const [p,[kind,name]] of node[2].entries()){
+        const field=item.args[p];
+        if(kind==='value'){assert.equal(field,null);continue}
+        assert(field&&field.variable===name&&field.sort===new Map(env).get(name));
+        assert(field.sites.some(s=>s.node===node&&s.position===p&&s.call===k));
+      }
+      return ++total;
+    });
+    if(r.coverage)verify(r.coverage,r.roles);
+    for(const c of r.clauses)verify(c.body,r.roles.concat(c.witnesses));
+    assert.equal(index.calls.length,total,r.name);
+    if(current){
+      variables+=index.fields.length;
+      for(const f of index.fields){
+        references+=f.sites.length;
+        if(f.scope==='head'&&!f.sites.length){unused++;skips=true}
+      }
+    }
     if(r.coverage){
       const events=[],trace=[];
       const report=definition(r,lex,(node,env,o)=>{
@@ -308,8 +336,10 @@ for(const book of index.books)for(const edition of book.editions){
   }
   for(const q of doc.assumptions){assert(print(q,[]));if(positions.size)checkUses(q,[])}
   for(const [key,n] of counts)assert.equal(found.get(key).uses.length,n,key);
+  if(skips)ignoredBooks++;
   editions++;
 }
+console.log({latest:{variables,references,unused,ignoredBooks}});
 console.log({latest:{kinds,sources,fixed,fixedSites,statementHeads,statementInputs},
   statementEditions,contextual,categories,domains,sorts});
 console.log({guarded,tables,rows,positional,positionalDocs,quantified,inflected,mentions,definite,singleCounts,calendar,joinPairs,jointKeys,inlinePairs,separate,flagged,documents,editions,rules,clauses,local,external,max,comparisons,bound,grouped,grounds,factored,shortened});

@@ -4,6 +4,7 @@ import {meaning} from './layout.js';
 import {lexicon, definition} from './hebrew.js';
 import {vocabularyFor} from './terms.js';
 import {annotations} from './annotations.js';
+import {argumentLinks} from './arguments.js';
 import {review as reviewRoles} from './roles.js';
 import {words, mode, wordingNotes} from './he.js';
 
@@ -22,6 +23,7 @@ const ordering = r=>r.clauses.reduce((best,c)=>Math.min(best,...c.sections.map(k
 function prepare(data){
   ({compounds,positions}=reviewInputs(data,['או']));
   roles=reviewRoles(data,url);
+  paths=argumentLinks(data,url);
   notes=annotations(data,url);
   lex=vocabulary(data);
   bySection.clear();
@@ -34,7 +36,7 @@ function prepare(data){
 }
 
 let index, books, current, doc, edition, view, serial=0, calls=[], expressions=[], relations, inputs;
-let page=0, lex, roles, notes, compounds, positions, review;
+let page=0, lex, roles, paths, notes, compounds, positions, review;
 const fluent=()=>$('style').value!=='explicit';
 function vocabulary(data){
   const style=$('style').value;
@@ -59,6 +61,13 @@ function showType(element){
   $('close').focus();
 }
 dialog.addEventListener('click',e=>{
+  const follow=e.target.closest('[data-trace]');
+  if(follow){
+    const key=Number(follow.dataset.trace);
+    info(paths.trace(calls[key],key,Number(follow.dataset.position)));
+    dialog.querySelector('[data-description]').focus();
+    return;
+  }
   const type=e.target.closest('[data-sort]');
   if(type){showType(type);return}
   const link=e.target.closest('[data-description]');
@@ -71,6 +80,7 @@ dialog.addEventListener('click',e=>{
 $('info').onclick=()=>info('<h2>על המהדורה</h2>'+
   '<p>הכללים מוצגים ישירות ממבנה הפורמליזציה. בנוסח הקריאה אפשר להזכיר פעם אחת משתתפים משותפים. חלק מהשמות והמשפטים נכתבו במילון של החוק. בחרו ״מילון כללי״ כדי לוותר על ניסוחים אלה, ״ללא מילון״ כדי לראות רק את סידור התנאים, או ״מפורש״ כדי לראות את השמות וכל המשתתפים שבקוד.</p>'+
   '<p>לחיצה על מושג מציגה את התפקידים והקישור להגדרה. ההדגשה מבחינה בין מושגים לבין פעולות לוגיות. אפשר לבחור מילת קישור מסומנת או השוואה כדי לעיין בתנאי המלא. הסימון ״נתון אחד״ מופיע כשהמילה ״או״ כלולה בשם של נתון יחיד. חלופות לאותה הגדרה מוצגות בנפרד.</p>'+
+  '<p>כדי לברר אם שני תנאים עוסקים באותו אדם או באותו חפץ, בחרו ביטוי ובתוכו ״מעקב אחר השדה״. הקישורים מציגים היכן מופיע אותו משתנה וכיצד הוא משמש בהגדרה שאליה מפנה הביטוי.</p>'+
   '<p>זו קריאה מחקרית. התצוגה אינה בודקת שהכללים ניתנים להרצה או שהמודל שלם. תאריך הפרסום אינו בהכרח מועד התחילה.</p>'+
   '<p>גרסת המאגר <bdi>'+esc(index.pin.slice(0,12))+'</bdi></p>'+
   (edition?'<p>'+esc(edition.act)+'</p><p><a target="_blank" rel="noopener" href="'+esc(edition.url)+'">'+esc(edition.citation)+'</a></p><code>'+esc(edition.sha)+'</code>':''));
@@ -170,7 +180,7 @@ function reveal(key,position){
     const printed=mention?'״'+esc(mention)+'״ · ':shared?'נושא משותף · ':'';
     const grammar=subject&&!syntax.relative?'נושא דקדוקי · ':'';
     return '<li'+(i===position?' class="chosen-role"':'')+'>'+printed+grammar+slot+' ← '+name(x)+
-      ' ('+(kind==='value'?'ערך קבוע':name(env.get(x)||'תפקיד'))+')'+note+same+'</li>';
+      ' ('+(kind==='value'?'ערך קבוע':name(env.get(x)||'תפקיד'))+')'+note+same+paths.button(calls[key],key,i)+'</li>';
   });
   const phrase=document.querySelector('[data-call="'+key+'"]').textContent;
   const applied=origin?.appliedGround;
@@ -196,8 +206,8 @@ function reveal(key,position){
     (other?'<p>חוק קשור: '+other+'</p>':'')+
     (target?'<a href="'+esc(url(r?'rules':'inputs',destination))+'">'+(r?'מעבר להגדרה':'מעבר לנתון')+' ←</a>':''));
 }
-function register(node,context,origin){
-  const key=calls.push({node,context,origin})-1;
+function register(node,context,origin,rule){
+  const key=calls.push({node,context,origin,rule})-1;
   return key;
 }
 const expr=printer(words,register,node=>roles.binder(node));
@@ -295,10 +305,11 @@ function schedule(r,groups,title){
     '<table><thead><tr>'+header+'</tr></thead>'+rows+'</table></div></div>';
 }
 function rule(r){
+  const expr=printer(words,(node,env)=>register(node,env,null,r),node=>roles.binder(node));
   const annotate=(piece,_,index=0)=>expressions.push({rule:r,piece,clause:r.clauses[index]})-1;
   const variable=r.roles;
   const result=fluent()&&definition(r,lex,(node,env,origin)=>
-    register(node,env,origin.clause===undefined?origin:{...origin,ground:r.clauses[origin.clause].label}),
+    register(node,env,origin.clause===undefined?origin:{...origin,ground:r.clauses[origin.clause].label},r),
     annotate,{tables:true});
   const guard=text=>'<div class="bound" data-coverage>תחום ההגדרה – '+text+
     '. מחוץ לתחום זה התשובה תלויה בקביעה חיצונית לגבי הצירוף הנבדק.</div>';
@@ -403,7 +414,8 @@ function render(target){
     }
     if(!review&&page===0&&!q){
       const args=new URLSearchParams(location.hash.split('?')[1]);
-      tools+=notes.overview(args.get('declarations')==='1')+roles.overview(args.get('joins')==='1');
+      tools+=notes.overview(args.get('declarations')==='1')+roles.overview(args.get('joins')==='1')+
+        paths.overview(args.get('unused')==='1');
     }
     html=r=>{
       const words=lex.statement(r.name);
@@ -452,8 +464,8 @@ function render(target){
     for(const part of a.querySelectorAll('[data-argument]')){
       const i=Number(part.dataset.argument);
       part.title=label+' · ארגומנט '+(i+1)+' · '+args[i][1];
-      const {identities,slots}=calls[a.dataset.call].origin;
-      const slot=(identities??slots)[i];
+      const site=calls[a.dataset.call];
+      const slot=origin?origin.identities[i]:paths.slot(site.rule,site.node,i);
       if(slot!==null)part.dataset.binding=slot;
     }
     a.title=(calls[a.dataset.call].origin?.negative?'שלילה · ':'')+(a.classList.contains('compound')?'נתון אחד · ':'')+label+'('+args.map(([kind,x])=>kind==='value'?'@'+x:x).join(', ')+')';
@@ -486,7 +498,16 @@ function render(target){
         view==='inputs'&&target==='הנחה '+(u.assumption+1):
         view==='rules'&&u.relation===target&&(u.coverage?query.get('coverage')==='1':
           query.get('coverage')!=='1'&&u.clause===Number(index))));
-    const hit=region&&source&&Array.from(region.querySelectorAll('[data-call]'))
+    const traced=view==='rules'&&paths.find(relations.get(target),query.get('at'),query.get('arg'));
+    const followed=traced&&Array.from(targetRow.querySelectorAll('[data-call]'))
+      .find(a=>calls[a.dataset.call].node===traced);
+    if(followed){
+      const position=Number(query.get('arg'));
+      followed.dataset.traced=position;
+      const part=followed.querySelector('[data-argument="'+position+'"]');
+      if(part)part.classList.add('selected-role');
+    }
+    const hit=followed||region&&source&&Array.from(region.querySelectorAll('[data-call]'))
       .find(a=>calls[a.dataset.call].node[2]===source.args);
     if(hit||selected)(hit||selected).classList.add('selected-use');
     else if(item)item.classList.add('selected-ground');
@@ -513,7 +534,7 @@ $('page').onclick=e=>{
   const a=e.target.closest('[data-call]');
   if(a&&!e.ctrlKey&&!e.metaKey){
     e.preventDefault();
-    reveal(a.dataset.call,Number(e.target.closest('[data-argument]')?.dataset.argument??a.dataset.implicit));
+    reveal(a.dataset.call,Number(e.target.closest('[data-argument]')?.dataset.argument??a.dataset.traced??a.dataset.implicit));
   }
 };
 // A slot is meaningful only in its own clause. Highlight repeated uses
