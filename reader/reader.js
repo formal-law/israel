@@ -60,7 +60,7 @@ async function loadPlanner(){
 function provision(r){
   const {planner,provisions}=planning;
   if(!provisions.has(r)){
-    try{provisions.set(r,planner.provision(r))}
+    try{provisions.set(r,planner.provision(r,{limit:20000}))}
     catch(error){console.error(r.name,error);provisions.set(r,{declined:error.message})}
   }
   return provisions.get(r);

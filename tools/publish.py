@@ -55,17 +55,20 @@ def compile_records(destination,books,names):
     planner = ENGINE/'experiments/planner'
     out = destination/'records'
     out.mkdir(exist_ok=True)
-    sample = json.loads((planner/'sample.json').read_text())
-    for i,item in enumerate(sample,1):
-        key = names[item['book']]
+    collections = [('sample.json','words'),('transfer.json','words-transfer'),('whole.json','words-whole')]
+    # A list for a whole law replaces the list for its sampled rules.
+    work = {item['book']:planner/words/f'{i:02}.txt' for sample,words in collections
+            for i,item in enumerate(json.loads((planner/sample).read_text()),1)}
+    for book,source in work.items():
+        key = names[book]
         latest = books[key]['editions'][-1]['file']
         with TemporaryDirectory() as tmp:
             structure = Path(tmp)/'structure.json'
             structure.write_bytes(gzip.decompress((destination/'data'/(latest+'.gz')).read_bytes()))
-            result = subprocess.run(['node',planner/'words.mjs',planner/f'words/{i:02}.txt',structure,
+            result = subprocess.run(['node',planner/'words.mjs',source,structure,
                                      '--out',out/(key+'.json')],capture_output=True,text=True)
         print(key,result.stderr,sep=': ',end='',flush=True)
-        require(not result.returncode, f'{key}: words {i:02}.txt did not compile')
+        require(not result.returncode, f'{key}: {source.name} did not compile')
     for script in ['planner.mjs','languages.mjs','contract.mjs','outputs.mjs']:
         shutil.copyfile(planner/script,destination/script)
 

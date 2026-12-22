@@ -39,7 +39,7 @@ async function check(share){
     sum.books++;
     for(const [i,r] of doc.relations.entries()){
       const at=book.id+' · '+r.name, start=performance.now();
-      const q=p.provision(r);
+      const q=p.provision(r,{limit:20000});
       const ms=performance.now()-start;
       if(ms>sum.max){sum.max=ms;sum.slowest=at}
       count.rules++;
