@@ -1,6 +1,6 @@
 # Israeli publication inventory
 
-This release pairs the frozen journal with legislative commit `a2d6973da15815d0463f90da77a3e706636e7131`. Put the independent legislative checkout at `../lawbook-israel` and the register tools at `../lawbook-tools`.
+Put the legislative checkout at `../lawbook-israel` and the register tools at `../lawbook-tools`. The inventory and reader build both use the [release commit](tools/history.py) paired with this journal. The checkout can advance while this release stays reproducible. When updating the release, change `PIN` together with the journal and verify the entire history.
 
 Run `python3 -B tools/inventory.py` for the verified inventory or add `--queue` for missing links and edition-specific review status. Both commands check the entire journal against the history. The register is a dated snapshot. Its links do not establish commencement or legal effect.
 

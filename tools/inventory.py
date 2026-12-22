@@ -194,10 +194,10 @@ def coverage(books, events):
 
 def main():
     from sections import TITLES, sections, definitions
-    from history import read_event, BOOK
+    from history import read_event, BOOK, PIN
     from register_adapter import verified_history
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--events',type=Path,default=EVENTS,help='journal matching the published checkout')
+    parser.add_argument('--events',type=Path,default=EVENTS,help=f'journal matching the release at {PIN}')
     parser.add_argument('--queue',action='store_true',help='emit missing links and review status as JSON')
     parser.add_argument('--refresh',action='store_true',help='download and validate the primary-law index before replacing the local snapshot')
     parser.add_argument('--rate',type=int,nargs='+',default=[25,50,100],help='assumed additional current titles per week')
@@ -209,9 +209,9 @@ def main():
     books=[]; events=[]; latest={}
     journal=(read_event(folder) for folder in folders)
     try:
-        verified = verified_history(BOOK,journal)
+        verified = verified_history(BOOK,journal,PIN)
     except ValueError as exc:
-        parser.error(f'{exc}. Use --events with a frozen journal matching the checkout.')
+        parser.error(f'{exc}. Use --events with the journal for {PIN}.')
     for sha,(meta,_,files) in verified:
         latest.update(files)
         events.append(dict(**meta,sha=sha,books=sorted({TITLES[p.parts[0]][0] for p in files})))
