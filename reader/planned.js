@@ -14,12 +14,17 @@ export function layout(planner,p,i,{head,link,cite}) {
     .replace(/((?:<\/li><\/ol>)+)\./g,'.$1')
     .replace(/<span data-node="([^"]+)">([^<]*)<\/span>/g,(span,id,text)=>
       (id===rule+'.head'?head(id,text):link(id,text))??span);
-  // The planner marks a ground with its label. The page has its own citations.
-  const sections=out.slice(open.length,-close.length).split(/(?:^|<\/div>)<div(?: data-label="[^"]*")?>/).slice(1);
+  // The planner says which ground a paragraph states. Counting paragraphs
+  // would not do: some rules have an opening line and some have none.
+  const sections=out.slice(open.length,-close.length).split(/(?:^|<\/div>)(?=<div(?: data-[a-z]+="[^"]*")*>)/).filter(Boolean).map(s=>{
+    const [tag,ground]=s.match(/^<div[^>]*?(?: data-ground="(-?\d+)")?>/);
+    return {text:s.slice(tag.length),ground};
+  });
   const guard=p.guard?1:0, many=p.grounds.length>1;
-  return '<div class="provision">'+sections.map((text,k)=>{
+  return '<div class="provision">'+sections.map(({text,ground},k)=>{
     if(guard&&k===0)return '<div class="bound" data-coverage>'+text+'</div>';
-    const g=many?k-guard-1:k===guard&&p.grounds.length?0:-1;
+    // A ground without a condition is stated by the conclusion alone.
+    const g=ground!==undefined?Number(ground):!many&&k===guard&&p.grounds.length?0:-1;
     if(g<0)return '<div>'+text+'</div>';
     return '<div'+(many?' class="planned-ground"':'')+' data-ground="'+g+'">'+text+cite(g)+'</div>';
   }).join('')+'</div>';

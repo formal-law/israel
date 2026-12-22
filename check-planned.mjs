@@ -50,7 +50,7 @@ async function check(share){
         continue;
       }
       count.printed++;
-      const linked=new Set();
+      const linked=new Set(), cited=[];
       const page=layout(p,q,i,{head:(id,text)=>'<a data-node="'+id+'">'+text+'</a>',
         link:(id,text)=>{
           let site=index.byId.get(id);
@@ -58,7 +58,9 @@ async function check(share){
           if(site?.op!=='call')return;
           linked.add(site.id);sum.links++;
           return '<a data-node="'+id+'">'+text+'</a>';
-        },cite:()=>''});
+        },cite:k=>{cited.push(k);return ''}});
+      // Each ground has its own citation, beside its own words.
+      assert.deepEqual(cited,r.clauses.map((_,k)=>k),at+' · citations');
       for(const [,id] of page.matchAll(/data-node="([^"]+)"/g))
         assert(index.byId.has(id),at+' · no occurrence '+id);
       assert.equal(textOf(page),space(p.print(q)),at);
