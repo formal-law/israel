@@ -194,3 +194,9 @@ dialog .description{color:var(--green);font:inherit;background:none;border:none;
 .roster details,.roster>div,.declarations>div{margin:.55em 0}
 .roster details[open]{background:#f1f5f1;padding:.6em .9em;border-inline-start:2px solid var(--green)}
 .roster li{margin-top:.45em}
+
+.provision .head{font-weight:bold}
+.provision .items{list-style:none;margin:.2em 0;padding-inline-start:1.6em}
+.provision .items li{margin-block:.25em}
+.provision .mark{font:.87em ui,sans-serif;color:var(--accent)}
+.planned-ground{margin-block:.55em;padding-inline-start:1.2em;scroll-margin-top:8rem}

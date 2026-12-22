@@ -8,6 +8,7 @@ import {annotations} from './annotations.js';
 import {argumentLinks, operandSource} from './arguments.js';
 import {review as reviewRoles} from './roles.js';
 import {words, mode, wordingNotes, groundLabel} from './he.js';
+import {layout} from './planned.js';
 
 const $ = id => document.getElementById(id);
 const dialog = document.querySelector('dialog');
@@ -24,6 +25,7 @@ const ordering = r=>r.clauses.reduce((best,c)=>Math.min(best,...c.sections.map(k
 function prepare(data){
   // Assign occurrence IDs before arranging the definitions by citation.
   occurrences=readingIndex(data);
+  published=new Map(data.relations.map((r,i)=>[r,i]));
   ({compounds,positions}=reviewInputs(data,['או']));
   roles=reviewRoles(data,url);
   paths=argumentLinks(data,url);
@@ -40,7 +42,58 @@ function prepare(data){
 
 let index, books, current, doc, edition, view, serial=0, calls=[], expressions=[], relations, inputs;
 let page=0, lex, roles, paths, notes, compounds, positions, review, occurrences;
-const fluent=()=>$('style').value!=='explicit';
+const fluent=()=>!['explicit','planned'].includes($('style').value);
+let published, planning;
+// One planner for each loaded edition, made when its style is first chosen.
+// A book without a record still prints, in the words of its identifiers.
+async function loadPlanner(){
+  const target=doc;
+  if($('style').value!=='planned'||!target||planning?.doc===target)return;
+  const [{planner},record]=await Promise.all([import('./planner.mjs'),
+    fetch('records/'+encodeURIComponent(target.id)+'.json').then(r=>{
+      if(r.status===404)return {};
+      if(!r.ok)throw Error(String(r.status));
+      return r.json();
+    })]);
+  if(doc===target)planning={doc:target,planner:planner(target,record,'he'),provisions:new Map()};
+}
+function provision(r){
+  const {planner,provisions}=planning;
+  if(!provisions.has(r)){
+    try{provisions.set(r,planner.provision(r))}
+    catch(error){console.error(r.name,error);provisions.set(r,{declined:error.message})}
+  }
+  return provisions.get(r);
+}
+const wordsNotes={
+  review:'ניסוח כלל זה טעון בדיקה: ההגדרה השתנתה מאז שנבחרו המילים.',
+  disabled:'חלק מהמילים שנרשמו לכלל זה נפסלו ואינן בשימוש.'
+};
+function wordsNote(r){
+  return [...new Set(planning.planner.book.notes.filter(n=>n.name===r.name).map(n=>n.status))]
+    .map(status=>'<p class="wording">'+wordsNotes[status]+'</p>').join('');
+}
+function plannedRule(r,p){
+  const link=(id,text)=>{
+    let site=occurrences.byId.get(id);
+    const negative=site?.op==='not';
+    if(negative)site=occurrences.byId.get(id+'.l');
+    if(site?.op!=='call')return;
+    const context=site.args.filter(a=>a.op==='role').map(a=>[a.name,a.sort]);
+    const key=register(site.node,context,{negative},r);
+    return '<a class="predicate" data-call="'+key+'" data-node="'+id+'">'+text+'</a>';
+  };
+  const head=(id,text)=>'<a class="head" data-node="'+id+'" data-conclusion="'+esc(r.name)+'" href="'+
+    esc(url('code',{section:r.line}))+'" title="'+esc(r.name)+'">'+text+'</a>'+notes.category(r.name,true);
+  const ground=i=>{
+    const c=r.clauses[i];
+    if(r.clauses.length===1)
+      return c.sections.length===1&&c.label.split(' ')[0]===c.sections[0]?'':' '+cite(c);
+    return ' '+cite(c)+(c.sections.length?'<small class="ground-label">'+groundLabel(c.label)+'</small>':'');
+  };
+  return '<div class="definition">'+layout(planning.planner,p,published.get(r),{head,link,cite:ground})+
+    wordsNote(r)+signature(r)+'</div>';
+}
 function vocabulary(data){
   const style=$('style').value;
   const words=style==='reading'||style==='shared'?
@@ -334,6 +387,9 @@ function rule(r){
       piece:{kind:source[0],value:source[1],source}})-1;
     return printer(words,(node,ctx)=>register(node,ctx,null,r),node=>roles.binder(node),operator)(root,env);
   }
+  const planned=$('style').value==='planned';
+  const checked=planned&&provision(r);
+  if(checked&&!checked.declined)return plannedRule(r,checked);
   const annotate=(piece,_,index=0)=>expressions.push({rule:r,piece,clause:r.clauses[index]})-1;
   const variable=r.roles;
   const result=fluent()&&definition(r,lex,(node,env,origin)=>
@@ -373,7 +429,9 @@ function rule(r){
     return '<p data-ground="'+i+'">'+citation+' '+(i?'או אם ':'אם ')+witnesses+
       expr(c.body,variable.concat(c.witnesses),c)+'.</p>';
   });
-  return '<h2><a class="head" href="'+esc(url('code',{section:r.line}))+'" title="לקוד ההגדרה">'+heading(r)+'</a>'+notes.category(r.name,true)+'</h2>'+(r.coverage?guard(expr(r.coverage,variable)):'')+clauses.join('');
+  return '<h2><a class="head" href="'+esc(url('code',{section:r.line}))+'" title="לקוד ההגדרה">'+heading(r)+'</a>'+notes.category(r.name,true)+'</h2>'+
+    (planned?'<p class="wording">אין לכלל זה ניסוח שנבדק: מוצגת הצורה המפורשת</p>'+wordsNote(r):'')+
+    (r.coverage?guard(expr(r.coverage,variable)):'')+clauses.join('');
 }
 function usage(r){
   const entry=compounds.get(r.name)??positions.get(r.name);
@@ -616,9 +674,12 @@ $('page').onpointerover=e=>{
   for(const el of related)el.classList.add('same-binding');
 };
 $('page').onpointerleave=clearRelated;
-$('style').onchange=()=>{
+$('style').onchange=async()=>{
   if(!doc)return;
+  const token=serial;
   lex=vocabulary(doc);
+  try{await loadPlanner()}catch(error){failure(error);return}
+  if(token!==serial)return;
   const args=new URLSearchParams(location.hash.split('?')[1]);
   render($('target')?args.get('rule'):null);
 };
@@ -689,6 +750,8 @@ async function route(){
   $('style').hidden=!['rules','inputs'].includes(view);
   $('filter').value=args.get('q')||'';
   page=Math.max(1,parseInt(args.get('p'),10)||1)-1;
+  await loadPlanner();
+  if(serial!==token)return;
   render(args.get('section')||args.get('rule')||section);
 }
 function failure(error){

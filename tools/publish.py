@@ -50,6 +50,26 @@ def edition(job, law, lexicon, dest):
         raise ValueError(f'{slug} {sha[:8]}: {exc}') from exc
 
 
+def compile_records(destination,books,names):
+    """Compile each annotator's words against the latest structure of its book."""
+    planner = ENGINE/'experiments/planner'
+    out = destination/'records'
+    out.mkdir(exist_ok=True)
+    sample = json.loads((planner/'sample.json').read_text())
+    for i,item in enumerate(sample,1):
+        key = names[item['book']]
+        latest = books[key]['editions'][-1]['file']
+        with TemporaryDirectory() as tmp:
+            structure = Path(tmp)/'structure.json'
+            structure.write_bytes(gzip.decompress((destination/'data'/(latest+'.gz')).read_bytes()))
+            result = subprocess.run(['node',planner/'words.mjs',planner/f'words/{i:02}.txt',structure,
+                                     '--out',out/(key+'.json')],capture_output=True,text=True)
+        print(key,result.stderr,sep=': ',end='',flush=True)
+        require(not result.returncode, f'{key}: words {i:02}.txt did not compile')
+    for script in ['planner.mjs','languages.mjs','contract.mjs','outputs.mjs']:
+        shutil.copyfile(planner/script,destination/script)
+
+
 def build(destination,law,lexicon):
     require(not destination.exists(), 'Use a new destination')
     mapping = json.loads((ROOT/'israel/inventory/mapping.json').read_text())
@@ -90,6 +110,7 @@ def build(destination,law,lexicon):
     for script in ['structure.js','plan.js','subjects.mjs','declarations.js','layout.js','atom.js','vocabulary.js','hebrew-terms.js','descriptions.js','measurements.js','hebrew.js','inflection.js','verbs.js']:
         shutil.copyfile(ROOT.parent/'reader/register'/script,destination/script)
     compile_terms(destination,books)
+    compile_records(destination,books,names)
     (destination/'index.json').write_bytes(encode(index))
     print(len(books),'documents',len(tasks),'editions')
 

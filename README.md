@@ -21,6 +21,7 @@ With the sibling engine, reader, register tools and legislative checkout availab
 python3 -B tools/publish.py ../dist/reading
 python3 -B tools/test_terms.py
 node check-reader.mjs ../dist/reading
+node check-planned.mjs ../dist/reading
 ```
 
 Use a fresh destination. Serve that directory as static files with JavaScript modules and raw gzip files. Use Node 22 for the tree check. With Playwright and Chromium installed, run `node browser.cjs SITE_ROOT` with a trailing slash. The catalogue is small enough to load once. Each law and edition has its own compressed payload, fetched on selection.
@@ -28,6 +29,8 @@ Use a fresh destination. Serve that directory as static files with JavaScript mo
 The publisher verifies the journal before parsing the rules from each event. The register mapping supplies title identity. Citations come from the local clause labels and the numbered transcription. The default order follows the first cited section. The other clauses of that definition remain together. Select a condition to see its arguments, a heading to inspect the code, or a citation to see the text. The latest edition means the last publication included in the journal. It makes no claim about legal effect on any given day.
 
 The Hebrew reader has four styles. **נוסח קריאה** combines the grammar with book vocabulary. **מילון כללי** keeps only the shared Hebrew conventions. **ללא מילון** groups the conditions without the vocabulary. **מפורש** shows the argument lists throughout. A predicate containing the Hebrew word for “or” stays one occurrence. Selecting a phrase reveals its identity and ordered arguments.
+
+A fifth style, **ניסוח נבדק**, prints each rule with the planner in `../hereby/experiments/planner`, which accepts a sentence only if it reads back as the rule. The build compiles that folder's word lists for the sampled books against their latest editions into `records/`; an undeclared phrase keeps its identifier, and a rule the planner declines is shown explicitly with a note. The browser loads `sha256.js` in place of `node:crypto` through an import map. The build needs Node, and `node check-planned.mjs ../dist/reading` plans every rule of the sampled books and of every twentieth other book.
 
 The reader assigns occurrence IDs with the shared `readingIndex` before
 sorting the rules by citation. A heading participant belongs to every
