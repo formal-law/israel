@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Run the tests of the laws against ../lawbook-israel. Name folders of tests/ to run only those.
 
+With --draft they run against publications/, that is, before a correction is released.
+
 A large law is tested in parts. Together the parts must be the published rules, byte for byte.
 """
 from collections import Counter
@@ -14,7 +16,7 @@ import subprocess
 import sys
 from tempfile import TemporaryDirectory
 
-from history import ROOT, require
+from history import BOOK, EVENTS, ROOT, require
 
 HEREBY = ROOT.parent / "hereby"
 LAW = Path(os.environ.get("LAW", HEREBY / ".lake/build/bin/law")).resolve()
@@ -27,15 +29,48 @@ def law(*args):
     return run.stdout.strip()
 
 
+def latest():
+    """The last state of each law in publications/."""
+    return {path.parent.name: path.parent for path in sorted(EVENTS.glob("*/files/*/rules.law"), key=lambda path: path.parts[-4])}
+
+
+def redirect(manifest, folder, place):
+    """A copy of a test manifest in which place() has chosen the file of every published law."""
+    lines = []
+    for line in manifest.read_text().splitlines():
+        words = line.split(" ")
+        for i, word in enumerate(words[1:], 1):
+            path = (manifest.parent / word).resolve()
+            if ("/" in word or "." in word) and path.is_file():
+                words[i] = str(redirect(path, folder, place) if path.suffix == ".parts" else place(path))
+        lines.append(" ".join(words))
+    copy = Path(folder) / f"{sha256(str(manifest).encode()).hexdigest()[:12]}-{manifest.name}"
+    copy.write_text("\n".join(lines) + "\n")
+    return copy
+
+
+def drafted(path, laws=None):
+    """The file in publications/ for a file of ../lawbook-israel."""
+    if not path.is_relative_to(BOOK.resolve()):
+        return path
+    laws = laws or latest()
+    return laws[path.parent.name] / path.name
+
+
 def digest(path):
     return sha256(path.read_bytes()).hexdigest()
 
 
-def whole(book):
+def whole(manifest, place):
+    with TemporaryDirectory() as folder:
+        expect(manifest, redirect(manifest, folder, place) if place else manifest)
+
+
+def expect(source, book):
     law("check", book)
-    contract, answers = book.with_suffix(".contract"), book.with_suffix(".answers.json")
+    contract, answers = source.with_suffix(".contract"), source.with_suffix(".answers.json")
     require(contract.exists() or answers.exists(), "No expectations")
-    if any(line.startswith(("use ", "include ")) for line in book.read_text().splitlines()):
+    if any(line.startswith(("use ", "include ")) for line in source.read_text().splitlines()):
         law("verify", book)
     if contract.exists():
         law("verify", book, contract)
@@ -44,10 +79,11 @@ def whole(book):
             require(json.loads(law("ask", book, query, "--json")) == expected, f"Different answer to {query}")
 
 
-def parts(receipt):
+def parts(receipt, place):
     info = json.loads(receipt.read_text())
     folder = receipt.parent / (receipt.name.removesuffix(".slices.json") + ".units")
     book = (receipt.parent / info["book"]).resolve()
+    book = place(book) if place else book
     require(digest(book) == info["rules"], "The rules have changed since these tests were divided")
     require(digest(folder / "split.json") == info["spec"], "split.json has changed")
     require(all(digest(folder / name) == value for name, value in info["files"].items()), "A test file has changed")
@@ -72,14 +108,17 @@ def parts(receipt):
 
 def main():
     tests = ROOT / "tests"
-    chosen = sys.argv[1:] or [folder.name for folder in tests.iterdir() if folder.is_dir() and folder.name != "shared"]
+    names = [name for name in sys.argv[1:] if name != "--draft"]
+    laws = latest()
+    place = (lambda path: drafted(path, laws)) if "--draft" in sys.argv else None
+    chosen = names or [folder.name for folder in tests.iterdir() if folder.is_dir() and folder.name != "shared"]
     jobs = sorted(path for name in chosen for pattern in ("*.parts", "*.slices.json") for path in (tests / name).glob(pattern))
     for name in chosen:
         require(any(path.parent.name == name for path in jobs), f"No tests in {name}")
 
     def one(path):
         try:
-            (parts if path.name.endswith(".slices.json") else whole)(path)
+            (parts if path.name.endswith(".slices.json") else whole)(path, place)
         except (OSError, ValueError, KeyError, subprocess.TimeoutExpired) as error:
             return f"{path.relative_to(tests)}: {error}"
 
