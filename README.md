@@ -29,7 +29,7 @@ A correction to an old publication changes every later commit of `lawbook-israel
 cd ../lawbook-israel
 git log --first-parent editions     # the releases
 git diff editions~1 editions        # what the last one changed
-git log editions~1^2 -- LAW         # the history of a law as it was before
+git log editions~1 -- LAW           # the history of a law as it was before
 ```
 
 `main` has only legal changes. Tests passing means that the rules answer as their authors, who were language models, expected. No statute has had a legal review.

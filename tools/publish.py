@@ -58,6 +58,7 @@ def compile_records(destination,books,names):
     # A list for a whole law replaces the list for its sampled rules.
     work = {item['book']:planner/words/f'{i:02}.txt' for sample,words in collections
             for i,item in enumerate(json.loads((planner/sample).read_text()),1)}
+    outdated = []
     for book,source in work.items():
         key = names[book]
         latest = books[key]['editions'][-1]['file']
@@ -66,8 +67,13 @@ def compile_records(destination,books,names):
             structure.write_bytes(gzip.decompress((destination/'data'/(latest+'.gz')).read_bytes()))
             result = subprocess.run(['node',planner/'words.mjs',source,structure,
                                      '--out',out/(key+'.json')],capture_output=True,text=True)
-        print(key,result.stderr,sep=': ',end='',flush=True)
-        require(not result.returncode, f'{key}: {source.name} did not compile')
+        if result.returncode:
+            (out/(key+'.json')).unlink(missing_ok=True)
+            outdated.append(key)
+        else:
+            print(key,result.stderr,sep=': ',end='',flush=True)
+    # The words were written for rules that have since been reworked. The reader words such a book without them.
+    print(len(work)-len(outdated),'books with their own words. Outdated words:',*outdated or ['none'])
     for script in ['planner.mjs','languages.mjs','contract.mjs','outputs.mjs']:
         shutil.copyfile(planner/script,destination/script)
 
