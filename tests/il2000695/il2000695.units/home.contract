@@ -1,0 +1,8 @@
+define dgHome()
+  under "dgHome" if גשר_בסיס_דיור_א(@דיור_אדם_א,@שומה_ביתא,@414000)
+define dgHomeOther()
+  under "dgHomeOther" if not גשר_בסיס_דיור_א(@דיור_אדם_ב,@שומה_ביתא,@414000)
+define dgHomeAmount()
+  under "dgHomeAmount" if not גשר_בסיס_דיור_א(@דיור_אדם_א,@שומה_ביתא,@720000)
+define dgHomeOffice()
+  under "dgHomeOffice" if not גשר_בסיס_דיור_א(@דיור_אדם_א,@שומה_ביתב,@414000)

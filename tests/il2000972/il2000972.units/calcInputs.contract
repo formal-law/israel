@@ -1,0 +1,4 @@
+define calcInputsTest0()
+ under "calcInputsTest0" if not חשמ_סכום(@חשמגל,@179,@18400)
+define calcInputsTest1()
+ under "calcInputsTest1" if חשמ_סתירה(@חשמגל,@179)

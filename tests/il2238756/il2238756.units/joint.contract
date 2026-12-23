@@ -1,0 +1,6 @@
+define jointCharge()
+  under "jointCharge" if זיקה_חיוביחסי(@תחולה_ב,@תחולה_ג,@2026)
+define jointParent()
+  under "jointParent" if not זיקה_חיוביחסי(@תחולה_א,@תחולה_ג,@2026)
+define jointBranch()
+  under "jointBranch" if not זיקה_חיוביחסי(@תחולה_פ,@תחולה_ג,@2026)

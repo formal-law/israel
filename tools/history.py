@@ -4,10 +4,10 @@ from datetime import date, datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-EVENTS = ROOT / "israel/events"
+EVENTS = ROOT / "publications"
 BOOK = ROOT.parent / "lawbook-israel"
 # The legislative checkout can advance independently of this release.
-PIN = "a2d6973da15815d0463f90da77a3e706636e7131"
+PIN = "fe899b3cca9aec12dd3920eff0d86984eace60e1"
 
 
 def require(ok, message):

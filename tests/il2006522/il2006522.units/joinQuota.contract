@@ -1,0 +1,8 @@
+define jointCap()
+  under "jointCap" if חיבור_מכסה(@חיבור_דן,@חיבור_א,@חיבור_מותג,@20250819,@60)
+define jointExceeded()
+  under "jointExceeded" if not חיבור_מכסה(@חיבור_דן,@חיבור_א,@חיבור_מותג,@20250820,@61)
+define jointMismatch()
+  under "jointMismatch" if not חיבור_מכסה(@חיבור_דן,@חיבור_ב,@חיבור_מותג,@20250819,@60)
+define jointUnknown()
+  under "jointUnknown" if (חיבור_מכסה(@חיבור_דן,@חיבור_ב,@חיבור_אחר,@20250819,@60) and מונח_בחוץ_לארץ(@חיבור_טל)) or (not חיבור_מכסה(@חיבור_דן,@חיבור_ב,@חיבור_אחר,@20250819,@60) and not מונח_בחוץ_לארץ(@חיבור_טל))

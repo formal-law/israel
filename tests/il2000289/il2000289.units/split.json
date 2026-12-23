@@ -1,0 +1,177 @@
+{
+  "parts": [
+    "co01",
+    "co02",
+    "co03",
+    "co04",
+    "co05",
+    "co06",
+    "co07",
+    "co08",
+    "co09",
+    "co10",
+    "co11",
+    "co12",
+    "co13",
+    "co14c",
+    "co15c",
+    "co16",
+    "co17",
+    "co18",
+    "bridgedel",
+    "bridgeaddr",
+    "bridgediv"
+  ],
+  "assemblies": {
+    "co01": {
+      "books": [
+        "co01.law"
+      ],
+      "record": "co01.cases.law",
+      "contract": "co01.contract"
+    },
+    "co02": {
+      "books": [
+        "co02.law"
+      ],
+      "record": "co02.cases.law",
+      "contract": "co02.contract"
+    },
+    "co03": {
+      "books": [
+        "co03.law"
+      ],
+      "record": "co03.cases.law",
+      "contract": "co03.contract"
+    },
+    "co04": {
+      "books": [
+        "co04.law"
+      ],
+      "record": "co04.cases.law",
+      "contract": "co04.contract"
+    },
+    "co05": {
+      "books": [
+        "co05.law"
+      ],
+      "record": "co05.cases.law",
+      "contract": "co05.contract"
+    },
+    "co06": {
+      "books": [
+        "co06.law"
+      ],
+      "record": "co06.cases.law",
+      "contract": "co06.contract"
+    },
+    "co07": {
+      "books": [
+        "co07.law"
+      ],
+      "record": "co07.cases.law",
+      "contract": "co07.contract"
+    },
+    "co08": {
+      "books": [
+        "co08.law"
+      ],
+      "record": "co08.cases.law",
+      "contract": "co08.contract"
+    },
+    "co09": {
+      "books": [
+        "co09.law"
+      ],
+      "record": "co09.cases.law",
+      "contract": "co09.contract"
+    },
+    "co10": {
+      "books": [
+        "co10.law"
+      ],
+      "record": "co10.cases.law",
+      "contract": "co10.contract"
+    },
+    "co11": {
+      "books": [
+        "co11.law"
+      ],
+      "record": "co11.cases.law",
+      "contract": "co11.contract"
+    },
+    "co12": {
+      "books": [
+        "co12.law"
+      ],
+      "record": "co12.cases.law",
+      "contract": "co12.contract"
+    },
+    "co13": {
+      "books": [
+        "co13.law"
+      ],
+      "record": "co13.cases.law",
+      "contract": "co13.contract"
+    },
+    "co14c": {
+      "books": [
+        "co14c.law"
+      ],
+      "record": "co14.cases.law",
+      "contract": "co14.contract"
+    },
+    "co15c": {
+      "books": [
+        "co15c.law"
+      ],
+      "record": "co15.cases.law",
+      "contract": "co15.contract"
+    },
+    "co16": {
+      "books": [
+        "co16.law"
+      ],
+      "record": "co16.cases.law",
+      "contract": "co16.contract"
+    },
+    "co17": {
+      "books": [
+        "co17.law"
+      ],
+      "record": "co17.cases.law",
+      "contract": "co17.contract"
+    },
+    "co18": {
+      "books": [
+        "co18.law"
+      ],
+      "record": "co18.cases.law",
+      "contract": "co18.contract"
+    },
+    "bridgedel": {
+      "books": [
+        "bridgedel-deps.law",
+        "bridgedel.law"
+      ],
+      "record": "bridgedel-merged.cases.law",
+      "contract": "bridgedel.contract"
+    },
+    "bridgeaddr": {
+      "books": [
+        "bridgeaddr-deps.law",
+        "bridgeaddr.law"
+      ],
+      "record": "bridgeaddr-merged.cases.law",
+      "contract": "bridgeaddr.contract"
+    },
+    "bridgediv": {
+      "books": [
+        "bridgediv-deps.law",
+        "bridgediv.law"
+      ],
+      "record": "bridgediv-merged.cases.law",
+      "contract": "bridgediv.contract"
+    }
+  }
+}

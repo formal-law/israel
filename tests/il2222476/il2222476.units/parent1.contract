@@ -1,0 +1,4 @@
+define program()
+  under "program" if שורות_תוכנית_תחום_וסעיף_ראשונה(@152303,@152302,@152301)
+define levelSwap()
+  under "levelSwap" if not שורות_תוכנית_תחום_וסעיף_ראשונה(@152302,@152303,@152301)

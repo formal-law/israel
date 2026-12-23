@@ -1,0 +1,6 @@
+First reading from https://he.wikisource.org/w/index.php?oldid=3088848 (CC BY-SA 4.0), current consolidation only. Earlier versions remain outside this snapshot.
+https://fs.knesset.gov.il/18/law/18_lsr_301013.pdf
+Gazette pages checked: 2360 pp. 414, 421–422 §§23–25, rendered print archive and official browser extraction. §25 changes only compensation.
+Expected before drafting: exact 180/30 passes, 179 fails, wrong assistant fails and missing appointment stays open. At 5700 no advice required. A late ministerial order with no timely filing supports compensation only for its own victim. 
+One flight identifies its aircraft, destination and date. One instrument is a specific licence or permit version, one order concerns one aircraft. Inputs include external classifications, minute offsets to scheduled and actual departure respectively, procedural findings and completed intervals. §1 retains printed mirror year 2006 despite editorial correction. §11 assumes licensing required. Amounts are statutory before adjustments. No independent application of referenced statutes or regulations.
+Licensing through enforcement, 11 tests. Strict 180 failed exact. Committee composition and ancillary procedure partly external.

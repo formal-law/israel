@@ -1,0 +1,8 @@
+define cementRaw()
+  under "cementRaw" if ציות_דרישות_בינלאומיות(@מצרךראשון,@תקןראשון)
+define cementExcluded()
+  under "cementExcluded" if not גשרתקן_התאמה_בינלאומית_לצמנט_לאחר_בדיקת_התוספת(@מצרךראשון,@תקןראשון)
+define cementAllowed()
+  under "cementAllowed" if גשרתקן_התאמה_בינלאומית_לצמנט_לאחר_בדיקת_התוספת(@מצרךשני,@תקןראשון)
+define cementDifferent()
+  under "cementDifferent" if not גשרתקן_התאמה_בינלאומית_לצמנט_לאחר_בדיקת_התוספת(@מצרךשני,@תקןשני)

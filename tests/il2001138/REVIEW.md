@@ -1,0 +1,7 @@
+First reading of [pinned text](https://he.wikisource.org/w/index.php?oldid=2990505), CC BY-SA 4.0. [Gazette](https://fs.knesset.gov.il/25/law/25_lsr_4165826.pdf), enacted 2024-02-19, published 2024-02-21. No linked correction seen.
+Gazette pages checked: [SH3162](https://olaw.org.il/laws/law-3162.pdf) pp548–551 §§1–5 official browser text L5–128 and archive scan p549. [SH1349](https://olaw.org.il/laws/law-1349.pdf) p113 image §7 restored original Labor Court amendment.
+Earlier publications remain historical gaps. 
+Test late deposit balance at 12 vs 13 months, temporary departure exclusion, identity of requesting worker and authorized reviewer. Retain printed employee share but isolate legal effect under HCJ 2293/17 per pinned note. Remove editorial adjusted amounts and former titles.
+
+Assumptions and limits. One job, obligation, account and dispute per role tuple. Deposit eligibility months run from end of lawful stay or designated departure date. Separate adjusted months select the deduction on the remaining sum after removal costs and before tax. Objections and enforcement periods use days. HCJ effect, special orders, exemptions, fines, index adjustments, discretion and exact evidence remain open. Interest under §1יח uses the consolidated post-2025 wording. Printed tables transcribed in order.
+15 checks pass. Temporary substitution of עובד_פנים_מוסמך_להשגה(@דנה) for עובד_פנים_מוסמך_להשגה(א) breaks wrongOfficer.

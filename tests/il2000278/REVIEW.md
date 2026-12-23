@@ -1,0 +1,11 @@
+# First reading il2000278
+[Gazette](https://fs.knesset.gov.il/25/law/25_lsr_4239853.pdf) and [mirror](https://he.wikisource.org/w/index.php?oldid=3081423), CC BY-SA 4.0. Enacted 2024-03-19, published 2024-03-21. Earlier history outside this snapshot.
+Gazette pages checked: 3185 pp.638–640 including §§7–8 local gazette.pdf and extraction.
+
+Prior non-bill LawTypeID 6000 LawID 2106251, binding 65361 מתקן, 1973-10-07 series 370 issue 3066 p.54 has no linked URL. Earlier publication and independent reconstruction remain open. Current consolidated clauses used.
+
+Predictions before rules: deaths from 7 October 2023 inclusive can qualify the actual fiancée, not an unrelated person or earlier death. Special retroactive payment applies before 5 May 2024 only. A volunteer is outside §9 powers. A broadcast can give deemed knowledge at one hour but inability to know defeats binding. Missing service evidence stays open.
+
+Snapshot with one incident or procedure per action, one operative declaration per area, and one service, asset or shelter context per queried relation. Person roles overlap. Injury links the member and event, engagement links fiancée then member. Delivery links recipient and document. Access links holder then visitor, shelter and area. A local authority and aid organization have separate administrative identities. Elapsed hours and days start from the event identified in each relation, §9ג 48-hour counts exclude Sabbaths and festivals. Dates are Gregorian YYYYMMDD. Amendment §8 commencement uses 45 days after 21 March, with anniversary inclusive for transition claims, absent external extensions. Tests use an auxiliary employee injured en route. §§9ה–ח expired and schedule repealed. Retained the reference to §21(b) in §14א(b) despite repeal of §21 and the literal §9ד reference in §21א.
+
+All evidence open. Regulations, rehabilitation classifications and ultimate award, cause of injury or death, fact determinations, effective declarations outside the expiry examples, detailed shelter exceptions, mixed costs, compensation valuations and procedural discretion need separate evidence. This first reading covers principal effects and examples, not every subclause. 20 checks passed. Making 7 October exclusive breaks cutoff and transition. Reversing engagement breaks those plus wrongFiancee.

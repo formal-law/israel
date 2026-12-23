@@ -1,0 +1,138 @@
+{
+  "parts": [
+    "dg01",
+    "dg02",
+    "dg03",
+    "dg04",
+    "dg05",
+    "dg06",
+    "dg07",
+    "dg08",
+    "dg09",
+    "dg10",
+    "dg11",
+    "dg12",
+    "geo",
+    "last",
+    "home",
+    "firm"
+  ],
+  "assemblies": {
+    "dg01": {
+      "books": [
+        "dg01.law"
+      ],
+      "record": "dg01.cases.law",
+      "contract": "dg01.contract"
+    },
+    "dg02": {
+      "books": [
+        "dg02.law"
+      ],
+      "record": "dg02.cases.law",
+      "contract": "dg02.contract"
+    },
+    "dg03": {
+      "books": [
+        "dg03.law"
+      ],
+      "record": "dg03.cases.law",
+      "contract": "dg03.contract"
+    },
+    "dg04": {
+      "books": [
+        "dg04.law"
+      ],
+      "record": "dg04.cases.law",
+      "contract": "dg04.contract"
+    },
+    "dg05": {
+      "books": [
+        "dg05.law"
+      ],
+      "record": "dg05.cases.law",
+      "contract": "dg05.contract"
+    },
+    "dg06": {
+      "books": [
+        "dg06.law"
+      ],
+      "record": "dg06.cases.law",
+      "contract": "dg06.contract"
+    },
+    "dg07": {
+      "books": [
+        "dg07.law"
+      ],
+      "record": "dg07.cases.law",
+      "contract": "dg07.contract"
+    },
+    "dg08": {
+      "books": [
+        "dg08.law"
+      ],
+      "record": "dg08.cases.law",
+      "contract": "dg08.contract"
+    },
+    "dg09": {
+      "books": [
+        "dg09.law"
+      ],
+      "record": "dg09.cases.law",
+      "contract": "dg09.contract"
+    },
+    "dg10": {
+      "books": [
+        "dg10.law"
+      ],
+      "record": "dg10.cases.law",
+      "contract": "dg10.contract"
+    },
+    "dg11": {
+      "books": [
+        "dg11.law"
+      ],
+      "record": "dg11.cases.law",
+      "contract": "dg11.contract"
+    },
+    "dg12": {
+      "books": [
+        "dg12.law"
+      ],
+      "record": "dg12.cases.law",
+      "contract": "dg12.contract"
+    },
+    "geo": {
+      "books": [
+        "geo-deps.law",
+        "geo.law"
+      ],
+      "record": "geo.cases.law",
+      "contract": "geo.contract"
+    },
+    "last": {
+      "books": [
+        "last-deps.law",
+        "last.law"
+      ],
+      "record": "last.cases.law",
+      "contract": "last.contract"
+    },
+    "home": {
+      "books": [
+        "home-deps.law",
+        "home.law"
+      ],
+      "record": "home.cases.law",
+      "contract": "home.contract"
+    },
+    "firm": {
+      "books": [
+        "firm-deps.law",
+        "firm.law"
+      ],
+      "record": "firm.cases.law",
+      "contract": "firm.contract"
+    }
+  }
+}

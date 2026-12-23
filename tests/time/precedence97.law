@@ -1,0 +1,6 @@
+define החלה_ההקדמה(t:לוח.רגע)
+  under "1997 start" if ז97.חל_במקום_הצו(t) and ז97.החלה_ההקדמה(t)
+  under "Ministerial start" if not ז97.חל_במקום_הצו(t) and צו.התחיל(t)
+define הסתיימה_ההקדמה(t:לוח.רגע)
+  under "1997 end" if ז97.חל_במקום_הצו(t) and ז97.הסתיימה_ההקדמה(t)
+  under "Ministerial end" if not ז97.חל_במקום_הצו(t) and צו.הסתיים(t)

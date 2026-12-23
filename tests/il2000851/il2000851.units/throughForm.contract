@@ -1,0 +1,6 @@
+define partialForm()
+  under "both groups of fields" if טופס_הלוואות_ושטרות(@כרמל,@עדכון)
+define otherBankForm()
+  under "corrected fields are bank specific" if not טופס_הלוואות_ושטרות(@נגב,@עדכון)
+define missingOrder()
+  under "unknown amendment is not a negative" if (טופס_הלוואות_ושטרות(@כרמל,@חסר) and not שונו_שדות_בטופס_שני_בצו(@כרמל,@חסר)) or (not טופס_הלוואות_ושטרות(@כרמל,@חסר) and שונו_שדות_בטופס_שני_בצו(@כרמל,@חסר))

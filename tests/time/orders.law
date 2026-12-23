@@ -1,0 +1,5 @@
+# No temporary act in this version.
+define החלה_ההקדמה(t:לוח.רגע)
+  under "Ministerial start" if צו.התחיל(t)
+define הסתיימה_ההקדמה(t:לוח.רגע)
+  under "Ministerial end" if צו.הסתיים(t)

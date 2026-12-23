@@ -1,0 +1,8 @@
+Amendment §1, published 2 April 2025, contains no separate commencement. Schedule item 9 uses the Fitness Institutes Law (il2001040) definition and independently requires 500 regular trainees. A diving center under il2000513 has no automatic AED obligation by that designation. Railway classification, extra device counts and technical approval are external. Local rail stations must meet the traffic and enclosure requirements.
+
+[Current text, CC BY-SA 4.0](https://he.wikisource.org/w/index.php?oldid=2934478). [Amending gazette](https://fs.knesset.gov.il/25/law/25_lsr_6190929.pdf).
+
+## Second reading
+Expect licensed fitness sites from 500 regular trainees, enclosed local rail stations from 500 daily visitors, hotels from 250 rooms, vessels or planes from 100 passengers or seats. Tie obligation to holder or operator and place at the four-month start. No ordinary fine for a security body, but adapted rules remain required. Approval of another device cannot cure placement or maintenance failure. Check 60 days for initial submission separately.
+
+23 checks. Site, operator, device and instrument are separate identities in one assessment. Different examples are independent snapshots. Counts require the complete device inventory and a single applicable quantity order. Time is months from the initial regulations' operation, or days since publication for submission. Signage is checked in full performance. No fine inferred solely for signage. Security instructions are distinct from ordinary liability. The existing pilot used type links but retained threshold flags. Replacing same-device approval with any approval failed bad, moving four months to strictly later failed duty and penalty. Technical and delegated criteria remain external.

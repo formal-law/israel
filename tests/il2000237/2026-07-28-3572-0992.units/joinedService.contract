@@ -1,0 +1,6 @@
+define cpCableHuman()
+  under "consumer cable inquiry" if קישור_חובת_טלפון_חינם_ומענה_אנושי(@צרכ_סוחר,@צרכ_לקוח,@צרכ_ראשונה,@20261219)
+define cpWrongConsumer()
+  under "commercial user" if not קישור_חובת_טלפון_חינם_ומענה_אנושי(@צרכ_סוחר,@צרכ_לקוחה,@צרכ_ראשונה,@20261219)
+define cpSupersededCable()
+  under "prospective schedule" if not קישור_חובת_טלפון_חינם_ומענה_אנושי(@צרכ_סוחר,@צרכ_לקוח,@צרכ_ראשונה,@20280728)

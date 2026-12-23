@@ -5,7 +5,7 @@ from history import ROOT,require
 
 @cache
 def references():
-    return json.loads((ROOT/'israel/inventory/printed-coordinates.json').read_text())
+    return json.loads((ROOT/'inventory/printed-coordinates.json').read_text())
 
 def printed(number, listed, source=None, table=None):
     listing=(references() if table is None else table).get(str(number))

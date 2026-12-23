@@ -1,0 +1,2 @@
+Consolidated source https://he.wikisource.org/w/index.php?oldid=2935257 (CC BY-SA 4.0). Latest gazette https://fs.knesset.gov.il/18/law/18_lsr_300886.pdf published 2010-03-03. Related institutional statutes are il2000157, il2000125, il2000419 and il2000735. The 2011 amendment jointly changed the Begin and Rabin institutions. External appointments, financial amounts and administrative findings require independent evidence.
+Amendment sections 1–5 checked on p. 406. Time limit on Yad appointments is inclusive of 31 December 2020.

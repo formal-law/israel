@@ -1,0 +1,10 @@
+Current first reading. https://he.wikisource.org/w/index.php?oldid=3079194 CC BY-SA 4.0
+https://fs.knesset.gov.il/25/law/25_lsr_4521840.pdf
+https://olaw.org.il/laws/law-3218.pdf
+Gazette pages checked: 3218 cover June 5 2024, p924 enactment June 3, pp925–928 §§2–3 print images and text. No correction identified.
+Earlier versions not reconstructed. Historical links outstanding 
+Expected. The 19% bracket differs from 18%. At 60% the supplement is 5%, at 70% it is 10%. A negative exceptional update is barred and finance approval cannot migrate across orders. Unknown consent stays open. Day 60 legal appeal succeeds, day 61 fails. A spouse who remarried cannot draw the continuing benefit.
+
+The missing period in §13א(a) is in the law as consolidated. https://olaw.org.il/laws/law-0856.pdf §6 inserted 36 months after the words ובכפוף לשינויים. https://olaw.org.il/laws/law-2455.pdf amendment (6)(a), PDF page 4 image, explicitly replaced everything from those words. Leave period end external. The 36 months in that enactment's transition concern earlier deaths. See https://fs.knesset.gov.il/15/law/15_lsr_300265.pdf §§1–2 for reopening expired claims. §9 postal subsidiary is prospective in the pinned text and excluded pending actual commencement. Use printed amounts in agorot before adjustments. Removed duplicated salary heading and editorial 2026 values. Ministerial transfers noted in the mirror (YP 885 and 7022) are distinct from textual amendment.
+
+One veteran and family network at a snapshot, one dated rate determination per person, amount and period. Distinct request, decision, service and update instrument identities. Integer service dates and calendar days inclusive. Half-year means, prior losses and indexed schedules are supplied observations. Nominal amounts and supplement equations before rounding. Administrative decisions, service findings, special extensions and external regulatory conditions remain open. Seven checks pass. Changing <=60 to <60 fails court(). Legal review needed particularly for §13א(a).

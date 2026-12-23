@@ -1,0 +1,6 @@
+First current reading. Earlier textual stages excluded. Pinned mirror https://he.wikisource.org/w/index.php?oldid=3002404 (CC BY-SA 4.0).
+https://fs.knesset.gov.il/25/law/25_lsr_12846788.pdf
+Gazette pages checked: https://olaw.org.il/laws/law-3510.pdf pp.350,406–407 rendered. Embedded law §13 within §55. Event already includes these exact paragraphs.
+Earlier gap LawID 2002165 binding 51474 issue 1398 p246. Original stages omitted. Mirror's 6ב1 numbering and §6ד(e) reference to absent 6ב(c) preserved without inventing a substitute. §4א(c) text cites (a), model distinguishes report from cost notice. Deleted schedule not reconstructed.
+One draw per loan, applicant and bank, one request per loan in snapshot. Dates YYYYMMDD, rates in basis points matched to term, year-specific publication effective by draw date. Official indexed threshold and alternative estimates supplied. Expect 599 qualifies, 598 fails, post-publication reversion capped at 300, wrong year fails, wrong bank blocked, deadline inclusive, missing security open.
+Strict appeal deadline fails day15. Cost evaluation supplied by year, complete finding denotes equality at NIS 170 million. Area and interest inputs supplied for the queried loan. No CPI series or later ministerial amounts inferred.

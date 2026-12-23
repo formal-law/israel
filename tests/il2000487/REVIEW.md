@@ -1,0 +1,5 @@
+First current reading. Earlier textual stages excluded. Pinned mirror https://he.wikisource.org/w/index.php?oldid=2974791 (CC BY-SA 4.0).
+https://fs.knesset.gov.il/20/law/20_lsr_528251.pdf
+Gazette pages checked: 2774 pp.153–155 §§1,2 by rendered print and browser extract.
+Act of 1996 published 21 March, §24 incorporated in Labour Courts Act. §14 repealed. No annual editorial fee substituted. One snapshot per placement with common contractor, worker, user and machine. Time supplied in elapsed days or months, aggregate work excludes gaps, assuming one break. One current permit decision per application and matched copy. 9A begins 7 July 2019. Expect two months allowed, three refused, missing certificate open, wrong machine and recipient blocked, nine-month break continuous, conversion after nine unless computer work or extension. External regulations, wage index and sentencing reference amounts supplied.
+A strict gap <9 fails ten. Prior violation findings for §20(a) supplied, not a determination of guilt. CPI indexed amount supplied as payment status. Report content, public employer parity and inspection credentials assumed external.

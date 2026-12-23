@@ -1,0 +1,7 @@
+First reading. Latest publication 2020-07-21, enacted 2020-07-20. Earlier legislative history not reconstructed.
+https://fs.knesset.gov.il/23/law/23_lsr_577453.pdf
+Gazette pages checked: 234–237 §§1–15 via official browser extraction compared with candidate and pinned mirror.
+https://he.wikisource.org/w/index.php?oldid=2933968 CC BY-SA 4.0
+
+2020 consolidation. §24 printed sunset 20 January 2021, extended through 5 July 2021 per pinned §38 note. Preserve expired text with temporal restrictions. §10(4) old cross-reference retained. Assume one declaration snapshot, query time as YYYYMMDD and elapsed hours/days separately. Each notice identifies recipient and patient. Informed consent must match user and technology. Expect 200 insufficient, 201 enough, no general powers after sunset, exception for civil app, no consent borrowing and unresolved missing consent.
+Use request and action predicates jointly with the active declaration and time gates. Request fields mean all possessed fields, recipient is the named official, earlier authority and retention evidence includes extensions. Service data snapshot limited to lawful interval. Retention takes days since transfer and current date, review days since sunset. Report checks focus on routing and deadlines, no automated counting of weekly report fields. Legal and clinical judgments external. Fixed consent to first application in scratch copy, failed otherApp.

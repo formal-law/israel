@@ -1,0 +1,4 @@
+# Use a sortable YYYYMMDDhhmm key on a single, fixed clock. No duration arithmetic.
+unit רגע = 1
+type שעות = 2, 3
+unit שעות = 1

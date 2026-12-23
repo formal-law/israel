@@ -1,0 +1,8 @@
+First reading of original bill 2200908. Sole link in register, no subsequent amendment or correction linked. No mirror revision exists. Transcribed from the published Hebrew. Normalized spacing, hyphens, omitted signature blocks and footnotes.
+https://fs.knesset.gov.il/25/law/25_lsr_14185162.pdf
+https://olaw.org.il/laws/law-3568.pdf
+Gazette pages checked: SH 3568 pp. 892–900, §§1–36, cover and enactment note, PDF glyph extraction with duplicate layers removed.
+
+Model
+Each snapshot represents one council and one vote per meeting. Counts are observed totals for that meeting or appointment slate. Members, participation, expenses, alternative sources and committee permissions bind separately. Dates are relative to the relevant reporting cycle. External law supplies disqualifying offences, archive classifications, kinship and wage circulars. Expect an acting deputy to resolve a tie only at quorum, outside pay to exclude the matching meeting only, and missing reimbursement evidence to stay open. First reading abstracts individual selection procedures and external standards, with institutional powers and numeric constraints tested separately.
+Chair terms are counted from constitution. Representation counts women among NGO seats and gender specialists among public seats. Lease years include options and accumulated earlier terms. Council powers, audit and scientific committee processes and reports are modeled at the level of principal responsibilities. Section 36 is the written March 31 report with preceding-year activity, budget and staffing. Mutation excluding the exact NIS 7,194,000 threshold failed floor.

@@ -1,0 +1,1 @@
+Gazette 1460 p. 130, https://fs.knesset.gov.il/13/law/13_lsr_211007.PDF, compared with Wikisource revision 2935540. Sections 6 and 7 restored from the Gazette. Agreement terms, compliance with regulations and tax consequences under the amended enactments are external.

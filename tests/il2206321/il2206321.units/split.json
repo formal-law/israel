@@ -1,0 +1,79 @@
+{
+  "parts": [
+    "service",
+    "renew",
+    "homes",
+    "pension",
+    "insurance",
+    "small",
+    "vat",
+    "tax",
+    "bridge"
+  ],
+  "assemblies": {
+    "service": {
+      "books": [
+        "service.law"
+      ],
+      "record": "service.cases.law",
+      "contract": "service.contract"
+    },
+    "renew": {
+      "books": [
+        "renew.law"
+      ],
+      "record": "renew.cases.law",
+      "contract": "renew.contract"
+    },
+    "homes": {
+      "books": [
+        "homes.law"
+      ],
+      "record": "homes.cases.law",
+      "contract": "homes.contract"
+    },
+    "pension": {
+      "books": [
+        "pension.law"
+      ],
+      "record": "pension.cases.law",
+      "contract": "pension.contract"
+    },
+    "insurance": {
+      "books": [
+        "insurance.law"
+      ],
+      "record": "insurance.cases.law",
+      "contract": "insurance.contract"
+    },
+    "small": {
+      "books": [
+        "small.law"
+      ],
+      "record": "small.cases.law",
+      "contract": "small.contract"
+    },
+    "vat": {
+      "books": [
+        "vat.law"
+      ],
+      "record": "vat.cases.law",
+      "contract": "vat.contract"
+    },
+    "tax": {
+      "books": [
+        "tax.law"
+      ],
+      "record": "tax.cases.law",
+      "contract": "tax.contract"
+    },
+    "bridge": {
+      "books": [
+        "deps.law",
+        "bridge.law"
+      ],
+      "record": "bridge.cases.law",
+      "contract": "bridge.contract"
+    }
+  }
+}

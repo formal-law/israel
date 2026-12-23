@@ -1,0 +1,6 @@
+book ../../../lawbook-israel/חוק-המתנה/rules.law lexicon ../../../hereby/lexicons/he.txt
+record examples.law lexicon ../../../hereby/lexicons/he.txt
+interpretation notice.law
+supply הודיע_לנותן_על_דחייה_בזמן_סביר_משנודע
+use ../../../hereby/library/order.lib as clock expect order.strict@1
+bind clock.Time מועד

@@ -1,0 +1,4 @@
+First reading. ספר החוקים 3438, עמ׳ 700 https://fs.knesset.gov.il/25/law/25_lsr_7580134.pdf
+Gazette pages checked: 700–707 §§1–32 via authenticated browser extraction and p706 print image in issue 3438. §8 marginal למועצה restored.
+Mirror https://he.wikisource.org/w/index.php?oldid=3026243 CC BY-SA 4.0. Original only. Single Levi center, statutory offices and one roster snapshot per body. Person and instrument identify an appointment, motion or transaction, counts refer to the same sitting or legal composition. Budget version and fiscal year stay paired. Archive establishment optional under §26. External legal classifications, ethics assessments, adjusted committee roles and wage instructions supplied as evidence. Tests expect seven including three qualified, no borrowing quorum evidence, year-specific caps, open approval, and audit exception.
+Mutation in temporary copy: נ >= 7 -> נ > 7 -> quorum

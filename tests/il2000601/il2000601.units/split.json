@@ -1,0 +1,112 @@
+{
+  "parts": [
+    "jf01",
+    "jf02",
+    "jf03",
+    "jf04",
+    "jf05",
+    "jf06",
+    "jf07",
+    "jf08",
+    "jf09",
+    "jf10",
+    "jf11",
+    "inKind",
+    "interval"
+  ],
+  "assemblies": {
+    "jf01": {
+      "books": [
+        "jf01.law"
+      ],
+      "record": "jf01.cases.law",
+      "contract": "jf01.contract"
+    },
+    "jf02": {
+      "books": [
+        "jf02.law"
+      ],
+      "record": "jf02.cases.law",
+      "contract": "jf02.contract"
+    },
+    "jf03": {
+      "books": [
+        "jf03.law"
+      ],
+      "record": "jf03.cases.law",
+      "contract": "jf03.contract"
+    },
+    "jf04": {
+      "books": [
+        "jf04.law"
+      ],
+      "record": "jf04.cases.law",
+      "contract": "jf04.contract"
+    },
+    "jf05": {
+      "books": [
+        "jf05.law"
+      ],
+      "record": "jf05.cases.law",
+      "contract": "jf05.contract"
+    },
+    "jf06": {
+      "books": [
+        "jf06.law"
+      ],
+      "record": "jf06.cases.law",
+      "contract": "jf06.contract"
+    },
+    "jf07": {
+      "books": [
+        "jf07.law"
+      ],
+      "record": "jf07.cases.law",
+      "contract": "jf07.contract"
+    },
+    "jf08": {
+      "books": [
+        "jf08.law"
+      ],
+      "record": "jf08.cases.law",
+      "contract": "jf08.contract"
+    },
+    "jf09": {
+      "books": [
+        "jf09.law"
+      ],
+      "record": "jf09.cases.law",
+      "contract": "jf09.contract"
+    },
+    "jf10": {
+      "books": [
+        "jf10.law"
+      ],
+      "record": "jf10.cases.law",
+      "contract": "jf10.contract"
+    },
+    "jf11": {
+      "books": [
+        "jf11.law"
+      ],
+      "record": "jf11.cases.law",
+      "contract": "jf11.contract"
+    },
+    "inKind": {
+      "books": [
+        "inKind-deps.law",
+        "inKind.law"
+      ],
+      "record": "inKind-merged.cases.law",
+      "contract": "inKind.contract"
+    },
+    "interval": {
+      "books": [
+        "interval-deps.law",
+        "interval.law"
+      ],
+      "record": "interval-merged.cases.law",
+      "contract": "interval.contract"
+    }
+  }
+}

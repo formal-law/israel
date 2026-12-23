@@ -1,0 +1,15 @@
+# Licensing and reporting
+
+Expect a welfare report for a former sibling of a patient known to have applied for special authorization and judged dangerous. A different candidate or unexamined notice cannot trigger the mandatory service referral. Keep unknown licensing response unresolved. Contrast health treatment route. Check statutory age, duration and document exceptions.
+
+https://fs.knesset.gov.il/25/law/25_lsr_7170545.pdf
+
+[Pinned mirror](https://he.wikisource.org/w/index.php?oldid=3104957), CC BY-SA 4.0. Current first reading only.
+
+Gazette pages checked: S.H. 3421 cover and p.656 §§1–2 by Knesset PDF and cached browser extraction. June 4 adoption, June 5 publication 2025. No special effective date or linked correction. Checked the welfare terminology throughout, including §§1 and 12. Matched candidate lines against the mirror before removing secondary notices and table markup. Preserved both conditional and ordinary wording for §§7ט, 13, 14 and 16. The one-year period depends on commencement of first regulations under §7ט(g). No assumption that those regulations have commenced. The replica order has a separate six-month trigger. Schedule two retains the mirror's inconsistent Gregorian citation in item 2(a).
+
+Roles share one domain of persons. A notice can cover two people, so both subject and notice remain explicit. Examination and decision refer to that notice. Each welfare receipt links manager, worker, patient, subject and notice. The same subject must be named in the service body's referral. The licensing reply is treated as answering the requested check, subject to review on a negative answer. Health professionals follow the separate known-possession route where §11א(b)(1) applies. The family definition for violent convictions is external. The test uses a small artificial role overlap and explicit negative receipts to keep quantifier enumeration bounded. Other facts remain open.
+
+One authorization, facility, object or event per relevant instrument, including one license decision per appeal. Holders and officers are indexed to that transaction. The license grant test covers cross-cutting conditions, with route-specific predicates for special powers and instrument limits. Licensing periods, evidence of official appointments and permissions, security procedures, orders, suitability and regulatory criteria require outside evidence. §2 reads the license as required in addition to a government order or approval. §7ה exemptions require the relevant institution. Civilian age checks assume a covered range. Custody clocks start at receipt or the no-prosecution decision. Use whole elapsed days, months or hours, with expiry after the full period. Loss reporting runs from loss and the criminal defense runs from knowledge. Review §14א(b) notice wording, split scope of temporary authorizations and licensing exceptions before reliance. No historical reconstruction.
+
+16 checks passed. Replacing the named candidate with any candidate in §11א(b)(2)(d) failed other().

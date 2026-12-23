@@ -1,0 +1,136 @@
+{
+  "parts": [
+    "t01",
+    "t02",
+    "t03",
+    "t04",
+    "t05",
+    "t06",
+    "t07",
+    "t08",
+    "t09",
+    "t10",
+    "t11",
+    "t12",
+    "t13",
+    "t14",
+    "seller",
+    "return"
+  ],
+  "assemblies": {
+    "t01": {
+      "books": [
+        "t01.law"
+      ],
+      "record": "t01.cases.law",
+      "contract": "t01.contract"
+    },
+    "t02": {
+      "books": [
+        "t02.law"
+      ],
+      "record": "t02.cases.law",
+      "contract": "t02.contract"
+    },
+    "t03": {
+      "books": [
+        "t03.law"
+      ],
+      "record": "t03.cases.law",
+      "contract": "t03.contract"
+    },
+    "t04": {
+      "books": [
+        "t04.law"
+      ],
+      "record": "t04.cases.law",
+      "contract": "t04.contract"
+    },
+    "t05": {
+      "books": [
+        "t05.law"
+      ],
+      "record": "t05.cases.law",
+      "contract": "t05.contract"
+    },
+    "t06": {
+      "books": [
+        "t06.law"
+      ],
+      "record": "t06.cases.law",
+      "contract": "t06.contract"
+    },
+    "t07": {
+      "books": [
+        "t07.law"
+      ],
+      "record": "t07.cases.law",
+      "contract": "t07.contract"
+    },
+    "t08": {
+      "books": [
+        "t08.law"
+      ],
+      "record": "t08.cases.law",
+      "contract": "t08.contract"
+    },
+    "t09": {
+      "books": [
+        "t09.law"
+      ],
+      "record": "t09.cases.law",
+      "contract": "t09.contract"
+    },
+    "t10": {
+      "books": [
+        "t10.law"
+      ],
+      "record": "t10.cases.law",
+      "contract": "t10.contract"
+    },
+    "t11": {
+      "books": [
+        "t11.law"
+      ],
+      "record": "t11.cases.law",
+      "contract": "t11.contract"
+    },
+    "t12": {
+      "books": [
+        "t12.law"
+      ],
+      "record": "t12.cases.law",
+      "contract": "t12.contract"
+    },
+    "t13": {
+      "books": [
+        "t13.law"
+      ],
+      "record": "t13.cases.law",
+      "contract": "t13.contract"
+    },
+    "t14": {
+      "books": [
+        "t14.law"
+      ],
+      "record": "t14.cases.law",
+      "contract": "t14.contract"
+    },
+    "seller": {
+      "books": [
+        "seller-deps.law",
+        "seller.law"
+      ],
+      "record": "seller-merged.cases.law",
+      "contract": "seller.contract"
+    },
+    "return": {
+      "books": [
+        "return-deps.law",
+        "return.law"
+      ],
+      "record": "return-merged.cases.law",
+      "contract": "return.contract"
+    }
+  }
+}

@@ -1,0 +1,4 @@
+define taxJoinRent()
+  under "taxJoinRent" if מסגשר_מקור_שכירות_מיגיעה(@צדראשון,@צדראשון,@נכסראשון,@פריטראשון,@2025,@10,@מסאד_כאן)
+define taxJoinOtherAsset()
+  under "taxJoinOtherAsset" if not מסגשר_מקור_שכירות_מיגיעה(@צדראשון,@צדראשון,@נכסראשון,@פריטראשון,@2025,@10,@מסאד_שם)

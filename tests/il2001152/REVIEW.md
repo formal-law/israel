@@ -1,0 +1,9 @@
+Consolidation from Hebrew Wikisource, CC BY-SA 4.0, https://he.wikisource.org/w/index.php?oldid=2935210. Gazette https://fs.knesset.gov.il/16/law/16_lsr_299978.pdf. Amendment enacted 2005-12-13, published 2005-12-22. Includes amendment sections 1–8, including repeal and transitional treatment of unused pre-commencement approvals on either side of 31 December 2000. Underlying obligations and guarantee valuation depend on the referenced legislation and instruments.
+
+## Independent identity review
+
+§§1–4 combine authority, approval, portfolio ceiling and terms. The full export amount is eligible at a properly raised 25% for 18 months. Either excess defeats that route. An expired general approval cannot borrow validity from another. Amendment §8 in SH2041 cancels unused old balances approved through 31 December 2000. Later pre-amendment balances survive two years from amendment commencement. Each unused portion is its own proposal, distinct from issued exposure.
+
+One dated snapshot per guarantee. Complete applicable approval scopes, statutory periods, revalued aggregate percentages against the nondevelopment budget, and live government resolutions are supplied, without reconstructing the portfolio. §6 later land requires this party’s consent on this parcel. Priority compares actual effective registered notices against a later charge on the same land, independently of reviewing consent. Days here represent ordered instants, with equality simultaneous. No inference of registration from permission. Consent stays open.
+
+11 contracts. Replacing `משך_אישור(א)` with `קיים ב:אישור (משך_אישור(ב))` failed case1, transition. Replacing `י > 20001231` with `י >= 20001231` failed transition. Replacing `ח <= 18` with `ח < 18` failed export. Replacing `ז > י` with `ז >= י` failed priority.

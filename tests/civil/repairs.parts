@@ -1,0 +1,18 @@
+# Two questions about one rental and one damage incident.
+book ../../../lawbook-israel/חוק-השומרים/rules.law as שמירה lexicon ../../../hereby/lexicons/he.txt
+book ../../../lawbook-israel/חוק-השכירות-והשאילה/rules.law as שכירות lexicon ../../../hereby/lexicons/he.txt within issue:Issue varying כוונה_אחרת התניה_על_הוראה_מנויה
+expose שכירות.שומר_שכר_טפל at custody
+expose שכירות.חייב_משכיר_לתקן at repairs
+expose שכירות.חייב_שוכר_לתקן at repairs
+expose שכירות.אחריות_שוכר at repairs
+expose שכירות.התניה_אסורה at repairs
+expose שכירות.מגורים at repairs
+interpretation ../shared/civil/repairs.law
+interpretation ../shared/civil/residential.law
+supply שכירות.כוונה_אחרת
+supply שכירות.התניה_על_הוראה_מנויה
+supply שכירות.תיקון_מוחרג_בהסכם_או_בנוהג
+supply שמירה.דין_שכר_טפל_מכוח_דין_אחר
+supply שכירות.אחריות_לפי_חוק_השומרים
+record repairs.law
+record residential.law

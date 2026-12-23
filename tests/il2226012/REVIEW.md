@@ -1,0 +1,4 @@
+[Revision 2959412](https://he.wikisource.org/w/index.php?oldid=2959412) CC BY-SA 4.0, [official issue](https://fs.knesset.gov.il/25/law/25_lsr_5336516.pdf).
+Gazette pages checked: rendered [3337](https://olaw.org.il/laws/law-3337.pdf) pp138–139 §§1–5. Passed Dec 19 2024 in session begun Dec 18, published Dec 22. Original only.
+Expect cash salary of local head frozen on average wage through Dec 31 but not CPI. Associate judge uses Dec 15 CPI only on Jan 1 update. Another person's salary, in-kind income and unlisted decision fail. Missing cash evidence stays open.
+Each cash component type is attached to a holder, role and update date YYYYMMDD. External role and earnings classifications. Priority tested against a conflicting instruction's source. No numeric raise inferred. Fixture fixes all but one cash status. Replacing earnings holder with Chen breaks update and wrong.

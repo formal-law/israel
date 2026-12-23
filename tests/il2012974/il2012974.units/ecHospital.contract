@@ -1,0 +1,8 @@
+define ecHospitalLast()
+  under "end" if תקגשר_רכישה_בתחולה(@תקי_קרן,@תקי_מרכז,@תקי_אשפוז,@20201231)
+define ecHospitalOther()
+  under "hospital" if not תקגשר_רכישה_בתחולה(@תקי_קרן,@תקי_מטופל,@תקי_אשפוז,@20201231)
+define ecHospitalCorona()
+  under "exception" if not תקגשר_רכישה_בתחולה(@תקי_קרן,@תקי_מרכז,@תקי_שירות,@20201231)
+define ecHospitalLate()
+  under "date" if not תקגשר_רכישה_בתחולה(@תקי_קרן,@תקי_מרכז,@תקי_אשפוז,@20210101)

@@ -1,0 +1,6 @@
+define investorExcluded()
+  under "investorExcluded" if שוקגשר_הוצאת_משקיע_מהמנין(@צדאלף,@הצעהאלף)
+define investorParty()
+  under "investorParty" if not שוקגשר_הוצאת_משקיע_מהמנין(@צדבית,@הצעהאלף)
+define investorEvent()
+  under "investorEvent" if not שוקגשר_הוצאת_משקיע_מהמנין(@צדאלף,@הצעהבית)

@@ -1,0 +1,4 @@
+define taxJoinWage()
+  under "taxJoinWage" if מסגשר_שכר_חוץ_בתחום(@צדראשון,@צדשני,@פריטראשון,@2027)
+define taxJoinWrongPayer()
+  under "taxJoinWrongPayer" if not מסגשר_שכר_חוץ_בתחום(@צדראשון,@צדשלישי,@פריטראשון,@2027)

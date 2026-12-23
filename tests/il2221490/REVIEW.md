@@ -1,0 +1,1 @@
+Gazette 3259 p. 1118, https://fs.knesset.gov.il/25/law/25_lsr_4730082.pdf . Compared mirror revision 2927150 and restored two missing spaces. Calendar facts identify each first subsequent weekday. Decisions, delegations, proximity and recess are external. Each court and local authority supplies its own officeholder.

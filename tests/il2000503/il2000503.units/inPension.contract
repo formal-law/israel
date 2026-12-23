@@ -1,0 +1,4 @@
+define inPensionIndustrial()
+  under "inPensionIndustrial" if גשרביטוח_מפעלית_בגירעון_מספרי(@קרןאלף) and not גשרביטוח_גירעונית(@קרןאלף)
+define inPensionBoundary()
+  under "inPensionBoundary" if not גשרביטוח_גירעונית(@קרןבית) and not גשרביטוח_מפעלית_בגירעון_מספרי(@קרןבית)

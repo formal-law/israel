@@ -1,0 +1,6 @@
+define mcJointConciliation()
+  under "mcJointConciliation" if ימיחד_התנגשותלפשרה(@יםאירועא,@יםנוגה,@יםשחר,@יםדנה,@יםגד)
+define mcJointOtherEvent()
+  under "mcJointOtherEvent" if ימ15_כשירותפשרה(@יםאירועב,@יםדנה,@יםגד) and not ימיחד_התנגשותלפשרה(@יםאירועב,@יםנוגה,@יםשחר,@יםדנה,@יםגד)
+define mcJointOtherRespondent()
+  under "mcJointOtherRespondent" if not ימיחד_התנגשותלפשרה(@יםאירועא,@יםנוגה,@יםשחר,@יםדנה,@יםרות)

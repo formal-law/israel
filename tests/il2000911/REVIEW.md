@@ -1,0 +1,13 @@
+First reading [pinned text](https://he.wikisource.org/w/index.php?oldid=2969657), CC BY-SA 4.0. [Gazette](https://fs.knesset.gov.il/20/law/20_lsr_390481.pdf).
+Earlier publication gap type 6002 LawID 2001841 dated 1933-12-31, binding [{'id': 48312, 'role': 'החוק המקורי', 'page': '1053'}].
+Earlier publication gap type 6002 LawID 2068747 dated 1934-08-23, binding [{'id': 57562, 'role': 'מתקן', 'page': '182'}].
+Earlier publication gap type 6002 LawID 2068756 dated 1934-09-27, binding [{'id': 58374, 'role': 'מתקן', 'page': None}].
+Earlier publication gap type 6002 LawID 2068779 dated 1935-02-28, binding [{'id': 57563, 'role': 'מתקן', 'page': '62'}].
+Earlier publication gap type 6002 LawID 2069038 dated 1936-09-17, binding [{'id': 57564, 'role': 'מתקן', 'page': '248'}].
+Earlier publication gap type 6002 LawID 2069048 dated 1937-01-22, binding [{'id': 57565, 'role': 'מתקן', 'page': '1'}].
+Earlier publication gap type 6002 LawID 2069112 dated 1938-06-30, binding [{'id': 57566, 'role': 'מתקן', 'page': '34'}].
+Earlier publication gap type 6002 LawID 2002306 dated 1948-10-01, binding [{'id': 48313, 'role': 'מתקן', 'page': '91'}].
+Gazette pages checked: SH 2662 pp.1176,1197–1198,1202–1203 §§113,128–131 local Knesset PDF, text and rendered amendment and savings pages. §130 temporarily applies design regulations to the new law, not a change to this ordinance. Merge §129(a) ahead of existing (b).
+Expect a pre-commencement filing alone to suffice, later-only cases excluded. An unknown filing remains unresolved. The fourth term lasts through completed year 17 only, excludes lapsed rights without the pending application, and cannot be requested early. Preparations protect the same business only. A written licence defeats application infringement. Remedies begin on publication, not for earlier conduct. Website disclosure overrides secrecy.
+Consolidation keeps historical patent text but Patents Law 1967 §195 displaces the patent track. No historical patent adjudication or reconstruction of repealed provisions. Dates YYYYMMDD. Calendar intervals from individual files, designated officers, class-specific rights, regulatory assessments, external legal conditions and actual orders are open evidence. One design denotes a particular registration and class with the original clock retained for additional classes. One alleged act per actor/design/date. §131(c) protects preparations for specified conduct during the fourth term only. §131(d) special grace request treated separately from ordinary paid requests. Source editorial change notes omitted.
+Verified 16 contracts. Replacing the actor-specific licence with any person’s licence broke transfer. Letting the old unconditional scope run through 7 August 2018 broke start and unknown.

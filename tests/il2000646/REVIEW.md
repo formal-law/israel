@@ -1,0 +1,1 @@
+Gazette https://fs.knesset.gov.il/20/law/20_lsr_390429.pdf. Consolidation https://he.wikisource.org/w/index.php?oldid=2935394 (CC BY-SA 4.0). Enacted 2017-07-26, published 2017-08-07. Section 6 repeals §2א. The repealed section confers no continuing duty in this reading. No historical version is reconstructed.

@@ -1,0 +1,5 @@
+book ../../../lawbook-israel/חוק-החוזים-חלק-כללי/rules.law as כללי lexicon ../../../hereby/lexicons/he.txt
+book ../../../lawbook-israel/חוק-החוזים-תרופות-בשל-הפרת-חוזה/rules.law as תרופות lexicon ../../../hereby/lexicons/he.txt
+book ../shared/civil/negotiations.law
+supply תרופות.החלה_מיוחדת_של_דיני_הנזק
+record negotiation.law

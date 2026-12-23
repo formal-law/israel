@@ -1,0 +1,7 @@
+# First reading il2001379
+
+Expected before drafting. Through August 31 the general law applies. Later continuation requires an earlier start, unfinished service and the actual host. A different host cannot claim its protections. Unknown start remains open. Four weekly days yield 16 annual leave days.
+
+Gazette pages checked: ספר החוקים 3516, עמ׳ 470 · 3516 p470 §1 via browser lines 5–21 and rendered print via [print archive](https://olaw.org.il/laws/law-3516.pdf). [Official source](https://fs.knesset.gov.il/25/law/25_lsr_12846857.pdf), enacted 2026-03-31, published 2026-03-31. [Pinned consolidation](https://he.wikisource.org/w/index.php?oldid=3002330), CC BY-SA 4.0. Earlier publications not separately reconstructed.
+
+§36 is read as printed with no inferred further extension. Service starts strictly before 31 August for the saving clause. Each assignment binds person, host, service and YYYYMMDD observation date. An assignment can continue through the service end, with one current host. Untimed queries presuppose an applicable service year. Annual aggregate counts are supplied after proposed placement. The single unnumbered schedule is cited through §8. Four days per weekly day below five. Conditions in outside statutes, emergency decisions, approved classifications, rates and personnel findings require evidence. §§24–32 are incorporations by the 2014 act. Six checks. An independent host witness failed wrongHost.

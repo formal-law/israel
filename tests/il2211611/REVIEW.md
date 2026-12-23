@@ -1,0 +1,2 @@
+Checked the original gazette ספר החוקים 3112, עמ׳ 118 against https://he.wikisource.org/w/index.php?oldid=2933928. Gazette: https://fs.knesset.gov.il/25/law/25_lsr_3539074.pdf.
+Section 1(e) imports the Special Education Law meanings of pupil, committee and services. Eligibility inputs represent special-needs pupils. Section 10(b) is an external determination. Duration is the ordinal school year within the award.

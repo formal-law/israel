@@ -1,0 +1,187 @@
+{
+  "parts": [
+    "ins01",
+    "ins02",
+    "ins03",
+    "ins04",
+    "ins05",
+    "ins06",
+    "ins07",
+    "ins08",
+    "ins09",
+    "ins10",
+    "ins11",
+    "ins12",
+    "ins13c",
+    "ins14",
+    "ins15",
+    "ins16",
+    "ins17",
+    "ins18",
+    "ins19",
+    "ins20",
+    "ins21",
+    "gate"
+  ],
+  "assemblies": {
+    "ins01": {
+      "books": [
+        "ins01.law"
+      ],
+      "record": "ins01.cases.law",
+      "contract": "ins01.contract"
+    },
+    "ins02": {
+      "books": [
+        "ins02.law"
+      ],
+      "record": "ins02.cases.law",
+      "contract": "ins02.contract"
+    },
+    "ins03": {
+      "books": [
+        "ins03.law"
+      ],
+      "record": "ins03.cases.law",
+      "contract": "ins03.contract"
+    },
+    "ins04": {
+      "books": [
+        "ins04.law"
+      ],
+      "record": "ins04.cases.law",
+      "contract": "ins04.contract"
+    },
+    "ins05": {
+      "books": [
+        "ins05.law"
+      ],
+      "record": "ins05.cases.law",
+      "contract": "ins05.contract"
+    },
+    "ins06": {
+      "books": [
+        "ins06.law"
+      ],
+      "record": "ins06.cases.law",
+      "contract": "ins06.contract"
+    },
+    "ins07": {
+      "books": [
+        "ins07.law"
+      ],
+      "record": "ins07.cases.law",
+      "contract": "ins07.contract"
+    },
+    "ins08": {
+      "books": [
+        "ins08.law"
+      ],
+      "record": "ins08.cases.law",
+      "contract": "ins08.contract"
+    },
+    "ins09": {
+      "books": [
+        "ins09.law"
+      ],
+      "record": "ins09.cases.law",
+      "contract": "ins09.contract"
+    },
+    "ins10": {
+      "books": [
+        "ins10.law"
+      ],
+      "record": "ins10.cases.law",
+      "contract": "ins10.contract"
+    },
+    "ins11": {
+      "books": [
+        "ins11.law"
+      ],
+      "record": "ins11.cases.law",
+      "contract": "ins11.contract"
+    },
+    "ins12": {
+      "books": [
+        "ins12.law"
+      ],
+      "record": "ins12.cases.law",
+      "contract": "ins12.contract"
+    },
+    "ins13c": {
+      "books": [
+        "ins13c.law"
+      ],
+      "record": "ins13.cases.law",
+      "contract": "ins13.contract"
+    },
+    "ins14": {
+      "books": [
+        "ins14.law"
+      ],
+      "record": "ins14.cases.law",
+      "contract": "ins14.contract"
+    },
+    "ins15": {
+      "books": [
+        "ins15.law"
+      ],
+      "record": "ins15.cases.law",
+      "contract": "ins15.contract"
+    },
+    "ins16": {
+      "books": [
+        "ins16.law"
+      ],
+      "record": "ins16.cases.law",
+      "contract": "ins16.contract"
+    },
+    "ins17": {
+      "books": [
+        "ins17.law"
+      ],
+      "record": "ins17.cases.law",
+      "contract": "ins17.contract"
+    },
+    "ins18": {
+      "books": [
+        "ins18.law"
+      ],
+      "record": "ins18.cases.law",
+      "contract": "ins18.contract"
+    },
+    "ins19": {
+      "books": [
+        "ins19.law"
+      ],
+      "record": "ins19.cases.law",
+      "contract": "ins19.contract"
+    },
+    "ins20": {
+      "books": [
+        "ins20.law"
+      ],
+      "record": "ins20.cases.law",
+      "contract": "ins20.contract"
+    },
+    "ins21": {
+      "books": [
+        "ins21.law"
+      ],
+      "record": "ins21.cases.law",
+      "contract": "ins21.contract"
+    },
+    "gate": {
+      "books": [
+        "ins01.law",
+        "ins04.law",
+        "ins07.law",
+        "ins08.law",
+        "ins21.law",
+        "gate.law"
+      ],
+      "record": "gate.cases.law",
+      "contract": "gate.contract"
+    }
+  }
+}

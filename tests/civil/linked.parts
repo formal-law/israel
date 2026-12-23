@@ -1,0 +1,11 @@
+book ../../../lawbook-israel/חוק-השומרים/rules.law as שמירה lexicon ../../../hereby/lexicons/he.txt
+book ../../../lawbook-israel/חוק-המכר/rules.law as מכר lexicon ../../../hereby/lexicons/he.txt
+book ../../../lawbook-israel/חוק-השכירות-והשאילה/rules.law as שכירות lexicon ../../../hereby/lexicons/he.txt
+book ../../../lawbook-israel/חוק-החוזים-תרופות-בשל-הפרת-חוזה/rules.law as תרופות lexicon ../../../hereby/lexicons/he.txt
+book ../shared/civil/related.law
+supply שכירות.מבחן_סעיף_11
+supply שמירה.דין_שכר_טפל_מכוח_דין_אחר
+supply שכירות.אחריות_לפי_חוק_השומרים
+supply תרופות.נשללה_אכיפה_בדין_מיוחד
+supply תרופות.נשללו_פיצויים_בדין_מיוחד
+record links.law

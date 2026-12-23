@@ -1,0 +1,2 @@
+define convictionEvent()
+  under "convictionEvent" if כלאגשר_עילת_הרשעה_לקבוצה(@אדםאלף,@אירועאלף) and not כלאגשר_עילת_הרשעה_לקבוצה(@אדםאלף,@אירועבית)

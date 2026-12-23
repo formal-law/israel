@@ -1,0 +1,6 @@
+define cpPhoneRenew()
+  under "30 days" if קישור_חריג_המשך_שלישית(@צרכ_סוחר,@צרכ_לקוח,@צרכ_ראשונה)
+define cpPhoneLate()
+  under "29 days" if not קישור_חריג_המשך_שלישית(@צרכ_סוחר,@צרכ_לקוח,@צרכ_שניה)
+define cpPhoneOther()
+  under "unlisted supply" if not קישור_חריג_המשך_שלישית(@צרכ_סוחר,@צרכ_לקוחה,@צרכ_ראשונה)

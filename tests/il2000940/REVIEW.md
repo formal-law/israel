@@ -1,0 +1,7 @@
+First reading only. Earlier publications not reconstructed.
+https://fs.knesset.gov.il/19/law/19_lsr_303807.pdf
+Pinned https://he.wikisource.org/w/index.php?oldid=2934337 CC BY-SA 4.0
+Gazette pages checked: 2456 pp.574–575 §§1–2 https://olaw.org.il/laws/law-2456.pdf and 2427 p.259 §§1–2 https://olaw.org.il/laws/law-2427.pdf rendered.
+LawTypeID 6002 LawID 2001881 id 48628 series 6078 issue 1324 supplement 1 p.27 1944-03-16 https://fs.knesset.gov.il/0/law/0_lsr_561998.PDF remains a historical gap. Original commencement 1 April 1944 per mirror notice supplement 2 p.213. Bill 480298 published 5 January 2014 starts manufacturer duty nine months later, bill 545715 starts retail duty separately. Historical currencies, delegated minister titles and tariff instruments retained without conversion. One lot tracks one production and import event. A transaction links retailer, buyer, lot, day and available bag. Weight units kilograms, vessel registered tons, date YYYYMMDD. Settlement identified by act and payer. Statutory maximum and customs rates external.
+Expect package option at 25 kg on first retail day, not earlier. A heavier bag alone cannot witness compliance. Another buyer’s offer fails, missing terms open. A settlement bars proceedings only for the same act.
+Eight checks passed. Strict weight limit failed first. Assessment of anticipated forfeiture before conviction and detailed storage orders remain external.

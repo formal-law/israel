@@ -1,0 +1,7 @@
+https://he.wikisource.org/w/index.php?oldid=2934469 (CC BY-SA 4.0)
+
+https://fs.knesset.gov.il/18/law/18_lsr_301268.pdf
+
+Sections 54–55 apply. The parent commenced 1 January 2016. Related authorities il2000580, il2000581 and il2000582 share public audit status. Their territorial jurisdiction, appointing authorities, tenure and remuneration differ. Evidence of appointments, interests and approvals remains external.
+
+Second review §§8–19,22,24. Expect approvals only for the voted person on that decision. An external fee blocks that person's fee but permits expenses unless also reimbursable. Transaction interests demand absence even where voting conflict is separately unproved. Four consecutive unjustified absences suffice, exactly one third alone fails. Two thirds of members suffice. Tests include the previous day and commencement. Scratch mutations borrowing another candidate's approval and including one third failed splitApproval and attendance. The old snapshots remain hypothetical merits enquiries independent of commencement. Each context indexes one decision per office, meeting/item or annual accounting window as applicable. Complete rosters for new counts, exposures, participation and appointment evidence, one consistent nonnegative count per field assumed. Conflict assessment and statutory categories supplied. Composition and implementing amounts remain outside these tests.

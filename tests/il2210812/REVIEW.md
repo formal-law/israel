@@ -1,0 +1,9 @@
+First reading of original only. No later amendment or correction listed.
+https://fs.knesset.gov.il/25/law/25_lsr_3446477.pdf
+Gazette pages checked: 24 §§1–6 and schedule 48–49, 25 arts 49–55, 26 arts 55–58 via matched browser text (duplicate p25 ignored). Enacted 23 October 2023 per p24 footnote, published 24 October per cover.
+https://he.wikisource.org/w/index.php?oldid=2933912 CC BY-SA 4.0
+
+Expected before drafting. Approval for one regulation cannot license another. Prior notice qualifies, simultaneous notice fails. Financial amendments bypass consent. Official acts protected only for their actor absent waiver and during membership. Citizenship blocks wage relief but leaves travel. Missing waiver evidence stays open. A member plaintiff cannot use a securities exception. Final judgment ends only the provisional shield.
+
+The unnumbered schedule is embedded under 6 in the reader and operates via 4. Citations give both plus the article. One Israeli assessment snapshot per time, with the ADB fixed throughout. Actor includes legal persons. Each amendment and regulation is a version. Notice phase compares one delivery to that amendment's effective instant. Year fixes the reporting occasion without inventing a deadline. Each claim fixes its own plaintiff capacities, each proceeding the judgment or interference under review. Each waiver observation covers the exact act, benefit or charge on terms effective at that time. Foreign forum connections and officeholding are supplied for the assessed facts. Domestic staff privileges use current status and official capacity at conduct. Read §4(b) as excluding citizen staff from salary relief while preserving the Bank's own exemption and holder-independent instrument relief. Verify this interpretive choice and the scope of governor alternates separately. All external evidence open.
+15 tests passed. Binding approval to the first regulation in a temporary copy failed wrongVersion.

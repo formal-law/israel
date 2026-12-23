@@ -1,0 +1,113 @@
+{
+  "parts": [
+    "eq01",
+    "eq02",
+    "eq03",
+    "eq04",
+    "eq05",
+    "eq06",
+    "eq07c",
+    "eq08",
+    "eq09",
+    "eq10",
+    "eqAnimal",
+    "eqWarning",
+    "eqService"
+  ],
+  "assemblies": {
+    "eq01": {
+      "books": [
+        "eq01.law"
+      ],
+      "record": "eq01.cases.law",
+      "contract": "eq01.contract"
+    },
+    "eq02": {
+      "books": [
+        "eq02.law"
+      ],
+      "record": "eq02.cases.law",
+      "contract": "eq02.contract"
+    },
+    "eq03": {
+      "books": [
+        "eq03.law"
+      ],
+      "record": "eq03.cases.law",
+      "contract": "eq03.contract"
+    },
+    "eq04": {
+      "books": [
+        "eq04.law"
+      ],
+      "record": "eq04.cases.law",
+      "contract": "eq04.contract"
+    },
+    "eq05": {
+      "books": [
+        "eq05.law"
+      ],
+      "record": "eq05.cases.law",
+      "contract": "eq05.contract"
+    },
+    "eq06": {
+      "books": [
+        "eq06.law"
+      ],
+      "record": "eq06.cases.law",
+      "contract": "eq06.contract"
+    },
+    "eq07c": {
+      "books": [
+        "eq07c.law"
+      ],
+      "record": "eq07.cases.law",
+      "contract": "eq07.contract"
+    },
+    "eq08": {
+      "books": [
+        "eq08.law"
+      ],
+      "record": "eq08.cases.law",
+      "contract": "eq08.contract"
+    },
+    "eq09": {
+      "books": [
+        "eq09.law"
+      ],
+      "record": "eq09.cases.law",
+      "contract": "eq09.contract"
+    },
+    "eq10": {
+      "books": [
+        "eq10.law"
+      ],
+      "record": "eq10.cases.law",
+      "contract": "eq10.contract"
+    },
+    "eqAnimal": {
+      "books": [
+        "eqAnimal-deps.law",
+        "eqAnimal.law"
+      ],
+      "record": "eqAnimal-merged.cases.law",
+      "contract": "eqAnimal.contract"
+    },
+    "eqWarning": {
+      "books": [
+        "eqWarning-deps.law",
+        "eqWarning.law"
+      ],
+      "record": "eqWarning-merged.cases.law",
+      "contract": "eqWarning.contract"
+    },
+    "eqService": {
+      "books": [
+        "eqService-deps.law",
+        "eqService.law"
+      ],
+      "record": "eqService-merged.cases.law",
+      "contract": "eqService.contract"
+    }
+  }
+}

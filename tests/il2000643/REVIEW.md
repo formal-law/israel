@@ -1,0 +1,8 @@
+Prior expectations. The concession covers 31 March 2030, not April. A published subgrant with another grant’s approval fails. Absent consent remains open. The quarterly base is three sixteenths, no fourth advance. A secured debt cannot raise the retained amount above replacement value.
+
+Gazette pages checked:  1180 pp164–166 §1 and amending deed §§1–4 via browser text and [rendered archive](https://olaw.org.il/laws/law-1180.pdf) via print issue and extraction. [Official publication](https://fs.knesset.gov.il/11/law/11_lsr_210489.pdf) [Pinned consolidation](https://he.wikisource.org/w/index.php?oldid=2935461), CC BY-SA 4.0.
+Single current reading, no earlier sequence reconstructed. Earlier links still open none listed.
+
+[Original issue 342](https://olaw.org.il/laws/law-0342.pdf#page=5) p130 and embedded Map A, [1968 deed](https://olaw.org.il/laws/law-0533.pdf) p164 (retroactive to 11 June 1961), [external override](https://fs.knesset.gov.il/13/law/13_lsr_211098.PDF#page=1) §4 effective 15 February 1995. Map remains in the source, classifications entered as external evidence. Deed numbered headings prefixed סעיף to avoid duplicate identifiers. Normalized obvious mirror typographical slips including תפוקת, האשלג and §3(2) reference to (1)(ב).
+
+שטר labels refer to numbered deed paragraphs in the single appendix. One document per grant or notice, one action per transaction including payment version and year. Parcel, product and asset identities separate. Fiscal year by starting April and dates YYYYMMDD. Relevant market, depreciation, totals and exchange-rate observations external. No historical rate or map interpolation. Ten checks, strict end fails last().

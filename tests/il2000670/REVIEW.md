@@ -1,0 +1,6 @@
+Prior expectations. Nonmember deputy minister covered but excluded from personal protection. Ten days allowed, eleven barred if removal concerns another offence. Official voting survives departure. A quarter exactly is insufficient. Unknown notice remains open.
+
+Gazette pages checked:  [issue 2801](https://olaw.org.il/laws/law-2801.pdf) pp74–75 enactment and §5, adjacent §§4,6 via browser text and rendered p75 via print issue and extraction. [Official publication](https://fs.knesset.gov.il/23/law/23_lsr_573907.pdf) [Pinned consolidation](https://he.wikisource.org/w/index.php?oldid=3088520), CC BY-SA 4.0.
+Single current reading, no earlier sequence reconstructed. Earlier links still open none listed.
+
+§5 operative text prints 1951 despite the contents page. Each proceeding fixes one charge and term, order version, inquiry or ethics session. Separate act, person, body and item arguments preserve admissibility and role identity. Durations nonnegative in named units. §15 read across the statute subject to express exclusions. The unnumbered appendix under §13א1 is kept after §16. External offence classifications, security procedure and ethical assessments remain evidence. Normalized apparent slips החלטה, להביא, להסכמים. Seven checks pass. Inclusive cutoff fails ten().

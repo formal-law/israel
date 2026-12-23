@@ -1,0 +1,8 @@
+define mcJointCargoRisk()
+  under "mcJointCargoRisk" if ימיחד_בסיכוןללאתנאיזמן(@יםכיסויא,@יםנוגה,@יםהלוך,@יםחיטה,@יםאירועא)
+define mcJointVoyage()
+  under "mcJointVoyage" if ימ09_ברירתזמן(@יםכיסויא,@יםנוגה,@יםחזור,@יםחיטה) and not ימיחד_בסיכוןללאתנאיזמן(@יםכיסויא,@יםנוגה,@יםחזור,@יםחיטה,@יםאירועא)
+define mcJointPolicy()
+  under "mcJointPolicy" if not ימיחד_בסיכוןללאתנאיזמן(@יםכיסויב,@יםנוגה,@יםהלוך,@יםחיטה,@יםאירועא)
+define mcJointActualDischarge()
+  under "mcJointActualDischarge" if ימיחד_בסיכוןללאתנאיזמן(@יםכיסויא,@יםנוגה,@יםהלוך,@יםחיטה,@יםאירועג)

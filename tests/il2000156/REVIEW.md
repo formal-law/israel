@@ -1,0 +1,10 @@
+Prior expectations. Five percent or six months triggers indexation. January 2022 begins joint funding. Extra audited money needs both notices for that payment. Rescue bars stop orders. Driving alone in an unmarked protected zone is prohibited without the marked-zone penalty. Unknown approval stays open.
+
+Gazette pages checked:  2932 pp20,75–76 §§30–31 rendered pp75–76 via print issue and extraction. [Official publication](https://fs.knesset.gov.il/24/law/24_lsr_611567.pdf) [Pinned consolidation](https://he.wikisource.org/w/index.php?oldid=2979595), CC BY-SA 4.0.
+Single current reading, no earlier sequence reconstructed. Earlier links still open none listed.
+
+Original [1666 pp217–218](https://olaw.org.il/laws/law-1666.pdf) rendered §§68–70, restoring the Antiquities, Planning and Wildlife changes from the 1998 law. [2267 pp107–108](https://olaw.org.il/laws/law-2267.pdf) §10 rendered, §57(b1)(2) reads 33(ה), effective ninety days from publication. [2680 p97](https://olaw.org.il/laws/law-2680.pdf) §6 rendered. Printed בעל השאר in §46ג(b) retained. Read as permit holder by (c) and §46א. Unnumbered schedule after §79 applies via §§6,60, excluding deleted item 8. Original transition uses publication 5 April 1998. Amendment 18 changes §9(c) and adds §12(a1–2) from 1 January 2022 per §31.
+
+One record per actor, location, instrument or transaction and object at evaluation time. Existing statuses assume publication and effective dates. Minutes of consultation, committee composition, discretionary findings, index adjustment, statutory cross-references and detailed procedural compliance are grouped open evidence. Amounts in shekels and elapsed periods in indicated units. §12 audited excess uses specific approval route. §55 ten completed days. §57 overlapping penalty grounds are separate, no accumulation inferred. Twelve tests verified. Excluding exactly five percent failed index.
+
+SH 2932 §30, PDF leaf 58, uses singular בהתאם להוראת סעיף קטן (א1) for §12(a2). The shared enactment and consolidated section follow that wording.

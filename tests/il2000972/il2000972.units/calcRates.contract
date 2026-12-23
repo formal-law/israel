@@ -1,0 +1,8 @@
+define calcRatesTest0()
+ under "calcRatesTest0" if חשמ_סכום(@חשמגל,@170,@11200)
+define calcRatesTest1()
+ under "calcRatesTest1" if not חשמ_סכום(@חשמגל,@170,@0)
+define calcRatesTest2()
+ under "calcRatesTest2" if not חשמ_סכום(@חשמטל,@170,@11200)
+define calcRatesTest3()
+ under "calcRatesTest3" if not חשמ_סתירה(@חשמגל,@170)

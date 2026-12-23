@@ -1,0 +1,4 @@
+define inAidNominal()
+  under "inAidNominal" if גשרביטוח_כרית_בסיס(@קרןאלף,@95)
+define inAidWrongFund()
+  under "inAidWrongFund" if not גשרביטוח_כרית_בסיס(@קרןבית,@95)

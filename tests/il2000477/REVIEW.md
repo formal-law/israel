@@ -1,0 +1,1 @@
+Current consolidation from https://he.wikisource.org/w/index.php?oldid=2935363, CC BY-SA 4.0. Verified amending gazette https://fs.knesset.gov.il/7/law/7_lsr_208909.PDF, enacted 1973-01-09, published 1973-01-18. Scope §10. External decisions require record evidence.

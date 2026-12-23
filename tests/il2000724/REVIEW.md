@@ -1,0 +1,8 @@
+First current reading. Earlier textual stages excluded. Pinned mirror https://he.wikisource.org/w/index.php?oldid=2935290 (CC BY-SA 4.0).
+https://fs.knesset.gov.il/18/law/18_lsr_301358.pdf
+Gazette pages checked: 2368 pp.493,508 §§20,25 rendered and browser extract. Original https://olaw.org.il/laws/law-2024.pdf cover and pp.830,835,837 §§1–3 rendered.
+The 2005 act supplies the incorporated changes identified by target §§2,4,6,7,9(b),10,12,13,15,16. No reconstruction of target books. §3(a) retains printed של. §25 starts 17 Jan 2013 with discretionary pending proceedings.
+Snapshot per holder, bank, manager and transaction. Group equity in NIS, market shares in basis points including full joint control per manager and excluding pension and insurance funds. Evaluate scheduled checkpoints with prior compliance supplied. Pre-existing status measured on the respective eve. External licensing and required transfers supplied. Board size is distinct members including chair. Expect §41 on matching merger only, 1250 passes and 1251 fails, five including chair saves defects, four fails, absent approval open.
+Year and date supplied as matching checkpoints. Percentages outside share table use points, remaining transferred interests use percentage of receipt. §3(e) direct path tested as rule scope, intermediate interests require separate chain review. External combined observations include compliant licence status and approval. §9(b) target-only sunset preserved in text. Changing >=5 to >5 breaks five.
+
+Shared §25 rechecked against the official extraction on p.508 L1087. The court must be satisfied it is מוצדק והוגן.

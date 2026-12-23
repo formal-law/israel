@@ -1,0 +1,9 @@
+Compared the mirror transcription with the [original gazette](https://fs.knesset.gov.il/23/law/23_lsr_597194.pdf). Sections 1 and 4 of the 2021 publication. Title effective on publication, sanctions on 1 May 2021, switching provisions tied to the 2018 Economic Plan Act. Post Office transition shares the determining-day dependency of the State Loan Act, il2001002. Governor rules, transfer windows, extension orders and cross-referenced banking standards are external. Consolidation [revision](https://he.wikisource.org/w/index.php?oldid=2984899), CC BY-SA 4.0.
+
+## Independent identity review
+
+§5ב applies to the same customer's transferred account including its first and last day. A different account's longer period cannot extend it. Original-bank collection is a separate route from being deemed drawee. The dated transfers assume the external switching regime is in effect. §2 requires both banks to inform their own customers and print for an entitled requester. A refused electronic presentation and missing print can engage §5ג from 1 May 2021 only with the appropriate supervisor. Silence about performance stays open.
+
+Each cheque represents one presentment, scan and refusal episode. Bank and customer role lists, statutory transfers, Governor windows and supervisory inquiries are complete. The inquiry date represents the breach date. Separate reasonable grounds are required for each suspected breach. Rule violations are assessed directly for the bank regardless of a customer request. Foreign and Postal transitions, the separate enforcement procedures and actual damages remain externally assessed.
+
+12 contracts. Replacing `מפקח_מוסמך_לסוג_הבנק(ב,פ)` with `קיים ג:מוסד (מפקח_מוסמך_לסוג_הבנק(ג,פ))` failed rules. Replacing `י <= ז` with `י < ז` failed case4, collect. Replacing `חשד_פלט(מ,ב,פ,ל,י) וגם י >= 20210501` with `חשד_פלט(מ,ב,פ,ל,י) וגם י > 20210501` failed authority.

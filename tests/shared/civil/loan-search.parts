@@ -1,0 +1,24 @@
+# The referring book and the cited book retain their separate case keys.
+book ../../../../hereby/library/environment/catalogue.law
+book ../../../../hereby/library/environment/coverage.law
+interpretation loan-search.law
+use ../../../../hereby/library/correspondence/counterpart.lib as agreement expect law.counterpart@1
+bind agreement.Question Reference
+bind agreement.Local Matter
+bind agreement.Remote שכירות.מקרה
+bind agreement.same same_breach
+bind agreement.complete all_agreements
+bind agreement.holds bar
+bind agreement.unlisted other_bar
+use ../../../../hereby/library/environment/search.lib as ref expect law.search@1
+bind ref.Reference Reference
+bind ref.Version Version
+bind ref.Matter Matter
+bind ref.eligible applicable_text
+bind ref.implemented implemented
+bind ref.responds responds
+bind ref.external_answer external_answer
+bind ref.exhaustive exhaustive
+bind ref.match_if_incomplete match_if_incomplete
+supply תרופות.נשללה_אכיפה_בדין_מיוחד
+supply תרופות.נשללו_פיצויים_בדין_מיוחד

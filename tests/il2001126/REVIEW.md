@@ -1,0 +1,5 @@
+Scope: all four amending clauses. No separate commencement provision. Quarterly written reporting runs from the amendment’s commencement through 30 April 2013 inclusive, then annual reporting. External inputs include statutory offense classifications, authorized investigators, committee designation and the needs of each child.
+
+[Current text, CC BY-SA 4.0](https://he.wikisource.org/w/index.php?oldid=2933934). [Amending gazette](https://fs.knesset.gov.il/18/law/18_lsr_301434.pdf).
+Expected other-child needs and other-version consultation to fail. April 30 is quarterly, May 1 annual, and eight centers alone do not establish nationwide coverage.
+Eleven checks passed. Another child’s need failed Need and excluding April 30 failed case5. Each evaluation fixes an encounter, instrument version, rollout year or reporting period. One submission carries its own content. The dates classify the reporting cadence from publication of amendment 2. Counting all intervals, coverage certification, professional authorization and offense classification remain external. Duty to discuss assumes a qualifying report.

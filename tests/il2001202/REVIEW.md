@@ -1,0 +1,11 @@
+Consolidated reading, CC BY-SA 4.0: https://he.wikisource.org/w/index.php?oldid=2975226
+
+Gazette: https://fs.knesset.gov.il/17/law/17_lsr_300065.pdf
+
+Sections 49 and 56. The water chapter commenced 1 January 2007, separately from the agricultural compensation amendment il2001161. The agency and minister substitutions are from the gazette, including the words omitted at the end of mirror section 23. External statutory compensation tests and legal appointments remain open.
+
+Expected outcomes before repair include denial for drainage alone or landscape work inside a reserve, no transfer of recommendation or hearing between entities, no spending on another project’s approval, and appeal through day 30 by the recipient of that demand.
+
+Checked SH 2057 of 15 June 2006, bill 131749 §§49 and 56 alongside §§9–10 and 69. Original §31 counts elapsed months from passage. No internal schedules. The §5(5) reference to part A of the environmental representation statute’s schedule remains external, as do Water Law §124יט appointment and §94 eligibility, Drainage Law §§17–43ג, 49 and 52, municipal ordinance §§250–260, protected designations, civil service adaptations and land valuation dates.
+
+Snapshot per authority and instrument version. A document identifies one order, demand, appointment package, decision or budget with its approval. Activities identify distinct projects, authorized powers or conduct. A person may hold multiple roles. Drainage authorities are distinct from river authorities and their recorded activities here concern assigned river duties only. The seven task names exhaust §3. Local recommendations bind body, authority and candidate. Counts of qualified representatives, organizational consultations, complete hearings and representational coverage are supplied findings. The reduced composition assumes both distribution and use. §13 applies separately to the corresponding power or duty, §19 uses satisfaction of benefit-oriented tests, and §22 separates payment from commitments. Days run from service and fine amounts are historical pounds. No inference of compliance from missing evidence. Replacing the recommending body with a fixed city failed local(). First reading only.

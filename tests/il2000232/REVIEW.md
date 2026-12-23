@@ -1,0 +1,14 @@
+First reading. Expected before drafting
+- An identified supervisor with a grant for cleanliness chapter B can demand ID on 27 January 2028 absent deferral, never on the prior day or for chapter A under this amendment. Unknown deferral keeps that result open.
+- An inspector's residential entry requires the matching warrant. Another address fails. Danger excuses immediate identification only for inspectors.
+- Civil service fines at one third pass the single adjudicator ceiling. One unit more fails.
+
+Sources and scope
+
+[SH 3571](https://fs.knesset.gov.il/25/law/25_lsr_14270421.pdf), 948 and 985, enacted 17 July 2026 and published 27 July. §§25 and 28. The special timings in §28(a)(1)–(2) concern other provisions. Default start is publication plus 18 months. Actual deferral by order remains evidence. Checked every candidate line against the [pinned consolidation](https://he.wikisource.org/w/index.php?oldid=3059001), CC BY-SA 4.0. No separate correction identified in the packet. Sections 20–36 record incorporation by the [2011 act](https://fs.knesset.gov.il/18/law/18_lsr_301171.pdf), SH 2290 p.738, with §24 as consolidated. Target texts and earlier versions are outside this snapshot. The service sunset and prospective schedule date are retained as application annotations.
+
+Objects and limits
+
+One person may hold multiple appointments. Each grant binds an instrument and a law or law fragment. Use a service witness for the service branch only. Appointment evidence is current at the specified day, qualifications assessed at appointment. Each operation identifies one time, one request or refusal and its addressee, with a separate site for each proposed entry. One offence and linked item per seizure query. Each document is a version for one inquiry, and each proceeding concerns one respondent and sanction. Security predicates are additional gates, not independent grants of inspection. Officer rank equivalence, ministerial office, clearance, deadlines for police response, procedural notices, incorporated criminal and disciplinary procedures and the contents of regulations require external evidence. Section 8(d) imports (a) without uniform, not the emergency exemption. The temporary service branch follows the pinned 31 August 2026 sunset with continuation for earlier starters still serving. Transition ends before the second publication anniversary. First procedure deadlines use calendar days after commencement. Amounts use common integral units. Date tests apply the consolidated schedules, without reconstructing earlier schedule membership.
+
+13 contracts passed. In a temporary copy a warrant fixed to the house regardless of requested address failed wrongHome. Tests distinguish schedule scope, orders, safety exception, senior officer versus authorized officer, and the fine limit. No complete historical or formal legal review.

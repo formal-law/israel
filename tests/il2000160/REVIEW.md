@@ -1,0 +1,1 @@
+https://he.wikisource.org/w/index.php?oldid=2933982 (CC BY-SA 4.0). Verified against https://fs.knesset.gov.il/20/law/20_lsr_528250.pdf. Amendment sections 1 and 3 apply to spouses from 2019-02-01. Section 2 addresses a separate statute for parents. Donor status, dependency in statutory daily activities, proof and notice are external.

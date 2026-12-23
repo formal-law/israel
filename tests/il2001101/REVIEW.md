@@ -1,0 +1,7 @@
+[Mirror revision](https://he.wikisource.org/w/index.php?oldid=2934412), CC BY-SA 4.0. Checked [Gazette 3117](https://fs.knesset.gov.il/25/law/25_lsr_3568695.pdf) enacted 13 November 2023 and published 19 November. The shared interest amendment separates compensatory shekel interest on refunds from late fees on overdue penalties. Section 116 permits one deferral of up to three months from 1 October 2024; the new regime began 1 January 2025. Section 117 governs outstanding liabilities. Section 13 restored from the government collection and checked against item 20 in the Administrative Courts Law. Permits, Penal Law amounts, conditions of recurrence and other licensing laws require independent evidence.
+
+## Evidence and boundaries
+
+§74 changes §7(d,g,i). One station snapshot per operation and application. Licence age is elapsed calendar months, rounding a partial month up. One actor may be an employee, officer or company. One liability identifies the same alleged violation, demand, appeal and payment. Day zero is receipt for payment, notice for appeal and publication for §14. A seizure item identifies one taking. Inspection purposes and licensing findings are supplied. Item 20 describes §13 as enacted, without resolving later jurisdictional changes.
+
+Open evidence throughout. Each record is a snapshot. Dates are YYYYMMDD or elapsed units from the stated trigger. External interest computation and pre-2025 outstanding balances under §117 require separate assessment. No printing correction listed for Bill 2192648. This is a preliminary reading.

@@ -1,0 +1,330 @@
+{
+  "parts": [
+    "tx01",
+    "tx02",
+    "tx03",
+    "tx04",
+    "tx05",
+    "tx06",
+    "tx07",
+    "tx08",
+    "tx09",
+    "tx10",
+    "tx11",
+    "tx12",
+    "tx13",
+    "tx14",
+    "tx15",
+    "tx16",
+    "tx17",
+    "tx18",
+    "tx19",
+    "tx20",
+    "tx21",
+    "tx22",
+    "tx23",
+    "tx24",
+    "tx25",
+    "tx26c",
+    "tx27",
+    "tx28",
+    "tx29",
+    "tx30",
+    "tx31c",
+    "tx32",
+    "tx33",
+    "tx34",
+    "tx35",
+    "tx36",
+    "rent",
+    "wage",
+    "east",
+    "schedule"
+  ],
+  "assemblies": {
+    "tx01": {
+      "books": [
+        "tx01.law"
+      ],
+      "record": "tx01.cases.law",
+      "contract": "tx01.contract"
+    },
+    "tx02": {
+      "books": [
+        "tx02.law"
+      ],
+      "record": "tx02.cases.law",
+      "contract": "tx02.contract"
+    },
+    "tx03": {
+      "books": [
+        "tx03.law"
+      ],
+      "record": "tx03.cases.law",
+      "contract": "tx03.contract"
+    },
+    "tx04": {
+      "books": [
+        "tx04.law"
+      ],
+      "record": "tx04.cases.law",
+      "contract": "tx04.contract"
+    },
+    "tx05": {
+      "books": [
+        "tx05.law"
+      ],
+      "record": "tx05.cases.law",
+      "contract": "tx05.contract"
+    },
+    "tx06": {
+      "books": [
+        "tx06.law"
+      ],
+      "record": "tx06.cases.law",
+      "contract": "tx06.contract"
+    },
+    "tx07": {
+      "books": [
+        "tx07.law"
+      ],
+      "record": "tx07.cases.law",
+      "contract": "tx07.contract"
+    },
+    "tx08": {
+      "books": [
+        "tx08.law"
+      ],
+      "record": "tx08.cases.law",
+      "contract": "tx08.contract"
+    },
+    "tx09": {
+      "books": [
+        "tx09.law"
+      ],
+      "record": "tx09.cases.law",
+      "contract": "tx09.contract"
+    },
+    "tx10": {
+      "books": [
+        "tx10.law"
+      ],
+      "record": "tx10.cases.law",
+      "contract": "tx10.contract"
+    },
+    "tx11": {
+      "books": [
+        "tx11.law"
+      ],
+      "record": "tx11.cases.law",
+      "contract": "tx11.contract"
+    },
+    "tx12": {
+      "books": [
+        "tx12.law"
+      ],
+      "record": "tx12.cases.law",
+      "contract": "tx12.contract"
+    },
+    "tx13": {
+      "books": [
+        "tx13.law"
+      ],
+      "record": "tx13.cases.law",
+      "contract": "tx13.contract"
+    },
+    "tx14": {
+      "books": [
+        "tx14.law"
+      ],
+      "record": "tx14.cases.law",
+      "contract": "tx14.contract"
+    },
+    "tx15": {
+      "books": [
+        "tx15.law"
+      ],
+      "record": "tx15.cases.law",
+      "contract": "tx15.contract"
+    },
+    "tx16": {
+      "books": [
+        "tx16.law"
+      ],
+      "record": "tx16.cases.law",
+      "contract": "tx16.contract"
+    },
+    "tx17": {
+      "books": [
+        "tx17.law"
+      ],
+      "record": "tx17.cases.law",
+      "contract": "tx17.contract"
+    },
+    "tx18": {
+      "books": [
+        "tx18.law"
+      ],
+      "record": "tx18.cases.law",
+      "contract": "tx18.contract"
+    },
+    "tx19": {
+      "books": [
+        "tx19.law"
+      ],
+      "record": "tx19.cases.law",
+      "contract": "tx19.contract"
+    },
+    "tx20": {
+      "books": [
+        "tx20.law"
+      ],
+      "record": "tx20.cases.law",
+      "contract": "tx20.contract"
+    },
+    "tx21": {
+      "books": [
+        "tx21.law"
+      ],
+      "record": "tx21.cases.law",
+      "contract": "tx21.contract"
+    },
+    "tx22": {
+      "books": [
+        "tx22.law"
+      ],
+      "record": "tx22.cases.law",
+      "contract": "tx22.contract"
+    },
+    "tx23": {
+      "books": [
+        "tx23.law"
+      ],
+      "record": "tx23.cases.law",
+      "contract": "tx23.contract"
+    },
+    "tx24": {
+      "books": [
+        "tx24.law"
+      ],
+      "record": "tx24.cases.law",
+      "contract": "tx24.contract"
+    },
+    "tx25": {
+      "books": [
+        "tx25.law"
+      ],
+      "record": "tx25.cases.law",
+      "contract": "tx25.contract"
+    },
+    "tx26c": {
+      "books": [
+        "tx26c.law"
+      ],
+      "record": "tx26.cases.law",
+      "contract": "tx26.contract"
+    },
+    "tx27": {
+      "books": [
+        "tx27.law"
+      ],
+      "record": "tx27.cases.law",
+      "contract": "tx27.contract"
+    },
+    "tx28": {
+      "books": [
+        "tx28.law"
+      ],
+      "record": "tx28.cases.law",
+      "contract": "tx28.contract"
+    },
+    "tx29": {
+      "books": [
+        "tx29.law"
+      ],
+      "record": "tx29.cases.law",
+      "contract": "tx29.contract"
+    },
+    "tx30": {
+      "books": [
+        "tx30.law"
+      ],
+      "record": "tx30.cases.law",
+      "contract": "tx30.contract"
+    },
+    "tx31c": {
+      "books": [
+        "tx31c.law"
+      ],
+      "record": "tx31.cases.law",
+      "contract": "tx31.contract"
+    },
+    "tx32": {
+      "books": [
+        "tx32.law"
+      ],
+      "record": "tx32.cases.law",
+      "contract": "tx32.contract"
+    },
+    "tx33": {
+      "books": [
+        "tx33.law"
+      ],
+      "record": "tx33.cases.law",
+      "contract": "tx33.contract"
+    },
+    "tx34": {
+      "books": [
+        "tx34.law"
+      ],
+      "record": "tx34.cases.law",
+      "contract": "tx34.contract"
+    },
+    "tx35": {
+      "books": [
+        "tx35.law"
+      ],
+      "record": "tx35.cases.law",
+      "contract": "tx35.contract"
+    },
+    "tx36": {
+      "books": [
+        "tx36.law"
+      ],
+      "record": "tx36.cases.law",
+      "contract": "tx36.contract"
+    },
+    "rent": {
+      "books": [
+        "rent-deps.law",
+        "rent.law"
+      ],
+      "record": "rent-merged.cases.law",
+      "contract": "rent.contract"
+    },
+    "wage": {
+      "books": [
+        "wage-deps.law",
+        "wage.law"
+      ],
+      "record": "wage-merged.cases.law",
+      "contract": "wage.contract"
+    },
+    "east": {
+      "books": [
+        "east-deps.law",
+        "east.law"
+      ],
+      "record": "east-merged.cases.law",
+      "contract": "east.contract"
+    },
+    "schedule": {
+      "books": [
+        "schedule-deps.law",
+        "schedule.law"
+      ],
+      "record": "schedule-merged.cases.law",
+      "contract": "schedule.contract"
+    }
+  }
+}

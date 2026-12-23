@@ -1,0 +1,31 @@
+https://he.wikisource.org/w/index.php?oldid=2967511 (CC BY-SA 4.0). Gazette https://fs.knesset.gov.il/20/law/20_lsr_348677.pdf. §1. Section 1א1 cross-references the payment ladder in Sick Pay Law §2(a)(1)–(2). No separate commencement. Disability status, serious illnesses designated by order and declarations require outside evidence.
+
+## Correction to the first reading
+
+Same edition as above. Read §§1–1ג together. The former stand-alone foster result failed to constrain the actual credit. Reuse the claim, applicant, child, time and right distinction of trials/remodel/repairs/leave, preserving the five original expectations. Predict a bar only for exercise by a natural or adoptive parent of this child under the very same right in the overlapping time slot. Another child, an unrelated adult, another slot or a different right must not cause it. An open use cell must leave the result open. Expect the bar at the credit and shared-counting outputs even with complete declarations. Distinguish assistance days from independent hours without deduction. Preserve the restricted guardian route, short nonrecurring impairment exclusion and the separate first-day pay rule.
+
+Expect the next ordinary day to pass at 7 already credited and fail at 8, or 15 and 16 for the longer route. Prior §1 days count toward both serious ceilings. The 110-day route can continue after 90. Credit at the disability day ceiling must include prior §1 and §1א use for a disabled child, allow the elected fraction and respect both separate extra-use restrictions. Exhausted sick leave and vacation balances must not defeat independent paid hours. Check both the 186-hour ceiling on full-time reference hours and the lower workplace baseline.
+
+### Objects, scope and limits
+
+A מקרה is a request line. בקשה fixes one employee, one child or disabled person, one slot and one right per line. Annual figures are alternative applicant ledger snapshots immediately before that request in the year of the slot. They are not additive across scenarios. Each line assumes one employment record and one underlying absence. Dates are relative. בוקר and ערב are different hourly slots on one day and מחר is the following day. For day claims בוקר and מחר identify the two entire days. The missing ordinary use cell concerns רון on the second day. The use ledger ניצל identifies the actual other user, child, matching time and right. Split partially overlapping intervals into common atomic slots before use. No inference from mere entitlement or a different child, time or right. Treat the two ordinary maxima as one right, likewise serious leave, with assistance days and independent assistance hours separate. Do not add the base and enhanced ceilings. Care recipients and working adults are disjoint populations in this fixture. A worker may also be a spouse, parent or guardian. The record has stable family roles over these slots. Natural or adoptive parent and foster status are assumed exclusive for a given adult and child. Guardian adaptations apply the impairment exclusion and preserve the foster restriction for a guardian acting as foster parent.
+
+The original five contract entries are a byte-identical prefix. א uses the independent-parent limb. ב now has all other qualifying facts for both ordinary routes. ג retains dialysis and available vacation. ד and ה assume actual eligible ordinary absence and distinguish the missing and attached spouse statement. The declaration evidence identifies the spouse on each line. The common-count result selects the first absence of either spouse in the same illness episode. It does not reconstruct calendar days, wages or the external pay ladder. First-day disability pay selects a timing rule for an actual qualifying absence without purporting to grant a second payment on salaried hours.
+
+Closed request identities, family and guardian listings, statement filings and numerical observations are complete within these constructed scenarios. One measurement per applicable field. The original unrelated §§2–4 closed inputs are unchanged. Parent use is open even with a complete family list. Missing evidence in חסר leaves the credit exactly conditional on the natural parent's use. A nonparent use does not bar מחרת. The annual other-user restrictions on extra days and hours are separately evidenced for the claimant's ledger year and recipient. The hours condition reads §1ב(א2)(1) as use under that paragraph by another, rather than just their extra hours. The snapshot records entitlement alternatives independently. Explicit negative evidence in one alternative need not describe earlier use in another.
+
+Assess one further full ordinary or serious day. §1א counts all ordinary days previously charged by this employee in the year. §1ב counts prior disabled-child illness credits only, separately from prior assistance days. Daily assistance uses integer quarters, including the exact fraction of scheduled hours when elected. Other fractions need a finer scale. Assistance hours assess one further whole hour. For part-time work the input is the monthly average for the highest-hours quarter in the twelve months preceding the first such absence, including paid absence treated as wages. The comparison uses the lower of workplace full hours and 186 without rounding. Deriving that quarter, reconstructing annual histories, checking the selected balance covers the proposed charge, and external statutory statuses, declarations and orders require evidence. Scope of the spouse employment input follows each requested right. A self-employed spouse alone does not trigger §1א's increased limit.
+
+### Checks
+
+The text matches the existing book byte for byte. All nine section keys resolve. Law check passed and 23 ground contracts passed on enumeration, SAT and diagram. Independent scratch mutations failed as follows.
+
+| Change | Failed query |
+|---|---|
+| Omit the foster non-use condition | blocked |
+| Accept use for any child | sibling |
+| Accept use under any right | serious |
+| Accept use in any slot | otherDay |
+| Disregard ordinary days toward 90 | extension |
+| Disregard disabled-child sickness toward 18 | fraction |
+| Allow one more full-time hour at the ceiling | annualHours |

@@ -1,0 +1,6 @@
+define jointGil()
+  under "jointGil" if דוגמת_עריקה_בסמכות_משולבת(@גיל_משותף,@ראשון_משותף,@מקור_צבפ)
+define jointWorker()
+  under "jointWorker" if not דוגמת_עריקה_בסמכות_משולבת(@דן_משותף,@ראשון_משותף,@מקור_צבפ)
+define jointAct()
+  under "jointAct" if not דוגמת_עריקה_בסמכות_משולבת(@גיל_משותף,@שני_משותף,@מקור_צבפ)

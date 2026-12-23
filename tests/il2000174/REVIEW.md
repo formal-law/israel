@@ -1,0 +1,8 @@
+First reading [pinned text](https://he.wikisource.org/w/index.php?oldid=2934064), CC BY-SA 4.0. [Official publication](https://fs.knesset.gov.il/16/law/16_lsr_299853.pdf). Enacted 2004-01-26, published 2004-02-05.
+Gazette pages checked: SH 1923 pp.274–285 §§1–41 and schedules, official browser text (including reversed OCR), PDF web check, [print archive](https://olaw.org.il/laws/law-1923.pdf) rendered pp.284–285. 
+
+Expected before drafting
+Exactly 2000 cargo tonnes outside insurance, 2001 inside. Proof aboard another vessel fails. Reckless knowledge bars owner limitation but not insurer fund. Three years from harm or six from first event ends right. Victim negligence cannot reduce Fund prevention costs. Missing evidence remains open.
+
+Printed p.284 uses 6.31 SDR per excess ton and 1991 in the English caption versus 1992 in Hebrew and English certification. Preserved both. Schedule 2 restored from pp.284–285. §40 restored from p.283. Original only.
+One vessel snapshot per voyage, owner for insurance at sailing, first-event ownership evidence separately for incident series. Incident identifies common cause, harm is a distinct component. Foreign and domestic harms must share incident, proof of negligence is claimant-specific. One claim per claimant and event, funds scoped by event. Eligibility to limit is distinct from approval and security. Treaty classifications, adjudicated findings, aggregate volumes including affiliates, exchange rates and monetary calculations are external. Duration in complete calendar years, either limitation clock ends recovery. §41 anniversary after both deposits, no inferred ratification from publication. Six contracts passed, inclusive insurance threshold failed tonnage.

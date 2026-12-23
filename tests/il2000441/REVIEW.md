@@ -1,0 +1,1 @@
+Gazette https://fs.knesset.gov.il/11/law/11_lsr_210516.PDF compared with https://he.wikisource.org/w/index.php?oldid=2934253. External findings, approvals and classifications require evidence. Each case represents one proposed action, proceeding or record.

@@ -1,0 +1,8 @@
+define JoinLevy()
+  under "JoinLevy" if משולב_היטל(@נחל,@חיובא,@20091031)
+define JoinSupplier()
+  under "JoinSupplier" if not משולב_היטל(@ים,@חיובא,@20091031)
+define JoinAccount()
+  under "JoinAccount" if not משולב_היטל(@נחל,@חיובב,@20091031)
+define JoinSuspended()
+  under "JoinSuspended" if not משולב_היטל(@נחל,@חיובא,@20100101)

@@ -1,0 +1,163 @@
+{
+  "parts": [
+    "in01",
+    "in02",
+    "in03",
+    "in04",
+    "in05",
+    "in06",
+    "in07",
+    "in08",
+    "in09",
+    "in10",
+    "in11",
+    "in12",
+    "in13",
+    "in14",
+    "inCall",
+    "inSanction",
+    "inAid",
+    "inGov",
+    "inPension"
+  ],
+  "assemblies": {
+    "in01": {
+      "books": [
+        "in01.law"
+      ],
+      "record": "in01.cases.law",
+      "contract": "in01.contract"
+    },
+    "in02": {
+      "books": [
+        "in02.law"
+      ],
+      "record": "in02.cases.law",
+      "contract": "in02.contract"
+    },
+    "in03": {
+      "books": [
+        "in03.law"
+      ],
+      "record": "in03.cases.law",
+      "contract": "in03.contract"
+    },
+    "in04": {
+      "books": [
+        "in04.law"
+      ],
+      "record": "in04.cases.law",
+      "contract": "in04.contract"
+    },
+    "in05": {
+      "books": [
+        "in05.law"
+      ],
+      "record": "in05.cases.law",
+      "contract": "in05.contract"
+    },
+    "in06": {
+      "books": [
+        "in06.law"
+      ],
+      "record": "in06.cases.law",
+      "contract": "in06.contract"
+    },
+    "in07": {
+      "books": [
+        "in07.law"
+      ],
+      "record": "in07.cases.law",
+      "contract": "in07.contract"
+    },
+    "in08": {
+      "books": [
+        "in08.law"
+      ],
+      "record": "in08.cases.law",
+      "contract": "in08.contract"
+    },
+    "in09": {
+      "books": [
+        "in09.law"
+      ],
+      "record": "in09.cases.law",
+      "contract": "in09.contract"
+    },
+    "in10": {
+      "books": [
+        "in10.law"
+      ],
+      "record": "in10.cases.law",
+      "contract": "in10.contract"
+    },
+    "in11": {
+      "books": [
+        "in11.law"
+      ],
+      "record": "in11.cases.law",
+      "contract": "in11.contract"
+    },
+    "in12": {
+      "books": [
+        "in12.law"
+      ],
+      "record": "in12.cases.law",
+      "contract": "in12.contract"
+    },
+    "in13": {
+      "books": [
+        "in13.law"
+      ],
+      "record": "in13.cases.law",
+      "contract": "in13.contract"
+    },
+    "in14": {
+      "books": [
+        "in14.law"
+      ],
+      "record": "in14.cases.law",
+      "contract": "in14.contract"
+    },
+    "inCall": {
+      "books": [
+        "inCall-deps.law",
+        "inCall.law"
+      ],
+      "record": "inCall-merged.cases.law",
+      "contract": "inCall.contract"
+    },
+    "inSanction": {
+      "books": [
+        "inSanction-deps.law",
+        "inSanction.law"
+      ],
+      "record": "inSanction-merged.cases.law",
+      "contract": "inSanction.contract"
+    },
+    "inAid": {
+      "books": [
+        "inAid-deps.law",
+        "inAid.law"
+      ],
+      "record": "inAid-merged.cases.law",
+      "contract": "inAid.contract"
+    },
+    "inGov": {
+      "books": [
+        "inGov-deps.law",
+        "inGov.law"
+      ],
+      "record": "inGov-merged.cases.law",
+      "contract": "inGov.contract"
+    },
+    "inPension": {
+      "books": [
+        "inPension-deps.law",
+        "inPension.law"
+      ],
+      "record": "inPension-merged.cases.law",
+      "contract": "inPension.contract"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+Expected before drafting. The 5-day suspension needs the 28 February or 1 March start and actual overlap for that worker. Ten days suffice on 14 April. An unrelated dismissal may receive special permission after 60 elapsed days but a permit for another employee cannot lift the bar. Require the emergency dismissal protection for the absence exception. Distinguish 12 months, 21 days, age three, 45 days, residence warrant and unresolved consent.
+
+Gazette pages checked: SH 3525 cover and pp 544, 562–563 §5(1)–(3) through §6, official PDF and browser extraction including L847–866. SH 3513 pp 458–461 §§1,3 via PDF and archive extraction including §§179כח,179לד of National Insurance. 
+https://fs.knesset.gov.il/25/law/25_lsr_12958311.pdf
+https://fs.knesset.gov.il/25/law/25_lsr_12846807.pdf
+https://olaw.org.il/laws/law-3513.pdf
+https://olaw.org.il/laws/law-3525.pdf
+Consolidation compared to pinned mirror https://he.wikisource.org/w/index.php?oldid=3084928 CC BY-SA 4.0. Preserved schedules with form fields in plain text, listed repeals as ביטול, omitted editorial publication notices. Previous enactments remain in consolidated form. The 4 May 2026 enactment and publication amends §3(1) of the 31 March temporary statute. Used the shared event §5 in full including the printed year in (3). §6 covers other benefits. No separate correction identified.
+
+Current snapshot after amendment within 31 March 2026 through 31 March 2027. The start date can precede enactment. Assume the five-day alternative applies to either worker despite feminine singular. Calendar dates YYYYMMDD. Require evidence of extension beyond 14 April, capped 14 May. One leave interval per comparison, one employer, worker, child and relevant action per question. The record juxtaposes possible durations and starts as alternatives per query, never accumulated. Ordinary window inputs are assessed after any suspension. Special rule uses elapsed days and overlap counted only up to the tested action. Actor order employer then worker unless the evidence describes notice to the employer or the employee’s partner. Unstated facts remain open.
+
+First reading. Covers principal powers, entitlements, exclusions, protections, procedures and consequences. Regulations, medical facts, external tests, partial periods, notice contents, schedule execution, several adapted dates and union arrangements are evidence. Does not compute the full payroll, extension stacking across several intervals, every criminal route, or historical versions. Repealed slots carry no separate obligation.
+12 contracts. Substituting employer for worker on the leave order broke early, ordinary, permit and suspended. Reversing the emergency exception broke urgent.

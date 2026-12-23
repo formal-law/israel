@@ -1,0 +1,6 @@
+define fdPlantQualified()
+  under "fdPlantQualified" if גשרמזון_ייצור_מכוסה_במסלול_מלא(@צדאלף,@מזוןאלף,@אתראלף,@תיקאלף,@20250101)
+define fdPlantWrongSite()
+  under "fdPlantWrongSite" if not גשרמזון_ייצור_מכוסה_במסלול_מלא(@צדאלף,@מזוןאלף,@אתרבית,@תיקאלף,@20250101)
+define fdPlantWrongParty()
+  under "fdPlantWrongParty" if not גשרמזון_ייצור_מכוסה_במסלול_מלא(@צדבית,@מזוןאלף,@אתרבית,@תיקאלף,@20250101)

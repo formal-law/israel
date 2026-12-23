@@ -1,0 +1,6 @@
+define combinedDesertion()
+  under "combinedDesertion" if עריקה_בגדר_סמכות_משולבת(@גיל_משותף,@ראשון_משותף)
+define combinedWrongPerson()
+  under "combinedWrongPerson" if not עריקה_בגדר_סמכות_משולבת(@יעל_משותף,@ראשון_משותף)
+define combinedWrongEvent()
+  under "combinedWrongEvent" if not עריקה_בגדר_סמכות_משולבת(@גיל_משותף,@שני_משותף)

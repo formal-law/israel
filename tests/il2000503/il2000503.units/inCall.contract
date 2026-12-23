@@ -1,0 +1,6 @@
+define inCallLate()
+  under "inCallLate" if גשרביטוח_מחדל_של_בעל_רישיון(@אישאלף,@אישבית,@שיחהאלף,@ענייןבית)
+define inCallDelivered()
+  under "inCallDelivered" if not גשרביטוח_מחדל_של_בעל_רישיון(@אישאלף,@אישבית,@שיחהאלף,@ענייןאלף)
+define inCallRecipient()
+  under "inCallRecipient" if not גשרביטוח_מחדל_של_בעל_רישיון(@אישאלף,@אישגימל,@שיחהאלף,@ענייןבית)

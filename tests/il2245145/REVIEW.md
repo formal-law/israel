@@ -1,0 +1,14 @@
+First reading. The CC BY-SA 4.0 mirror at 714bd03fb8789e3d4cb096028027253a88a6d5e9 has metadata only. Hebrew transcribed from the print archive. No later corrections linked in the register.
+https://fs.knesset.gov.il/25/law/25_lsr_14001342.pdf
+https://olaw.org.il/laws/law-3539.pdf
+Gazette pages checked: SH 3539, pp. 658–660, §§1–9, printed issue, enactment note and text.
+
+Gazette pages checked: SH 3539 pp.661–741, both schedules, headers, labels and printed notes. The summary headings retain the printed word הצעת. The Comptroller's separate detailed budget beginning on p.742 falls outside this enactment. The general staff ceiling combines 97,404 and 4,254 temporary posts. The enterprise ceiling combines 39,400 and 1 temporary post. White text invisible in the printed cells remains blank.
+
+## Testing the schedules
+
+The source register is in israel/inventory/run/schedules/2245145/, including label notes and assembly-3539/addresses.tsv. The tables are reflowed in logical Hebrew order. Vertical bars separate columns. Amounts and codes keep their printed levels, with blank numeric cells preserved. Spacing, horizontal rules and repeated decorations are normalized. The operative record contains 1,011 rows including repeated summaries and 2,030 numerical entries. Each שורה is one hundred times the printed page plus the one-based position among indexed data rows on that page. A heading or a separator without numeric cells or codes does not advance the count. No double counting of levels.
+
+The questions concern government expenditure in one annual assessment. Provide cumulative amounts in shekels for each line, and staffing in half-posts. The statutory year and limits, expenditure, conditional expenditure, authority to commit, permanent and temporary staffing columns are separate. Receipt figures and summary displays compare exact printed data. An empty cell supplies no numeric authority. The section 11 summary is its sole allocation here. Use the roll-up tests for a program with the same area and section. Annual limits, regular and development allocations, and where relevant a §18(a) joint committee decision, the income evidence, and statutory variations must be checked together. A solitary line comparison cannot establish compliance with a total. The evidence inputs describe the same annual snapshot, including the calendar months elapsed from adoption. No inference about accounting accuracy, actual use, an external permission or the effectiveness of a later variation is made.
+
+146 independent named checks run on the exact ordered Hebrew clauses in bounded records. Cases include the printed upper limit and one unit above, the wrong fiscal year, exchanged parents, the ceiling of a different program, an unproved income condition, and a committee decision about another item. Mutating the annual comparison, swapping the area and section, or dropping the same-row income test failed its intended contract.

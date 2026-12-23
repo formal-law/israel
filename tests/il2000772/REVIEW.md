@@ -1,0 +1,13 @@
+https://fs.knesset.gov.il/25/law/25_lsr_1783627.pdf
+
+Shared committees Act, enacted 7 February 2023, published 9 February. Related drafts il2001091 §44, il2000414 §52, il2000633 §54 and il2000772 §59 transfer committee functions to Interior and Environmental Protection. Qualifying rent excludes relatives and specified ministry lettings. Corporate ownership, other tax statutes and regional thresholds are external. The benefits model tests gateway conditions; the indexed clawback and allocation of gains require separate amounts. Consolidated source (CC BY-SA 4.0): https://he.wikisource.org/w/index.php?oldid=2934386
+
+Gazette 3016, publication 2199304. No separate schedule or delayed operation found for this amendment. Snapshot only. Facts remain open unless explicitly supplied. No full legal review.
+Expected exemption without depreciation on private unregistered land, only for actual secured buyer after ten seller years and fifteen promised years. One building per selling company and tax snapshot, one sale, one contract per tenant, one benefit-specific reporting assessment. Counts from audited leases, completion by §265 approval, qualifying corporate title and regional order external. Gain days supplied from latest of 20070101, acquisition, permit and three years before first qualification. Positive indices and whole-year simple interest assumed. §59 changes §8(b) approvals only.
+§4(b)(1) has two separately queryable readings. Neither is selected as controlling. The open facts describe a single sale, seller tax principal and first cessation after continuous qualifying rental. Use whole calendar years, January 1 events and exactly representable integer percentages and amounts. Include a unit value of one in each numeric domain. The calculation covers positive completed years and principal before linkage and 4% interest from the end of the exemption tax year. No assumption about negative balances, rounding, partial years or refunds. A temporary independent purchaser witness failed case6.
+
+Run `python3 -B tools/draft_check.py il2000772`. The test seller qualifies for ten years and sells to א on 2017-01-01. The additional period is fifteen years. No cessation occurred on 2018-01-01 or 2019-01-01. First cessation on 2020-01-01 establishes three completed years, giving 3/15 = 20% above the 10% floor.
+
+- case11 queries יתרה_בהפחתה_מצטברת. One aggregate reduction of 20 on 100 leaves 80 and excludes 40.
+- case12 queries יתרה_בהפחתה_שנתית. Apply that same final ratio once per completed year to the original tax. Three reductions of 20 leave 40 and exclude 80.
+- case13 rejects earlier cessation dates. Both queries take building, buyer, January 1 year of cessation and proposed remaining principal in that order.

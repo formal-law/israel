@@ -1,0 +1,6 @@
+First reading from https://he.wikisource.org/w/index.php?oldid=2991771 (CC BY-SA 4.0), current consolidation only. Earlier versions remain outside this snapshot.
+https://fs.knesset.gov.il/17/law/17_lsr_300900.pdf
+Gazette pages checked: 2190 pp. 85–87 §§1–5 via rendered archive and browser text. Original issue 1997 pp. 350,367 §§3,25–26 via print archive.
+Expected before drafting: notice day 90 counts for the same company, 91 fails, missing proof open. Coastal and surface water differ. A later student cannot borrow a second institution’s application.
+§50(d,e) duplicate date fragments removed per §4(3). §3(h) restored from p.350. Incorporated amendments identified by section of this 2005 Act and target as in mirror. Their substantive operation belongs to recipient statutes. §11 repealed. Dates YYYYMMDD, inclusive unless stated, elapsed years from opening, days from publication of amendment 65, water rates in hundredths of an agora, basket changes in basis points. Each application, payment, asset, production lot, employment or appointment record identifies one object. A plant includes the relevant expansion. Qualification under other acts and compliance with revised tariff regulations are external.
+Transitions and investment election, 8 tests. Exclusive day 90 failed notice. Incorporated amendments indexed by target.

@@ -1,0 +1,2 @@
+Consolidated source https://he.wikisource.org/w/index.php?oldid=2934188 (CC BY-SA 4.0). Latest gazette https://fs.knesset.gov.il/25/law/25_lsr_6191025.pdf published 2025-04-02. Related institutional statutes are il2000157, il2000125, il2000419 and il2000735. The 2011 amendment jointly changed the Begin and Rabin institutions. External appointments, financial amounts and administrative findings require independent evidence.
+Section 1 adds chapter ג׳1 and section 35א as of publication. The school program depends on an education minister decision.

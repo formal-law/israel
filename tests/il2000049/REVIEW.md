@@ -1,0 +1,8 @@
+First reading. https://fs.knesset.gov.il/25/law/25_lsr_3739503.pdf
+Gazette pages checked: 3127 p.278 §1 rendered and extracted via https://olaw.org.il/laws/law-3127.pdf (14 Dec vote, 17 Dec 2023 publication).
+Consolidation https://he.wikisource.org/w/index.php?oldid=2974795 CC BY-SA 4.0. Prior acts and expired temporary provisions not reconstructed. Committee delegation notice and later indexed amount are editorial.
+Predictions before drafting. The same following-year report may shift once by 50 days, never 51. Another request’s approval cannot help. Missing approval remains open. A supplementary budget displaces committee cuts. At 50 votes an otherwise qualifying bill passes this hurdle, at 49 it fails, elections exempt.
+
+A budget is one fiscal year observed at one instant. A plan identifies the paired next-year package and its single convergence process. A request belongs to that process, including one exceptional occurrence. One final committee decision per reduction process. Dates are days after October 15 of the preceding year, with §7 anchor supplied externally. A bill or reservation denotes a version at one reading. Each cost observation concerns one possible fiscal year. Representatives are distinct from the transactions entrusted to them.
+External inputs include indexed annual thresholds, prior ceiling and mean growth (separate arithmetic checks, exact basis points without rounding), procedural facts under other statutes, prescribed details, and institution-specific acts. Deadline compliance does not determine validity. No historical override simulation or choice between simultaneous expenditure and deficit shortfalls. First reading only.
+Ten contracts passed. Changing <=50 to <50 failed limit and unknown in a scratch copy.

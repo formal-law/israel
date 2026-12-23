@@ -1,0 +1,4 @@
+define mcJointElection()
+  under "mcJointElection" if ימיחד_ברירתנזקאונטישה(@יםכיסויא,@יםגוף,@יםאירועא) and not ימיחד_פטורמנזקימי(@יםכיסויא,@יםגוף,@יםאירועא)
+define mcJointInterest()
+  under "mcJointInterest" if ימיחד_פטורמנזקימי(@יםכיסויא,@יםסחורה,@יםאירועא) and not ימיחד_ברירתנזקאונטישה(@יםכיסויא,@יםסחורה,@יםאירועא)

@@ -1,0 +1,6 @@
+Current-first reading, no historical reconstruction. CC BY-SA 4.0 adapted from https://he.wikisource.org/w/index.php?oldid=2935430
+https://fs.knesset.gov.il/20/law/20_lsr_323694.pdf
+Gazette pages checked: 623–624 §§1–5 via browserText L18–125 and official PDF §2. §5 retroactivity applies to §§1 and 3 only.
+
+Expect 75 of 1000 allowed and 76 excessive for ordinary German retroactive lump sum. Specific election takes priority. Require evidence of consent from the same claimant on the same claim. Missing consent undecided. Appeal day 30 included.
+One snapshot per file with one claimant, handler assignments by person and claim. Incident counts annual. Money in consistent units before applicable VAT on election fees. Inputs supply total fees across countries including expenses and adverse costs, award net of liens or fallback settlement, five-year recurring total at decision rate, adjusted foreign and regulatory ceilings and interest-inclusive incremental recovery. Distinct decisions with elapsed days measured from service when absent. Handler substituted for claimant fails secret. Foreign-handler actions included in ordinary action inputs. External judgments on dignity offences, eligibility under foreign law, Swiss discovery, protected religious representation and disciplinary findings.

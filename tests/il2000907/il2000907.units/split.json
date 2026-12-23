@@ -1,0 +1,152 @@
+{
+  "parts": [
+    "mu01",
+    "mu02",
+    "mu03",
+    "mu04",
+    "mu05",
+    "mu06",
+    "mu07",
+    "mu08",
+    "mu09",
+    "mu09b",
+    "mu09c",
+    "mu10",
+    "mu11",
+    "mu12",
+    "mu13",
+    "mu14",
+    "muSolar",
+    "muReport"
+  ],
+  "assemblies": {
+    "mu01": {
+      "books": [
+        "mu01.law"
+      ],
+      "record": "mu01.cases.law",
+      "contract": "mu01.contract"
+    },
+    "mu02": {
+      "books": [
+        "mu02.law"
+      ],
+      "record": "mu02.cases.law",
+      "contract": "mu02.contract"
+    },
+    "mu03": {
+      "books": [
+        "mu03.law"
+      ],
+      "record": "mu03.cases.law",
+      "contract": "mu03.contract"
+    },
+    "mu04": {
+      "books": [
+        "mu04.law"
+      ],
+      "record": "mu04.cases.law",
+      "contract": "mu04.contract"
+    },
+    "mu05": {
+      "books": [
+        "mu05.law"
+      ],
+      "record": "mu05.cases.law",
+      "contract": "mu05.contract"
+    },
+    "mu06": {
+      "books": [
+        "mu06.law"
+      ],
+      "record": "mu06.cases.law",
+      "contract": "mu06.contract"
+    },
+    "mu07": {
+      "books": [
+        "mu07.law"
+      ],
+      "record": "mu07.cases.law",
+      "contract": "mu07.contract"
+    },
+    "mu08": {
+      "books": [
+        "mu08.law"
+      ],
+      "record": "mu08.cases.law",
+      "contract": "mu08.contract"
+    },
+    "mu09": {
+      "books": [
+        "mu09.law"
+      ],
+      "record": "mu09.cases.law",
+      "contract": "mu09.contract"
+    },
+    "mu09b": {
+      "books": [
+        "mu09b.law"
+      ],
+      "record": "mu09b.cases.law",
+      "contract": "mu09b.contract"
+    },
+    "mu09c": {
+      "books": [
+        "mu09c.law"
+      ],
+      "record": "mu09c.cases.law",
+      "contract": "mu09c.contract"
+    },
+    "mu10": {
+      "books": [
+        "mu10.law"
+      ],
+      "record": "mu10.cases.law",
+      "contract": "mu10.contract"
+    },
+    "mu11": {
+      "books": [
+        "mu11.law"
+      ],
+      "record": "mu11.cases.law",
+      "contract": "mu11.contract"
+    },
+    "mu12": {
+      "books": [
+        "mu12.law"
+      ],
+      "record": "mu12.cases.law",
+      "contract": "mu12.contract"
+    },
+    "mu13": {
+      "books": [
+        "mu13.law"
+      ],
+      "record": "mu13.cases.law",
+      "contract": "mu13.contract"
+    },
+    "mu14": {
+      "books": [
+        "mu14.law"
+      ],
+      "record": "mu14.cases.law",
+      "contract": "mu14.contract"
+    },
+    "muSolar": {
+      "books": [
+        "muSolar-deps.law",
+        "muSolar.law"
+      ],
+      "record": "muSolar-merged.cases.law",
+      "contract": "muSolar.contract"
+    },
+    "muReport": {
+      "books": [
+        "muReport-deps.law",
+        "muReport.law"
+      ],
+      "record": "muReport-merged.cases.law",
+      "contract": "muReport.contract"
+    }
+  }
+}

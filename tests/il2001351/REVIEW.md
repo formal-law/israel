@@ -1,0 +1,4 @@
+First reading. ספר החוקים 236, עמ׳ 4 https://fs.knesset.gov.il/3/law/3_lsr_206292.TIF
+Gazette pages checked: 236 pp4,13–14 title, passage, §61 and savings, rendered https://olaw.org.il/laws/law-0236.pdf
+Mirror https://he.wikisource.org/w/index.php?oldid=2934466 CC BY-SA 4.0. Earlier 6002/2002157 binding 51465 series 6078 supplement 1 issue 1097 p29 1941-05-10 https://fs.knesset.gov.il/0/law/0_lsr_561707.PDF not separately reconstructed. Ministerial succession follows mirror under 1948 notice p22. Long title retained with caption. Each regulation denotes one proposed provision or saved provision, at a single assessment date. A parcel must match that provision. Expect inspection anywhere, grazing only in special zone, no immunity for unrelated conduct, saved old regulation despite narrower name, open compliance.
+Mutation in temporary copy: אזור_מיוחד(ק) וגם -> אזור_מיוחד(@הר) וגם -> wrongLand

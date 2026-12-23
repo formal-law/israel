@@ -1,0 +1,8 @@
+define addressProtected()
+  under "shelter blocks disclosure" if not חיבור_צו_כתובת(@חיבור_תיק,@חיבור_חייב,@חיבור_מרשם,@חיבור_מוגן,@20261219)
+define addressDepends()
+  under "same finding" if (חיבור_צו_כתובת(@חיבור_חסר,@חיבור_חייב,@חיבור_מרשם,@חיבור_הליך,@20261219) and מידע_בסיס_מען(@חיבור_חסר,@חיבור_חייב)) or (not חיבור_צו_כתובת(@חיבור_חסר,@חיבור_חייב,@חיבור_מרשם,@חיבור_הליך,@20261219) and not מידע_בסיס_מען(@חיבור_חסר,@חיבור_חייב))
+define addressCorrectFile()
+  under "registrar finding" if חיבור_צו_כתובת(@חיבור_תיק,@חיבור_חייב,@חיבור_מרשם,@חיבור_הליך,@20261219)
+define addressWrongFile()
+  under "finding belongs to different file" if not חיבור_צו_כתובת(@חיבור_אחר,@חיבור_חייב,@חיבור_מרשם,@חיבור_הליך,@20261219)

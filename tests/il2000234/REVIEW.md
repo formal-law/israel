@@ -1,0 +1,15 @@
+# Privacy
+Gazette pages checked: issue 3287 cover, pp1430–1489 §§1–38 and pp1495–1496 §§74–77 by local PDF text, rendered p1495 for commencement. Checked inserted blocks against the gazette by Hebrew substring comparison including schedules. Reflowed marginal headings, table columns and punctuation. Base statutory sums precede indexation. The delayed police clause appears in the amendment only. No order deferring its 14 August 2028 start assumed. Original §§33–34 made changes to the tort and criminal procedure enactments identified in the text. Earlier amendments and §§39–73 affecting other acts are separate.
+ 
+Expected before coding
+* Crossing 10,000 in the commercial list triggers registration. Sensitive records alone require over 100,000 for notice. Exclude personal nonbusiness collections. An application with suspended time must wait until sixty active days.
+* A different controller cannot authorize this processing. A separate consent must concern this publication. Keep missing authorization open. A trivial act cannot found proceedings.
+* Check table columns by security tier, the repeated penalty window, aggregate reductions and the two turnover boundaries. A secret police database stays excluded after ordinary police supervision begins.
+
+https://fs.knesset.gov.il/25/law/25_lsr_4810658.pdf
+
+[Pinned mirror](https://he.wikisource.org/w/index.php?oldid=3088207), CC BY-SA 4.0. Current first reading only.
+
+Each record covers a snapshot with one pending application per collection, one act per transmission, and one decision per enforcement stage. Party order follows the rule signature. In particular the authorizing controller, processor, collection and act are ordered in that sequence. Information subjects, requesters and agents retain separate roles. Dates use YYYYMMDD. Durations are elapsed whole statutory units including any given exclusions, with the end of the last day treated as expiry. Amounts are base shekels. Annual index changes and monthly §29א adjustments, aggregate counts, applicable regulations, delegated thresholds, reasonableness, adjudicated facts and statutory cross-references require evidence. Base sums cover the 29 security rows. Columns are individual, basic, medium and high coded 1 through 4. High prevails in overlapping classifications. The 100-authorizations or 100,000-person condition is applied to both commercial and sensitive categories. The four officer defects in §23כה(d) are read as distinct grounds. Repealed references locate replacement rules without preserving historical offences. The delayed police date assumes no effective extension. Security-body membership differs from the §19 immunity list. The foreign-residence referral in §14 is read as referring to the controller.
+
+Twenty contracts passed. Replacing the authorization grantor by an independent witness in a temporary copy failed WrongController. Synthetic threshold inputs test individual formulas and are independent of the monetary outputs. Open consent evidence is tested by implication.

@@ -1,0 +1,6 @@
+Consolidation: https://he.wikisource.org/w/index.php?oldid=3037607 (CC BY-SA 4.0). Gazette: https://fs.knesset.gov.il/25/law/25_lsr_14184818.pdf. Scope: §§16, 18. The qualification to section 4 binds from 1 January 2027. Representation under the preceding rule continues until then. Sections 19–20 of the amending Act govern the Attorney General’s powers and a government appointments decision. Other enactments, plans, and notice dates require independent records.
+
+Require final judgment, specified land, sufficient plan, notice to the actual debtor, 21 days inclusive and 25% inclusive. Representation changes on 2027-01-01.
+
+One civil proceeding per judgment and execution occasion, one selected litigant and one judgment debtor per tested award. The court, selected-party, notice, judgment parcel, date and measured percentage lists are complete fixtures. External status, designation and representation are open. §6א project coverage uses basis points of the entire plan and a designation on that parcel under the same plan. The representation date follows the enactment qualification in the earlier review. Other procedural and transitional duties remain proceeding-specific.
+Eleven checks passed. A 20-day minimum failed example6 and identity1. Allowing 2499 basis points failed identity0. The opposing party substituted as defendant failed identity2.

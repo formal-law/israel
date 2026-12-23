@@ -1,0 +1,8 @@
+define unresolvedIncome()
+  under "unresolvedIncome" if (פירוט_מותנית_ראשונה(@2026,@66503,@1829000) and תנאי_הכנסה(@66503)) or (not פירוט_מותנית_ראשונה(@2026,@66503,@1829000) and not תנאי_הכנסה(@66503))
+define incomeMissing()
+  under "incomeMissing" if not פירוט_מותנית_ראשונה(@2026,@67906,@22000000000)
+define otherDefenseItem()
+  under "otherDefenseItem" if not פירוט_הוצאה_ראשונה(@2026,@67903,@50404922000)
+define combined()
+  under "combined" if (הוצאה_והוצאה_מותנית_באותה_שורה(@2026,@66503,@1829000,@1829000) and תנאי_הכנסה(@66503)) or (not הוצאה_והוצאה_מותנית_באותה_שורה(@2026,@66503,@1829000,@1829000) and not תנאי_הכנסה(@66503))

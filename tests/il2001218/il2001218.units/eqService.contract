@@ -1,0 +1,6 @@
+define serviceDenied()
+  under "serviceDenied" if שוחיבור_הפליה_בשירות_בתוספת(@אדםראשוןשו,@גוףראשוןשו,@שירותראשוןשו,@אירועראשוןשו)
+define serviceOther()
+  under "serviceOther" if not שוחיבור_הפליה_בשירות_בתוספת(@אדםשנישו,@גוףראשוןשו,@שירותראשוןשו,@אירועראשוןשו)
+define serviceException()
+  under "serviceException" if not שוחיבור_הפליה_בשירות_בתוספת(@אדםראשוןשו,@גוףראשוןשו,@שירותראשוןשו,@אירועשנישו)

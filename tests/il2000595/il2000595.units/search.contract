@@ -1,0 +1,6 @@
+define jointSearch()
+  under "jointSearch" if חיפוש_מאושר_בעדים_משולב(@גיל_משותף,@ראשון_משותף,@20270630)
+define jointWitness()
+  under "jointWitness" if עילה_מאושרת_צבז(@גיל_משותף,@שני_משותף,@20270630) and not חיפוש_מאושר_בעדים_משולב(@גיל_משותף,@שני_משותף,@20270630)
+define jointGap()
+  under "jointGap" if not חיפוש_מאושר_בעדים_משולב(@גיל_משותף,@ראשון_משותף,@20260701)

@@ -1,0 +1,6 @@
+define muSolarOverride()
+  under "muSolarOverride" if עירפסייגלהיטלכביש(@עירצפון,@עיריעל,@עירמסמךאחד,@עירסלוח,@עירבית,@20260601)
+define muSolarEarly()
+  under "muSolarEarly" if not עירפסייגלהיטלכביש(@עירצפון,@עיריעל,@עירמסמךאחד,@עירסלוח,@עירבית,@20260531)
+define muSolarPerson()
+  under "muSolarPerson" if not עירפסייגלהיטלכביש(@עירצפון,@עיראורי,@עירמסמךאחד,@עירסלוח,@עירבית,@20260601)

@@ -1,0 +1,177 @@
+{
+  "parts": [
+    "m01",
+    "m02",
+    "m03",
+    "m04",
+    "m05",
+    "m06",
+    "m07",
+    "m08",
+    "m09",
+    "m10",
+    "m11",
+    "m12",
+    "m13",
+    "m14",
+    "m15",
+    "m16",
+    "m17",
+    "m18",
+    "charge",
+    "absence",
+    "search"
+  ],
+  "assemblies": {
+    "m01": {
+      "books": [
+        "m01.law"
+      ],
+      "record": "m01.cases.law",
+      "contract": "m01.contract"
+    },
+    "m02": {
+      "books": [
+        "m02.law"
+      ],
+      "record": "m02.cases.law",
+      "contract": "m02.contract"
+    },
+    "m03": {
+      "books": [
+        "m03.law"
+      ],
+      "record": "m03.cases.law",
+      "contract": "m03.contract"
+    },
+    "m04": {
+      "books": [
+        "m04.law"
+      ],
+      "record": "m04.cases.law",
+      "contract": "m04.contract"
+    },
+    "m05": {
+      "books": [
+        "m05.law"
+      ],
+      "record": "m05.cases.law",
+      "contract": "m05.contract"
+    },
+    "m06": {
+      "books": [
+        "m06.law"
+      ],
+      "record": "m06.cases.law",
+      "contract": "m06.contract"
+    },
+    "m07": {
+      "books": [
+        "m07.law"
+      ],
+      "record": "m07.cases.law",
+      "contract": "m07.contract"
+    },
+    "m08": {
+      "books": [
+        "m08.law"
+      ],
+      "record": "m08.cases.law",
+      "contract": "m08.contract"
+    },
+    "m09": {
+      "books": [
+        "m09.law"
+      ],
+      "record": "m09.cases.law",
+      "contract": "m09.contract"
+    },
+    "m10": {
+      "books": [
+        "m10.law"
+      ],
+      "record": "m10.cases.law",
+      "contract": "m10.contract"
+    },
+    "m11": {
+      "books": [
+        "m11.law"
+      ],
+      "record": "m11.cases.law",
+      "contract": "m11.contract"
+    },
+    "m12": {
+      "books": [
+        "m12.law"
+      ],
+      "record": "m12.cases.law",
+      "contract": "m12.contract"
+    },
+    "m13": {
+      "books": [
+        "m13.law"
+      ],
+      "record": "m13.cases.law",
+      "contract": "m13.contract"
+    },
+    "m14": {
+      "books": [
+        "m14.law"
+      ],
+      "record": "m14.cases.law",
+      "contract": "m14.contract"
+    },
+    "m15": {
+      "books": [
+        "m15.law"
+      ],
+      "record": "m15.cases.law",
+      "contract": "m15.contract"
+    },
+    "m16": {
+      "books": [
+        "m16.law"
+      ],
+      "record": "m16.cases.law",
+      "contract": "m16.contract"
+    },
+    "m17": {
+      "books": [
+        "m17.law"
+      ],
+      "record": "m17.cases.law",
+      "contract": "m17.contract"
+    },
+    "m18": {
+      "books": [
+        "m18.law"
+      ],
+      "record": "m18.cases.law",
+      "contract": "m18.contract"
+    },
+    "charge": {
+      "books": [
+        "charge-deps.law",
+        "charge.law"
+      ],
+      "record": "charge-merged.cases.law",
+      "contract": "charge.contract"
+    },
+    "absence": {
+      "books": [
+        "absence-deps.law",
+        "absence.law"
+      ],
+      "record": "absence-merged.cases.law",
+      "contract": "absence.contract"
+    },
+    "search": {
+      "books": [
+        "search-deps.law",
+        "search.law"
+      ],
+      "record": "search-merged.cases.law",
+      "contract": "search.contract"
+    }
+  }
+}

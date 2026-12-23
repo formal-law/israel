@@ -1,0 +1,23 @@
+{
+  "parts": [
+    "throughForm",
+    "rest"
+  ],
+  "assemblies": {
+    "throughForm": {
+      "books": [
+        "throughForm.law"
+      ],
+      "record": "throughForm.cases.law",
+      "contract": "throughForm.contract"
+    },
+    "rest": {
+      "books": [
+        "throughForm.law",
+        "rest.law"
+      ],
+      "record": "rest.cases.law",
+      "contract": "rest.contract"
+    }
+  }
+}

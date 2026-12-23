@@ -1,0 +1,42 @@
+# A reading of Remedies §§3, 10 and 22(b) and Lease and Loan §28.
+# Only the two specific exclusions are under study. The facts separately
+# fix the applicability of the general law to the underlying breach.
+type Reference = enforcement, damages
+type Version = loan_a, loan_b
+type Provision = s3, s10, s28a, s28b
+type Instrument = Remedies, Lease
+type Jurisdiction = IL
+type Authority = statute
+assume cites(@enforcement,@s3) and cites(@damages,@s10)
+assume belongs(@s3,@Remedies) and belongs(@s10,@Remedies)
+assume belongs(@s28a,@Lease) and belongs(@s28b,@Lease)
+assume text_of(@loan_a,@s28a) and text_of(@loan_b,@s28b)
+assume every q:Reference (reach(q,@other_instrument) and accepts(q,@IL,@statute) and not some d:Date (issued_before(q,d)))
+
+# One matter per Remedies file. Both questions use the same correspondence.
+input file(תרופות.מקרה,Matter) closed
+assume every y:תרופות.מקרה (count m:Matter (file(y,m)) = 1)
+assume every m:Matter (count y:תרופות.מקרה (file(y,m)) = 1)
+input same_breach(Matter,שכירות.מקרה) open
+input all_agreements(Matter) closed
+define bar(q:Reference,x:שכירות.מקרה)
+  under "28a Loan nonconformity and knowledge proviso" if q = @damages and שכירות.שלילת_פיצויים(x)
+  under "28b Breach of loan" if q = @enforcement and שכירות.שלילת_אכיפה(x)
+input unlisted_loan(Matter) open
+input unlisted_damages_bar(Matter) open
+define other_bar(q:Reference,m:Matter)
+  under "Another loan" if unlisted_loan(m) and (q = @enforcement or (q = @damages and unlisted_damages_bar(m)))
+
+# A missing interpretation matters only for the relevant provision in force.
+define applicable_text(q:Reference,v:Version,m:Matter)
+  under "3 Enforcement" if eligible(q,v,m) and q = @enforcement and v = @loan_b
+  under "10 Damages" if eligible(q,v,m) and q = @damages and v = @loan_a
+input has_test(Reference,Version) closed
+define implemented(q:Reference,v:Version,m:Matter)
+  under "Interpretation supplied" if applicable_text(q,v,m) and has_test(q,v)
+define responds(q:Reference,v:Version,m:Matter)
+  under "Applicable bar on the same breach" if applicable_text(q,v,m) and agreement.answer(q,m)
+define תרופות.נשללה_אכיפה_בדין_מיוחד(y:תרופות.מקרה)
+  under "22b Enforcement only" for m:Matter if file(y,m) and ref.found(@enforcement,m)
+define תרופות.נשללו_פיצויים_בדין_מיוחד(y:תרופות.מקרה)
+  under "22b Damages only" for m:Matter if file(y,m) and ref.found(@damages,m)

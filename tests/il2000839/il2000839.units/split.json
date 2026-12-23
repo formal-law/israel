@@ -1,0 +1,194 @@
+{
+  "parts": [
+    "fd01",
+    "fd02",
+    "fd03",
+    "fd04",
+    "fd05",
+    "fd06",
+    "fd07",
+    "fd08",
+    "fd09",
+    "fd10",
+    "fd11",
+    "fd12",
+    "fd13",
+    "fd14",
+    "fd15",
+    "fd16",
+    "fd17",
+    "fd18",
+    "fd19",
+    "fdDate",
+    "fdPlant",
+    "fdImport",
+    "fdFine"
+  ],
+  "assemblies": {
+    "fd01": {
+      "books": [
+        "fd01.law"
+      ],
+      "record": "fd01.cases.law",
+      "contract": "fd01.contract"
+    },
+    "fd02": {
+      "books": [
+        "fd02.law"
+      ],
+      "record": "fd02.cases.law",
+      "contract": "fd02.contract"
+    },
+    "fd03": {
+      "books": [
+        "fd03.law"
+      ],
+      "record": "fd03.cases.law",
+      "contract": "fd03.contract"
+    },
+    "fd04": {
+      "books": [
+        "fd04.law"
+      ],
+      "record": "fd04.cases.law",
+      "contract": "fd04.contract"
+    },
+    "fd05": {
+      "books": [
+        "fd05.law"
+      ],
+      "record": "fd05.cases.law",
+      "contract": "fd05.contract"
+    },
+    "fd06": {
+      "books": [
+        "fd06.law"
+      ],
+      "record": "fd06.cases.law",
+      "contract": "fd06.contract"
+    },
+    "fd07": {
+      "books": [
+        "fd07.law"
+      ],
+      "record": "fd07.cases.law",
+      "contract": "fd07.contract"
+    },
+    "fd08": {
+      "books": [
+        "fd08.law"
+      ],
+      "record": "fd08.cases.law",
+      "contract": "fd08.contract"
+    },
+    "fd09": {
+      "books": [
+        "fd09.law"
+      ],
+      "record": "fd09.cases.law",
+      "contract": "fd09.contract"
+    },
+    "fd10": {
+      "books": [
+        "fd10.law"
+      ],
+      "record": "fd10.cases.law",
+      "contract": "fd10.contract"
+    },
+    "fd11": {
+      "books": [
+        "fd11.law"
+      ],
+      "record": "fd11.cases.law",
+      "contract": "fd11.contract"
+    },
+    "fd12": {
+      "books": [
+        "fd12.law"
+      ],
+      "record": "fd12.cases.law",
+      "contract": "fd12.contract"
+    },
+    "fd13": {
+      "books": [
+        "fd13.law"
+      ],
+      "record": "fd13.cases.law",
+      "contract": "fd13.contract"
+    },
+    "fd14": {
+      "books": [
+        "fd14.law"
+      ],
+      "record": "fd14.cases.law",
+      "contract": "fd14.contract"
+    },
+    "fd15": {
+      "books": [
+        "fd15.law"
+      ],
+      "record": "fd15.cases.law",
+      "contract": "fd15.contract"
+    },
+    "fd16": {
+      "books": [
+        "fd16.law"
+      ],
+      "record": "fd16.cases.law",
+      "contract": "fd16.contract"
+    },
+    "fd17": {
+      "books": [
+        "fd17.law"
+      ],
+      "record": "fd17.cases.law",
+      "contract": "fd17.contract"
+    },
+    "fd18": {
+      "books": [
+        "fd18.law"
+      ],
+      "record": "fd18.cases.law",
+      "contract": "fd18.contract"
+    },
+    "fd19": {
+      "books": [
+        "fd19.law"
+      ],
+      "record": "fd19.cases.law",
+      "contract": "fd19.contract"
+    },
+    "fdDate": {
+      "books": [
+        "fdDate-deps.law",
+        "fdDate.law"
+      ],
+      "record": "fdDate-merged.cases.law",
+      "contract": "fdDate.contract"
+    },
+    "fdPlant": {
+      "books": [
+        "fdPlant-deps.law",
+        "fdPlant.law"
+      ],
+      "record": "fdPlant-merged.cases.law",
+      "contract": "fdPlant.contract"
+    },
+    "fdImport": {
+      "books": [
+        "fdImport-deps.law",
+        "fdImport.law"
+      ],
+      "record": "fdImport-merged.cases.law",
+      "contract": "fdImport.contract"
+    },
+    "fdFine": {
+      "books": [
+        "fdFine-deps.law",
+        "fdFine.law"
+      ],
+      "record": "fdFine-merged.cases.law",
+      "contract": "fdFine.contract"
+    }
+  }
+}

@@ -1,0 +1,1 @@
+Current transcription: https://he.wikisource.org/w/index.php?oldid=2935719 (CC BY-SA 4.0). Gazette: https://fs.knesset.gov.il/14/law/14_lsr_211645.PDF. Enacted 1997-12-22, published 1997-12-28. All five amending sections apply at publication. Prior emergency-service declarations survive. Proof, appointment and interest are external case findings.

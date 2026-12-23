@@ -1,0 +1,6 @@
+define reachYes()
+  under "reachYes" if זיקה_חלקקבוצה(@תחולה_ב,@תחולה_ג,@תחולה_ש)
+define reachNo()
+  under "reachNo" if not זיקה_חלקקבוצה(@תחולה_ב,@תחולה_ט,@תחולה_ש)
+define reachParent()
+  under "reachParent" if not זיקה_בחירתמשתתפת(@תחולה_א,@תחולה_ג,@תחולה_ש)

@@ -1,0 +1,13 @@
+Consolidated text from https://he.wikisource.org/w/index.php?oldid=2933979 (CC BY-SA 4.0), mirror 714bd03fb8789e3d4cb096028027253a88a6d5e9. Formatting and editorial annotations removed. Schedule includes subordinate updates as transcribed. The editorial reference to the 1992 regulations is not statutory text.
+
+Latest parent amendment verified against https://fs.knesset.gov.il/25/law/25_lsr_1783627.pdf §15, enacted 7 February 2023 and published 9 February. Health Committee approval in §11(b) applies to the Health Minister's regulations and orders. Compare §§22 and 38 of the same publication. These other amendments concern tobacco reporting and epinephrine. The temporary chapter is separate.
+
+The definition of committee in §1 cites §4 although appointment appears in §3. Retain the text and read these together. Preserve the reference in §6 to the former National Insurance Law. The underlying tests, causation findings, policy terms and regulations are external. A case concerns one vaccination, injury, applicant, claim or proposed instrument as appropriate. Historical schedule membership and the terms of earlier policies need separate reconstruction.
+
+Register link 6000/2125265 is a non-bill binding. Its identity and effect could not be confirmed through the register endpoint. Keep it unmatched in the inventory. Only the 2023 amendment is attributed to the legislative event. The consolidated schedule follows the mirror, including its seventh item, without assigning a separate instrument to this link.
+
+## Second reading
+
+Expected from §§1–11 before choosing the record. Coverage follows the actual recipient or a contact of that recipient from 5 December 1989 inclusive, excluding treatment. The same injury, person, claim and decision matter. Payment follows the insurer and policy, and an election bars only the same filer's other route for the same injury. An approval cannot travel across instruments.
+
+Adapted the insurance pilot to the original eight expectations. The one-case assumption above is superseded. Each administration and injury has one subject, a claim one route, and a decision links a committee to the submitted claim. Contact applies during this assessment. §7 filing facts are prior filings. בירור and נפגע_נבדק select the party and injury asked about. ערעור occurs in distinct decision and proposal domains. The closed selectors merely choose questions. Unique classifications are exhaustive within this record. Expertise, causation, the §61 criteria, policy consequences and schedule history remain external. Hearing evidence is open and procedure flaws are not assumed to invalidate findings. 33 contracts verified. Fixing the contact recipient to Dana failed role_wrong_recipient. Excluding 19891205 failed role_contact.

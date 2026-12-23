@@ -1,0 +1,6 @@
+define wrongSigner()
+  under "wrongSigner" if פסול_לרישום(@מפה)
+define notice()
+  under "notice" if הודעה_מספקת(@יחיד_קרקע,@יחיד_מדידה,@24) and not הודעה_מספקת(@יחיד_קרקע,@יחיד_מדידה,@23)
+define open()
+  under "open" if not חתם(@דן,@חסר) or מוכשר(@חסר)

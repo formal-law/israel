@@ -1,0 +1,66 @@
+{
+  "150222": {
+    "listed": [
+      "1963-08-15",
+      404,
+      140
+    ],
+    "printed": [
+      "1963-08-16",
+      404,
+      140
+    ],
+    "source": "https://fs.knesset.gov.il/5/law/5_lsr_206354.TIF",
+    "archive": "https://olaw.org.il/laws/law-0404.pdf",
+    "pdfHash": "af3643e55952bd9f4addee92db0a4d302dd4b77e9fe7ed6a0b70d333aa2608cc",
+    "reason": "The cover and p.140 both print 16 August 1963."
+  },
+  "2006828": {
+    "listed": [
+      "2016-12-22",
+      2589,
+      28
+    ],
+    "printed": [
+      "2016-12-22",
+      2589,
+      38
+    ],
+    "source": "https://fs.knesset.gov.il/20/law/20_lsr_365886.pdf",
+    "archive": "https://olaw.org.il/laws/law-2589.pdf",
+    "pdfHash": "f5a50c41f33127666e2ad2469b693b256a35a3777b3bcdf6d03bd9992be8efda",
+    "reason": "The contents and first printed page agree on 38."
+  },
+  "488221": {
+    "listed": [
+      "2014-02-10",
+      2431,
+      283
+    ],
+    "printed": [
+      "2014-02-10",
+      2431,
+      284
+    ],
+    "source": "https://fs.knesset.gov.il/19/law/19_lsr_301597.pdf",
+    "archive": "https://olaw.org.il/laws/law-2431.pdf",
+    "pdfHash": "bc06798cd225aba1d91a5b8595c211a7ab41b5911be1acea87e2a74fdb818954",
+    "reason": "The preceding law ends on p.283. The organic produce amendment starts and ends on p.284, PDF leaf 4."
+  },
+  "121097": {
+    "listed": [
+      "2007-03-28",
+      2090,
+      156
+    ],
+    "printed": [
+      "2007-03-28",
+      2090,
+      158
+    ],
+    "source": "https://fs.knesset.gov.il/17/law/17_lsr_300018.pdf",
+    "archive": "https://olaw.org.il/laws/law-2090.pdf",
+    "pdfHash": "6f177986c0639a86e0e39912367976dda094079bab268fe4adbdc3e2061e4552",
+    "reason": "The cover lists the second act at 156. It starts under the signatures of the first act on printed page 158, PDF leaf 2."
+  }
+}

@@ -1,0 +1,8 @@
+define ecPensionStart()
+  under "effective" if תקגשר_קנס_לאחר_אי_השלמה(@ניר,@2018,@20191201)
+define ecPensionOther()
+  under "actor" if not תקגשר_קנס_לאחר_אי_השלמה(@גל,@2018,@20191201)
+define ecPensionEarly()
+  under "before" if not תקגשר_קנס_לאחר_אי_השלמה(@ניר,@2018,@20191130)
+define ecPensionTaxYear()
+  under "previous" if not תקגשר_קנס_לאחר_אי_השלמה(@ניר,@2017,@20191201)

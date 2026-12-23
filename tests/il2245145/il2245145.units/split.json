@@ -1,0 +1,302 @@
+{
+  "parts": [
+    "body",
+    "line01",
+    "line02",
+    "line03",
+    "line04",
+    "line05",
+    "line06",
+    "line07",
+    "line08",
+    "line09",
+    "line10",
+    "line11",
+    "line12",
+    "line13",
+    "line14",
+    "line15",
+    "line16",
+    "line17",
+    "line18",
+    "parent1",
+    "parent2",
+    "bridge1",
+    "bridge2",
+    "bridge3",
+    "bridge4",
+    "bridge5",
+    "bridge6",
+    "bridge7",
+    "bridge8",
+    "bridge9",
+    "conditional"
+  ],
+  "assemblies": {
+    "body": {
+      "books": [
+        "body.law"
+      ],
+      "record": "body.cases.law",
+      "contract": "body.contract"
+    },
+    "line01": {
+      "books": [
+        "deps.law",
+        "line01.law"
+      ],
+      "record": "line01.cases.law",
+      "contract": "line01.contract"
+    },
+    "line02": {
+      "books": [
+        "deps.law",
+        "line02.law"
+      ],
+      "record": "line02.cases.law",
+      "contract": "line02.contract"
+    },
+    "line03": {
+      "books": [
+        "deps.law",
+        "line03.law"
+      ],
+      "record": "line03.cases.law",
+      "contract": "line03.contract"
+    },
+    "line04": {
+      "books": [
+        "deps.law",
+        "line04.law"
+      ],
+      "record": "line04.cases.law",
+      "contract": "line04.contract"
+    },
+    "line05": {
+      "books": [
+        "deps.law",
+        "line05.law"
+      ],
+      "record": "line05.cases.law",
+      "contract": "line05.contract"
+    },
+    "line06": {
+      "books": [
+        "deps.law",
+        "line06.law"
+      ],
+      "record": "line06.cases.law",
+      "contract": "line06.contract"
+    },
+    "line07": {
+      "books": [
+        "deps.law",
+        "line07.law"
+      ],
+      "record": "line07.cases.law",
+      "contract": "line07.contract"
+    },
+    "line08": {
+      "books": [
+        "deps.law",
+        "line08.law"
+      ],
+      "record": "line08.cases.law",
+      "contract": "line08.contract"
+    },
+    "line09": {
+      "books": [
+        "deps.law",
+        "line09.law"
+      ],
+      "record": "line09.cases.law",
+      "contract": "line09.contract"
+    },
+    "line10": {
+      "books": [
+        "deps.law",
+        "line10.law"
+      ],
+      "record": "line10.cases.law",
+      "contract": "line10.contract"
+    },
+    "line11": {
+      "books": [
+        "deps.law",
+        "line11.law"
+      ],
+      "record": "line11.cases.law",
+      "contract": "line11.contract"
+    },
+    "line12": {
+      "books": [
+        "deps.law",
+        "line12.law"
+      ],
+      "record": "line12.cases.law",
+      "contract": "line12.contract"
+    },
+    "line13": {
+      "books": [
+        "deps.law",
+        "line13.law"
+      ],
+      "record": "line13.cases.law",
+      "contract": "line13.contract"
+    },
+    "line14": {
+      "books": [
+        "deps.law",
+        "line14.law"
+      ],
+      "record": "line14.cases.law",
+      "contract": "line14.contract"
+    },
+    "line15": {
+      "books": [
+        "deps.law",
+        "line15.law"
+      ],
+      "record": "line15.cases.law",
+      "contract": "line15.contract"
+    },
+    "line16": {
+      "books": [
+        "deps.law",
+        "line16.law"
+      ],
+      "record": "line16.cases.law",
+      "contract": "line16.contract"
+    },
+    "line17": {
+      "books": [
+        "deps.law",
+        "line17.law"
+      ],
+      "record": "line17.cases.law",
+      "contract": "line17.contract"
+    },
+    "line18": {
+      "books": [
+        "deps.law",
+        "line18.law"
+      ],
+      "record": "line18.cases.law",
+      "contract": "line18.contract"
+    },
+    "parent1": {
+      "books": [
+        "parent1.law"
+      ],
+      "record": "parent1.cases.law",
+      "contract": "parent1.contract"
+    },
+    "parent2": {
+      "books": [
+        "parent2.law"
+      ],
+      "record": "parent2.cases.law",
+      "contract": "parent2.contract"
+    },
+    "bridge1": {
+      "books": [
+        "annual.law",
+        "line05.law",
+        "parent1.law",
+        "bridge1.law"
+      ],
+      "record": "bridge1.cases.law",
+      "contract": "bridge1.contract"
+    },
+    "bridge2": {
+      "books": [
+        "annual.law",
+        "line07.law",
+        "parent1.law",
+        "bridge2.law"
+      ],
+      "record": "bridge2.cases.law",
+      "contract": "bridge2.contract"
+    },
+    "bridge3": {
+      "books": [
+        "annual.law",
+        "line08.law",
+        "parent1.law",
+        "bridge3.law"
+      ],
+      "record": "bridge3.cases.law",
+      "contract": "bridge3.contract"
+    },
+    "bridge4": {
+      "books": [
+        "annual.law",
+        "line06.law",
+        "parent1.law",
+        "bridge4.law"
+      ],
+      "record": "bridge4.cases.law",
+      "contract": "bridge4.contract"
+    },
+    "bridge5": {
+      "books": [
+        "annual.law",
+        "line09.law",
+        "parent1.law",
+        "bridge5.law"
+      ],
+      "record": "bridge5.cases.law",
+      "contract": "bridge5.contract"
+    },
+    "bridge6": {
+      "books": [
+        "annual.law",
+        "line14.law",
+        "parent2.law",
+        "bridge6.law"
+      ],
+      "record": "bridge6.cases.law",
+      "contract": "bridge6.contract"
+    },
+    "bridge7": {
+      "books": [
+        "annual.law",
+        "line18.law",
+        "parent2.law",
+        "bridge7.law"
+      ],
+      "record": "bridge7.cases.law",
+      "contract": "bridge7.contract"
+    },
+    "bridge8": {
+      "books": [
+        "annual.law",
+        "line15.law",
+        "parent2.law",
+        "bridge8.law"
+      ],
+      "record": "bridge8.cases.law",
+      "contract": "bridge8.contract"
+    },
+    "bridge9": {
+      "books": [
+        "annual.law",
+        "line16.law",
+        "parent2.law",
+        "bridge9.law"
+      ],
+      "record": "bridge9.cases.law",
+      "contract": "bridge9.contract"
+    },
+    "conditional": {
+      "books": [
+        "deps.law",
+        "line05.law",
+        "line07.law",
+        "conditional.law"
+      ],
+      "record": "conditional.cases.law",
+      "contract": "conditional.contract"
+    }
+  }
+}

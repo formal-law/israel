@@ -1,0 +1,193 @@
+{
+  "parts": [
+    "cs01",
+    "cs02",
+    "cs03",
+    "csRepeal",
+    "cs04",
+    "cs05",
+    "cs06",
+    "cs07",
+    "cs08",
+    "cs09",
+    "cs10",
+    "cs11",
+    "cs12",
+    "cs13",
+    "cs14",
+    "cs15",
+    "cs16",
+    "cs17",
+    "cs18",
+    "cs19",
+    "csAge",
+    "csTrack",
+    "csPrint"
+  ],
+  "assemblies": {
+    "cs01": {
+      "books": [
+        "cs01.law"
+      ],
+      "record": "cs01.cases.law",
+      "contract": "cs01.contract"
+    },
+    "cs02": {
+      "books": [
+        "cs02.law"
+      ],
+      "record": "cs02.cases.law",
+      "contract": "cs02.contract"
+    },
+    "cs03": {
+      "books": [
+        "cs03.law"
+      ],
+      "record": "cs03.cases.law",
+      "contract": "cs03.contract"
+    },
+    "csRepeal": {
+      "books": [
+        "csRepeal.law"
+      ],
+      "record": "csRepeal.cases.law",
+      "contract": "csRepeal.contract"
+    },
+    "cs04": {
+      "books": [
+        "cs04.law"
+      ],
+      "record": "cs04.cases.law",
+      "contract": "cs04.contract"
+    },
+    "cs05": {
+      "books": [
+        "cs05.law"
+      ],
+      "record": "cs05.cases.law",
+      "contract": "cs05.contract"
+    },
+    "cs06": {
+      "books": [
+        "cs06.law"
+      ],
+      "record": "cs06.cases.law",
+      "contract": "cs06.contract"
+    },
+    "cs07": {
+      "books": [
+        "cs07.law"
+      ],
+      "record": "cs07.cases.law",
+      "contract": "cs07.contract"
+    },
+    "cs08": {
+      "books": [
+        "cs08.law"
+      ],
+      "record": "cs08.cases.law",
+      "contract": "cs08.contract"
+    },
+    "cs09": {
+      "books": [
+        "cs09.law"
+      ],
+      "record": "cs09.cases.law",
+      "contract": "cs09.contract"
+    },
+    "cs10": {
+      "books": [
+        "cs10.law"
+      ],
+      "record": "cs10.cases.law",
+      "contract": "cs10.contract"
+    },
+    "cs11": {
+      "books": [
+        "cs11.law"
+      ],
+      "record": "cs11.cases.law",
+      "contract": "cs11.contract"
+    },
+    "cs12": {
+      "books": [
+        "cs12.law"
+      ],
+      "record": "cs12.cases.law",
+      "contract": "cs12.contract"
+    },
+    "cs13": {
+      "books": [
+        "cs13.law"
+      ],
+      "record": "cs13.cases.law",
+      "contract": "cs13.contract"
+    },
+    "cs14": {
+      "books": [
+        "cs14.law"
+      ],
+      "record": "cs14.cases.law",
+      "contract": "cs14.contract"
+    },
+    "cs15": {
+      "books": [
+        "cs15.law"
+      ],
+      "record": "cs15.cases.law",
+      "contract": "cs15.contract"
+    },
+    "cs16": {
+      "books": [
+        "cs16.law"
+      ],
+      "record": "cs16.cases.law",
+      "contract": "cs16.contract"
+    },
+    "cs17": {
+      "books": [
+        "cs17.law"
+      ],
+      "record": "cs17.cases.law",
+      "contract": "cs17.contract"
+    },
+    "cs18": {
+      "books": [
+        "cs18.law"
+      ],
+      "record": "cs18.cases.law",
+      "contract": "cs18.contract"
+    },
+    "cs19": {
+      "books": [
+        "cs19.law"
+      ],
+      "record": "cs19.cases.law",
+      "contract": "cs19.contract"
+    },
+    "csAge": {
+      "books": [
+        "csAge-deps.law",
+        "csAge.law"
+      ],
+      "record": "csAge-merged.cases.law",
+      "contract": "csAge.contract"
+    },
+    "csTrack": {
+      "books": [
+        "csTrack-deps.law",
+        "csTrack.law"
+      ],
+      "record": "csTrack-merged.cases.law",
+      "contract": "csTrack.contract"
+    },
+    "csPrint": {
+      "books": [
+        "csPrint-deps.law",
+        "csPrint.law"
+      ],
+      "record": "csPrint-merged.cases.law",
+      "contract": "csPrint.contract"
+    }
+  }
+}

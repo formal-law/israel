@@ -1,0 +1,6 @@
+define inGovApproved()
+  under "inGovApproved" if גשרביטוח_שולט_שעבר_הליך_מינוי(@אישבית,@אישאלף)
+define inGovOfficer()
+  under "inGovOfficer" if not גשרביטוח_שולט_שעבר_הליך_מינוי(@אישגימל,@אישאלף)
+define inGovInsurer()
+  under "inGovInsurer" if not גשרביטוח_שולט_שעבר_הליך_מינוי(@אישבית,@אישגימל)

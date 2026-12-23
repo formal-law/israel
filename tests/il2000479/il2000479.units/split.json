@@ -1,0 +1,161 @@
+{
+  "parts": [
+    "pn01",
+    "pn02",
+    "pn03",
+    "pn04",
+    "pn05",
+    "pn06",
+    "pn07",
+    "pn08",
+    "pn09",
+    "pn10",
+    "pn11",
+    "pn12",
+    "pn13",
+    "pn14",
+    "pn15",
+    "pn16",
+    "pnLand",
+    "pnVenue",
+    "pnIntent"
+  ],
+  "assemblies": {
+    "pn01": {
+      "books": [
+        "pn01.law"
+      ],
+      "record": "pn01.cases.law",
+      "contract": "pn01.contract"
+    },
+    "pn02": {
+      "books": [
+        "pn02.law"
+      ],
+      "record": "pn02.cases.law",
+      "contract": "pn02.contract"
+    },
+    "pn03": {
+      "books": [
+        "pn03.law"
+      ],
+      "record": "pn03.cases.law",
+      "contract": "pn03.contract"
+    },
+    "pn04": {
+      "books": [
+        "pn04.law"
+      ],
+      "record": "pn04.cases.law",
+      "contract": "pn04.contract"
+    },
+    "pn05": {
+      "books": [
+        "pn05.law"
+      ],
+      "record": "pn05.cases.law",
+      "contract": "pn05.contract"
+    },
+    "pn06": {
+      "books": [
+        "pn06.law"
+      ],
+      "record": "pn06.cases.law",
+      "contract": "pn06.contract"
+    },
+    "pn07": {
+      "books": [
+        "pn07.law"
+      ],
+      "record": "pn07.cases.law",
+      "contract": "pn07.contract"
+    },
+    "pn08": {
+      "books": [
+        "pn08.law"
+      ],
+      "record": "pn08.cases.law",
+      "contract": "pn08.contract"
+    },
+    "pn09": {
+      "books": [
+        "pn09.law"
+      ],
+      "record": "pn09.cases.law",
+      "contract": "pn09.contract"
+    },
+    "pn10": {
+      "books": [
+        "pn10.law"
+      ],
+      "record": "pn10.cases.law",
+      "contract": "pn10.contract"
+    },
+    "pn11": {
+      "books": [
+        "pn11.law"
+      ],
+      "record": "pn11.cases.law",
+      "contract": "pn11.contract"
+    },
+    "pn12": {
+      "books": [
+        "pn12.law"
+      ],
+      "record": "pn12.cases.law",
+      "contract": "pn12.contract"
+    },
+    "pn13": {
+      "books": [
+        "pn13.law"
+      ],
+      "record": "pn13.cases.law",
+      "contract": "pn13.contract"
+    },
+    "pn14": {
+      "books": [
+        "pn14.law"
+      ],
+      "record": "pn14.cases.law",
+      "contract": "pn14.contract"
+    },
+    "pn15": {
+      "books": [
+        "pn15.law"
+      ],
+      "record": "pn15.cases.law",
+      "contract": "pn15.contract"
+    },
+    "pn16": {
+      "books": [
+        "pn16.law"
+      ],
+      "record": "pn16.cases.law",
+      "contract": "pn16.contract"
+    },
+    "pnLand": {
+      "books": [
+        "pnLand-deps.law",
+        "pnLand.law"
+      ],
+      "record": "pnLand-merged.cases.law",
+      "contract": "pnLand.contract"
+    },
+    "pnVenue": {
+      "books": [
+        "pnVenue-deps.law",
+        "pnVenue.law"
+      ],
+      "record": "pnVenue-merged.cases.law",
+      "contract": "pnVenue.contract"
+    },
+    "pnIntent": {
+      "books": [
+        "pnIntent-deps.law",
+        "pnIntent.law"
+      ],
+      "record": "pnIntent-merged.cases.law",
+      "contract": "pnIntent.contract"
+    }
+  }
+}

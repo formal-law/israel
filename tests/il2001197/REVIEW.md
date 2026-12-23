@@ -1,0 +1,3 @@
+Verified sections 1–10 against Gazette 122, pp. 58–60 and mirror revision 2935329. [Gazette](https://fs.knesset.gov.il/2/law/2_lsr_208970.PDF)
+
+Each record represents one property, claimant, actor and decision as applicable. The historical-use input covers essential development, settlement or security from 14 May 1948 through 1 April 1952. Certification, valuation under the Land Ordinance, succession, agreements, orders, dates and property classification are external facts. The model identifies the valuation date and annual supplement without calculating fractional-year amounts. Section 6(b) preserves the printed disjunction.

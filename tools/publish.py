@@ -74,7 +74,7 @@ def compile_records(destination,books,names):
 
 def build(destination,law,lexicon):
     require(not destination.exists(), 'Use a new destination')
-    mapping = json.loads((ROOT/'israel/inventory/mapping.json').read_text())
+    mapping = json.loads((ROOT/'inventory/mapping.json').read_text())
     names = {k:v[0] for k,v in TITLES.items()} | mapping['folders']
     require(len(names)==len(set(names.values())), 'Duplicate reader identity')
     books = {}

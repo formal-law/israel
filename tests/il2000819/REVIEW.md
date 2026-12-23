@@ -1,0 +1,1 @@
+Consolidation [revision](https://he.wikisource.org/w/index.php?oldid=2935228), CC BY-SA 4.0. Compared the amendment with the [gazette](https://fs.knesset.gov.il/10/law/10_lsr_210161.PDF). Enacted 1984-02-06, published 1984-02-09. No distinct commencement clause. Judicial assessment and requirements of foreign use are supplied by the record.

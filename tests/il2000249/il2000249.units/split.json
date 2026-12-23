@@ -1,0 +1,145 @@
+{
+  "parts": [
+    "office",
+    "service",
+    "data",
+    "costs",
+    "goods",
+    "land",
+    "relief",
+    "payments",
+    "discharge",
+    "warrants",
+    "combine",
+    "estate",
+    "process",
+    "annex",
+    "home",
+    "address",
+    "finance"
+  ],
+  "assemblies": {
+    "office": {
+      "books": [
+        "office.law"
+      ],
+      "record": "office.cases.law",
+      "contract": "office.contract"
+    },
+    "service": {
+      "books": [
+        "service.law"
+      ],
+      "record": "service.cases.law",
+      "contract": "service.contract"
+    },
+    "data": {
+      "books": [
+        "data.law"
+      ],
+      "record": "data.cases.law",
+      "contract": "data.contract"
+    },
+    "costs": {
+      "books": [
+        "costs.law"
+      ],
+      "record": "costs.cases.law",
+      "contract": "costs.contract"
+    },
+    "goods": {
+      "books": [
+        "goods.law"
+      ],
+      "record": "goods.cases.law",
+      "contract": "goods.contract"
+    },
+    "land": {
+      "books": [
+        "land.law"
+      ],
+      "record": "land.cases.law",
+      "contract": "land.contract"
+    },
+    "relief": {
+      "books": [
+        "relief.law"
+      ],
+      "record": "relief.cases.law",
+      "contract": "relief.contract"
+    },
+    "payments": {
+      "books": [
+        "payments.law"
+      ],
+      "record": "payments.cases.law",
+      "contract": "payments.contract"
+    },
+    "discharge": {
+      "books": [
+        "discharge.law"
+      ],
+      "record": "discharge.cases.law",
+      "contract": "discharge.contract"
+    },
+    "warrants": {
+      "books": [
+        "warrants.law"
+      ],
+      "record": "warrants.cases.law",
+      "contract": "warrants.contract"
+    },
+    "combine": {
+      "books": [
+        "combine.law"
+      ],
+      "record": "combine.cases.law",
+      "contract": "combine.contract"
+    },
+    "estate": {
+      "books": [
+        "estate.law"
+      ],
+      "record": "estate.cases.law",
+      "contract": "estate.contract"
+    },
+    "process": {
+      "books": [
+        "process.law"
+      ],
+      "record": "process.cases.law",
+      "contract": "process.contract"
+    },
+    "annex": {
+      "books": [
+        "annex.law"
+      ],
+      "record": "annex.cases.law",
+      "contract": "annex.contract"
+    },
+    "home": {
+      "books": [
+        "home-deps.law",
+        "home.law"
+      ],
+      "record": "home-joint.cases.law",
+      "contract": "home.contract"
+    },
+    "address": {
+      "books": [
+        "address-deps.law",
+        "address.law"
+      ],
+      "record": "address-joint.cases.law",
+      "contract": "address.contract"
+    },
+    "finance": {
+      "books": [
+        "finance-deps.law",
+        "finance.law"
+      ],
+      "record": "finance-joint.cases.law",
+      "contract": "finance.contract"
+    }
+  }
+}

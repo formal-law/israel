@@ -1,0 +1,9 @@
+# The 2000 Act displaces only the end in its first season.
+define החלה_ההקדמה(t:לוח.רגע)
+  under "1997 start" if ז97.חל_במקום_הצו(t) and ז97.החלה_ההקדמה(t)
+  under "2001 to 2004 start" if ס00.חל_במקום_הצו(t) and ס00.החלה_ההקדמה(t)
+  under "Ministerial start" if not ז97.חל_במקום_הצו(t) and not ס00.חל_במקום_הצו(t) and צו.התחיל(t)
+define הסתיימה_ההקדמה(t:לוח.רגע)
+  under "1997 end" if ז97.חל_במקום_הצו(t) and ז97.הסתיימה_ההקדמה(t)
+  under "2000 to 2004 end" if ס00.חל_לענין_הסיום(t) and ס00.הסתיימה_ההקדמה(t)
+  under "Ministerial end" if not ז97.חל_במקום_הצו(t) and not ס00.חל_לענין_הסיום(t) and צו.הסתיים(t)

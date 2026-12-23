@@ -1,0 +1,3 @@
+Current reading from [Wikisource](https://he.wikisource.org/w/index.php?oldid=2933920), CC BY-SA 4.0. [Amending gazette](https://fs.knesset.gov.il/25/law/25_lsr_5220054.pdf), 2024-11-28, §§1–4.
+
+The 2024 amendment contains no special commencement and excludes prior catering tenders, contracts and option exercises under those contracts. An award requires the Minister of Health’s criteria. Food and redistribution bodies use Food Law definitions, distinct from the export controls in il2000791 and certification in il2000743. Adequacy of the affidavit, justification, fault and valid ministerial exemptions remain open.

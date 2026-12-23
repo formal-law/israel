@@ -1,0 +1,8 @@
+define direct()
+  under "direct" if תקשגשר_פרט_ראשון(@תקשאור,@תקשאלף)
+define licence()
+  under "licence" if תקשגשר_מכוח_הוראה_בלבד(@תקשאור,@תקשבית)
+define actor()
+  under "actor" if not תקשגשר_פרט_ראשון(@תקשגל,@תקשאלף)
+define reason()
+  under "reason" if not תקשגשר_מכוח_הוראה_בלבד(@תקשאור,@תקשאלף)

@@ -1,0 +1,79 @@
+{
+  "parts": [
+    "levy",
+    "renew",
+    "homes",
+    "pension",
+    "insurance",
+    "small",
+    "invoice",
+    "tax",
+    "bridge"
+  ],
+  "assemblies": {
+    "levy": {
+      "books": [
+        "levy.law"
+      ],
+      "record": "levy.cases.law",
+      "contract": "levy.contract"
+    },
+    "renew": {
+      "books": [
+        "renew.law"
+      ],
+      "record": "renew.cases.law",
+      "contract": "renew.contract"
+    },
+    "homes": {
+      "books": [
+        "homes.law"
+      ],
+      "record": "homes.cases.law",
+      "contract": "homes.contract"
+    },
+    "pension": {
+      "books": [
+        "pension.law"
+      ],
+      "record": "pension.cases.law",
+      "contract": "pension.contract"
+    },
+    "insurance": {
+      "books": [
+        "insurance.law"
+      ],
+      "record": "insurance.cases.law",
+      "contract": "insurance.contract"
+    },
+    "small": {
+      "books": [
+        "small.law"
+      ],
+      "record": "small.cases.law",
+      "contract": "small.contract"
+    },
+    "invoice": {
+      "books": [
+        "invoice.law"
+      ],
+      "record": "invoice.cases.law",
+      "contract": "invoice.contract"
+    },
+    "tax": {
+      "books": [
+        "tax.law"
+      ],
+      "record": "tax.cases.law",
+      "contract": "tax.contract"
+    },
+    "bridge": {
+      "books": [
+        "deps.law",
+        "bridge.law"
+      ],
+      "record": "bridge.cases.law",
+      "contract": "bridge.contract"
+    }
+  }
+}

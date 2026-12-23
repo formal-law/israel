@@ -1,0 +1,5 @@
+Checked gazette pp. 232–233 against the mirror. The adoption footnote for law 85 reads 13 May. Prior admiralty powers, procedure, regulations and pending proceedings require external evidence.
+
+[Gazette](https://fs.knesset.gov.il/2/law/2_lsr_208141.PDF).
+
+Second review §§2–7. General transfer survives while an individual pending proceeding stays with the Supreme Court. Expect a venue order for a single stage not to follow the trial elsewhere. Only an invited panel member may advise, never render judgment. A changed procedural provision does not displace others. Appeal powers attach to review of a maritime decision. Mixed tests also compare one and two sitting judges. Borrowing another adviser's invitation and removing the pending exception failed advisers and transition. Each matter indexes one assessed decision and one appeal, if any. Complete lists of hearings, invitations, appointments, locations, outcomes, procedure changes and transition status. Prior powers and statutory commencement remain external findings. Original venue query checks location abstractly.

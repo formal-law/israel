@@ -1,0 +1,899 @@
+{
+  "parts": [
+    "ordinance",
+    "frame",
+    "air",
+    "cn01",
+    "cn02",
+    "cn03",
+    "cn04",
+    "cn05",
+    "cn06",
+    "cn07",
+    "cn08",
+    "cn09",
+    "cn10",
+    "cn11",
+    "cn12",
+    "cn13",
+    "cn14",
+    "cn15",
+    "cn16",
+    "cn17",
+    "cn18",
+    "cn19",
+    "cn20",
+    "cn21",
+    "cn22",
+    "cn23",
+    "cn24",
+    "cn25",
+    "cn26",
+    "cn27",
+    "calcInputs",
+    "calcPlain",
+    "calcWeight",
+    "calcLimit",
+    "calcTotal",
+    "calcBoth",
+    "calcRates",
+    "period",
+    "column1",
+    "column2",
+    "column3",
+    "column4",
+    "column5",
+    "column6",
+    "column7",
+    "column8",
+    "column9",
+    "column10",
+    "column11",
+    "column12",
+    "column13",
+    "column14",
+    "column15",
+    "column16",
+    "column17",
+    "column18",
+    "column19",
+    "column20",
+    "column21",
+    "column22",
+    "column23",
+    "column24",
+    "column25",
+    "column26",
+    "column27",
+    "column28",
+    "column29",
+    "column30",
+    "column31",
+    "column32",
+    "column33",
+    "column34",
+    "column35",
+    "column36",
+    "column37",
+    "column38",
+    "column39",
+    "column40",
+    "column41",
+    "column42",
+    "column43",
+    "column44",
+    "columnIndex",
+    "conditional",
+    "ex01",
+    "ex02",
+    "ex03",
+    "ex04",
+    "ex05",
+    "ex06",
+    "ex07",
+    "ex08",
+    "ex09",
+    "ex10",
+    "ex11",
+    "ex12",
+    "ex13",
+    "special",
+    "entry"
+  ],
+  "assemblies": {
+    "ordinance": {
+      "books": [
+        "ordinance.law"
+      ],
+      "record": "ordinance.cases.law",
+      "contract": "ordinance.contract"
+    },
+    "frame": {
+      "books": [
+        "frame.law"
+      ],
+      "record": "frame.cases.law",
+      "contract": "frame.contract"
+    },
+    "air": {
+      "books": [
+        "air.law"
+      ],
+      "record": "air.cases.law",
+      "contract": "air.contract"
+    },
+    "cn01": {
+      "books": [
+        "cn01.law"
+      ],
+      "record": "cn01.cases.law",
+      "contract": "cn01.contract"
+    },
+    "cn02": {
+      "books": [
+        "cn02.law"
+      ],
+      "record": "cn02.cases.law",
+      "contract": "cn02.contract"
+    },
+    "cn03": {
+      "books": [
+        "cn03.law"
+      ],
+      "record": "cn03.cases.law",
+      "contract": "cn03.contract"
+    },
+    "cn04": {
+      "books": [
+        "cn04.law"
+      ],
+      "record": "cn04.cases.law",
+      "contract": "cn04.contract"
+    },
+    "cn05": {
+      "books": [
+        "cn05.law"
+      ],
+      "record": "cn05.cases.law",
+      "contract": "cn05.contract"
+    },
+    "cn06": {
+      "books": [
+        "cn06.law"
+      ],
+      "record": "cn06.cases.law",
+      "contract": "cn06.contract"
+    },
+    "cn07": {
+      "books": [
+        "cn07.law"
+      ],
+      "record": "cn07.cases.law",
+      "contract": "cn07.contract"
+    },
+    "cn08": {
+      "books": [
+        "cn08.law"
+      ],
+      "record": "cn08.cases.law",
+      "contract": "cn08.contract"
+    },
+    "cn09": {
+      "books": [
+        "cn09.law"
+      ],
+      "record": "cn09.cases.law",
+      "contract": "cn09.contract"
+    },
+    "cn10": {
+      "books": [
+        "cn10.law"
+      ],
+      "record": "cn10.cases.law",
+      "contract": "cn10.contract"
+    },
+    "cn11": {
+      "books": [
+        "cn11.law"
+      ],
+      "record": "cn11.cases.law",
+      "contract": "cn11.contract"
+    },
+    "cn12": {
+      "books": [
+        "cn12.law"
+      ],
+      "record": "cn12.cases.law",
+      "contract": "cn12.contract"
+    },
+    "cn13": {
+      "books": [
+        "cn13.law"
+      ],
+      "record": "cn13.cases.law",
+      "contract": "cn13.contract"
+    },
+    "cn14": {
+      "books": [
+        "cn14.law"
+      ],
+      "record": "cn14.cases.law",
+      "contract": "cn14.contract"
+    },
+    "cn15": {
+      "books": [
+        "cn15.law"
+      ],
+      "record": "cn15.cases.law",
+      "contract": "cn15.contract"
+    },
+    "cn16": {
+      "books": [
+        "cn16.law"
+      ],
+      "record": "cn16.cases.law",
+      "contract": "cn16.contract"
+    },
+    "cn17": {
+      "books": [
+        "cn17.law"
+      ],
+      "record": "cn17.cases.law",
+      "contract": "cn17.contract"
+    },
+    "cn18": {
+      "books": [
+        "cn18.law"
+      ],
+      "record": "cn18.cases.law",
+      "contract": "cn18.contract"
+    },
+    "cn19": {
+      "books": [
+        "cn19.law"
+      ],
+      "record": "cn19.cases.law",
+      "contract": "cn19.contract"
+    },
+    "cn20": {
+      "books": [
+        "cn20.law"
+      ],
+      "record": "cn20.cases.law",
+      "contract": "cn20.contract"
+    },
+    "cn21": {
+      "books": [
+        "cn21.law"
+      ],
+      "record": "cn21.cases.law",
+      "contract": "cn21.contract"
+    },
+    "cn22": {
+      "books": [
+        "cn22.law"
+      ],
+      "record": "cn22.cases.law",
+      "contract": "cn22.contract"
+    },
+    "cn23": {
+      "books": [
+        "cn23.law"
+      ],
+      "record": "cn23.cases.law",
+      "contract": "cn23.contract"
+    },
+    "cn24": {
+      "books": [
+        "cn24.law"
+      ],
+      "record": "cn24.cases.law",
+      "contract": "cn24.contract"
+    },
+    "cn25": {
+      "books": [
+        "cn25.law"
+      ],
+      "record": "cn25.cases.law",
+      "contract": "cn25.contract"
+    },
+    "cn26": {
+      "books": [
+        "cn26.law"
+      ],
+      "record": "cn26.cases.law",
+      "contract": "cn26.contract"
+    },
+    "cn27": {
+      "books": [
+        "cn27.law"
+      ],
+      "record": "cn27.cases.law",
+      "contract": "cn27.contract"
+    },
+    "calcInputs": {
+      "books": [
+        "calcInputs.law",
+        "calcPlain.law",
+        "calcWeight.law",
+        "calcLimit.law",
+        "calcTotal.law",
+        "calcBoth.law",
+        "calcRates.law"
+      ],
+      "record": "calcInputs.cases.law",
+      "contract": "calcInputs.contract"
+    },
+    "calcPlain": {
+      "books": [
+        "calcInputs.law",
+        "calcPlain.law"
+      ],
+      "record": "calcPlain.cases.law",
+      "contract": "calcPlain.contract"
+    },
+    "calcWeight": {
+      "books": [
+        "calcInputs.law",
+        "calcWeight.law"
+      ],
+      "record": "calcWeight.cases.law",
+      "contract": "calcWeight.contract"
+    },
+    "calcLimit": {
+      "books": [
+        "calcInputs.law",
+        "calcLimit.law"
+      ],
+      "record": "calcLimit.cases.law",
+      "contract": "calcLimit.contract"
+    },
+    "calcTotal": {
+      "books": [
+        "calcInputs.law",
+        "calcTotal.law"
+      ],
+      "record": "calcTotal.cases.law",
+      "contract": "calcTotal.contract"
+    },
+    "calcBoth": {
+      "books": [
+        "calcInputs.law",
+        "calcBoth.law"
+      ],
+      "record": "calcBoth.cases.law",
+      "contract": "calcBoth.contract"
+    },
+    "calcRates": {
+      "books": [
+        "calcInputs.law",
+        "calcPlain.law",
+        "calcWeight.law",
+        "calcLimit.law",
+        "calcTotal.law",
+        "calcBoth.law",
+        "calcRates.law"
+      ],
+      "record": "calcRates.cases.law",
+      "contract": "calcRates.contract"
+    },
+    "period": {
+      "books": [
+        "period.law"
+      ],
+      "record": "period.cases.law",
+      "contract": "period.contract"
+    },
+    "column1": {
+      "books": [
+        "column1.law"
+      ],
+      "record": "column1.cases.law",
+      "contract": "column1.contract"
+    },
+    "column2": {
+      "books": [
+        "column2.law"
+      ],
+      "record": "column2.cases.law",
+      "contract": "column2.contract"
+    },
+    "column3": {
+      "books": [
+        "column3.law"
+      ],
+      "record": "column3.cases.law",
+      "contract": "column3.contract"
+    },
+    "column4": {
+      "books": [
+        "column4.law"
+      ],
+      "record": "column4.cases.law",
+      "contract": "column4.contract"
+    },
+    "column5": {
+      "books": [
+        "column5.law"
+      ],
+      "record": "column5.cases.law",
+      "contract": "column5.contract"
+    },
+    "column6": {
+      "books": [
+        "column6.law"
+      ],
+      "record": "column6.cases.law",
+      "contract": "column6.contract"
+    },
+    "column7": {
+      "books": [
+        "column7.law"
+      ],
+      "record": "column7.cases.law",
+      "contract": "column7.contract"
+    },
+    "column8": {
+      "books": [
+        "column8.law"
+      ],
+      "record": "column8.cases.law",
+      "contract": "column8.contract"
+    },
+    "column9": {
+      "books": [
+        "column9.law"
+      ],
+      "record": "column9.cases.law",
+      "contract": "column9.contract"
+    },
+    "column10": {
+      "books": [
+        "column10.law"
+      ],
+      "record": "column10.cases.law",
+      "contract": "column10.contract"
+    },
+    "column11": {
+      "books": [
+        "column11.law"
+      ],
+      "record": "column11.cases.law",
+      "contract": "column11.contract"
+    },
+    "column12": {
+      "books": [
+        "column12.law"
+      ],
+      "record": "column12.cases.law",
+      "contract": "column12.contract"
+    },
+    "column13": {
+      "books": [
+        "column13.law"
+      ],
+      "record": "column13.cases.law",
+      "contract": "column13.contract"
+    },
+    "column14": {
+      "books": [
+        "column14.law"
+      ],
+      "record": "column14.cases.law",
+      "contract": "column14.contract"
+    },
+    "column15": {
+      "books": [
+        "column15.law"
+      ],
+      "record": "column15.cases.law",
+      "contract": "column15.contract"
+    },
+    "column16": {
+      "books": [
+        "column16.law"
+      ],
+      "record": "column16.cases.law",
+      "contract": "column16.contract"
+    },
+    "column17": {
+      "books": [
+        "column17.law"
+      ],
+      "record": "column17.cases.law",
+      "contract": "column17.contract"
+    },
+    "column18": {
+      "books": [
+        "column18.law"
+      ],
+      "record": "column18.cases.law",
+      "contract": "column18.contract"
+    },
+    "column19": {
+      "books": [
+        "column19.law"
+      ],
+      "record": "column19.cases.law",
+      "contract": "column19.contract"
+    },
+    "column20": {
+      "books": [
+        "column20.law"
+      ],
+      "record": "column20.cases.law",
+      "contract": "column20.contract"
+    },
+    "column21": {
+      "books": [
+        "column21.law"
+      ],
+      "record": "column21.cases.law",
+      "contract": "column21.contract"
+    },
+    "column22": {
+      "books": [
+        "column22.law"
+      ],
+      "record": "column22.cases.law",
+      "contract": "column22.contract"
+    },
+    "column23": {
+      "books": [
+        "column23.law"
+      ],
+      "record": "column23.cases.law",
+      "contract": "column23.contract"
+    },
+    "column24": {
+      "books": [
+        "column24.law"
+      ],
+      "record": "column24.cases.law",
+      "contract": "column24.contract"
+    },
+    "column25": {
+      "books": [
+        "column25.law"
+      ],
+      "record": "column25.cases.law",
+      "contract": "column25.contract"
+    },
+    "column26": {
+      "books": [
+        "column26.law"
+      ],
+      "record": "column26.cases.law",
+      "contract": "column26.contract"
+    },
+    "column27": {
+      "books": [
+        "column27.law"
+      ],
+      "record": "column27.cases.law",
+      "contract": "column27.contract"
+    },
+    "column28": {
+      "books": [
+        "column28.law"
+      ],
+      "record": "column28.cases.law",
+      "contract": "column28.contract"
+    },
+    "column29": {
+      "books": [
+        "column29.law"
+      ],
+      "record": "column29.cases.law",
+      "contract": "column29.contract"
+    },
+    "column30": {
+      "books": [
+        "column30.law"
+      ],
+      "record": "column30.cases.law",
+      "contract": "column30.contract"
+    },
+    "column31": {
+      "books": [
+        "column31.law"
+      ],
+      "record": "column31.cases.law",
+      "contract": "column31.contract"
+    },
+    "column32": {
+      "books": [
+        "column32.law"
+      ],
+      "record": "column32.cases.law",
+      "contract": "column32.contract"
+    },
+    "column33": {
+      "books": [
+        "column33.law"
+      ],
+      "record": "column33.cases.law",
+      "contract": "column33.contract"
+    },
+    "column34": {
+      "books": [
+        "column34.law"
+      ],
+      "record": "column34.cases.law",
+      "contract": "column34.contract"
+    },
+    "column35": {
+      "books": [
+        "column35.law"
+      ],
+      "record": "column35.cases.law",
+      "contract": "column35.contract"
+    },
+    "column36": {
+      "books": [
+        "column36.law"
+      ],
+      "record": "column36.cases.law",
+      "contract": "column36.contract"
+    },
+    "column37": {
+      "books": [
+        "column37.law"
+      ],
+      "record": "column37.cases.law",
+      "contract": "column37.contract"
+    },
+    "column38": {
+      "books": [
+        "column38.law"
+      ],
+      "record": "column38.cases.law",
+      "contract": "column38.contract"
+    },
+    "column39": {
+      "books": [
+        "column39.law"
+      ],
+      "record": "column39.cases.law",
+      "contract": "column39.contract"
+    },
+    "column40": {
+      "books": [
+        "column40.law"
+      ],
+      "record": "column40.cases.law",
+      "contract": "column40.contract"
+    },
+    "column41": {
+      "books": [
+        "column41.law"
+      ],
+      "record": "column41.cases.law",
+      "contract": "column41.contract"
+    },
+    "column42": {
+      "books": [
+        "column42.law"
+      ],
+      "record": "column42.cases.law",
+      "contract": "column42.contract"
+    },
+    "column43": {
+      "books": [
+        "column43.law"
+      ],
+      "record": "column43.cases.law",
+      "contract": "column43.contract"
+    },
+    "column44": {
+      "books": [
+        "column44.law"
+      ],
+      "record": "column44.cases.law",
+      "contract": "column44.contract"
+    },
+    "columnIndex": {
+      "books": [
+        "column1.law",
+        "column2.law",
+        "column3.law",
+        "column4.law",
+        "column5.law",
+        "column6.law",
+        "column7.law",
+        "column8.law",
+        "column9.law",
+        "column10.law",
+        "column11.law",
+        "column12.law",
+        "column13.law",
+        "column14.law",
+        "column15.law",
+        "column16.law",
+        "column17.law",
+        "column18.law",
+        "column19.law",
+        "column20.law",
+        "column21.law",
+        "column22.law",
+        "column23.law",
+        "column24.law",
+        "column25.law",
+        "column26.law",
+        "column27.law",
+        "column28.law",
+        "column29.law",
+        "column30.law",
+        "column31.law",
+        "column32.law",
+        "column33.law",
+        "column34.law",
+        "column35.law",
+        "column36.law",
+        "column37.law",
+        "column38.law",
+        "column39.law",
+        "column40.law",
+        "column41.law",
+        "column42.law",
+        "column43.law",
+        "column44.law",
+        "columnIndex.law"
+      ],
+      "record": "columnIndex.cases.law",
+      "contract": "columnIndex.contract"
+    },
+    "conditional": {
+      "books": [
+        "conditional.law"
+      ],
+      "record": "conditional.cases.law",
+      "contract": "conditional.contract"
+    },
+    "ex01": {
+      "books": [
+        "ex01.law"
+      ],
+      "record": "ex01.cases.law",
+      "contract": "ex01.contract"
+    },
+    "ex02": {
+      "books": [
+        "ex02.law"
+      ],
+      "record": "ex02.cases.law",
+      "contract": "ex02.contract"
+    },
+    "ex03": {
+      "books": [
+        "ex03.law"
+      ],
+      "record": "ex03.cases.law",
+      "contract": "ex03.contract"
+    },
+    "ex04": {
+      "books": [
+        "ex04.law"
+      ],
+      "record": "ex04.cases.law",
+      "contract": "ex04.contract"
+    },
+    "ex05": {
+      "books": [
+        "ex05.law"
+      ],
+      "record": "ex05.cases.law",
+      "contract": "ex05.contract"
+    },
+    "ex06": {
+      "books": [
+        "ex06.law"
+      ],
+      "record": "ex06.cases.law",
+      "contract": "ex06.contract"
+    },
+    "ex07": {
+      "books": [
+        "ex07.law"
+      ],
+      "record": "ex07.cases.law",
+      "contract": "ex07.contract"
+    },
+    "ex08": {
+      "books": [
+        "ex08.law"
+      ],
+      "record": "ex08.cases.law",
+      "contract": "ex08.contract"
+    },
+    "ex09": {
+      "books": [
+        "ex09.law"
+      ],
+      "record": "ex09.cases.law",
+      "contract": "ex09.contract"
+    },
+    "ex10": {
+      "books": [
+        "ex10.law"
+      ],
+      "record": "ex10.cases.law",
+      "contract": "ex10.contract"
+    },
+    "ex11": {
+      "books": [
+        "ex11.law"
+      ],
+      "record": "ex11.cases.law",
+      "contract": "ex11.contract"
+    },
+    "ex12": {
+      "books": [
+        "ex12.law"
+      ],
+      "record": "ex12.cases.law",
+      "contract": "ex12.contract"
+    },
+    "ex13": {
+      "books": [
+        "ex13.law"
+      ],
+      "record": "ex13.cases.law",
+      "contract": "ex13.contract"
+    },
+    "special": {
+      "books": [
+        "ex01.law",
+        "ex02.law",
+        "ex03.law",
+        "ex04.law",
+        "ex05.law",
+        "ex06.law",
+        "ex07.law",
+        "ex08.law",
+        "ex09.law",
+        "ex10.law",
+        "ex11.law",
+        "ex12.law",
+        "ex13.law",
+        "special.law"
+      ],
+      "record": "special.cases.law",
+      "contract": "special.contract"
+    },
+    "entry": {
+      "books": [
+        "entryBase.law",
+        "frame.law",
+        "air.law",
+        "calcInputs.law",
+        "calcPlain.law",
+        "calcWeight.law",
+        "calcLimit.law",
+        "calcTotal.law",
+        "calcBoth.law",
+        "calcRates.law",
+        "column1.law",
+        "entryIndex.law",
+        "conditional.law",
+        "ex01.law",
+        "ex02.law",
+        "ex03.law",
+        "ex04.law",
+        "ex05.law",
+        "ex06.law",
+        "ex07.law",
+        "ex08.law",
+        "ex09.law",
+        "ex10.law",
+        "ex11.law",
+        "ex12.law",
+        "ex13.law",
+        "special.law",
+        "entry.law"
+      ],
+      "record": "entry.cases.law",
+      "contract": "entry.contract"
+    }
+  }
+}

@@ -1,0 +1,5 @@
+# General Part 12(b) borrows the damages tests. Formation is a separate question.
+input sameNegotiations(כללי.מקרה,תרופות.מקרה) closed
+assume every y:תרופות.מקרה (count x:כללי.מקרה (sameNegotiations(x,y)) = 1)
+define תרופות.החלה_מיוחדת_של_דיני_הנזק(y:תרופות.מקרה)
+  under "General Part 12(b) adopts Remedies 10, 13 and 14" for x:כללי.מקרה if sameNegotiations(x,y) and כללי.פיצויי_משא_ומתן(x)

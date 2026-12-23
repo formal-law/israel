@@ -1,0 +1,6 @@
+First reading, current. https://fs.knesset.gov.il/16/law/16_lsr_299597.pdf
+Gazette pages checked: 456 title and adoption, 465 §36 and 474 §67 via official browserText.
+Pinned https://he.wikisource.org/w/index.php?oldid=2991780 CC BY-SA 4.0.
+Current survivors only. Earlier versions omitted. Amendment 11 https://fs.knesset.gov.il/15/law/15_lsr_300616.pdf pp.212–216 browser checked §§72,79–81 and §26. Corrected mirror netting, VAT §75 and duplicative §81(d), read מיוער as designated. Publication for chapter IX is amendment 11, commencement depends on collective agreement per §26, distinct from 2004 repeal (orders external). Snapshot after repeal, mutatis mutandis for successor companies, ordinary rail case unless otherwise evidenced.
+Expect initial land notice by day 60, default long lease absent timely agreement only for same eligible land, no port track, missing designation open, day 120 agreement displaces fallback. One notice and agreement per project snapshot. Asset includes particular right, onward disposition includes transferee. Days nonnegative from stated triggers. Evidence of other rights and valuations external.
+Survivors 1א,71–82, 5 tests, fixing notice to first parcel broke wrongLand. Orders external and timely silence implies approval.

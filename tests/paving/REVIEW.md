@@ -1,0 +1,1 @@
+Gazette 368 p. 70, https://fs.knesset.gov.il/5/law/5_lsr_209505.PDF, compared with Wikisource revision 2935538. The record supplies the declaration and type of way. The valid same-authority bylaw and its owner's paving obligation are external. Income predicates include recipients acting personally, by agency or in trust regardless of registration or possession.

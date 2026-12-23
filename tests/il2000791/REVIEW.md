@@ -1,0 +1,9 @@
+First reading based on https://he.wikisource.org/w/index.php?oldid=2935504 (CC BY-SA 4.0). Latest publication https://fs.knesset.gov.il/20/law/20_lsr_316718.pdf
+Print archive https://olaw.org.il/laws/law-0157.pdf and https://olaw.org.il/laws/law-2510.pdf
+Gazette pages checked: Rendered issue 157 p.139 §10 (original pp.137–139 passed 28 June 1954, published 8 July, no delayed start), issue 2510 pp.173 and 195, §43(2) inserting §§293 and 319(b), passed 19 November 2015, effective on publication 30 November 2015.
+
+Expected contrasts. A different inspector’s approval cannot clear a lot. General permits retain periodic inspection, transaction permits do not. Director decision at hour 48 is timely. Deemed success requires expiry of day seven from filing with the director without committee decision. Three other members suffice with the chair. Two suffice only on adjournment. Repeal of §11(דא) differs from loss of export rulemaking under §11(ד).
+
+Each shipment identifies one applicant, manufacturer, product class, destination and inspection episode at the assessment date. Orders are supplied by shipment and provision, including geographic and product coverage. The record supplies actual permit scope and conditions, inspections, appointments, membership counts excluding chair, elapsed time and timely decisions as open evidence. Processed goods require the published declaration. Read §6(a1) as displacing (a) for food products, leaving citrus fruit to (b). Regulation subjects are illustrative. Offence amounts are historical statutory maxima without later general sentencing adjustments. §10 enumerates historical effects only. The Plant Council and food law are external. No inference that the absence of a record proves a missed decision.
+
+A temporary strict 48-hour limit failed timely().

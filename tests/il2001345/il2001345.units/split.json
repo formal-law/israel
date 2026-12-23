@@ -1,0 +1,197 @@
+{
+  "parts": [
+    "mc01",
+    "mc02",
+    "mc03c",
+    "mc04",
+    "mc05",
+    "mc06",
+    "mc07",
+    "mc08",
+    "mc09",
+    "mc10",
+    "mc11",
+    "mc12",
+    "mc13",
+    "mc14",
+    "mc15",
+    "joint-bill",
+    "joint-risk",
+    "joint-average",
+    "joint-collision",
+    "local",
+    "local-bill",
+    "local-port",
+    "local-expiry"
+  ],
+  "assemblies": {
+    "mc01": {
+      "books": [
+        "mc01.law"
+      ],
+      "record": "mc01.cases.law",
+      "contract": "mc01.contract"
+    },
+    "mc02": {
+      "books": [
+        "mc02.law"
+      ],
+      "record": "mc02.cases.law",
+      "contract": "mc02.contract"
+    },
+    "mc03c": {
+      "books": [
+        "mc03c.law"
+      ],
+      "record": "mc03c.cases.law",
+      "contract": "mc03c.contract"
+    },
+    "mc04": {
+      "books": [
+        "mc04.law"
+      ],
+      "record": "mc04.cases.law",
+      "contract": "mc04.contract"
+    },
+    "mc05": {
+      "books": [
+        "mc05.law"
+      ],
+      "record": "mc05.cases.law",
+      "contract": "mc05.contract"
+    },
+    "mc06": {
+      "books": [
+        "mc06.law"
+      ],
+      "record": "mc06.cases.law",
+      "contract": "mc06.contract"
+    },
+    "mc07": {
+      "books": [
+        "mc07.law"
+      ],
+      "record": "mc07.cases.law",
+      "contract": "mc07.contract"
+    },
+    "mc08": {
+      "books": [
+        "mc08.law"
+      ],
+      "record": "mc08.cases.law",
+      "contract": "mc08.contract"
+    },
+    "mc09": {
+      "books": [
+        "mc09.law"
+      ],
+      "record": "mc09.cases.law",
+      "contract": "mc09.contract"
+    },
+    "mc10": {
+      "books": [
+        "mc10.law"
+      ],
+      "record": "mc10.cases.law",
+      "contract": "mc10.contract"
+    },
+    "mc11": {
+      "books": [
+        "mc11.law"
+      ],
+      "record": "mc11.cases.law",
+      "contract": "mc11.contract"
+    },
+    "mc12": {
+      "books": [
+        "mc12.law"
+      ],
+      "record": "mc12.cases.law",
+      "contract": "mc12.contract"
+    },
+    "mc13": {
+      "books": [
+        "mc13.law"
+      ],
+      "record": "mc13.cases.law",
+      "contract": "mc13.contract"
+    },
+    "mc14": {
+      "books": [
+        "mc14.law"
+      ],
+      "record": "mc14.cases.law",
+      "contract": "mc14.contract"
+    },
+    "mc15": {
+      "books": [
+        "mc15.law"
+      ],
+      "record": "mc15.cases.law",
+      "contract": "mc15.contract"
+    },
+    "joint-bill": {
+      "books": [
+        "joint-bill-deps.law",
+        "joint-bill.law"
+      ],
+      "record": "joint-bill.cases.law",
+      "contract": "joint-bill.contract"
+    },
+    "joint-risk": {
+      "books": [
+        "joint-risk-deps.law",
+        "joint-risk.law"
+      ],
+      "record": "joint-risk.cases.law",
+      "contract": "joint-risk.contract"
+    },
+    "joint-average": {
+      "books": [
+        "joint-average-deps.law",
+        "joint-average.law"
+      ],
+      "record": "joint-average.cases.law",
+      "contract": "joint-average.contract"
+    },
+    "joint-collision": {
+      "books": [
+        "joint-collision-deps.law",
+        "joint-collision.law"
+      ],
+      "record": "joint-collision.cases.law",
+      "contract": "joint-collision.contract"
+    },
+    "local": {
+      "books": [
+        "local.law"
+      ],
+      "record": "local.cases.law",
+      "contract": "local.contract"
+    },
+    "local-bill": {
+      "books": [
+        "local-bill-deps.law",
+        "local-bill.law"
+      ],
+      "record": "local-bill.cases.law",
+      "contract": "local-bill.contract"
+    },
+    "local-port": {
+      "books": [
+        "local-port-deps.law",
+        "local-port.law"
+      ],
+      "record": "local-port.cases.law",
+      "contract": "local-port.contract"
+    },
+    "local-expiry": {
+      "books": [
+        "local-expiry-deps.law",
+        "local-expiry.law"
+      ],
+      "record": "local-expiry.cases.law",
+      "contract": "local-expiry.contract"
+    }
+  }
+}

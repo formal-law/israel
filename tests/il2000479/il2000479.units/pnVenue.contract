@@ -1,0 +1,6 @@
+define venueEducation()
+  under "venueEducation" if פלחיבור_חריג_לאולר(@אדםראשוןפל,@מעשהראשוןפל,@נכסראשוןפל,@מקוםראשוןפל)
+define venueOther()
+  under "venueOther" if not פלחיבור_חריג_לאולר(@אדםראשוןפל,@מעשהשניפל,@נכסראשוןפל,@מקוםשניפל)
+define venueActor()
+  under "venueActor" if not פלחיבור_חריג_לאולר(@אדםשניפל,@מעשהראשוןפל,@נכסראשוןפל,@מקוםראשוןפל)

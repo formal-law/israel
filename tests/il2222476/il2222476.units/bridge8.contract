@@ -1,0 +1,6 @@
+define allLevels()
+  under "allLevels" if מדרג_פירוט_שיא_אדם_שנייה(@2024,@158603,@158602,@158601,@146,@146,@202)
+define wrongParent()
+  under "wrongParent" if not מדרג_פירוט_שיא_אדם_שנייה(@2024,@158603,@158601,@158602,@146,@146,@202)
+define sectionOver()
+  under "sectionOver" if not מדרג_פירוט_שיא_אדם_שנייה(@2024,@158603,@158602,@158601,@146,@146,@203)

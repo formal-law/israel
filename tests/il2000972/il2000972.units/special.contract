@@ -1,0 +1,6 @@
+define specialMatch1()
+  under "specialMatch1" if מכס_מיוחד(@מסכא,@20261219,@10010000000)
+define specialMatch2()
+  under "specialMatch2" if not מכס_מיוחד(@מסכב,@20261219,@10010000000)
+define specialMatch3()
+  under "specialMatch3" if not מכס_מיוחד(@מסכא,@20261219,@101210000)

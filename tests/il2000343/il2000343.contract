@@ -1,0 +1,24 @@
+define casea()
+  under "רווח" if תפקיד_המועצה(@רווח)
+define caseb()
+  under "חינוך" if תפקיד_המועצה(@חינוך)
+define casec()
+  under "חליף" if חובת_מינוי_חליף_מרשימת_שלושה_בהתייעצות(@חליף)
+define cased()
+  under "ארגון" if not אפשרות_בקשת_אישור_אף_בלי_קושי_ליחיד(@ארגון)
+define casee()
+  under "תקציב" if חובת_סעיף_תקציב_נפרד(@תקציב)
+define casef()
+  under "מועצה" if אפשרות_בקשת_אישור_אף_בלי_קושי_ליחיד(@מועצה)
+
+define boardMinimum()
+  under "boardMinimum" if תוקף_פעולה_נשמר_למרות_משרה_פנויה(@גבול) and not תוקף_פעולה_נשמר_למרות_משרה_פנויה(@חסר) and not תוקף_פעולה_נשמר_למרות_משרה_פנויה(@יחיד)
+
+define vacancy()
+  under "vacancy" if מילוי_מקום(@חליף,@אורה) and not מילוי_מקום(@חליף,@אסף)
+
+define candidateOpen()
+  under "candidateOpen" if (מילוי_מקום(@חליף,@גיל) and מינו_השרים(@חליף,@גיל)) or (not מילוי_מקום(@חליף,@גיל) and not מינו_השרים(@חליף,@גיל))
+
+define recipient()
+  under "recipient" if לארגון_צרכנים_ללא_מטרת_רווח(@רווח) and not לארגון_צרכנים_ללא_מטרת_רווח(@מסחרי)

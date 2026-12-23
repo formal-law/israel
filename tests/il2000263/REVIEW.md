@@ -1,0 +1,34 @@
+First reading, current consolidation. https://he.wikisource.org/w/index.php?oldid=2969715 CC BY-SA 4.0 compared with https://fs.knesset.gov.il/13/law/13_lsr_211692.pdf
+Days YYYYMMDD. One discharge year per soldier and one opening per hearing. §9 concerns applicability, not benefit entitlement. Membership snapshot at the transition. Each cooperative quota identifies one species of poultry output and assignment day. Cancellation and the committee duty under Council rules express required effects, not actual performance. §20 commencement supplied externally for the principal act, without resolving staggered dates. §25 defeats delay alone, leaving other defects open.
+
+Gazette pages checked: SH 1445 pp. 42–51 §§1–28, SH 1463 p. 142 §§1–2 and SH 1600 p. 386 item 2 by rendered archive scans. [Original](https://olaw.org.il/laws/law-1445.pdf#page=2) enacted 1993-12-30 and published 1994-01-09. [Correction](https://olaw.org.il/laws/law-1463.pdf#page=2) adopted 1994-03-14 and published 1994-05-12. [Printing notice](https://olaw.org.il/laws/law-1600.pdf#page=6) published 1996-09-10. The two earlier versions and message instructions are in israel/inventory/run/corrections/il2000263. The mirror omits §13(b) and collapses incorporated amendments. Restored the wording from the scans throughout. Independent proofreading remains due.
+
+The §3 rules test textual substitutions in quarter-points. זוג and יחיד denote the §38(a) and §39 slots respectively, with no finding about eligibility. The May correction extends the substitution of seven quarters for three quarters to §39 from the provision's commencement. The September correction changes only the second §121(ג) band, shekels 43,801–61,200 of 1994. The rate query uses a person's marginal whole shekel within the year at the printed nominal thresholds before later indexation. For mixed income it assumes the same ordinal for earned and taxable income. Actual allocation, subsequent law, assessments, retroactivity of the printing notice and rounding remain open. Bookkeeping facts apply to the same person, year and income unit.
+
+Sections 10 and 11 supply distinct rates in hundredths of a point for a given eligible child rank and year. The grant schedule ends after 1996. The supplement continues. These queries presuppose eligibility and rank. They do not establish family status, custody or payment. Section 20 independently identifies commencement periods under substituted §24 and the externally supplied date for §20(b). Sections 21–23 and 28 distinguish the amended instrument when replacing dates.
+
+The destination index covers every incorporated amendment, including both §22 instruments. The executable reading covers the standalone rules and selected inserted provisions. Full destination-law effects, including §5 employee entitlements, §§10–11 eligibility, §12 radio regulation, §§13–16 institutional powers and quota transfers, and §24 gas supplier compensation, require separate integrated readings. The text retains all these instructions.
+
+22 named expectations verified. Earlier testing with an inclusive hearing cutoff failed publication and missing. Applying this contract to the May state fails bracket. Applying the May contract to January fails section39.
+
+Gazette pages checked: SH 1445 pp.42–51 all 28 sections, SH 1463 p.142 and SH 1600 p.386 item 2 by rendered archive scans. See dated editions for the three readings.
+
+# Printed sequence for il2000263
+
+1. Use this directory's text.he.txt as both the opening statute and original Hebrew message, alongside rules.law. [SH 1445 pp. 42–51](https://olaw.org.il/laws/law-1445.pdf#page=2), adopted 1993-12-30 and published 1994-01-09. The actual footnote on p. 42 reads 30 despite OCR. [Knesset bill 173045](https://fs.knesset.gov.il/13/law/13_lsr_211692.pdf). The printed §3(2) changes only the half point. Section 3(8) prints 30% twice in 121(ג).
+2. Use this directory's update.he.txt with 1994-05-12/text.he.txt and its rules.law. [SH 1463 p. 142](https://olaw.org.il/laws/law-1463.pdf#page=2), adopted 1994-03-14 and published 1994-05-12. [Knesset document 317319](https://fs.knesset.gov.il/13/law/13_lsr_ec_317319.pdf), group 99, is the §10א(ב) correction. Its §1 prints התשנ"ד-1993 despite the title's 1994. Retain that discrepancy in the message. The title, footnote to SH 5754 p. 42 and exact §3(2) identify this enactment. Section 2 ties commencement to that of the law. For this tax provision §9(b) gives 1994-01-01. The print history distinguishes the subsequently corrected instruction from what was available in January.
+3. Use 1994-05-12/update.he.txt for item 2 of the shared printing notice and the current draft files for the resulting state. See the adjacent review for SH 1600. The current event descriptor is a reconstruction template with the original dates and renamed target path. Supply the opening files from step 1 before using that descriptor.
+
+The scan check covered all 28 sections, including printed tables and clauses previously represented by consolidation references. Headings are moved from the margins. Spaces, quotation marks, fractions, hyphens and table layout are normalized. Signatures, bibliographic footnotes and running headers are omitted. This is a manual transcription pending independent proofreading.
+
+From this directory run the Law executable with verify historical.parts historical.contract. Repeat inside 1994-05-12. Both verified 22 named expectations with the same records used by the current draft. Testing January against May's contract fails section39. Testing May against September's contract fails bracket. Each text delta is one line.
+
+Edition [1994-05-12-1463-0142](https://fs.knesset.gov.il/13/law/13_lsr_ec_317319.pdf) follows the preceding printed text. See the dated fixture for the prior reading.
+
+# May 1994 through September 1996
+
+The files here include the [12 May 1994 correction](https://olaw.org.il/laws/law-1463.pdf#page=2) to the §39 credit instruction, leaving the §121 rate as first printed. See the parent review for dates and exact message locations.
+
+The outgoing update.he.txt is only item 2 of תיקוני טעויות דפוס under §10ב. [SH 1600 p. 386](https://olaw.org.il/laws/law-1600.pdf#page=6) published 1996-09-10 refers in footnote 2 to SH 5754 p. 42. The rendered page reads (ג)(2) despite faulty OCR. It substitutes 35% for 30% only in §3(8)'s new §121(ג)(2). The first band, reduced rate, other years and §39 remain unchanged. The notice has no separate adoption date or commencement provision. The commencement and signatures above this heading belong to a different instrument. Keep publication distinct from the 1994 tax year and leave effects on closed assessments unresolved.
+
+Edition [1996-09-10-1600-0386](https://olaw.org.il/laws/law-1600.pdf#page=6) follows the preceding printed text. See the dated fixture for the prior reading.

@@ -1,0 +1,1 @@
+Current consolidation: https://he.wikisource.org/w/index.php?oldid=2934252 (CC BY-SA 4.0). Gazette: https://fs.knesset.gov.il/20/law/20_lsr_501303.pdf. Scope: §5. Passed 2018-05-14, published 2018-05-21. Treaty obligations and whether a regulation concerns immunities or fiscal relief are external findings.

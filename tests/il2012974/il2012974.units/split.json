@@ -1,0 +1,234 @@
+{
+  "parts": [
+    "ec01",
+    "ec02",
+    "ec03",
+    "ec04",
+    "ec05",
+    "ec06",
+    "ec07",
+    "ec08",
+    "ec09",
+    "ec10",
+    "ec11",
+    "ec12",
+    "ec13",
+    "ec14",
+    "ec15",
+    "ec16",
+    "ec17",
+    "ec18",
+    "ec19",
+    "ec20",
+    "ec21",
+    "ec22",
+    "ec23",
+    "ec24",
+    "ec25",
+    "ec26",
+    "ecPension",
+    "ecHospital"
+  ],
+  "assemblies": {
+    "ec01": {
+      "books": [
+        "ec01.law"
+      ],
+      "record": "ec01.cases.law",
+      "contract": "ec01.contract"
+    },
+    "ec02": {
+      "books": [
+        "ec02.law"
+      ],
+      "record": "ec02.cases.law",
+      "contract": "ec02.contract"
+    },
+    "ec03": {
+      "books": [
+        "ec03.law"
+      ],
+      "record": "ec03.cases.law",
+      "contract": "ec03.contract"
+    },
+    "ec04": {
+      "books": [
+        "ec04.law"
+      ],
+      "record": "ec04.cases.law",
+      "contract": "ec04.contract"
+    },
+    "ec05": {
+      "books": [
+        "ec05.law"
+      ],
+      "record": "ec05.cases.law",
+      "contract": "ec05.contract"
+    },
+    "ec06": {
+      "books": [
+        "ec06.law"
+      ],
+      "record": "ec06.cases.law",
+      "contract": "ec06.contract"
+    },
+    "ec07": {
+      "books": [
+        "ec07.law"
+      ],
+      "record": "ec07.cases.law",
+      "contract": "ec07.contract"
+    },
+    "ec08": {
+      "books": [
+        "ec08.law"
+      ],
+      "record": "ec08.cases.law",
+      "contract": "ec08.contract"
+    },
+    "ec09": {
+      "books": [
+        "ec09.law"
+      ],
+      "record": "ec09.cases.law",
+      "contract": "ec09.contract"
+    },
+    "ec10": {
+      "books": [
+        "ec10.law"
+      ],
+      "record": "ec10.cases.law",
+      "contract": "ec10.contract"
+    },
+    "ec11": {
+      "books": [
+        "ec11.law"
+      ],
+      "record": "ec11.cases.law",
+      "contract": "ec11.contract"
+    },
+    "ec12": {
+      "books": [
+        "ec12.law"
+      ],
+      "record": "ec12.cases.law",
+      "contract": "ec12.contract"
+    },
+    "ec13": {
+      "books": [
+        "ec13.law"
+      ],
+      "record": "ec13.cases.law",
+      "contract": "ec13.contract"
+    },
+    "ec14": {
+      "books": [
+        "ec14.law"
+      ],
+      "record": "ec14.cases.law",
+      "contract": "ec14.contract"
+    },
+    "ec15": {
+      "books": [
+        "ec15.law"
+      ],
+      "record": "ec15.cases.law",
+      "contract": "ec15.contract"
+    },
+    "ec16": {
+      "books": [
+        "ec16.law"
+      ],
+      "record": "ec16.cases.law",
+      "contract": "ec16.contract"
+    },
+    "ec17": {
+      "books": [
+        "ec17.law"
+      ],
+      "record": "ec17.cases.law",
+      "contract": "ec17.contract"
+    },
+    "ec18": {
+      "books": [
+        "ec18.law"
+      ],
+      "record": "ec18.cases.law",
+      "contract": "ec18.contract"
+    },
+    "ec19": {
+      "books": [
+        "ec19.law"
+      ],
+      "record": "ec19.cases.law",
+      "contract": "ec19.contract"
+    },
+    "ec20": {
+      "books": [
+        "ec20.law"
+      ],
+      "record": "ec20.cases.law",
+      "contract": "ec20.contract"
+    },
+    "ec21": {
+      "books": [
+        "ec21.law"
+      ],
+      "record": "ec21.cases.law",
+      "contract": "ec21.contract"
+    },
+    "ec22": {
+      "books": [
+        "ec22.law"
+      ],
+      "record": "ec22.cases.law",
+      "contract": "ec22.contract"
+    },
+    "ec23": {
+      "books": [
+        "ec23.law"
+      ],
+      "record": "ec23.cases.law",
+      "contract": "ec23.contract"
+    },
+    "ec24": {
+      "books": [
+        "ec24.law"
+      ],
+      "record": "ec24.cases.law",
+      "contract": "ec24.contract"
+    },
+    "ec25": {
+      "books": [
+        "ec25.law"
+      ],
+      "record": "ec25.cases.law",
+      "contract": "ec25.contract"
+    },
+    "ec26": {
+      "books": [
+        "ec26.law"
+      ],
+      "record": "ec26.cases.law",
+      "contract": "ec26.contract"
+    },
+    "ecPension": {
+      "books": [
+        "ec01.law",
+        "ec02.law",
+        "ecPension.law"
+      ],
+      "record": "ecPension.cases.law",
+      "contract": "ecPension.contract"
+    },
+    "ecHospital": {
+      "books": [
+        "ec10.law",
+        "ec11.law",
+        "ecHospital.law"
+      ],
+      "record": "ecHospital.cases.law",
+      "contract": "ecHospital.contract"
+    }
+  }
+}

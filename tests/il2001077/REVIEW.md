@@ -1,0 +1,5 @@
+Current text: https://he.wikisource.org/w/index.php?oldid=2935360 (CC BY-SA 4.0). Gazette: https://fs.knesset.gov.il/10/law/10_lsr_210228.PDF. Passed 1984-06-12, published 1984-06-20. Amendment excerpt: §1. No separate commencement in the amending publication. Parliamentary calendar intervals and applications of the purchase tax and forfeiture enactments require external facts. The 1955 clarifying amendment includes users of goods as raw material in the dealer definition.
+
+## Second reading
+
+10 checks. Verified freestanding clarification SH 188 p.159 §3 (1955) including raw-material users. One order provision per snapshot, one tabled resolution where relevant. Closed ledger binds trader and product to commencement inventory and direction. Independently selecting trader fails Handler. Strict 14-day limit fails committee. Last 21 days require plenum approval. Demand deadline is 7 days. Net two months and actual expiry by committee cancellation remain calendar findings. Forfeiture scope and interpretation remain open.

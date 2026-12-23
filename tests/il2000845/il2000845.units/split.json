@@ -1,0 +1,209 @@
+{
+  "parts": [
+    "pr01",
+    "pr02",
+    "pr03",
+    "pr04",
+    "pr05",
+    "pr06",
+    "pr07",
+    "pr08",
+    "pr09",
+    "pr10",
+    "pr11",
+    "pr12",
+    "pr13",
+    "pr14",
+    "pr15",
+    "pr16",
+    "pr17",
+    "pr18",
+    "pr19",
+    "pr20",
+    "pr21",
+    "pr22",
+    "bedding",
+    "release",
+    "conviction"
+  ],
+  "assemblies": {
+    "pr01": {
+      "books": [
+        "pr01.law"
+      ],
+      "record": "pr01.cases.law",
+      "contract": "pr01.contract"
+    },
+    "pr02": {
+      "books": [
+        "pr02.law"
+      ],
+      "record": "pr02.cases.law",
+      "contract": "pr02.contract"
+    },
+    "pr03": {
+      "books": [
+        "pr03.law"
+      ],
+      "record": "pr03.cases.law",
+      "contract": "pr03.contract"
+    },
+    "pr04": {
+      "books": [
+        "pr04.law"
+      ],
+      "record": "pr04.cases.law",
+      "contract": "pr04.contract"
+    },
+    "pr05": {
+      "books": [
+        "pr05.law"
+      ],
+      "record": "pr05.cases.law",
+      "contract": "pr05.contract"
+    },
+    "pr06": {
+      "books": [
+        "pr06.law"
+      ],
+      "record": "pr06.cases.law",
+      "contract": "pr06.contract"
+    },
+    "pr07": {
+      "books": [
+        "pr07.law"
+      ],
+      "record": "pr07.cases.law",
+      "contract": "pr07.contract"
+    },
+    "pr08": {
+      "books": [
+        "pr08.law"
+      ],
+      "record": "pr08.cases.law",
+      "contract": "pr08.contract"
+    },
+    "pr09": {
+      "books": [
+        "pr09.law"
+      ],
+      "record": "pr09.cases.law",
+      "contract": "pr09.contract"
+    },
+    "pr10": {
+      "books": [
+        "pr10.law"
+      ],
+      "record": "pr10.cases.law",
+      "contract": "pr10.contract"
+    },
+    "pr11": {
+      "books": [
+        "pr11.law"
+      ],
+      "record": "pr11.cases.law",
+      "contract": "pr11.contract"
+    },
+    "pr12": {
+      "books": [
+        "pr12.law"
+      ],
+      "record": "pr12.cases.law",
+      "contract": "pr12.contract"
+    },
+    "pr13": {
+      "books": [
+        "pr13.law"
+      ],
+      "record": "pr13.cases.law",
+      "contract": "pr13.contract"
+    },
+    "pr14": {
+      "books": [
+        "pr14.law"
+      ],
+      "record": "pr14.cases.law",
+      "contract": "pr14.contract"
+    },
+    "pr15": {
+      "books": [
+        "pr15.law"
+      ],
+      "record": "pr15.cases.law",
+      "contract": "pr15.contract"
+    },
+    "pr16": {
+      "books": [
+        "pr16.law"
+      ],
+      "record": "pr16.cases.law",
+      "contract": "pr16.contract"
+    },
+    "pr17": {
+      "books": [
+        "pr17.law"
+      ],
+      "record": "pr17.cases.law",
+      "contract": "pr17.contract"
+    },
+    "pr18": {
+      "books": [
+        "pr18.law"
+      ],
+      "record": "pr18.cases.law",
+      "contract": "pr18.contract"
+    },
+    "pr19": {
+      "books": [
+        "pr19.law"
+      ],
+      "record": "pr19.cases.law",
+      "contract": "pr19.contract"
+    },
+    "pr20": {
+      "books": [
+        "pr20.law"
+      ],
+      "record": "pr20.cases.law",
+      "contract": "pr20.contract"
+    },
+    "pr21": {
+      "books": [
+        "pr21.law"
+      ],
+      "record": "pr21.cases.law",
+      "contract": "pr21.contract"
+    },
+    "pr22": {
+      "books": [
+        "pr22.law"
+      ],
+      "record": "pr22.cases.law",
+      "contract": "pr22.contract"
+    },
+    "bedding": {
+      "books": [
+        "bedding-deps.law",
+        "bedding.law"
+      ],
+      "record": "bedding-merged.cases.law",
+      "contract": "bedding.contract"
+    },
+    "release": {
+      "books": [
+        "release-deps.law",
+        "release.law"
+      ],
+      "record": "release-merged.cases.law",
+      "contract": "release.contract"
+    },
+    "conviction": {
+      "books": [
+        "conviction-deps.law",
+        "conviction.law"
+      ],
+      "record": "conviction-merged.cases.law",
+      "contract": "conviction.contract"
+    }
+  }
+}

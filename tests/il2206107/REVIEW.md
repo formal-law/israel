@@ -1,0 +1,8 @@
+Expected before drafting. On 1000 units permitted, 2024 requires 4 and 2025 requires 7. Two gaps 2 and 3 require 3, leaving 1 of a 4-unit reserve. Equality leaves nothing discretionary. The same proposal with approval for another year fails. Missing approval stays open. A levy can address a deficit but cannot itself reduce expenditure. Borrowing alone fails. Approval on 31 December prevents fallback while a later one does not.
+
+Gazette pages checked: 142 §§1–2 and enactment footnote, 143 §§2(7)–8 and end of act via complete browser text and official PDF web extraction, https://fs.knesset.gov.il/25/law/25_lsr_2556585.pdf
+[Pinned text](https://he.wikisource.org/w/index.php?oldid=2933901), CC BY-SA 4.0. Original adopted 24 May in sitting begun 22 May 2023, published 28 May. No subsequent amendment or linked correction recorded. Corrected mirror slips in §§4,7 from gazette. Duplicate extracted page 143 read once.
+
+A report, program, balancing action and proposed use each denote one version. Use amount and approval bind to the same use and year. Reported differences from Basic Law §3א1 are external, zero means affirmative absence. Money uses exact common units, rates per thousand with 1000 in the numeric domain. Government and Finance Minister are singleton offices. §3(b) committee approval read across §5 as well. §4 sufficiency is tested separately from actual absence of residual expenditure. §7 day offsets relative to 31 December of the prior year are signed, zero inclusive. Only the two boundary days are needed for the synthetic approvals. External budget law determinations and rounding remain out of scope.
+
+Sixteen checks. Temporary strict cutoff excludes 31 December and fails deadline().

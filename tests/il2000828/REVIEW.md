@@ -1,0 +1,6 @@
+Consolidation from Hebrew Wikisource, CC BY-SA 4.0, https://he.wikisource.org/w/index.php?oldid=3079002. Gazette https://fs.knesset.gov.il/25/law/25_lsr_4730217.pdf. Amendment enacted 2024-07-23, published 2024-07-28. Includes sections 1–3. The civil rules apply to suits filed from commencement. External offense classifications are case inputs. Related il2000662 governs forfeiture proceedings and has separate victim definitions.
+
+Expect the accused in the charged incident alone to be barred and represented. Test 9/10 years, construction on each side of July 31, and ages 20/21 in a damages claim. A non-victim child witness may still qualify for continuity.
+
+A snapshot fixes one hearing, witness, adverse party and charged offence, or the act pleaded in a civil hearing. The third example uses a nine-year unlisted offence. Explicit role observations are exhaustive for this fixture, including counsel and construction records. Statutory schedule membership and evidence permission remain external. The four civil outputs identify the distinct statutory packages, without reconstructing each adapted procedure or external offence list.
+Eight checks passed. Using the witness as represented party failed case0 and case1. Including July 31 failed case3. Including age 21 failed identity2.

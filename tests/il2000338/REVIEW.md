@@ -1,0 +1,9 @@
+First reading from [revision 2985996](https://he.wikisource.org/w/index.php?oldid=2985996) CC BY-SA 4.0. [SH 2933](https://fs.knesset.gov.il/24/law/24_lsr_611801.pdf) §§62–63 pp.234–240, enacted 4 November, published 18 November 2021. Older changes consolidated only. §63 saves pending pre-appointment proceedings, including where the underlying act predates commencement.
+
+Expected before coding
+* Five qualifying grants totaling 5000 m² on one application suffice. A smaller total, disqualifying finding, or approvals for a different application fail. Missing evidence stays open.
+* Exactly USD 500 million fails, above it may qualify. One year allowed, thirteen months fail.
+* A pending old hearing retains old procedure on 30 June 2022. A fresh one uses new procedure. A hearing opportunity on another file cannot justify suspension.
+
+One professional across credentials, branches, licences and cases. One fee year per annual inquiry. Same applicant and application bind both registrar totals, supplied as external audited figures covering only qualifying approved requests in the prior decade. Evidence of the relevant institution, branch, recognition and diploma is kept together. Foreign project value in whole USD, periods in whole months unless stated, dates YYYYMMDD, terminal days inclusive. One committee case covers a single allegation and interim clock, with a separate decision instrument. Chair, recommender and subject are ordered roles. Apply the procedure selector before downstream disciplinary rules. No reconstruction of prior procedure. Grouped evidence includes council composition, credited internship durations, applicable regulatory qualifications and disqualifying court findings. External offences, sentencing caps, disciplinary merits, calendar arithmetic and implementation under subordinate law remain for review.
+Ten contracts. Changing >= 5000 to > 5000 in a temporary copy fails grant.

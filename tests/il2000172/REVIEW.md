@@ -1,0 +1,7 @@
+[Revision 2966238](https://he.wikisource.org/w/index.php?oldid=2966238), CC BY-SA 4.0, preserving mirror title spelling. [SH 3236 p.1037](https://fs.knesset.gov.il/25/law/25_lsr_4642909.pdf), passed July 1 and published July 4 2024. §13 renames the large store reference. §18 delays other provisions only. No linked correction seen. Current first reading without earlier changes.
+
+Expected before drafting: requested face-to-face service at a large store bypasses waiting above age 80, fails at 80, at another store, on appointment or for treatment. Missing store evidence stays open. Disability takes precedence. A resident woman aged 62 below retirement age qualifies for travel in 2025 but loses this route in 2026. Same-city appointment cannot use another employer's evidence.
+
+Year fixes benefit period, transaction fixes ticket or drug, service fixes provider, location and queue, appointment joins one employee and municipality. Distinct roles may share a person. Read §8 as repealed with no independent entitlement. Age in years, pension ratios in thousandths, other rates in percent, annual deadlines MMDD. §9 multiple seniors use the household test instead of the individual test. Renewals track elapsed calendar years and defer the next eligibility notice to expiry. Aggregate incomes, prior awards, pension counterfactuals, outside qualifications, annual returns and statutory classifications remain evidence. No monetary rounding or retrospective recalculation.
+
+11 checks pass. Pinning employer to the first municipality breaks other in a temporary copy.

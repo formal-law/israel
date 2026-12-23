@@ -1,0 +1,5 @@
+Current consolidation from https://he.wikisource.org/w/index.php?oldid=2934339, CC BY-SA 4.0. Verified amending gazette https://fs.knesset.gov.il/24/law/24_lsr_644553.pdf, enacted 2022-06-30, published 2022-07-05. Scope §15. External decisions require record evidence.
+Section 4 uses membership in the Israel Academy of Sciences and consultation with its president. Section 16 of the amending Act expressly concerns a different provision.
+
+### Second reading
+Twenty-three checks. §13 separates a council request (one audited body and item per query) from later disclosure (one person and item per query). Possession through office and actual release are required for the offense. A different person's permission fails permission and ignoring the statutory prohibition fails protectedItem. A pending court order is open. Scope of duty includes a council purpose and civil research within the body's remit. Applicable secrecy law, designation and regulatory restrictions require external findings. Other sections retain the earlier single-case treatment.

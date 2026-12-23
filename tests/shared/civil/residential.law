@@ -1,0 +1,8 @@
+# The tenant does not benefit from taking over the landlord's §25ח(b)
+# burden. A duty already on the tenant under §25ח(a) is unchanged.
+define שכירות.התניה_על_הוראה_מנויה(issue:Issue,l:שכירות.מקרה)
+  under "25יד(2) Departure from 25ח(b)" if issue = @repairs and assigns_repair(l) and שכירות.מגורים(@repairs,l) and not שכירות.אחריות_שוכר(@repairs,l)
+define barred(l:שכירות.מקרה)
+  under "25יד and 25טו(b) Residential protection" if שכירות.התניה_אסורה(@repairs,l)
+define statutory_tenant(l:שכירות.מקרה)
+  under "25ח(a) Unreasonable use" if שכירות.חייב_שוכר_לתקן(@repairs,l)

@@ -1,0 +1,138 @@
+{
+  "parts": [
+    "ba01",
+    "ba02",
+    "ba03",
+    "ba04",
+    "ba05",
+    "ba06",
+    "ba07",
+    "ba08",
+    "ba09",
+    "ba10",
+    "ba11",
+    "ba12",
+    "batime",
+    "babar",
+    "banews",
+    "baeditor"
+  ],
+  "assemblies": {
+    "ba01": {
+      "books": [
+        "ba01.law"
+      ],
+      "record": "ba01.cases.law",
+      "contract": "ba01.contract"
+    },
+    "ba02": {
+      "books": [
+        "ba02.law"
+      ],
+      "record": "ba02.cases.law",
+      "contract": "ba02.contract"
+    },
+    "ba03": {
+      "books": [
+        "ba03.law"
+      ],
+      "record": "ba03.cases.law",
+      "contract": "ba03.contract"
+    },
+    "ba04": {
+      "books": [
+        "ba04.law"
+      ],
+      "record": "ba04.cases.law",
+      "contract": "ba04.contract"
+    },
+    "ba05": {
+      "books": [
+        "ba05.law"
+      ],
+      "record": "ba05.cases.law",
+      "contract": "ba05.contract"
+    },
+    "ba06": {
+      "books": [
+        "ba06.law"
+      ],
+      "record": "ba06.cases.law",
+      "contract": "ba06.contract"
+    },
+    "ba07": {
+      "books": [
+        "ba07.law"
+      ],
+      "record": "ba07.cases.law",
+      "contract": "ba07.contract"
+    },
+    "ba08": {
+      "books": [
+        "ba08.law"
+      ],
+      "record": "ba08.cases.law",
+      "contract": "ba08.contract"
+    },
+    "ba09": {
+      "books": [
+        "ba09.law"
+      ],
+      "record": "ba09.cases.law",
+      "contract": "ba09.contract"
+    },
+    "ba10": {
+      "books": [
+        "ba10.law"
+      ],
+      "record": "ba10.cases.law",
+      "contract": "ba10.contract"
+    },
+    "ba11": {
+      "books": [
+        "ba11.law"
+      ],
+      "record": "ba11.cases.law",
+      "contract": "ba11.contract"
+    },
+    "ba12": {
+      "books": [
+        "ba12.law"
+      ],
+      "record": "ba12.cases.law",
+      "contract": "ba12.contract"
+    },
+    "batime": {
+      "books": [
+        "batime-deps.law",
+        "batime.law"
+      ],
+      "record": "batime-merged.cases.law",
+      "contract": "batime.contract"
+    },
+    "babar": {
+      "books": [
+        "babar-deps.law",
+        "babar.law"
+      ],
+      "record": "babar-merged.cases.law",
+      "contract": "babar.contract"
+    },
+    "banews": {
+      "books": [
+        "banews-deps.law",
+        "banews.law"
+      ],
+      "record": "banews-merged.cases.law",
+      "contract": "banews.contract"
+    },
+    "baeditor": {
+      "books": [
+        "baeditor-deps.law",
+        "baeditor.law"
+      ],
+      "record": "baeditor-merged.cases.law",
+      "contract": "baeditor.contract"
+    }
+  }
+}

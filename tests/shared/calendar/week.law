@@ -1,0 +1,30 @@
+# One year's candidate dates, ordered by YYYYMMDD. Include the neighbouring
+# weekdays for each requested boundary. The calendar generator supplies facts.
+unit יום = 1
+input שישי(יום) closed
+input ראשון(יום) closed
+input שני(יום) closed
+input במרס(יום) closed
+input באוקטובר(יום) closed
+input שני_באפריל(יום) closed
+input אחד_באוקטובר(יום) closed
+input עשרה_בתשרי(יום) closed
+input ראש_השנה(יום) closed
+
+define ראשון_במרס(d:יום)
+  under "March Sunday" if ראשון(d) and במרס(d)
+define ראשון_באוקטובר(d:יום)
+  under "October Sunday" if ראשון(d) and באוקטובר(d)
+
+define שישי_לפני(d:יום,a:יום)
+  under "Friday strictly before" if לוח_שישי.previous(d,a)
+define ראשון_לפני(d:יום,a:יום)
+  under "Sunday strictly before" if לוח_ראשון.previous(d,a)
+define ראשון_אחרי(d:יום,a:יום)
+  under "Sunday strictly after" if לוח_ראשון.following(d,a)
+define שני_אחרי(d:יום,a:יום)
+  under "Monday strictly after" if לוח_שני.following(d,a)
+define ראשון_אחרון_במרס(d:יום)
+  under "Last Sunday of March" if לוח_מרס.last(d)
+define ראשון_אחרון_באוקטובר(d:יום)
+  under "Last Sunday of October" if לוח_אוקטובר.last(d)

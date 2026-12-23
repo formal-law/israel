@@ -1,0 +1,9 @@
+First reading [pinned text](https://he.wikisource.org/w/index.php?oldid=2934134), CC BY-SA 4.0. [Official publication](https://fs.knesset.gov.il/25/law/25_lsr_2572039.pdf). Enacted 2023-05-24, published 2023-05-31.
+Gazette pages checked: SH 3045 cover and pp.148, 168 §22 (render), 178 §42 (print text). https://olaw.org.il/laws/law-3045.pdf
+
+Expected before drafting
+Reserve service from 2017 and payment from publication both required. Unpaid sports commitments need signatures on that commitment. Six points at 90 moves level 3 to 4 pending regulations. Open cohabitation cannot establish solitary status. February 2018 excludes only first funding paragraph.
+
+[Original SH 2713](https://olaw.org.il/laws/law-2713.pdf) pp.510–539, print text and [Knesset extraction](https://fs.knesset.gov.il/20/law/20_lsr_491980.pdf) contents and selected clauses (airport, tax, sports, NII). Publication 22 March 2018. The incorporated amendments are identified by destination in this 2019 budget act, retaining independent transitional provisions. §24 identifies amendment 162 from p.527. No separate history for 2018 or amendments 1–2. §19 is the amended reading from 1 June 2023, with retroactive commencement dates, not a calculation of later superseding rates.
+
+One assessment per benefit recipient and day. Old and new classification, underlying entitlement, regulations and index data are evidence. Benefits key payment or associated benefit separately. Employment ordered employer then worker. A commitment identifies a single instrument, allocation and issue date. One assigned accountant, approval by prescribed panel, actual transfer ends supervision. Funding paragraph numbers are distinct from dates, amounts expressed in basis points. Incorporated destination statutes require their own readings for detailed calculations, later amendments and discretion. Inclusive cutoffs. Five contracts passed, changing March to January failed funding.

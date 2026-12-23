@@ -1,0 +1,1 @@
+Compared the transcription with Sefer HaHukim 2721, p. 680, https://fs.knesset.gov.il/20/law/20_lsr_501307.pdf and Wikisource revision 2934101. Calendar classifications on March 1 and 2 are external facts. סמוך represents a date established as near the applicable activity date. The statute gives no numerical tolerance.

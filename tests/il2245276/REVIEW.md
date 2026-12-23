@@ -1,0 +1,8 @@
+First reading of original bill 2244462. Sole link in register, no subsequent amendment or correction linked. No mirror revision exists. Transcribed from the published Hebrew. Normalized spacing, hyphens, omitted signature blocks and footnotes.
+https://fs.knesset.gov.il/25/law/25_lsr_14147458.pdf
+https://olaw.org.il/laws/law-3546.pdf
+Gazette pages checked: SH 3546 pp. 762–769, §§1–12, cover and enactment note, PDF glyph extraction with duplicate layers removed.
+
+Model
+Ch. A concerns the 26th election only. Ch. B changes incorporated acts permanently. Ch. C runs from 23 July 2026 through the first election anniversary, using externally supplied anniversary comparison. Record one hiring request per worker and employer, one proposal per contract, and one first-publication date per creative version. A new publication of pre-existing content stays excluded. Expect NIS 2.5m to pass without further approval, one shekel more to need reasons and the same contract approval, unknown urgency to remain open, and a quarter opposed to block the chair route. Ballots, calendar, ranks, factual findings and procedural standards use external evidence. Cross-statute substitutions are represented as amended parameters rather than complete restatements of recipient statutes. Embedded headings restored from margins and niqqud normalized.
+Chapter A procedural tests assume an in-scope proceeding. Party applications refer to the listed sections and election propaganda proceedings to §§17B–D. Quorum, rank and deadline parameters rely on the incorporated acts. Voting, notice, polling staff, military orders, appeals and ballot processing remain abstracted beyond the principal permissions and thresholds. Mutation allowing exactly a quarter of members to object failed quarter.

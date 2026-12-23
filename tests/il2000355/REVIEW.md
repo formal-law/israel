@@ -1,0 +1,3 @@
+Consolidation (CC BY-SA 4.0): https://he.wikisource.org/w/index.php?oldid=2935512
+Gazette: https://fs.knesset.gov.il/18/law/18_lsr_301160.pdf
+Amendment §§1–2, effective six months after publication 2012-01-30. The schedule is reproduced in plain text with the required fields aligned by item. Enforceability of foreign orders, contributory residence, regulations and payments under the underlying maintenance judgment are external evidence. Related group: family maintenance (il2000800), payment guarantee (il2000355), marriage age (il2000145), names (il2000598). Each record is independently executable.

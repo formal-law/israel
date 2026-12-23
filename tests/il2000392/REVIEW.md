@@ -1,0 +1,26 @@
+# First reading il2000392
+
+[Gazette](https://fs.knesset.gov.il/13/law/13_lsr_211020.pdf), [print archive](https://olaw.org.il/laws/law-1438.pdf), [pinned consolidation](https://he.wikisource.org/w/index.php?oldid=2934264) CC BY-SA 4.0.
+Gazette pages checked: 1438 pp.10–18 §§1–43, browser L0–379, images 10,14,18 by print extraction and rendered pages.
+
+Expect an unsold lot with the correct escrow company to register on 31 October. Sale, wrong issuer and earlier date fail. At exactly 20 percent an order becomes possible only with control transferred. Three of five suffice. A tie without the chair's positive casting vote fails. A different transaction's written direction must not suffice. Ordinary banking relations excluded, and missing approvals open.
+
+Original enactment, including incorporated §43, with no inference that historic measures continue today. Each snapshot fixes the bank's holding and current appointments, one vote tally per body–meeting–issue, one instrument version per approval and one claim per defendant. A lot represents a distinct tranche, and the paired issuer observations intentionally challenge the escrow mapping. The four named banks and custodians exhaust §1. Initial committee through 1996-10-31 assumed inclusive, cooling in elapsed months. Qualifications, nonroutine conflicts, government reasons, actual orders, sale documents, damages, other statutes and list updates are external. §41 express overrides require separate checking for each section. No historical sale reconstruction.
+
+13 contracts. Strict 20 percent failed threshold().
+Original printed reading, see israel/inventory/run/corrections/il2000392/REVIEW.md for separate correction.
+Gazette pages checked: issue 1438 pp16–17 §34(a)–(d) https://olaw.org.il/laws/law-1438.pdf and issue 1440 p26 lower notice https://olaw.org.il/laws/law-1440.pdf rendered, linked document 317339 bill 155115 https://fs.knesset.gov.il/13/law/13_lsr_ec_317339.PDF . The notice was adopted 1993-11-10 and published 1993-11-21. The printed date controls over PDF text recognition. The original civil shield ends at third-party harm. The corrected edition leaves a securities claim to securities law even on reasonable, damage-minimizing performance. It does not decide that claim. The distinct indemnity exception in §34(d) already existed. Same named actor and claim used in both versions.
+
+Edition [1993-11-21-1440-0026](https://fs.knesset.gov.il/13/law/13_lsr_ec_317339.PDF) follows the preceding printed text. See the dated fixture for the prior reading.
+
+Gazette pages checked: issue 1438 pp16–17 §34(a)–(d) https://olaw.org.il/laws/law-1438.pdf and issue 1440 p26 lower notice https://olaw.org.il/laws/law-1440.pdf rendered, linked document 317339 bill 155115 https://fs.knesset.gov.il/13/law/13_lsr_ec_317339.PDF . The notice was adopted 1993-11-10 and published 1993-11-21. The printed date controls over PDF text recognition. The original civil shield ends at third-party harm. The corrected edition leaves a securities claim to securities law even on reasonable, damage-minimizing performance. It does not decide that claim. The distinct indemnity exception in §34(d) already existed. Same named actor and claim used in both versions.
+Both editions passed their own contract. Cross-running each contract on the other edition fails correctionScope in both directions.
+
+## Independent §17 service repair
+
+
+The first election meeting under §19(a), the 1995 annual meeting under (c) and annual meetings from 1996 under (e) each require delivery to the committee appointed for that bank at least 30 days beforehand. An unrelated extraordinary meeting does not trigger this test. The bank holding the meeting must be the same bank whose shares the receiving committee represents. A record describes appointments effective at delivery. A document identifies a version of a candidate list. The days relation now includes the receiving committee, list, meeting and elapsed days. A repeated delivery with another elapsed count can coexist. Unknown delivery evidence remains open. The relation records delivery of the list for that occasion, with its contents and update status supplied externally.
+
+No election predicate consumes מסירה_בזמן. Sections 19–21 address choice, reporting and replacement. They do not automatically disqualify the candidate for late delivery. First and annual election predicates already bind the candidate restriction and meeting to the same bank. Their checks include a seat open in 1995 and a candidate barred at the other bank in 1996. Actual list inclusion remains a snapshot observation, independent of whether the copy was delivered on time. Section 20 reporting is a separate duty after election.
+
+The 14 prior checks and 11 additional checks passed in this edition. Swapping edition contracts failed only correctionScope. Binding the meeting to Hapoalim regardless of appointment failed wrongBank and laterAnnual. Forcing the interval to the other recipient failed borrowedDate. Changing the 30-day comparison to strict greater-than failed firstDelivery, secondAnnual and laterAnnual. Both editions passed section coverage and checker validation. The statutory messages and §34 difference remain unchanged.

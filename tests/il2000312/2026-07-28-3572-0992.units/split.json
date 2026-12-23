@@ -1,0 +1,127 @@
+{
+  "parts": [
+    "crew",
+    "operator",
+    "permit",
+    "flight",
+    "control",
+    "inquiry",
+    "report",
+    "mixed",
+    "crime",
+    "amounts",
+    "levy",
+    "general",
+    "reach",
+    "changes",
+    "noise"
+  ],
+  "assemblies": {
+    "crew": {
+      "books": [
+        "crew.law"
+      ],
+      "record": "crew.cases.law",
+      "contract": "crew.contract"
+    },
+    "operator": {
+      "books": [
+        "operator.law"
+      ],
+      "record": "operator.cases.law",
+      "contract": "operator.contract"
+    },
+    "permit": {
+      "books": [
+        "permit.law"
+      ],
+      "record": "permit.cases.law",
+      "contract": "permit.contract"
+    },
+    "flight": {
+      "books": [
+        "flight.law"
+      ],
+      "record": "flight.cases.law",
+      "contract": "flight.contract"
+    },
+    "control": {
+      "books": [
+        "control.law"
+      ],
+      "record": "control.cases.law",
+      "contract": "control.contract"
+    },
+    "inquiry": {
+      "books": [
+        "inquiry.law"
+      ],
+      "record": "inquiry.cases.law",
+      "contract": "inquiry.contract"
+    },
+    "report": {
+      "books": [
+        "report.law"
+      ],
+      "record": "report.cases.law",
+      "contract": "report.contract"
+    },
+    "mixed": {
+      "books": [
+        "mixed.law"
+      ],
+      "record": "mixed.cases.law",
+      "contract": "mixed.contract"
+    },
+    "crime": {
+      "books": [
+        "crime.law"
+      ],
+      "record": "crime.cases.law",
+      "contract": "crime.contract"
+    },
+    "amounts": {
+      "books": [
+        "amounts.law"
+      ],
+      "record": "amounts.cases.law",
+      "contract": "amounts.contract"
+    },
+    "levy": {
+      "books": [
+        "levy.law"
+      ],
+      "record": "levy.cases.law",
+      "contract": "levy.contract"
+    },
+    "general": {
+      "books": [
+        "general.law"
+      ],
+      "record": "general.cases.law",
+      "contract": "general.contract"
+    },
+    "reach": {
+      "books": [
+        "reach.law"
+      ],
+      "record": "reach.cases.law",
+      "contract": "reach.contract"
+    },
+    "changes": {
+      "books": [
+        "changes.law"
+      ],
+      "record": "changes.cases.law",
+      "contract": "changes.contract"
+    },
+    "noise": {
+      "books": [
+        "noise.dependencies.law",
+        "noise.law"
+      ],
+      "record": "noise.cases.law",
+      "contract": "noise.contract"
+    }
+  }
+}

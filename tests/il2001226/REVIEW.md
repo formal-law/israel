@@ -1,0 +1,16 @@
+Expect overnight exemption at 01 but not 06, scheduled sport retained, unlisted sport exempt. Wrong channel fails, missing evidence open, 12 hours inclusive.
+
+First reading §§1–21 and unnumbered sports schedule (attached after §21, applied at §§6 and 10). Compared [revision 3099021](https://he.wikisource.org/w/index.php?oldid=3099021), CC BY-SA 4.0, with candidate. Restored §§18–20 and schedule layout from [SH 2026 pp 963–964](https://fs.knesset.gov.il/16/law/16_lsr_303797.pdf). No earlier publication sequence reconstructed. No linked correction found. Removed editorial notices and signatures.
+
+[SH 3572 pp 1023–24 and 1035–36](https://fs.knesset.gov.il/25/law/25_lsr_14308264.pdf), enacted July 16 and published July 28 2026. §97 falls outside §138(b–g), so text remains current until 2028-07-28. Prospective registration and adaptation rules are separate, dated YYYYMMDD. Future provider classification replaces the cable/distribution route for §6. No prediction of regulations.
+
+One broadcast denotes an airing, with one channel, hour, language and production interval. Broadcasters, channels and supervising bodies may recur. Evaluate the supervisor in the context of the applicable licence. One instruction is one instrument version for one duty. Half-year denominators are separate by channel and language. January starts, whole local hours, half-open intervals. Apply peak and total rates with overall cap. Separate rules for base rates, multipliers, selection, waivers and signed substitutions, without computing aggregate minutes or adjudicating overlapping reductions. Treat dubbed children separately under §3(d) despite §1. Sign quota in tenths of a percent. Emergency categories, economic findings and consultations require evidence. Nine checks passed. Including hour 6 in temporary overnight rule failed morning.
+
+## 2026-12-20-3583-0008
+
+SH 3583 §§1–2. Published after the 19 December register. Effective from the 28 July 2026 publication of SH 3572. Intervening acts and reliance require separate review. [Gazette p. 8](https://olaw.org.il/laws/law-3583.pdf#page=2)
+
+SH3572 §97 pp1023–24. §§1 and 6 retain Communications and distribution coverage and the cable/satellite council. No new §1א accessibility regime or ministerial relaxation. In 2029 an unselected cable channel keeps the residual sports obligation for listed broadcasts only. The July model added future accessibility predicates but did not actually replace existing supervision and §6 scope.
+
+Checked the printed July amendment, §138(a)–(g) pp1035–36 and SH3583 §§1–2 p8. No special commencement or §§139–149 transition changes the two-year default here. On the retrospective reading the 20 December repeal reaches 28 July 2026, displacing the prospective 28 July 2028 change. The pinned July event already contains the prior statutory wording, retained unchanged. No independent deadlines displaced. Completed acts, reliance and residual obligations remain open. No general revival inferred.
+Nine probes. Imposing a 2029 sunset on residual coverage failed continuing. The sports test separates a World Cup broadcast from unlisted programming and a different channel. The July switch date was correct as enacted, but its prospective model was partial as described above.

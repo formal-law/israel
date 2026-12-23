@@ -1,0 +1,74 @@
+[
+  {
+    "id":"repairs","file":"civil/repairs.parts",
+    "title":["שכירות ותיקון חלון","Lease and window repairs"],
+    "note":["חלון שבור מפריע לשימוש בנכס. ההבטחה לתקן נוגעת רק לחלון ומחייבת גם בלי דרישה, אם היא מותרת. בדירת מגורים מניחים שלא חל סייג לתחולה.","A broken window substantially interferes with use. A permitted repair promise covers only this window, even without a demand. Assume a dwelling falls within the residential rules."],
+    "fields":{
+      "modern":[true,"חוזה מ־17.9.2017 במקום מ־16.9.2017","Agreement on 17 Sep 2017 instead of 16 Sep"],
+      "home":[false,"דירת מגורים","Residential lease"],
+      "relative":[false,"השוכר והמשכיר קרובי משפחה לפי החוק","Parties are relatives under the statute"],
+      "term":[false,"השוכר התחייב לתקן על חשבונו","Tenant promised to repair at own expense"],
+      "demanded":[true,"המשכיר קיבל דרישה לתיקון","Landlord received a repair request"],
+      "negligent":[false,"רשלנות השוכר גרמה לנזק","Tenant negligence caused the damage"],
+      "misuse":[false,"שימוש בלתי סביר גרם לליקוי בדירה","Unreasonable use caused the defect in the home"],
+      "custom":[false,"לפי המקובל התיקון אינו מוטל על המשכיר","Custom excludes landlord repair"]
+    },
+    "show":[["שמירה.שמירה_טפלה(חלון)","שמירה טפלה","Incidental custody"],["שמירה.אחראי(חלון)","אחריות השוכר לנזק כשומר","Liability as keeper"],["landlord_repairs(נכס)","חובת המשכיר לתקן לאחר בחינת ההסכם","Landlord must repair after applying the agreement"],["tenant_repairs(נכס)","חובת השוכר לתקן","Tenant must repair"]]
+  },
+  {
+    "id":"loan","file":"civil/loans.parts",
+    "title":["שאילה ותרופות להפרת חוזה","Loan and remedies for breach"],
+    "note":["ספר אינו מתאים למוסכם. מניחים שהייתה הפרה וששאר תנאי הסעדים מתקיימים. היקף החיפוש נקבע לצורך ההמחשה בלבד. לבדיקת הדין הקודם השאירו את שני החיפושים חלקיים.","A book differs from what was agreed. Assume a breach and the other conditions for these grounds. Search completeness is hypothetical. Leave both searches incomplete when exploring earlier law."],
+    "fields":{
+      "commenced":[true,"עסקה מ־1.1.1972 במקום מ־31.12.1971","Agreement on 1 Jan 1972 instead of 31 Dec 1971"],
+      "paid":[false,"השימוש בתמורה","Use for payment"],
+      "lender":[false,"מוסר הספר ידע על אי־ההתאמה","Supplier knew of the mismatch"],
+      "borrower":[false,"מקבל הספר ידע על אי־ההתאמה","Recipient knew of the mismatch"],
+      "linked":[true,"התיקים עוסקים באותה הפרה","Records concern the same breach"],
+      "allFiles":[true,"כל תיקי ההסכמים זמינים","All agreement records available"],
+      "enforcementCode":[true,"יש פירוש לסעיף 28(ב)","Interpretation of §28(b) available"],
+      "damagesCode":[true,"יש פירוש לסעיף 28(א)","Interpretation of §28(a) available"],
+      "allEnforcement":[true,"החיפוש בעניין אכיפה מלא","Complete search for enforcement exclusions"],
+      "allDamages":[true,"החיפוש בעניין פיצויים מלא","Complete search for damages exclusions"]
+    },
+    "show":[["תרופות.הפרה(תביעה)","הפרה","Breach"],["תרופות.זכאות_לאכיפה(תביעה)","זכאות לאכיפה","Enforcement"],["תרופות.עילה_לפיצויים(תביעה)","עילה לפיצויים","Ground for damages"]]
+  },
+  {
+    "id":"gift","file":"gift/gift.parts","title":["מתנה, דחייה וחזרה","Gift, rejection and withdrawal"],"start":"נגמרה_המתנה",
+    "fields":{
+      "notice":[null,"הנותן הודיע למקבל על מתנת הפיקדון","Donor notified the recipient of the gift of the deposit"],
+      "timely":[null,"הדחייה השנייה של הפיקדון נמסרה בזמן סביר","Second rejection of the deposit was timely"],
+      "gratuitous":[null,"השטר ניתן ללא תמורה","The instrument was given without consideration"],
+      "written":[null,"ההתחייבות למלגה ניתנה בכתב","Scholarship promise was in writing"],
+      "reliance":[null,"המקבל שינה את מצבו בהסתמך על ההבטחה למלגה","Recipient changed position in reliance on the scholarship promise"],
+      "waiver":[null,"נותן המלגה ויתר בכתב על רשות החזרה","Donor waived the right to withdraw the scholarship in writing"],
+      "donor":[null,"ההתנהגות באירוע הראשון הייתה כלפי נותן המלגה","First incident targeted the scholarship donor"],
+      "family":[null,"ההתנהגות באירוע הראשון הייתה כלפי בן משפחתו של הנותן","First incident targeted a member of the donor’s family"],
+      "justified":[null,"ההתנהגות באירוע הראשון מצדיקה חזרה מההתחייבות","Conduct in the first incident justifies withdrawal"],
+      "decline":[null,"חלה הרעה ניכרת במצבו הכלכלי של נותן המלגה","Scholarship donor’s financial position worsened substantially"],
+      "financial":[null,"ההרעה במצב הכלכלי מצדיקה חזרה מההתחייבות","Financial deterioration justifies withdrawal"]
+    }
+  },
+  {"id":"negotiations","file":"civil/negotiations.parts","title":["משא ומתן ותום לב","Good faith in negotiations"],"start":"תרופות.נזק_בר_פיצוי","fields":{"badFaith":[null,"הפרת חובת תום הלב","Breach of good faith"]}},
+  {"id":"linked","file":"civil/linked.parts","title":["קשרים בין ארבעה חוקים","Four connected civil statutes"],"start":"שכירות.חייב_משכיר_לתקן","fields":{"ידיעה":[null,"מוסר הספר ידע על אי־ההתאמה בעת כריתת החוזה","Supplier knew of the mismatch when the contract was made"]}},
+  {"id":"keepers","file":"civil/keepers.parts","title":["אחריות שומרים","Keepers’ liability"],"start":"אחראי"},
+  {"id":"sale","file":"civil/sale.parts","title":["מכר ואי־התאמה","Sale and nonconformity"],"start":"הסתמכות"},
+  {"id":"lease","file":"civil/lease.parts","title":["שכירות למגורים","Residential leases"],"start":"מגורים"},
+  {"id":"contracts","file":"civil/contracts.parts","title":["כריתת חוזה","Contract formation"],"start":"נכרת"},
+  {"id":"remedies","file":"civil/remedies.parts","title":["תרופות והפרה","Breach and remedies"],"start":"זכאות_לאכיפה"},
+  {"id":"judiciary","file":"civil/judiciary.parts","title":["הוועדה לבחירת שופטים","Judicial selection committee"],"start":"רשאית_הוועדה_לפעול"},
+  {"id":"boundaries","file":"gift/boundaries.parts","title":["גבולות התחולה של חוק המתנה","Gift Law boundaries"],"start":"חל_חוק_המתנה"},
+  {"id":"time","file":"time/current.parts","title":["שעון קיץ ומועדי מעבר","Daylight saving transitions"],"start":"זמן.שעון_קיץ"},
+  {"id": "agency", "file": "agency/agency.parts", "title": ["שליחות ומתנה", "Agency and gifts"], "start": "תחולה"},
+  {"id": "lost", "file": "lost/lost.parts", "title": ["חובות המוצא", "Finder’s duties"], "start": "חייב_להשיב_או_להודיע"},
+  {"id": "contractor", "file": "contractor/contractor.parts", "title": ["תיקון פגם במלאכה", "Remedying defective work"], "start": "תיקון_עצמי"},
+  {"id": "enrichment", "file": "enrichment/enrichment.parts", "title": ["השבה ופטור", "Restitution and exemptions"], "start": "חובת_השבה"},
+  {"id": "land", "file": "land/land.parts", "title": ["העברת בעלות במקרקעי ישראל", "Transfer of ownership of Israel lands"], "start": "העברת_הבעלות_אסורה"},
+  {"id": "army", "file": "army/army.parts", "title": ["הקמת כוח מזוין", "Establishing an armed force"], "start": "הקמה_אסורה"},
+  {"id": "assignment", "file": "assignment/assignment.parts", "title": ["העברת זכות", "Transfer of a right"], "start": "זכות_עבירה"},
+  {"id": "holy", "file": "holy/holy.parts", "title": ["הגנה על המקומות הקדושים", "Protection of holy places"], "start": "שמירת_מקום"},
+  {"id": "identity", "file": "identity/identity.parts", "title": ["נשיאת תעודה והצגתה", "Carrying and presenting identification"], "start": "הצגה"},
+  {"id": "sea", "file": "sea/sea.parts", "title": ["היקף השטח התת־ימי", "Extent of submarine areas"], "start": "נכלל_בשטח_ישראל"},
+  {"id": "flogging", "file": "flogging/flogging.parts", "title": ["ביטול עונש מלקות", "Abolition of flogging"], "start": "העונש_אסור"},
+  {"id":"tenders","file":"tenders/tenders.parts","title":["מכרזים משותפים","Joint tenders"],"start":"רשאי_להורות"}
+]

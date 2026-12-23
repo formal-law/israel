@@ -1,0 +1,153 @@
+{
+  "parts": [
+    "nh01",
+    "nh02",
+    "nh03",
+    "nh04",
+    "nh05",
+    "nh06",
+    "nh07",
+    "nh08",
+    "nh09",
+    "nh10",
+    "nh11",
+    "nh12",
+    "nh13",
+    "nh14",
+    "nh15",
+    "nhVisit",
+    "nhCondition",
+    "nhDental"
+  ],
+  "assemblies": {
+    "nh01": {
+      "books": [
+        "nh01.law"
+      ],
+      "record": "nh01.cases.law",
+      "contract": "nh01.contract"
+    },
+    "nh02": {
+      "books": [
+        "nh02.law"
+      ],
+      "record": "nh02.cases.law",
+      "contract": "nh02.contract"
+    },
+    "nh03": {
+      "books": [
+        "nh03.law"
+      ],
+      "record": "nh03.cases.law",
+      "contract": "nh03.contract"
+    },
+    "nh04": {
+      "books": [
+        "nh04.law"
+      ],
+      "record": "nh04.cases.law",
+      "contract": "nh04.contract"
+    },
+    "nh05": {
+      "books": [
+        "nh05.law"
+      ],
+      "record": "nh05.cases.law",
+      "contract": "nh05.contract"
+    },
+    "nh06": {
+      "books": [
+        "nh06.law"
+      ],
+      "record": "nh06.cases.law",
+      "contract": "nh06.contract"
+    },
+    "nh07": {
+      "books": [
+        "nh07.law"
+      ],
+      "record": "nh07.cases.law",
+      "contract": "nh07.contract"
+    },
+    "nh08": {
+      "books": [
+        "nh08.law"
+      ],
+      "record": "nh08.cases.law",
+      "contract": "nh08.contract"
+    },
+    "nh09": {
+      "books": [
+        "nh09.law"
+      ],
+      "record": "nh09.cases.law",
+      "contract": "nh09.contract"
+    },
+    "nh10": {
+      "books": [
+        "nh10.law"
+      ],
+      "record": "nh10.cases.law",
+      "contract": "nh10.contract"
+    },
+    "nh11": {
+      "books": [
+        "nh11.law"
+      ],
+      "record": "nh11.cases.law",
+      "contract": "nh11.contract"
+    },
+    "nh12": {
+      "books": [
+        "nh12.law"
+      ],
+      "record": "nh12.cases.law",
+      "contract": "nh12.contract"
+    },
+    "nh13": {
+      "books": [
+        "nh13.law"
+      ],
+      "record": "nh13.cases.law",
+      "contract": "nh13.contract"
+    },
+    "nh14": {
+      "books": [
+        "nh14.law"
+      ],
+      "record": "nh14.cases.law",
+      "contract": "nh14.contract"
+    },
+    "nh15": {
+      "books": [
+        "nh15.law"
+      ],
+      "record": "nh15.cases.law",
+      "contract": "nh15.contract"
+    },
+    "nhVisit": {
+      "books": [
+        "nhVisit-deps.law",
+        "nhVisit.law"
+      ],
+      "record": "nhVisit.cases.law",
+      "contract": "nhVisit.contract"
+    },
+    "nhCondition": {
+      "books": [
+        "nhCondition-deps.law",
+        "nhCondition.law"
+      ],
+      "record": "nhCondition.cases.law",
+      "contract": "nhCondition.contract"
+    },
+    "nhDental": {
+      "books": [
+        "nhDental-deps.law",
+        "nhDental.law"
+      ],
+      "record": "nhDental.cases.law",
+      "contract": "nhDental.contract"
+    }
+  }
+}

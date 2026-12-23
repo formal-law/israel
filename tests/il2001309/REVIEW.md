@@ -1,0 +1,7 @@
+First reading of typed publication (6002, 2002112). https://fs.knesset.gov.il/0/law/0_lsr_312689.pdf
+Printed closing date 1948-08-12, local register publication 1948-08-18. No separate commencement inferred from signing. Current text compared with https://he.wikisource.org/w/index.php?oldid=2935234 CC BY-SA 4.0. Retained original candidate. No separate correction linked.
+Gazette pages checked: 33 §§1–2 issue 15 via Knesset PDF text. §1 replaces only §3(1). §2 names the amendment. The 1927 date belongs to the parent, not this change. Earlier sections and terminology follow the pinned consolidation, not a reconstruction of the entire 1948 corpus. The council is a fixed institution. An appointment identifies one roster, each exhibit one film, part or advertising item and each public showing a distinct occurrence. A refusal certificate relates to the same applicant and film. Notices and permissions assessed at the showing snapshot. External classifications, attendee counts including operator and valid instruments remain evidential.
+
+Expected from text before modeling. A marked shortened film avoids the alteration offence. A different exhibit’s notice cannot expire the mark. Only the designated chair appoints a secretary. Two viewers count, one does not. Officials require a proper basis to search. Fees may be waived only on a matching certificate.
+External evidence remains open. Each observation concerns one snapshot unless dated.
+16 contracts passed. Temporary substitution of תעודת_מושל_מחוז(@קצר) for תעודת_מושל_מחוז(ס) failed wrongCertificate.

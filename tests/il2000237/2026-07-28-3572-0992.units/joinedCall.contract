@@ -1,0 +1,8 @@
+define cpCallStart()
+  under "start" if קישור_חובת_הקלטה(@צרכ_סוחר,@צרכ_לקוח,@צרכ_ראשונה,@20270322)
+define cpCallEarly()
+  under "eve" if not קישור_חובת_הקלטה(@צרכ_סוחר,@צרכ_לקוח,@צרכ_ראשונה,@20270321)
+define cpCallRequested()
+  under "requested callback" if not קישור_חובת_הקלטה(@צרכ_סוחר,@צרכ_לקוח,@צרכ_שניה,@20270322)
+define cpCallOther()
+  under "different supplier" if not קישור_חובת_הקלטה(@צרכ_מתחרה,@צרכ_לקוח,@צרכ_ראשונה,@20270322)

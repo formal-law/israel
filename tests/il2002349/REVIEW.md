@@ -1,0 +1,7 @@
+# First reading il2002349
+
+Expected before drafting. The 2020 comparison needs all three items in the same report by 31 May 2019. A missing collection estimate remains open. A sale with 250 units gets 42 months, 251 gets 48. Potash starts a year later than other resources.
+
+Gazette pages checked: ספר החוקים 2713, עמ׳ 510 · 2713 pp.510,523,539 §§20,43, cover and assent text plus rendered amendment and commencement via [print archive](https://olaw.org.il/laws/law-2713.pdf). [Official source](https://fs.knesset.gov.il/20/law/20_lsr_491980.pdf), enacted 2018-03-14, published 2018-03-22. [Pinned consolidation](https://he.wikisource.org/w/index.php?oldid=3080803), CC BY-SA 4.0. Earlier publications not separately reconstructed.
+
+§20 falls after sign A, so §19 is inapplicable. §43 supplies 1 January 2019. One report per version, one sale per right and applicable plan, one tax year per return. Profit(person, resource, date) and sale(seller, buyer, sale) require matching actors. Dates YYYYMMDD and elapsed periods inclusive. The 2015 budget act incorporated the indicated provisions in the named laws. Their separate historical rates, earlier temporary schedules and later commencement orders are outside this reading. §32 historical text follows the mirror’s destinations and periods. §7 references §3 as printed there. Adjusted losses and calendar evidence are external. Seven checks. An independent report for the updated estimate failed wrongReport.

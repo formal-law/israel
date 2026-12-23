@@ -1,0 +1,7 @@
+# First reading il2000787
+
+Expected before drafting. Approval needs consultation and a no-harm finding on that project. Expiry applies to the cleared and authorized intersection only. Temporary activity leaves closure intact. A missing finding stays open.
+
+Gazette pages checked: ספר החוקים 3021, עמ׳ 36 · 3021 pp.36–39 §§1–8 via browser lines 7–156 and print archive including rendered p37 via [print archive](https://olaw.org.il/laws/law-3021.pdf). [Official source](https://fs.knesset.gov.il/25/law/25_lsr_1804010.pdf), enacted 2023-02-14, published 2023-02-14. [Pinned consolidation](https://he.wikisource.org/w/index.php?oldid=2934365), CC BY-SA 4.0. Earlier publications not separately reconstructed.
+
+The 2011 act incorporated §36 into the administrative courts statute. §8 of the 2023 act makes the previous amendment permanent. Keep the printed comma in §1 and open quotation before הגורם המוסמך. The 2019 title in §18(a1) is a historical citation. One application per project, one closure order per site in a given proceeding. Operator(company, project), supervisor(company, project), map(project, site, order) and inclusion(project, site, subarea) refer to that same proceeding. Deadlines state outer limits, not automatic early expiry. Financial-year records, roles, professional judgments and prior classifications remain external. Seven checks. An independent permitted subarea failed outside.

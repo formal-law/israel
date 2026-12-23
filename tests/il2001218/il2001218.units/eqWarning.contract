@@ -1,0 +1,6 @@
+define warningFirst()
+  under "warningFirst" if שוחיבור_התראה_במקום_עיצום(@גוףראשוןשו,@אירועראשוןשו,@חלקאשו,@1310)
+define warningActor()
+  under "warningActor" if not שוחיבור_תעריף_להפרה(@גוףשנישו,@אירועראשוןשו,@חלקאשו,@1310)
+define warningRate()
+  under "warningRate" if not שוחיבור_תעריף_להפרה(@גוףראשוןשו,@אירועראשוןשו,@חלקאשו,@218820)

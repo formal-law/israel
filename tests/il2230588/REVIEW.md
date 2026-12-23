@@ -1,0 +1,7 @@
+First reading. Latest publication 2025-06-24, enacted 2025-06-23. Earlier legislative history not reconstructed.
+https://fs.knesset.gov.il/25/law/25_lsr_7458902.pdf
+Gazette pages checked: 684–685 §§1–3 via official browser extraction compared with candidate and pinned mirror.
+https://he.wikisource.org/w/index.php?oldid=3079813 CC BY-SA 4.0
+
+Current amendment 2. Restored §§18,20,21 from original https://fs.knesset.gov.il/25/law/25_lsr_6133485.pdf pp423–424 by scan and browser. §21 runs from commencement 1 April, despite mirror annotation from publication. Earlier history not reconstructed. Use inclusive YYYYMMDD dates, privacy change 14 August 2025 per pinned temporary end date. Each scheme variable is one employer version. Expect school requires both officers by 30 June, pay commissioner insufficient, missing second approval open. 25% allowed, above deferred, 2026 rate different.
+Interpret payroll as snapshot. Each queried approval is a dated act on a version, multiple hypothetical dates tested independently. Rate is per 100,000 units before rounding. Quarter compares combined debt and reduction to gross. Reconciliation inputs actual total, default total, difference. Reference salaries assume same employer. Statutory default is a comparator where approved arrangements apply. External determinations include collective terms, comparable conditions, cost basis, privacy classification and valid demand. Mutation assigning first scheme budget approval to all failed otherScheme.

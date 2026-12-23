@@ -1,0 +1,3 @@
+Compared the Knesset gazette and consolidated transcription. https://fs.knesset.gov.il/25/law/25_lsr_13421093.pdf
+
+Sections 11–13 are transcribed from p. 604 of the original gazette because the consolidated mirror replaces their wording with editorial notices. Dates use calendar months and years from publication. Employee seats refer to staff of the named office, with the Army representative as the alternative defence seat. Missing-person declarations, military classifications, privacy-law consent, public-body status, reasonableness of investigative efforts, and application of other statutes require external findings.

@@ -1,0 +1,144 @@
+{
+  "parts": [
+    "std01",
+    "std02",
+    "std03",
+    "std04",
+    "std05",
+    "std06",
+    "std07",
+    "std08",
+    "std09",
+    "std10",
+    "std11",
+    "std12",
+    "std13",
+    "std14",
+    "std15",
+    "temporary",
+    "cement"
+  ],
+  "assemblies": {
+    "std01": {
+      "books": [
+        "std01.law"
+      ],
+      "record": "std01.cases.law",
+      "contract": "std01.contract"
+    },
+    "std02": {
+      "books": [
+        "std02.law"
+      ],
+      "record": "std02.cases.law",
+      "contract": "std02.contract"
+    },
+    "std03": {
+      "books": [
+        "std03.law"
+      ],
+      "record": "std03.cases.law",
+      "contract": "std03.contract"
+    },
+    "std04": {
+      "books": [
+        "std04.law"
+      ],
+      "record": "std04.cases.law",
+      "contract": "std04.contract"
+    },
+    "std05": {
+      "books": [
+        "std05.law"
+      ],
+      "record": "std05.cases.law",
+      "contract": "std05.contract"
+    },
+    "std06": {
+      "books": [
+        "std06.law"
+      ],
+      "record": "std06.cases.law",
+      "contract": "std06.contract"
+    },
+    "std07": {
+      "books": [
+        "std07.law"
+      ],
+      "record": "std07.cases.law",
+      "contract": "std07.contract"
+    },
+    "std08": {
+      "books": [
+        "std08.law"
+      ],
+      "record": "std08.cases.law",
+      "contract": "std08.contract"
+    },
+    "std09": {
+      "books": [
+        "std09.law"
+      ],
+      "record": "std09.cases.law",
+      "contract": "std09.contract"
+    },
+    "std10": {
+      "books": [
+        "std10.law"
+      ],
+      "record": "std10.cases.law",
+      "contract": "std10.contract"
+    },
+    "std11": {
+      "books": [
+        "std11.law"
+      ],
+      "record": "std11.cases.law",
+      "contract": "std11.contract"
+    },
+    "std12": {
+      "books": [
+        "std12.law"
+      ],
+      "record": "std12.cases.law",
+      "contract": "std12.contract"
+    },
+    "std13": {
+      "books": [
+        "std13.law"
+      ],
+      "record": "std13.cases.law",
+      "contract": "std13.contract"
+    },
+    "std14": {
+      "books": [
+        "std14.law"
+      ],
+      "record": "std14.cases.law",
+      "contract": "std14.contract"
+    },
+    "std15": {
+      "books": [
+        "std15.law"
+      ],
+      "record": "std15.cases.law",
+      "contract": "std15.contract"
+    },
+    "temporary": {
+      "books": [
+        "temporary-deps.law",
+        "temporary.law"
+      ],
+      "record": "temporary-merged.cases.law",
+      "contract": "temporary.contract"
+    },
+    "cement": {
+      "books": [
+        "cement-deps.law",
+        "cement.law"
+      ],
+      "record": "cement-merged.cases.law",
+      "contract": "cement.contract"
+    }
+  }
+}

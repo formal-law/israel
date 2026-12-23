@@ -1,0 +1,8 @@
+define taxJoinEast()
+  under "taxJoinEast" if מסמזרח_זיכוי_באגורות(@צדראשון,@פריטראשון,@2026,@מסאז_כפר,@700000)
+define taxJoinEastExcess()
+  under "taxJoinEastExcess" if not מסמזרח_זיכוי_באגורות(@צדראשון,@פריטראשון,@2026,@מסאז_כפר,@800000)
+define taxJoinCeiling()
+  under "taxJoinCeiling" if מסמזרח_בסיס(@צדשני,@פריטשני,@2026,@150000)
+define taxJoinChoseAnother()
+  under "taxJoinChoseAnother" if not מסמזרח_זיכוי_באגורות(@צדשלישי,@פריטראשון,@2026,@מסאז_כפר,@700000)

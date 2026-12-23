@@ -1,0 +1,2 @@
+define insCareReferral()
+  under "insCareReferral" if ביטוח_חיבור_דרישת_דיון_בסיעוד(@תיק_ראשון,@יעל) and not ביטוח_חיבור_דרישת_דיון_בסיעוד(@תיק_ראשון,@רן)

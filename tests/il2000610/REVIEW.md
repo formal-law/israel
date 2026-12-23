@@ -1,0 +1,6 @@
+Current text from Hebrew Wikisource contributors (CC BY-SA 4.0), https://he.wikisource.org/w/index.php?oldid=2950843. Checked §§1–11 against https://fs.knesset.gov.il/18/law/18_lsr_301107.pdf. Enacted 2009-12-07, published 2009-12-16. Cases specify one actor and proposed action. External statutory classifications and evidence remain open.
+Section 11(b), missing from the mirror, restored from amendment §8. Montreal Convention entered into force for Israel 2011-03-20 (KT 6986 p. 805), activating §11 of the amendment. Treaty participation, reservations, claim-specific instruments and limits depend on external evidence. Compare il2001208 for the regulator, whose international civil aviation convention is distinct. Breaks and transfers do not change contractual endpoints.
+
+## Second reading
+
+11 checks. §§1–3ב,5–7,13–14. One contract and pair of endpoints per route. Closed fixture records treaty parties in one edition and agreed stops, not actual diversions. Foreign stop need not be in a party. Article 57 reservation remains open. Passenger then injured party or claimant. Match distinct plaintiffs to one death, with supplied total damages and limit, exact shares before rounding. Independent payer fails Traveler. Inclusive excess fails Limit. Other provisions retain earlier snapshot findings, including instruments, conversion, litigation and calendar facts.

@@ -1,0 +1,11 @@
+First reading of the original only. No later amendment or correction linked. Enacted 27 November 2023, published 28 November.
+Gazette pages checked: 236–239 §§1–5 and enactment footnote via browserText P1–4 and official PDF web extraction https://fs.knesset.gov.il/25/law/25_lsr_3611329.pdf
+Candidate matches heading-stripped https://he.wikisource.org/w/index.php?oldid=2933932 (CC BY-SA 4.0). Restored punctuation after VAT §39. Repeated extraction blocks on P2 and P4 counted once.
+
+Expect the last day of the two extra months to qualify and the next to fail. Exclude the material bookkeeping appeal and revert the charge on nonreturn. Rental applications need no overlap. Partial housing overlap uses the later end. January 31 qualifies with timely history of that taxpayer only. Missing approval stays open. Allow three months reaching nine total but exclude resources even under a general order.
+
+One proceeding identifies one underlying deadline including the company and funds where applicable. Its source is the exact §2(b) paragraph and letter including every internal purpose and duration qualifier, except the separately tested VAT appeal exclusion. Rental means the §2(c) application only. §3 codes denote only the enumerated subclauses. External classification supplies these references. Original bounds are start then end. Dates use YYYYMMDD and calendar addition assumes the corresponding day, clamped at month end. Read before expiry strictly by date and overlap inclusively. Results expose original and intermediate deferred dates before effective date.
+
+Each order is one proposal with one duration and cumulative duration. Effective issued months per source are separate historical evidence, whole months only. Partial-month orders and scope finer than source require separate snapshots. Return identity is taxpayer plus report and actual filing date. The proviso attaches to those obliged for both years. History is per taxpayer.
+
+Synthetic observations exhaust only proceeding classification and bounds, calendar arithmetic on represented dates and zero issued extensions per source. Other evidence stays open. Eleven tests pass. Changing the two-month cutoff from inclusive to strict in a temporary copy failed edge and charge.

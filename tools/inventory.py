@@ -12,7 +12,7 @@ from urllib.request import urlopen
 from history import ROOT, EVENTS, require
 
 BASE = 'https://knesset.gov.il/Odata/ParliamentInfo.svc/'
-FOLDER = ROOT/'israel/inventory'
+FOLDER = ROOT/'inventory'
 SNAPSHOT = FOLDER/'register.json'
 ACTIVE = 6079
 BILL = 2

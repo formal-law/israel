@@ -1,0 +1,4 @@
+First reading. Compared https://he.wikisource.org/w/index.php?oldid=3081539 (CC BY-SA 4.0) with candidate. https://fs.knesset.gov.il/24/law/24_lsr_605365.pdf
+Gazette pages checked: SH 2921 cover and p 384 §§1–4 and footnote via browser extraction and rendered https://olaw.org.il/laws/law-2921.pdf . Passed and published July 28 2021. No linked correction. Earlier versions not reconstructed.
+Expect 10/13 or 10/12 for high court, nine to remove, seven members with chief seats. Wrong appointment and missing approval differ. Prior advocate replaced by religious services.
+Each ballot denotes one candidate and motion, with one count of participants and votes. Committee role slates, attributed interests, actual outcomes and external qualifications require evidence. Appointment is one seat and term. Apply civil YYYYMMDD at publication, prior transfer to Religious Services outside §6(a) treated separately. Nine tests passed. Strict nine failed suspend.

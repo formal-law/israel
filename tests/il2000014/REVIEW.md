@@ -1,0 +1,11 @@
+Source: https://fs.knesset.gov.il/18/law/18_lsr_301225.pdf
+
+Mirror transcription checked against the published enactment. External legal determinations and procedural facts are inputs. Case records describe a single order or member proceeding at the observation date.
+
+Second review, expectations. Preserve a–f. Compare 9/10 years and members, 23/24 hours, 24/25 signatories, 14/15 and 30/31 days. Reject another member, charge, hearing, proposal or payment. Restitution requires the relevant order and within-year cessation. A survivor remains protected.
+
+Second pass covers §§1–11 of the supplied enactment. A case is one proceeding and its corresponding notice, proposal and order at a snapshot, or a calendar observation under §9. Only the index of member and offence pairs and the queried benefit link are closed. Conduct, representative identity, member status, committee and plenary events, payment coverage, appointment of the speaker and dates stay open. For a serving member §3 depends on the actual affirmative AG notice. For a former or suspended member §7 tests the underlying §2 conditions and representation. Authority to decide is distinct from the effect of an existing decision. The latter presupposes a decision under this law, supplied separately from entitlement. No invalidity is inferred solely from a missed procedural deadline.
+
+Supply statutory commencement status, the first following month cutoff, the calendar anniversary (inclusive), actual elapsed counts under §9, and reasonable grounds externally. Parallel day values in the fixture are independent timing probes. No earlier offence date precludes an in-scope notice. The change proceedings use the same hearing and protocol tests applied at their own snapshot. The historical within-year example uses an illustrative anniversary. The original split vote example uses the minimum qualifying 25 signatories.
+
+All 18 checks passed with original contract prefix. Strict rather than inclusive ten-year, ten-member and 24-hour comparisons failed il2000014test0–2. Substituting the salary in all committee proposals failed test5 and test9. Removing the denial of reasonable grounds on the severe charge made test0 fail on an unknown. Separate representation and extension checks cover the suspended member and different benefits.

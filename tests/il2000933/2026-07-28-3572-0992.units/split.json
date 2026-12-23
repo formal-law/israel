@@ -1,0 +1,136 @@
+{
+  "parts": [
+    "driving",
+    "taxi",
+    "autonomous",
+    "inspect",
+    "trial",
+    "sentence",
+    "orders",
+    "transport",
+    "penalties",
+    "parking",
+    "public",
+    "local",
+    "offences",
+    "special",
+    "minimum",
+    "lane"
+  ],
+  "assemblies": {
+    "driving": {
+      "books": [
+        "driving.law"
+      ],
+      "record": "driving.cases.law",
+      "contract": "driving.contract"
+    },
+    "taxi": {
+      "books": [
+        "taxi.law"
+      ],
+      "record": "taxi.cases.law",
+      "contract": "taxi.contract"
+    },
+    "autonomous": {
+      "books": [
+        "autonomous.law"
+      ],
+      "record": "autonomous.cases.law",
+      "contract": "autonomous.contract"
+    },
+    "inspect": {
+      "books": [
+        "inspect.law"
+      ],
+      "record": "inspect.cases.law",
+      "contract": "inspect.contract"
+    },
+    "trial": {
+      "books": [
+        "trial.law"
+      ],
+      "record": "trial.cases.law",
+      "contract": "trial.contract"
+    },
+    "sentence": {
+      "books": [
+        "sentence.law"
+      ],
+      "record": "sentence.cases.law",
+      "contract": "sentence.contract"
+    },
+    "orders": {
+      "books": [
+        "orders.law"
+      ],
+      "record": "orders.cases.law",
+      "contract": "orders.contract"
+    },
+    "transport": {
+      "books": [
+        "transport.law"
+      ],
+      "record": "transport.cases.law",
+      "contract": "transport.contract"
+    },
+    "penalties": {
+      "books": [
+        "penalties.law"
+      ],
+      "record": "penalties.cases.law",
+      "contract": "penalties.contract"
+    },
+    "parking": {
+      "books": [
+        "parking.law"
+      ],
+      "record": "parking.cases.law",
+      "contract": "parking.contract"
+    },
+    "public": {
+      "books": [
+        "public.law"
+      ],
+      "record": "public.cases.law",
+      "contract": "public.contract"
+    },
+    "local": {
+      "books": [
+        "local.law"
+      ],
+      "record": "local.cases.law",
+      "contract": "local.contract"
+    },
+    "offences": {
+      "books": [
+        "offences.law"
+      ],
+      "record": "offences.cases.law",
+      "contract": "offences.contract"
+    },
+    "special": {
+      "books": [
+        "special.law"
+      ],
+      "record": "special.cases.law",
+      "contract": "special.contract"
+    },
+    "minimum": {
+      "books": [
+        "minimum-deps.law",
+        "minimum.law"
+      ],
+      "record": "minimum-merged.cases.law",
+      "contract": "minimum.contract"
+    },
+    "lane": {
+      "books": [
+        "lane-deps.law",
+        "lane.law"
+      ],
+      "record": "lane-merged.cases.law",
+      "contract": "lane.contract"
+    }
+  }
+}

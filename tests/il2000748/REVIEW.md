@@ -1,0 +1,18 @@
+Gazette pages checked: SH 3572 pp992,1031 §119, 1035–36 §138 exceptions in local gazette https://fs.knesset.gov.il/25/law/25_lsr_14308264.pdf. SH 2372 p558 §§70–72 including omitted §72 restored from https://fs.knesset.gov.il/18/law/18_lsr_301464.pdf PDF page index 29 lines 1925–47. Pinned https://he.wikisource.org/w/index.php?oldid=3098999 CC BY-SA 4.0. Schedule numbers parenthesized. Communications Law title changes only on 28 July 2028.
+Expect other printed board at 10 excluded, above included, mobile independent. Household return requires similar item and amount, hazardous waste exception. No landfill ban before 2021. Same location permit required. Battery targets shift 2019, equipment 2021. Appeal 30 days vs payment 45. Unproved predicates remain open.
+
+First reading. 16 verified contracts. Replacing strict area above 10 cm² with inclusive failed equal. Rates in parts per thousand for targets, ordinary percentages for penalties. Illustrative trial records for same device under alternative measurement scenarios. Hazard, approvals, treatment and status under regulations supplied. YYYYMMDD dates, ordinary commencement per postponement cited at pinned §73 (KT 5774 p677), chapter IX subject to separate regulations. Indexing and comprehensive treatment calculations external. Provisions on duties and sanctions use selected operative branches, not every alternative. Reconstructed §§70–72 apply to original amendments, no independent consolidation of target laws.
+
+## 2026-12-20-3583-0008
+
+SH 3583 §§1–2. Published after the 19 December register. Effective from the 28 July 2026 publication of SH 3572. Intervening acts and reliance require separate review. [Gazette p. 8](https://olaw.org.il/laws/law-3583.pdf#page=2)
+
+# SH 3583 review · 2000748
+
+[July print](https://olaw.org.il/laws/law-3572.pdf#page=41) §119, §138 pp1035–36 and transitions through §149, [December print](https://olaw.org.il/laws/law-3583.pdf#page=2) p8 §§1–2. Checked the rendered amendment and commencement pages and the December facsimile. No exception to the two-year default applies here. On the retrospective reading the repeal published 20 December 2026 operates from 28 July 2026. The scheduled change on 28 July 2028 therefore drops out. No general revival or decision on completed acts, reliance, appointments or other independent instruments. [Earlier consolidation](https://he.wikisource.org/w/index.php?oldid=3098999) CC BY-SA 4.0, with [prior review](../../../../../checks/il2000748/REVIEW.md).
+
+§119, p1031. Schedule 2 item 1(4), linked from §38(b), keeps the Communications Law (Telecommunications and Broadcasting) title. The proposed change shortened only the title. No textual correction or change to the printed-circuit removal criteria. The source model contained a prospective title switch missed in the initial screen. Its timing was correct for the unrepealed July act.
+
+Expect the mobile device branch to apply without an area threshold after the former change date. A different device at exactly 10 cm² fails and at 11 succeeds. Test a non-board separately. Preserve the independent landfill and battery dates and hazardous-waste exception.
+
+Removed the orphan future reference definition. The unchanged mobile input takes its meaning from the printed Communications Law definition. Evaluate the undated board observations as alternative measurements on 29 July 2028. The handset passes even with an explicit negative area observation, while the casing fails despite handset status. Rebinding mobile status to any item failed equal(). All 17 checks passed. Only rules.law changed among the book files.

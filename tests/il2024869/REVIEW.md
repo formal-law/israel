@@ -1,0 +1,15 @@
+# Greece visiting forces
+
+Expected before drafting. Entry needs the second diplomatic note. Article 9 remains outside statutory incorporation. A civilian cannot carry under article 6. Exactly three months outside does not reset the driving period, and a suspension blocks use. Approval from both sides must cover the same publication. Unknown approval remains open. Third-party compensation separates sole and shared responsibility.
+
+Gazette pages checked: S.H. 2671 pp.44–50 §§1–4 and schedule articles 1–18 by authenticated browser extraction L8–407, Hebrew word and number alignment and passage inspection. Verified articles 7 and 11 directly through the official web PDF.
+
+https://fs.knesset.gov.il/20/law/20_lsr_395594.pdf
+
+Original enacted November 20 and published November 23 2017. [Pinned mirror](https://he.wikisource.org/w/index.php?oldid=2934557), CC BY-SA 4.0, candidate matched against the mirror. Cyprus on the contents page is a different enactment. Corrected התבאיות to הצבאיות and removed repeated גילוי מידע. Retained the full agreement through the language clause without signatures, numbering its internal paragraphs in parentheses. The singular schedule is cited under §2 as תוספת with its article number. No amendments or corrections indexed.
+
+The parties are exactly Greece and Israel. One visit direction per activity, with sender and host ordered separately, one person per service or licence assessment, one proposed text per approval, one incident per investigation, one injury classification per claim. Publication tests require both states for the same text. One service member can hold several roles. An entry identifies a crossing and the most recent qualifying one is determined with external history. Dates YYYYMMDD. Elapsed months mean completed calendar months for termination. The licence reset uses a measured absence in months, preserving a strict greater-than comparison. A year runs to the anniversary, excluded. Alternative duration and notice observations are hypothetical threshold probes. Read the travel list cumulatively and 15 days as a minimum. Amounts in article 10 tests are percentage shares in sender/host order. Read host handling of third-party claims separately from direct court immunity of the sender and personnel.
+
+Treaty conditions can be queried separately from statutory effect. Apply תוקף_גובר to the relevant article and date for domestic use. Article 9 is treaty-only and always excluded from incorporation. July 30 2018 is the mirror’s reported second-note date (Yalkut 10128), used as a test observation, not independently verified as an operative fact. The simulated termination is fictional. No assumption of continued force. First reading leaves national and security-agreement law, treaty procedure, settlement evidence, academic interpretation of responsibility, geographic determinations and operational judgments external. English controls differences between authentic texts.
+
+21 named checks. A temporary article 8 mutation replacing > 3 by >= 3 failed three().

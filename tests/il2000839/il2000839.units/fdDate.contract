@@ -1,0 +1,6 @@
+define fdDateCommence()
+  under "fdDateCommence" if גשרמזון_איסור_תאריך_במסגרת_הכללית(@צדאלף,@מזוןאלף,@20160930) and not גשרמזון_איסור_תאריך_במסגרת_הכללית(@צדאלף,@מזוןאלף,@20160929)
+define fdDateParty()
+  under "fdDateParty" if not גשרמזון_איסור_תאריך_במסגרת_הכללית(@צדבית,@מזוןאלף,@20160930)
+define fdDateProduct()
+  under "fdDateProduct" if not גשרמזון_איסור_תאריך_במסגרת_הכללית(@צדאלף,@מזוןבית,@20160930)

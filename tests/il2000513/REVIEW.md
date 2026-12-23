@@ -1,0 +1,6 @@
+Amendment §§1–8, published 31 July 2023, contains no separate commencement. Licensed diving centers and certified schools are distinct; no gym or AED duty follows from the diving license alone (compare il2001040 and il2000511). Certification, medical and functional assessments, statutory insurance, pool exceptions, closures and licensing are external. The pool alternative is assessed under its governing regulations.
+
+[Current text, CC BY-SA 4.0](https://he.wikisource.org/w/index.php?oldid=2971168). [Amending gazette](https://fs.knesset.gov.il/25/law/25_lsr_3012716.pdf).
+
+### Second reading
+Ten checks. One focal diver per dive snapshot, with complete parent or guardian and companion rosters, ages in completed years and maximum depth in whole meters. Written signature links parent, child and dive and can remain unknown. §§2–3 require a distinct lawful companion who also meets the enhanced requirements below fifteen. Borrowing another companion's depth authorization fails companion, as does excluding age 21. Checks include ages 11/12 and 14/15 and depths 20/21. Companion legality and credential status are external assessments. Introductory procedures, training, enforcement and remaining provisions retain prior scope.

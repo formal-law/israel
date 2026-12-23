@@ -1,0 +1,280 @@
+{
+  "parts": [
+    "p01",
+    "p02current",
+    "p03",
+    "p04",
+    "p05",
+    "p06",
+    "p07",
+    "p08",
+    "p09",
+    "p10",
+    "p11",
+    "p12",
+    "p13",
+    "p14",
+    "p15",
+    "p16",
+    "p17",
+    "p18",
+    "p19",
+    "p20",
+    "p21",
+    "p22",
+    "p23",
+    "p24",
+    "p25",
+    "p26",
+    "p27",
+    "p28current",
+    "p29",
+    "p30",
+    "p31",
+    "p32",
+    "road",
+    "levy"
+  ],
+  "assemblies": {
+    "p01": {
+      "books": [
+        "p01.law"
+      ],
+      "record": "p01.cases.law",
+      "contract": "p01.contract"
+    },
+    "p02current": {
+      "books": [
+        "p02current.law"
+      ],
+      "record": "p02current.cases.law",
+      "contract": "p02current.contract"
+    },
+    "p03": {
+      "books": [
+        "p03.law"
+      ],
+      "record": "p03.cases.law",
+      "contract": "p03.contract"
+    },
+    "p04": {
+      "books": [
+        "p04.law"
+      ],
+      "record": "p04.cases.law",
+      "contract": "p04.contract"
+    },
+    "p05": {
+      "books": [
+        "p05.law"
+      ],
+      "record": "p05.cases.law",
+      "contract": "p05.contract"
+    },
+    "p06": {
+      "books": [
+        "p06.law"
+      ],
+      "record": "p06.cases.law",
+      "contract": "p06.contract"
+    },
+    "p07": {
+      "books": [
+        "p07.law"
+      ],
+      "record": "p07.cases.law",
+      "contract": "p07.contract"
+    },
+    "p08": {
+      "books": [
+        "p08.law"
+      ],
+      "record": "p08.cases.law",
+      "contract": "p08.contract"
+    },
+    "p09": {
+      "books": [
+        "p09.law"
+      ],
+      "record": "p09.cases.law",
+      "contract": "p09.contract"
+    },
+    "p10": {
+      "books": [
+        "p10.law"
+      ],
+      "record": "p10.cases.law",
+      "contract": "p10.contract"
+    },
+    "p11": {
+      "books": [
+        "p11.law"
+      ],
+      "record": "p11.cases.law",
+      "contract": "p11.contract"
+    },
+    "p12": {
+      "books": [
+        "p12.law"
+      ],
+      "record": "p12.cases.law",
+      "contract": "p12.contract"
+    },
+    "p13": {
+      "books": [
+        "p13.law"
+      ],
+      "record": "p13.cases.law",
+      "contract": "p13.contract"
+    },
+    "p14": {
+      "books": [
+        "p14.law"
+      ],
+      "record": "p14.cases.law",
+      "contract": "p14.contract"
+    },
+    "p15": {
+      "books": [
+        "p15.law"
+      ],
+      "record": "p15.cases.law",
+      "contract": "p15.contract"
+    },
+    "p16": {
+      "books": [
+        "p16.law"
+      ],
+      "record": "p16.cases.law",
+      "contract": "p16.contract"
+    },
+    "p17": {
+      "books": [
+        "p17.law"
+      ],
+      "record": "p17.cases.law",
+      "contract": "p17.contract"
+    },
+    "p18": {
+      "books": [
+        "p18.law"
+      ],
+      "record": "p18.cases.law",
+      "contract": "p18.contract"
+    },
+    "p19": {
+      "books": [
+        "p19.law"
+      ],
+      "record": "p19.cases.law",
+      "contract": "p19.contract"
+    },
+    "p20": {
+      "books": [
+        "p20.law"
+      ],
+      "record": "p20.cases.law",
+      "contract": "p20.contract"
+    },
+    "p21": {
+      "books": [
+        "p21.law"
+      ],
+      "record": "p21.cases.law",
+      "contract": "p21.contract"
+    },
+    "p22": {
+      "books": [
+        "p22.law"
+      ],
+      "record": "p22.cases.law",
+      "contract": "p22.contract"
+    },
+    "p23": {
+      "books": [
+        "p23.law"
+      ],
+      "record": "p23.cases.law",
+      "contract": "p23.contract"
+    },
+    "p24": {
+      "books": [
+        "p24.law"
+      ],
+      "record": "p24.cases.law",
+      "contract": "p24.contract"
+    },
+    "p25": {
+      "books": [
+        "p25.law"
+      ],
+      "record": "p25.cases.law",
+      "contract": "p25.contract"
+    },
+    "p26": {
+      "books": [
+        "p26.law"
+      ],
+      "record": "p26.cases.law",
+      "contract": "p26.contract"
+    },
+    "p27": {
+      "books": [
+        "p27.law"
+      ],
+      "record": "p27.cases.law",
+      "contract": "p27.contract"
+    },
+    "p28current": {
+      "books": [
+        "p28current.law"
+      ],
+      "record": "p28current.cases.law",
+      "contract": "p28current.contract"
+    },
+    "p29": {
+      "books": [
+        "p29.law"
+      ],
+      "record": "p29.cases.law",
+      "contract": "p29.contract"
+    },
+    "p30": {
+      "books": [
+        "p30.law"
+      ],
+      "record": "p30.cases.law",
+      "contract": "p30.contract"
+    },
+    "p31": {
+      "books": [
+        "p31.law"
+      ],
+      "record": "p31.cases.law",
+      "contract": "p31.contract"
+    },
+    "p32": {
+      "books": [
+        "p32.law"
+      ],
+      "record": "p32.cases.law",
+      "contract": "p32.contract"
+    },
+    "road": {
+      "books": [
+        "road-deps.law",
+        "road.law"
+      ],
+      "record": "road-merged.cases.law",
+      "contract": "road.contract"
+    },
+    "levy": {
+      "books": [
+        "levy-deps.law",
+        "levy.law"
+      ],
+      "record": "levy-merged.cases.law",
+      "contract": "levy.contract"
+    }
+  }
+}

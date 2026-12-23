@@ -1,0 +1,11 @@
+# A case may provide just one boundary. Unprovided dates remain unresolved.
+input התחלה(לוח.רגע) closed
+input סיום(לוח.רגע) closed
+define תחילה_ידועה()
+  under "One start" if count t:לוח.רגע (התחלה(t)) = 1
+define סוף_ידוע()
+  under "One end" if count t:לוח.רגע (סיום(t)) = 1
+define התחיל(t:לוח.רגע) when תחילה_ידועה()
+  under "Ordered start reached" for s:לוח.רגע if התחלה(s) and t >= s
+define הסתיים(t:לוח.רגע) when סוף_ידוע()
+  under "Ordered end reached" for e:לוח.רגע if סיום(e) and t >= e

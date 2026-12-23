@@ -1,0 +1,6 @@
+First reading. https://he.wikisource.org/w/index.php?oldid=3081517 CC BY-SA 4.0
+https://fs.knesset.gov.il/17/law/17_lsr_300003.pdf
+https://olaw.org.il/laws/law-2183.pdf
+Gazette pages checked: 2183 cover, p.894 title, military definition and enactment extract, p.899 §23 rendered.
+Earlier links remain unreplayed 6002/2002302 6000/2106252. Wrapper §§1,3 in title block, numbering thereafter schedule regulations. https://olaw.org.il/laws/law-0707.pdf p.203 extension and cancellation, https://olaw.org.il/laws/law-0755.pdf p.40 §§1–3 rendered deleting expiry and second schedule. https://olaw.org.il/laws/law-0849.pdf pp.98–99 §§1–6 rendered insertion of 2(2א) with no expiry. Prefer printed reinsertion to mirror expiry for prior temporary text. One vessel snapshot and one act per security measure. Expect aid only on same military vessel at sea in coastal waters for lawful captain, pilot excluded, unknown status open. Appeal day 15 included. Emergency status, necessity, service and compensation evidence external.
+Mutation <15 fails deadline. Distinct time observations for appeal represent alternative filings. Enforcement, notice modes and immunity use external factual classifications. No automatic decision about present emergency.

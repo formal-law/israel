@@ -1,0 +1,8 @@
+Prior expectations. Day 90 opposition succeeds, 91 fails. Sale by another holder cannot exhaust protection. Prior registration triggers the old scope. A different worker cannot claim attribution. Unknown evidence stays open.
+
+Gazette pages checked: 1564 pp92–98 §§1–34 rendered pages via print issue and extraction. [Official publication](https://fs.knesset.gov.il/13/law/13_lsr_207257.TIF) [Archive](https://olaw.org.il/laws/law-1564.pdf) [Pinned consolidation](https://he.wikisource.org/w/index.php?oldid=2968694), CC BY-SA 4.0.
+Single current reading, no earlier sequence reconstructed. Earlier links still open none listed.
+
+Amendment §§1–34 read from issue 1564, including all insertions compared to the pinned text. The original schedule has no limiting effect under substituted §2 covering every botanical genus and species. No list reconstructed. §§2,9–12 excluded from the general 60-day delay. §34 extends publication periods for existing applications but only still-open opposition windows. §33 preserves old §36 scope for old registrations and limits the derived variety extension, and applies new terms to still existing rights. Earlier scope supplied as evidence. §72 notice 15 April 1982 per pinned source. Council size by order and extended terms external.
+
+Snapshot per filing or use, person, variety and proceeding, ordered worker and employer. Limit units measured at actual anniversaries. Priority dates, pre-existing registrations, committee decisions, reasonable time, technical assessments and prescribed conditions stay open. The model covers principal effects, ancillary discretion grouped. Eight checks, reducing 90 days failed last.

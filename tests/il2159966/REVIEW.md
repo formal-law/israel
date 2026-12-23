@@ -1,0 +1,5 @@
+Consolidation https://he.wikisource.org/w/index.php?oldid=2935292 (CC BY-SA 4.0). Publication https://fs.knesset.gov.il/13/law/13_lsr_207102.TIF
+Gazette pages checked: rendered https://olaw.org.il/laws/law-1505.pdf issue 1505 pp. 128–130, §3, enacted 1995-02-06, published 1995-02-15.
+Only §3 changes this law. No delayed commencement. Day 90 from 15 February is included, day 91 is outside, and a written request must concern the same work.
+Original https://olaw.org.il/laws/law-1459.pdf rendered p. 123 defines day zero by passage on 16 March 1994. §6(c) instead counts from 15 February 1995. Each work denotes the exact scheduled specification, one record per project and one appeal per decision. Requests identify their own deadlines and may concern distinct projects. The schedule dates are planned completions. First reading treats deed compliance, site surveys, ministerial instruments and recorded findings as open. Detailed membership, procedural steps and reporting remain in the text.
+Excluding the last day from §6(c) fails deadline.

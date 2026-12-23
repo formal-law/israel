@@ -1,0 +1,10 @@
+Gazette verified against the cached original. https://fs.knesset.gov.il/8/law/8_lsr_209510.PDF
+
+Restored the original Business Licensing Law amendment from page 120. Professional credentials, ministerial opinions, appointments, commencement of orders, and the status of other licensing systems depend on external records.
+
+## Second reading
+Expectations under §§2–6, 11, 13. The applicant, active partner or employed responsible worker needs authority for that craft. Neither the deceased's other trade nor an unrelated firm's personnel suffice. A revoked supporting credential defeats a licence resting on it, not a different licence. An independent operator in breach is punishable. At least two of the preceding five years qualify, with the extra two-year delay only on timely filing. Only the actual business owner's compliance can avoid the business restriction.
+
+Each assessment has at most one subject and craft. One operative order per regulated craft is assumed. Active roles and employment link entity to person. Grants link licence, holder and craft. Only a licence with the operative credential intact and its own conditions met supports independent operation. §§3–4 count as separate permissions overriding the §2 restriction. §6 uses full calendar months measured at corresponding dates (24/23 qualifying months in the preceding five years and 6/7 months after publication). Assume one aggregate per person and craft and one elapsed interval per application. Existing orders and professional records refer to one snapshot, with complete rosters, credentials, trade links, revocations and suspensions. Remaining validity and compliance evidence stay open. The act's general commencement, ministerial and council procedures, composition and discipline remain scoped to a single proceeding. Committee proof is external evidence before a §6 committee. No calendar reconstruction or determination of actual orders.
+
+15 checks. Substituting another firm's active partner failed crafttrade. Changing either inclusive month threshold to strict failed craftdelay.

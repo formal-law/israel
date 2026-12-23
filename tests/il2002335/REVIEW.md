@@ -1,0 +1,11 @@
+Consolidation (CC BY-SA 4.0): https://he.wikisource.org/w/index.php?oldid=2993655
+Gazette: https://fs.knesset.gov.il/23/law/23_lsr_582212.pdf
+Sections 1–7 and 10. Effective 2020-12-08; new §§3(d),3(e),6A apply to filings from that day. The same publication amends §5A(e) of the Family Court Law. Related statutes: family court, family dispute resolution, social welfare and protection from threatening harassment. Court findings, local designations, administrative approvals and other external legal determinations remain open.
+
+Expected before repair (Gazette p.441 §3(6), §10 and principal §§3–4). For covered filings from 8 December 2020, day 60 is stayed and 61 free absent extension or other adjustment, extended day 75 stayed and 76 free. Attendance on another request or by another participant cannot excuse a new request. Priority requires the original applicant, matching parties, competent forum and days 1–15.
+
+The pinned mirror retains the superseded §3(e) 45/60 days plus ten and fifteen. Applied the replacement through “לפי סעיף 5(א)(5)” from p.441. The 45/60 meeting period remains. §10 matches the Family Court excerpt verbatim. §9 of the amending act concerns the separate religious aid units statute. No schedules here. The Sharia start relies on the mirror note citing KT 5783 p.114, outside this publication.
+
+Each query takes one filing snapshot. Group identity denotes exactly the same parties, independent of order. Request, person, forum and proceeding are independent. The previous-year tests and expiry of both periods are external findings at the proposed filing. Priority assumes the first applicant and an unsettled matter after the stay. Days are positive counted days from filing, last meeting or end of stay respectively, supplied after §6A exclusions and any final-day adjustment. Dates are applicable filing dates in YYYYMMDD. A false transition guard makes no determination under earlier law. Attendance, notice, authority, court adjustments and written extensions are open. A temporary mutation allowing attendance on any request failed same_request.
+
+Limits of this first reading include externally classified §2 subjects and exclusions, holiday calendars, regulations, order duration, meeting content and reporting detail. Administrative questions retain single-act snapshots. No full legal review.

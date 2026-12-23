@@ -1,0 +1,8 @@
+define jfFifteen()
+  under "jfFifteen" if קרנותגשר_מרווח_מיוחד(@קרןאלף,@פעולהאלף,@20270202)
+define jfTooLong()
+  under "jfTooLong" if not קרנותגשר_מרווח_מיוחד(@קרןאלף,@פעולהבית,@20270202)
+define jfWrongFund()
+  under "jfWrongFund" if not קרנותגשר_מרווח_מיוחד(@קרןבית,@פעולהאלף,@20270202)
+define jfEarlier()
+  under "jfEarlier" if not קרנותגשר_מרווח_מיוחד(@קרןאלף,@פעולהאלף,@20270201)

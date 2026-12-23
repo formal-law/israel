@@ -1,0 +1,16 @@
+book week.law as לוח
+use ../../../../hereby/library/time/neighbours.lib as לוח_שישי expect order.neighbours@1
+bind לוח_שישי.Point לוח.יום
+bind לוח_שישי.selected לוח.שישי
+use ../../../../hereby/library/time/neighbours.lib as לוח_ראשון expect order.neighbours@1
+bind לוח_ראשון.Point לוח.יום
+bind לוח_ראשון.selected לוח.ראשון
+use ../../../../hereby/library/time/neighbours.lib as לוח_שני expect order.neighbours@1
+bind לוח_שני.Point לוח.יום
+bind לוח_שני.selected לוח.שני
+use ../../../../hereby/library/time/neighbours.lib as לוח_מרס expect order.neighbours@1
+bind לוח_מרס.Point לוח.יום
+bind לוח_מרס.selected לוח.ראשון_במרס
+use ../../../../hereby/library/time/neighbours.lib as לוח_אוקטובר expect order.neighbours@1
+bind לוח_אוקטובר.Point לוח.יום
+bind לוח_אוקטובר.selected לוח.ראשון_באוקטובר

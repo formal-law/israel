@@ -1,0 +1,7 @@
+First reading of [pinned text](https://he.wikisource.org/w/index.php?oldid=2970724), CC BY-SA 4.0. [Gazette](https://fs.knesset.gov.il/25/law/25_lsr_1783627.pdf), enacted 2023-02-07, published 2023-02-09. No linked correction seen.
+Gazette pages checked: SH3016 pp16,21 adoption and §49, PDF text and image. [SH668](https://olaw.org.il/laws/law-0668.pdf) PDF pp6,32 §14(a) and printed p204 schedule, restored omitted building extension and demand form. 
+Earlier publications remain historical gaps. Type 6002 LawID 2002226 dated 1972-08-13, links 43486.
+Expect Committee on Internal Affairs approval for the same §68 regulations, not another instrument. A dependent unit retains protection when every linked unit is protected. Loss of rent payment defence only after notice and grace period. Form warning must allow 30 days.
+
+Assumptions and limits. One lease, relevant disputed item and proceeding per unit. Time uses months unless statutory days (responses, applications, possession after judgment, objections and arrears) or years (long leases, reductions and registration). Payment time starts with written agreement, judgment in presence or service. Share durations include attributed family periods. Thresholds expressed as eligibility bands. Sums, historic adjustments, valuations, factual findings, detailed alternatives and discretionary orders require review. Repeals flag reliance only.
+10 checks pass. Temporary substitution of אישור_ועדת_הפנים_והגנת_הסביבה(@כלל) for אישור_ועדת_הפנים_והגנת_הסביבה(ת) breaks wrongInstrument.

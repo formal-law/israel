@@ -1,0 +1,3 @@
+Consolidation (CC BY-SA 4.0): https://he.wikisource.org/w/index.php?oldid=2971120
+Gazette: https://fs.knesset.gov.il/13/law/13_lsr_211216.PDF
+Sections 16 and 27(a),(c)–(e); publication 1995-08-07. Local establishment and any transfer/retention order are external facts. The kind-99 correction https://fs.knesset.gov.il/14/law/14_lsr_ec_317854.pdf §6 corrects §1(1) 1992 to 1922, §1(2) definition lettering and paragraph indentation, and §21 marginal heading amendment 2 to 3. It does not change §16, §27 or the parent. Restored omitted original amendatory provisions §§8,11 from https://fs.knesset.gov.il/5/law/5_lsr_208169.PDF pp. 7–8. Section 10 preserves the statutory disjunction. The original forum names in §§2–3 are preserved.

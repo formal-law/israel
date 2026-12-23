@@ -1,0 +1,6 @@
+define paperAllowed()
+  under "paperAllowed" if שוקגשר_הארכת_מסחרי(@צדאלף,@נייראלף)
+define paperIssuer()
+  under "paperIssuer" if not שוקגשר_הארכת_מסחרי(@צדבית,@נייראלף)
+define paperIssue()
+  under "paperIssue" if not שוקגשר_הארכת_מסחרי(@צדאלף,@ניירבית)

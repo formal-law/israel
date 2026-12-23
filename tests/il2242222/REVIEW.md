@@ -1,0 +1,14 @@
+First reading [revision 3001711](https://he.wikisource.org/w/index.php?oldid=3001711), CC BY-SA 4.0, original enactment. No linked amendment. The candidate lacks the contents of both schedules.
+Gazette pages checked: SH 3503 pp.320–328, §§1–9 and both schedules A and B, official PDF browser extraction P1–P9 with web PDF text cross-check at first schedule B and second schedule B. https://fs.knesset.gov.il/25/law/25_lsr_12846928.pdf
+Enacted 24 March 2026 in sitting begun 23 March per p.320 note, published 26 March. Removed duplicated extraction blocks, rejoined marginal captions, years and split page runs. The unusual double court descriptor in line 307 of p.324 retained as extracted. No local scan.
+
+Expected before coding
+- A Sharia court may arbitrate from 26 June, not on 25 June. A signature on another form cannot supply unanimity. Open signature evidence leaves unanimity open. Filing incomplete starts notice, no summons and no merits.
+- Current employee's initiative matters only in arbitrable labour disputes. The employer initiating is insufficient. All corporate parties bypass personal-status nexus. Non-party manager has no personal exposure under form even if blamed.
+- Injury to an applicable protected right supports setting aside. Sections 23 and 31–35 of Arbitration Law excluded. Fee approvals for one instrument cannot carry to another.
+
+Scope and objects
+- Court, proceeding and particular agreed text identify a filing. Synthetic competing form probes are alternatives evaluated separately, not cumulative consent. Person includes corporations and their officers. Complete relevant party domain required for universal tests. Signature at filing, at assessment and free will are separate evidence. Timely original signatures and the incomplete petition route are alternatives. Nonresponse confers no consent. The technical decision exception in §2(d) controls the shorter wording of the notice.
+- Personal status jurisdiction is court-specific. For multiple current employees this first reading requires initiative from each employee involved. External jurisdiction and nonwaivable rights remain evidence. Awards identify a single disposition. Other statutory invalidity and ordinary remedies remain external. Schedule agreement consequences read on completed forms, subject to §2 authority before conduct. The judgment analogy excludes appeals.
+- Instrument identifiers include version. Annual counts use unique proceedings by filing year, with notified-party categories capable of overlap. Fee transition assessed separately by jurisdiction. YYYYMMDD from publication for rabbinical courts, three calendar months later for Sharia courts. Downstream procedural questions assume a proceeding during applicability.
+- Eleven contracts passed. Substituting any signed form for this form in a temporary copy failed form and technical.

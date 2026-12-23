@@ -1,0 +1,6 @@
+define animalCarryWaiver()
+  under "animalCarryWaiver" if שוחיבור_הגנה_בליווי(@אדםראשוןשו,@חיהראשונהשו,@20250701)
+define animalExpired()
+  under "animalExpired" if not שוחיבור_הגנה_בליווי(@אדםראשוןשו,@חיהראשונהשו,@20250702)
+define animalOther()
+  under "animalOther" if not שוחיבור_הגנה_בליווי(@אדםראשוןשו,@חיהשנייהשו,@20250701)

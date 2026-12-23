@@ -1,0 +1,160 @@
+{
+  "parts": [
+    "entry",
+    "labs",
+    "access",
+    "council",
+    "cable",
+    "news",
+    "channels",
+    "orbit",
+    "service",
+    "rollout",
+    "land",
+    "crime",
+    "fines",
+    "oversight",
+    "consumer",
+    "transition",
+    "list",
+    "tying",
+    "ceiling"
+  ],
+  "assemblies": {
+    "entry": {
+      "books": [
+        "entry.law"
+      ],
+      "record": "entry.cases.law",
+      "contract": "entry.contract"
+    },
+    "labs": {
+      "books": [
+        "labs.law"
+      ],
+      "record": "labs.cases.law",
+      "contract": "labs.contract"
+    },
+    "access": {
+      "books": [
+        "access.law"
+      ],
+      "record": "access.cases.law",
+      "contract": "access.contract"
+    },
+    "council": {
+      "books": [
+        "council.law"
+      ],
+      "record": "council.cases.law",
+      "contract": "council.contract"
+    },
+    "cable": {
+      "books": [
+        "cable.law"
+      ],
+      "record": "cable.cases.law",
+      "contract": "cable.contract"
+    },
+    "news": {
+      "books": [
+        "news.law"
+      ],
+      "record": "news.cases.law",
+      "contract": "news.contract"
+    },
+    "channels": {
+      "books": [
+        "channels.law"
+      ],
+      "record": "channels.cases.law",
+      "contract": "channels.contract"
+    },
+    "orbit": {
+      "books": [
+        "orbit.law"
+      ],
+      "record": "orbit.cases.law",
+      "contract": "orbit.contract"
+    },
+    "service": {
+      "books": [
+        "service.law"
+      ],
+      "record": "service.cases.law",
+      "contract": "service.contract"
+    },
+    "rollout": {
+      "books": [
+        "rollout.law"
+      ],
+      "record": "rollout.cases.law",
+      "contract": "rollout.contract"
+    },
+    "land": {
+      "books": [
+        "land.law"
+      ],
+      "record": "land.cases.law",
+      "contract": "land.contract"
+    },
+    "crime": {
+      "books": [
+        "crime.law"
+      ],
+      "record": "crime.cases.law",
+      "contract": "crime.contract"
+    },
+    "fines": {
+      "books": [
+        "fines.law"
+      ],
+      "record": "fines.cases.law",
+      "contract": "fines.contract"
+    },
+    "oversight": {
+      "books": [
+        "oversight.law"
+      ],
+      "record": "oversight.cases.law",
+      "contract": "oversight.contract"
+    },
+    "consumer": {
+      "books": [
+        "consumer.law"
+      ],
+      "record": "consumer.cases.law",
+      "contract": "consumer.contract"
+    },
+    "transition": {
+      "books": [
+        "transition.law"
+      ],
+      "record": "transition.cases.law",
+      "contract": "transition.contract"
+    },
+    "list": {
+      "books": [
+        "list.law"
+      ],
+      "record": "list.cases.law",
+      "contract": "list.contract"
+    },
+    "tying": {
+      "books": [
+        "tying-deps.law",
+        "tying.law"
+      ],
+      "record": "tying-merged.cases.law",
+      "contract": "tying.contract"
+    },
+    "ceiling": {
+      "books": [
+        "ceiling-deps.law",
+        "ceiling.law"
+      ],
+      "record": "ceiling-merged.cases.law",
+      "contract": "ceiling.contract"
+    }
+  }
+}

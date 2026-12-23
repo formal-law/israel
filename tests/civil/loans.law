@@ -1,0 +1,54 @@
+# A single claim for nonconformity of a borrowed book. The rental and
+# unrelated-agreement settings are controls. The dates straddle §34.
+type Matter = dispute
+type שכירות.מקרה = ספר
+type תרופות.מקרה = תביעה
+type שכירות.סכום_כסף = 1000
+type שכירות.ימים = 3
+type שכירות.תאריך = 19711231, 19720101
+type תרופות.תאריך = 19711231, 19720101
+type Date = 19701224, 19710805, 19711231, 19720101
+yes file(תביעה,dispute)
+vary same_breach(dispute,ספר) = linked
+vary all_agreements(dispute) = allFiles
+yes תרופות.זכאי_לקיום(תביעה)
+yes תרופות.מעשה_בניגוד_לחוזה(תביעה)
+no תרופות.הוראה_מיוחדת(תביעה)
+yes שכירות.זכות_שימוש_זמנית(ספר)
+yes שכירות.זכות_להחזיק(ספר)
+yes שכירות.תביעה_בשל_אי_התאמה(ספר)
+vary שכירות.בתמורה(ספר) = paid
+vary שכירות.משכיר_ידע_בכריתה(ספר) = lender
+vary שכירות.שוכר_ידע_בכריתה(ספר) = borrower
+vary שכירות.מועד_העסקה(ספר,19711231) = not commenced
+vary שכירות.מועד_העסקה(ספר,19720101) = commenced
+vary תרופות.מועד_החוזה_או_האירוע(תביעה,19711231) = not commenced
+vary תרופות.מועד_החוזה_או_האירוע(תביעה,19720101) = commenced
+
+# Issue dates are gazette dates. The §28 texts start on the effective date.
+yes issued(Remedies,19701224)
+yes issued(Lease,19710805)
+yes authority(Remedies,IL,statute)
+yes authority(Lease,IL,statute)
+yes belongs(s3,Remedies)
+yes belongs(s10,Remedies)
+yes belongs(s28a,Lease)
+yes belongs(s28b,Lease)
+yes text_of(loan_a,s28a)
+yes text_of(loan_b,s28b)
+yes starts(loan_a,19720101)
+yes starts(loan_b,19720101)
+yes cites(enforcement,s3)
+yes cites(damages,s10)
+yes reach(enforcement,other_instrument)
+yes reach(damages,other_instrument)
+yes accepts(enforcement,IL,statute)
+yes accepts(damages,IL,statute)
+vary as_of(enforcement,dispute,19711231) = not commenced
+vary as_of(enforcement,dispute,19720101) = commenced
+vary as_of(damages,dispute,19711231) = not commenced
+vary as_of(damages,dispute,19720101) = commenced
+vary has_test(enforcement,loan_b) = enforcementCode
+vary has_test(damages,loan_a) = damagesCode
+vary exhaustive(enforcement,dispute) = allEnforcement
+vary exhaustive(damages,dispute) = allDamages

@@ -1,0 +1,8 @@
+define inSanctionLate()
+  under "inSanctionLate" if גשרביטוח_סיווג_מחדל(@אישאלף,@אישבית,@שיחהאלף,@ענייןבית)
+define inSanctionTimely()
+  under "inSanctionTimely" if not גשרביטוח_סיווג_מחדל(@אישאלף,@אישבית,@שיחהאלף,@ענייןאלף)
+define inSanctionWrongCall()
+  under "inSanctionWrongCall" if not גשרביטוח_סיווג_מחדל(@אישאלף,@אישבית,@שיחהבית,@ענייןבית)
+define inSanctionDemand()
+  under "inSanctionDemand" if גשרביטוח_דרישה_בגין_מחדל(@אישאלף,@אישבית,@שיחהאלף,@ענייןבית) and not גשרביטוח_דרישה_בגין_מחדל(@אישאלף,@אישבית,@שיחהאלף,@ענייןאלף)

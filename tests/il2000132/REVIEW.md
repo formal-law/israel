@@ -1,0 +1,1 @@
+Current consolidation: https://he.wikisource.org/w/index.php?oldid=2977055 (CC BY-SA 4.0). Latest gazette: https://fs.knesset.gov.il/9/law/9_lsr_208110.PDF. Section 1 replaces parent section 2 on publication. Corrected mirror typo לא to לו in 2(a)(3) against the gazette. Jurisdiction and disciplinary jurisdiction are case inputs.

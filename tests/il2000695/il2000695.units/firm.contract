@@ -1,0 +1,6 @@
+define dgFirm()
+  under "dgFirm" if גשר_בסיס_שווי_פיננסי(@עסק_דן,@עסק_חנות,@560)
+define dgFirmRights()
+  under "dgFirmRights" if not גשר_בסיס_שווי_פיננסי(@עסק_רן,@עסק_חנות,@560)
+define dgFirmGross()
+  under "dgFirmGross" if not גשר_בסיס_שווי_פיננסי(@עסק_דן,@עסק_חנות,@300)

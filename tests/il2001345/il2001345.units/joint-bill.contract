@@ -1,0 +1,4 @@
+define mcJointValuation()
+  under "mcJointValuation" if ימיחד_שומתמטעןניצול(@יםשטרראשון,@יםחיטה,@יםאירועא)
+define mcJointParcel()
+  under "mcJointParcel" if ימ14_תיאורחסר(@יםשטרראשון,@יםצמר,@יםאירועא) and not ימיחד_שומתמטעןניצול(@יםשטרראשון,@יםצמר,@יםאירועא)

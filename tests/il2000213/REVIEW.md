@@ -1,0 +1,10 @@
+# First reading il2000213
+
+[Gazette](https://fs.knesset.gov.il/25/law/25_lsr_3757721.pdf), [print archive](https://olaw.org.il/laws/law-3132.pdf), [pinned consolidation](https://he.wikisource.org/w/index.php?oldid=3000627) CC BY-SA 4.0.
+Gazette pages checked: 3132 p308 amendment 9 §§1–4, browser lines 0–23 and issue by print extraction and rendered pages.
+
+[Original](https://olaw.org.il/laws/law-1286.pdf) pp108,113–114 §§1,32,34–36 images, enacted 25 Sep 1989. [Amendment 8](https://olaw.org.il/laws/law-2880.pdf) pp172–175 §85 images control over corrupt work definition, omitted fuel station and marketing carveouts, §8 authority and §29 notice deletion. Amendment 9 removes commissioner notice and §§8י,8טו(b), no separate commencement. Intermediate history otherwise follows mirror.
+
+Expect checker notice for the same flowing supplier and site to trigger cessation by day three. Wrong supplier or commissioner alone fails. Preliminary flow exception leaves installation restricted. Renewal relief reaches four months, separate extra testing reaches eight. Low flow five endpoints 30 workdays, supplement 15. Age eighteen inclusive, no inferred passing exam. Household employer escapes aggravated punishment. Insurance at USD5m and 1% passes.
+
+One application, licence or flow episode per participant and facility in each snapshot. Checker, supplier and site must coincide. Numeric inputs are completed days (workdays for Schedule 3), months, age, normalized cubic metres/hour, endpoint counts, USD equivalents or YYYYMMDD dates. Assume nonoverlapping application categories for response tests. December 1989 start by §36. Historical windows use Gregorian dates and mirror's separate unloading end order. Preserve §8טו(c)(5) conflicting Hebrew date as printed in mirror. Imported standards, order-specific qualifications, procedures, historical accreditation, earlier compliance and individual extensions remain evidence. First reading models principal triggers, not every publication, sanction calculation, procedural substep or administrative discretion. 22 contracts verified including open port exam. Scratch strict day three fails notice().

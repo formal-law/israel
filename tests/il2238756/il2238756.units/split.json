@@ -1,0 +1,170 @@
+{
+  "parts": [
+    "body",
+    "filing",
+    "fine",
+    "scope",
+    "charge",
+    "income",
+    "covered",
+    "rate",
+    "merger",
+    "neutral",
+    "admin",
+    "termsA",
+    "termsB",
+    "termsC",
+    "termsD",
+    "place",
+    "reach",
+    "start",
+    "elect",
+    "joint"
+  ],
+  "assemblies": {
+    "body": {
+      "books": [
+        "body.law"
+      ],
+      "record": "body.cases.law",
+      "contract": "body.contract"
+    },
+    "filing": {
+      "books": [
+        "filing.law"
+      ],
+      "record": "filing.cases.law",
+      "contract": "filing.contract"
+    },
+    "fine": {
+      "books": [
+        "fine.law"
+      ],
+      "record": "fine.cases.law",
+      "contract": "fine.contract"
+    },
+    "scope": {
+      "books": [
+        "scope.law"
+      ],
+      "record": "scope.cases.law",
+      "contract": "scope.contract"
+    },
+    "charge": {
+      "books": [
+        "charge.law"
+      ],
+      "record": "charge.cases.law",
+      "contract": "charge.contract"
+    },
+    "income": {
+      "books": [
+        "income.law"
+      ],
+      "record": "income.cases.law",
+      "contract": "income.contract"
+    },
+    "covered": {
+      "books": [
+        "covered.law"
+      ],
+      "record": "covered.cases.law",
+      "contract": "covered.contract"
+    },
+    "rate": {
+      "books": [
+        "rate.law"
+      ],
+      "record": "rate.cases.law",
+      "contract": "rate.contract"
+    },
+    "merger": {
+      "books": [
+        "merger.law"
+      ],
+      "record": "merger.cases.law",
+      "contract": "merger.contract"
+    },
+    "neutral": {
+      "books": [
+        "neutral.law"
+      ],
+      "record": "neutral.cases.law",
+      "contract": "neutral.contract"
+    },
+    "admin": {
+      "books": [
+        "admin.law"
+      ],
+      "record": "admin.cases.law",
+      "contract": "admin.contract"
+    },
+    "termsA": {
+      "books": [
+        "termsA.law"
+      ],
+      "record": "termsA.cases.law",
+      "contract": "termsA.contract"
+    },
+    "termsB": {
+      "books": [
+        "termsB.law"
+      ],
+      "record": "termsB.cases.law",
+      "contract": "termsB.contract"
+    },
+    "termsC": {
+      "books": [
+        "termsC.law"
+      ],
+      "record": "termsC.cases.law",
+      "contract": "termsC.contract"
+    },
+    "termsD": {
+      "books": [
+        "termsD.law"
+      ],
+      "record": "termsD.cases.law",
+      "contract": "termsD.contract"
+    },
+    "place": {
+      "books": [
+        "place.law"
+      ],
+      "record": "place.cases.law",
+      "contract": "place.contract"
+    },
+    "reach": {
+      "books": [
+        "reach-deps.law",
+        "reach.law"
+      ],
+      "record": "reach.cases.law",
+      "contract": "reach.contract"
+    },
+    "start": {
+      "books": [
+        "start-deps.law",
+        "start.law"
+      ],
+      "record": "start.cases.law",
+      "contract": "start.contract"
+    },
+    "elect": {
+      "books": [
+        "elect-deps.law",
+        "elect.law"
+      ],
+      "record": "elect.cases.law",
+      "contract": "elect.contract"
+    },
+    "joint": {
+      "books": [
+        "joint-deps.law",
+        "joint.law"
+      ],
+      "record": "joint.cases.law",
+      "contract": "joint.contract"
+    }
+  }
+}

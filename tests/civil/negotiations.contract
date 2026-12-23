@@ -1,0 +1,6 @@
+define noBreach()
+  under "No agreement or right to enforce" if not כללי.נכרת(@הצעה) and not תרופות.הפרה(@נזק) and not תרופות.זכאות_לאכיפה(@נזק)
+define damages()
+  under "The duty to negotiate in good faith is independent of formation" if כללי.חובה_לנהל_משא_ומתן_בתום_לב(@הצעה) and ((כללי.הפרת_חובת_תום_הלב(@הצעה) and תרופות.נזק_בר_פיצוי(@נזק)) or (not כללי.הפרת_חובת_תום_הלב(@הצעה) and not תרופות.נזק_בר_פיצוי(@נזק)))
+define mitigation()
+  under "Avoidable loss is excluded and mitigation costs can survive" if not תרופות.נזק_בר_פיצוי(@נמנע) and (not כללי.הפרת_חובת_תום_הלב(@הצעה) or תרופות.חייב_לשפות_עד_שיעור_סביר(@נמנע))

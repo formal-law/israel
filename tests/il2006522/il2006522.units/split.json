@@ -1,0 +1,120 @@
+{
+  "parts": [
+    "terms",
+    "license",
+    "import",
+    "sell",
+    "parts",
+    "garage",
+    "value",
+    "hearing",
+    "fine",
+    "process",
+    "state",
+    "change",
+    "joinQuota",
+    "joinSecurity"
+  ],
+  "assemblies": {
+    "terms": {
+      "books": [
+        "terms.law"
+      ],
+      "record": "terms.cases.law",
+      "contract": "terms.contract"
+    },
+    "license": {
+      "books": [
+        "license.law"
+      ],
+      "record": "license.cases.law",
+      "contract": "license.contract"
+    },
+    "import": {
+      "books": [
+        "import.law"
+      ],
+      "record": "import.cases.law",
+      "contract": "import.contract"
+    },
+    "sell": {
+      "books": [
+        "sell.law"
+      ],
+      "record": "sell.cases.law",
+      "contract": "sell.contract"
+    },
+    "parts": {
+      "books": [
+        "parts.law"
+      ],
+      "record": "parts.cases.law",
+      "contract": "parts.contract"
+    },
+    "garage": {
+      "books": [
+        "garage.law"
+      ],
+      "record": "garage.cases.law",
+      "contract": "garage.contract"
+    },
+    "value": {
+      "books": [
+        "value.law"
+      ],
+      "record": "value.cases.law",
+      "contract": "value.contract"
+    },
+    "hearing": {
+      "books": [
+        "hearing.law"
+      ],
+      "record": "hearing.cases.law",
+      "contract": "hearing.contract"
+    },
+    "fine": {
+      "books": [
+        "fine.law"
+      ],
+      "record": "fine.cases.law",
+      "contract": "fine.contract"
+    },
+    "process": {
+      "books": [
+        "process.law"
+      ],
+      "record": "process.cases.law",
+      "contract": "process.contract"
+    },
+    "state": {
+      "books": [
+        "state.law"
+      ],
+      "record": "state.cases.law",
+      "contract": "state.contract"
+    },
+    "change": {
+      "books": [
+        "change.law"
+      ],
+      "record": "change.cases.law",
+      "contract": "change.contract"
+    },
+    "joinQuota": {
+      "books": [
+        "joinQuota-deps.law",
+        "joinQuota.law"
+      ],
+      "record": "joinQuota-merged.cases.law",
+      "contract": "joinQuota.contract"
+    },
+    "joinSecurity": {
+      "books": [
+        "joinSecurity-deps.law",
+        "joinSecurity.law"
+      ],
+      "record": "joinSecurity-merged.cases.law",
+      "contract": "joinSecurity.contract"
+    }
+  }
+}

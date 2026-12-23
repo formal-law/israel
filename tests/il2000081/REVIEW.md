@@ -1,0 +1,1 @@
+Gazette 377 pp. 106–107: https://fs.knesset.gov.il/5/law/5_lsr_211772.PDF . The correction https://fs.knesset.gov.il/5/law/5_lsr_ec_517756.pdf changes section 10 תשי״ז–1957 to תשי״ז–1956. The original schedule includes ריינה. The consolidated mirror (2935559) records its deletion by later order. Signed maps, criminal procedure and fair value require external evidence.

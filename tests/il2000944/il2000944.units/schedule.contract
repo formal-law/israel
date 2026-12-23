@@ -1,0 +1,8 @@
+define taxJointTrust()
+  under "taxJointTrust" if מסציר_נאמן_מכוח_הרשימה(@נאמנותראשונה,@צדראשון,@2026,@מסדז_קרן,@מסדז_הולנד)
+define taxJointOtherTrust()
+  under "taxJointOtherTrust" if not מסציר_נאמן_מכוח_הרשימה(@נאמנותשנייה,@צדראשון,@2026,@מסדז_קרן,@מסדז_הולנד)
+define taxJointTreaty()
+  under "taxJointTreaty" if מסציר_הסכם_טריטוריה(@צדשלישי,@מסדד_צו_א,@2026) and not מסציר_הסכם_טריטוריה(@צדשלישי,@מסדד_צו_א,@2027)
+define taxJointCustodian()
+  under "taxJointCustodian" if מסציר_שומה_בשל_דיני_אויב(@צדראשון,@צדשני,@פריטראשון,@2026)

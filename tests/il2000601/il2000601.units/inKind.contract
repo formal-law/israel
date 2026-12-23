@@ -1,0 +1,8 @@
+define jfInKind()
+  under "jfInKind" if קרנותגשר_עסקה_בעין(@צדאלף,@קרןאלף,@פעולהאלף,@20270202,@100)
+define jfBefore()
+  under "jfBefore" if not קרנותגשר_עסקה_בעין(@צדאלף,@קרןאלף,@פעולהאלף,@20270201,@100)
+define jfWrong()
+  under "jfWrong" if not קרנותגשר_עסקה_בעין(@צדבית,@קרןאלף,@פעולהאלף,@20270202,@100)
+define jfPrice()
+  under "jfPrice" if not קרנותגשר_עסקה_בעין(@צדאלף,@קרןאלף,@פעולהאלף,@20270202,@99)

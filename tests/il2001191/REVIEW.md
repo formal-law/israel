@@ -1,0 +1,6 @@
+Compared the mirror transcription with the [original gazette](https://fs.knesset.gov.il/3/law/3_lsr_209425.PDF). The 1957 temporary law §§1–3 applies the 1950 procedure to duty deaths from 26 October 1956 through 2 April 1957. Evidence sufficiency and service declarations require external proof. Consolidation [revision](https://he.wikisource.org/w/index.php?oldid=2935161), CC BY-SA 4.0.
+
+## Second review
+Read §1 and the 1957 temporary law §2 together. Expect both inclusive boundaries for each window, no extension to the following day, and no permission for an appointed officer relying solely on another officer's evidence. Route by the place in that certificate. Exemption follows the registration of the same soldier and the same duty.
+
+A case identifies one deceased soldier and one service spell, or the historical minister query. The date and act ledgers close only on enumerated facts. Issued certificates are separate from authority to issue. One operative certificate per death, particulars grouped per file, actual entry and derivative document identified separately. The officer evidence substitution failed campaign and excluding 19481231 failed declared. Legal defects of completed entries and external declarations remain open.

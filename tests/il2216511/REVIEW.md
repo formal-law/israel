@@ -1,0 +1,12 @@
+Chapter E, section 10, pp. 418–419. The second period begins on 1 April 2026. The 2018 international bank treaties govern representation and impose no domestic levy. Ratios use the consolidated asset base after removing duplications. Rates use basis points. Annual refund caps are in millions of NIS. Profit means the domestic period-attributable profit under the referenced VAT rules.
+
+Gazette https://fs.knesset.gov.il/25/law/25_lsr_12846863.pdf
+Consolidated Wikisource revision (CC BY-SA 4.0) https://he.wikisource.org/w/index.php?oldid=3002414
+
+Expected before repair — 5% qualifies, 4% does not. An effective shortening order removes both 2025 reporting and the special rate for everyone. March 2026 is outside both periods. In 2027 a reported payment of 26 out of 130 earns a refund of 1, with no refund at 125 or on a different bank’s return.
+
+Compared the complete pinned text with Gazette 3511 §10, enacted 30 March and published 31 March 2026. The April 2024 commencement remains distinct from the April 2026 payment restart. No special payment January–March 2026. Changing the restart to 2 April in a temporary copy failed gap().
+
+Each bank/year under assessment has one latest consolidated asset figure including controlling banks net of duplicates and one national denominator. Use complete extracts for those years, effective §131 returns (one per bank/year), annual reported totals and issued orders. Unlisted years or filings outside the extract cannot support a real-world negative finding. National totals include unrepresented banks. Domestic VAT profit after proportional attribution in 2024 and 2026 is supplied externally, since no day-count convention is specified. Include a covered day for each assessed year. Calculations use exact nonnegative amounts with all intermediate values in the domain. A refund entitlement does not establish actual settlement.
+
+Committee approval is open and binds the same order as the minister’s economic finding and installation. The finding compares expected 2025 conditions with pre-commencement projections, including rates, inflation or unemployment and substantial profit impairment. This is a hypothetical toggle. No finding that a real order issued. The ordinary VAT fallback rate is external. Reporting evidence remains open by deadline and delivery date. A complete report covers credit, deposit rates and fees by customer, period and interest type against the pre-start and earlier reported figures. No full legal review.

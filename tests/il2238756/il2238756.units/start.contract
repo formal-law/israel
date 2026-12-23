@@ -1,0 +1,6 @@
+define startFirst()
+  under "startFirst" if זיקה_חיובבסיס(@מיקום_בת,@אכיפה_אשכול,@2026)
+define startEarlier()
+  under "startEarlier" if not זיקה_חיובבסיס(@מיקום_בת,@אכיפה_אשכול,@2025)
+define startOther()
+  under "startOther" if not זיקה_חיובבסיס(@מיקום_אם,@אכיפה_אשכול,@2026)

@@ -1,0 +1,1 @@
+Gazette https://fs.knesset.gov.il/7/law/7_lsr_203729.PDF. Consolidation https://he.wikisource.org/w/index.php?oldid=2935180 (CC BY-SA 4.0). Enacted 1970-03-10, published 1970-03-19. Amendment §§1–2 affect this law. Findings of the Minister and personal status are external inputs. Rights under other enactments retain their conditions.

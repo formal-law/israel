@@ -1,0 +1,25 @@
+define case0()
+  under "העברה" if העברה_מותרת(@העברה)
+define case1()
+  under "בלי_אישור" if not העברה_מותרת(@בלי_אישור)
+define case2()
+  under "מוקדם" if not מועד_פדיון_מותר(@מוקדם)
+define case3()
+  under "הנפקה" if not שר_האוצר_רשאי_לאצול(@הנפקה)
+define case4()
+  under "שער" if תשלום_מוגדל_ביחס_לעליית_הדולר(@שער) and not תשלום_מוגדל_ביחס_לעליית_המדד(@שער)
+
+define loanParties()
+  under "loanParties" if העברה_מותרת(@דין) and not העברה_מותרת(@בלי_אישור)
+
+define loanForty()
+  under "loanForty" if מועד_פדיון_מותר(@ארבעים) and not מועד_פדיון_מותר(@חלופה)
+
+define loanIndex()
+  under "loanIndex" if not תשלום_מוגדל_ביחס_לעליית_המדד(@שוויון)
+
+define loanRate()
+  under "loanRate" if ריבית_ששה_אחוזים(@שער) and ריבית_חמישה_ושמונה_עשיריות(@קצה) and ריבית_חמישה_ושמונה_עשיריות(@אמצע) and not ריבית_חמישה_ושמונה_עשיריות(@מאוחר)
+
+define loanOpen()
+  under "loanOpen" if (ריבית_ששה_ושתי_עשיריות(@מאוחר) and not שיעור_אחר_בתקנות_באישור_ועדה(@מאוחר)) or (not ריבית_ששה_ושתי_עשיריות(@מאוחר) and שיעור_אחר_בתקנות_באישור_ועדה(@מאוחר))

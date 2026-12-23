@@ -1,0 +1,4 @@
+Gazette 884, p. 74. https://fs.knesset.gov.il/9/law/9_lsr_209367.PDF
+Compared the original publication with the unamended transcription (Wikisource revision 2935177). Agreement coverage, committee approval and the substance of implementing regulations require external evidence.
+
+§§1–7 second review. Expect the exchange itself within scope, a later exchange outside, a depositor other than the statutory fund ineligible, and no consent power for a different amendment or an unrelated instrument even with approval. Regulations involve distinct ministers. Tests compare these authorities, including the fund's management duty. Scratch mutations borrowing any depositor and dropping the letters date failed deposits and letters. Existing IDs now denote individual bodies, instruments and acts. Closed catalogue of links and dates, open findings on approval and subject matter. §6 grants regulation power only. Agreement substance remains external.

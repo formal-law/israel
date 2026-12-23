@@ -1,0 +1,8 @@
+https://fs.knesset.gov.il/25/law/25_lsr_10508781.pdf
+https://he.wikisource.org/w/index.php?oldid=2971893 (CC BY-SA 4.0)
+
+Gazette pages checked: 3477 pp.192–196 passed 29 December 2025, published 31 December. Original https://olaw.org.il/laws/law-3296.pdf p.4 passed 28 October 2024, published 30 October. §1 sunset date precedes its own commencement. Remaining original rules start 30 January 2025. Apply new provisions at publication absent a delayed date. §2ד is missing from the mirror, restored from p.194. Both original map images from 195–196 appear in printed order in תוספת.png. First schedule empty. Preserve the unusual claims provision verbatim.
+Expect no deemed receipt at day 14, a timely sworn replacement application to suspend initial disconnection, no carryover between premises, and possession power to survive day 30.
+One record after amendment per provider/service, premises and notice sequence. Property denotes one service account for this provider with one customer and one incoming application. Service category and direct or representative findings are external. Days from relevant dispatch, from amendment for possession and waste, months since commencement and last report for reporting. Separate evidence for the second notice. Map membership needs external boundary evidence against the applicable drawing, never a neighborhood proxy. Enforcement powers subject to existing competences. No real-world determinations.
+
+First reading. Inputs remain open. A temporary change excluding or including the boundary incorrectly failed mature(). The missingEvidence contract compares the derived answer against unresolved findings in every completion.

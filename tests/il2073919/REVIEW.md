@@ -1,0 +1,1 @@
+Current consolidation: https://he.wikisource.org/w/index.php?oldid=2934454 (CC BY-SA 4.0). Gazette: https://fs.knesset.gov.il/25/law/25_lsr_4271912.pdf. Scope: §2. Passed 2024-03-27, published 2024-03-31. The parent commenced in academic year 5779. The amended provisions are assessed for the current reading. Recognition and accreditation decisions depend on external records.

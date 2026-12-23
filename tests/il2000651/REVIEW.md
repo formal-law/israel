@@ -1,0 +1,7 @@
+https://he.wikisource.org/w/index.php?oldid=2934122 (CC BY-SA 4.0). Local Gazette verified: https://fs.knesset.gov.il/25/law/25_lsr_1783627.pdf §22, enacted 7 February and published 9 February 2023. Chapter IV temporary provisions do not govern this amendment. Sections 1 and 4 use the Health Committee; the companion epinephrine amendment changes the same committee. First report due 31 March 2002. External data and committee determinations are inputs.
+
+## Second reading
+
+Expected from §§2–6. A committee item needs publication of that item, a ministerial choice suffices independently. The first delivery must be on March 31, later annual delivery by that day. The reporting year, delivery, discussion within sixty days and individual copies have to match. An on-time incomplete report cannot discharge all duties.
+
+Reused the reports pilot. The closed selectors recover historical questions. Each delivery identifies an alternative submission, with one valid MMDD supplied per delivery. A discussion uses elapsed days since the matching submission. The seven categories represent complete statutory bundles including origins, population sectors and reasons. Completeness assumes all discretionary items are enumerated. Selection by the minister and determination with effective publication are assessed for each due year. Actual content, elapsed days, external definitions and future publication evidence remain inputs. 21 contracts verified. Forcing all recommendations to the later discussion failed copies. Excluding day 60 failed deadline.

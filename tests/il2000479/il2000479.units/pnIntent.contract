@@ -1,0 +1,6 @@
+define intentCause()
+  under "intentCause" if פלחיבור_גרימה_בכוונה(@אדםראשוןפל,@מעשהראשוןפל,@אדםשניפל)
+define intentContributor()
+  under "intentContributor" if not פלחיבור_גרימה_בכוונה(@אדםשלישיפל,@מעשהראשוןפל,@אדםשניפל)
+define intentOther()
+  under "intentOther" if not פלחיבור_גרימה_בכוונה(@אדםראשוןפל,@מעשהשניפל,@אדםשניפל)

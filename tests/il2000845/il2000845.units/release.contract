@@ -1,0 +1,4 @@
+define releaseDate()
+  under "releaseDate" if כלאגשר_סף_חלק_ראשון(@20261231,@6,@8) and not כלאגשר_סף_חלק_ראשון(@20270101,@6,@8)
+define releaseBand()
+  under "releaseBand" if not כלאגשר_סף_חלק_ראשון(@20261231,@6,@9) and כלאגשר_סף_חלק_ראשון(@20261231,@7,@9)

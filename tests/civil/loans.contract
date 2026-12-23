@@ -1,0 +1,13 @@
+# The facts establish a breach under Remedies. Only the specific grounds vary.
+define basis()
+  under "No cross-remedy displacement" if תרופות.הפרה(@תביעה)
+define commencement()
+  under "§34 The two texts become candidates together" if (applicable_text(@enforcement,@loan_b,@dispute) and applicable_text(@damages,@loan_a,@dispute) and not שכירות.דין_קודם(@ספר)) or (not applicable_text(@enforcement,@loan_b,@dispute) and not applicable_text(@damages,@loan_a,@dispute) and שכירות.דין_קודם(@ספר))
+define distinct()
+  under "Do not use an assessment of the other subsection" if not applicable_text(@enforcement,@loan_a,@dispute) and not applicable_text(@damages,@loan_b,@dispute)
+define shared()
+  under "Same agreement, including any unlisted one" if not agreement.answer(@damages,@dispute) or agreement.answer(@enforcement,@dispute)
+define enforcement()
+  under "An established bar suffices even without a complete register" if not ref.indexed(@enforcement,@dispute) or not תרופות.זכאות_לאכיפה(@תביעה)
+define damages()
+  under "The damages ground follows only its own exclusion" if (תרופות.עילה_לפיצויים(@תביעה) and ref.clear(@damages,@dispute)) or (not תרופות.עילה_לפיצויים(@תביעה) and ref.found(@damages,@dispute))

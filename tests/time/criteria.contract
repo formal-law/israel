@@ -1,0 +1,8 @@
+define validWhenSufficient()
+  under "3a-b At all three initial requirements and with authority" if not (זמן.ימי_הקדמה(@150) and זמן.תקופה_מראש(@3) and זמן.קבע_שר_הפנים() and זמן.בתיאום_עם_הוועדה()) or זמן.קביעה_כדין()
+define rejectShortfall()
+  under "3a-b 149 days or two years will not do" if not זמן.קביעה_כדין() or (not זמן.ימי_הקדמה(@149) and not זמן.תקופה_מראש(@2) and זמן.קבע_שר_הפנים() and זמן.בתיאום_עם_הוועדה())
+define change()
+  under "3b Coordinated six-month change" if not זמן.שינוי_מראש(@6) or not זמן.בתיאום_עם_הוועדה() or זמן.רשאי_לשנות()
+define refuseChange()
+  under "3b Coordination and notice are independently required" if not זמן.רשאי_לשנות() or (זמן.בתיאום_עם_הוועדה() and not זמן.שינוי_מראש(@5))

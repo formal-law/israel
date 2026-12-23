@@ -1,0 +1,10 @@
+First current reading only. Earlier changes included via https://he.wikisource.org/w/index.php?oldid=2971156 (CC BY-SA 4.0), without separate historical versions.
+https://fs.knesset.gov.il/20/law/20_lsr_349197.pdf
+Gazette pages checked: 2579 pp. 1219 §1 opening and adoption, 1223–24 §§4,6 print and browser. Temporary period from publication to 31 Dec 2018 inclusive per §1. The official printed title predates renaming by 2766 §1. Special integration required for 2766 §5 in israel/inventory/run/corrections/il2000657. Reversed the later §14(a)(17) changes only.
+Expected: guidance applies only to the same record and unit, ending after Dec 31 under the original text. Privacy with statutory permission lifts that ground. Day 21 passes for objections, 22 fails. Certificate changes forum only for matching information. Unknown certificate leaves both branches open.
+
+One application identifies its filer, addressee and requested records. Dates are YYYYMMDD. Guidance in effect includes transition orders for the particular body. Subject-specific exemptions use records including combined disclosures. Institutional classifications, orders, actual consultations, recorded extensions and underlying sector law are external. Each duration is measured from its own statutory trigger. §13 pause assumes a single notice interval. Hearing rights use each affected party. Fee amounts, regulations, format logistics and discretionary balancing remain external. Nine contracts pass, changing <=21 to <21 fails objection.
+
+## 2018-12-27-2766-0086
+
+Bill 2076604 enacted 2018-12-24 published 2018-12-27 SH 2766 pp. 86 and 88 §§1,5 checked in rendered print https://olaw.org.il/laws/law-2766.pdf against https://fs.knesset.gov.il/20/law/20_lsr_528208.pdf metadata. Renames 2003899 and converts temporary indirect amendment to permanent with Directorate substituted. Current consolidation https://he.wikisource.org/w/index.php?oldid=2971156 CC BY-SA 4.0. Use same checks record as il2000657 with updated guidance facts. Expect post-2018 exclusion only under Directorate guidance.

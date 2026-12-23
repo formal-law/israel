@@ -1,0 +1,8 @@
+define transition()
+  under "Section 3 The previous committee cannot select judges" if מעבר(@מעבר) and not בחירה_למינוי(@מעבר)
+define interval()
+  under "4B During the election period a unanimous other decision is possible" if מניעת_בחירה(@בחירות) and החלטה_במהלך_מניעה(@בחירות)
+define votes()
+  under "4(d) and 4(e) Only the lower court requires a judicial vote here" if בחירה_למינוי(@עליון) and ((שופט_תומך(@שלום) and בחירה_למינוי(@שלום)) or (not שופט_תומך(@שלום) and not בחירה_למינוי(@שלום)))
+define deadlock()
+  under "4A Once per Knesset" if (כבר_הופעלה_בכנסת(@חלופה) and not רשאי_השר_להפעיל_חלופה(@חלופה)) or (not כבר_הופעלה_בכנסת(@חלופה) and רשאי_השר_להפעיל_חלופה(@חלופה))

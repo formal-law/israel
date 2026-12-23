@@ -1,0 +1,11 @@
+Expected before drafting
+- A debt assignment agreed on 26 March survives the change. A different assignment of the same right agreed on 27 March does not obtain protection. Missing date leaves protection open. Pledges do not qualify for the assignment saving.
+- A municipal transfer needs Interior consent to the Finance regulations. Consent to different regulations cannot substitute. Other compulsory charges to the Treasury need Finance approval even with all other approvals.
+- The named emergency regulations are void from their making, including that day. A different regulation is unaffected.
+
+Gazette pages checked: SH 1351 pp.128–130, PDF pages 1–3, §1(1)–(14), §2, §§3–4 and enactment footnote, cached browser extract lines 0–112 and official PDF web text including indexed page 2 for the garbled work years.
+[Official publication](https://fs.knesset.gov.il/12/law/12_lsr_211728.pdf), enacted 21 March 1991 and published 27 March 1991. [Pinned consolidation](https://he.wikisource.org/w/index.php?oldid=2934330), CC BY-SA 4.0. No linked amendments or corrections. Removed duplicate title and retained the incorporated destinations for §§1–2 under the original act. Restored §3(a) to show where preservation applies. PDF text has reordered lines on p.129. No attempt to reconstruct historical target statutes or duplicate editorial deletions there. Employment rules model the operative changes at enactment, including the 1991–93 substitution in §22, without later changes to those statutes.
+
+One licence per renewal cycle, one transfer per agreement on a particular right of a particular body. Municipal consent is specific to Finance regulations. The finite instrument set represents all candidates when checking absence of permission. A true saving preserves whatever validity a prior debt assignment otherwise had, without validating it independently. Assumed commencement on publication absent a special provision. The emergency regulation date is separate evidence. Fixture dates for making regulations are synthetic. Obligatory payment type and required approvals under other laws are external.
+
+9 contracts. Fixing Interior consent to the other regulations in a temporary copy failed newAssignment and wrongRegulation. First reading only.

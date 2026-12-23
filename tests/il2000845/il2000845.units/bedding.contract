@@ -1,0 +1,4 @@
+define beddingTemporary()
+  under "beddingTemporary" if כלאגשר_מזרן_במקום_מיטה(@אירועאלף,@אדםאלף,@מתקןאלף,@20260915)
+define beddingExpiry()
+  under "beddingExpiry" if כלאגשר_מיטה_נדרשת(@אירועאלף,@אדםאלף,@מתקןאלף,@20260916)

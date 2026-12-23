@@ -1,0 +1,6 @@
+define planningBridgeInside()
+  under "planningBridgeInside" if תכנון_גבייה_לאחר_פטורים(@תכנון_מוסד_א,@תכנון_אדם_א,@תכנון_מקרקעין_א,@תכנון_השבחה_א)
+define planningBridgeOutside()
+  under "planningBridgeOutside" if not תכנון_גבייה_לאחר_פטורים(@תכנון_מוסד_ב,@תכנון_אדם_א,@תכנון_מקרקעין_א,@תכנון_השבחה_א)
+define planningBridgeExpiry()
+  under "planningBridgeExpiry" if תכנון_גבייה_לאחר_פטורים(@תכנון_מוסד_א,@תכנון_אדם_א,@תכנון_מקרקעין_א,@תכנון_השבחה_א)

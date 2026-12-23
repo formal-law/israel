@@ -1,0 +1,1 @@
+Current text: https://he.wikisource.org/w/index.php?oldid=2935271 (CC BY-SA 4.0). Gazette: https://fs.knesset.gov.il/16/law/16_lsr_299641.pdf. Passed 2004-03-03, published 2004-03-11. Amendment excerpt: §2. No separate commencement in the amending publication. Weekday refers to 5 Iyar. Essential services are identified by the Prime Minister.

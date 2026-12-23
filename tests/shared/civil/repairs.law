@@ -1,0 +1,30 @@
+# A clause putting this repair on the tenant at the tenant's expense.
+# It says nothing about the standard of care or liability for the damage.
+type Issue = repairs, custody
+input assigns_repair(שכירות.מקרה) open
+input excluded_by_custom(שכירות.מקרה) closed
+input incident(שכירות.מקרה,שמירה.מקרה) closed
+assume every l:שכירות.מקרה (count k:שמירה.מקרה (incident(l,k)) = 1)
+assume every k:שמירה.מקרה (count l:שכירות.מקרה (incident(l,k)) = 1)
+
+define שכירות.כוונה_אחרת(issue:Issue,l:שכירות.מקרה)
+  under "Lease 2(c) Departure concerns repairs alone" if issue = @repairs and assigns_repair(l)
+define שמירה.דין_שכר_טפל_מכוח_דין_אחר(k:שמירה.מקרה)
+  under "Lease 24 Tenant status" for l:שכירות.מקרה if incident(l,k) and שכירות.שומר_שכר_טפל(@custody,l)
+define שכירות.אחריות_לפי_חוק_השומרים(l:שכירות.מקרה)
+  under "Lease 7(a) Keeper liability for this defect" for k:שמירה.מקרה if incident(l,k) and שמירה.אחראי(k)
+define effective_clause(l:שכירות.מקרה)
+  under "This term is otherwise enforceable by hypothesis" if assigns_repair(l) and not barred(l)
+define שכירות.תיקון_מוחרג_בהסכם_או_בנוהג(l:שכירות.מקרה)
+  under "Lease 7(a) The contract releases the lessor" if effective_clause(l)
+  under "Lease 7(a) Custom releases the lessor" if excluded_by_custom(l)
+
+# The residential default can survive in the statute even where an
+# effective term changes who must repair. Report both answers separately.
+define default_repair(l:שכירות.מקרה)
+  under "Statutory landlord ground" if שכירות.חייב_משכיר_לתקן(@repairs,l)
+define landlord_repairs(l:שכירות.מקרה)
+  under "Landlord after applying this term" if default_repair(l) and not effective_clause(l)
+define tenant_repairs(l:שכירות.מקרה)
+  under "Tenant by contract" if effective_clause(l)
+  under "Tenant under residential law" if statutory_tenant(l)

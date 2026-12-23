@@ -1,0 +1,248 @@
+{
+  "parts": [
+    "base",
+    "office",
+    "birth",
+    "child",
+    "injury",
+    "degree",
+    "depend",
+    "jobless",
+    "grants",
+    "debt",
+    "disable",
+    "rehab",
+    "care",
+    "senior",
+    "survive",
+    "reserve",
+    "volunteer",
+    "missing",
+    "claims",
+    "fees",
+    "overlap",
+    "damage",
+    "rates",
+    "income",
+    "collect",
+    "arrears",
+    "misc",
+    "execution",
+    "bridge",
+    "referral"
+  ],
+  "assemblies": {
+    "base": {
+      "books": [
+        "base.law"
+      ],
+      "record": "base.cases.law",
+      "contract": "base.contract"
+    },
+    "office": {
+      "books": [
+        "office.law"
+      ],
+      "record": "office.cases.law",
+      "contract": "office.contract"
+    },
+    "birth": {
+      "books": [
+        "birth.law"
+      ],
+      "record": "birth.cases.law",
+      "contract": "birth.contract"
+    },
+    "child": {
+      "books": [
+        "child.law"
+      ],
+      "record": "child.cases.law",
+      "contract": "child.contract"
+    },
+    "injury": {
+      "books": [
+        "injury.law"
+      ],
+      "record": "injury.cases.law",
+      "contract": "injury.contract"
+    },
+    "degree": {
+      "books": [
+        "degree.law"
+      ],
+      "record": "degree.cases.law",
+      "contract": "degree.contract"
+    },
+    "depend": {
+      "books": [
+        "depend.law"
+      ],
+      "record": "depend.cases.law",
+      "contract": "depend.contract"
+    },
+    "jobless": {
+      "books": [
+        "jobless.law"
+      ],
+      "record": "jobless.cases.law",
+      "contract": "jobless.contract"
+    },
+    "grants": {
+      "books": [
+        "grants.law"
+      ],
+      "record": "grants.cases.law",
+      "contract": "grants.contract"
+    },
+    "debt": {
+      "books": [
+        "debt.law"
+      ],
+      "record": "debt.cases.law",
+      "contract": "debt.contract"
+    },
+    "disable": {
+      "books": [
+        "disable.law"
+      ],
+      "record": "disable.cases.law",
+      "contract": "disable.contract"
+    },
+    "rehab": {
+      "books": [
+        "rehab.law"
+      ],
+      "record": "rehab.cases.law",
+      "contract": "rehab.contract"
+    },
+    "care": {
+      "books": [
+        "care.law"
+      ],
+      "record": "care.cases.law",
+      "contract": "care.contract"
+    },
+    "senior": {
+      "books": [
+        "senior.law"
+      ],
+      "record": "senior.cases.law",
+      "contract": "senior.contract"
+    },
+    "survive": {
+      "books": [
+        "survive.law"
+      ],
+      "record": "survive.cases.law",
+      "contract": "survive.contract"
+    },
+    "reserve": {
+      "books": [
+        "reserve.law"
+      ],
+      "record": "reserve.cases.law",
+      "contract": "reserve.contract"
+    },
+    "volunteer": {
+      "books": [
+        "volunteer.law"
+      ],
+      "record": "volunteer.cases.law",
+      "contract": "volunteer.contract"
+    },
+    "missing": {
+      "books": [
+        "missing.law"
+      ],
+      "record": "missing.cases.law",
+      "contract": "missing.contract"
+    },
+    "claims": {
+      "books": [
+        "claims.law"
+      ],
+      "record": "claims.cases.law",
+      "contract": "claims.contract"
+    },
+    "fees": {
+      "books": [
+        "fees.law"
+      ],
+      "record": "fees.cases.law",
+      "contract": "fees.contract"
+    },
+    "overlap": {
+      "books": [
+        "overlap.law"
+      ],
+      "record": "overlap.cases.law",
+      "contract": "overlap.contract"
+    },
+    "damage": {
+      "books": [
+        "damage.law"
+      ],
+      "record": "damage.cases.law",
+      "contract": "damage.contract"
+    },
+    "rates": {
+      "books": [
+        "rates.law"
+      ],
+      "record": "rates.cases.law",
+      "contract": "rates.contract"
+    },
+    "income": {
+      "books": [
+        "income.law"
+      ],
+      "record": "income.cases.law",
+      "contract": "income.contract"
+    },
+    "collect": {
+      "books": [
+        "collect.law"
+      ],
+      "record": "collect.cases.law",
+      "contract": "collect.contract"
+    },
+    "arrears": {
+      "books": [
+        "arrears.law"
+      ],
+      "record": "arrears.cases.law",
+      "contract": "arrears.contract"
+    },
+    "misc": {
+      "books": [
+        "misc.law"
+      ],
+      "record": "misc.cases.law",
+      "contract": "misc.contract"
+    },
+    "execution": {
+      "books": [
+        "execution.law"
+      ],
+      "record": "execution.cases.law",
+      "contract": "execution.contract"
+    },
+    "bridge": {
+      "books": [
+        "bridge-deps.law",
+        "bridge.law"
+      ],
+      "record": "bridge-merged.cases.law",
+      "contract": "bridge.contract"
+    },
+    "referral": {
+      "books": [
+        "referral-deps.law",
+        "referral.law"
+      ],
+      "record": "referral-merged.cases.law",
+      "contract": "referral.contract"
+    }
+  }
+}

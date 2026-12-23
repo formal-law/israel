@@ -1,0 +1,11 @@
+First reading of [pinned text](https://he.wikisource.org/w/index.php?oldid=3002642), CC BY-SA 4.0. [Gazette](https://fs.knesset.gov.il/25/law/25_lsr_12846788.pdf), enacted 2026-03-30, published 2026-03-31. No linked correction seen.
+Gazette pages checked: SH3510 p350 adoption text, pp353–355 rendered §§6–8, §7 shared event, §37 chapter-specific. [SH2381](https://olaw.org.il/laws/law-2381.pdf) pp740–747 PDF positional text §§129–146, rendered pp740,743,745,747. Retain §131 printed 1962 and §129 cross-reference as printed.
+Earlier publications remain historical gaps. 
+Expect certificate from an approved lab unless an alternative prescribed for the particular standard. Mere noncompliance with foreign standard cannot itself be criminal, holding breach requires regulation without exclusion. Check prepublication, common areas, different persons, different issuer and time limits independently.
+
+Assumptions and limits. Snapshot at publication. Temporary civil service text retained for that date. Pinned expiry 31 August 2026 with continuing entrants preserved in §20א. General provisions modeled at current date, transition questions use YYYYMMDD or elapsed calendar days, unless cumulative months of extensions. Business premises may denote the relevant common area. Certificate observations refer to one issuer, property and applicable standard, regulatory possession and substantive compliance are distinct. All aggregate possession observations are open for issuers outside test domain. Prior duties, directives, applications and the legal effect of each historical consequential amendment concern the date of that provision. External evidence includes regulated competence, decisions on urgency, necessity, proportionality, votes, delegated issuers, property exclusions, statuses under incorporated legislation, plan terms and valuation offsets. Effects cover principal powers and restrictions, not every delegation, alternative offense, administrative step or monetary computation.
+19 checks pass. Temporary mutations failed named checks (original | replacement | first failure):
+החרגת_שר(מ,ק)|החרגת_שר(מ,@אש)|exception
+מסלול_חלופי(מ,ק)|מסלול_חלופי(@חצר,ק)|alternative
+ת > 20270701|ת >= 20270701|last
+ת >= 20260331|ת > 20260331|offense

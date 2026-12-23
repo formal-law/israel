@@ -1,0 +1,6 @@
+First reading. https://he.wikisource.org/w/index.php?oldid=2934075 CC BY-SA 4.0
+https://fs.knesset.gov.il/15/law/15_lsr_300181.pdf
+https://olaw.org.il/laws/law-1724.pdf
+Gazette pages checked: 1724 cover and pp.66 title, passage, 98 §26 and 100 §32 rendered. Printed title ends 2000 despite catalogue 1999.
+Earlier links remain unreplayed . Original bill 162971 https://olaw.org.il/laws/law-1645.pdf pp.48–93 issue extract checked for incorporation destinations §§2–14,17–19,21–22,24–28,30–33,35,39–41,43–45. Those amendments identified by target, not duplicate target consolidations. P.81 rendered. §34 marginal heading unchanged. Model dates YYYYMMDD. Expect 2000 plan at NIS 140m included, higher corporate total excluded for same body and year only, tourism exception independent, missing totals open. Hospital ledger per fund and hospital, marginal unit at ceiling full and next half, aggregate and index updates external. One application or contract per action. Later statutes and target law internals external.
+Mutation <140m fails limit. Dollar-free NIS values. Ministerial order uses gross percentage including decreases, final pricing predicate covers default rate. External effective order evidence. Marginal consumption values are successive units on the day.

@@ -1,0 +1,8 @@
+define repeal()
+  under "4 The 1940 ordinance is repealed" if זמן.פקודת_קביעת_הזמן_בטלה()
+define base()
+  under "1 and 2 Two hours from the designated UTC scale" if זמן.זמן_יקום_מתואם() and זמן.הפרש_רגיל(@2) and not זמן.הפרש_רגיל(@3)
+define unique(t:לוח.רגע)
+  under "One offset at each instant" if count h:לוח.שעות (זמן.הפרש(t,h)) = 1
+define match(t:לוח.רגע)
+  under "Offset matches the independent expectation" if (summer(t) and זמן.הפרש(t,@3)) or (not summer(t) and זמן.הפרש(t,@2))

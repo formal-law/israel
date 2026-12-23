@@ -1,0 +1,8 @@
+First reading of typed publication (6002, 2002304). https://fs.knesset.gov.il/0/law/0_lsr_312682.pdf
+Printed closing date 1948-07-01, local register publication 1948-07-07. No separate commencement inferred from signing. Current text compared with https://he.wikisource.org/w/index.php?oldid=2936670 CC BY-SA 4.0. Retained original candidate. No separate correction linked.
+Gazette pages checked: 21–22 §§1–8 issue 8, Knesset PDF text. Shared with 2001297. §4 retroactively confirms the ordinance as a Provisional State Council ordinance without amending its words. §7 limits §§3,5,6 only. Original https://fs.knesset.gov.il/0/law/0_lsr_312673.pdf pp9–10 §§1–8 signed May 26, published May 31 1948. Issue 3 per cover search and register despite p10 header read as 2. Restored ברבים and ההגנה per scan. Preserved original preamble separately. Each directive has a public date and issuer. Treat בין as inclusive pending review. §6 compliance is independent evidence of conduct under the ordinance, not an opinion on legality.
+
+Expected from text before modeling. Emergency and prescribed age together trigger draft. Oath applies to each serving person. An amended directive or wrong issuer defeats continued validity.
+External evidence remains open. Each observation concerns one snapshot unless dated.
+10 contracts passed. Temporary substitution of גיל_שקבעה_הממשלה_הזמנית(@18,ז) for גיל_שקבעה_הממשלה_הזמנית(כ,ז) failed wrongAge.
+The other linked parent 2001297 has a separate later event in 1968 repealing §1. The 1948 publication is preserved in full here, without importing that later repeal into its message. Rules concern the IDF parent only.

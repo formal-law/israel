@@ -1,0 +1,7 @@
+First reading. Latest publication 2022-07-03, enacted 2022-06-27. Earlier legislative history not reconstructed.
+https://fs.knesset.gov.il/24/law/24_lsr_635944.pdf
+Gazette pages checked: 918 §1 and enactment note, 927–929 §§40–44 via official browser extraction compared with candidate and pinned mirror.
+https://he.wikisource.org/w/index.php?oldid=2935604 CC BY-SA 4.0
+
+Amendment 8. Earlier text follows the pinned consolidation, no prior history reconstruction. Corrected §7א heading per §40(6). Retain dangling §7א(e) reference to repealed (c), leaving its reach open. §42 specifies 18 months from publication. §§43–44 phase services and preserve earlier access, external to adjudicating individual eligibility here. One proceeding per snapshot of person and decision, notice days per recipient and decision. Expect representative appeal at 45, no right on another decision or at 46, missing delivery open. Emergency outside custody 7 days yes, 8 requires corresponding approval.
+Counts and days are supplied query values. Assumes §§2–18 queried within ordinary scope under §19 or after referral with adaptations, criminal proceedings keyed by person and docket. Role inputs include applicable appointed worker and §1 external provider, prosecutor limited to §19ב/ג proceedings. Hearing evidence aggregates all applicable parties per panel sitting. Judicial findings, necessity, professional assessments, committee appointments and delegated rates remain external. §7א(e) share means 25% of remainder. Mutation fixing representative principal to Ruth defeats wrongGuardian.

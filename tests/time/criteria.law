@@ -1,0 +1,13 @@
+# Hypothetical proposal near each of the three limits. Kept independent of
+# the effective dates in an order, whose validity is a separate question.
+type ימים = 149, 150
+type שנים = 2, 3
+type חודשים = 5, 6
+vary ימי_הקדמה(149) = not enoughDays
+vary ימי_הקדמה(150) = enoughDays
+vary תקופה_מראש(2) = not enoughYears
+vary תקופה_מראש(3) = enoughYears
+vary שינוי_מראש(5) = not enoughMonths
+vary שינוי_מראש(6) = enoughMonths
+vary קבע_שר_הפנים() = minister
+vary בתיאום_עם_הוועדה() = coordinated

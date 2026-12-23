@@ -1,0 +1,8 @@
+define pr19Case()
+  under "pr19Case" if כלאק_עדיפות_על_כל_דין(@אירועאלף) and not כלאק_עדיפות_על_כל_דין(@אירועבית)
+define pr19Evidence()
+  under "pr19Evidence" if not כלאק_פסול_כראיה(@אירועאלף,@מסמךאלף)
+define pr19Archive()
+  under "pr19Archive" if כלאק_חסוי(@אירועאלף,@מסמךאלף,@9) and not כלאק_חסוי(@אירועאלף,@מסמךאלף,@10)
+define pr19Access()
+  under "pr19Access" if כלאק_רשאי_לאשר(@אדםגימל,@אירועאלף,@מסמךאלף,@אדםאלף) and not כלאק_רשאי_לאשר(@אדםגימל,@אירועאלף,@מסמךאלף,@אדםבית)

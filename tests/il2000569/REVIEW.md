@@ -1,0 +1,7 @@
+First reading of חוק הרשות הישראלית לחילופי נוער וצעירים, התשס"ח-2008. no amendments recorded. Earlier states outside scope.
+https://fs.knesset.gov.il/17/law/17_lsr_300851.pdf
+https://he.wikisource.org/w/index.php?oldid=2934484 CC BY-SA 4.0
+Gazette pages checked: 821–824 §§1–25 by official PDF browser extraction.
+Expected before implementation — Aid permitted for an unaided poor participant on a funded trip, blocked for other state aid on that trip only. Unknown funding stays open. Six lawful members protect decisions against vacancies, five do not. Transfer begins on publication.
+One authority, council and association per record. Post-notice snapshot except §6 appointments and explicit transition queries. No actual notice date assumed. One current proceeding and one relevant hearing per person and ground. Prior terms, yes votes and lawful members are supplied counts for one appointment or motion. Assume eleven seats including three public. Approval is office by document version. Aid joins person and trip to the same annual budget. Quantifying over independent trips in the exclusion breaks otherTrip.
+§11(b,c) uses singular השר in the PDF despite §2. Leave office unresolved. Suitability, indirect conflicts including unpaid roles and relatives, public criteria and external employment restrictions are evidence. First pass omits detailed internal procedures, staffing substitutions and monitoring performance.

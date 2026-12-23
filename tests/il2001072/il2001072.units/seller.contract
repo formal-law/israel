@@ -1,0 +1,8 @@
+define joinSellerValid()
+  under "joinSellerValid" if הקצאת_חבות_במכר_ישיר_נדלן(@גיל_נדלן,@אחת_נדלן,@דירה_נדלן)
+define joinSellerBuyer()
+  under "joinSellerBuyer" if not הקצאת_חבות_במכר_ישיר_נדלן(@יעל_נדלן,@אחת_נדלן,@דירה_נדלן)
+define joinSellerDeal()
+  under "joinSellerDeal" if not הקצאת_חבות_במכר_ישיר_נדלן(@גיל_נדלן,@שתים_נדלן,@דירה_נדלן)
+define joinSellerLot()
+  under "joinSellerLot" if not הקצאת_חבות_במכר_ישיר_נדלן(@גיל_נדלן,@אחת_נדלן,@מגרש_נדלן)

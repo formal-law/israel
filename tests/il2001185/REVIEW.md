@@ -1,0 +1,6 @@
+https://he.wikisource.org/w/index.php?oldid=2935266 (Wikisource, CC BY-SA 4.0). Gazette https://fs.knesset.gov.il/16/law/16_lsr_299806.pdf. Enacted 2004-06-21, published 2004-06-30. Amendment sections 1–4. The six-month deputy transition runs from publication. Significant change is assessed by the declarant. The statutory judge is a retired Supreme or District Court judge designated by the President of the Supreme Court.
+
+## Second reading
+
+§§1–5, amendment in SH1946 p429 §4. A deputy serving on publication gets six months, heads use the parent commencement. A later material change has an independent trigger. A court demand for another document never releases the judge. An unauthorized consent from another declarant cannot lift secrecy. A dependent relative and a spouse each require disclosure.
+Each הצהרה is a specific filing or prospective version for one term in one authority. Person roles can overlap. Listed family must be complete when testing completeness of contents. Time inputs relative to event are nonnegative, transition month six is inclusive. Legacy duty query means an open ordinary filing window or material change, not forgiveness for late filing. The two historical clocks for בחירה are separate probes. Confidentiality presupposes actual delivery even if late. 15 total checks. Unbinding consent fails reviewSecret. Strict 60 fails deputy.

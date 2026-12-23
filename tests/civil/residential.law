@@ -1,0 +1,15 @@
+# The residential lease, if selected, is within the scope of the 2017
+# amendment. No minor defect, sublease, or separate agreement on misuse.
+type שכירות.סכום_כסף = 1000
+type שכירות.ימים = 5
+yes שכירות.הפרעה_ממשית(נכס)
+yes שכירות.ליקוי(נכס)
+vary שכירות.דירה_למגורים(נכס) = home
+vary שכירות.קרוב(נכס) = relative
+vary שכירות.שימוש_בלתי_סביר(נכס) = misuse
+type שכירות.תאריך = 20170916, 20170917
+type שמירה.תאריך = 20170916, 20170917
+vary שכירות.מועד_העסקה(נכס,20170916) = not modern
+vary שכירות.מועד_העסקה(נכס,20170917) = modern
+vary שמירה.תחילת_השמירה(חלון,20170916) = not modern
+vary שמירה.תחילת_השמירה(חלון,20170917) = modern

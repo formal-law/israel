@@ -1,0 +1,8 @@
+define cp14food()
+  under "cp14food" if ספ14מזון(@עבירהאלף) and ספ14פיקוח(@עבירהאלף)
+define cp14other()
+  under "cp14other" if not ספ14תקנים(@עבירהבית) and not ספ14פיקוח(@עבירהבית)
+define cp14standards()
+  under "cp14standards" if (ספ14תקנים(@עבירהאלף) and ספ14תקנים1953(@עבירהאלף)) or (not ספ14תקנים(@עבירהאלף) and not ספ14תקנים1953(@עבירהאלף))
+define cp14health()
+  under "cp14health" if (ספ14מזון(@עבירהבית) and ספ14בריאות2015(@עבירהבית)) or (not ספ14מזון(@עבירהבית) and not ספ14בריאות2015(@עבירהבית))

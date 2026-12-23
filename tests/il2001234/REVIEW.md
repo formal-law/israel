@@ -1,0 +1,1 @@
+https://fs.knesset.gov.il/17/law/17_lsr_300784.pdf | https://he.wikisource.org/w/index.php?oldid=2935252 (CC BY-SA 4.0). Section 23 removes item 5; section 27 gives 16 July 2008 commencement. Section 26 addresses the Prisons Ordinance proceedings. The criminal suspect questioning law separately permits disciplinary rules; this schedule determines which retrial authorities apply.
