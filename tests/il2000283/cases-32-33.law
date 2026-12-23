@@ -48,3 +48,4 @@
 כן מציין_תוקף_ביום(מכתב_שני_33,20240702)
 כן מסר(המפעל,מכתב_שני_33,אסף_33,20240612)
 # the first letter is taken to be dated; only the day of effect is missing
+כן בלי_יום_תוקף(מכתב_ראשון_33)

@@ -1,6 +1,6 @@
-סוג אדם = השותפות_81, זיו_81, אלי_81, שרה_81, החברה_82, זיו_82, משה_82, אבי_83, זיו_83, רות_83
+סוג אדם = השותפות_81, זיו_81, אלי_81, שרה_81, החברה_82, זיו_82, משה_82
 סוג הליך = אין
-סוג העסקה = עבודת_זיו_81, עבודת_זיו_82, עבודת_זיו_83
+סוג העסקה = עבודת_זיו_81, עבודת_זיו_82
 סוג ויתור = אין
 סוג זכות = אין
 סוג מסמך = אין
@@ -53,17 +53,3 @@
 # no days are stated: the last day of work is taken to be 2024-06-02 and the question is asked for 2024-06-30
 # Moshe did nothing: written for the first day after the 14 days and for the day asked about
 # liable is asked as liable to half the fine
-
-# 83
-כן מעסיק(אבי_83,עבודת_זיו_83)
-כן עובד(זיו_83,עבודת_זיו_83)
-כן תחילת_העבודה(עבודת_זיו_83,20200101)
-כן הסתיימה(עבודת_זיו_83,פיטורים,20240602)
-כן יום_העבודה_האחרון(עבודת_זיו_83,20240602)
-כן החל_לכהן(רות_83,אבי_83,מנהל_פעיל,20200101)
-כן לא_מילא_חובת_פיקוח(רות_83,אבי_83,20240617)
-כן לא_מילא_חובת_פיקוח(רות_83,אבי_83,20240630)
-# not stated: the first day (20200101 is taken), salaried or not (unknown), who ended the employment (the employer is taken)
-# no days are stated: the last day of work is taken to be 2024-06-02 and the question is asked for 2024-06-30
-# Ruth did nothing: written for the first day after the 14 days and for the day asked about
-# Avi is not a corporation; Ruth is written as active manager with Avi. Liable is asked as liable to half the fine

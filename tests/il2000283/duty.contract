@@ -1,0 +1,4 @@
+define duty1()
+  under "2(a) A dismissal on the spot breaches the duty" if חייב_להודיע(@המפעל,@דנה,@ע1,@פיטורים,@20140601)
+define duty2()
+  under "2(a) A notice that is too short, and an agreement to put off the end" if חייב_להודיע(@המפעל,@נועה,@ע2,@פיטורים,@20140601) and not חייב_להודיע(@המפעל,@נועה,@ע2,@פיטורים,@20140610) and not חייב_פיצוי(@המפעל,@נועה,@ע2,@20140701)

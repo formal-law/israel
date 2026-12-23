@@ -1,0 +1,2 @@
+define cancelled1()
+  under "2(c),7(b) A notice that was cancelled, and then no notice" if חייב_פיצוי(@דנה,@המפעל,@ע1,@20140620) and חסר_חודש_הודעה(@ע1,@התפטרות)

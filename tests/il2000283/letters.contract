@@ -1,0 +1,2 @@
+define letters1()
+  under "6(a) One letter to two employees, each with a wage of their own" if חייב_על_ויתור(@המפעל,@דנה,@ו1,@20140602) and not חייב_על_ויתור(@המפעל,@נועה,@ו2,@20140602)

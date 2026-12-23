@@ -1,0 +1,2 @@
+define case83()
+  under "83 Is Ruth liable under section 8(c)?" if not (מחצית_הקנס_לפי_סעיף_61א1_לחוק_העונשין(@רות_83,@אבי_83,@20240630))

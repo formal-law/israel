@@ -1,0 +1,2 @@
+define case6()
+  under "6 Does the employer owe a full month's wage in place of notice?" if חייב_פיצוי(@המפעל,@תמר_6,@עבודת_תמר_6,@20250101) and סכום_הפיצוי(@עבודת_תמר_6,@פיטורים,@9000)

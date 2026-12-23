@@ -1,0 +1,4 @@
+define officers1()
+  under "8(c),8(d) A manager appointed again on the day the term ended" if חייב_לפקח(@רות,@החברה,@20140716) and חזקה_שהפר_חובת_פיקוח(@רות,@החברה,@ע1,@20140716)
+define officers2()
+  under "8(d) Officers who left before the time ran out or came after it" if עבירה_על_אי_מתן_אישור(@החברה,@ע2,@20140716) and not חזקה_שהפר_חובת_פיקוח(@אבי,@החברה,@ע2,@20140716) and not חזקה_שהפר_חובת_פיקוח(@גיל,@החברה,@ע2,@20140716) and נושא_משרה(@גיל,@החברה,@20140716)

@@ -1,7 +1,7 @@
 define case57()
   under "57 Does Lea owe the employer a month's wage?" if not (חייב_פיצוי(@לאה_57,@המפעל,@עבודת_לאה_57,@20240602) and חסר_חודש_הודעה(@עבודת_לאה_57,@התפטרות))
 define case58()
-  under "58 Is the employer released from paying in place of notice?" if not (פטור_מהודעה(@עבודת_לאה_58,@פיטורים))
+  under "58 Is the employer released from paying in place of notice?" if not (פטור_מהודעה(@עבודת_לאה_58,@פיטורים,@20240602))
 define case59()
   under "59 Does the employer owe Lea a month's wage in place of notice?" if not (חייב_פיצוי(@המפעל,@לאה_59,@עבודת_לאה_59,@20240602) and חסר_חודש_הודעה(@עבודת_לאה_59,@התפטרות))
 define case60()

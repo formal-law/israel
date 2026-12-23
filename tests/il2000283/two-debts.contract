@@ -1,0 +1,2 @@
+define two_debts1()
+  under "6(a),7(a) Ten days of notice, all released, and only the missing days paid" if סכום_על_ויתור(@ו1,@3000) and סכום_הפיצוי(@ע1,@פיטורים,@6000) and not חייב_פיצוי(@המפעל,@דנה,@ע1,@20140612) and חייב_על_ויתור(@המפעל,@דנה,@ו1,@20140612)

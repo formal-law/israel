@@ -1,0 +1,4 @@
+define released1()
+  under "6(b),7(b) Released after a full notice, and the end recorded on the last day at work" if not חייב_פיצוי(@דנה,@המפעל,@ע1,@20140701) and חייב_על_ויתור(@המפעל,@דנה,@ו1,@20140701) and סכום_על_ויתור(@ו1,@9000)
+define released2()
+  under "6(b),7(b) Released for part of the time, and gone for the rest" if חייב_פיצוי(@נועה,@המפעל,@ע2,@20140701) and חסרים_חצאי_ימים(@ע2,@התפטרות,@40)
