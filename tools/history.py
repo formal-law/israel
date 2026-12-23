@@ -7,7 +7,7 @@ ROOT = Path(__file__).resolve().parents[1]
 EVENTS = ROOT / "publications"
 BOOK = ROOT.parent / "lawbook-israel"
 # The legislative checkout can advance independently of this release.
-PIN = "fe899b3cca9aec12dd3920eff0d86984eace60e1"
+PIN = "a3ac9630cb67214c93f2dcc8afdcd09c685267f6"
 
 
 def require(ok, message):
