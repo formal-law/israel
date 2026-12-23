@@ -1,0 +1,8 @@
+define case42()
+  under "42 (disputed) Does Alon owe compensation under section 7(b) for the remaining 20 days?" if חייב_פיצוי(@אלון_42,@המפעל,@עבודת_אלון_42,@20240612) and חסרים_חצאי_ימים(@עבודת_אלון_42,@התפטרות,@40)
+define case43()
+  under "43 (undecided) Does the employer owe Gal a month's wage?" if across some record (חייב_פיצוי(@המפעל,@גל_43,@עבודת_גל_43,@20240602) and חסר_חודש_הודעה(@עבודת_גל_43,@פיטורים)) and across some record (not (חייב_פיצוי(@המפעל,@גל_43,@עבודת_גל_43,@20240602) and חסר_חודש_הודעה(@עבודת_גל_43,@פיטורים)))
+define case44()
+  under "44 (disputed) Does the employer owe wages for the period after 2024-07-02?" if חייב_פיצוי(@המפעל,@גל_44,@עבודת_גל_44,@20240612) and חסר_חודש_הודעה(@עבודת_גל_44,@פיטורים)
+define case45()
+  under "45 (disputed) Does Gal owe the employer compensation under section 7(b)?" if חייב_פיצוי(@גל_45,@המפעל,@עבודת_גל_45,@20240612)

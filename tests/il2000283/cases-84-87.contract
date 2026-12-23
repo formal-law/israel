@@ -1,0 +1,8 @@
+define case84()
+  under "84 May that court decide the claim?" if not (מוסמך_לדון(@בית_משפט_השלום_84,@תביעה_84))
+define case85()
+  under "85 Does the State owe a month's wage in place of notice?" if חייב_פיצוי(@המדינה,@ניר_85,@עבודת_ניר_85,@20240602) and חסר_חודש_הודעה(@עבודת_ניר_85,@פיטורים)
+define case86()
+  under "86 Does this law take away the longer notice?" if not (not הזכות_נשמרת(@ניר_86,@הודעה_של_שלושה_חודשים_86))
+define case87()
+  under "87 Is Nir still entitled to a month under this law?" if נדרש_חודש_הודעה(@עבודת_ניר_87,@פיטורים,@20240602)

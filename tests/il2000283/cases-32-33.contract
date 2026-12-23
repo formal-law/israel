@@ -1,0 +1,4 @@
+define case32()
+  under "32 (disputed) Is this a notice in writing?" if across some record (הודעה_כדין(@מסרון_32,@עבודת_מיכל_32,@פיטורים,@20240602)) and across some record (not (הודעה_כדין(@מסרון_32,@עבודת_מיכל_32,@פיטורים,@20240602)))
+define case33()
+  under "33 Did Assaf have a full month of notice that meets the requirements?" if not (ארוכה_דיה(@מכתב_ראשון_33,@עבודת_אסף_33,@פיטורים) or ארוכה_דיה(@מכתב_שני_33,@עבודת_אסף_33,@פיטורים))

@@ -1,0 +1,4 @@
+define case51()
+  under "51 Does section 6 allow Efrat to do this without the employer's consent?" if not (רשאי_לוותר(@אפרת_51,@מכתב_51,@20240605))
+define case52()
+  under "52 Is another 600 due under section 6?" if not (חייב_על_ויתור(@המפעל,@אפרת_52,@ויתור_52,@20240703) and סכום_על_ויתור(@ויתור_52,@9600))

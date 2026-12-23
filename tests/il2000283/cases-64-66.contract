@@ -1,0 +1,6 @@
+define case64()
+  under "64 Does the employer owe wages in place of notice?" if not (חייב_פיצוי(@המפעל,@פנינה_64,@עבודת_פנינה_64,@20240603))
+define case65()
+  under "65 Does the employer owe wages in place of notice?" if חייב_פיצוי(@המפעל,@פנינה_65,@עבודת_פנינה_65,@20240603)
+define case66()
+  under "66 (disputed) Does the employer owe wages in place of notice?" if not (חייב_פיצוי(@המפעל,@פנינה_66,@עבודת_פנינה_66,@20240801))

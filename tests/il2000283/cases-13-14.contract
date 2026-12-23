@@ -1,0 +1,4 @@
+define case13()
+  under "13 Is Yael's notice long enough?" if ארוכה_דיה(@מכתב_ליעל_13,@עבודת_יעל_13,@פיטורים)
+define case14()
+  under "14 Is Omer's notice long enough?" if not (ארוכה_דיה(@מכתב_לעומר_14,@עבודת_עומר_14,@פיטורים))

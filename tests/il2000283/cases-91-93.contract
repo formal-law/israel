@@ -1,0 +1,6 @@
+define case91()
+  under "91 Is a month's wage due under section 7(a)?" if not (חייב_פיצוי(@המפעל,@יונה_91,@עבודת_יונה_91,@20010531) and חסר_חודש_הודעה(@עבודת_יונה_91,@פיטורים))
+define case92()
+  under "92 Is a month's wage due under section 7(a)?" if חייב_פיצוי(@המפעל,@יונה_92,@עבודת_יונה_92,@20010601) and חסר_חודש_הודעה(@עבודת_יונה_92,@פיטורים)
+define case93()
+  under "93 (disputed) Is Yona owed compensation under section 7(a) for the missing part of a month?" if not (חייב_פיצוי(@המפעל,@יונה_93,@עבודת_יונה_93,@20010606))

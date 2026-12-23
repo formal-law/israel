@@ -1,0 +1,6 @@
+define case29()
+  under "29 (disputed) Does the employer owe a month's wage in place of notice?" if חייב_פיצוי(@המפעל,@מיכל_29,@עבודת_מיכל_29,@20240702) and חסר_חודש_הודעה(@עבודת_מיכל_29,@פיטורים)
+define case30()
+  under "30 Does the letter meet the requirements for a notice?" if not (הודעה_כדין(@מכתב_30,@עבודת_מיכל_30,@פיטורים,@20240602))
+define case31()
+  under "31 Does the letter meet the requirements for a notice?" if not (הודעה_כדין(@מכתב_31,@עבודת_מיכל_31,@פיטורים,@20240602))

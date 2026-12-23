@@ -1,0 +1,4 @@
+define case25()
+  under "25 (disputed) Is a full month's wage due in place of notice?" if not (חייב_פיצוי(@המפעל,@בועז_25,@עבודת_בועז_25_ב,@20240602) and חסר_חודש_הודעה(@עבודת_בועז_25_ב,@פיטורים))
+define case26()
+  under "26 (disputed) Is Orly owed five days' wages, 1,500?" if חייב_פיצוי(@המפעל,@אורלי_26,@עבודת_אורלי_26,@20240601) and סכום_הפיצוי(@עבודת_אורלי_26,@פיטורים,@1500)

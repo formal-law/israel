@@ -1,0 +1,6 @@
+define case54()
+  under "54 (disputed) Is a second month's wage due?" if חייב_על_ויתור(@המפעל,@עידו_54,@ויתור_54,@20240802)
+define case55()
+  under "55 Does the employer owe 6,000 in place of notice?" if חייב_פיצוי(@המפעל,@ניר_55,@עבודת_ניר_55,@20240612) and סכום_הפיצוי(@עבודת_ניר_55,@פיטורים,@6000)
+define case56()
+  under "56 (undecided) Does Lea owe the employer a month's wage?" if across some record (חייב_פיצוי(@לאה_56,@המפעל,@עבודת_לאה_56,@20240602) and חסר_חודש_הודעה(@עבודת_לאה_56,@התפטרות)) and across some record (not (חייב_פיצוי(@לאה_56,@המפעל,@עבודת_לאה_56,@20240602) and חסר_חודש_הודעה(@עבודת_לאה_56,@התפטרות)))

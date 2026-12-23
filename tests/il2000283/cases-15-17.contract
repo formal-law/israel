@@ -1,0 +1,6 @@
+define case15()
+  under "15 Is Amit owed the wage for a period of 14 days?" if not (חייב_פיצוי(@המפעל,@עמית_15,@עבודת_עמית_15,@20231231) and חסרים_חצאי_ימים(@עבודת_עמית_15,@פיטורים,@28))
+define case16()
+  under "16 Is Amit owed the wage for a period of 14 days?" if חייב_פיצוי(@המפעל,@עמית_16,@עבודת_עמית_16,@20240101) and חסרים_חצאי_ימים(@עבודת_עמית_16,@פיטורים,@28)
+define case17()
+  under "17 Is the notice long enough?" if ארוכה_דיה(@מכתב_17,@עבודת_מאיה_17,@פיטורים)

@@ -1,0 +1,6 @@
+define case81()
+  under "81 Is Sara liable under section 8(c)?" if not (מחצית_הקנס_לפי_סעיף_61א1_לחוק_העונשין(@שרה_81,@השותפות_81,@20240630))
+define case82()
+  under "82 Is Moshe liable under section 8(c)?" if מחצית_הקנס_לפי_סעיף_61א1_לחוק_העונשין(@משה_82,@החברה_82,@20240630)
+define case83()
+  under "83 Is Ruth liable under section 8(c)?" if not (מחצית_הקנס_לפי_סעיף_61א1_לחוק_העונשין(@רות_83,@אבי_83,@20240630))

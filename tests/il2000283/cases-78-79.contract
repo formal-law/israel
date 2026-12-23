@@ -1,0 +1,4 @@
+define case78()
+  under "78 Is Ruth treated as having breached the duty?" if חזקה_שהפר_חובת_פיקוח(@רות_78,@החברה_78,@עבודת_זיו_78,@20240630)
+define case79()
+  under "79 (undecided) Is Ruth treated as having breached the duty?" if across some record (חזקה_שהפר_חובת_פיקוח(@רות_79,@החברה_79,@עבודת_זיו_79,@20240630)) and across some record (not (חזקה_שהפר_חובת_פיקוח(@רות_79,@החברה_79,@עבודת_זיו_79,@20240630)))

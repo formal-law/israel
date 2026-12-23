@@ -1,0 +1,4 @@
+define case67()
+  under "67 Has the employer committed the offence of section 8(b)?" if not (עבירה_על_אי_מתן_אישור(@המפעל,@עבודת_זיו_67,@20240630))
+define case68()
+  under "68 Has the employer committed the offence of section 8(b)?" if עבירה_על_אי_מתן_אישור(@המפעל,@עבודת_זיו_68,@20240630)

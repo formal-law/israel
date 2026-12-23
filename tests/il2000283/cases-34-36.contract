@@ -1,0 +1,6 @@
+define case34()
+  under "34 Did Assaf have a full month of notice that meets the requirements?" if ארוכה_דיה(@מכתב_ראשון_34,@עבודת_אסף_34,@פיטורים) or ארוכה_דיה(@מכתב_שני_34,@עבודת_אסף_34,@פיטורים)
+define case35()
+  under "35 (disputed) Is the notice long enough?" if not (ארוכה_דיה(@מכתב_35,@עבודת_סיגל_35,@פיטורים))
+define case36()
+  under "36 (undecided) Does the employer owe wages in place of notice?" if across some record (חייב_פיצוי(@המפעל,@סיגל_36,@עבודת_סיגל_36,@20240702)) and across some record (not (חייב_פיצוי(@המפעל,@סיגל_36,@עבודת_סיגל_36,@20240702)))

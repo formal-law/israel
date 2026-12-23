@@ -1,0 +1,4 @@
+define case62()
+  under "62 (undecided) Does the employer owe wages in place of notice?" if across some record (חייב_פיצוי(@המפעל,@דורון_62,@עבודת_דורון_62,@20240602)) and across some record (not (חייב_פיצוי(@המפעל,@דורון_62,@עבודת_דורון_62,@20240602)))
+define case63()
+  under "63 Does the employer owe wages in place of notice?" if חייב_פיצוי(@המפעל,@דורון_63,@עבודת_דורון_63,@20240901)
