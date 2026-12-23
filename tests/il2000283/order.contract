@@ -1,0 +1,4 @@
+define order1()
+  under "8(a),8(b) Before the last day of work, and a request for something else" if not חייב_לתת_אישור(@המפעל,@דנה,@ע1,@20140501) and חייב_לתת_אישור(@המפעל,@דנה,@ע1,@20140601) and not עבירה_על_אי_מתן_אישור(@המפעל,@ע1,@20140612)
+define order2()
+  under "2(a) The day before the notice is given" if חייב_להודיע(@המפעל,@נועה,@ע2,@פיטורים,@20140501) and not חייב_להודיע(@המפעל,@נועה,@ע2,@פיטורים,@20140601)

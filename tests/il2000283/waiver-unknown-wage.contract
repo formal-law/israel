@@ -1,0 +1,4 @@
+define waiver_unknown_wage1()
+  under "6(b) Paid for a month of release, and the wage is unknown" if חייב_על_ויתור(@המפעל,@דנה,@ו1,@20140601) and not חייב_על_ויתור(@המפעל,@דנה,@ו1,@20140701) and חסר_סכום_על_ויתור(@ו1)
+define waiver_unknown_wage2()
+  under "6(b) The same for some days" if חייב_על_ויתור(@המפעל,@נועה,@ו2,@20140601) and not חייב_על_ויתור(@המפעל,@נועה,@ו2,@20140701)

@@ -1,0 +1,4 @@
+define certificate_draft1()
+  under "8(e) A particular that the committee did not approve" if not חייב_לתת_אישור(@המפעל,@דנה,@ע1,@20140616)
+define certificate_draft2()
+  under "8(a) A confirmation handed to somebody else, or not by the employer" if חייב_לתת_אישור(@המפעל,@נועה,@ע2,@20140616)

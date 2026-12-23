@@ -1,0 +1,4 @@
+define circumstances_draft1()
+  under "10(1) Circumstances in a regulation without the consultation" if חייב_פיצוי(@דנה,@המפעל,@ע1,@20140601)
+define circumstances_draft2()
+  under "10(1) Circumstances that arose after the employee left" if חייב_פיצוי(@נועה,@המפעל,@ע2,@20140610)

@@ -4,7 +4,7 @@
 
 Every person, employment, paper, waiver, payment, regulation and day is named. Nobody with legal training has checked these rules.
 
-[cases.md](cases.md) has 95 situations that a language model wrote from the text before these rules existed. The numbers in the `cases-*` tests are theirs. A label says “disputed” where the author of the cases found two readings. There the test holds the rules to the reading below, and the text does not decide it. Case 90 has no test, because it asks about section 14. The other tests show what one reader, who had not seen the rules before, found wrong in them. A second fresh reading has not been made.
+[cases.md](cases.md) has 95 situations that a language model wrote from the text before these rules existed. The numbers in the `cases-*` tests are theirs. A label says “disputed” where the author of the cases found two readings. There the test holds the rules to the reading below, and the text does not decide it. Case 90 has no test, because it asks about section 14. The other tests cover what one reader, who had not seen the rules before, found wrong in them, and conditions that the cases do not reach. A second fresh reading has not been made. Of 115 conditions taken out of the rules one at a time (every fifth), the tests notice 85. Of the 30 others, 13 are in the arithmetic of months.
 
 ## How the text is read
 
@@ -27,6 +27,7 @@ Every person, employment, paper, waiver, payment, regulation and day is named. N
 * Whether the employee is salaried stays open until somebody says so. If this changed, give the status on the day of notice, or on the last day if there was none.
 * The last day of work, if the employee was released from work before the employment ended (73).
 * The regular wage of a calendar day and of a month. The law does not say how one follows from the other. `חסר_סכום_הפיצוי` and `חסר_סכום_על_ויתור` tell that a debt exists and its amount cannot be worked out, because the wage or the amount is not in the record. Whether a payment covered a debt of unknown amount is asked (`כיסה_את_החוב`).
+* One employment with about ten different days fits in a record. Longer histories need several.
 * What a court decided about special circumstances, and what an officer proved. If nobody mentions it, the duty stands.
 
 ## Open or known to be doubtful

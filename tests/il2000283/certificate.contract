@@ -1,0 +1,4 @@
+define certificate1()
+  under "8(e) A particular that a regulation added is missing" if חייב_לתת_אישור(@המפעל,@דנה,@ע1,@20140616) and עבירה_על_אי_מתן_אישור(@המפעל,@ע1,@20140616)
+define certificate2()
+  under "8(e) The same with the particular" if חייב_לתת_אישור(@המפעל,@נועה,@ע2,@20140601) and not חייב_לתת_אישור(@המפעל,@נועה,@ע2,@20140610) and not עבירה_על_אי_מתן_אישור(@המפעל,@ע2,@20140616)

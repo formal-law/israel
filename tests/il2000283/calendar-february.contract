@@ -1,0 +1,2 @@
+define calendar_february1()
+  under "3(3) A month from 31 January ends with February" if not ארוכה_דיה(@מ2,@ע2,@פיטורים) and ארוכה_דיה(@מ3,@ע2,@פיטורים)

@@ -1,0 +1,2 @@
+define waiver_limits1()
+  under "6(b) A waiver beyond the day of effect, announced on the way" if סכום_על_ויתור(@ו1,@7800) and not חייב_על_ויתור(@המפעל,@דנה,@ו1,@20140601) and חייב_על_ויתור(@המפעל,@דנה,@ו1,@20140605)

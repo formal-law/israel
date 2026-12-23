@@ -1,0 +1,4 @@
+define leaving_early1()
+  under "10(1) Circumstances that arose during a notice that was too short" if not חייב_פיצוי(@דנה,@המפעל,@ע1,@20140615) and נדרש_חודש_הודעה(@ע1,@התפטרות,@20140601)
+define leaving_early2()
+  under "10(1) The same in the first year" if חייב_פיצוי(@נועה,@המפעל,@ע2,@20140615) and חסרים_חצאי_ימים(@ע2,@התפטרות,@10)
