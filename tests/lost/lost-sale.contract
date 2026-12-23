@@ -1,0 +1,8 @@
+define sale()
+  under "6 The finder of an animal, the police without it, and a sale before notice" if רשאי_למכור(@דנה,@מכרז,@19750102) and not רשאי_למכור(@דנה,@חשאית,@19750102) and not רשאי_למכור(@המשטרה,@מכרז,@19750102)
+define secret()
+  under "6(b),9 The secret sale" if מאסר_ששה_חדשים_או_קנס_2000_לירות(@דנה,@כלב,@19750102)
+define coat()
+  under "7 A coat left in a hotel for two months" if מוצא(@גיל,@מעיל,@19750301) and not מוצא(@גיל,@מעיל,@19750102)
+define absent()
+  under "8 Property of somebody who vanished" if חייב_להשיב(@דנה,@מזוודה,@רמי,@19750102) and not אבידה(@מזוודה,@19750102)

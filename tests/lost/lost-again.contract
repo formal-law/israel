@@ -1,0 +1,2 @@
+define twoFinders()
+  under "4 Lost by the first finder and found by another" if not המוצא_זכה(@דנה,@כד,@19750501) and המוצא_זכה(@גיל,@כד,@19750601)

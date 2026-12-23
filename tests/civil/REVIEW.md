@@ -69,9 +69,6 @@ d=israel/checks/civil
 
 ## Boundaries for review
 
-* [Custody](keepers.law) treats the §2(d) preventable portion as one head of
-  loss. Assess the unlawful-possessor ceiling, warning, causation and negligence
-  independently. Check the priority of §§3 and 11 if both apply.
 * [Sale](sale.law) tests knowledge, notice, time limits for latent defects,
   loss in transit and a single competing right. Time elapsed from handover is
   supplied. The absence of a §15 bar alone cannot establish rescission.
@@ -211,11 +208,11 @@ can be inspected separately. The [assembly](repairs.parts) keeps the same
 occurrence in both statutes. Try the following queries from the workspace.
 
 ```sh
-law=../law/.lake/build/bin/law
-book=israel/checks/civil/repairs.parts
-"$law" verify "$book" israel/checks/civil/repairs.contract
-"$law" ask "$book" 'שמירה.שמירה_טפלה(חלון)'
-"$law" ask "$book" 'שמירה.אחראי(חלון)'
+law=../hereby/.lake/build/bin/law
+book=tests/civil/repairs.parts
+"$law" verify "$book" tests/civil/repairs.contract
+"$law" ask "$book" 'שמירה.שומר_שכר(שוכר,חלון,20170917)'
+"$law" ask "$book" 'שמירה.אחראי(שוכר,משכיר,סדק)'
 "$law" why "$book" 'default_repair(נכס)'
 "$law" why "$book" 'landlord_repairs(נכס)'
 "$law" why "$book" 'tenant_repairs(נכס)'
@@ -305,9 +302,26 @@ One transaction and one delivery snapshot per מקרה. The existing one-landlor
 Independent scratch assemblies checked all three civil_study lease comparisons (1971–2017, 2017–2023, 2023–2026), linked repair and loan contracts and their study answers for each affected edition. All reader sections have citations. The original civil lease contract is an exact byte prefix.
 
 
-Second pass expectations. §7 attribution and direct recourse follow only the subcustody entrusted with this property, regardless of authorization. §3 enhancement instead turns on authorization. §12(e) a guest debt from another stay cannot support the focused lien without showing the matching guest and hotel.
-Each context remains a custody episode and head of loss. Direct links identify secondary custody of its asset, the same loss, and another entry concerning the same guest and hotel. An unspecified transfer still supports §3. For §7 the secondary keeper's duty to the transferor remains open for that pair, with separate causal negligence attribution. Pending §3 versus §11 priority and unmodeled secondary omissions remain outside this pass. Earlier closed issue facts are retained. 17 checks pass. Using the primary keeper's negligence instead or deleting the §3 permission test failed permitted. With this book alone substituted, existing keepers, linked and repairs contracts passed 12, 6 and 9 tests. The current repair study answers and boundary probes passed. Shared civil and scenarios model contracts also passed 11 and 17 tests with the other books unchanged.
+## Keepers Law
 
+[Gazette 496, p. 52](https://fs.knesset.gov.il/6/law/6_lsr_209701.pdf). Every person, thing, loss, act, expense, debt and hotel is named, and somebody is a keeper as of a day. The tests are the files `keepers*.parts`.
+
+How the text is read:
+
+* **Section 1.** Custody lasts from its first day until the thing is given back to the person it is held for, or until another end that the record states. A sub-keeper who gives it straight to the owner ends the custody of both. Custody that starts again is a new record. The day of a loss is the day of its cause.
+* **Section 2(b).** A paid keeper is liable unless both exceptions are shown. A record that says nothing about them leaves the keeper liable.
+* **Section 2(c).** A borrower is liable unless an unlawful holder would not have been.
+* **Section 2(d).** The loss can be the part that a warning would have prevented. Liability is to the owner who was not warned. Reasonable steps that did not reach the owner in time do not help, because the text says “or”.
+* **Section 3.** The stricter liability starts when the thing is handed over, and no later return ends it, except under section 11. An emergency step under section 6 counts as allowed.
+* **Section 4.** It also covers damage that the keeper knew of and did not warn about, if they were not negligent.
+* **Section 7.** A sub-keeper is a keeper toward the person who handed over the thing, even without the owner's leave. Negligence, avoidable loss and failure to warn pass up the chain. Liability passes to the owner at the top, including liability under a stricter agreement.
+* **Section 11.** The milder liability starts on the day the owner did not take the thing back, and only toward that owner. The exemption covers what happens on a day on which the keeper acts under the court's instructions.
+* **Section 12.** The hotel section governs all property of a guest in the hotel, also if the hotel borrowed it or was paid to store it. What is said or handed to the manager counts for the owner of the hotel, and the other way round. Without timely notice of the loss there is no liability. The lien also covers debts for keeping other property of the same guest.
+* **Section 14.** Another law or agreement displaces only the matter it deals with. If it deals with liability, these rules do not say who is liable.
+
+Not modelled: amounts (an indemnity smaller than the loss, a debt smaller than the value of the thing), and an agreement that changes the standard of care.
+
+Section 24 of the Rental and Loan Law makes a tenant a paid keeper for whom custody is incidental. The [connected statutes](linked.parts) supply that fact.
 
 ## Sale role review · 1968-06-28
 

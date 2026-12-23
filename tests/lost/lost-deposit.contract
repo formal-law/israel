@@ -1,0 +1,2 @@
+define deposit()
+  under "7(a) Left under a deposit" if not אבידה(@מטריה,@19750301) and אבידה(@מטריה,@19750801)

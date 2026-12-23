@@ -1,0 +1,4 @@
+define ownerAsked()
+  under "4(a) The owner asked for it and did not get it" if not המוצא_זכה(@דנה,@שעון,@19750502) and חייב_להחזיר_לבעלים(@דנה,@שעון,@אבי,@19750502)
+define lateDelivery()
+  under "2(a) A late notice together with the thing" if חייב_להשיב(@דנה,@ספר,@אבי,@19750102) and not חייב_להשיב(@דנה,@ספר,@אבי,@19750201)

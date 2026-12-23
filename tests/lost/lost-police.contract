@@ -1,0 +1,4 @@
+define atPolice()
+  under "6(a) After the animal was handed to the police only they may sell it" if רשאי_למכור(@דנה,@מכרז,@19750101) and not רשאי_למכור(@דנה,@מכרז,@19750102) and רשאי_למכור(@המשטרה,@מכרז,@19750102)
+define afterState()
+  under "4(b),6 After the animal passed to the State the finder may not sell it" if רשאי_למכור(@דנה,@מאוחרת,@19750102) and המדינה_זכתה(@כבש,@19750501) and not רשאי_למכור(@דנה,@מאוחרת,@19750601)

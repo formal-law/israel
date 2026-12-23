@@ -1,0 +1,2 @@
+define knownGuest()
+  under "4(a),7(a) The hotel knew the guest before the two months ended" if not המוצא_זכה(@גיל,@מעיל,@19750701) and חייב_להחזיר_לבעלים(@גיל,@מעיל,@אבי,@19750701)

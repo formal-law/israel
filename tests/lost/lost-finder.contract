@@ -1,0 +1,2 @@
+define finder()
+  under "4(a),5 Four months after notice, and a year to redeem" if המוצא_זכה(@דנה,@שעון,@19750502) and not זכה_עד(@דנה,@שעון,@19750102) and זכאי_לפדות(@אבי,@שעון,@גיל,@19750601) and not זכאי_לפדות(@אבי,@שעון,@גיל,@19760502)

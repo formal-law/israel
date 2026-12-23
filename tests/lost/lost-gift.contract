@@ -1,0 +1,2 @@
+define earlyGift()
+  under "4(a),5 Given away before the four months ended" if בעלים_לפי_4(@דנה,@שעון,@19750601) and זכאי_לפדות(@אבי,@שעון,@דנה,@19750601)

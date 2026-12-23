@@ -1,0 +1,2 @@
+define state()
+  under "4(b) A demand by the police that was not met" if המדינה_זכתה(@ארנק,@19750502) and not המוצא_זכה(@דנה,@ארנק,@19750502)

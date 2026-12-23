@@ -1,0 +1,2 @@
+define guardian()
+  under "8 The property of somebody who vanished, before and after the guardian took it" if חייב_להשיב(@דנה,@מזוודה,@רמי,@19750102) and not חייב_להשיב(@דנה,@מזוודה,@רמי,@19750601)

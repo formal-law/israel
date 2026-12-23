@@ -4,7 +4,7 @@ book ../../../lawbook-israel/חוק-השכירות-והשאילה/rules.law as �
 book ../../../lawbook-israel/חוק-החוזים-תרופות-בשל-הפרת-חוזה/rules.law as תרופות lexicon ../../../hereby/lexicons/he.txt
 book ../shared/civil/related.law
 supply שכירות.מבחן_סעיף_11
-supply שמירה.דין_שכר_טפל_מכוח_דין_אחר
+supply שמירה.שומר_שכר_טפל_לפי_דין_אחר
 supply שכירות.אחריות_לפי_חוק_השומרים
 supply תרופות.נשללה_אכיפה_בדין_מיוחד
 supply תרופות.נשללו_פיצויים_בדין_מיוחד

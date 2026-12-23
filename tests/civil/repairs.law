@@ -1,17 +1,28 @@
 # One broken window in the leased premises. Serious interference under
 # both versions of §7. Only this defect and the same damage are in issue.
 type שכירות.מקרה = נכס
-type שמירה.מקרה = חלון
-yes incident(נכס,חלון)
+type שמירה.אדם = שוכר, משכיר
+type שמירה.נכס = חלון
+type שמירה.נזק = סדק
+type שמירה.עניין = אחריות, תביעה, פעולה, שיפוי, עכבון, קיזוז, השבה, שמירה
+type שמירה.פיצוי = אין
+type שמירה.פעולה = אין
+type שמירה.הוצאה = אין
+type שמירה.חוב = אין
+type שמירה.מלון = אין
+yes tenancy(נכס,שוכר,חלון)
+yes incident(נכס,סדק)
 yes שכירות.מקרקעין(נכס)
 yes שכירות.זכות_שימוש_זמנית(נכס)
 yes שכירות.זכות_להחזיק(נכס)
 yes שכירות.בתמורה(נכס)
 yes שכירות.במושכר(נכס)
 yes שכירות.שלילה_או_הגבלה_ממשית(נכס)
-yes שמירה.החזקה_כדין(חלון)
-yes שמירה.אבדן_או_נזק(חלון)
-vary שמירה.נגרם_ברשלנותו(חלון) = negligent
+yes שמירה.מחזיק_כדין(שוכר,חלון)
+yes שמירה.מחזיק_בשביל(שוכר,חלון,משכיר)
+yes שמירה.אבדן_או_נזק(סדק,חלון)
+yes שמירה.אירע(סדק,20170917)
+vary שמירה.ברשלנות(סדק,שוכר) = negligent
 vary שכירות.נדרש_תיקון(נכס) = demanded
 vary assigns_repair(נכס) = term
 vary excluded_by_custom(נכס) = custom

@@ -1,0 +1,2 @@
+define redeemed()
+  under "5 Redeemed from the finder while the police had it" if בעלים_לפי_4(@דנה,@שעון,@19750502) and not בעלים_לפי_4(@דנה,@שעון,@19750702) and not המדינה_זכתה(@שעון,@19750702) and not זכאי_לפדות(@אבי,@שעון,@דנה,@19750702)

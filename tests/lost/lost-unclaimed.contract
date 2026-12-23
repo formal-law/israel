@@ -1,0 +1,2 @@
+define unclaimed()
+  under "4(b) The same, not redeemed and not claimed" if המדינה_זכתה(@שעון,@19750702)

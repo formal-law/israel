@@ -12,7 +12,7 @@ interpretation ../shared/civil/residential.law
 supply שכירות.כוונה_אחרת
 supply שכירות.התניה_על_הוראה_מנויה
 supply שכירות.תיקון_מוחרג_בהסכם_או_בנוהג
-supply שמירה.דין_שכר_טפל_מכוח_דין_אחר
+supply שמירה.שומר_שכר_טפל_לפי_דין_אחר
 supply שכירות.אחריות_לפי_חוק_השומרים
 record repairs.law
 record residential.law

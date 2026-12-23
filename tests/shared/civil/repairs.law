@@ -3,16 +3,20 @@
 type Issue = repairs, custody
 input assigns_repair(שכירות.מקרה) open
 input excluded_by_custom(שכירות.מקרה) closed
-input incident(שכירות.מקרה,שמירה.מקרה) closed
-assume every l:שכירות.מקרה (count k:שמירה.מקרה (incident(l,k)) = 1)
-assume every k:שמירה.מקרה (count l:שכירות.מקרה (incident(l,k)) = 1)
+# The tenant and the leased thing in the Keepers Law, and the damage that is to be repaired.
+input tenancy(שכירות.מקרה,שמירה.אדם,שמירה.נכס) closed
+input incident(שכירות.מקרה,שמירה.נזק) closed
+assume every l:שכירות.מקרה (count y:שמירה.נכס (some k:שמירה.אדם (tenancy(l,k,y))) = 1)
+assume every l:שכירות.מקרה (count k:שמירה.אדם (some y:שמירה.נכס (tenancy(l,k,y))) = 1)
+assume every l:שכירות.מקרה (count z:שמירה.נזק (incident(l,z)) = 1)
+assume every z:שמירה.נזק (count l:שכירות.מקרה (incident(l,z)) = 1)
 
 define שכירות.כוונה_אחרת(issue:Issue,l:שכירות.מקרה)
   under "Lease 2(c) Departure concerns repairs alone" if issue = @repairs and assigns_repair(l)
-define שמירה.דין_שכר_טפל_מכוח_דין_אחר(k:שמירה.מקרה)
-  under "Lease 24 Tenant status" for l:שכירות.מקרה if incident(l,k) and שכירות.שומר_שכר_טפל(@custody,l)
+define שמירה.שומר_שכר_טפל_לפי_דין_אחר(k:שמירה.אדם,y:שמירה.נכס)
+  under "Lease 24 Tenant status" for l:שכירות.מקרה if tenancy(l,k,y) and שכירות.שומר_שכר_טפל(@custody,l)
 define שכירות.אחריות_לפי_חוק_השומרים(l:שכירות.מקרה)
-  under "Lease 7(a) Keeper liability for this defect" for k:שמירה.מקרה if incident(l,k) and שמירה.אחראי(k)
+  under "Lease 7(a) Keeper liability for this defect" for k:שמירה.אדם,b:שמירה.אדם,y:שמירה.נכס,z:שמירה.נזק if tenancy(l,k,y) and incident(l,z) and שמירה.אבדן_או_נזק(z,y) and שמירה.אחראי(k,b,z)
 define effective_clause(l:שכירות.מקרה)
   under "This term is otherwise enforceable by hypothesis" if assigns_repair(l) and not barred(l)
 define שכירות.תיקון_מוחרג_בהסכם_או_בנוהג(l:שכירות.מקרה)

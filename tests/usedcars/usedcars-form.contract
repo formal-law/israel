@@ -1,0 +1,8 @@
+define good()
+  under "4(a),4(b),4(c) A dealer who did everything" if חייב_בטופס_גילוי(@טל,@תקינה) and גילוי_נאות(@טל,@תקינה) and not הפר_חובת_גילוי(@טל,@תקינה)
+define lateForm()
+  under "4(a)(2) The form came after the contract" if הפר_חובת_גילוי(@טל,@מאוחרת) and קנס_פי_שבעה_מסעיף_61_לחוק_העונשין(@טל,@מאוחרת)
+define earlyReceipt()
+  under "4(a)(3) The buyer signed for the form before getting it" if הפר_חובת_גילוי(@טל,@מראש) and קנס_פי_שבעה_מסעיף_61_לחוק_העונשין(@טל,@מראש)
+define lateReceipt()
+  under "4(a)(3) The buyer signed for the form after the deal" if הפר_חובת_גילוי(@טל,@חתימה) and קנס_פי_שבעה_מסעיף_61_לחוק_העונשין(@טל,@חתימה)

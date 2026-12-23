@@ -1,11 +1,22 @@
 # חוק מכירת רכב משומש (זכאות למידע וגילוי נאות), התשס״ח–2008
 
-[Gazette](https://fs.knesset.gov.il/17/law/17_lsr_300688.pdf). Read four months from publication as 6 December 2008. §6 starts on 1 January 2010.
+[Gazette](https://fs.knesset.gov.il/17/law/17_lsr_300688.pdf). Four months from publication are read as 6 December 2008. Section 6 starts on 1 January 2010.
 
-One vehicle and transaction, one source and information item. §1 insurer information is read as the two specified items. §3 retention is independent of purchase and each applicable seven-year window is a finding. §4 accurate identity and corporation fields bundle all printed details. The presumption only extends to §4(a) and (b). §5 expresses the historical multiplier against Penal Law §61(a)(2). Current base amount, liability and sentencing remain external. §6 distinguishes annual distance from cumulative mileage under §4.
+Every person, vehicle, item of information, deal, form and day is named. Nobody with legal training has checked these rules.
 
-## Transaction review
+## How the text is read
 
-Expect access only to the purchased car's records from its own service provider. A relative exception follows the particular registered owner. Another vehicle's disclosure or licensing test cannot satisfy this transaction.
+* **Who is a dealer, what is a used vehicle and who owns it** are judged on the day of the deal. A vehicle that was first registered after the sale was not a used vehicle.
+* **Section 2.** A person who bought a vehicle that was already a used one is entitled from that day. For an insurer, “information” means the sums paid and the details of the damage, in place of the general meaning. The other reading adds them to it.
+* **Section 3.** A garage or insurer keeps what it made, received or has. Seven years run from the repair that the information is about and from each receipt. The text can also be read as any repair by that garage.
+* **Section 4(a).** A seller makes the deal even if somebody else acts for them. Every buyer needs a contract, a form and a signature of their own. The form is signed when it is handed over. The buyer signs for it after getting it, and by the day of the deal.
+* **Section 4(b).** What the dealer did not know when the form was handed over is not missing from it. The particulars are those in the form on that day.
+* **Section 4(d).** Proof of not being a dealer is given for one deal. The exception for a relative needs every owner to be the seller or a close relative.
+* **Section 5.** Seven times the fine in section 61(a)(2) of the Penal Law. The amount, liability and sentence are left to that law.
+* **Section 6.** The authority writes what the latest notice says and when it came.
 
-Thirteen checks. One transaction, information request or inspection per snapshot, with unique car, principal (provider, station or seller), buyer, registered owner and document where relevant. The car and provider scope pooled information records. Field-level form details follow the selected document. Exhaustive fixture indices and earlier closed observations remain closed, including which vehicle was covered. Provider qualifications remain open. Substituting the blue car failed carPolicy. Swapping in the signed second form failed carForm and check3. Strict January 1 failed checks 7 and 8. The seven-year clocks, last notice ordering, corporate supplements and disclosure knowledge remain assessed inputs, without reconstructing their history.
+## What the record has to say
+
+The day, the buyer and the owner of the vehicle, for every deal. A record without them is refused. Whether a person is a dealer or an insurer under another law, and whether seven years have passed, stay open until somebody says so.
+
+A form handed over later on the day of the contract counts as in time, because the rules know days and not hours.

@@ -1,18 +1,22 @@
 # Each adoption refers to a specified transaction or issue in the source book.
 # A counterpart under Sale is a test of §11 only. It need not be a sale.
 input אותה_אי_התאמה(שכירות.מקרה,מכר.מקרה) closed
-input אותה_שמירה(שכירות.מקרה,שמירה.מקרה) closed
+# The tenant, the leased thing and the defect, as the Keepers Law knows them.
+input אותה_שמירה(שכירות.מקרה,שמירה.אדם,שמירה.נכס) closed
+input אותו_ליקוי(שכירות.מקרה,שמירה.נזק) closed
 input אותה_הפרה(שכירות.מקרה,תרופות.מקרה) closed
 assume every x:שכירות.מקרה (count y:מכר.מקרה (אותה_אי_התאמה(x,y)) <= 1)
-assume every x:שכירות.מקרה (count y:שמירה.מקרה (אותה_שמירה(x,y)) <= 1)
-assume every y:שמירה.מקרה (count x:שכירות.מקרה (אותה_שמירה(x,y)) <= 1)
+assume every x:שכירות.מקרה (count y:שמירה.נכס (some k:שמירה.אדם (אותה_שמירה(x,k,y))) <= 1)
+assume every x:שכירות.מקרה (count k:שמירה.אדם (some y:שמירה.נכס (אותה_שמירה(x,k,y))) <= 1)
+assume every k:שמירה.אדם (every y:שמירה.נכס (count x:שכירות.מקרה (אותה_שמירה(x,k,y)) <= 1))
+assume every x:שכירות.מקרה (count z:שמירה.נזק (אותו_ליקוי(x,z)) <= 1)
 assume every y:תרופות.מקרה (count x:שכירות.מקרה (אותה_הפרה(x,y)) <= 1)
 define שכירות.מבחן_סעיף_11(x:שכירות.מקרה)
   under "Lease 6(b) incorporates the Sale 11 test" for y:מכר.מקרה if אותה_אי_התאמה(x,y) and מכר.מבחן_אי_התאמה(y)
-define שמירה.דין_שכר_טפל_מכוח_דין_אחר(y:שמירה.מקרה)
-  under "Lease 24 deems the tenant a paid incidental keeper" for x:שכירות.מקרה if אותה_שמירה(x,y) and שכירות.שומר_שכר_טפל(x)
+define שמירה.שומר_שכר_טפל_לפי_דין_אחר(k:שמירה.אדם,y:שמירה.נכס)
+  under "Lease 24 deems the tenant a paid incidental keeper" for x:שכירות.מקרה if אותה_שמירה(x,k,y) and שכירות.שומר_שכר_טפל(x)
 define שכירות.אחריות_לפי_חוק_השומרים(x:שכירות.מקרה)
-  under "Lease 7(a) removes damage for which the tenant is liable" for y:שמירה.מקרה if אותה_שמירה(x,y) and שמירה.אחראי(y)
+  under "Lease 7(a) removes damage for which the tenant is liable" for k:שמירה.אדם,b:שמירה.אדם,y:שמירה.נכס,z:שמירה.נזק if אותה_שמירה(x,k,y) and אותו_ליקוי(x,z) and שמירה.אבדן_או_נזק(z,y) and שמירה.אחראי(k,b,z)
 define תרופות.נשללה_אכיפה_בדין_מיוחד(y:תרופות.מקרה)
   under "Loan 28(b) excludes enforcement" for x:שכירות.מקרה if אותה_הפרה(x,y) and שכירות.שלילת_אכיפה(x)
 define תרופות.נשללו_פיצויים_בדין_מיוחד(y:תרופות.מקרה)

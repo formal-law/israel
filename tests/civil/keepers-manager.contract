@@ -1,0 +1,4 @@
+define manager()
+  under "12(d) The guest told the manager" if אחראי(@דנה,@אבי,@מזוודה) and אחראי(@שירה,@אבי,@מזוודה)
+define managerAsked()
+  under "12(c) The manager asked for the valuables" if not אחראי(@דנה,@אבי,@טבעת) and not אחראי(@שירה,@אבי,@טבעת)

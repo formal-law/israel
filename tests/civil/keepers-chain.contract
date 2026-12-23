@@ -1,0 +1,2 @@
+define chain()
+  under "7 Negligence at the end of a chain of two" if אחראי(@דנה,@אבי,@שרשרת) and אחראי(@גיל,@דנה,@שרשרת) and אחראי(@רמי,@אבי,@שרשרת)

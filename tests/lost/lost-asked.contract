@@ -1,0 +1,2 @@
+define askedOnce()
+  under "2(b),6(b) The police asked, got the animal and gave it back" if not חייב_למסור_למשטרה(@דנה,@כלב,@19750104) and רשאי_למכור(@דנה,@מכרז,@19750104)

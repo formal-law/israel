@@ -1,0 +1,4 @@
+define damage()
+  under "4(b)(4) Damage the dealer knew of" if הפר_חובת_גילוי(@טל,@פגיעה) and קנס_פי_שבעה_מסעיף_61_לחוק_העונשין(@טל,@פגיעה)
+define unknownDamage()
+  under "4(b)(4) The same damage, before the dealer knew of it" if גילוי_נאות(@טל,@קודמת) and not הפר_חובת_גילוי(@טל,@קודמת)
