@@ -67,14 +67,16 @@ def vocabulary(book, forms, contexts, shared, read):
     return {'forms': forms, 'versions': versions}, covered
 
 
-def compile_terms(destination, books, source=ROOT/'terms'):
+def compile_terms(destination, books, sources=(ROOT/'terms',)):
     def read(edition):
         path = destination / 'data' / (edition['file'] + '.gz')
         return json.loads(gzip.decompress(path.read_bytes()))
 
-    common = rows(source/'common.forms')
+    common = rows(sources[0]/'common.forms')
     vocabulary_by_book, used = {}, set()
-    for path in sorted(source.glob('*.forms')):
+    # A later source replaces the whole vocabulary of a book.
+    forms_of = {path.stem: path for source in sources for path in source.glob('*.forms')}
+    for _, path in sorted(forms_of.items()):
         if path.stem == 'common':
             continue
         key = path.stem
@@ -86,7 +88,7 @@ def compile_terms(destination, books, source=ROOT/'terms'):
         vocabulary_by_book[key] = terms
         used.update(covered)
     require(set(common) <= used, f'Stale common terms {sorted(set(common) - used)}')
-    for path in source.glob('*.context'):
+    for path in (path for source in sources for path in source.glob('*.context')):
         require(path.stem in vocabulary_by_book, f'Missing base file for {path.name}')
 
     payload = {'common': common, 'books': vocabulary_by_book}

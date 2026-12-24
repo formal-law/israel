@@ -16,7 +16,7 @@ node check-reader.mjs ../dist/reading
 node check-planned.mjs ../dist/reading
 ```
 
-Use a fresh destination. Serve that directory as static files with JavaScript modules and raw gzip files. Use Node 22 for the tree check. With Playwright and Chromium installed, run `node browser.cjs SITE_ROOT` with a trailing slash. The catalogue is small enough to load once. Each law and edition has its own compressed payload, fetched on selection.
+Use a fresh destination. Serve that directory as static files with JavaScript modules and raw gzip files. Use Node 22 for the tree check. With Playwright and Chromium installed, run `node browser.cjs SITE_ROOT` with a trailing slash, on a site that was built with `python3 -B tools/publish.py --examples FOLDER`. That test looks for rules of particular laws. So `reader/examples/` keeps those rules, and their phrases, as they were before the law was revised, and only a site built with `--examples` shows them. The catalogue is small enough to load once. Each law and edition has its own compressed payload, fetched on selection.
 
 The publisher verifies the journal before parsing the rules from each event. The register mapping supplies title identity. Citations come from the local clause labels and the numbered transcription. The default order follows the first cited section. The other clauses of that definition remain together. Select a condition to see its arguments, a heading to inspect the code, or a citation to see the text. The latest edition means the last publication included in the journal. It makes no claim about legal effect on any given day.
 
