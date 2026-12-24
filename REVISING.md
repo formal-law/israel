@@ -6,7 +6,8 @@ faults that every test had missed. A fourth, the law on notice of dismissal, was
 it went the same way. It waits on the branch `revise-dismissal`. So expect faults in the others.
 
 The aim is a law that is **reasonably faithful as far as language models can tell**, in the sense of the
-[modelling guide](../hereby/docs/modelling.md). A law that meets it is worth more than ten that were touched. Read that guide
+[modelling guide](../hereby/docs/modelling.md). Most laws will not get that far soon, and a quick pass or two can already improve them.
+So there are [three levels](#three-levels), and `inventory/revised.json` says which one a law has reached. Read the guide
 first, then the [language manual](../hereby/docs/books.md) and [what the language cannot do](../hereby/docs/limits.md).
 
 ## What to expect
@@ -22,6 +23,24 @@ first, then the [language manual](../hereby/docs/books.md) and [what the languag
   `python3 -B tools/weaken.py LAW` tries this on a law.
 * **The rules grow.** The law on notice of dismissal has 15 sections. It went from 18 rules to 77, and from one test to 69.
 
+## Three levels
+
+1. **First approximation.** One agent reads the text of the law, the modelling guide, and two or three laws that were already revised, and writes
+   the rules in one go. Take one example that is close to this law, in its subject or its structure, and one that is very different, so that
+   the agent copies the way of modelling and not the content. Give the text of each example with its rules.
+   Until there are more, choose among the keepers, used-car and lost-property laws and, for days and months, the notice law on `revise-dismissal`.
+   The agent writes a few records, so that each conclusion holds once and fails once, and lists in `REVIEW.md` what it was unsure of. No cases, no `weaken.py`.
+2. **Second approximation.** A fresh agent reads those rules against the text with the [third brief](#three-briefs), and repairs what it confirms on the engine,
+   with a test for each repair. One round.
+3. **As far as language models can tell.** Everything under [One law](#one-law).
+
+Each level starts from the rules of the one before, except that the cases for the third are still written from the text alone.
+Write `first approximation` or `second approximation` in `inventory/revised.json`, and say it in `REVIEW.md` too: tests that pass at these levels were written by
+the agent that wrote the rules. An example that has a fault passes it on, so look for the same fault in the laws that were
+modelled on it when you repair one. Try a level on a few laws, and compare them with the old rules, before you do it to many.
+
+All levels keep to the same rules about branches, other editions, stale names and releases: steps 7 to 9 below.
+
 ## Which law
 
 1. The three in `inventory/revised.json`, and the law on `revise-dismissal`: they still need two clean readings in a row.
@@ -34,7 +53,7 @@ Leave the large codes, and laws that only amend, name or repeal, until somebody 
 
 ## One law
 
-Work on a branch. `main` holds what was released, and `rebuild.py` without arguments fails when `publications/` differs from it.
+This is the third level. Work on a branch. `main` holds what was released, and `rebuild.py` without arguments fails when `publications/` differs from it.
 
 1. **Look.** `survey.py LAW` lists the files of each edition and every test that reads the law, also in folders of other laws.
    Read the whole text and `tests/ID/REVIEW.md` (`inventory/mapping.json` has the ID). Do not start from the old rules.
