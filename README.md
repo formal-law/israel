@@ -17,7 +17,7 @@ Put `hereby`, `lawbook-israel`, `lawbook-tools` and `reader` beside this folder.
 ## Correcting a law
 
 1. Change the files under `publications/`. A correction to an old publication usually has to be repeated in the later ones of the same law.
-   `python3 -B tools/survey.py LAW` lists them, and `python3 -B tools/test.py --draft` tests them before the release.
+   `python3 -B tools/survey.py LAW` lists them, and `python3 -B tools/test.py --draft` tests them before the release. `tools/draft.py` asks them a question.
 2. `python3 -B tools/rebuild.py --edition "What changed and why"` rebuilds `../lawbook-israel` locally and records its new tip as `PIN` in `tools/history.py`.
 3. `python3 -B tools/test.py` runs all tests, or those of the laws you name.
 4. Commit here, then push both repositories. The second command prints how. This replaces a public branch, so the owner approves each release.

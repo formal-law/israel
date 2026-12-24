@@ -78,7 +78,7 @@ def compile_records(destination,books,names):
         shutil.copyfile(planner/script,destination/script)
 
 
-def build(destination,law,lexicon):
+def build(destination,law,lexicon,examples=None):
     require(not destination.exists(), 'Use a new destination')
     mapping = json.loads((ROOT/'inventory/mapping.json').read_text())
     names = {k:v[0] for k,v in TITLES.items()} | mapping['folders']
@@ -95,6 +95,11 @@ def build(destination,law,lexicon):
                                          url=info['source'],act=info['title']))
             tasks.append((key,sha,files[folder/'text.he.txt'],files[folder/'rules.law']))
     require(set(books)==set(names.values()),'Unpublished title')
+    for path in sorted(examples.glob('*.law')) if examples else []:
+        # The browser test needs rules that do not change when a law is revised.
+        require(path.stem in books,f'Unknown book {path.stem}')
+        last = max(i for i,task in enumerate(tasks) if task[0]==path.stem)
+        tasks[last] = (*tasks[last][:3],path.read_bytes())
     dest = destination/'data'
     dest.mkdir(parents=True,exist_ok=True)
     failed = []
@@ -117,7 +122,7 @@ def build(destination,law,lexicon):
         shutil.copyfile(ROOT.parent/'lawbook-tools'/script,destination/script)
     for script in ['structure.js','plan.js','subjects.mjs','declarations.js','layout.js','atom.js','vocabulary.js','hebrew-terms.js','descriptions.js','measurements.js','hebrew.js','inflection.js','verbs.js']:
         shutil.copyfile(ROOT.parent/'reader/register'/script,destination/script)
-    compile_terms(destination,books)
+    compile_terms(destination,books,[ROOT/'terms',*([examples] if examples else [])])
     compile_records(destination,books,names)
     (destination/'index.json').write_bytes(encode(index))
     print(len(books),'documents',len(tasks),'editions')
@@ -128,5 +133,6 @@ if __name__=='__main__':
     parser.add_argument('destination',type=Path)
     parser.add_argument('--law',type=Path,default=ENGINE/'.lake/build/bin/law')
     parser.add_argument('--lexicon',type=Path,default=ENGINE/'lexicons/he.txt')
+    parser.add_argument('--examples',action='store_true',help='for browser.cjs only: the laws in reader/examples/ have the rules given there')
     args=parser.parse_args()
-    build(args.destination,args.law,args.lexicon)
+    build(args.destination,args.law,args.lexicon,ROOT/'reader/examples' if args.examples else None)
