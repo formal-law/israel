@@ -1,0 +1,6 @@
+define case1()
+  under "One payment cannot also cover another receipt or a different creditor" if not (חובת_השבה(@א,@רות,@דן,@20250102))
+define case2()
+  under "One payment cannot also cover another receipt or a different creditor (2)" if יתרת_שווי(@ב,@רות,@דן,@100,@20250102) and יתרת_שווי(@ג,@רות,@רון,@100,@20250102)
+define case3()
+  under "One payment cannot also cover another receipt or a different creditor (3)" if not (שילם_על_חשבון_השווי(@א,@רות,@דן,@שיק,@20250101) or שילם_על_חשבון_השווי(@א,@רון,@דן,@שיק,@20250102) or שילם_על_חשבון_השווי(@א,@רות,@רון,@שיק,@20250102))

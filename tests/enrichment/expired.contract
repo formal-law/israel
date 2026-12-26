@@ -1,0 +1,6 @@
+define case1()
+  under "A commitment released unpaid, an independent outlay and a released third-party claim" if חייב_לשפות(@הצלה,@דן,@רות,@אגרה,@20250201) and חייב_לשפות(@הצלה,@דן,@רות,@הסעה,@20250201)
+define case2()
+  under "A commitment released unpaid, an independent outlay and a released third-party claim (2)" if not (חייב_לשפות(@הצלה,@דן,@רות,@אגרה,@20250202) or חייב_לשפות(@הצלה,@דן,@רות,@הסעה,@20250202))
+define case3()
+  under "A commitment released unpaid, an independent outlay and a released third-party claim (3)" if חייב_לשפות(@הצלה,@דן,@רות,@דלק,@20250202)

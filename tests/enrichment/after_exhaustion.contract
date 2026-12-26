@@ -1,0 +1,4 @@
+define case1()
+  under "A purported later deduction after the entire claim has already been covered by a deduction" if not (ניכוי_שנעשה(@א,@משלוח,@20250102))
+define case2()
+  under "A purported later deduction after the entire claim has already been covered by a deduction (2)" if רשאי_לנכות(@ב,@רות,@דן,@משלוח,@20250102)

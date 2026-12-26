@@ -1,0 +1,8 @@
+define case1()
+  under "A measurable deduction on a returnable vehicle" if חייב_להשיב_בעין(@א,@דן,@רות,@20250101) and רשאי_לנכות_סכום(@א,@דן,@רות,@משלוח,@30,@20250101)
+define case2()
+  under "A measurable deduction on a returnable vehicle (2)" if not (רשאי_לנכות_סכום(@א,@דן,@רות,@משלוח,@31,@20250101) or זכאי_להשבת_סכום(@א,@דן,@רות,@30,@20250101))
+define case3()
+  under "A measurable deduction on a returnable vehicle (3)" if סכום_הניכוי_בעין(@א,@דן,@רות,@30,@20250102) and חייב_להשיב_בעין(@א,@דן,@רות,@20250102)
+define case4()
+  under "A measurable deduction on a returnable vehicle (4)" if not (רשאי_לנכות(@א,@דן,@רות,@משלוח,@20250102) or סכום_הניכוי_בעין(@א,@דן,@רות,@100,@20250102))

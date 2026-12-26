@@ -1,0 +1,4 @@
+define case1()
+  under "Both substitutions apply to a shipment with unpaid freight" if רשאי_לנכות_סכום(@משלוח,@דן,@רות,@מוביל,@100,@20280510)
+define case2()
+  under "Trolley breaks during rescue, causation unknown" if across some record (רשאי_לחייב_בפיצויים(@הצלה,@דן,@רון,@שבר,@20280510)) and across some record (not (רשאי_לחייב_בפיצויים(@הצלה,@דן,@רון,@שבר,@20280510)))

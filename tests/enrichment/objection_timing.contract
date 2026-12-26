@@ -1,0 +1,8 @@
+define case1()
+  under "Late objections to act and use, a withdrawn objection before the act" if חייב_לשפות(@הצלה,@דן,@רות,@הובלה,@20250403) and רשאי_לחייב_בפיצויים(@הצלה,@דן,@רון,@גלגל,@20250403)
+define case2()
+  under "Late objections to act and use, a withdrawn objection before the act (2)" if חייב_לשפות(@הצלה,@דן,@רות,@הובלה,@20250405) and רשאי_לחייב_בפיצויים(@הצלה,@דן,@רון,@גלגל,@20250405)
+define case3()
+  under "Late objections to act and use, a withdrawn objection before the act (3)" if not (סייג_התנגדות(@הצלה,@דן,@20250405))
+define case4()
+  under "Separate intervention and timely objection to asset use" if סייג_התנגדות(@שנייה,@דן,@20250405)

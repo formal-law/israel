@@ -1,0 +1,6 @@
+define case1()
+  under "Payment causing the benefit cannot follow it or identify a different debtor" if not (פרע(@א,@רות,@דן,@חוב,@20250102) or פרע(@א,@רות,@רון,@חוב,@20250101))
+define case2()
+  under "Payment causing the benefit cannot follow it or identify a different debtor (2)" if יתרת_שווי(@א,@דן,@רות,@50,@20250102)
+define case3()
+  under "Payment causing the benefit cannot follow it or identify a different debtor (3)" if not (יתרת_שווי(@א,@דן,@רות,@100,@20250102))

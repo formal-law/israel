@@ -29,7 +29,7 @@
 כן הוצאה_סבירה_לשמירה(אמבולנס,א,דן)
 כן שיפה(א,דן,רות,אמבולנס,20250502)
 
-# New rescue, liability to a third party, too early satisfaction
+# New rescue, liability to a third party, payment to a different person
 כן ביצע(ב,רות,20250502)
 כן שמר_על(ב,דן,בריאות)
 כן בתום_לב(ב)
@@ -41,7 +41,7 @@
 כן חבות_כלפי(רות,הסעה,רון,20250503)
 כן בקשר_לפעולה(הסעה,ב,דן)
 כן הוצאה_סבירה_לשמירה(הסעה,ב,דן)
-כן שיפה(ב,דן,רות,הסעה,20250502)
+כן שיפה(ב,דן,רון,הסעה,20250502)
 
 # A liability to the beneficiary alone is not a third-party liability
 כן חבות_כלפי(רות,חוב,דן,20250502)
