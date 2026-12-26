@@ -1,0 +1,29 @@
+# Written by tools/cases.py from keepers-personal.facts. Change that file.
+סוג אדם = keeper, owner, helper
+סוג הוצאה = אין
+סוג חוב = אין
+סוג מלון = אין
+סוג נזק = scratch, dent
+סוג נכס = bag
+סוג עניין = שמירה, אחריות, תביעה, השבה, פעולה, שיפוי, עכבון, קיזוז
+סוג פיצוי = אין
+סוג פעולה = אין
+סוג תאריך = 20240101, 20240102, 20240103, 20240104
+
+# 3,11 An unpaid keeper retains the stricter liability after refusal
+כן מחזיק_כדין(keeper,bag)
+כן תחילת_השמירה(keeper,bag,20240101)
+כן מחזיק_בשביל(keeper,bag,owner)
+כן לשמירה_אישית(keeper,bag)
+כן מסר(keeper,bag,helper,20240101)
+כן זכאי_להחזיר(keeper,bag,20240102)
+כן עשה_להחזרה(keeper,bag,owner,20240102)
+כן לא_קיבל(owner,bag,keeper,20240102)
+כן אבדן_או_נזק(scratch,bag)
+כן אירע(scratch,20240103)
+
+# 11 The court's directions still protect an unpaid keeper
+כן ביקש_הוראות_מבית_המשפט(keeper,bag,20240102)
+כן פעל_בתום_לב_לפי_הוראות_בית_המשפט(keeper,bag,20240104)
+כן אבדן_או_נזק(dent,bag)
+כן אירע(dent,20240104)

@@ -1,0 +1,6 @@
+define case1()
+  under "6,8 Two paid keepers lift a car together, only Dan incurs the equipment rental" if חייב_לשפות(@owner,@dan,@rental)
+define case2()
+  under "6,8 Two paid keepers lift a car together, only Dan incurs the equipment rental (2)" if not (חייב_לשפות(@owner,@ron,@rental))
+define case3()
+  under "6,8 Two paid keepers lift a car together, only Dan incurs the equipment rental (3)" if not (חייב_לשפות(@owner,@ron,@parking))

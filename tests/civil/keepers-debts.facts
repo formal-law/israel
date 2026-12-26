@@ -1,0 +1,30 @@
+## 10 The fee and damages concern different parcels of the same deposit
+סוג עניין = שמירה, אחריות, תביעה, השבה, פעולה, שיפוי, עכבון, קיזוז
+כן מחזיק_כדין(keeper,first)
+כן תחילת_השמירה(keeper,first,20240101)
+כן מחזיק_בשביל(keeper,first,owner)
+כן מחזיק_כדין(keeper,second)
+כן תחילת_השמירה(keeper,second,20240101)
+כן מחזיק_בשביל(keeper,second,owner)
+כן חייב_עקב_שמירה(owner,keeper,fee,first)
+כן חייב_עקב_שמירה(keeper,owner,compensation,second)
+כן נכללו_באותה_שמירה(keeper,owner,second,first)
+? yes: ניתנים_לקיזוז(@fee,@compensation,@owner,@keeper)
+? no: ניתנים_לקיזוז(@compensation,@fee,@owner,@keeper)
+
+## 10 The same parties made a separate deposit that day
+כן מחזיק_כדין(keeper,third)
+כן תחילת_השמירה(keeper,third,20240101)
+כן מחזיק_בשביל(keeper,third,owner)
+כן חייב_עקב_שמירה(keeper,owner,refund,third)
+? no: ניתנים_לקיזוז(@fee,@refund,@owner,@keeper)
+
+## 10,14 A term on set-off for the fourth parcel
+כן מחזיק_כדין(keeper,fourth)
+כן תחילת_השמירה(keeper,fourth,20240101)
+כן מחזיק_בשביל(keeper,fourth,owner)
+כן חייב_עקב_שמירה(keeper,owner,loss,fourth)
+כן נכללו_באותה_שמירה(keeper,owner,first,fourth)
+כן נכללו_באותה_שמירה(keeper,owner,second,fourth)
+כן כוונה_אחרת(keeper,fourth,קיזוז)
+? no: ניתנים_לקיזוז(@fee,@loss,@owner,@keeper)

@@ -1,0 +1,48 @@
+# Written by tools/cases.py from keepers-branches.facts. Change that file.
+סוג אדם = host, manager, guest
+סוג הוצאה = אין
+סוג חוב = room
+סוג מלון = inn, lodge
+סוג נזק = loss
+סוג נכס = watch, ring, gold, bag
+סוג עניין = שמירה, אחריות, תביעה, השבה, פעולה, שיפוי, עכבון, קיזוז
+סוג פיצוי = אין
+סוג פעולה = אין
+סוג תאריך = 20240101, 20240102
+
+# 12(c) The manager works at another hotel of the same proprietor
+כן בעלים_של_מלון(host,inn)
+כן בעלים_של_מלון(host,lodge)
+כן מנהל_מלון(manager,lodge)
+כן ניתן_מקום_לינה(guest,inn,20240101)
+כן נמצא_במלון(watch,inn)
+כן נכס_של(watch,guest)
+כן תחילת_השמירה(host,watch,20240101)
+כן חפץ_ערך(watch)
+כן הודיע_על_חפץ(guest,watch,manager,20240101)
+
+# 12(c) The same manager demands a delivery for which the guest has notified the right hotel
+כן נמצא_במלון(ring,inn)
+כן נכס_של(ring,guest)
+כן תחילת_השמירה(host,ring,20240101)
+כן חפץ_ערך(ring)
+כן הודיע_על_חפץ(guest,ring,host,20240101)
+כן דרש_למסור(manager,ring,guest,20240101)
+
+# 12(c),12(e) A delivery to the other hotel's manager does not secure the accommodation debt
+כן חייב_עקב_אירוח(guest,host,room)
+כן נכס_של(gold,guest)
+כן תחילת_השמירה(host,gold,20240101)
+כן תחילת_השמירה(manager,gold,20240101)
+כן חפץ_ערך(gold)
+כן הודיע_על_חפץ(guest,gold,host,20240101)
+כן דרש_למסור(host,gold,guest,20240101)
+כן מסר(guest,gold,manager,20240101)
+
+# 12(d) A loss reported only to that manager
+כן נמצא_במלון(bag,inn)
+כן נכס_של(bag,guest)
+כן תחילת_השמירה(host,bag,20240101)
+כן אבדן_או_נזק(loss,bag)
+כן אירע(loss,20240102)
+כן הודיע_בזמן_על_אבדן(guest,manager,loss)

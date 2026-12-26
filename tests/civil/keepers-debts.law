@@ -1,0 +1,37 @@
+# Written by tools/cases.py from keepers-debts.facts. Change that file.
+סוג אדם = keeper, owner
+סוג הוצאה = אין
+סוג חוב = fee, compensation, refund, loss
+סוג מלון = אין
+סוג נזק = אין
+סוג נכס = first, second, third, fourth
+סוג עניין = שמירה, אחריות, תביעה, השבה, פעולה, שיפוי, עכבון, קיזוז
+סוג פיצוי = אין
+סוג פעולה = אין
+סוג תאריך = 20240101
+
+# 10 The fee and damages concern different parcels of the same deposit
+כן מחזיק_כדין(keeper,first)
+כן תחילת_השמירה(keeper,first,20240101)
+כן מחזיק_בשביל(keeper,first,owner)
+כן מחזיק_כדין(keeper,second)
+כן תחילת_השמירה(keeper,second,20240101)
+כן מחזיק_בשביל(keeper,second,owner)
+כן חייב_עקב_שמירה(owner,keeper,fee,first)
+כן חייב_עקב_שמירה(keeper,owner,compensation,second)
+כן נכללו_באותה_שמירה(keeper,owner,second,first)
+
+# 10 The same parties made a separate deposit that day
+כן מחזיק_כדין(keeper,third)
+כן תחילת_השמירה(keeper,third,20240101)
+כן מחזיק_בשביל(keeper,third,owner)
+כן חייב_עקב_שמירה(keeper,owner,refund,third)
+
+# 10,14 A term on set-off for the fourth parcel
+כן מחזיק_כדין(keeper,fourth)
+כן תחילת_השמירה(keeper,fourth,20240101)
+כן מחזיק_בשביל(keeper,fourth,owner)
+כן חייב_עקב_שמירה(keeper,owner,loss,fourth)
+כן נכללו_באותה_שמירה(keeper,owner,first,fourth)
+כן נכללו_באותה_שמירה(keeper,owner,second,fourth)
+כן כוונה_אחרת(keeper,fourth,קיזוז)

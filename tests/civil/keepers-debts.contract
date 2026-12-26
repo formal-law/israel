@@ -1,0 +1,8 @@
+define case1()
+  under "10 The fee and damages concern different parcels of the same deposit" if ניתנים_לקיזוז(@fee,@compensation,@owner,@keeper)
+define case2()
+  under "10 The fee and damages concern different parcels of the same deposit (2)" if not (ניתנים_לקיזוז(@compensation,@fee,@owner,@keeper))
+define case3()
+  under "10 The same parties made a separate deposit that day" if not (ניתנים_לקיזוז(@fee,@refund,@owner,@keeper))
+define case4()
+  under "10,14 A term on set-off for the fourth parcel" if not (ניתנים_לקיזוז(@fee,@loss,@owner,@keeper))

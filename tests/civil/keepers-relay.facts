@@ -1,0 +1,27 @@
+## 2(d),7 A warning by the subkeeper is credited to the keeper
+סוג עניין = שמירה, אחריות, תביעה, השבה, פעולה, שיפוי, עכבון, קיזוז
+כן מחזיק_כדין(keeper,bag)
+כן תחילת_השמירה(keeper,bag,20240101)
+כן מחזיק_בשביל(keeper,bag,owner)
+כן תחילת_השמירה(sub,bag,20240101)
+כן מחזיק_בשביל(sub,bag,keeper)
+כן מסר(keeper,bag,sub,20240101)
+כן אבדן_או_נזק(loss,bag)
+כן אירע(loss,20240103)
+כן נודע(keeper,loss,20240102)
+כן יכול_למנוע_אילו_ידע(owner,loss)
+כן הודיע_בזמן(sub,owner,loss)
+כן נקט_אמצעים(sub,owner,loss)
+כן נקט_אמצעים(keeper,owner,loss)
+? no: אחראי(@keeper,@owner,@loss)
+
+## 2(d),7 A warning to the keeper about a different danger does not reach the owner
+כן אבדן_או_נזק(dent,bag)
+כן אירע(dent,20240102)
+כן נודע(keeper,dent,20240101)
+כן נודע(sub,dent,20240101)
+כן יכול_למנוע_אילו_ידע(owner,dent)
+כן הודיע_בזמן(sub,keeper,dent)
+כן נקט_אמצעים(sub,keeper,dent)
+כן נקט_אמצעים(keeper,owner,dent)
+? yes: אחראי(@keeper,@owner,@dent)

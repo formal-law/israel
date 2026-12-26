@@ -1,0 +1,4 @@
+define case1()
+  under "2(d),7 A warning by the subkeeper is credited to the keeper" if not (אחראי(@keeper,@owner,@loss))
+define case2()
+  under "2(d),7 A warning to the keeper about a different danger does not reach the owner" if אחראי(@keeper,@owner,@dent)

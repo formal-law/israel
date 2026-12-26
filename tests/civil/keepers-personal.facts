@@ -1,0 +1,22 @@
+## 3,11 An unpaid keeper retains the stricter liability after refusal
+סוג עניין = שמירה, אחריות, תביעה, השבה, פעולה, שיפוי, עכבון, קיזוז
+כן מחזיק_כדין(keeper,bag)
+כן תחילת_השמירה(keeper,bag,20240101)
+כן מחזיק_בשביל(keeper,bag,owner)
+כן לשמירה_אישית(keeper,bag)
+כן מסר(keeper,bag,helper,20240101)
+כן זכאי_להחזיר(keeper,bag,20240102)
+כן עשה_להחזרה(keeper,bag,owner,20240102)
+כן לא_קיבל(owner,bag,keeper,20240102)
+כן אבדן_או_נזק(scratch,bag)
+כן אירע(scratch,20240103)
+? yes: רשאי_לבקש_הוראות(@keeper,@bag,@20240103)
+? yes: שומר_חנם(@keeper,@bag,@20240103)
+? yes: אחראי(@keeper,@owner,@scratch)
+
+## 11 The court's directions still protect an unpaid keeper
+כן ביקש_הוראות_מבית_המשפט(keeper,bag,20240102)
+כן פעל_בתום_לב_לפי_הוראות_בית_המשפט(keeper,bag,20240104)
+כן אבדן_או_נזק(dent,bag)
+כן אירע(dent,20240104)
+? no: אחראי(@keeper,@owner,@dent)

@@ -1,0 +1,40 @@
+# Written by tools/cases.py from keepers-transfer.facts. Change that file.
+סוג אדם = keeper, owner, sub, stranger
+סוג הוצאה = אין
+סוג חוב = אין
+סוג מלון = אין
+סוג נזק = loss
+סוג נכס = bag, box
+סוג עניין = שמירה, אחריות, תביעה, השבה, פעולה, שיפוי, עכבון, קיזוז
+סוג פיצוי = אין
+סוג פעולה = rescue
+סוג תאריך = 20240101, 20240102, 20240103
+
+# 3,7 Personal custody with permission for one substitute only
+כן מחזיק_כדין(keeper,bag)
+כן תחילת_השמירה(keeper,bag,20240101)
+כן מחזיק_בשביל(keeper,bag,owner)
+כן לשמירה_אישית(keeper,bag)
+כן הורשה_למסור(keeper,bag,sub)
+כן תחילת_השמירה(sub,bag,20240101)
+כן מחזיק_בשביל(sub,bag,keeper)
+כן מסר(keeper,bag,sub,20240101)
+כן מסר(sub,bag,stranger,20240102)
+כן אבדן_או_נזק(loss,bag)
+כן אירע(loss,20240103)
+
+# 3,6,7 Emergency handoff by the authorized substitute
+כן מחזיק_כדין(keeper,box)
+כן תחילת_השמירה(keeper,box,20240101)
+כן מחזיק_בשביל(keeper,box,owner)
+כן לשמירה_אישית(keeper,box)
+כן הורשה_למסור(keeper,box,sub)
+כן תחילת_השמירה(sub,box,20240101)
+כן מחזיק_בשביל(sub,box,keeper)
+כן מסר(keeper,box,sub,20240101)
+כן מסר(sub,box,stranger,20240102)
+כן דחופה(rescue)
+כן בלתי_צפויה(rescue)
+כן דרושה_באופן_סביר_למניעת_נזק(rescue,box)
+כן פעולת_מסירה(rescue,stranger)
+כן ביצע(sub,rescue,20240102)

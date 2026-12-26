@@ -1,0 +1,39 @@
+## 5,14 Special provisions on claims leave liability for the loss
+סוג עניין = שמירה, אחריות, תביעה, השבה, פעולה, שיפוי, עכבון, קיזוז
+כן מחזיק_כדין(keeper,bag)
+כן תחילת_השמירה(keeper,bag,20240101)
+כן מחזיק_בשביל(keeper,bag,owner)
+כן דין_מיוחד(keeper,bag,תביעה)
+כן אבדן_או_נזק(loss,bag)
+כן אירע(loss,20240102)
+כן ברשלנות(loss,keeper)
+כן אבדן_או_נזק(dent,bag)
+כן אירע(dent,20240101)
+כן זכות_כלפי(keeper,refund,sub,dent)
+? yes: אחראי(@keeper,@owner,@loss)
+? no: זכאי_לפיצויים(@owner,@keeper,@loss)
+? no: רשאי_לתבוע(@owner,@keeper,@dent,@refund)
+
+## 7,14 The subkeeper owes the keeper under another law that governs liability
+כן תחילת_השמירה(sub,bag,20240101)
+כן מחזיק_בשביל(sub,bag,keeper)
+כן מסר(keeper,bag,sub,20240101)
+כן אחריות_נוספת_כלפי(sub,keeper,loss)
+כן דין_מיוחד(sub,bag,אחריות)
+? yes: שומר_משנה(@sub,@keeper,@bag,@20240102)
+? no: אחראי(@sub,@owner,@loss)
+? no: זכאי_לפיצויים(@owner,@sub,@loss)
+
+## 5,7,14 A contrary agreement on claims alone makes no change to the subkeeper's liability
+כן מחזיק_כדין(keeper,box)
+כן תחילת_השמירה(keeper,box,20240101)
+כן מחזיק_בשביל(keeper,box,owner)
+כן תחילת_השמירה(sub,box,20240101)
+כן מחזיק_בשביל(sub,box,keeper)
+כן מסר(keeper,box,sub,20240101)
+כן אבדן_או_נזק(crack,box)
+כן אירע(crack,20240102)
+כן אחריות_נוספת_כלפי(sub,keeper,crack)
+משתנה כוונה_אחרת(sub,box,תביעה) = claims
+? yes: אחראי(@sub,@owner,@crack)
+? open: זכאי_לפיצויים(@owner,@sub,@crack)
