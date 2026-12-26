@@ -1,0 +1,6 @@
+define case1()
+  under "A disputed timely withdrawal can change later membership" if across some record (התפטרות_בתוקף(@הודעה,@כהונה,@20240103,@300)) and across some record (not (התפטרות_בתוקף(@הודעה,@כהונה,@20240103,@300)))
+define case2()
+  under "A disputed timely withdrawal can change later membership (2)" if across some record (ראש_מכהן(@כהונה,@20240105)) and across some record (not (ראש_מכהן(@כהונה,@20240105)))
+define case3()
+  under "A disputed timely withdrawal can change later membership (3)" if not (התפטרות_בתוקף(@הודעה,@כהונה,@20240103,@299))
