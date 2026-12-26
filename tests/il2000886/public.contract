@@ -1,0 +1,8 @@
+define case1()
+  under "A debtor at the general switch and the later Chapter IV switch" if מסלול_הפקודה(@עיריה,@דן,@ראשון,@קודם) and פרקי_תקשורת_דיגיטלית(@עיריה,@דן,@ראשון,@חדש)
+define case2()
+  under "A debtor at the general switch and the later Chapter IV switch (2)" if not (מסלול_הפקודה(@עיריה,@דן,@ראשון,@חדש) or דרך_אלקטרונית_מותרת(@עיריה,@דן,@ראשון,@מכתב))
+define case3()
+  under "A debtor at the general switch and the later Chapter IV switch (3)" if פרקי_תקשורת_דיגיטלית(@עיריה,@דן,@ראשון,@סמוך) and תחולת_פרק_ד(@עיריה,@דן,@ראשון,@מכתב)
+define case4()
+  under "A debtor at the general switch and the later Chapter IV switch (4)" if not (תחולת_פרק_ד(@עיריה,@דן,@ראשון,@סמוך) or פרקי_תקשורת_דיגיטלית(@עיריה,@גל,@ראשון,@מכתב))

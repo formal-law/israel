@@ -1,0 +1,8 @@
+define case1()
+  under "A state inspector and a river authority worker have different powers at the same site" if מפקח_לפי_החוק(@דן,@2) and סמכויות_זיהוי_מדידות_ודגימות(@יעל,@אתר,@2)
+define case2()
+  under "A state inspector and a river authority worker have different powers at the same site (2)" if not (סמכויות_זיהוי_מדידות_ודגימות(@דן,@אתר,@2) or רשאי_להיכנס(@יעל,@אתר,@2))
+define case3()
+  under "A state inspector and a river authority worker have different powers at the same site (3)" if רשאי_להיכנס(@יעל,@אתר,@3)
+define case4()
+  under "A state inspector and a river authority worker have different powers at the same site (4)" if not (סמכויות_זיהוי_מדידות_ודגימות(@יעל,@בסיס,@3))

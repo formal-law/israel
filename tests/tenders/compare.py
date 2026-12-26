@@ -1,23 +1,28 @@
-"""Compare a specified non-sewerage project across the §3(b) correction."""
-from pathlib import Path
+"""Compare the two printings of §3(b) on identical records, before publication of a lawbook."""
 import os
-import subprocess
-import tempfile
+from pathlib import Path
+from subprocess import DEVNULL, run
+from tempfile import TemporaryDirectory
 
 here = Path(__file__).resolve().parent
-root = here.parents[2]
-law = os.getenv("LAW", root.parent / "law/.lake/build/bin/law")
-lexicon = root.parent / "law/lexicons/he.txt"
-with tempfile.TemporaryDirectory() as tmp:
-    base = Path(tmp)
-    for prefix, original in [('1972-08-04-0666-0155', True), ('1972-11-02-0670-0006', False)]:
-        statute = root / 'israel/events' / prefix / 'files/חוק-הרשויות-המקומיות-מכרזים-משותפים/rules.law'
-        # Only the first edition has an input for a specified subject.
-        facts = (here/'tenders.law').read_text() + ('\nכן מסויים(כללי)\n' if original else '')
-        (base/'facts.law').write_text(facts)
-        (base/'case.parts').write_text(f'book {statute} lexicon {lexicon}\nrecord facts.law lexicon {lexicon}\n')
-        neg = '' if original else 'not '
-        (base/'case.contract').write_text(
-            f'define correction()\n  under "{prefix}" if {neg}רשאי_להורות(@כללי) and {neg}ועדה(@כללי)\n')
-        subprocess.run([law,'verify','case.parts','case.contract'], cwd=base, check=True)
-        print(prefix, 'direction and committee', original)
+israel = here.parents[1]
+hereby = israel.parent / "hereby"
+law = Path(os.environ.get("LAW", hereby / ".lake/build/bin/law")).resolve()
+lexicon = hereby / "lexicons/he.txt"
+title = "חוק-הרשויות-המקומיות-מכרזים-משותפים"
+first = "1972-08-04-0666-0155"
+corrected = "1972-11-02-0670-0006"
+record = here / "tenders.law"
+historical = here / f"tenders-{first}.law"
+if historical.read_text().splitlines()[1:] != record.read_text().splitlines()[1:]:
+    raise ValueError("The two editions need identical facts")
+
+with TemporaryDirectory() as tmp:
+    folder = Path(tmp)
+    for edition, name in ((first, f"tenders-{first}"), (corrected, "tenders")):
+        rules = israel / "publications" / edition / "files" / title / "rules.law"
+        manifest = folder / "comparison.parts"
+        manifest.write_text(f"book {rules} lexicon {lexicon}\nrecord {record} lexicon {lexicon}\n")
+        run([law, "verify", manifest, here / f"{name}.contract"], check=True, stdout=DEVNULL)
+        print(edition, "author checks passed. New non-sewerage direction on 2 November",
+              "qualifies" if edition == first else "falls outside §3(b)")

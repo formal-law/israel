@@ -1,0 +1,8 @@
+define case1()
+  under "Authority over an unknown paternal name changes at sixteen" if האם_רשאית_לקבוע_או_להימנע(@טל,@לפני) and not האם_רשאית_לקבוע_או_להימנע(@טל,@אחרי)
+define case2()
+  under "Authority over an unknown paternal name changes at sixteen (2)" if זכות_האדם_להחליט_בשם_אביו(@לי,@אחרי) and not זכות_האדם_להחליט_בשם_אביו(@לי,@לפני)
+define case3()
+  under "Automatic surname and court-approved guardian" if שם_משפחה_משותף_חדש_לקטין(@לי,@משותף,@כהן) and not טעון_הודעה_כתובה(@משותף)
+define case4()
+  under "Automatic surname and court-approved guardian (2)" if שינוי_באמצעות_אפוטרופוס(@טל,@דן,@מינוי) and not שינוי_באמצעות_אפוטרופוס(@לי,@דן,@מינוי)

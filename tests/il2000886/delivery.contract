@@ -1,0 +1,8 @@
+define case1()
+  under "The debtor chooses the more harmful asset before delivery" if הודעה_על_הסדרה_ובחירת_נכס(@פסק,@טל,@בנק,@תכשיט) and צו_מסירה_נפרד(@פסק,@טל,@בנק,@תכשיט)
+define case2()
+  under "The debtor chooses the more harmful asset before delivery (2)" if not (מסירה_בצו_העיקול(@פסק,@טל,@בנק,@תכשיט) or בקשה_תקפה(@פסק,@בנק,@תכשיט))
+define case3()
+  under "Non-delivery after the prescribed date can expose the bank up to the lower amount" if חיוב_צד_שלישי(@פסק,@טל,@בנק,@תכשיט,@80)
+define case4()
+  under "Non-delivery after the prescribed date can expose the bank up to the lower amount (2)" if not (חיוב_צד_שלישי(@פסק,@טל,@בנק,@תכשיט,@100) or סרבן_בחיוב_השלישי(@בנק,@פסק,@20230701))

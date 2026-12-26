@@ -1,0 +1,8 @@
+define case1()
+  under "Incorporation date for domestic companies and registration date for foreign ones" if תחילת_יחיד(@20230301)
+define case2()
+  under "Incorporation date for domestic companies and registration date for foreign ones (2)" if not (תחילת_יחיד(@20230127) or תחילת_יחיד(@20230727))
+define case3()
+  under "Incorporation date for domestic companies and registration date for foreign ones (3)" if תחולה_לנמען(@שני,@20240127) and תחולה_לנמען(@רביעי,@20240127)
+define case4()
+  under "Incorporation date for domestic companies and registration date for foreign ones (4)" if not (תחולה_לנמען(@ראשון,@20240127) or תחולה_לנמען(@שלישי,@20240127))

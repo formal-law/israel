@@ -1,38 +1,21 @@
-# חוק הרשויות המקומיות (מכרזים משותפים)
+# Joint tenders by local authorities, 1972
 
-First reading of [ספר החוקים 666](https://fs.knesset.gov.il/7/law/7_lsr_211652.PDF)
-pp. 155–156 and the [printing correction](https://fs.knesset.gov.il/7/law/7_lsr_ec_317369.pdf)
-on 2 November 1972, compared with the
-[consolidation](https://he.wikisource.org/w/index.php?title=חוק_הרשויות_המקומיות_(מכרזים_משותפים)&oldid=970456).
-The margin for §9 is partly illegible. Its heading follows the consolidation.
-The operative text follows the printed ציבורי.
+First approximation. A language model wrote 30 author checks per printing. No lawyer reviewed this draft. At `1a55bdb5` refrigerator safety informed ordering publication and contracting, and military rescue informed matching the committee, authority, decision and signature. Both had two clean model readings without legal review.
 
-No separate commencement date is printed. The model assumes application from
-publication. The correction has no separate adoption date, so its event uses
-the publication day for both fields. The original §3(b) says מסויים despite
-the sewerage heading. The corrected reading says ביוב. Each snapshot applies
-its wording from the original commencement. Review the effective treatment
-of printing corrections before answering historical queries.
+[Gazette 666, pp. 155–156](https://fs.knesset.gov.il/7/law/7_lsr_211652.PDF) and [printing correction in Gazette 670, p. 6](https://fs.knesset.gov.il/7/law/7_lsr_ec_317369.pdf). The partly illegible §9 heading follows the [consolidation](https://he.wikisource.org/w/index.php?title=חוק_הרשויות_המקומיות_(מכרזים_משותפים)&oldid=970456). Its operative text follows the printed ציבורי. Assume commencement on publication, 4 August. The correction uses publication on 2 November for both dates as there is no separate adoption date.
 
-Each record is one participating authority in one transaction. Closed negative
-facts are stipulations. Ministerial authority, issuance and forming a joint
-committee are separate questions. The §4 regulations are still external.
-§7 expresses the obligation to contribute proportionally without computing
-amounts. Review whether §8 also covers general orders, whether §9 requires
-an organization to be public, and the interaction with mandatory joint tenders.
+§§1–3. Give each tender a fixed subject, purpose and complete group of authorities, including unions of cities. Supply the approved budget finding for each or the minister's authorization. An actual joint decision, order or direction can require prior joint public notice. Simultaneous publication fails. Unknown sequence on one day remains open. Orders and decisions are assumed to continue. Record the relevant acts already effective when contracting.
 
-Run `python3 -B israel/checks/tenders/compare.py` from the workspace root to replay the §3(b) change with a specified non-sewerage project. Both the ministerial direction and committee conclusions change.
+§§4–6. The committee requirement is triggered by an actual qualifying decision or instruction. Procedure and composition require Knesset Interior Committee approval, which can remain open. Supply actual committee membership, decisions and signatures. Substitution for a council decision can precede a signed contract subject to joint supervision.
 
-## Dated second reading · 1972-11-02-0670-0006
+§§7–10. Check one final settlement per tender, exact whole amounts and integer percentages of preparation and committee costs together. Supply each proposed budget change and its fiscal year finding. Use a distinct contract for each tender and approval for the particular authority, contract and winner. §9 alone does not resolve competing mandatory tender duties. §10 identifies the responsible minister.
 
-Expected §3(b), committee formation and budget authority to differ for an otherwise identical specific non-sewer project. The sewer project and general sewer order should still work in both editions. A different winning bidder, approval, council decision or signed contract cannot be substituted. Test commencement, share arithmetic and missing approval evidence.
+Run `python3 -B tests/tenders/compare.py` from `israel/` to compare the same facts under both printings. The dated manifest preserves the August text. Only the fresh direction on 2 November changes the expected result.
 
-## Dated relationship review
+## Questions for review
 
-Preserved previous, union, insufficient, sewer, order, other and supervision in both contracts. No historical query was dropped. SH 666 §3(b) reads מסויים and SH 670 corrects it to ביוב. The only rule difference is the original specified-project input and its use instead of sewer qualification in that clause. The original record supplies specification separately for the sewer examples. The general project in sewer lacks specification. In a separate scratch replay of the historical comparison on the common corrected fixture, adding specification for כללי to the earlier version alone yielded direction power and a committee there and neither after correction. The new specified question tests a specified non-sewer project with a direction on the commencement date. Direction power, committee and §8 budget authority all follow in August and all fail under the corrected wording. These are alternative readings of the same facts. Both keep the §10 commencement date.
+§3(b). A minister directs two authorities to tender for a park in August. The printed “specified matter” permits this despite the sewerage heading. The draft applies “sewerage” to fresh directions from 2 November. The earlier assumption that the correction applied from August would also defeat the park direction, committee requirement and §8 power. Check the legal effect of printing corrections across laws. See checks 8–14 in `tenders.facts`.
 
-New firstDay includes 4 August 1972. absentAuthority requires the right authority and checks funding across the group. publication requires earlier public joint notice, excluding simultaneous dates. approval leaves committee approval of the selected procedural instrument genuinely open and composition checks positive evidence. sameDecision distinguishes committee effect from supervision following signature under the same decision. approvedBidder rejects approval involving a different supplier from the winner. contribution checks the authority's percentage against preparation and committee costs together (20 succeeds, 25 fails), superseding the earlier limitation on calculation. budgetYear excludes a budget change outside the fiscal year even when the committee follows.
+§8. A general §3(a) sewerage order makes a joint tender necessary, and a special reason justifies adjusting this year's budget. The draft permits the change. Requiring an affirmative §3(b) direction would exclude it. Check what counts as ordering a tender in the general order example. This issue is local to the cross-reference.
 
-Each case selects at most one authority, tender, contract, decision and supplier per role. Group participation and contracting are separate. The decision evidence presupposes an actual joint committee. A single procedural instrument and one cost and participation history per tender are assumed in these examples. Expense checks use exact whole units and integer percentages without rounding. Fiscal-year membership is supplied at the assessment date. The §8 reading covers both forms of §3 compulsion. Section 9 keeps the prior classification of eligible external tenders.
-
-Both dated default runs passed 17 questions each. In separate temporary copies of each edition, substituting a fixed winning bidder failed approvedBidder, substituting another decision at signature failed supervision and sameDecision, and excluding the first day failed firstDay (also specified in August). Both one-question historical comparison runs passed.
+§9. A private organization publishes a tender. Even with ministerial approval the draft excludes its winner because it reads “public” as qualifying both organization and institution. Limiting it to institution would permit the contract. See the private organization check. Similar adjective scope can arise elsewhere.
