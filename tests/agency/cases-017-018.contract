@@ -1,0 +1,4 @@
+define case1()
+  under "17 Does Maya's fitness as an agent by itself establish her capacity to incur the personal debt?" if not (כשר_לשמש_שלוח(@מאיה17,@רכישת_נייר17,@1966030600) and not דיני_הכשרות_הכלליים(@מינוי17,@1966030600))
+define case2()
+  under "18 Does the shipping authority cover hiring the van?" if בגדר_ההרשאה(@מעשה18)

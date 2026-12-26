@@ -1,0 +1,4 @@
+define case1()
+  under "11 Is Dan's intention to accept the loom as damaged attributable to Tamar?" if כוונה_מיוחסת(@מעשה11,@קבלה_כפגום11,@1966030400)
+define case2()
+  under "12 May Uri refuse to recognize the agency for want of documentation?" if רשאי_לסרב_להכיר(@מעשה12,@אורי12,@1966030500)

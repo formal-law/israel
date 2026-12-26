@@ -1,0 +1,2 @@
+define case1()
+  under "57 Does Sara breach the rule against dealing with herself?" if הפרת_חובה(@רכישה57,@עצמו)

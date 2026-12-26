@@ -1,0 +1,4 @@
+define case1()
+  under "82 Does the reduction in Aya's capacity terminate the agency?" if הסתיימה(@מינוי82,@1966032200)
+define case2()
+  under "83 Does Zev's bankruptcy terminate the agency?" if הסתיימה(@מינוי83,@1966032200)

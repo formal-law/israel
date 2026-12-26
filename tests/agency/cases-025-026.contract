@@ -1,0 +1,4 @@
+define case1()
+  under "25 Is the gift within Leah's authority?" if not (בגדר_ההרשאה(@מעשה25))
+define case2()
+  under "26 Is the gift within Leah's authority?" if בגדר_ההרשאה(@מעשה26)

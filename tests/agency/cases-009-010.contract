@@ -1,0 +1,4 @@
+define case1()
+  under "9 Does Tamar acquire the right to delivery?" if זכות_השולח(@מעשה9,@מסירת_נול9,@1966030400)
+define case2()
+  under "10 Does Dan's knowledge of the defect count against Tamar in this purchase?" if ידיעה_מיוחסת(@מעשה10,@ציר_שבור10,@1966030400)

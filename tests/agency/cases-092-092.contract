@@ -1,0 +1,2 @@
+define case1()
+  under "92 May Ram treat the agency as continuing?" if across some record (הצד_רשאי_לראות_כנמשכת(@מינוי92,@רם92,@1966032301)) and across some record (not (הצד_רשאי_לראות_כנמשכת(@מינוי92,@רם92,@1966032301)))

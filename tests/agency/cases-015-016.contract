@@ -1,0 +1,4 @@
+define case1()
+  under "15 Is Maya capable of serving as Rosa's agent for this purchase?" if כשר_לשמש_שלוח(@מאיה15,@רכישה15,@1966030600)
+define case2()
+  under "16 Is Maya capable of serving as Rosa's agent for this purchase?" if not (כשר_לשמש_שלוח(@מאיה16,@רכישה16,@1966030600))

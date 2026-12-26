@@ -1,0 +1,4 @@
+define case1()
+  under "60 Has Sara breached section 8(5)?" if הפרת_חובה(@הפניה60,@שימוש) or הפרת_חובה(@הפניה60,@ניגוד)
+define case2()
+  under "61 Has Sara breached section 8(5)?" if הפרת_חובה(@הפניה61,@שימוש) or הפרת_חובה(@הפניה61,@ניגוד)

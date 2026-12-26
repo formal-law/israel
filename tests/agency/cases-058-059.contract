@@ -1,0 +1,4 @@
+define case1()
+  under "58 Has Sara already breached section 8(4)?" if הפרת_חובה(@חופשה58,@טובת_הנאה)
+define case2()
+  under "59 Does acceptance breach section 8(4)?" if not (הפרת_חובה(@חופשה59,@טובת_הנאה))

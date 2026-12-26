@@ -1,0 +1,4 @@
+define case1()
+  under "84 Does liquidation of Mill Brokers Ltd end the agency?" if הסתיימה(@מינוי84,@1966032200)
+define case2()
+  under "85 Does Zev's revocation end the agency under section 14?" if not (הסתיימה(@מינוי85,@1966032200))

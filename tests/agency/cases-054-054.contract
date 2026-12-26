@@ -1,0 +1,2 @@
+define case1()
+  under "54 Must Sara give an account of the meetings under section 8(1)?" if not (חייב_לתת_חשבון(@פגישהא54,@1966031700) and חייב_לתת_חשבון(@פגישהב54,@1966031700))

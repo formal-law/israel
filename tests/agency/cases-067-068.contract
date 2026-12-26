@@ -1,0 +1,4 @@
+define case1()
+  under "67 Does Ofra hold the rug as trustee for Nili?" if בנאמנות(@קבלת_שטיח67,@שטיח67,@1966032000)
+define case2()
+  under "68 Does Ofra hold the coat as trustee for Nili under section 10(a)?" if not (בנאמנות(@קבלת_מעיל68,@מעיל68,@1966032000))

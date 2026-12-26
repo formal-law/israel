@@ -1,0 +1,4 @@
+define case1()
+  under "104 Does the previous law continue to govern this dispute between principal and agent?" if דין_קודם(@מינוי104)
+define case2()
+  under "105 Does the previous law continue to govern this dispute under section 21?" if not (דין_קודם(@מינוי105))

@@ -1,0 +1,2 @@
+define case1()
+  under "53 Does Sara still owe Eitan an account of her activities?" if חייב_לתת_חשבון(@פגישהא53,@1966031701) and חייב_לתת_חשבון(@פגישהב53,@1966031701)

@@ -1,0 +1,4 @@
+define case1()
+  under "73 May Ofra retain the certificate to secure her unpaid fee?" if עכבון(@קבלת_תעודה73,@תעודה73,@שכר_טרחה73,@1966032101)
+define case2()
+  under "74 May Ofra retain the certificate to secure the reimbursement?" if עכבון(@קבלת_תעודה74,@תעודה74,@הובלה74,@1966032101)

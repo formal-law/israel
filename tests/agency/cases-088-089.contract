@@ -1,0 +1,4 @@
+define case1()
+  under "88 May Ram treat the agency as continuing?" if הצד_רשאי_לראות_כנמשכת(@מינוי88,@רם88,@1966032301)
+define case2()
+  under "89 Does section 15(b) also give Ram the election to treat Aya as his contracting party?" if not (ברירה_לצד(@עסקה89,@1966032301))

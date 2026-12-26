@@ -1,0 +1,4 @@
+define case1()
+  under "76 Are these mutual debts eligible for set-off?" if ניתנים_לקיזוז(@שכר_טרחה76,@תקבולים76,@1966032100)
+define case2()
+  under "77 Are these mutual debts eligible for set-off under section 13?" if not (ניתנים_לקיזוז(@שכר_טרחה77,@קנייה_פרטית77,@1966032100))

@@ -1,0 +1,4 @@
+define case1()
+  under "78 May Aya treat the agency as continuing against Zev on 23 March?" if השלוח_רשאי_לראות_כנמשכת(@מינוי78,@1966032300)
+define case2()
+  under "79 May Aya treat the agency as continuing against Zev on 23 March?" if not (השלוח_רשאי_לראות_כנמשכת(@מינוי79,@1966032300))

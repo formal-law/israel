@@ -1,0 +1,4 @@
+define case1()
+  under "43 Are Ada and Yair jointly and severally liable for the price?" if חיוב_יחד_ולחוד(@מעשה43,@1966031600)
+define case2()
+  under "44 Does section 7 make Ada jointly liable with Yair for the price?" if not (חיוב_יחד_ולחוד(@מעשה44,@1966031500))

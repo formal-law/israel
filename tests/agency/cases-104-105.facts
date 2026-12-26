@@ -1,0 +1,31 @@
+# 104
+# Use a generic subject for the established relationship. The question concerns which law governs the dispute on 24 October.
+# Use an oral grant where the form of appointment is unspecified.
+# Use authority to act in the principal’s name.
+כן שולח(מינוי104,אורה104)
+כן שלוח(מינוי104,חיים104)
+כן נושא(מינוי104,פעולה_מוסכמת104)
+כן תחילת_היחסים(מינוי104,1965102200)
+כן קיבל_עליו(מינוי104,1965102200)
+כן הרשאה_בעל_פה(מינוי104)
+כן בשם_השולח(מינוי104)
+כן פעולה_משפטית(פעולה_מוסכמת104)
+כן בר_דעת(חיים104,פעולה_מוסכמת104,1965102200)
+כן בר_דעת(חיים104,פעולה_מוסכמת104,1965102400)
+? דין_קודם(@מינוי104)
+
+# 105
+# Use a generic subject for the established relationship. The question concerns which law governs the dispute on 24 October.
+# Use an oral grant where the form of appointment is unspecified.
+# Use authority to act in the principal’s name.
+כן שולח(מינוי105,אורה105)
+כן שלוח(מינוי105,חיים105)
+כן נושא(מינוי105,פעולה_מוסכמת105)
+כן תחילת_היחסים(מינוי105,1965102300)
+כן קיבל_עליו(מינוי105,1965102300)
+כן הרשאה_בעל_פה(מינוי105)
+כן בשם_השולח(מינוי105)
+כן פעולה_משפטית(פעולה_מוסכמת105)
+כן בר_דעת(חיים105,פעולה_מוסכמת105,1965102300)
+כן בר_דעת(חיים105,פעולה_מוסכמת105,1965102400)
+? דין_קודם(@מינוי105)

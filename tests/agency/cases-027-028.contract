@@ -1,0 +1,4 @@
+define case1()
+  under "27 May Leah hire storage despite the restriction?" if מותר_לבצע(@מעשה27,@1966030800)
+define case2()
+  under "28 May Leah hire storage despite the restriction?" if not (מותר_לבצע(@מעשה28,@1966030800))

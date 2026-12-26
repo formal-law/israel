@@ -1,0 +1,2 @@
+define case1()
+  under "101 Does this Act displace the special writing requirement?" if not (not שמירת_דין_מיוחד(@מינוי101,@דרישת_כתב101,@1966032600))

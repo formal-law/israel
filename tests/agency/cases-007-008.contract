@@ -1,0 +1,4 @@
+define case1()
+  under "7 Is Dan authorized to bid for Tamar?" if נוצרה_שליחות(@מינוי7,@1966030200)
+define case2()
+  under "8 Is Tamar bound to pay the price?" if מחייב_את_השולח(@מעשה8,@1966030400)

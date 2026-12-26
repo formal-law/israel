@@ -1,0 +1,4 @@
+define case1()
+  under "95 May Ezra appoint Chen as subagent?" if מותר_למנות_משנה(@משימה95,@חן95,@1966032400)
+define case2()
+  under "96 May Ezra make this appointment without delegation authority?" if מותר_למנות_משנה(@משימה96,@חן96,@1966032400)

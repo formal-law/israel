@@ -1,0 +1,2 @@
+define case1()
+  under "75 May Ofra retain the certificate under section 12 to secure the loan?" if not (עכבון(@קבלת_תעודה75,@תעודה75,@הלוואה75,@1966032101))

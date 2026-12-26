@@ -1,0 +1,4 @@
+define case1()
+  under "5 Does Tamar's notice to Uri confer the agency?" if נוצרה_שליחות(@מינוי5,@1966030200)
+define case2()
+  under "6 Is Dan authorized to bid for Tamar?" if נוצרה_שליחות(@מינוי6,@1966030200)

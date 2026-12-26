@@ -1,0 +1,4 @@
+define case1()
+  under "3 Can this act be the subject of agency?" if not (ניתנת_לשליחות(@פעולה_אישית3))
+define case2()
+  under "4 Can this act be the subject of agency?" if not (ניתנת_לשליחות(@פעולה_אישית4))

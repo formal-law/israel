@@ -1,0 +1,4 @@
+define case1()
+  under "45 Does the right to delivery initially belong to Ada alone?" if מזכה_את_השלוח(@מעשה45,@1966031500) and not זכות_השולח(@מעשה45,@מסירת_צמר45,@1966031500)
+define case2()
+  under "46 May Yair adopt the delivery right?" if רשאי_לאמץ(@מעשה46,@מסירת_צמר46,@1966031600)

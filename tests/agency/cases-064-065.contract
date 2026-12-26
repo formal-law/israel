@@ -1,0 +1,4 @@
+define case1()
+  under "64 May Eitan cancel the sale under section 9(b)?" if not (רשאי_לבטל(@עסקה64,@1966031901))
+define case2()
+  under "65 Is Eitan entitled to the remedies for breach of contract against Sara?" if תרופות_חוזיות(@סטייה65,@1966031901)

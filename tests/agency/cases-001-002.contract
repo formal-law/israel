@@ -1,0 +1,4 @@
+define case1()
+  under "1 Has Tamar conferred an agency on Dan?" if נוצרה_שליחות(@מינוי1,@1966030200)
+define case2()
+  under "2 Has Tamar conferred an agency on Dan?" if not (נוצרה_שליחות(@מינוי2,@1966030200))

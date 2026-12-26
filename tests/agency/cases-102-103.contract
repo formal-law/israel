@@ -1,0 +1,4 @@
+define case1()
+  under "102 Is that repeal in force on 22 October?" if not (בוטל_הספר_האחד_עשר(@1965102200))
+define case2()
+  under "103 Is that repeal in force on 23 October?" if בוטל_הספר_האחד_עשר(@1965102300)

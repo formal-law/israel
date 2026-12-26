@@ -1,0 +1,2 @@
+define case1()
+  under "69 Is Nili entitled to the rebate?" if מגיע_לשולח(@הנחה69,@1966032001)

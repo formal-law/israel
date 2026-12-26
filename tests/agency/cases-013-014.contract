@@ -1,0 +1,4 @@
+define case1()
+  under "13 May Uri still refuse recognition for want of documentation under section 3(b)?" if not (רשאי_לסרב_להכיר(@מעשה13,@אורי13,@1966030500))
+define case2()
+  under "14 (disputed) May Uri still refuse recognition under section 3(b)?" if not (רשאי_לסרב_להכיר(@מעשה14,@אורי14,@1966030500))

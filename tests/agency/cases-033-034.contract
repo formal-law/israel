@@ -1,0 +1,4 @@
+define case1()
+  under "33 Does section 6(a) protect Tal's right from the effects of approval?" if not (נמנעת_פגיעה(@מעשה33,@רכישת_זכות33,@1966031300))
+define case2()
+  under "34 Does section 6(a) protect Tal's right from the effects of approval?" if not (נמנעת_פגיעה(@מעשה34,@רכישת_זכות34,@1966031200))

@@ -1,0 +1,2 @@
+define case1()
+  under "72 Does Nili owe Ofra an indemnity for the carrier obligation?" if חייב_לשפות(@מוביל72,@1966032000)

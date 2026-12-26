@@ -1,0 +1,36 @@
+# Written by tools/cases.py from cases-075-075.facts. Change that file.
+סוג אדם = נילי75, עפרה75
+סוג אירוע = קבלת_תעודה75
+סוג דין = אין
+סוג הרשאה = אין
+סוג זכות = אין
+סוג זמן = 1966032101, 1966030100, 1966032100
+סוג חוב = הלוואה75
+סוג כוונה = אין
+סוג כסף = 0
+סוג מידע = אין
+סוג מינוי = מינוי75
+סוג מעשה = אין
+סוג נכס = תעודה75
+סוג פעולה = רכישת_שטיח75
+סוג רכישה = אין
+סוג תשלום = אין
+
+# 75
+# Use an oral grant where the form of appointment is unspecified.
+# Use authority to act in the principal’s stead for the purchase.
+כן שולח(מינוי75,נילי75)
+כן שלוח(מינוי75,עפרה75)
+כן נושא(מינוי75,רכישת_שטיח75)
+כן תחילת_היחסים(מינוי75,1966030100)
+כן קיבל_עליו(מינוי75,1966030100)
+כן הרשאה_בעל_פה(מינוי75)
+כן במקום_השולח(מינוי75)
+כן פעולה_משפטית(רכישת_שטיח75)
+כן בר_דעת(עפרה75,רכישת_שטיח75,1966030100)
+# Use the start of 21 March for the earlier receipt and any accrued debt, followed by the demand on that day.
+כן אירע(קבלת_תעודה75,מינוי75,1966032100)
+כן נכס_עקב_השליחות(קבלת_תעודה75,תעודה75)
+כן מסמך_הנוגע_לנושא(קבלת_תעודה75,תעודה75)
+כן עקב_השליחות(קבלת_תעודה75)
+# The personal loan owed to Ofra has no agency source. Declare the debt without linking it to the mandate.

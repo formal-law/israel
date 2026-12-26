@@ -1,0 +1,4 @@
+define case1()
+  under "41 May Cedar's approval prejudice Tal's right?" if not (not נמנעת_פגיעה(@מעשה41,@רכישת_זכות41,@1966031600))
+define case2()
+  under "42 Are Ada and Yair jointly and severally liable for the price?" if חיוב_יחד_ולחוד(@מעשה42,@1966031500)

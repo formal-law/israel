@@ -1,0 +1,4 @@
+define case1()
+  under "51 Must Sara disclose the higher offer to Eitan?" if חייב_לגלות(@קבלת_הצעה51,@הצעה_גבוהה51,@1966031700)
+define case2()
+  under "52 Must Sara deliver the inspection report to Eitan?" if חייב_למסור(@קבלת_דוח52,@דוח_בדיקה52,@1966031700)

@@ -1,0 +1,4 @@
+define case1()
+  under "21 Is the tribunal appearance authorized?" if מותר_לבצע(@מעשה21,@1966030700)
+define case2()
+  under "22 Does Leah have authority to appear before the arbitrator?" if not (מותר_לבצע(@מעשה22,@1966030700))

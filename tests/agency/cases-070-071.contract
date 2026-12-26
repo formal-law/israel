@@ -1,0 +1,4 @@
+define case1()
+  under "70 Must Nili reimburse the delivery charge?" if חייב_לשפות(@הובלה70,@1966032000)
+define case2()
+  under "71 Must Nili reimburse the luxury wrapping charge under section 11?" if not (חייב_לשפות(@עטיפה71,@1966032000))

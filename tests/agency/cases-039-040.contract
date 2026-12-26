@@ -1,0 +1,4 @@
+define case1()
+  under "39 May Eli claim his loss from Gil upon withdrawal under section 6(b)?" if not (תביעת_נזק_מהשלוח(@מעשה39,@1966031100))
+define case2()
+  under "40 Can Cedar ratify this pre-incorporation purchase with retrospective effect?" if אישור_למפרע(@מעשה40,@1966031600)

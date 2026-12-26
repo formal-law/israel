@@ -1,0 +1,4 @@
+define case1()
+  under "23 May Leah conclude that compromise under the authority given?" if not (מותר_לבצע(@מעשה23,@1966030700))
+define case2()
+  under "24 Is the waiver within the general authority?" if not (בגדר_ההרשאה(@מעשה24))

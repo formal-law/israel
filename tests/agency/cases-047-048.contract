@@ -1,0 +1,4 @@
+define case1()
+  under "47 May Yair adopt Ada's delivery right on 16 March?" if not (רשאי_לאמץ(@מעשה47,@מסירת_צמר47,@1966031600))
+define case2()
+  under "48 May Yair adopt this appraisal right on 16 March?" if not (רשאי_לאמץ(@מעשה48,@הערכה_אישית48,@1966031600))

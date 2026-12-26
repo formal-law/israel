@@ -1,0 +1,4 @@
+define case1()
+  under "37 On 13 March may Eli still elect to treat Gil as his contracting party?" if not (ברירה_לצד(@מעשה37,@1966031300))
+define case2()
+  under "38 May Eli claim his loss from Gil upon withdrawal?" if תביעת_נזק_מהשלוח(@מעשה38,@1966031100)

@@ -1,0 +1,4 @@
+define case1()
+  under "35 Does section 6(a) protect Tal's right from the effects of approval?" if not (נמנעת_פגיעה(@מעשה35,@רכישת_זכות35,@1966031200))
+define case2()
+  under "36 On 11 March may Eli still treat Gil as his contracting party?" if ברירה_לצד(@מעשה36,@1966031100)

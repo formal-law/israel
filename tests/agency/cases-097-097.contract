@@ -1,0 +1,2 @@
+define case1()
+  under "97 Are Ron and Gal presumed to have to act together?" if חזקה_לפעול_יחד(@מינוי_א97,@1966032500) and חזקה_לפעול_יחד(@מינוי_ב97,@1966032500)

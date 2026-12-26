@@ -1,0 +1,2 @@
+define case1()
+  under "66 May Eitan cancel the sale under section 9(b)?" if not (רשאי_לבטל(@עסקה66,@1966031901))

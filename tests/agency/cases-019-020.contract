@@ -1,0 +1,4 @@
+define case1()
+  under "19 Does the shipping authority cover hiring the van?" if not (בגדר_ההרשאה(@מעשה19))
+define case2()
+  under "20 Does the general authority cover the court proceedings?" if not (בגדר_ההרשאה(@מעשה20))

@@ -1,0 +1,2 @@
+define case1()
+  under "100 Is Ron presumed by section 17(b) to have to act under both principals' authority together?" if not (חזקה_מכוח_כולם(@מינוי_א100,@1966032500) and חזקה_מכוח_כולם(@מינוי_ב100,@1966032500))

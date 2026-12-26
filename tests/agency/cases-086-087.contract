@@ -1,0 +1,4 @@
+define case1()
+  under "86 Does Zev's death end the agency under section 14?" if not (הסתיימה(@מינוי86,@1966032200))
+define case2()
+  under "87 Does Zev's death end the agency under section 14?" if הסתיימה(@מינוי87,@1966032200)

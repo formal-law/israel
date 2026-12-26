@@ -1,0 +1,2 @@
+define case1()
+  under "98 Are Ron and Gal presumed by section 17(a) to have to act together?" if not (חזקה_לפעול_יחד(@מינוי_א98,@1966032500) and חזקה_לפעול_יחד(@מינוי_ב98,@1966032500))

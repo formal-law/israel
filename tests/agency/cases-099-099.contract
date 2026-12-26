@@ -1,0 +1,2 @@
+define case1()
+  under "99 Is Ron presumed to have to act under both principals' authority together?" if חזקה_מכוח_כולם(@מינוי_א99,@1966032500) and חזקה_מכוח_כולם(@מינוי_ב99,@1966032500)

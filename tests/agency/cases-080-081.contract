@@ -1,0 +1,4 @@
+define case1()
+  under "80 Does Aya's own cancellation end this agency?" if הסתיימה(@מינוי80,@1966032200)
+define case2()
+  under "81 Does Zev's death terminate the agency?" if הסתיימה(@מינוי81,@1966032200)

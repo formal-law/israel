@@ -1,0 +1,4 @@
+define case1()
+  under "31 Does Ora's approval operate as authority from 9 March?" if אישור_למפרע(@מעשה31,@1966031200)
+define case2()
+  under "32 Does section 6(a) protect Tal's right from the effects of approval?" if נמנעת_פגיעה(@מעשה32,@רכישת_זכות32,@1966031200)

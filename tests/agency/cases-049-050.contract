@@ -1,0 +1,4 @@
+define case1()
+  under "49 May Yair adopt the delivery right on 16 March?" if not (רשאי_לאמץ(@מעשה49,@מסירת_צמר49,@1966031600))
+define case2()
+  under "50 Must Sara comply with the garage instruction?" if חובת_שלוח(@מינוי50,@ציות,@1966031700)

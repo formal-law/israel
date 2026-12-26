@@ -1,0 +1,2 @@
+define case1()
+  under "56 Does representing both violate section 8(2)?" if not (הפרת_חובה(@ייצוג_איתן56,@ריבוי) or הפרת_חובה(@ייצוג_ליאור56,@ריבוי))

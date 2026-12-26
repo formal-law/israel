@@ -1,0 +1,4 @@
+define case1()
+  under "62 May Eitan cancel the sale to Lev?" if רשאי_לבטל(@עסקה62,@1966031901)
+define case2()
+  under "63 May Eitan also claim those 100 pounds in damages from Lev?" if תביעה_מהצד(@עסקה63,@תשלום_סודי63,@100,@1966031901)
