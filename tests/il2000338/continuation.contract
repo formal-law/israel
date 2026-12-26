@@ -1,0 +1,6 @@
+define case1()
+  under "A complaint filed during a valid extension keeps this restriction alive until final disposition" if הגבלה_בתוקף(@ת,@תנאים,@מקצוע,@2024020100)
+define case2()
+  under "A complaint filed during a valid extension keeps this restriction alive until final disposition (2)" if הגבלה_בתוקף(@ת,@תנאים,@מקצוע,@2024080100)
+define case3()
+  under "A complaint filed during a valid extension keeps this restriction alive until final disposition (3)" if not (הגבלה_בתוקף(@ת,@תנאים,@מקצוע,@2024080101))
