@@ -1,6 +1,6 @@
 # Operation of Vehicles (Engines and Fuel)
 
-**First approximation** by a language model. Ten records with 80 author
+**First approximation** by a language model. Eleven records with 91 author
 checks, including migrated controls. No lawyer has reviewed the draft.
 At `1a55bdb5` the refrigerator safety example informed the distinction
 between tank condition, the sale prohibition and an actual sale. The
@@ -67,6 +67,11 @@ separate enforcement powers.
   cited in §12. Repeated reviews and conditions attached to orders need
   additional facts.
 * **§§14–16.** An authorized demand and authorized entry are distinct.
+  The [§14 author sample](demand.facts) tests authority at demand and
+  tracks each item until the addressee responds to the requester. Use a
+  separate demand for each item. Showing a licence, permit or approval
+  suffices. Other documents require delivery. Record access for inspections.
+  §7(c) tests the duty at refusal. Withdrawal is outside this sample.
   The imported search rules remain external. The claimant bears the
   burden of proving a permit, exemption or concession.
 * **§§17–21.** Test original commencement on 29 December 1960, repeal
