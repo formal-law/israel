@@ -1,4 +1,4 @@
 define case1()
   under "36 Does this Act place the Minister of Defence in charge of implementation?" if ממונה_על_הביצוע(@שר_הבטחון,@1965091000)
 define case2()
-  under "37 Does this Act place the Knesset Labour Committee in charge of implementation?" if not (ממונה_על_הביצוע(@גורם_אחר,@1965091000))
+  under "37 Does this Act place the Knesset Labour Committee in charge of implementation?" if not (ממונה_על_הביצוע(@ועדת_העבודה_של_הכנסת,@1965091000))

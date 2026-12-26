@@ -1,0 +1,2 @@
+define case1()
+  under "13 Does the Act give Yael the treatment of a disabled member of the Israel Defence Forces?" if across some record (some a:פעולה (דין_נכה_צבא_הגנה_לישראל(@יעל13,a,@פגיעה13,@1965091002))) and across some record (not (some a:פעולה (דין_נכה_צבא_הגנה_לישראל(@יעל13,a,@פגיעה13,@1965091002))))

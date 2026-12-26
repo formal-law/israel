@@ -1,13 +1,16 @@
 # Written by tools/cases.py from cases-021-023.facts. Change that file.
 סוג אדם = יעל21, דן21, יעל22, דן22, יעל23, דן23
-סוג מועד = 1965091000, 1965091002, 1965091001
+סוג חילוץ = אין
+סוג מועד = 1965091001, 1965091000, 1965091002
 סוג נוסח = אין
 סוג פגיעה = פגיעה21, פגיעה22, פגיעה23
-סוג פעולה = הצלה21, הצלה22, הצלה23
+סוג פעולה = סירה21, הצלה21, סירה22, הצלה22, סירה23, הצלה23
+סוג תכלית = אין
 
 # 21
 # At dusk (01) Yael recovered an empty boat. No one needed protection then. This alone caused the disability.
 # The boat recovery has no protected person. Use 02 for the same-day onset after the two activities.
+כן אירוע_אחר(סירה21,יעל21,1965091001)
 כן פעל_להצלת(הצלה21,יעל21,דן21,1965091000)
 כן סכנת_קיפוח_חיים(דן21,הצלה21)
 כן חייל_לפי_חוק_הנכים(יעל21,הצלה21)
@@ -16,10 +19,12 @@
 כן נפגע(יעל21,פגיעה21,1965091002)
 כן נכות_לפי_חוק_הנכים(פגיעה21)
 לא הפגיעה_עקב_הפעולה(פגיעה21,הצלה21)
+כן הפגיעה_עקב_הפעולה(פגיעה21,סירה21)
 
 # 22
 # At noon (00) Yael recovered an empty boat. No one needed protection then. This alone caused the disability.
 # The boat recovery has no protected person. Use 02 for the same-day onset after the two activities.
+כן אירוע_אחר(סירה22,יעל22,1965091000)
 כן פעל_להצלת(הצלה22,יעל22,דן22,1965091001)
 כן סכנת_קיפוח_חיים(דן22,הצלה22)
 כן חייל_לפי_חוק_הנכים(יעל22,הצלה22)
@@ -28,10 +33,12 @@
 כן נפגע(יעל22,פגיעה22,1965091002)
 כן נכות_לפי_חוק_הנכים(פגיעה22)
 לא הפגיעה_עקב_הפעולה(פגיעה22,הצלה22)
+כן הפגיעה_עקב_הפעולה(פגיעה22,סירה22)
 
 # 23
 # At noon (00) Yael recovered an empty boat. No one needed protection then. Saving Dan at dusk alone caused the disability.
 # The boat recovery has no protected person. Use 02 for the same-day onset after the two activities.
+כן אירוע_אחר(סירה23,יעל23,1965091000)
 כן פעל_להצלת(הצלה23,יעל23,דן23,1965091001)
 כן סכנת_קיפוח_חיים(דן23,הצלה23)
 כן חייל_לפי_חוק_הנכים(יעל23,הצלה23)
@@ -40,3 +47,4 @@
 כן נפגע(יעל23,פגיעה23,1965091002)
 כן נכות_לפי_חוק_הנכים(פגיעה23)
 כן הפגיעה_עקב_הפעולה(פגיעה23,הצלה23)
+לא הפגיעה_עקב_הפעולה(פגיעה23,סירה23)

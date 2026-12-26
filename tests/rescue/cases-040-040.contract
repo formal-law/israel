@@ -1,0 +1,2 @@
+define case1()
+  under "40 Does this omission alone breach a duty under the Act to make such a regulation?" if not (סירוב_בניגוד_לחובה(@שר_הבטחון,@ניהול_רישומים,@1965091000))

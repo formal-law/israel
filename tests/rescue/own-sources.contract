@@ -1,0 +1,6 @@
+define case1()
+  under "A checked empty list, an unknown classification and a covered act are distinct" if not (נסיבות_מוכרות(@א,@1965080200))
+define case2()
+  under "A checked empty list, an unknown classification and a covered act are distinct (2)" if across some record (נסיבות_מוכרות(@ב,@1965080201)) and across some record (not (נסיבות_מוכרות(@ב,@1965080201)))
+define case3()
+  under "A checked empty list, an unknown classification and a covered act are distinct (3)" if נסיבות_מוכרות(@ג,@1965080202)

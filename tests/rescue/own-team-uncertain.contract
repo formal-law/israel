@@ -1,0 +1,8 @@
+define case1()
+  under "Two soldiers act at once for the same target, but their joint operation is uncertain" if across some record (דין_נכה_צבא_הגנה_לישראל(@דן,@משיכה,@יד,@1970040101)) and across some record (not (דין_נכה_צבא_הגנה_לישראל(@דן,@משיכה,@יד,@1970040101)))
+define case2()
+  under "Two soldiers act at once for the same target, but their joint operation is uncertain (2)" if across some record (דין_חייל_שנספה_במערכה(@דן,@משיכה,@1970040102)) and across some record (not (דין_חייל_שנספה_במערכה(@דן,@משיכה,@1970040102)))
+define case3()
+  under "Two soldiers act at once for the same target, but their joint operation is uncertain (3)" if not במסגרת_חילוץ(@משייה,@אחד) or (דין_נכה_צבא_הגנה_לישראל(@דן,@משיכה,@יד,@1970040101) and דין_חייל_שנספה_במערכה(@דן,@משיכה,@1970040102))
+define case4()
+  under "Two soldiers act at once for the same target, but their joint operation is uncertain (4)" if במסגרת_חילוץ(@משייה,@אחד) or not (דין_נכה_צבא_הגנה_לישראל(@דן,@משיכה,@יד,@1970040101) or דין_חייל_שנספה_במערכה(@דן,@משיכה,@1970040102))

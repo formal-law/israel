@@ -1,9 +1,11 @@
 # Written by tools/cases.py from cases-035-035.facts. Change that file.
 סוג אדם = אין
+סוג חילוץ = אין
 סוג מועד = 1965091000, 1965091001
 סוג נוסח = נוסח35
 סוג פגיעה = אין
 סוג פעולה = אין
+סוג תכלית = אין
 
 # 35
 # Use 10 September 1965 for undated post-commencement events.

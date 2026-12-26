@@ -1,0 +1,2 @@
+define case1()
+  under "10 Does Yael qualify for treatment as a disabled member of the Israel Defence Forces?" if across some record (דין_נכה_צבא_הגנה_לישראל(@יעל10,@הצלה10,@פגיעה10,@1965091001)) and across some record (not (דין_נכה_צבא_הגנה_לישראל(@יעל10,@הצלה10,@פגיעה10,@1965091001)))

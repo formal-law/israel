@@ -1,8 +1,0 @@
-define case1()
-  under "10 Does Yael qualify for treatment as a disabled member of the Israel Defence Forces?" if across some record (דין_נכה_צבא_הגנה_לישראל(@יעל10,@הצלה10,@פגיעה10,@1965091001)) and across some record (not (דין_נכה_צבא_הגנה_לישראל(@יעל10,@הצלה10,@פגיעה10,@1965091001)))
-define case2()
-  under "11 Does the Act give Yael the treatment of a disabled member of the Israel Defence Forces?" if not (דין_נכה_צבא_הגנה_לישראל(@יעל11,@הצלה11,@פגיעה11,@1965091001))
-define case3()
-  under "12 Does the Act give Yael the treatment of a disabled member of the Israel Defence Forces?" if not (דין_נכה_צבא_הגנה_לישראל(@יעל12,@הצלה12,@פגיעה12,@1965091001))
-define case4()
-  under "13 Does the Act give Yael the treatment of a disabled member of the Israel Defence Forces?" if across some record (דין_נכה_צבא_הגנה_לישראל(@יעל13,@הצלה13,@פגיעה13,@1965091001)) and across some record (not (דין_נכה_צבא_הגנה_לישראל(@יעל13,@הצלה13,@פגיעה13,@1965091001)))

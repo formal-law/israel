@@ -1,0 +1,8 @@
+define case1()
+  under "Same target on another occasion and another target on the same occasion" if not (חלק_מאותה_הצלה(@שחייה,@הרמה,@1971111002))
+define case2()
+  under "Same target on another occasion and another target on the same occasion (2)" if not (חלק_מאותה_הצלה(@שחייה,@הנפה,@1971111002))
+define case3()
+  under "Same target on another occasion and another target on the same occasion (3)" if not (דין_נכה_צבא_הגנה_לישראל(@רות,@שחייה,@כתף,@1971111002))
+define case4()
+  under "Same target on another occasion and another target on the same occasion (4)" if not (דין_חייל_שנספה_במערכה(@רות,@שחייה,@1971111003))

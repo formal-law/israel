@@ -1,0 +1,18 @@
+# Written by tools/cases.py from own-powers.facts. Change that file.
+סוג אדם = אין
+סוג חילוץ = אין
+סוג מועד = 1965073199, 1965080100
+סוג נוסח = טפסים, תעבורה, ספק
+סוג פגיעה = אין
+סוג פעולה = אין
+סוג תכלית = אין
+
+# Implementation and the general power at publication
+
+# General implementation, unrelated subject, and an uncertain special purpose
+כן לביצוע_חוק_זה(טפסים)
+לא קובע_נסיבות_הצלה(טפסים)
+לא לביצוע_חוק_זה(תעבורה)
+לא קובע_נסיבות_הצלה(תעבורה)
+כן אישר(ועדת_העבודה_של_הכנסת,תעבורה,1965080100)
+כן לביצוע_חוק_זה(ספק)

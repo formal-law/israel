@@ -1,9 +1,12 @@
 # Written by tools/cases.py from cases-041-041.facts. Change that file.
 סוג אדם = אין
+סוג חילוץ = אין
 סוג מועד = 1965091000
 סוג נוסח = אין
 סוג פגיעה = אין
 סוג פעולה = אין
+סוג תכלית = אין
 
 # 41
 # Use 10 September 1965 for undated post-commencement events.
+כן סירב_להסדיר(שר_הבטחון,נסיבות_הצלה,1965091000)

@@ -1,9 +1,11 @@
 # Written by tools/cases.py from cases-003-004.facts. Change that file.
 סוג אדם = יעל3, דן3, יעל4, דן4
+סוג חילוץ = אין
 סוג מועד = 1965091000, 1965091001
 סוג נוסח = אין
 סוג פגיעה = פגיעה3, פגיעה4
 סוג פעולה = הצלה3, הצלה4
+סוג תכלית = שיקום, תגמול_כספי
 
 # 3
 # Rehabilitation. Absent a later assessment date, assess once the disability has arisen.

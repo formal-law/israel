@@ -1,0 +1,15 @@
+# Written by tools/cases.py from own-findings.facts. Change that file.
+סוג אדם = אור, חן
+סוג חילוץ = אין
+סוג מועד = 1970010100, 1970010101
+סוג נוסח = אין
+סוג פגיעה = ליקוי
+סוג פעולה = הגנה
+סוג תכלית = אין
+
+# The omitted danger, soldier status, disability and causation findings remain live independently
+כן פעל_להצלת(הגנה,אור,חן,1970010100)
+כן נסיבות_מוכרות_בתקנות_החלות(הגנה)
+כן נפגע(אור,ליקוי,1970010100)
+כן נפטר(אור,1970010101)
+כן הקריב_חייו(אור,הגנה)

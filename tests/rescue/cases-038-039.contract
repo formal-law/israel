@@ -1,4 +1,4 @@
 define case1()
   under "38 Does this Act empower the Minister to make this regulation without that approval?" if רשאי_לקבוע(@שר_הבטחון,@רישום38,@תקנות,@1965091000)
 define case2()
-  under "39 Does this Act empower the Minister to make this regulation without that approval?" if not (רשאי_לקבוע(@שר_אחר,@רישום39,@תקנות,@1965091000))
+  under "39 Does this Act empower the Minister to make this regulation without that approval?" if not (רשאי_לקבוע(@שר_העבודה,@רישום39,@תקנות,@1965091000))
