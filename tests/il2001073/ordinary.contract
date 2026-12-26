@@ -1,0 +1,8 @@
+define case1()
+  under "Ordinary deletion window from a month end and a prior deletion" if מחיקה_במועד(@א,@19770831)
+define case2()
+  under "Ordinary deletion window from a month end and a prior deletion (2)" if not (מחיקה_במועד(@ב,@19770831))
+define case3()
+  under "Ordinary deletion window from a month end and a prior deletion (3)" if מחיקה_במועד(@ג,@19780228)
+define case4()
+  under "Ordinary deletion window from a month end and a prior deletion (4)" if not (מחיקה_במועד(@ד,@19780301))
