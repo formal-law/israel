@@ -3,7 +3,7 @@
 סוג הוצאה = אין
 סוג חוב = אין
 סוג מלון = inn
-סוג נזק = tear
+סוג נזק = tear, stain, dust
 סוג נכס = coat
 סוג עניין = שמירה, אחריות, תביעה, השבה, פעולה, שיפוי, עכבון, קיזוז
 סוג פיצוי = אין
@@ -23,3 +23,14 @@
 כן מסר(clerk,coat,guest,20240102)
 כן אבדן_או_נזק(tear,coat)
 כן אירע(tear,20240103)
+
+# 7,12(b) The guest had already left with it earlier that day
+כן אבדן_או_נזק(stain,coat)
+כן אירע(stain,20240102)
+כן אחרי_ההחזרה(clerk,stain)
+
+# 7,12 The same handback with the sequence recorded for the hotelier
+כן אבדן_או_נזק(dust,coat)
+כן אירע(dust,20240102)
+כן אחרי_ההחזרה(host,dust)
+כן ברשלנות(dust,clerk)

@@ -15,3 +15,19 @@
 ? yes: שומר_משנה(@clerk,@host,@coat,@20240102)
 ? no: שומר(@clerk,@coat,@20240103)
 ? no: אחראי(@clerk,@guest,@tear)
+
+## 7,12(b) The guest had already left with it earlier that day
+כן אבדן_או_נזק(stain,coat)
+כן אירע(stain,20240102)
+כן אחרי_ההחזרה(clerk,stain)
+? no: אחראי(@host,@guest,@stain)
+? no: אחראי(@clerk,@guest,@stain)
+
+## 7,12 The same handback with the sequence recorded for the hotelier
+כן אבדן_או_נזק(dust,coat)
+כן אירע(dust,20240102)
+כן אחרי_ההחזרה(host,dust)
+כן ברשלנות(dust,clerk)
+? no: אחראי(@host,@guest,@dust)
+? no: אחראי(@clerk,@host,@dust)
+? no: אחראי(@clerk,@guest,@dust)

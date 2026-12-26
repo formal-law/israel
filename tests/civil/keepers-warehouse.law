@@ -3,7 +3,7 @@
 סוג הוצאה = אין
 סוג חוב = אין
 סוג מלון = אין
-סוג נזק = scratch, dent, chip
+סוג נזק = scratch, dent, chip, stain
 סוג נכס = piano
 סוג עניין = שמירה, אחריות, תביעה, השבה, פעולה, שיפוי, עכבון, קיזוז
 סוג פיצוי = אין
@@ -21,14 +21,17 @@
 כן לא_קיבל(owner,piano,keeper,20240201)
 כן פעל_בתום_לב_לפי_הוראות_בית_המשפט(keeper,piano,20240301)
 כן מסר(keeper,piano,warehouse,20240301)
+כן הפקדה_לפי_צו(keeper,piano,warehouse,20240301)
 כן תחילת_השמירה(warehouse,piano,20240301)
 כן מחזיק_בשביל(warehouse,piano,keeper)
 כן אבדן_או_נזק(scratch,piano)
 כן אירע(scratch,20240302)
+כן נזק_במסגרת_ההוראות(keeper,scratch)
 
 # 7,11 Subsequent warehouse negligence during the ordered storage
 כן אבדן_או_נזק(dent,piano)
 כן אירע(dent,20240302)
+כן נזק_במסגרת_ההוראות(keeper,dent)
 כן ברשלנות(dent,warehouse)
 
 # 11 The keeper's own negligence after the warehouse returns the piano
@@ -36,3 +39,8 @@
 כן אבדן_או_נזק(chip,piano)
 כן אירע(chip,20240304)
 כן ברשלנות(chip,keeper)
+
+# 11 Independent fault of the keeper during the directed deposit
+כן אבדן_או_נזק(stain,piano)
+כן אירע(stain,20240302)
+כן ברשלנות(stain,keeper)
