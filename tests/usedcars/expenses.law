@@ -9,7 +9,7 @@
 סוג רגע = 1, 2, 3, 4
 סוג רכב = car
 סוג שנים = 7
-סוג תאריך = 20180504, 20180505, 20190505, 20200505
+סוג תאריך = 20180504, 20180505, 20190505, 20200505, 20200504
 סוג תקנות = אין
 סוג תשלום = postage, copy
 
@@ -40,3 +40,6 @@
 כן מחזיק(insurer,payout,20180505)
 כן מחזיק(insurer,payout,20200505)
 כן בעד_הוצאות_מסירה(copy,payout,insurer,second,4)
+
+# 2(b) Under the chosen reading an eligible buyer pays for planned supply on the agreed day
+כן מחזיק(garage,photo,20200504)

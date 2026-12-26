@@ -1,0 +1,25 @@
+# Written by tools/cases.py from age.facts. Change that file.
+סוג אדם = shop, other
+סוג טופס = אין
+סוג מבחן = אין
+סוג מידע = photo
+סוג עסקה = אין
+סוג פגיעה = אין
+סוג קילומטרים = אין
+סוג רגע = 1
+סוג רכב = car
+סוג שנים = 7
+סוג תאריך = 20120101, 20220501, 20220502, 20220503, 20290501
+סוג תקנות = אין
+סוג תשלום = אין
+
+# 3(a) A later finding bounds the age of the same photo in one garage
+כן יום_המועד(1,20120101)
+כן מוסך(shop)
+כן מוסך(other)
+כן תוקן_או_טופל(car,shop,1)
+כן תוקן_או_טופל(car,other,1)
+כן מעיד_על_מצב(photo,car)
+כן מחזיק(shop,photo,20220501)
+כן מחזיק(other,photo,20220501)
+לא חלפו_שבע_שנים_מהגעת_המידע(shop,photo,20220502)

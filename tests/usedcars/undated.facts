@@ -1,0 +1,27 @@
+## 3(b) Seven years had already passed when the insurer still held the payout advice
+סוג שנים = 7
+כן יום_המועד(1,20140101)
+כן יום_המועד(2,20220604)
+כן מבטח_לפי_חוק_הפיקוח(company)
+כן ביטח(company,car,1)
+כן סכום_תגמולים(advice,car)
+כן מחזיק(company,advice,20220601)
+כן חלפו_שבע_שנים_מהגעת_המידע(company,advice,20220601)
+? no: עדיין_חייב_לשמור(@company,@advice,@20220601)
+? no: עדיין_חייב_לשמור(@company,@advice,@20220602)
+
+## 3(b) A second delivery of the same item starts another period
+כן מסר_מידע(broker,advice,company,2)
+לא חלפו_שבע_שנים_מהגעת_המידע(company,advice,20220604)
+? no: עדיין_חייב_לשמור(@company,@advice,@20220603)
+? yes: עדיין_חייב_לשמור(@company,@advice,@20220604)
+? yes: עדיין_חייב_לשמור(@company,@advice,@20290603)
+? no: עדיין_חייב_לשמור(@company,@advice,@20290604)
+
+## 3(b) The age of another item is unknown and no new event concerns it
+כן פירוט_נזק_או_ירידת_ערך(report,car)
+כן מחזיק(company,report,20220601)
+? open: עדיין_חייב_לשמור(@company,@report,@20220601)
+? open: עדיין_חייב_לשמור(@company,@report,@20220604)
+? no: not עדיין_חייב_לשמור(@company,@report,@20220601) and עדיין_חייב_לשמור(@company,@report,@20220604)
+? open: עדיין_חייב_לשמור(@company,@report,@20220601) and not עדיין_חייב_לשמור(@company,@report,@20220604)

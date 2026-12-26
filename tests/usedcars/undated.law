@@ -1,0 +1,31 @@
+# Written by tools/cases.py from undated.facts. Change that file.
+סוג אדם = company, broker
+סוג טופס = אין
+סוג מבחן = אין
+סוג מידע = advice, report
+סוג עסקה = אין
+סוג פגיעה = אין
+סוג קילומטרים = אין
+סוג רגע = 1, 2
+סוג רכב = car
+סוג שנים = 7
+סוג תאריך = 20140101, 20220604, 20220601, 20220602, 20220603, 20290603, 20290604
+סוג תקנות = אין
+סוג תשלום = אין
+
+# 3(b) Seven years had already passed when the insurer still held the payout advice
+כן יום_המועד(1,20140101)
+כן יום_המועד(2,20220604)
+כן מבטח_לפי_חוק_הפיקוח(company)
+כן ביטח(company,car,1)
+כן סכום_תגמולים(advice,car)
+כן מחזיק(company,advice,20220601)
+כן חלפו_שבע_שנים_מהגעת_המידע(company,advice,20220601)
+
+# 3(b) A second delivery of the same item starts another period
+כן מסר_מידע(broker,advice,company,2)
+לא חלפו_שבע_שנים_מהגעת_המידע(company,advice,20220604)
+
+# 3(b) The age of another item is unknown and no new event concerns it
+כן פירוט_נזק_או_ירידת_ערך(report,car)
+כן מחזיק(company,report,20220601)

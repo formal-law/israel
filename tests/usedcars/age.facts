@@ -1,0 +1,17 @@
+## 3(a) A later finding bounds the age of the same photo in one garage
+סוג שנים = 7
+כן יום_המועד(1,20120101)
+כן מוסך(shop)
+כן מוסך(other)
+כן תוקן_או_טופל(car,shop,1)
+כן תוקן_או_טופל(car,other,1)
+כן מעיד_על_מצב(photo,car)
+כן מחזיק(shop,photo,20220501)
+כן מחזיק(other,photo,20220501)
+לא חלפו_שבע_שנים_מהגעת_המידע(shop,photo,20220502)
+? yes: עדיין_חייב_לשמור(@shop,@photo,@20220501)
+? yes: עדיין_חייב_לשמור(@shop,@photo,@20220502)
+? open: עדיין_חייב_לשמור(@shop,@photo,@20220503)
+? no: עדיין_חייב_לשמור(@shop,@photo,@20290501)
+? open: עדיין_חייב_לשמור(@other,@photo,@20220501)
+? no: not עדיין_חייב_לשמור(@other,@photo,@20220501) and עדיין_חייב_לשמור(@other,@photo,@20220502)

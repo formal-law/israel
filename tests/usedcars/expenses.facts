@@ -34,3 +34,8 @@
 ? yes: רשאי_לגבות(@insurer,@second,@copy,@20200505)
 ? no: רשאי_לגבות(@insurer,@first,@copy,@20200505)
 ? no: רשאי_לגבות(@insurer,@second,@copy,@20180505)
+
+## 2(b) Under the chosen reading an eligible buyer pays for planned supply on the agreed day
+כן מחזיק(garage,photo,20200504)
+? yes: זכאי_לקבל(@first,@photo,@garage,@20200504)
+? no: רשאי_לגבות(@garage,@first,@postage,@20200504)
