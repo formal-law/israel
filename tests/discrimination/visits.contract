@@ -1,0 +1,8 @@
+define case1()
+  under "The same customer is asked for ID only while wearing an army uniform" if חזקת_הפליה(@משפט,@בעלים,@דרישה)
+define case2()
+  under "A different shopper is equally available for comparison" if חזקת_הפליה(@אחרת,@בעלים,@דרישה)
+define case3()
+  under "No comparison with a different provider, product, future visit, or the very same event" if not (פנייה_להשוואה(@משפט,@זר) or פנייה_להשוואה(@משפט,@מוצר_שונה) or פנייה_להשוואה(@משפט,@מאוחר) or פנייה_להשוואה(@משפט,@דרישה))
+define case4()
+  under "Evidence of different visits must not combine" if not (חזקת_הפליה(@שגוי,@בעלים,@דרישה))

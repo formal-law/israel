@@ -1,0 +1,6 @@
+define case1()
+  under "Two sellers ask about age on one day, only the unrelated seller asks before the refusal" if not (בירור_קדם_לסירוב(@שלב) or חזקת_הפליה(@שלב,@מוכר,@סירוב))
+define case2()
+  under "The same age question from the earlier seller is proved to be on the defendant's behalf" if חזקת_הפליה(@שליחות,@מוכר,@סירוב)
+define case3()
+  under "The other seller asks twice. Only the second question was on behalf of the defendant" if not (חזקת_הפליה(@מעורב,@מוכר,@סירוב))

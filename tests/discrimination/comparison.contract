@@ -1,7 +1,7 @@
 define case1()
   under "Same circumstances, unequal refusal" if חזקת_הפליה(@שונה,@סוחר,@קניה)
 define case2()
-  under "Refusal comparator not shown to be an outsider, and victim cannot compare to self" if not (חזקת_הפליה(@חסר,@סוחר,@קניה))
+  under "Outsider status unproved for one visit, and the original visit cannot serve as its own comparison" if not (חזקת_הפליה(@חסר,@סוחר,@קניה))
 define case3()
   under "Unequal delay in the same circumstances" if חזקת_הפליה(@עיכוב,@סוחר,@קניה) and not כפל_קנס_61א3(@סוחר,@קניה)
 define case4()
