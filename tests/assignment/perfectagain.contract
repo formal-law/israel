@@ -1,0 +1,8 @@
+define case1()
+  under "An onward transfer of the accessory still needs the original creditor's signature" if חובת_שכלול(@t,@g,@2024010101) and חובת_שכלול(@t,@h,@2024010101)
+define case2()
+  under "An onward transfer of the accessory still needs the original creditor's signature (2)" if חובת_שכלול(@t,@g,@2024010102) and הכללת_נלווית(@u,@g,@2024010102)
+define case3()
+  under "An onward transfer of the accessory still needs the original creditor's signature (3)" if not (חובת_שכלול(@t,@h,@2024010102) or הכללת_נלווית(@u,@h,@2024010102))
+define case4()
+  under "An onward transfer of the accessory still needs the original creditor's signature (4)" if not (חובת_שכלול(@t,@g,@2024010103))

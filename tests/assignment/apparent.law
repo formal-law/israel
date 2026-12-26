@@ -1,0 +1,33 @@
+# Written by tools/cases.py from apparent.facts. Change that file.
+סוג אדם = A, D, B, C
+סוג הוצאה = אין
+סוג המחאה = t, u
+סוג חלק = אין
+סוג טענה = אין
+סוג כסף = 0
+סוג מועד = 2024010100, 2024010101, 2024010102, 2024010103, 2024010104, 2024010105
+סוג מושא = d
+סוג נלווית = אין
+סוג פעולה = אין
+סוג תשלום = unconfirmed, bad, full
+
+# A first transfer failed and the debtor heard only from the second assignor
+כן נושה_של(d,A)
+כן חייב_של(d,D)
+כן עסקת_זכות(t,d,A,B)
+כן בוצעה_פעולת_המחאה(t,2024010100)
+כן פגם_חיצוני(t)
+כן עסקת_זכות(u,d,B,C)
+כן בוצעה_פעולת_המחאה(u,2024010101)
+כן הודיע(B,D,u,2024010101)
+כן שילם(unconfirmed,D,C,2024010102)
+כן לפירעון(unconfirmed,d)
+
+# A's written instrument now connects both assignments
+כן הוצגה_המחאה_בכתב(A,D,t,2024010103)
+כן שילם(bad,D,C,2024010104)
+כן לפירעון(bad,d)
+כן חוסר_תום_לב(bad)
+כן שילם(full,D,C,2024010105)
+כן לפירעון(full,d)
+כן מלוא_היתרה(full)

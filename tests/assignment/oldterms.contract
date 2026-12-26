@@ -1,0 +1,8 @@
+define case1()
+  under "A restriction from the first creditor binds the third sale" if זכות_בידי_הנמחה(@two,@2024010101) and מניעה_בהסכם(@three,@2024010102)
+define case2()
+  under "A restriction from the first creditor binds the third sale (2)" if not (זכות_עבירה(@three,@2024010102) or זכות_בידי_הנמחה(@three,@2024010102))
+define case3()
+  under "A stranger did not set the terms" if not (מניעה_בהסכם(@other,@2024010103))
+define case4()
+  under "A stranger did not set the terms (2)" if זכות_בידי_הנמחה(@other,@2024010103)

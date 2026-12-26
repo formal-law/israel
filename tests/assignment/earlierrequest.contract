@@ -1,0 +1,8 @@
+define case1()
+  under "A standing demand made after a conditional assignment" if not (חובת_שכלול(@t,@g,@2024010101))
+define case2()
+  under "A standing demand made after a conditional assignment (2)" if חובת_ביצוע(@t,@g,@sign,@2024010103)
+define case3()
+  under "Another demand was withdrawn before fulfillment" if הכללת_נלווית(@t,@h,@2024010103)
+define case4()
+  under "Another demand was withdrawn before fulfillment (2)" if not (חובת_ביצוע(@t,@h,@certify,@2024010103))

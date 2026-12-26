@@ -1,0 +1,34 @@
+# Written by tools/cases.py from owners.facts. Change that file.
+סוג אדם = A, D, B, G, F
+סוג הוצאה = אין
+סוג המחאה = t
+סוג חלק = אין
+סוג טענה = אין
+סוג כסף = 0
+סוג מועד = 2024010102, 2024010100, 2024010101, 2024010103
+סוג מושא = d
+סוג נלווית = acquired, sold, first, second
+סוג פעולה = אין
+סוג תשלום = אין
+
+# The debtor now owns a pledged share provided by someone else
+כן נושה_של(d,A)
+כן חייב_של(d,D)
+כן עסקת_חבות(t,d,D,B)
+כן הסכימו_להעברת_חבות(D,B,t,2024010102)
+כן אישור_הנושה(A,t,2024010102)
+כן שעבוד(acquired,d,G,2024010100)
+כן בעל_הנכס(acquired,G)
+כן השתנתה_הבעלות(acquired,D,2024010101)
+כן השתנתה_הבעלות(acquired,G,2024010103)
+
+# A former owner's agreement cannot preserve another person's share
+כן שעבוד(sold,d,G,2024010100)
+כן בעל_הנכס(sold,D)
+כן השתנתה_הבעלות(sold,G,2024010101)
+כן הסכמה_להמחאה(D,sold,t,2024010100)
+
+# Each guarantor is responsible for a separate undertaking
+כן ערבות(first,d,G,2024010100)
+כן ערבות(second,d,F,2024010100)
+כן הסכמה_להמחאה(G,first,t,2024010101)

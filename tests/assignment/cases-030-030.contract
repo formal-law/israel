@@ -1,0 +1,2 @@
+define case1()
+  under "30 Does section 2(c) discharge Neta for paying Gal?" if across some record (הפטר(@המחאה_30,@דמי_שכירות_30,@1971050400)) and across some record (not (הפטר(@המחאה_30,@דמי_שכירות_30,@1971050400)))

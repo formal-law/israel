@@ -1,0 +1,8 @@
+define case1()
+  under "A defense that arises after assignment while the debtor is unaware" if not (הגנת_החייב(@t,@offset,@2024010100))
+define case2()
+  under "A defense that arises after assignment while the debtor is unaware (2)" if הגנת_החייב(@t,@offset,@2024010102) and הגנת_החייב(@t,@expired,@2024010101)
+define case3()
+  under "A defense that arises after assignment while the debtor is unaware (3)" if הגנת_החייב(@t,@offset,@2024010104)
+define case4()
+  under "A defense that arises after assignment while the debtor is unaware (4)" if not (הגנת_החייב(@t,@expired,@2024010103) or הגנת_החייב(@t,@after,@2024010104))

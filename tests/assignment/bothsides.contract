@@ -1,0 +1,8 @@
+define case1()
+  under "Both original parties have changed by the time of the resale" if המחאת_חבות(@sub,@2024010101) and מניעה_בהסכם(@two,@2024010102)
+define case2()
+  under "Both original parties have changed by the time of the resale (2)" if not (זכות_בידי_הנמחה(@two,@2024010102))
+define case3()
+  under "No agreement with the former creditor by an unrelated person" if not (מניעה_בהסכם(@other,@2024010103))
+define case4()
+  under "No agreement with the former creditor by an unrelated person (2)" if זכות_בידי_הנמחה(@other,@2024010103)

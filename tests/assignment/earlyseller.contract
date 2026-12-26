@@ -1,0 +1,6 @@
+define case1()
+  under "The intermediate creditor gave specific advance notice before acquiring title" if הודעת_הממחה(@u,@2024010100) and זכות_בידי_הנמחה(@u,@2024010103)
+define case2()
+  under "The intermediate creditor gave specific advance notice before acquiring title (2)" if not (הפטר(@u,@old,@2024010103))
+define case3()
+  under "The intermediate creditor gave specific advance notice before acquiring title (3)" if הפטר(@u,@new,@2024010104)
