@@ -1,0 +1,22 @@
+# Written by tools/cases.py from continuity.facts. Change that file.
+סוג אדם = Dana
+סוג ארגון = אין
+סוג הכרזה = First
+סוג חודשי_מאסר = 12, 3
+סוג חפץ = אין
+סוג מועד = 202601010000, 202612010000
+סוג מספר = 0
+סוג מעשה = Failure
+סוג מקום = אין
+סוג סגירה = אין
+סוג פעולה = אין
+סוג פריט_לבוש = אין
+סוג צו = אין
+סוג רשות = אין
+סוג שטח = Port
+סוג תאריך = 20240101
+
+# 24(b) A start alone cannot establish continued effect eleven months later
+כן תחילת_תוקף_לפי_9ג(First,Port,202601010000)
+כן מעשה_בשטח(Dana,Failure,Port,202612010000)
+כן עבר_על_דין(Dana,Failure,תקנה_לפי_החוק)

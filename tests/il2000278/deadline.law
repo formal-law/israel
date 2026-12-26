@@ -1,0 +1,35 @@
+# Written by tools/cases.py from deadline.facts. Change that file.
+סוג אדם = Dana
+סוג ארגון = אין
+סוג הכרזה = אין
+סוג חודשי_מאסר = 0
+סוג חפץ = Gas
+סוג מועד = 10, 900, 100, 950, 920
+סוג מספר = 0
+סוג מעשה = Unsure, Early, Due, Established
+סוג מקום = אין
+סוג סגירה = אין
+סוג פעולה = אין
+סוג פריט_לבוש = אין
+סוג צו = Notice
+סוג רשות = אין
+סוג שטח = Port
+סוג תאריך = 20240101
+
+# 24(b)(1) An order without an express deadline may still be breached
+כן ניתן_צו(Notice,Dana,Gas,10)
+כן לפי_תקנות_22ב_א_2(Notice)
+כן מעשה_בשטח(Dana,Unsure,Port,900)
+כן המעשה_נוגע_לקיום_צו(Unsure,Notice)
+כן נשפט_על_אי_קיום(Dana,Notice,900)
+
+# 24(b)(1) External timing finding in either direction, and a separately established breach
+כן מעשה_בשטח(Dana,Early,Port,100)
+כן המעשה_נוגע_לקיום_צו(Early,Notice)
+לא הגיע_זמן_הביצוע_בהעדר_מועד_בצו(Notice,Dana,100)
+כן מעשה_בשטח(Dana,Due,Port,950)
+כן המעשה_נוגע_לקיום_צו(Due,Notice)
+כן הגיע_זמן_הביצוע_בהעדר_מועד_בצו(Notice,Dana,950)
+כן מעשה_בשטח(Dana,Established,Port,920)
+כן המעשה_נוגע_לקיום_צו(Established,Notice)
+כן עבר_על_דין(Dana,Established,צו_לפי_הדינים)

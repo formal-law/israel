@@ -17,6 +17,7 @@
 ## 22C Sale ends closure on that instant, even if the hearing continues
 כן הורה_על_סגירה(Full,Ada,Order,Works,Works,3)
 כן נמכר_החומר(Acid,5)
+כן מכירה_למימוש_הצו(Order,Ada,Acid,5)
 כן נשפט_על_אי_קיום(Ada,Order,5)
 כן בעל_המפעל_בעת_הדיון(Ada,Works,5)
 כן משתמש_לשיווק(Works,Acid,5)

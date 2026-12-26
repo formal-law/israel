@@ -1,0 +1,50 @@
+# Written by tools/cases.py from custody.facts. Change that file.
+סוג אדם = Keeper
+סוג ארגון = אין
+סוג הכרזה = אין
+סוג חודשי_מאסר = 0
+סוג חפץ = Oil
+סוג מועד = 10, 20, 15, 30, 35, 40, 50
+סוג מספר = 0
+סוג מעשה = Failed, Still
+סוג מקום = Plant
+סוג סגירה = Closed
+סוג פעולה = אין
+סוג פריט_לבוש = אין
+סוג צו = Move, Other
+סוג רשות = City
+סוג שטח = North
+סוג תאריך = 20240101
+
+# 22C Purchase by the warehouse keeper leaves the ordered safety work undone
+כן ניתן_צו(Move,Keeper,Oil,10)
+כן לפי_תקנות_22ב_א_2(Move)
+כן מועד_אחרון_בצו(Move,20)
+כן נמכר_החומר(Oil,15)
+כן קונה(Keeper,Oil)
+כן מחזיק_חפץ(Keeper,Oil)
+כן נשפט_על_אי_קיום(Keeper,Move,30)
+כן בעל_המפעל_בעת_הדיון(Keeper,Plant,30)
+כן משתמש_לייצור(Plant,Oil,30)
+כן הורה_על_סגירה(Closed,Keeper,Move,Plant,Plant,30)
+כן מעשה_בשטח(Keeper,Failed,North,30)
+כן המעשה_נוגע_לקיום_צו(Failed,Move)
+
+# 22B and 22C Another sale leaves custody unchanged and a different order is irrelevant
+כן נמכר_החומר(Oil,35)
+כן מכירה_למימוש_הצו(Other,Keeper,Oil,35)
+כן מקום_ביצוע_הצו(Move,North,40)
+כן תקנות_מסמיכות_לביצוע(City,Move,North,40)
+כן מתקיימים_תנאי_התקנות_לביצוע(City,Move,North,40)
+כן שעת_התקפה_במועד(North,40)
+כן מעשה_בשטח(Keeper,Still,North,40)
+כן המעשה_נוגע_לקיום_צו(Still,Move)
+
+# 22C Actual sale to enforce this order ends closure and prospective remedies
+כן נמכר_החומר(Oil,50)
+כן מכירה_למימוש_הצו(Move,Keeper,Oil,50)
+כן נשפט_על_אי_קיום(Keeper,Move,50)
+כן מקום_ביצוע_הצו(Move,North,50)
+כן תקנות_מסמיכות_לביצוע(City,Move,North,50)
+כן מתקיימים_תנאי_התקנות_לביצוע(City,Move,North,50)
+כן שעת_התקפה_במועד(North,50)

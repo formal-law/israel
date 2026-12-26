@@ -1,0 +1,6 @@
+define case1()
+  under "24(b) A start alone cannot establish continued effect eleven months later" if across some record (חודשי_מאסר_או_קנס(@Dana,@Failure,@Port,@202612010000,@12)) and across some record (not (חודשי_מאסר_או_קנס(@Dana,@Failure,@Port,@202612010000,@12)))
+define case2()
+  under "24(b) A start alone cannot establish continued effect eleven months later (2)" if across some record (חודשי_מאסר_או_קנס(@Dana,@Failure,@Port,@202612010000,@3)) and across some record (not (חודשי_מאסר_או_קנס(@Dana,@Failure,@Port,@202612010000,@3)))
+define case3()
+  under "24(b) A start alone cannot establish continued effect eleven months later (3)" if חלופת_קנס_לפי_24ב(@Dana,@Failure,@Port,@202612010000)

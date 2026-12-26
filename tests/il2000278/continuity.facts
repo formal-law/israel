@@ -1,0 +1,7 @@
+## 24(b) A start alone cannot establish continued effect eleven months later
+כן תחילת_תוקף_לפי_9ג(First,Port,202601010000)
+כן מעשה_בשטח(Dana,Failure,Port,202612010000)
+כן עבר_על_דין(Dana,Failure,תקנה_לפי_החוק)
+? open: חודשי_מאסר_או_קנס(@Dana,@Failure,@Port,@202612010000,@12)
+? open: חודשי_מאסר_או_קנס(@Dana,@Failure,@Port,@202612010000,@3)
+? yes: חלופת_קנס_לפי_24ב(@Dana,@Failure,@Port,@202612010000)

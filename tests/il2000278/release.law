@@ -1,0 +1,42 @@
+# Written by tools/cases.py from release.facts. Change that file.
+סוג אדם = Ada
+סוג ארגון = אין
+סוג הכרזה = אין
+סוג חודשי_מאסר = 0
+סוג חפץ = Oil, Gas
+סוג מועד = 1, 2, 3, 4
+סוג מספר = 0
+סוג מעשה = Past, Later
+סוג מקום = אין
+סוג סגירה = אין
+סוג פעולה = אין
+סוג פריט_לבוש = אין
+סוג צו = First, Second, Third
+סוג רשות = אין
+סוג שטח = East
+סוג תאריך = 20240101
+
+# 22C Cancellation at the deadline and cancellation after default
+כן ניתן_צו(First,Ada,Oil,1)
+כן לפי_תקנות_22ב_א_2(First)
+כן מועד_אחרון_בצו(First,2)
+כן בוטל_חיוב_הנמען(First,Ada,2)
+כן נשפט_על_אי_קיום(Ada,First,3)
+כן ניתן_צו(Second,Ada,Oil,1)
+כן לפי_תקנות_22ב_א_2(Second)
+כן מועד_אחרון_בצו(Second,2)
+כן בוטל_חיוב_הנמען(Second,Ada,4)
+כן נשפט_על_אי_קיום(Ada,Second,3)
+כן נשפט_על_אי_קיום(Ada,Second,4)
+כן מעשה_בשטח(Ada,Past,East,3)
+כן המעשה_נוגע_לקיום_צו(Past,Second)
+כן מעשה_בשטח(Ada,Later,East,4)
+כן המעשה_נוגע_לקיום_צו(Later,Second)
+
+# 22C Destruction of the entire relevant lot rules out sale of that lot
+כן ניתן_צו(Third,Ada,Gas,1)
+כן לפי_תקנות_22ב_א_2(Third)
+כן מועד_אחרון_בצו(Third,2)
+כן נשפט_על_אי_קיום(Ada,Third,3)
+כן נשפט_על_אי_קיום(Ada,Third,4)
+כן הושמד_כל_החומר(Gas,4)

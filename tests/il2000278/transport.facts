@@ -1,0 +1,26 @@
+## 9B Criminal immunity is specific to the obligation the transport service prevented
+כן ניתן_צו(First,Dana,Gas,10)
+כן לפי_תקנות_22ב_א_2(First)
+כן מועד_אחרון_בצו(First,20)
+כן ניתן_צו(Second,Dana,Oil,10)
+כן לפי_תקנות_22ב_א_2(Second)
+כן מועד_אחרון_בצו(Second,20)
+כן מעשה_בשטח(Dana,Omission,Port,21)
+כן המעשה_נוגע_לקיום_צו(Omission,First)
+כן נבצר_עקב_שירות_הסעה(Dana,Omission,צו_לפי_הדינים)
+כן מעשה_בשטח(Dana,Other,Port,21)
+כן המעשה_נוגע_לקיום_צו(Other,Second)
+כן נשפט_על_אי_קיום(Dana,First,30)
+? no: עבירה_לפי_24ב1(@Dana,@Omission,@Port,@21)
+? yes: עבירה_לפי_24ב1(@Dana,@Other,@Port,@21)
+? yes: רשאי_לצוות_על_מכירת_החומר(@Dana,@First,@Gas,@30)
+
+## 22C Prior use alone gives no finding of use at the hearing under an exhaustive list
+כן בעל_המפעל_בעת_הדיון(Dana,Plant,30)
+כן משתמש_לייצור(Plant,Gas,29)
+? no: רשאי_לסגור_מפעל(@Dana,@First,@Gas,@Plant,@30)
+
+## 22C Uncertain use at the hearing is stated explicitly
+משתנה משתמש_לייצור(Factory,Gas,30) = continued
+כן בעל_המפעל_בעת_הדיון(Dana,Factory,30)
+? open: רשאי_לסגור_מפעל(@Dana,@First,@Gas,@Factory,@30)

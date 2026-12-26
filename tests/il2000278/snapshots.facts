@@ -1,0 +1,20 @@
+## 9C An undated snapshot alone cannot place the expiry before the conduct
+כן הכרזת_שר(Port)
+לא שינוי_או_הארכת_ממשלה(Port)
+כן שעות_חול_מהכרזה(Port,100)
+כן תחילת_תוקף_לפי_9ג(First,Port,202601010000)
+כן מעשה_בשטח(Dana,Conduct,Port,202601100000)
+כן עבר_על_דין(Dana,Conduct,תקנה_לפי_החוק)
+? yes: תום_הכרזת_שר(@Port,@100)
+? open: חודשי_מאסר_או_קנס(@Dana,@Conduct,@Port,@202601100000,@12)
+
+## 9C Government declaration with no committee action expires after five days
+כן הכרזת_ממשלה(City)
+כן ימים_מהכרזה_ראשונית(City,5)
+לא פעולת_ועדה(City)
+כן תחילת_תוקף_לפי_9ג(Second,City,202601010000)
+כן נתוני_הפקיעה_לפי_9ג_נכונים_למועד(Second,City,202601060000)
+כן אומת_רצף_התוקף_עד_וכולל(Second,City,202601050000)
+? yes: מצב_מיוחד_במועד(@City,@202601050000)
+? no: מצב_מיוחד_במועד(@City,@202601060000)
+? no: מצב_מיוחד_במועד(@City,@202601100000)
