@@ -1,0 +1,8 @@
+define case1()
+  under "Space alone, a contract holder and a separately incurred compliance cost" if חובת_פיצוי_הממשלה(@תא,@גד,@19480101) and not חובת_פיצוי_הממשלה(@כלי,@גד,@19480101)
+define case2()
+  under "Space alone, a contract holder and a separately incurred compliance cost (2)" if נאמן_לשוכר(@תא,@גד,@רות,@19480201) and not נאמן_לשוכר(@תא,@גד,@רות,@19480101)
+define case3()
+  under "Space alone, a contract holder and a separately incurred compliance cost (3)" if הוצאות_למי_שהוציא_או_בשמו(@ציות,@רות,@19480102) and not הוצאות_למי_שהוציא_או_בשמו(@ציות,@גד,@19480102)
+define case4()
+  under "Space alone, a contract holder and a separately incurred compliance cost (4)" if בית_דין_מתאים(@דיון,@כללי) and not בית_דין_מתאים(@דיון,@אניות)

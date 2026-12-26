@@ -1,0 +1,6 @@
+define case1()
+  under "Grant under the earlier definition and cancellation later the same day" if פרק_פעיל(@ישן,@מסגרת,@2) and פרק_פעיל(@ישן,@מסגרת,@3)
+define case2()
+  under "Grant under the earlier definition and cancellation later the same day (2)" if not (רשאי_להפעיל(@ישן,@מסגרת,@3) or פרק_פעיל(@ישן,@מסגרת,@4))
+define case3()
+  under "A surviving instrument ends on replacement" if שמירת_מינוי_או_הוראה(@מינוי,@3) and not שמירת_מינוי_או_הוראה(@מינוי,@4)

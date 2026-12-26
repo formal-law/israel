@@ -1,0 +1,8 @@
+define case1()
+  under "Actual delivery stands before subsequent publication" if הוראה_מחייבת(@דן,@צו,@1) and not הוראה_מחייבת(@לי,@צו,@3)
+define case2()
+  under "Actual delivery stands before subsequent publication (2)" if ראשית_ידיעה(@לי,@צו,@4) and not ראשית_ידיעה(@דן,@צו,@4)
+define case3()
+  under "A public order does not itself establish posting authority" if הצגה(@לי,@מוסד,@שלט,@4) and not איסור_שינוי_הודעה(@לי,@מוסד,@שלט,@4)
+define case4()
+  under "A public order does not itself establish posting authority (2)" if איסור_שינוי_הודעה(@דן,@מוסד,@שלט,@4)

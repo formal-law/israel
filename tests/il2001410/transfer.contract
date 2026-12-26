@@ -1,0 +1,8 @@
+define case1()
+  under "Earlier demand, transfer, performance by an outsider and the outgoing owner's notice" if מסירת_פרטי_מפעל(@דן,@מוסד,@פרטים,@2) and מסירת_פרטי_מפעל(@לי,@מוסד,@פרטים,@2)
+define case2()
+  under "Earlier demand, transfer, performance by an outsider and the outgoing owner's notice (2)" if not (מסירת_פרטי_מפעל(@לי,@מוסד,@פרטים,@1) or מסירת_פרטי_מפעל(@לי,@מוסד,@פרטים,@3) or מסירת_פרטי_מפעל(@דן,@מוסד,@פרטים,@3))
+define case3()
+  under "Earlier demand, transfer, performance by an outsider and the outgoing owner's notice (3)" if חובת_הודעת_העברה(@דן,@לי,@מוסד,@3) and not חובת_הודעת_העברה(@לי,@דן,@מוסד,@3)
+define case4()
+  under "Earlier demand, transfer, performance by an outsider and the outgoing owner's notice (4)" if הודעת_שינוי_במועד(@דן,@לי,@מוסד,@2) and not חובת_הודעת_העברה(@דן,@לי,@מוסד,@4)
