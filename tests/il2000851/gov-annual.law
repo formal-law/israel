@@ -1,0 +1,59 @@
+# Written by tools/cases.py from gov-annual.facts. Change that file.
+סוג אדם = Dana, Gil
+סוג אסיפה = Prior, Today, Next
+סוג הודעה = אין
+סוג הצבעה = אין
+סוג ועדת_מינוי = אין
+סוג מושב = Seat
+סוג מינוי_דירקטור = P, Before, After, Approved
+סוג מנגנון = אין
+סוג מניין = 0
+סוג מספר_יום = 45809, 45901, 46173, 46174, 46539
+סוג מספרי = 0
+סוג פריט = אין
+סוג קולות = 0
+סוג שנה = 2025, 2026, 2027
+סוג שעה = 0
+סוג תאגיד = B
+סוג תאריך = 20250601, 20250901, 20260531, 20260601, 20270601
+
+# לוח השנה
+כן מספרו_בלוח(20250601,45809)
+כן מספרו_בלוח(20250901,45901)
+כן מספרו_בלוח(20260531,46173)
+כן מספרו_בלוח(20260601,46174)
+כן מספרו_בלוח(20270601,46539)
+
+# 11C(a)(3) No order on June 1 can make both the vacancy and the fixed term qualify
+כן בנקאי(B)
+כן ציבורית(B)
+לא כל_המחזיקים_פטורים(B)
+לא חוק_הסדר(B)
+כן אסיפה_כללית(B,Prior,20250601)
+כן שנתית(Prior)
+כן אסיפה_כללית(B,Today,20260601)
+כן שנתית(Today)
+כן אסיפה_כללית(B,Next,20270601)
+כן שנתית(Next)
+כן התפנה_מושב(B,Seat,20250901)
+כן מינוי_מוצע(P,B,Dana,20260601)
+כן למושב(P,Seat)
+כן סיום_מוצע(P,20270601)
+
+# 11C(a)(3) Before the annual meeting a term can run to that meeting
+כן מינוי_מוצע(Before,B,Dana,20260601)
+כן למושב(Before,Seat)
+לא המינוי_אחרי_השנתית_באותו_יום(Before)
+כן סיום_מוצע(Before,20260601)
+
+# 11C(a)(3) After the annual meeting the old vacancy alone no longer suffices
+כן מינוי_מוצע(After,B,Dana,20260601)
+כן למושב(After,Seat)
+כן המינוי_אחרי_השנתית_באותו_יום(After)
+כן סיום_מוצע(After,20270601)
+
+# 11C(a)(3) Approval solves only the vacancy issue
+כן מינוי_מוצע(Approved,B,Gil,20260601)
+כן למושב(Approved,Seat)
+כן אישור_מפקח_למינוי(Approved,20260531)
+כן סיום_מוצע(Approved,20270601)

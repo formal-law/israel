@@ -1,0 +1,27 @@
+## 11C(a)(3) Supplement to 15, Gil and Dana are separate proposed appointees to the same board seat
+כן בנקאי(Cedar)
+כן ציבורית(Cedar)
+לא כל_המחזיקים_פטורים(Cedar)
+לא חוק_הסדר(Cedar)
+כן אסיפה_כללית(Cedar,Prior,20270615)
+כן שנתית(Prior)
+כן אסיפה_כללית(Cedar,Next,20280615)
+כן שנתית(Next)
+# Case 15 has the vacancy on June 14. Vary only that date to June 16 to isolate the vacancy ground.
+משתנה התפנה_מושב(Cedar,Seat,20270614) = אינו after
+משתנה התפנה_מושב(Cedar,Seat,20270616) = after
+כן מינוי_מוצע(D,Cedar,Dana,20280302)
+כן למושב(D,Seat)
+כן כהונה_עד_האסיפה_השנתית_הקרובה(D)
+# Give Gil the same prospective date and limit as Dana for comparison. Case 15 names his approval date alone.
+כן מינוי_מוצע(G,Cedar,Gil,20280302)
+כן למושב(G,Seat)
+כן כהונה_עד_האסיפה_השנתית_הקרובה(G)
+כן אישור_מפקח_למינוי(G,20280301)
+? yes: מינוי_בדירקטוריון(@Gil,@Cedar,@G)
+? no: מינוי_בדירקטוריון(@Dana,@Cedar,@G)
+? no: מינוי_בדירקטוריון(@Gil,@Cedar,@D)
+? open: מינוי_בדירקטוריון(@Dana,@Cedar,@D)
+? no: התפנה_מושב(@Cedar,@Seat,@20270614) and מינוי_בדירקטוריון(@Dana,@Cedar,@D)
+? yes: התפנה_מושב(@Cedar,@Seat,@20270614) or מינוי_בדירקטוריון(@Dana,@Cedar,@D)
+? yes: התפנה_מושב(@Cedar,@Seat,@20270616) or אסור_למנות_בדירקטוריון(@Dana,@Cedar,@D)

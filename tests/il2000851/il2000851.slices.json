@@ -1,12 +1,12 @@
 {
   "book": "../../../lawbook-israel/פקודת-הבנקאות-1941/rules.law",
-  "rules": "025bc0ca168f85d607277134007a5c59f157fdd587690a92662e4dce64eca045",
+  "rules": "99ae02594ad0b63eaa32c624dd47d5860a89bea76448840c5ac87fd7dafc49dd",
   "spec": "1727c282e950eccfc93d234d9a6659b5a92c4b55770897435e2c77de11314faf",
   "files": {
     "throughForm.law": "989904d51200155d668c6ce911a12da47ef80ff23c22cd6ba0903b904e777c5f",
     "throughForm.cases.law": "665887ca15691746aad25075f9427d2dca37919b13540feedb52dbebff01b9db",
     "throughForm.contract": "8e5a66eee34b85bbd892861e10fba6376b90530880fdbcc26ea8c6186d1142ac",
-    "rest.law": "7d605ab037a8380c0431021c57962fb7b0450cf84dbe06facff1c66f7b074d9f",
+    "rest.law": "0e92b975b1584dc395272e0eefc7b76f91fc2ecd9b0d0b827024842f1f6b2c22",
     "rest.cases.law": "1b7e454744de854754cd79a4558404f2434e2d336384fce42475000fc017b9d8",
     "rest.contract": "1cc629efb6edcfb43491bffea69f06bc70c8e4990bdb290e3fe07d7aad383db2"
   }
