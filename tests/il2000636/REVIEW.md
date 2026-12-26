@@ -1,6 +1,6 @@
 # Pupil Rights Law, 2000
 
-**First approximation.** Language models wrote the rules and the author checks. No lawyer has reviewed them. All 47 author questions across seven records passed, including two open findings. The reader check covered all 21 sections. There has been no independent comparison for this draft.
+**First approximation.** Language models wrote the rules and the author checks. No lawyer has reviewed them. Author checks include two open findings. The reader check covered all 21 sections. There has been no independent comparison for this draft.
 
 ## Sources and scope
 
@@ -8,7 +8,7 @@ The supplied edition incorporates [amendment 4, Gazette 2444, p. 406](https://fs
 
 Earlier source notes record the [original, pp. 42–44](https://olaw.org.il/laws/law-1761.pdf), passed 4 December and published 14 December 2000. [Original transcription](original.he.txt) ends at §16. The [printing correction, pp. 401–402](https://olaw.org.il/laws/law-1792.pdf) of 14 June 2001 adds §§17–21. [Correction transcription](correction.he.txt) preserves the printed year in §20 and singular heading in §21. Earlier notes also cite [changes to §§1, 2 and 4, pp. 44–45](https://olaw.org.il/laws/law-1966.pdf), [the annual report and district definition, p. 300](https://olaw.org.il/laws/law-2206.pdf) and [country of origin, p. 980](https://olaw.org.il/laws/law-2305.pdf). The consolidation places the district director definition in §2 although the amendment names §1.
 
-Use this consolidation from 24 March 2014. Earlier events support historical publication duties, continuing orders and the original amendments. Other pre-2014 answers are outside scope. No intervening edition or present state of another statute is reconstructed.
+The original text and publication register anchor unchanged rights on 14 December 2000. Assume the 22 December 2004 additions on mutual respect and violence, the 5 August 2009 expulsion and hearing changes, and the 20 July 2011 country of origin addition operate from publication. These dates are working readings of the earlier source notes, without a complete reconstruction of those editions. The 2014 change affects the two new grounds alone. [Continuity](continuity.facts) keeps existing pupils' rights and appeal periods live across the amendment. The current state of other statutes is outside scope.
 
 At `1a55bdb5` refrigerator safety illustrated distinguishing a proposed action from the actual violation. Military rescue illustrated keeping actors and times attached to the same event when participants change. Both had two clean model readings and no legal review.
 
