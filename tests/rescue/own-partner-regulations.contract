@@ -1,0 +1,8 @@
+define case1()
+  under "Only the partner's pull caused the harm. Vary recognition of that act alone." if across some record (דין_נכה_צבא_הגנה_לישראל(@רן,@גישה,@יד,@1970010102)) and across some record (not (דין_נכה_צבא_הגנה_לישראל(@רן,@גישה,@יד,@1970010102)))
+define case2()
+  under "Only the partner's pull caused the harm. Vary recognition of that act alone. (2)" if across some record (דין_חייל_שנספה_במערכה(@רן,@גישה,@1970010103)) and across some record (not (דין_חייל_שנספה_במערכה(@רן,@גישה,@1970010103)))
+define case3()
+  under "Only the partner's pull caused the harm. Vary recognition of that act alone. (3)" if not נסיבות_מוכרות_בתקנות_החלות(@משיכה) or (דין_נכה_צבא_הגנה_לישראל(@רן,@גישה,@יד,@1970010102) and דין_חייל_שנספה_במערכה(@רן,@גישה,@1970010103))
+define case4()
+  under "Only the partner's pull caused the harm. Vary recognition of that act alone. (4)" if נסיבות_מוכרות_בתקנות_החלות(@משיכה) or not (דין_נכה_צבא_הגנה_לישראל(@רן,@גישה,@יד,@1970010102) or דין_חייל_שנספה_במערכה(@רן,@גישה,@1970010103))
