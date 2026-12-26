@@ -1,0 +1,18 @@
+## Wrong actor, victim, mental element and offence
+כן נפטר(loss,mother,2024080101)
+כן בן_זוג_בפטירה(loss,father)
+כן הורה(mother,heir)
+כן נולד(heir,20050921)
+כן חלק_המנוח(inheritance,loss,home,heir,צוואה,2024080101)
+כן זכויות_משותפות_לזוג(loss,home)
+כן החל_לגור(stay,heir,home,2024080101)
+כן הוגש_כתב_אישום(wrongVictim,father,heir,סעיף300,2024080102)
+כן הוגש_כתב_אישום(wrongAccused,heir,mother,סעיף300,2024080102)
+כן הוגש_כתב_אישום(wrongCrime,father,mother,אחר,2024080102)
+כן קביעת_בית_משפט_שגרם_למות(wrongVictim,father,heir,אדישות,2024080102)
+כן קביעת_בית_משפט_שגרם_למות(wrongActor,heir,mother,כוונה,2024080102)
+כן קביעת_בית_משפט_שגרם_למות(wrongMind,father,mother,אחר,2024080102)
+משתנה קביעת_בית_משפט_שגרם_למות(later,father,mother,כוונה,2024080103) = ruling
+? no: חל_ההסדר(@loss,@home,@2024080102)
+? open: חל_ההסדר(@loss,@home,@2024080103)
+? no: תקופת_אישום(@loss,@2024080103)

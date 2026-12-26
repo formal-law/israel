@@ -1,0 +1,8 @@
+define case1()
+  under "Accrued share survives the birthday, a fresh offset does not" if סכום_מותר_לקיזוז(@debt,@rent,@loss,@50,@2024080104)
+define case2()
+  under "Accrued share survives the birthday, a fresh offset does not (2)" if not (סכום_מותר_לקיזוז(@debt,@rent,@loss,@50,@2024080200))
+define case3()
+  under "Accrued share survives the birthday, a fresh offset does not (3)" if נשמר_חלק_יחסי(@father,@lease,@loss,@2024080200)
+define case4()
+  under "Accrued share survives the birthday, a fresh offset does not (4)" if not (החלטה_לילדים_בלבד(@lease,@loss,@2024080200))

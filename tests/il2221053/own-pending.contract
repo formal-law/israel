@@ -1,0 +1,8 @@
+define case1()
+  under "Section 2(b) preservation and later judicial finding" if נשמר_חלק_יחסי(@father,@lease,@loss,@2024080104)
+define case2()
+  under "Section 2(b) preservation and later judicial finding (2)" if not (זכות_קיזוז_עקרונית(@heir,@father,@debt,@rent,@loss,@2024080104))
+define case3()
+  under "Section 2(b) preservation and later judicial finding (3)" if זכות_קיזוז_עקרונית(@heir,@father,@debt,@rent,@loss,@2024080105)
+define case4()
+  under "Section 2(b) preservation and later judicial finding (4)" if across some record (סכום_מותר_לקיזוז(@debt,@rent,@loss,@30,@2024080105)) and across some record (not (סכום_מותר_לקיזוז(@debt,@rent,@loss,@30,@2024080105)))

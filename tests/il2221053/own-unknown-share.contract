@@ -1,0 +1,8 @@
+define case1()
+  under "Specified total without a known fraction" if not (סכום_מותר_לקיזוז(@debt,@proceeds,@loss,@21,@2024080102))
+define case2()
+  under "Specified total without a known fraction (2)" if across some record (סכום_מותר_לקיזוז(@debt,@proceeds,@loss,@20,@2024080102)) and across some record (not (סכום_מותר_לקיזוז(@debt,@proceeds,@loss,@20,@2024080102)))
+define case3()
+  under "Specified total without a known fraction (3)" if not (חלק_יחסי_מגיע(@proceeds,@father,@loss,@21,@2024080102))
+define case4()
+  under "Specified total without a known fraction (4)" if across some record (חלק_יחסי_מגיע(@proceeds,@father,@loss,@20,@2024080102)) and across some record (not (חלק_יחסי_מגיע(@proceeds,@father,@loss,@20,@2024080102)))

@@ -1,0 +1,8 @@
+define case1()
+  under "Different decision makers, letting purpose and blocked disposal" if not (נשמר_חלק_יחסי(@father,@sale,@loss,@2024080103))
+define case2()
+  under "Different decision makers, letting purpose and blocked disposal (2)" if not (נשמר_חלק_יחסי(@father,@first,@loss,@2024080103))
+define case3()
+  under "Different decision makers, letting purpose and blocked disposal (3)" if not (נשמר_חלק_יחסי(@father,@second,@loss,@2024080103))
+define case4()
+  under "Different decision makers, letting purpose and blocked disposal (4)" if across some record (נשמר_חלק_יחסי(@father,@third,@loss,@2024080103)) and across some record (not (נשמר_חלק_יחסי(@father,@third,@loss,@2024080103)))

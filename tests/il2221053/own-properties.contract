@@ -1,0 +1,4 @@
+define case1()
+  under "Non-overlapping stays do not amount to residence by both spouses" if not (רשאי_להרחיב_בכפוף_לרישום(@order,@loss,@home,@2024080102))
+define case2()
+  under "Non-overlapping stays do not amount to residence by both spouses (2)" if not (חל_ההסדר(@loss,@home,@2024080102))

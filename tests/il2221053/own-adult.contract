@@ -1,0 +1,6 @@
+define case1()
+  under "Adult under 21 established without birth date" if not (הוראות_בית_משפט_לניהול(@loss,@home,@2024080200))
+define case2()
+  under "Adult under 21 established without birth date (2)" if החלטה_לילדים_בלבד(@use,@loss,@2024080200)
+define case3()
+  under "Adult under 21 established without birth date (3)" if not (נשמרים_סעיפי_הכשרות_ארבע_ועשרים(@heir,@loss,@home,@2024080200))

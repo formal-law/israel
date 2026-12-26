@@ -1,2 +1,2 @@
 define case1()
-  under "24 Has the court satisfied the recording requirement for extension?" if not (תחולה_על_מגורים_בעבר(@פטירתדינה24,@א24,@2025040112))
+  under "24 Has the court satisfied the recording requirement for extension?" if not (קוים_רישום_הנסיבות(@נסיבות24,@2025040112))

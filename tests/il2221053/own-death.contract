@@ -1,0 +1,6 @@
+define case1()
+  under "Residence ended precisely at death" if דירה_משותפת(@loss,@home)
+define case2()
+  under "Residence ended precisely at death (2)" if היתר_ניהול_לילד(@heir,@loss,@home,@use,@2024080102)
+define case3()
+  under "Residence ended precisely at death (3)" if not (ללא_הסכמת_בן_הזוג(@heir,@use,@loss,@2024080102))

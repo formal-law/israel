@@ -1,0 +1,6 @@
+define case1()
+  under "Both spouses lived here and the heir lived elsewhere" if דירה_משותפת(@loss,@home)
+define case2()
+  under "Both spouses lived here and the heir lived elsewhere (2)" if היתר_ניהול_לילד(@heir,@loss,@home,@use,@2024080102)
+define case3()
+  under "Both spouses lived here and the heir lived elsewhere (3)" if not (ללא_הסכמת_בן_הזוג(@heir,@use,@loss,@2024080102))

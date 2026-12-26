@@ -1,0 +1,8 @@
+define case1()
+  under "Separate special circumstances, recording and order" if not (חל_ההסדר(@loss,@home,@2024080103))
+define case2()
+  under "Separate special circumstances, recording and order (2)" if across some record (חל_ההסדר(@loss,@home,@2024080104)) and across some record (not (חל_ההסדר(@loss,@home,@2024080104)))
+define case3()
+  under "Separate special circumstances, recording and order (3)" if not (קוים_רישום_הנסיבות(@first,@2024080102))
+define case4()
+  under "Separate special circumstances, recording and order (4)" if קוים_רישום_הנסיבות(@first,@2024080103)

@@ -1,0 +1,6 @@
+define case1()
+  under "An earlier minority transfer triggers directions independently of later consent exceptions" if הוראות_בית_משפט_לניהול(@loss,@home,@2024080102)
+define case2()
+  under "An earlier minority transfer triggers directions independently of later consent exceptions (2)" if שמירת_זכות_צד_שלישי(@first,@minor,@loss,@home,@2024080102)
+define case3()
+  under "An earlier minority transfer triggers directions independently of later consent exceptions (3)" if not (הועברה_לאחר_ההמתה(@first,@loss))

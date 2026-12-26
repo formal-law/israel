@@ -1,0 +1,8 @@
+define case1()
+  under "Fractional share before and after partial payout" if סכום_מותר_לקיזוז(@debt,@rent,@loss,@33,@2024080104)
+define case2()
+  under "Fractional share before and after partial payout (2)" if not (סכום_מותר_לקיזוז(@debt,@rent,@loss,@34,@2024080104))
+define case3()
+  under "Fractional share before and after partial payout (3)" if סכום_מותר_לקיזוז(@debt,@rent,@loss,@23,@2024080105)
+define case4()
+  under "Fractional share before and after partial payout (4)" if not (סכום_מותר_לקיזוז(@debt,@rent,@loss,@24,@2024080105))

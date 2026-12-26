@@ -1,0 +1,6 @@
+define case1()
+  under "Wrong actor, victim, mental element and offence" if not (חל_ההסדר(@loss,@home,@2024080102))
+define case2()
+  under "Wrong actor, victim, mental element and offence (2)" if across some record (חל_ההסדר(@loss,@home,@2024080103)) and across some record (not (חל_ההסדר(@loss,@home,@2024080103)))
+define case3()
+  under "Wrong actor, victim, mental element and offence (3)" if not (תקופת_אישום(@loss,@2024080103))

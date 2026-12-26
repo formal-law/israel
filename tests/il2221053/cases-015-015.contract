@@ -1,0 +1,2 @@
+define case1()
+  under "15 Does section 2(a)(1) alone establish that Lior can bind Maya to this choice?" if not (רשאי_להכריע_לבד_למרות_התנגדות(@ליאור15,@מאיה15,@החלטה15,@פטירתדינה15,@2025040112))

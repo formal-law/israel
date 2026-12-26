@@ -1,0 +1,6 @@
+define case1()
+  under "Two homes and incomplete Land Law evidence" if across some record (היתר_ניהול_לילד(@heir,@loss,@home,@use,@2024080102)) and across some record (not (היתר_ניהול_לילד(@heir,@loss,@home,@use,@2024080102)))
+define case2()
+  under "Two homes and incomplete Land Law evidence (2)" if not (חל_ההסדר(@loss,@other,@2024080102))
+define case3()
+  under "Two homes and incomplete Land Law evidence (3)" if not (ללא_הסכמת_בן_הזוג(@heir,@use,@loss,@2024080102))

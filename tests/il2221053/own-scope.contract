@@ -1,0 +1,8 @@
+define case1()
+  under "Age at publication and at twenty-one" if not (חל_ההסדר(@loss,@home,@2024071799))
+define case2()
+  under "Age at publication and at twenty-one (2)" if חל_ההסדר(@loss,@home,@2024071800)
+define case3()
+  under "Age at publication and at twenty-one (3)" if ילד_מוגן(@heir,@loss,@home,@2024071999)
+define case4()
+  under "Age at publication and at twenty-one (4)" if not (חל_ההסדר(@loss,@home,@2024072000))
