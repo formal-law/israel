@@ -1,0 +1,6 @@
+define case1()
+  under "6(b) Cancellation between two releases cuts the first short and prevents the second" if חייב_על_ויתור(@עסק,@רון,@ויתור,@20240103) and חייב_על_ויתור(@עסק,@רון,@ראשון,@20240103)
+define case2()
+  under "6(b) Cancellation between two releases cuts the first short and prevents the second (2)" if not (חייב_על_ויתור(@עסק,@רון,@ויתור,@20240110) or חייב_על_ויתור(@עסק,@רון,@ראשון,@20240110))
+define case3()
+  under "6(b) Cancellation between two releases cuts the first short and prevents the second (3)" if סכום_על_ויתור(@ראשון,@700) and סכום_על_ויתור_ביום(@ראשון,@1200,@20240103)

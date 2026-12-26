@@ -33,6 +33,9 @@
 כן קבע_השר(תקנת_קוטפים_88,20200101)
 כן התייעץ_עם_ארגונים_יציגים(תקנת_קוטפים_88)
 כן אישרה_ועדת_הכנסת(תקנת_קוטפים_88)
+# Both examples assume the minister considered how these seasonal workers worked and were paid.
+כן התחשב_באופן_תשלום_השכר(תקנת_קוטפים_88)
+כן התחשב_בצורת_ההעסקה(תקנת_קוטפים_88)
 כן תקנה_על_תקופה(תקנת_קוטפים_88,עבודת_רמי_88,פיטורים,6)
 # the day of the regulation is not stated: 2020-01-01 is taken
 # no days are stated: eight months from 2024-01-01 to 2024-09-01; 3 days are 6 half days
@@ -49,6 +52,9 @@
 כן מסר(המפעל,מכתב_89,רמי_89,20240901)
 כן קבע_השר(תקנת_קוטפים_89,20200101)
 כן התייעץ_עם_ארגונים_יציגים(תקנת_קוטפים_89)
+# Both examples assume the minister considered how these seasonal workers worked and were paid.
+כן התחשב_באופן_תשלום_השכר(תקנת_קוטפים_89)
+כן התחשב_בצורת_ההעסקה(תקנת_קוטפים_89)
 כן תקנה_על_תקופה(תקנת_קוטפים_89,עבודת_רמי_89,פיטורים,6)
 # the day of the regulation is not stated: 2020-01-01 is taken
 # no days are stated: eight months from 2024-01-01 to 2024-09-01; 3 days are 6 half days

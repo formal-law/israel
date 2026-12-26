@@ -1,0 +1,8 @@
+define case1()
+  under "13(a) General implementation power from commencement" if not (רשאי_להתקין_תקנות_ביצוע(@ביצוע,@20010531))
+define case2()
+  under "13(a) General implementation power from commencement (2)" if רשאי_להתקין_תקנות_ביצוע(@ביצוע,@20010601)
+define case3()
+  under "13(a) General implementation power from commencement (3)" if not (רשאי_לקבוע_פרט_באישור(@ביצוע,@20010601) or רשאי_לקבוע_נסיבה_מיוחדת(@ביצוע,@20010601))
+define case4()
+  under "13(b) The minister must consider both factors before replacing the previous period" if (התחשב_באופן_תשלום_השכר(@שנייה) and התחשב_בצורת_ההעסקה(@שנייה) and תקופת_הודעה(@עבודה,@פיטורים,@20240101,@28) and not תקופת_הודעה(@עבודה,@פיטורים,@20240101,@14)) or (not (התחשב_באופן_תשלום_השכר(@שנייה) and התחשב_בצורת_ההעסקה(@שנייה)) and תקופת_הודעה(@עבודה,@פיטורים,@20240101,@14) and not תקופת_הודעה(@עבודה,@פיטורים,@20240101,@28))

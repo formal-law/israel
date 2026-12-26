@@ -1,0 +1,4 @@
+define case1()
+  under "8(a),15 Last day of work before commencement, employment ends later" if not (חייב_לתת_אישור(@עסק,@רון,@עבודה,@20010531))
+define case2()
+  under "8(a),15 Last day of work before commencement, employment ends later (2)" if חייב_לתת_אישור(@עסק,@רון,@עבודה,@20010601)

@@ -1,0 +1,4 @@
+define case1()
+  under "6(b),7(b) A release extended without a break or after one uncovered day" if חייב_על_ויתור(@עסק,@רון,@ויתור,@20240201)
+define case2()
+  under "6(b),7(b) A release extended without a break or after one uncovered day (2)" if (ויתור_מיום(@המשך,@20240116) and שוחרר_עד(@עבודה,@20240201) and חייב_על_ויתור(@עסק,@רון,@המשך,@20240201) and not חייב_פיצוי(@רון,@עסק,@עבודה,@20240201)) or (ויתור_מיום(@המשך,@20240117) and not שוחרר_עד(@עבודה,@20240201) and not חייב_על_ויתור(@עסק,@רון,@המשך,@20240201) and חייב_פיצוי(@רון,@עסק,@עבודה,@20240201))

@@ -1,0 +1,8 @@
+define case1()
+  under "6(b) Full calendar month of waiver commencing later" if סכום_על_ויתור(@ויתור,@9000) and not חייב_על_ויתור(@עסק,@רון,@ויתור,@20240131)
+define case2()
+  under "6(b) Full calendar month of waiver commencing later (2)" if not (סכום_על_ויתור(@ויתור,@9300))
+define case3()
+  under "6(b) The last day off, announced before work that day" if רשאי_לוותר(@עסק,@הודעה,@20240229) and חייב_על_ויתור(@עסק,@רון,@אחרון,@20240229) and סכום_על_ויתור(@אחרון,@300)
+define case4()
+  under "6(b) The last day off, announced before work that day (2)" if not (חייב_על_ויתור(@עסק,@רון,@אחרון,@20240131))

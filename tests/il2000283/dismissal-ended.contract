@@ -1,0 +1,4 @@
+define case1()
+  under "6(a) Resignation takes effect before future dismissal waiver starts" if חייב_על_ויתור(@עסק,@רון,@ויתור,@20240101)
+define case2()
+  under "6(a) Resignation takes effect before future dismissal waiver starts (2)" if not (חייב_על_ויתור(@עסק,@רון,@ויתור,@20240201) or שוחרר_עד(@עבודה,@20240201))

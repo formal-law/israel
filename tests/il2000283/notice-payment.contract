@@ -1,0 +1,6 @@
+define case1()
+  under "7(a) Salary known and payment made but amount unrecorded" if חייב_פיצוי(@עסק,@רון,@עבודה,@20240101)
+define case2()
+  under "7(a) Salary known and payment made but amount unrecorded (2)" if across some record (חייב_פיצוי(@עסק,@רון,@עבודה,@20240102)) and across some record (not (חייב_פיצוי(@עסק,@רון,@עבודה,@20240102)))
+define case3()
+  under "7(a) Salary known and payment made but amount unrecorded (3)" if not (חייב_פיצוי(@עסק,@רון,@עבודה,@20240103))

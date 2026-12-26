@@ -1,0 +1,6 @@
+define case1()
+  under "6(b) Salary known and payment made but amount unrecorded" if חייב_על_ויתור(@עסק,@רון,@ויתור,@20240106)
+define case2()
+  under "6(b) Salary known and payment made but amount unrecorded (2)" if across some record (חייב_על_ויתור(@עסק,@רון,@ויתור,@20240107)) and across some record (not (חייב_על_ויתור(@עסק,@רון,@ויתור,@20240107)))
+define case3()
+  under "6(b) Salary known and payment made but amount unrecorded (3)" if not (חייב_על_ויתור(@עסק,@רון,@ויתור,@20240108))

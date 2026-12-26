@@ -1,0 +1,4 @@
+define case1()
+  under "12 Holding a right as employer and another as employee" if not (הזכות_נשמרת(@רות,@להשבה))
+define case2()
+  under "12 Holding a right as employer and another as employee (2)" if הזכות_נשמרת(@רות,@להבראה)
