@@ -1,0 +1,8 @@
+define case1()
+  under "A subsidiary sold before year-end paid while related. A later acquisition paid before joining" if שורה_בחשבון(@צירוף,@ב,@נמכרה) and חייב_דיווח(@צירוף,@קופה)
+define case2()
+  under "A subsidiary sold before year-end paid while related. A later acquisition paid before joining (2)" if not (שורה_בחשבון(@צירוף,@ג,@נרכשה) or חייב_דיווח(@צירוף,@נמכרה))
+define case3()
+  under "A subsidiary sold before year-end paid while related. A later acquisition paid before joining (3)" if לא_יותר_בניכוי(@צירוף,@נמכרה,@4) and לא_יותר_בניכוי(@צירוף,@קופה,@6)
+define case4()
+  under "A subsidiary sold before year-end paid while related. A later acquisition paid before joining (4)" if not (לא_יותר_בניכוי(@צירוף,@נרכשה,@4))
