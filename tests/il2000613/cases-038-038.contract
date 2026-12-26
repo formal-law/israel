@@ -1,0 +1,2 @@
+define case1()
+  under "38 Does paragraph (15) still remove the duty to pay?" if תכ_פטור_זמני(@שדה38,@עליה38,@20261015) and not תכנון_חיוב_לאחר_פטורים(@יעל38,@שדה38,@עליה38,@20261015)

@@ -1,0 +1,2 @@
+define case1()
+  under "34 (disputed) Does paragraph (15) remove the duty to pay by the time of the permit?" if not (תכ_פטור_זמני(@שדה34,@עליה34,@20260515) and not תכנון_גבייה_לאחר_פטורים(@ועדה34,@יעל34,@שדה34,@עליה34,@20261115))

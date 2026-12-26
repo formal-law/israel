@@ -1,0 +1,2 @@
+define case1()
+  under "41 May the committee waive this plan levy under the hardship provision?" if not (תל_סמכות_פטור_חומרי(@ועדה41,@יעל41,@שדה41,@עליה41))

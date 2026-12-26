@@ -1,0 +1,2 @@
+define case1()
+  under "37 Does sending the demand after expiry alone make the pilot gain collectible?" if not (תכנון_גבייה_לאחר_פטורים(@ועדה37,@יעל37,@שדה37,@עליה37,@20270915))

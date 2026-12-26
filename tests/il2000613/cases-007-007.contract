@@ -1,0 +1,2 @@
+define case1()
+  under "7 Does paragraph (15) still remove the levy on this gain?" if תכ_פטור_זמני(@שדה7,@עליה7,@20261015) and not תכנון_חיוב_לאחר_פטורים(@יעל7,@שדה7,@עליה7,@20261015)

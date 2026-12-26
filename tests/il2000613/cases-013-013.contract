@@ -1,0 +1,2 @@
+define case1()
+  under "13 Is the whole gain exempt under paragraph (15)?" if תכ_פטור_זמני(@שדה13,@עליה13,@20261015)

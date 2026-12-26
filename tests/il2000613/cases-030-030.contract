@@ -1,0 +1,2 @@
+define case1()
+  under "30 Is the gain within the one-year exemption?" if תכ_פטור_זמני(@שדה30,@עליה30,@20270728)

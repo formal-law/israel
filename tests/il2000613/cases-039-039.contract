@@ -1,0 +1,2 @@
+define case1()
+  under "39 Does paragraph (15) remove the duty to pay on this gain?" if תכ_פטור_זמני(@שדה39,@עליה39,@20260915) and not תכנון_חיוב_לאחר_פטורים(@יעל39,@שדה39,@עליה39,@20260915)

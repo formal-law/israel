@@ -1,0 +1,2 @@
+define case1()
+  under "4 Must the local committee collect the ordinary levy?" if תכנון_גבייה_לאחר_פטורים(@ועדה4,@יעל4,@שדה4,@עליה4,@20261115)

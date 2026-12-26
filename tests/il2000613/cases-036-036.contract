@@ -1,0 +1,2 @@
+define case1()
+  under "36 (disputed) Does the unexercised opportunity to establish the installation suffice for paragraph (15)?" if not (תכ_פטור_זמני(@שדה36,@עליה36,@20261015))

@@ -1,0 +1,2 @@
+define case1()
+  under "6 Does the other field's harvest qualify this installation for paragraph (15)?" if not (תכ_פטור_זמני(@שדה6,@עליה6,@20261015))

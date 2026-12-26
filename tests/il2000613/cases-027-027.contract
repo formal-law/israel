@@ -1,0 +1,2 @@
+define case1()
+  under "27 Is that date within the stated temporary period for paragraph (15)?" if not (תכ_תקופת_הוראת_השעה(@20260728))

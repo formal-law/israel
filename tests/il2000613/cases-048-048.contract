@@ -1,0 +1,2 @@
+define case1()
+  under "48 Has the statutory payment deadline already arrived just because the assessment is ready?" if not (תכ_רכיב_לגבייה(@יעל48,@שדה48,@עליה48,@רכיב48,@20261115))

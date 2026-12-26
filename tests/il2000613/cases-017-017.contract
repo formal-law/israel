@@ -1,0 +1,2 @@
+define case1()
+  under "17 Does the absence of agricultural use require the committee to collect a levy on this gain?" if not (תכנון_גבייה_לאחר_פטורים(@ועדה17,@יעל17,@שדה17,@עליה17,@20261115))
