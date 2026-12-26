@@ -7,11 +7,13 @@
 
 It reads the last state of each law in publications/. A sign is a reason to look, and not a fault.
 A law without signs can be wrong. inventory/revised.json says which laws were revised, and how far.
+Tests count jobs selected by test.py across all editions. Each job counts once per law,
+even when it reads the law more than once. The survey does not run the jobs.
 """
-from collections import Counter
+from collections import Counter, defaultdict
 import csv
 import json
-from pathlib import Path
+from os.path import relpath
 import re
 import sys
 
@@ -53,13 +55,49 @@ def signs(source):
     return len(kinds), len(rules), found
 
 
+def references(path, parents=()):
+    """Resolve each source at its declaring manifest and retain the chain of includes."""
+    if not parents and path.name.endswith(".slices.json"):
+        yield (path.parent / json.loads(path.read_text())["book"]).resolve(), ()
+        return
+    if path in parents:
+        raise ValueError("Circular include: " + " -> ".join(relpath(p, ROOT) for p in (*parents, path)))
+    chain = parents + (path,)
+    for line in path.read_text().splitlines():
+        words = line.partition("#")[0].split()
+        if len(words) < 2:
+            continue
+        kind, file = words[:2]
+        if kind == "include":
+            yield from references((path.parent / file).resolve(), chain)
+        elif kind in ("book", "library", "interpretation", "record"):
+            yield (path.parent / file).resolve(), chain[1:]
+
+
+def tests_by_law(folder, book, snapshots):
+    """Index the jobs selected by test.py, with shared files only through their callers."""
+    sources = {}
+    for path in snapshots:
+        name = path.parent.name
+        sources[path.resolve()] = (name, path.parts[-4])
+        sources[(book / name / "rules.law").resolve()] = (name, "latest")
+    tests = defaultdict(lambda: defaultdict(set))
+    for pattern in ("*/*.parts", "*/*.slices.json"):
+        for job in folder.glob(pattern):
+            if job.parent.name == "shared":
+                continue
+            for source, via in references(job):
+                if source in sources:
+                    name, edition = sources[source]
+                    tests[name][job].add((edition, via))
+    return tests
+
+
 def main():
-    laws, tests = latest(), {}
-    for path in (ROOT / "tests").glob("*/*"):
-        if path.suffix in (".parts", ".json"):
-            for name in set(re.findall(r"lawbook-israel/([^/\s\"]+)/rules\.law", path.read_text())):
-                tests.setdefault(name, []).append(path)
-    editions = Counter(path.parts[-2] for path in EVENTS.glob("*/files/*/rules.law"))
+    laws = latest()
+    snapshots = list(EVENTS.glob("*/files/*/rules.law"))
+    tests = tests_by_law(ROOT / "tests", BOOK, snapshots)
+    editions = Counter(path.parts[-2] for path in snapshots)
     revised = json.loads((ROOT / "inventory/revised.json").read_text())
     here = {path.parent.name for path in BOOK.glob("*/rules.law")}
     if len(sys.argv) > 1 and sys.argv[1] != "--csv":
@@ -70,7 +108,17 @@ def main():
         print(f"{name}\n{facts} facts, {rules} rules. Revised: {revised.get(name, 'no')}")
         print("Files, oldest first:")
         print(*(f"  {path.relative_to(ROOT)}" for path in sorted(EVENTS.glob(f"*/files/{name}/*"))), sep="\n")
-        print("Tests:", *(f"  {path.relative_to(ROOT)}" for path in sorted(tests.get(name, []))), sep="\n")
+        print("Tests:")
+        for job, reads in sorted(tests[name].items()):
+            labels = []
+            for edition, via in sorted(reads):
+                source = f"publications/{edition}"
+                if edition == "latest":
+                    source = f"lawbook-israel (--draft reads {laws[name].parts[-3]})"
+                if via:
+                    source += " via " + " -> ".join(relpath(path, ROOT) for path in via)
+                labels.append(source)
+            print(f"  {job.relative_to(ROOT)}  {', '.join(labels)}")
         for sign, names in found.items():
             if names:
                 print(f"\n{sign}: {SIGNS[sign]}\n  " + ("all facts" if sign == "undated" else ", ".join(names)))
@@ -79,7 +127,7 @@ def main():
     for name, folder in laws.items():
         if name in here:
             facts, rules, found = signs((folder / "rules.law").read_text())
-            rows.append([name, facts, rules, editions[name], len(tests.get(name, [])), *(len(found[s]) for s in SIGNS), "yes" if name in revised else ""])
+            rows.append([name, facts, rules, editions[name], len(tests[name]), *(len(found[s]) for s in SIGNS), "yes" if name in revised else ""])
     heading = ["law", "facts", "rules", "editions", "tests", *SIGNS, "revised"]
     if "--csv" in sys.argv:
         csv.writer(sys.stdout).writerows([heading, *rows])
