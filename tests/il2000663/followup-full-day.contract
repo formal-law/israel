@@ -1,0 +1,8 @@
+define case1()
+  under "Hospital child also home duty" if חובת_המדינה_לממן_אשפוז(@דנה,@שיבא,@20220215)
+define case2()
+  under "Hospital child also home duty (2)" if not (חובת_מימון_לחולה(@רשות_מקומית,@חיפה,@דנה,@20220215))
+define case3()
+  under "Hospital child also home duty (3)" if not (חובה_לחנך_בבית(@דנה,@תכנית1,@20220215))
+define case4()
+  under "Hospital child also home duty (4)" if ילד_חולה(@דנה,@20220215)

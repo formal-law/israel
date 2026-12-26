@@ -1,0 +1,6 @@
+define case1()
+  under "Parents not recorded" if across some record (חובה_לחנך_במסגרת_באשפוז(@דנה,@תכנית1,@שיבא,@20220215)) and across some record (not (חובה_לחנך_במסגרת_באשפוז(@דנה,@תכנית1,@שיבא,@20220215)))
+define case2()
+  under "Parents not recorded (2)" if חובת_המדינה_לממן_אשפוז(@דנה,@שיבא,@20220215)
+define case3()
+  under "A complete empty roster yields no parental consent" if not (הסכמת_הורים_לאשפוז(@דנה,@תכנית1,@שיבא,@20220216))

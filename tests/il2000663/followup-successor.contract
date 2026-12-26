@@ -1,0 +1,8 @@
+define case1()
+  under "Successor manager keeps allocated room" if קיים_המנהל_את_החובה(@אבי,@שיבא,@20210101)
+define case2()
+  under "Successor manager keeps allocated room (2)" if קיים_המנהל_את_החובה(@גילה,@שיבא,@20220215)
+define case3()
+  under "Withdrawal followed by a fresh allocation of the same room" if not (מקום_מוקצה(@שיבא,@חדר1,@20220216))
+define case4()
+  under "Withdrawal followed by a fresh allocation of the same room (2)" if מקום_מוקצה(@שיבא,@חדר1,@20220217)
