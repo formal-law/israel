@@ -1,0 +1,6 @@
+define case1()
+  under "Clause added on determining day start unstated" if רצפה_בתוקף_בחוזה(@הסכם1,@20131101)
+define case2()
+  under "Clause added on determining day start unstated (2)" if not (שינוי_אסור(@תיקון1,@הסכם1,@רשות,@20131101))
+define case3()
+  under "Clause added on determining day start unstated (3)" if שינוי_אסור(@תיקון2,@הסכם1,@רשות,@20131031)

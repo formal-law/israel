@@ -1,0 +1,6 @@
+define case1()
+  under "One transition notice two existing contracts" if not (הפר_חובת_הודעה_במעבר(@הסכם1,@רשות,@חברה,@20130817))
+define case2()
+  under "One transition notice two existing contracts (2)" if not (הפר_חובת_הודעה_במעבר(@הסכם2,@רשות,@חברה,@20130817))
+define case3()
+  under "One transition notice two existing contracts (3)" if הפר_חובת_הודעה_במעבר(@הסכם3,@רשות,@אחר,@20130817)

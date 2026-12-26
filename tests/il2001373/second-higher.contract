@@ -1,0 +1,8 @@
+define case1()
+  under "Two better external wage terms" if not (תנאי_מחייב(@משימה1,@דנה,@צו_שכר,@צו_שכר,@20140601))
+define case2()
+  under "Two better external wage terms (2)" if תנאי_מחייב(@משימה1,@דנה,@צו_שכר,@חוזה_שכר,@20140601)
+define case3()
+  under "Two better external wage terms (3)" if not (תנאי_מחייב(@משימה1,@דנה,@צו_שכר,@קיבוצי_שכר,@20140601))
+define case4()
+  under "Two better external wage terms (4)" if התנאי_המיטיב_חל(@משימה1,@דנה,@קיבוצי_שכר,@צו_שכר,@20140601)

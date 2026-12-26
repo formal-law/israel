@@ -9,4 +9,7 @@
 כן הודיע_על_ביטול(ביטול71, חוזה71, קליר71, נמל71, 20130806)
 כן בשל_החלת_החוק(ביטול71)
 # The question concerns this delivered notice with its stated recipient and actual reason.
+# Status at commencement and any relevant amendment, unless expressly varied.
+כן גוף_מתוקצב(נמל71,20130806)
+כן קבלן_לפי_חוק_כוח_אדם(קליר71,ניקיון,20130806)
 ? הודעת_ביטול_כדין(@ביטול71, @חוזה71, @20130806)
