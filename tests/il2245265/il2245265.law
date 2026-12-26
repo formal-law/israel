@@ -1,4 +1,10 @@
+# Written by tools/cases.py from il2245265.facts. Change that file.
 סוג אמירה = ראשונה, שנייה, שלישית
+סוג תאריך = 20260714, 20260715
+
+# Both contexts independently qualify upon publication
+
+# A declaration about Torah study cannot identify another statement's subject
 כן נושא_האמירה(ראשונה,לימוד_תורה)
 כן מסגרת_האמירה(ראשונה,מדינת_ישראל)
 לא נושא_האמירה(שנייה,לימוד_תורה)

@@ -1,9 +1,11 @@
-https://fs.knesset.gov.il/25/law/25_lsr_1783627.pdf
+# Land transactions for the sabbatical year
 
-Section 51 substitutes the approving committee from publication on 9 February 2023. The religious services portfolio succeeds the original minister per the source note. Regulations prevail over contrary law.
+First approximation. Model author checks only. No lawyer reviewed this work. The refrigerator example informed matching an act to its object and the rescue example the distinction between approval, issuance and effect (both at `1a55bdb5`).
 
-Consolidated source https://he.wikisource.org/w/index.php?oldid=2935447 (CC BY-SA 4.0).
+[Consolidation](https://he.wikisource.org/w/index.php?oldid=2935447) under CC BY-SA 4.0. [Committee amendment](https://fs.knesset.gov.il/25/law/25_lsr_1783627.pdf) §51 changes §1(a) from Constitution, Law and Justice to Interior and Environmental Protection, provisionally on publication, 9 February 2023. Chapter D's temporary limit does not reach chapter B. Earlier operation is an external finding. The source note treats religious services as successor to the religious affairs portfolio.
 
+§1(a) requires both statutory offices to issue the same version jointly. Record approvals, cancellations, entry into effect and expiry exhaustively with ordered moments `YYYYMMDDnn`. Priority applies to covered transactions with an actual conflict. The rule does not settle validity of an unrelated clause in a mixed instrument. §1(b) adds separate Treasury consent for tax matters, assessed at issuance.
 
-Second reading. §1 as amended requires the same instrument, both ministers and committee approval, plus Treasury consent only on tax matters. The resulting override follows the covered transaction.
-Each context identifies one proposed or issued regulation in the amended edition, with identified transaction classes and statutory offices. The existing joint power name retains its previous limited meaning of joint action within scope. The separate authority query does not require prior exercise. Treasury consent is distinct from acting as issuer. Priority is tested on actual conflicts only, without adjudicating other grounds of invalidity. Temporary change of “עסקה_מכוסה(מ,ע) וגם סתירה” to “עסקה_מכוסה(מ,@שדה) וגם סתירה” failed scope(). Temporary change of “אינו נוגעת_למסים(מ) או הסכמת_שר_האוצר(מ)” to “הסכמת_שר_האוצר(מ)” failed check1(). 9 checks.
+## Questions for review
+
+[Approval](il2001148.facts) on 8 February followed by issuance on 9 February leaves reuse of the former committee's approval open. A saving rule would permit reliance, while requiring the newly assigned committee would prevent it. This matters across the 2023 amendments.

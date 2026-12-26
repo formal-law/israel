@@ -1,9 +1,16 @@
-Original Basic Law on Torah Study. [SH 3543](https://fs.knesset.gov.il/25/law/25_lsr_14112739.pdf) and [pinned text](https://he.wikisource.org/w/index.php?oldid=3025818), CC BY-SA 4.0.
+# Basic Law on Torah Study
 
-Gazette pages checked: cover and p. 752 §1 including heading and enactment footnote, official PDF browser text L0–L16 checked against cached extraction and pinned text. Enacted 13 July 2026 and published 15 July 2026. No linked correction, amendment, exception or special commencement in the checked sources.
+This first approximation has model author checks only. No lawyer has reviewed it.
+The earlier check compared the cover, enactment footnote and §1 of
+[Sefer HaHukkim 3543, p. 752](https://fs.knesset.gov.il/25/law/25_lsr_14112739.pdf)
+with the [Hebrew Wikisource text](https://he.wikisource.org/w/index.php?oldid=3025818)
+by its contributors, CC BY-SA 4.0. Enacted 13 July 2026. Assume commencement
+on publication, 15 July 2026. No separate amendment or commencement was supplied.
 
-Expected before drafting. Both named contexts independently support the status of Torah study. A different activity or different context receives no such declaration from §1. Evidence about the subject of one statement cannot classify another statement. Unidentified subject stays open.
-
-The exhaustive categories partition the named activity and contexts from residual alternatives for this declaration only. The statement relation tests attribution to an identified utterance. It adds no personal duties, service exemption, funding consequence or date condition. Source timing belongs to publication selection.
-
-Seven checks passed. Statement attribution is a derived application. Breaking its common statement witness in a temporary copy failed wrongStatement() and openSubject().
+§1 declares Torah study a fundamental value in Jewish heritage and in the State
+of Israel. Each context stands alone. No personal duty, service exemption or
+funding rule is inferred. The residual categories test only this declaration.
+At `1a55bdb5`, refrigerator safety informed separating a status from its
+application. Military rescue informed matching the subject and context to the
+same statement. Its identification can remain open. The date is the day of
+assessment under this law.

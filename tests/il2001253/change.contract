@@ -1,0 +1,8 @@
+define case1()
+  under "A new officeholder agrees on the public interest, then revokes" if הרשאה_קיימת(@דן,@טל,@א,@2001010100)
+define case2()
+  under "A new officeholder agrees on the public interest, then revokes (2)" if across some record (רשאי_להתייצב_ולהשמיע_דברו(@טל,@א,@2001010101)) and across some record (not (רשאי_להתייצב_ולהשמיע_דברו(@טל,@א,@2001010101)))
+define case3()
+  under "A new officeholder agrees on the public interest, then revokes (3)" if not (הרשאה_קיימת(@דן,@טל,@א,@2001010102))
+define case4()
+  under "A new officeholder agrees on the public interest, then revokes (4)" if not (רשאי_להתייצב_ולהשמיע_דברו(@טל,@א,@2001010102))
