@@ -1,0 +1,8 @@
+define case1()
+  under "Exactly half a point and a separate annual shortfall" if מכפיל_בעשיריות(@צמד,@15) and מכפיל_בעשיריות(@ג,@20)
+define case2()
+  under "Exactly half a point and a separate annual shortfall (2)" if not (מכפיל_בעשיריות(@צמד,@13) or לקרן_לאחר_קיזוז(@צמד,@45))
+define case3()
+  under "Exactly half a point and a separate annual shortfall (3)" if לקרן_לאחר_קיזוז(@ג,@60)
+define case4()
+  under "Exactly half a point and a separate annual shortfall (4)" if not (צמד(@צמד,@ד,@ג))

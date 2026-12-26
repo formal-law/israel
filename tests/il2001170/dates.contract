@@ -1,0 +1,2 @@
+define case1()
+  under "The law's publication cannot establish the effective date of its regulations" if across some record (תחולה(@1)) and across some record (not (תחולה(@1)))

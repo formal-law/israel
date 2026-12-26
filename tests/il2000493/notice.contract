@@ -1,0 +1,8 @@
+define case1()
+  under "National trigger and order window" if not (השר_חייב_בהודעה(@2018) or רשאי_לדחות_ולהתנות_בצו(@2019))
+define case2()
+  under "National trigger and order window (2)" if השר_חייב_בהודעה(@2019) and רשאי_לדחות_ולהתנות_בצו(@2020)
+define case3()
+  under "National trigger and order window (3)" if הודעה_במועד(@2020) and תחולה_לפני_צו(@2020,@20210501)
+define case4()
+  under "National trigger and order window (4)" if not (תחולה_לפני_צו(@2020,@20210430))

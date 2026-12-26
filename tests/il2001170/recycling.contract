@@ -1,0 +1,6 @@
+define case1()
+  under "A hospital and a private actor before and after recycling regulations" if אסור_מסחר(@ב,@1) and not אסור_מסחר(@א,@1)
+define case2()
+  under "A hospital and a private actor before and after recycling regulations (2)" if איסור_מיחזור(@א,@2) and not איסור_מיחזור(@א,@1) and not איסור_מיחזור(@ב,@2)
+define case3()
+  under "Army instructions govern the relevant act" if חובת_פקודות_צבא_המבטיחות_עדיפות_תועלת(@אספקה,@2) and not אסור_מסחר(@אספקה,@2)

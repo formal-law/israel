@@ -1,0 +1,8 @@
+define case1()
+  under "Two otherwise similar cosmetic configurations straddle the schedule ceiling" if קרן(@ראשון,@800,@10) and not קרן(@שני,@800,@11)
+define case2()
+  under "Two otherwise similar cosmetic configurations straddle the schedule ceiling (2)" if סמכות_תנאי(@שני,@מומחה,@1) and not סמכות_תנאי(@ראשון,@מומחה,@1)
+define case3()
+  under "A reasoned request is distinct from the actual waiver" if רשאי_להחריג(@ר,@מומחה,@מכירה,@1) and אסור_מסחר(@מכירה,@1) and not אסור_מסחר(@מכירה,@2)
+define case4()
+  under "Protective goods containing a preparation fall outside a schedule exception" if תוספת_שניה(@רביעי) and not תוספת_שניה(@שלישי)

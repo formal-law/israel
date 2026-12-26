@@ -1,0 +1,8 @@
+define case1()
+  under "Credit only fees paid for immediately consecutive prior instruments" if אגרה_לפני_ניכוי(@ג,@100,@2023090100)
+define case2()
+  under "Credit only fees paid for immediately consecutive prior instruments (2)" if קבלה_לניכוי(@ראשון,@ג,@20,@2023090100)
+define case3()
+  under "Credit only fees paid for immediately consecutive prior instruments (3)" if אגרה_לאחר_ניכוי(@ג,@60,@2023090100)
+define case4()
+  under "Credit only fees paid for immediately consecutive prior instruments (4)" if not (אגרה_לאחר_ניכוי(@ג,@100,@2023090100))

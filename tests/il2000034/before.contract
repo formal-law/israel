@@ -1,0 +1,6 @@
+define case1()
+  under "Recognition earlier on the day of death" if not (תשלום_בודד_לשורד(@קודם,@טל,@גל,@20240701))
+define case2()
+  under "Recognition earlier on the day of death (2)" if תשלום_לשורד_למשך_שנה(@קודם,@טל,@גל,@20250606)
+define case3()
+  under "Recognition earlier on the day of death (3)" if not (תשלום_לשורד_למשך_שנה(@קודם,@טל,@גל,@20250607))
