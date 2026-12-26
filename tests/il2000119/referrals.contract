@@ -1,0 +1,6 @@
+define case1()
+  under "After two referrals, attendance resolves one refusal and an explicit link resolves another" if not (איחר_בעל_הדין_בהודעת_סירוב(@נועה,@תביעה,@20240620))
+define case2()
+  under "After two referrals, attendance resolves one refusal and an explicit link resolves another (2)" if איחר_בעל_הדין_בהודעת_סירוב(@רון,@תביעה,@20240620)
+define case3()
+  under "Without either fact the deadline depends on the referral refused" if across some record (איחר_בעל_הדין_בהודעת_סירוב(@טל,@תביעה,@20240620)) and across some record (not (איחר_בעל_הדין_בהודעת_סירוב(@טל,@תביעה,@20240620)))
