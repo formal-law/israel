@@ -1,0 +1,41 @@
+# Written by tools/cases.py from refusal.facts. Change that file.
+סוג אדם = Dan, Ezra
+סוג ארגון = אין
+סוג הכרזה = Council, Absent
+סוג חודשי_מאסר = 3
+סוג חפץ = Gas
+סוג מועד = 1, 2
+סוג מספר = 48
+סוג מעשה = Breach
+סוג מקום = אין
+סוג סגירה = אין
+סוג פעולה = אין
+סוג פריט_לבוש = אין
+סוג צו = Move
+סוג רשות = City
+סוג שטח = Port, City
+סוג תאריך = 20240101
+
+# 9C(a)(4) Committee refusal at the 48-hour threshold affects both paths
+כן תחילת_תוקף_לפי_9ג(Council,Port,1)
+כן הכרזת_ממשלה(Port)
+לא בוטלה(Port)
+כן שעות_חול_מממשלה(Port,48)
+כן נדחתה_בוועדה(Port)
+כן נתוני_הפקיעה_לפי_9ג_נכונים_למועד(Council,Port,2)
+כן מעשה_בשטח(Dan,Breach,Port,2)
+כן עבר_על_דין(Dan,Breach,תקנה_לפי_החוק)
+כן ניתן_צו(Move,Ezra,Gas,1)
+כן לפי_תקנות_22ב_א_2(Move)
+כן מקום_ביצוע_הצו(Move,Port,2)
+כן תקנות_מסמיכות_לביצוע(City,Move,Port,2)
+כן מתקיימים_תנאי_התקנות_לביצוע(City,Move,Port,2)
+
+# 9C(a)(4) No one summoned appeared, despite no express refusal
+כן תחילת_תוקף_לפי_9ג(Absent,City,1)
+כן הכרזת_ממשלה(City)
+לא בוטלה(City)
+כן שעות_חול_מממשלה(City,48)
+לא נדחתה_בוועדה(City)
+כן לא_הופיע_איש_מהמוזמנים(City)
+כן נתוני_הפקיעה_לפי_9ג_נכונים_למועד(Absent,City,2)

@@ -1,0 +1,47 @@
+# Written by tools/cases.py from extension.facts. Change that file.
+סוג אדם = אין
+סוג ארגון = אין
+סוג הכרזה = Live, Cancelled, Minister
+סוג חודשי_מאסר = 0
+סוג חפץ = אין
+סוג מועד = 1, 2
+סוג מספר = 48, 1
+סוג מעשה = אין
+סוג מקום = אין
+סוג סגירה = אין
+סוג פעולה = אין
+סוג פריט_לבוש = אין
+סוג צו = אין
+סוג רשות = אין
+סוג שטח = North, South, East
+סוג תאריך = 20240101
+
+# 9C(b) A government extension follows its own 48-hour clock and may itself be cancelled
+כן תחילת_תוקף_לפי_9ג(Live,North,1)
+כן הכרזת_שר(North)
+כן שינוי_או_הארכת_ממשלה(North)
+כן שעות_חול_מהכרזה(North,48)
+כן שעות_חול_מממשלה(North,1)
+לא שעות_חול_מממשלה(North,48)
+כן פעולת_ועדה(North)
+לא בוטלה(North)
+כן נתוני_הפקיעה_לפי_9ג_נכונים_למועד(Live,North,2)
+לא פקיעה_שלא_תועדה(Live,North,2)
+כן תחילת_תוקף_לפי_9ג(Cancelled,South,1)
+כן הכרזת_שר(South)
+כן שינוי_או_הארכת_ממשלה(South)
+כן שעות_חול_מהכרזה(South,48)
+כן שעות_חול_מממשלה(South,1)
+לא שעות_חול_מממשלה(South,48)
+כן פעולת_ועדה(South)
+כן בוטלה(South)
+כן נתוני_הפקיעה_לפי_9ג_נכונים_למועד(Cancelled,South,2)
+לא פקיעה_שלא_תועדה(Cancelled,South,2)
+
+# 9C(e) Ministerial cancellation before the 48-hour limit
+כן תחילת_תוקף_לפי_9ג(Minister,East,1)
+כן הכרזת_שר(East)
+לא שינוי_או_הארכת_ממשלה(East)
+כן בוטלה(East)
+כן נתוני_הפקיעה_לפי_9ג_נכונים_למועד(Minister,East,2)
+לא פקיעה_שלא_תועדה(Minister,East,2)

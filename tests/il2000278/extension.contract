@@ -1,0 +1,6 @@
+define case1()
+  under "9C(b) A government extension follows its own 48-hour clock and may itself be cancelled" if מצב_מיוחד_במועד(@North,@2)
+define case2()
+  under "9C(b) A government extension follows its own 48-hour clock and may itself be cancelled (2)" if not (מצב_מיוחד_במועד(@South,@2))
+define case3()
+  under "9C(e) Ministerial cancellation before the 48-hour limit" if not (מצב_מיוחד_במועד(@East,@2))

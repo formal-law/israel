@@ -1,0 +1,23 @@
+## 22C A sale solely in execution of another order, same holder and lot
+# A broader reading would end the closure on any enforcement sale of this lot.
+כן ניתן_צו(Contain,Tom,Drums,1)
+כן לפי_תקנות_22ב_א_2(Contain)
+כן מועד_אחרון_בצו(Contain,2)
+כן נשפט_על_אי_קיום(Tom,Contain,3)
+כן בעל_המפעל_בעת_הדיון(Tom,Plant,3)
+כן משתמש_לייצור(Plant,Drums,3)
+כן הורה_על_סגירה(Closing,Tom,Contain,Plant,Plant,3)
+כן ניתן_צו(Remove,Tom,Drums,1)
+כן לפי_תקנות_22ב_א_2(Remove)
+כן מועד_אחרון_בצו(Remove,2)
+כן נשפט_על_אי_קיום(Tom,Remove,3)
+כן נמכר_החומר(Drums,4)
+כן מכירה_למימוש_הצו(Remove,Tom,Drums,4)
+? yes: בתוך_תקופת_הסגירה(@Closing,@3)
+? yes: בתוך_תקופת_הסגירה(@Closing,@4)
+? no: טרם_בוצע_וטרם_נמכר(@Tom,@Remove,@Drums,@4)
+? yes: טרם_בוצע_וטרם_נמכר(@Tom,@Contain,@Drums,@4)
+
+## 22C Subsequent release from the remaining duty
+כן בוטל_חיוב_הנמען(Contain,Tom,5)
+? no: בתוך_תקופת_הסגירה(@Closing,@5)

@@ -1,0 +1,8 @@
+define case1()
+  under "9C(a)(4) Committee refusal at the 48-hour threshold affects both paths" if not (מצב_מיוחד_במועד(@Port,@2))
+define case2()
+  under "9C(a)(4) Committee refusal at the 48-hour threshold affects both paths (2)" if חודשי_מאסר_או_קנס(@Dan,@Breach,@Port,@2,@3)
+define case3()
+  under "9C(a)(4) Committee refusal at the 48-hour threshold affects both paths (3)" if not (ביצוע_מינהלי_במקום_הנמען_ועל_חשבונו(@City,@Ezra,@Move,@Gas,@Port,@2))
+define case4()
+  under "9C(a)(4) No one summoned appeared, despite no express refusal" if not (מצב_מיוחד_במועד(@City,@2))
