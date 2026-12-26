@@ -142,6 +142,30 @@ For later drafts, carry forward the following questions.
 - Did the right office take the step? Move the [conversion](../tests/il2000700/cutoff.facts) across the change of authority.
   Distinguish permission from the completed act.
 
+## Controls across amendment dates
+
+Blind samples on [economic policy](../tests/il2000337/REVIEW.md) and [tax set-off](../tests/il2001176/REVIEW.md)
+exposed a shared problem. A single date on all the rules could remove an earlier right or prevent an
+earlier event from supporting a later decision. A model screened 158 other titles in the same groups for
+dates in the rules and tried paired examples where the text supported an earlier result. The examples
+below are targeted corrections. The screen could miss cutoffs expressed without an explicit date.
+No lawyer has checked these readings.
+
+| Keep fixed | Move across the amendment | Check separately |
+| --- | --- | --- |
+| The Finance Minister and the implementing measure | [30 and 31 March 1981](../tests/il2000824/history.facts) | Continuing responsibility and changed access to information |
+| The prospective inspector | [11 and 12 October 2021](../tests/il2000647/authority.facts) | Eligibility, the committee for a new approval and survival of an earlier approval |
+| A child and the qualifying injury | [6 and 7 August 2012](../tests/il2001126/il2001126.facts) | Eligibility and new [reporting duties](../tests/il2001126/reports.facts) |
+| The school and the pupil | [23 and 24 March 2014](../tests/il2000636/continuity.facts) | Earlier service of a removal decision, appeal, stay and new grounds |
+| An installation without a permit | [13 and 14 January 2025](../tests/il2000307/plant.facts) | Later action about the installation and new licensing powers |
+| The child's circumstances and the day the centre learned of a defect | [15 and 16 January 2017](../tests/il2000463/knowledge.facts) | The date of the incident and the clock for reporting it |
+| The conference and later assessment day | [18 and 19 November 2006](../tests/il2000667/continuity.facts) | Prior approvals supporting later rights and the newly covered body |
+| The speaker and the later inquiry | [7 and 8 June 2017](../tests/defamation/amendment.facts) | Ordinary speech and the references governing press liability |
+
+Further author checks cover [earlier protections and later authority](../tests/il2000046/dignity.facts)
+and [the continuing protection of an earlier report](../tests/il2212281/continuity.facts).
+Follow the [assignment instructions](../REVISING.md#work-across-laws-in-passes) for each new title.
+
 ## Students
 
 [Draft review](../tests/students/REVIEW.md) · [Test records](../tests/students/)
