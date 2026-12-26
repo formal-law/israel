@@ -1,0 +1,2 @@
+define case1()
+  under "49 Is that crossing entitled to priority on account of the library?" if across some record (עדיפות_בהתקנה(@ריצוף49,@1988100100)) and across some record (not (עדיפות_בהתקנה(@ריצוף49,@1988100100)))

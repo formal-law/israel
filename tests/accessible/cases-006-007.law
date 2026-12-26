@@ -1,0 +1,28 @@
+# Written by tools/cases.py from cases-006-007.facts. Change that file.
+סוג אדם = אין
+סוג בנין = אין
+סוג היתר = אין
+סוג חלק = ריצוף6, ריצוף7
+סוג כמות = 0
+סוג מאיות_האחוז = 0
+סוג מדרכה = אין
+סוג מועד = 1990050401
+סוג מעבר = מעבר6
+סוג מקום = אתר6, אתר7
+סוג מתקן = אין
+סוג נושא = אין
+סוג עבודה = אין
+סוג פעולה = אין
+סוג צומת = אין
+סוג רשות = אין
+
+# 6
+# Use 4 May as the unspecified opening in 1990.
+כן במעבר_חציה(אתר6,מעבר6)
+כן מסומן(מעבר6,1990050401)
+כן הוקם_חלק(ריצוף6,מדרכה,אתר6,1990050401)
+
+# 7
+# Use 4 May as the unspecified opening in 1990.
+# This mid-block point has no marked crossing. Crossing permission is recorded only for junctions in this interface.
+כן הוקם_חלק(ריצוף7,מדרכה,אתר7,1990050401)

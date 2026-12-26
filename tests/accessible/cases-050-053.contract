@@ -1,0 +1,8 @@
+define case1()
+  under "50 Does the Minister of the Interior nevertheless have charge of implementing this law?" if ממונה_על_ביצוע(@פנים,@1990050401)
+define case2()
+  under "51 Does this law empower that minister to make those regulations?" if רשאי_להתקין_תקנות(@פנים,@מדידתשיפוע51,@1990050401)
+define case3()
+  under "52 Does this law empower that minister to make those regulations?" if not (רשאי_להתקין_תקנות(@תחבורה,@מדידתשיפוע52,@1990050401))
+define case4()
+  under "53 Does this law empower that minister to make those regulations?" if not (רשאי_להתקין_תקנות(@פנים,@אגרותסירות53,@1990050401))

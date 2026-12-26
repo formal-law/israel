@@ -1,0 +1,2 @@
+define case1()
+  under "33 Does the new traffic island receive the five-year allowance?" if not (חובה_להתקין_בתוך_חמש_שנים(@אי33,@1990050401))

@@ -1,0 +1,2 @@
+define case1()
+  under "19 Could the head permit the departure from the passage rule?" if ראש_הרשות_רשאי_להתיר_סטיה(@ראש19,@פעולה19,@דרך19,@1990050401)

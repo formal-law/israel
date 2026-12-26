@@ -1,0 +1,6 @@
+define case1()
+  under "1 Did this law prohibit the placement on that day?" if not (אסורה_הפעולה(@פעולה1,@1988092901))
+define case2()
+  under "2 (disputed) Did this law prohibit the placement on that day?" if אסורה_הפעולה(@פעולה2,@1988093001)
+define case3()
+  under "3 Did this law prohibit the placement on that day?" if אסורה_הפעולה(@פעולה3,@1988100101)

@@ -1,0 +1,2 @@
+define case1()
+  under "11 Does this installation comply with the lowering requirements?" if not (הנמכה_תקינה_במקום(@אתר11,@1990050401))

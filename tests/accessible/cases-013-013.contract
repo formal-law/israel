@@ -1,0 +1,2 @@
+define case1()
+  under "13 Did the crew comply with the passage rule when it placed the machine?" if not (אין_מניעה_לפי_סעיף_2(@פעולה13ב,@1990050402))

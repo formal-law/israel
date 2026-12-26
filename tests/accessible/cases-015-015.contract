@@ -1,0 +1,2 @@
+define case1()
+  under "15 Did the crew comply with the passage rule when it erected the shelter?" if not (אין_מניעה_לפי_סעיף_2(@פעולה15א,@1990050401))

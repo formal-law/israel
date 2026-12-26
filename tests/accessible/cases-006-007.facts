@@ -1,0 +1,12 @@
+# 6
+# Use 4 May as the unspecified opening in 1990.
+כן במעבר_חציה(אתר6,מעבר6)
+כן מסומן(מעבר6,1990050401)
+כן הוקם_חלק(ריצוף6,מדרכה,אתר6,1990050401)
+? חלה_חובת_הנמכה(@ריצוף6,@1990050401)
+
+# 7
+# Use 4 May as the unspecified opening in 1990.
+# This mid-block point has no marked crossing. Crossing permission is recorded only for junctions in this interface.
+כן הוקם_חלק(ריצוף7,מדרכה,אתר7,1990050401)
+? חלה_חובת_הנמכה(@ריצוף7,@1990050401)

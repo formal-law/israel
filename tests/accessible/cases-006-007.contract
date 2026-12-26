@@ -1,0 +1,4 @@
+define case1()
+  under "6 Does the sidewalk have to be lowered there?" if חלה_חובת_הנמכה(@ריצוף6,@1990050401)
+define case2()
+  under "7 Does the sidewalk have to be lowered there?" if not (חלה_חובת_הנמכה(@ריצוף7,@1990050401))

@@ -1,0 +1,27 @@
+# Written by tools/cases.py from cases-044-045.facts. Change that file.
+סוג אדם = אין
+סוג בנין = אין
+סוג היתר = אין
+סוג חלק = אין
+סוג כמות = 20, 6, 2, 4
+סוג מאיות_האחוז = 0
+סוג מדרכה = אין
+סוג מועד = 0
+סוג מעבר = אין
+סוג מקום = אין
+סוג מתקן = אין
+סוג נושא = אין
+סוג עבודה = אין
+סוג פעולה = אין
+סוג צומת = אין
+סוג רשות = עיר44, עיר45
+
+# 44
+# The reported counts are for distinct sidewalks receiving complete installations in each specified year.
+כן סקר_שנתי(עיר44,1,20,6)
+כן סקר_שנתי(עיר44,2,20,2)
+
+# 45
+# The reported counts are for distinct sidewalks receiving complete installations in each specified year.
+כן סקר_שנתי(עיר45,1,20,4)
+כן סקר_שנתי(עיר45,2,20,4)

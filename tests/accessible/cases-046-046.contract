@@ -1,0 +1,2 @@
+define case1()
+  under "46 (disputed) Did the town meet the numerical requirement for the first year?" if not (הושג_היעד_השנתי(@עיר46,@1))

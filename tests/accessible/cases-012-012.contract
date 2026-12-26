@@ -1,0 +1,2 @@
+define case1()
+  under "12 Did the installation comply with the lowering requirements when it opened?" if across some record (הנמכה_תקינה_במקום(@אתר12,@1990050401)) and across some record (not (הנמכה_תקינה_במקום(@אתר12,@1990050401)))

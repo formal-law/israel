@@ -1,0 +1,2 @@
+define case1()
+  under "25 Was the north pump's placement permitted?" if אין_מניעה_לפי_סעיף_2(@פעולהצפון25,@1990050402)

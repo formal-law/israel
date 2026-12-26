@@ -1,0 +1,4 @@
+define case1()
+  under "44 Did the town meet the numerical requirement for the second year?" if not (הושג_היעד_השנתי(@עיר44,@2))
+define case2()
+  under "45 Did the town meet the numerical requirement for the second year?" if הושג_היעד_השנתי(@עיר45,@2)

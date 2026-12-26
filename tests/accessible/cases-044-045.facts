@@ -1,0 +1,11 @@
+# 44
+# The reported counts are for distinct sidewalks receiving complete installations in each specified year.
+כן סקר_שנתי(עיר44,1,20,6)
+כן סקר_שנתי(עיר44,2,20,2)
+? הושג_היעד_השנתי(@עיר44,@2)
+
+# 45
+# The reported counts are for distinct sidewalks receiving complete installations in each specified year.
+כן סקר_שנתי(עיר45,1,20,4)
+כן סקר_שנתי(עיר45,2,20,4)
+? הושג_היעד_השנתי(@עיר45,@2)

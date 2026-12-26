@@ -1,0 +1,4 @@
+define case1()
+  under "23 Could the head permit the departure from the passage rule?" if not (ראש_הרשות_רשאי_להתיר_סטיה(@ראש23,@פעולה23,@דרך23,@1990050401))
+define case2()
+  under "24 (disputed) Could the head permit the departure from the passage rule?" if ראש_הרשות_רשאי_להתיר_סטיה(@ראש24,@פעולה24,@דרך24,@1990050401)

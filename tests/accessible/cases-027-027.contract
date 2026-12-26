@@ -1,0 +1,2 @@
+define case1()
+  under "27 Was the erection permitted?" if אין_מניעה_לפי_סעיף_2(@פעולה27,@1990050402)

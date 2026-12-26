@@ -1,0 +1,6 @@
+define case1()
+  under "16 Did the passage rule prohibit the placement?" if אסורה_הפעולה(@פעולה16,@1990050401)
+define case2()
+  under "17 Did the passage rule prohibit the placement?" if not (אסורה_הפעולה(@פעולה17,@1990050401))
+define case3()
+  under "18 Did the contractor comply with the passage rule?" if across some record (אין_מניעה_לפי_סעיף_2(@פעולה18,@1990050401)) and across some record (not (אין_מניעה_לפי_סעיף_2(@פעולה18,@1990050401)))
