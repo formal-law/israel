@@ -1,0 +1,2 @@
+define case1()
+  under "145 Does the NIS 18,000 ceiling apply on 31 December 2024?" if not (בגבול_הרגיל(@18000,@20241231) and not בגבול_הרגיל(@18001,@20241231))

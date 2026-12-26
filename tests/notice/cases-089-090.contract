@@ -1,0 +1,4 @@
+define case1()
+  under "89 Does that report satisfy the progress duty?" if not (עדכון_תקין(@פניה89,@20250310))
+define case2()
+  under "90 (disputed) Does that report satisfy the progress duty?" if עדכון_תקין(@פניה90,@20250310)

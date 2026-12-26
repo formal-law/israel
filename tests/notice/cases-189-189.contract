@@ -1,0 +1,2 @@
+define case1()
+  under "189 Does §11 alone authorize that exemption?" if not (רשאי_לפטור_סוגי_מעסיקים(@פטור189,@20250601))

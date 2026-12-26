@@ -1,0 +1,4 @@
+define case1()
+  under "160 Does Apex bear the burden of proving the salary?" if נטל_ההוכחה_על_המעסיק(@הליך160,@עבודה160,@סך_השכר,@20250910)
+define case2()
+  under "161 Does Apex bear the burden of proving the salary?" if נטל_ההוכחה_על_המעסיק(@הליך161,@עבודה161,@סך_השכר,@20250910)

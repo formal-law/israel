@@ -1,0 +1,2 @@
+define case1()
+  under "143 May the court award NIS 20,000 in exemplary damages?" if not (רשאי_לפסוק_לדוגמה(@הליך143,@מחדל143,@20000,@20250910))

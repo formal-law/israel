@@ -1,0 +1,4 @@
+define case1()
+  under "5 Was it timely?" if מילא_במועד(@עבודה5,@מסמך5,@20250608)
+define case2()
+  under "6 Was it timely?" if not (מילא_במועד(@עבודה6,@מסמך6,@20250609))

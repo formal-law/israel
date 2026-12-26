@@ -1,0 +1,4 @@
+define case1()
+  under "8 Does the Act require an initial notice for Ada?" if not (חובת_הודעה_ראשונה(@עבודה8,@20250630))
+define case2()
+  under "9 Does the Act require an initial notice for Ada?" if חובת_הודעה_ראשונה(@עבודה9,@20250701)

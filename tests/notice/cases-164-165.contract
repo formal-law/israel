@@ -1,0 +1,4 @@
+define case1()
+  under "164 Does §5A put the burden for the rest day on Apex?" if not (נטל_ההוכחה_על_המעסיק(@הליך164,@עבודה164,@מנוחה_שבועית,@20250910))
+define case2()
+  under "165 Does §5A put the burden for the new hours on Apex?" if נטל_ההוכחה_על_המעסיק(@הליך165,@עבודה165,@אורך_שבוע,@20250910)

@@ -1,0 +1,16 @@
+# 140
+כן העסקה_של(עבודה140,אייפקס140,עדה140)
+כן התחיל_לעבוד(עבודה140,20250601)
+לא נער(עבודה140)
+לא חוזה_קצוב(עבודה140)
+# Use a weekly schedule for regular hours.
+לא לפי_יום(עבודה140)
+כן טענה_לחסר_ראשון(מחדל140,עבודה140)
+# Place the civil claim and court assessment after the stated failure. Use the stipulated state of mind at assessment.
+כן תביעה_אזרחית_לפי_החוק(הליך140,עדה140,אייפקס140,20250905)
+כן בשל_מעשה(הליך140,מחדל140)
+כן נמצא_שביודעין(הליך140,מחדל140,20250910)
+# Use mid-month publication dates when only the publication month or the last pre-January reading is specified.
+כן פרסום_מדד(20110715,100)
+כן פרסום_מדד(20241215,110)
+? רשאי_לפסוק_לדוגמה(@הליך140,@מחדל140,@16500,@20250910)

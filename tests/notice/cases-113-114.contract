@@ -1,0 +1,4 @@
+define case1()
+  under "113 Can the exclusion apply to Sam?" if רשאי_לפטור_ממיון(@הצעה113,@20250110)
+define case2()
+  under "114 Can the exclusion apply to Sam?" if רשאי_לפטור_ממיון(@הצעה114,@20250110)

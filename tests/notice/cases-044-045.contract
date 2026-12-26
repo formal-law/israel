@@ -1,0 +1,4 @@
+define case1()
+  under "44 Is the notice complete?" if not (כל_תנאי_העבודה(@מסמך44,@עבודה44,@20250605))
+define case2()
+  under "45 Is Ada's notice complete?" if כל_תנאי_העבודה(@מסמך45,@עבודה45,@20250605)

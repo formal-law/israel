@@ -1,0 +1,4 @@
+define case1()
+  under "66 Is the notice timely?" if across some record (נמסר_שינוי(@שינוי66,@20250901) and not הפרת_שינוי(@שינוי66,@20250901)) and across some record (not (נמסר_שינוי(@שינוי66,@20250901) and not הפרת_שינוי(@שינוי66,@20250901)))
+define case2()
+  under "67 Is a separate §3 change notice required?" if not (שינוי_טעון_הודעה(@שינוי67,@20250801))

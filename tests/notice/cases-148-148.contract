@@ -1,0 +1,2 @@
+define case1()
+  under "148 Does the text unambiguously require a cut to NIS 14,700?" if not (בגבול_הרגיל(@14700,@20250101) and not בגבול_הרגיל(@14701,@20250101))

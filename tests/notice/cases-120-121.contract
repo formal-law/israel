@@ -1,0 +1,4 @@
+define case1()
+  under "120 Is the breach a strict-liability offense subject to the fine referenced in §61(a)(1) of the Penal Law?" if עבירת_אחריות_קפידה(@אפקס120,@מחדל120,@20250702) and קנס_לפי_סעיף_61א1(@אפקס120,@מחדל120,@20250702)
+define case2()
+  under "121 Does the §4 offense cover that breach?" if עבירת_אחריות_קפידה(@אפקס121,@מחדל121,@20250901)

@@ -1,0 +1,4 @@
+define case1()
+  under "56 Must Apex still give Ada the remainder of the initial notice?" if חובת_הודעה_ראשונה(@עבודה56,@20250601)
+define case2()
+  under "57 Does that agreement alone discharge the initial notice duty?" if ההסכם_ממלא_את_החובה(@עבודה57,@מסמך57,@20250701)

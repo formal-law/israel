@@ -1,0 +1,4 @@
+define case1()
+  under "184 Was the change covered when it occurred?" if בסיס_לשינוי(@עבודה184,@עיקרי_התפקיד,@20250601)
+define case2()
+  under "185 Does the special no-request wording of §10(2) cover this change?" if not (בסיס_לשינוי(@עבודה185,@עיקרי_התפקיד,@20250602))

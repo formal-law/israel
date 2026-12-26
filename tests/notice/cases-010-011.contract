@@ -1,0 +1,4 @@
+define case1()
+  under "10 Does §3 require a change notice?" if not (חובת_שינוי(@שינוי10,@20250607))
+define case2()
+  under "11 Does §3 require a change notice?" if חובת_שינוי(@שינוי11,@20250608)

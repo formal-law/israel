@@ -1,0 +1,4 @@
+define case1()
+  under "93 Did the 14-day period for Sam begin on 1 February?" if not (קבלת_אחר(@פניה93,@20250201))
+define case2()
+  under "94 Did the 14-day period for Sam begin on 1 February?" if across some record (קבלת_אחר(@פניה94,@20250201)) and across some record (not (קבלת_אחר(@פניה94,@20250201)))

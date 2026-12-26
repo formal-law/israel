@@ -1,0 +1,4 @@
+define case1()
+  under "24 Does that field suffice?" if not (כל_תנאי_העבודה(@מסמך24,@עבודה24,@20250605))
+define case2()
+  under "25 Does the wage entry suffice?" if כל_תנאי_העבודה(@מסמך25,@עבודה25,@20250605)

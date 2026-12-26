@@ -1,0 +1,4 @@
+define case1()
+  under "173 Does the ordinary initial notice duty apply to the State?" if חובת_הודעה_ראשונה(@עבודה173,@20250601)
+define case2()
+  under "174 Is the State subject to the progress notice duty?" if חובת_עדכון(@מועמדות174,@20250110)

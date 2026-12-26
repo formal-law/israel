@@ -1,0 +1,2 @@
+define case1()
+  under "170 Is the factual basis for shifting the burden under §5A present?" if across some record (נטל_ההוכחה_על_המעסיק(@הליך170,@עבודה170,@סך_השכר,@20250910)) and across some record (not (נטל_ההוכחה_על_המעסיק(@הליך170,@עבודה170,@סך_השכר,@20250910)))

@@ -1,0 +1,4 @@
+define case1()
+  under "122 Does the §4 offense cover that breach?" if not (עבירת_אחריות_קפידה(@אפקס122,@מחדל122,@20250311))
+define case2()
+  under "123 Does §4 list that independent breach as an offense?" if not (עבירת_אחריות_קפידה(@אפקס123,@מחדל123,@20250801))

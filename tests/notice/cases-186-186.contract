@@ -1,0 +1,2 @@
+define case1()
+  under "186 Is that breach within the strict-liability fine provision?" if עבירת_אחריות_קפידה(@אייפקס186,@מחדל186,@20250702) and קנס_לפי_סעיף_61א1(@אייפקס186,@מחדל186,@20250702)

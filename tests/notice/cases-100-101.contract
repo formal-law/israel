@@ -1,0 +1,4 @@
+define case1()
+  under "100 Is the required date included?" if not (תוכן_למועמד(@מסר100,@פניה100))
+define case2()
+  under "101 Is the organizer information sufficient?" if תוכן_למועמד(@מסר101,@פניה101)

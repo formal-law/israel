@@ -1,0 +1,4 @@
+define case1()
+  under "124 Does the regional labor court have exclusive jurisdiction over her claim?" if סמכות_ייחודית_לבית_הדין_האזורי(@הליך124,@20250801)
+define case2()
+  under "125 Does the regional labor court have exclusive jurisdiction over Sam's claim?" if סמכות_ייחודית_לבית_הדין_האזורי(@הליך125,@20250801)

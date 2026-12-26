@@ -1,0 +1,4 @@
+define case1()
+  under "137 Can the court award exemplary damages in this action?" if not (פיצויים_לדוגמה_אפשריים(@הליך137,@מחדל137,@20250910))
+define case2()
+  under "138 May the court award exemplary damages to Ada?" if פיצויים_לדוגמה_אפשריים(@הליך138,@מחדל138,@20250910)

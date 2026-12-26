@@ -1,0 +1,3 @@
+39: The interface can express a separate remittance notice duty and an unjustified delay, but has no predicate for whether §2(a)(8) itself sets a 30-day deadline.
+129: The question asks whether a corrective order is compulsory. The interface gives only permission to issue an order, with no predicate for compulsion.
+169: An unrelated personal loan has no value in the fixed §2 topic list, so the dispute, testimony and burden question cannot refer to it.

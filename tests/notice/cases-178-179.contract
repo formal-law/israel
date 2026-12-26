@@ -1,0 +1,4 @@
+define case1()
+  under "178 Does the 30-day initial notice period start with that request?" if not (מניין_ראשון(@עבודה178,@20250601) and ימים_להודעה_ראשונה(@עבודה178,@30,@20250601))
+define case2()
+  under "179 Is the initial notice timely?" if מילא_במועד(@עבודה179,@הודעה179,@20250701)

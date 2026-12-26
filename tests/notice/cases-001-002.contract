@@ -1,0 +1,4 @@
+define case1()
+  under "1 Has Apex complied with the initial notice deadline?" if מילא_במועד(@עבודה1,@מסמך1,@20250701)
+define case2()
+  under "2 Has Apex complied with the initial notice deadline?" if not (מילא_במועד(@עבודה2,@מסמך2,@20250702))

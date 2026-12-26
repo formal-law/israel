@@ -1,0 +1,4 @@
+define case1()
+  under "152 May the sentencing court weigh that award?" if רשאי_להתחשב_בעת_גזירה(@אייפקס152,@מחדל152,@20250910)
+define case2()
+  under "153 May the labor court weigh that award?" if רשאי_להתחשב_בעת_גזירה(@אייפקס153,@מחדל153,@20250910)

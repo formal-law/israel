@@ -1,0 +1,4 @@
+define case1()
+  under "118 Does the special first progress rule for pending selections apply?" if not (הוראת_מעבר(@פניה118,@20150130))
+define case2()
+  under "119 Was the progress notice timely?" if עדכון_תקין(@פניה119,@20150331) and not פער_בעדכון(@פניה119,@20150331)

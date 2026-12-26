@@ -1,0 +1,4 @@
+define case1()
+  under "127 May the regional labor court award ordinary compensation in an amount it considers appropriate?" if רשאי_לפצות_אף_בלי_נזק_ממון(@הליך127,@מחדל127,@20250801)
+define case2()
+  under "128 May the regional labor court order Apex to deliver it?" if רשאי_לצוות_על_תיקון(@הליך128,@מחדל128,@20250801)

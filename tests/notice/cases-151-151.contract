@@ -1,0 +1,2 @@
+define case1()
+  under "151 Does §5(b)(4) identify that conviction and fine as factors in Ada's exemplary award?" if not (רשאי_להתחשב_בהרשעה_וקנס(@הליך151,@מחדל151,@20250910))

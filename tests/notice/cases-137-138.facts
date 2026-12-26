@@ -1,0 +1,29 @@
+# 137
+כן העסקה_של(עבודה137,אייפקס137,עדה137)
+כן התחיל_לעבוד(עבודה137,20250601)
+לא נער(עבודה137)
+לא חוזה_קצוב(עבודה137)
+# Use a weekly schedule for regular hours.
+לא לפי_יום(עבודה137)
+כן טענה_לחסר_ראשון(מחדל137,עבודה137)
+# Place the civil claim and court assessment after the stated failure. Use the stipulated state of mind at assessment.
+כן תביעה_אזרחית_לפי_החוק(הליך137,עדה137,אייפקס137,20250905)
+כן בשל_מעשה(הליך137,מחדל137)
+כן נמצא_שביודעין(הליך137,מחדל137,20250910)
+כן ייצוגית(הליך137)
+? פיצויים_לדוגמה_אפשריים(@הליך137,@מחדל137,@20250910)
+
+# 138
+כן העסקה_של(עבודה138,אייפקס138,עדה138)
+כן התחיל_לעבוד(עבודה138,20250601)
+לא נער(עבודה138)
+לא חוזה_קצוב(עבודה138)
+# Use a weekly schedule for regular hours.
+לא לפי_יום(עבודה138)
+כן טענה_לחסר_ראשון(מחדל138,עבודה138)
+# Track the individual claim of Ada within the joinder. The other claimant is outside this claim.
+# Place the civil claim and court assessment after the stated failure. Use the stipulated state of mind at assessment.
+כן תביעה_אזרחית_לפי_החוק(הליך138,עדה138,אייפקס138,20250905)
+כן בשל_מעשה(הליך138,מחדל138)
+כן נמצא_שביודעין(הליך138,מחדל138,20250910)
+? פיצויים_לדוגמה_אפשריים(@הליך138,@מחדל138,@20250910)

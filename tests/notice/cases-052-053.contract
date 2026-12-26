@@ -1,0 +1,4 @@
+define case1()
+  under "52 May the Minister prescribe that field on this procedure?" if not (רשאי_להוסיף_פרטים(@הצעה52,@20250502))
+define case2()
+  under "53 May the Minister prescribe it on this procedure?" if not (רשאי_להוסיף_פרטים(@הצעה53,@20250502))

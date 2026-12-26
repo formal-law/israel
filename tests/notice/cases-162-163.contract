@@ -1,0 +1,4 @@
+define case1()
+  under "162 Does §5A put the burden of proving the salary on Apex?" if not (נטל_ההוכחה_על_המעסיק(@הליך162,@עבודה162,@סך_השכר,@20250910))
+define case2()
+  under "163 Does §5A put the burden for salary on Apex?" if נטל_ההוכחה_על_המעסיק(@הליך163,@עבודה163,@סך_השכר,@20250910)

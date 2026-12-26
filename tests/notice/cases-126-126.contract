@@ -1,0 +1,2 @@
+define case1()
+  under "126 Does §5(a) confer exclusive regional labor court jurisdiction over this prosecution?" if not (סמכות_ייחודית_לבית_הדין_האזורי(@הליך126,@20250801))

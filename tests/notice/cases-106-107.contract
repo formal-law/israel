@@ -1,0 +1,4 @@
+define case1()
+  under "106 Is Sam covered by the recruitment notice requirements?" if not (מיון_מכוסה(@פניה106,@20250110))
+define case2()
+  under "107 Is Sam covered by the recruitment notice requirements?" if מיון_מכוסה(@פניה107,@20250110)

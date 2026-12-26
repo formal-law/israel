@@ -1,0 +1,4 @@
+define case1()
+  under "182 Must Apex give a separate change notice?" if not (חובת_שינוי(@שינוי182,@20250801))
+define case2()
+  under "183 Must Apex give a change notice?" if חובת_שינוי(@שינוי183,@20250801)

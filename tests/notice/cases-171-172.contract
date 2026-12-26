@@ -1,0 +1,4 @@
+define case1()
+  under "171 Does this Act displace either additional information right?" if not (not (נשמרת_זכות_עובד(@עבודה171,@ראשונה171,@20250910) and נשמרת_זכות_עובד(@עבודה171,@שנייה171,@20250910)))
+define case2()
+  under "172 Does this Act displace either additional information right?" if not (not (נשמרת_זכות_מועמד(@מועמדות172,@ראשונה172,@20250120) and נשמרת_זכות_מועמד(@מועמדות172,@שנייה172,@20250120)))

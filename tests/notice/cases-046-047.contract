@@ -1,0 +1,4 @@
+define case1()
+  under "46 Does the omission violate §2(a)(10)?" if פרט_נדרש(@עבודה46,@סיום,@20250605) and not פירוט(@מסמך46,@עבודה46,@סיום)
+define case2()
+  under "47 Does that contract trigger §2(a)(10)?" if not (חוזה_נוגע(@עבודה47,@חוזה47))

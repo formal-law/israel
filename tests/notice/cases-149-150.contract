@@ -1,0 +1,4 @@
+define case1()
+  under "149 (disputed) May the court weigh the conviction and fine in setting Ada's award?" if רשאי_להתחשב_בהרשעה_וקנס(@הליך149,@מחדל149,@20250910)
+define case2()
+  under "150 (disputed) May the court weigh this fine in setting Ada's exemplary award?" if רשאי_להתחשב_בקנס_מינהלי(@הליך150,@מחדל150,@קנס150,@20250910)

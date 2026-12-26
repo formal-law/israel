@@ -1,0 +1,4 @@
+define case1()
+  under "58 Does that agreement alone discharge the duty on time?" if not (ההסכם_ממלא_את_החובה(@עבודה58,@מסמך58,@20250702))
+define case2()
+  under "59 Does that agreement alone discharge the initial notice duty?" if not (ההסכם_ממלא_את_החובה(@עבודה59,@מסמך59,@20250701))

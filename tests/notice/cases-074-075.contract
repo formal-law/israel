@@ -1,0 +1,4 @@
+define case1()
+  under "74 Must Apex notify her of the change?" if שינוי_טעון_הודעה(@שינוי74,@20250801)
+define case2()
+  under "75 Does §3 apply to that change?" if שינוי_טעון_הודעה(@שינוי75,@20250801)

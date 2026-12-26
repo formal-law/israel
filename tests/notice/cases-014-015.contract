@@ -1,0 +1,4 @@
+define case1()
+  under "14 Does the notice meet the identification requirement?" if not (כל_תנאי_העבודה(@מסמך14,@עבודה14,@20250608))
+define case2()
+  under "15 Does the notice meet the identification requirement?" if not (כל_תנאי_העבודה(@מסמך15,@עבודה15,@20250608))

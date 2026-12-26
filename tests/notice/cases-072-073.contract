@@ -1,0 +1,4 @@
+define case1()
+  under "72 Must Apex still notify her of the duties change?" if שינוי_טעון_הודעה(@שינוי72,@20250802)
+define case2()
+  under "73 Must Apex separately notify her of the rest day change?" if not (שינוי_טעון_הודעה(@שינוימנוחה73,@20250802))

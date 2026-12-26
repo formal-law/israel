@@ -1,0 +1,2 @@
+define case1()
+  under "76 (disputed) Does §3 itself require notice of the duties change?" if not (שינוי_טעון_הודעה(@שינוי76,@20250801))

@@ -1,0 +1,4 @@
+define case1()
+  under "85 Must Apex give progress updates?" if חובת_עדכון(@פניה85,@20250110)
+define case2()
+  under "86 Must Apex give progress updates?" if not (חובת_עדכון(@פניה86,@20250110))

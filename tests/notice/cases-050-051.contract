@@ -1,0 +1,4 @@
+define case1()
+  under "50 Is the rights statement sufficient?" if not (כל_תנאי_העבודה(@מסמך50,@עבודה50,@20250605))
+define case2()
+  under "51 May the Minister prescribe that field?" if רשאי_להוסיף_פרטים(@הצעה51,@20250502)

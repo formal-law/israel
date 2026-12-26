@@ -1,0 +1,4 @@
+define case1()
+  under "133 May it award exemplary damages for that omission?" if not (פיצויים_לדוגמה_אפשריים(@הליך133,@מחדל133,@20250910))
+define case2()
+  under "134 Is the statutory mental element for exemplary damages established on these facts?" if across some record (נמצא_שביודעין(@הליך134,@מחדל134,@20250910)) and across some record (not (נמצא_שביודעין(@הליך134,@מחדל134,@20250910)))

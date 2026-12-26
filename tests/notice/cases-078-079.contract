@@ -1,0 +1,4 @@
+define case1()
+  under "78 Has a two-month progress deadline passed?" if not (הפרת_עדכון(@פניה78,@20250309))
+define case2()
+  under "79 Is the first progress message timely?" if עדכון_תקין(@פניה79,@20250310) and not פער_בעדכון(@פניה79,@20250310)

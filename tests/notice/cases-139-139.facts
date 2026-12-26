@@ -1,0 +1,14 @@
+# 139
+# Use the initial notice as the unspecified breach. Both other-law remedies concern that same act.
+כן העסקה_של(עבודה139,אייפקס139,עדה139)
+כן התחיל_לעבוד(עבודה139,20250601)
+לא נער(עבודה139)
+לא חוזה_קצוב(עבודה139)
+# Use a weekly schedule for regular hours.
+לא לפי_יום(עבודה139)
+כן טענה_לחסר_ראשון(מחדל139,עבודה139)
+# Use a final award as one instance of the stated award. The question concerns preservation of the other remedies.
+כן פסק_סופי_לדוגמה(אייפקס139,מחדל139,20250903)
+כן סעד_לפי_דין(עדה139,מחדל139,פיצוי139,20250910)
+כן סעד_לפי_דין(עדה139,מחדל139,צו139,20250910)
+? not (סעד_נוסף_נשמר(@עדה139,@מחדל139,@פיצוי139,@20250910) and סעד_נוסף_נשמר(@עדה139,@מחדל139,@צו139,@20250910))

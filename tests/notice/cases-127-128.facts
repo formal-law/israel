@@ -1,0 +1,29 @@
+# 127
+כן העסקה_של(עבודה127,אפקס127,עדה127)
+כן התחיל_לעבוד(עבודה127,20250601)
+לא נער(עבודה127)
+לא חוזה_קצוב(עבודה127)
+# Use a weekly hours basis for otherwise unspecified working hours.
+לא לפי_יום(עבודה127)
+# Use the initial notice owed for Ada’s employment. No change or other notification event is stated.
+כן טענה_לחסר_ראשון(מחדל127,עבודה127)
+# Use August 1 for the civil claim.
+כן תביעה_אזרחית_לפי_החוק(הליך127,עדה127,אפקס127,20250801)
+כן בשל_מעשה(הליך127,מחדל127)
+# Innocent non-delivery, no proven financial harm.
+? רשאי_לפצות_אף_בלי_נזק_ממון(@הליך127,@מחדל127,@20250801)
+
+# 128
+כן העסקה_של(עבודה128,אפקס128,עדה128)
+כן התחיל_לעבוד(עבודה128,20250601)
+לא נער(עבודה128)
+לא חוזה_קצוב(עבודה128)
+# Use a weekly hours basis for otherwise unspecified working hours.
+לא לפי_יום(עבודה128)
+# Use the initial notice owed for Ada’s employment. No change or other notification event is stated.
+כן טענה_לחסר_ראשון(מחדל128,עבודה128)
+# Use August 1 for the civil claim.
+כן תביעה_אזרחית_לפי_החוק(הליך128,עדה128,אפקס128,20250801)
+כן בשל_מעשה(הליך128,מחדל128)
+# Financial harm occurred and the notice remains undelivered.
+? רשאי_לצוות_על_תיקון(@הליך128,@מחדל128,@20250801)

@@ -1,0 +1,2 @@
+define case1()
+  under "112 Is Sam entitled to progress notices?" if across some record (חובת_עדכון(@פניה112,@20250110)) and across some record (not (חובת_עדכון(@פניה112,@20250110)))

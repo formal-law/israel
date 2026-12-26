@@ -1,0 +1,4 @@
+define case1()
+  under "60 Does that agreement alone discharge the initial notice duty?" if not (ההסכם_ממלא_את_החובה(@עבודה60,@מסמך60,@20250701))
+define case2()
+  under "61 Does signature alone discharge the initial notice duty?" if not (ההסכם_ממלא_את_החובה(@עבודה61,@מסמך61,@20250701))

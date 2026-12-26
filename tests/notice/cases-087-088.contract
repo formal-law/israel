@@ -1,0 +1,4 @@
+define case1()
+  under "87 Can that medium satisfy the progress duty?" if עדכון_תקין(@פניה87,@20250310)
+define case2()
+  under "88 Can that medium satisfy the progress duty?" if עדכון_תקין(@פניה88,@20250310)

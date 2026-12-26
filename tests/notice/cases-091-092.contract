@@ -1,0 +1,4 @@
+define case1()
+  under "91 Is the rejection message timely?" if דחייה_בזמן(@פניה91,@20250215)
+define case2()
+  under "92 Is the rejection message timely?" if not (דחייה_בזמן(@פניה92,@20250216))

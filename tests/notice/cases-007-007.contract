@@ -1,0 +1,2 @@
+define case1()
+  under "7 Has Apex met both deadlines?" if not (מילא_במועד(@עבודה7,@מסמך7,@20250610) and מילא_במועד(@משרהבן7,@מסמךבן7,@20250610))

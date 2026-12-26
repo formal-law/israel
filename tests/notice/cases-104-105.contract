@@ -1,0 +1,4 @@
+define case1()
+  under "104 Is the notice complete?" if not (תוכן_למועמד(@מסר104,@פניה104))
+define case2()
+  under "105 Is the notice complete?" if not (תוכן_למועמד(@מסר105,@פניה105))

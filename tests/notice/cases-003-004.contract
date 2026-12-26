@@ -1,0 +1,4 @@
+define case1()
+  under "3 Has Apex fulfilled the initial duty?" if not (חובת_הודעה_ראשונה(@עבודה3,@20250602) and not עדיין_חייב_בראשונה(@עבודה3,@20250602))
+define case2()
+  under "4 Has Apex fulfilled the initial duty?" if not (חובת_הודעה_ראשונה(@עבודה4,@20250702) and not עדיין_חייב_בראשונה(@עבודה4,@20250702))

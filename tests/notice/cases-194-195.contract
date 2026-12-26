@@ -1,0 +1,4 @@
+define case1()
+  under "194 Was the exemplary damages provision already in force when that breach occurred?" if not (תחילת_פיצויים_לדוגמה(@20111210))
+define case2()
+  under "195 Was the exemplary damages provision already in force when that breach occurred?" if תחילת_פיצויים_לדוגמה(@20111211)

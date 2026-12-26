@@ -1,0 +1,4 @@
+define case1()
+  under "54 May the Minister prescribe it on this procedure?" if not (רשאי_להוסיף_פרטים(@הצעה54,@20250502))
+define case2()
+  under "55 Must Apex still give Ada the initial notice?" if not (חובת_הודעה_ראשונה(@עבודה55,@20250601))

@@ -1,0 +1,4 @@
+define case1()
+  under "36 Is the list of recipients adequate?" if not (כל_תנאי_העבודה(@מסמך36,@עבודה36,@20250605))
+define case2()
+  under "37 Does Apex owe a separate notice of the start of remittances?" if חייב_בנפרד(@עבודה37,@קרן37,@20250606,@20250606)

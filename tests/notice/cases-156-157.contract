@@ -1,0 +1,4 @@
+define case1()
+  under "156 May the inspector take the award into account?" if מפקח_רשאי_להתחשב(@מפקח156,@אייפקס156,@מחדל156,@20250910)
+define case2()
+  under "157 May the prosecutor take the later award into account?" if תובע_רשאי_להתחשב(@תובע157,@קנס157,@20250910)

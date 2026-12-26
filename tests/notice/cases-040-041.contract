@@ -1,0 +1,4 @@
+define case1()
+  under "40 Are those items required?" if פרט_נדרש(@עבודה40,@שם_הארגון,@20250605) and פרט_נדרש(@עבודה40,@מען_הארגון,@20250605)
+define case2()
+  under "41 Is that address required?" if פרט_נדרש(@עבודה41,@מען_הארגון,@20250605)

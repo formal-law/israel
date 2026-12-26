@@ -1,0 +1,4 @@
+define case1()
+  under "110 Must Apex issue Sam a rejection notice?" if not (חובת_דחייה(@פניה110,@20250201))
+define case2()
+  under "111 Must Apex issue Sam a rejection notice?" if חובת_דחייה(@פניה111,@20250201)

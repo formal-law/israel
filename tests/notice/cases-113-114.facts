@@ -1,0 +1,23 @@
+# 113
+כן גיוס_למשרה(גיוס113,אפקס113,משרה113,20250110)
+כן משך_המשרה(גיוס113,365)
+כן מספר_עובדים(אפקס113,20250110,26)
+כן מועמדות(פניה113,סם113,גיוס113)
+כן ריאיון(פניה113,20250110)
+# The measure covers Sam’s type of job. Assess authority without assuming the measure took effect.
+סוג הצעה = הצעה113
+# Use January 2 for committee approval, before selection opened.
+כן אישור_ועדת_העבודה(הצעה113,20250102)
+? רשאי_לפטור_ממיון(@הצעה113,@20250110)
+
+# 114
+כן גיוס_למשרה(גיוס114,אפקס114,משרה114,20250110)
+כן משך_המשרה(גיוס114,365)
+כן מספר_עובדים(אפקס114,20250110,26)
+כן מועמדות(פניה114,סם114,גיוס114)
+כן ריאיון(פניה114,20250110)
+# The measure covers Sam’s class of workplaces. Assess authority without assuming the measure took effect.
+סוג הצעה = הצעה114
+# Use January 2 for committee approval, before selection opened.
+כן אישור_ועדת_העבודה(הצעה114,20250102)
+? רשאי_לפטור_ממיון(@הצעה114,@20250110)

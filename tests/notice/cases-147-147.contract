@@ -1,0 +1,2 @@
+define case1()
+  under "147 Is the ordinary 2025 ceiling NIS 16,500?" if בגבול_הרגיל(@16500,@20250101) and not בגבול_הרגיל(@16501,@20250101)

@@ -1,0 +1,4 @@
+define case1()
+  under "62 Is the change notice timely?" if חובת_שינוי(@שינוי62,@20250904) and נמסר_שינוי(@שינוי62,@20250904) and not הפרת_שינוי(@שינוי62,@20250904)
+define case2()
+  under "63 Is the change notice timely?" if not (חובת_שינוי(@שינוי63,@20250905) and נמסר_שינוי(@שינוי63,@20250905) and not הפרת_שינוי(@שינוי63,@20250905))

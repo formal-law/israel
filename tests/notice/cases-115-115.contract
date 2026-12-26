@@ -1,0 +1,2 @@
+define case1()
+  under "115 Can the exclusion apply to Sam on that basis?" if not (רשאי_לפטור_ממיון(@הצעה115,@20250110))

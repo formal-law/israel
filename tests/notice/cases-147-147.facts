@@ -1,0 +1,8 @@
+# 147
+# Use mid-month publication dates when only the publication month or the last pre-January reading is specified.
+כן פרסום_מדד(20110715,100)
+כן פרסום_מדד(20241215,110)
+כן פרסום_מדד(20250101,120)
+# The private publication is outside the Bureau publication input.
+# An exact ordinary ceiling in whole shekels includes this amount and excludes one shekel more.
+? בגבול_הרגיל(@16500,@20250101) and not בגבול_הרגיל(@16501,@20250101)

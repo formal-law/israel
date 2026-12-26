@@ -1,0 +1,4 @@
+define case1()
+  under "82 Is the second progress message timely?" if not (עדכון_תקין(@פניה82,@20250511) and not פער_בעדכון(@פניה82,@20250511))
+define case2()
+  under "83 (disputed) Is that frequency sufficient?" if not (not הפרת_עדכון(@פניה83,@20250510))

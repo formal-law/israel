@@ -1,0 +1,4 @@
+define case1()
+  under "96 Did Apex fulfill both rejection duties on time?" if not (דחייה_בזמן(@פניה96,@20250215) and דחייה_בזמן(@פנייתלי96,@20250215))
+define case2()
+  under "97 Did Apex discharge the rejection duty?" if not (חובת_דחייה(@פניה97,@20250215) and not חייב_בדחייה(@פניה97,@20250215))

@@ -1,0 +1,16 @@
+# 143
+כן העסקה_של(עבודה143,אייפקס143,עדה143)
+כן התחיל_לעבוד(עבודה143,20250601)
+לא נער(עבודה143)
+לא חוזה_קצוב(עבודה143)
+# Use a weekly schedule for regular hours.
+לא לפי_יום(עבודה143)
+כן טענה_לחסר_ראשון(מחדל143,עבודה143)
+# Place the civil claim and court assessment after the stated failure. Use the stipulated state of mind at assessment.
+כן תביעה_אזרחית_לפי_החוק(הליך143,עדה143,אייפקס143,20250905)
+כן בשל_מעשה(הליך143,מחדל143)
+כן נמצא_שביודעין(הליך143,מחדל143,20250910)
+# No indices are supplied. The stipulated NIS 16,500 ordinary ceiling places NIS 20,000 above it.
+לא בגבול_כשחסר_מדד(20000,20250910)
+# The special reasons are unrecorded.
+? רשאי_לפסוק_לדוגמה(@הליך143,@מחדל143,@20000,@20250910)

@@ -1,0 +1,2 @@
+define case1()
+  under "140 May the court award NIS 16,500 in exemplary damages for this breach?" if רשאי_לפסוק_לדוגמה(@הליך140,@מחדל140,@16500,@20250910)

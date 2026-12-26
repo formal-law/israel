@@ -1,0 +1,4 @@
+define case1()
+  under "158 Does the award qualify under §5(b)(6)?" if not (תובע_רשאי_להתחשב(@תובע158,@קנס158,@20250910))
+define case2()
+  under "159 Does the award qualify under §5(b)(6)?" if not (מפקח_רשאי_להתחשב(@מפקח159,@אייפקס159,@מחדל159,@20250910))

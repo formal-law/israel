@@ -1,0 +1,4 @@
+define case1()
+  under "192 Was the §4 penalty provision in force for that act?" if not (תחילת_עונשין(@20020920))
+define case2()
+  under "193 Was the §4 penalty provision in force for that act?" if תחילת_עונשין(@20020921)

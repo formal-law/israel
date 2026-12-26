@@ -1,0 +1,2 @@
+define case1()
+  under "38 Does Apex owe a separate notice of the start of remittances?" if not (חייב_בנפרד(@עבודה38,@קרן38,@20250605,@20250606))

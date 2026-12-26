@@ -1,0 +1,4 @@
+define case1()
+  under "180 Is the initial notice timely?" if not (מילא_במועד(@עבודה180,@הודעה180,@20250702))
+define case2()
+  under "181 Must Apex give a change notice?" if חובת_שינוי(@שינוי181,@20250801)

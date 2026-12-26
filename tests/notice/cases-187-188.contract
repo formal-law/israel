@@ -1,0 +1,4 @@
+define case1()
+  under "187 Is the Minister authorized to issue both requirements?" if רשאי_להתקין_תקנות_ביצוע(@20250601)
+define case2()
+  under "188 Is the Minister authorized to issue both requirements?" if רשאי_להתקין_תקנות_ביצוע(@20250601)

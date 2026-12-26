@@ -1,0 +1,4 @@
+define case1()
+  under "116 Was the first progress notice timely?" if עדכון_תקין(@פניה116,@20150330) and not פער_בעדכון(@פניה116,@20150330)
+define case2()
+  under "117 Was the first progress notice timely?" if not (עדכון_תקין(@פניה117,@20150331) and not פער_בעדכון(@פניה117,@20150331))

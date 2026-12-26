@@ -1,0 +1,4 @@
+define case1()
+  under "20 Does it meet the job-description requirement?" if כל_תנאי_העבודה(@מסמך20,@עבודה20,@20250605)
+define case2()
+  under "21 Does it meet the job-description requirement?" if not (כל_תנאי_העבודה(@מסמך21,@עבודה21,@20250605))

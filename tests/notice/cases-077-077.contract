@@ -1,0 +1,2 @@
+define case1()
+  under "77 Must Apex issue a §3 change notice?" if not (some c:שינוי (שינוי_טעון_הודעה(c,@20250801)))

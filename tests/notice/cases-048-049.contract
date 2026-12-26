@@ -1,0 +1,4 @@
+define case1()
+  under "48 Must both omitted terms be disclosed under the contract provision?" if פרט_נדרש(@עבודה48,@תנאי_חוץ,@20250605)
+define case2()
+  under "49 Is the rights statement sufficient?" if כל_תנאי_העבודה(@מסמך49,@עבודה49,@20250605)

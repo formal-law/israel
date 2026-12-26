@@ -1,0 +1,4 @@
+define case1()
+  under "34 Does it meet the social benefits requirement?" if not (כל_תנאי_העבודה(@מסמך34,@עבודה34,@20250605))
+define case2()
+  under "35 Does it meet the social benefits requirement?" if not (כל_תנאי_העבודה(@מסמך35,@עבודה35,@20250605))
