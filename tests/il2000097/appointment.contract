@@ -1,0 +1,6 @@
+define case1()
+  under "A new appointment and advance guarantees still require authority for this matter" if רשאי_למסור_מידע(@אחת,@גל,@מכתב,@שי,@2010120903) and not רשאי_למסור_מידע(@אחת,@גל,@מכתב,@שי,@2010120902)
+define case2()
+  under "A new appointment and advance guarantees still require authority for this matter (2)" if not (רשאי_למסור_מידע(@שניה,@גל,@מכתב,@שי,@2010120903))
+define case3()
+  under "Counterfactual exercise and a proved exception can coexist" if פגיעה_במשמורת(@אחת,@שי,@ישראל,@גל,@זכות) and חריג_מוכח(@אחת,@שי)
