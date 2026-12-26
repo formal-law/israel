@@ -69,6 +69,13 @@ This is the third level. Work on a branch. `main` holds what was released, and `
    and phrases from the old rules where they fit. The keepers, used-car and lost-property laws are examples. If the law counts days or
    months, copy `tools/calendar.law` unchanged. Keep such arithmetic out of the rules of the sections, since people will read those as sentences.
    A label of a clause may occur only once in all files that are loaded together, tests included.
+
+   Before seeing the cases, try small records of your own. Distinguish when an act happened, when it took effect,
+   when it became known and the day asked about. Reverse two acts on the same day. Add a later event and ask again about
+   the earlier day. Try two dealings with one person and one dealing with two people. After a transfer or partial payment,
+   check each person's rights and the balance. Use `why` to trace the final consequence. Report these tests separately
+   from the independent comparison.
+
 4. **Put the cases to the engine.** Have somebody who does not know the expected answers write the facts, with the second brief.
    Move their `.facts` files from the scratch folder to `tests/ID/`. Run `python3 -B tools/cases.py LAW tests/ID/*.facts` to make the records
    and compare the answers with `cases.md`. For each case left out, put one line `12: reason` in `tests/ID/skips.txt`, using its number.
@@ -138,6 +145,10 @@ Also give the translator the declarations of types, facts and assumptions with t
 “Write these situations as `.facts` files in FOLDER. Run `python3 -B tools/cases.py` for the format and
 `python3 -B tools/cases.py LAW FOLDER/*.facts` to check that the records load without showing answers.
 Do not guess the expected answers or fit the facts to an answer. Do not open the rules, `cases.md` or the tests.
+Imagine stripping the comments and giving people and things neutral names. Can you still tell the situations apart?
+Check that each date is linked to the right event. A day mentioned only in the question need not be the day of the act.
+For a question about a right, duty, power or remedy, query that consequence for the named person.
+Checking only a preliminary condition can miss a defence or an exception.
 If a situation or its question cannot be written with these facts, give its number and the reason.
 All situations of a file are one world, so give people and things of different situations different names. Four to six short situations fit in a file.
 Include `= KEY` on every varying input. Use a fresh key for each independent unknown. For a question, keep the Hebrew predicates,
