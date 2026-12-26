@@ -1,0 +1,2 @@
+define case1()
+  under "47 Does responsibility for implementation rest with the Finance Minister?" if ממונה_על_הביצוע(@אוצר, @20130807)

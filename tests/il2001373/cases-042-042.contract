@@ -1,0 +1,2 @@
+define case1()
+  under "42 May the Finance Minister make this deletion on the strength of that amendment?" if not (רשאי_לשנות_תוספת(@אוצר, @נוסח_תוספת42, @אירוע42, @20131002))

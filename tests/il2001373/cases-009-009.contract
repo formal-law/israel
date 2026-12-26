@@ -1,0 +1,2 @@
+define case1()
+  under "9 Does the agreed cleaner's wage apply to Lea?" if not (תנאי_מוסכם_חל(@משימת_לאה9, @לאה9, @תקן_שכר9, @20130902))

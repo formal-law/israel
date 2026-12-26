@@ -1,0 +1,2 @@
+define case1()
+  under "64 Do the agreed wages apply to Dan's work that day under section 2?" if תנאי_מוסכם_חל(@משימת_דן64, @דן64, @תקן_שכר64, @20131031)

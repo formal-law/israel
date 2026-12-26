@@ -1,0 +1,2 @@
+define case1()
+  under "20 Must Port include a floor clause in the agreement at signing?" if חובה_לכלול_בחוזה(@חוזה20, @נמל20, @קליר20, @20130806)

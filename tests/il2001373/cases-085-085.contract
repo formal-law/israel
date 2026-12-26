@@ -1,0 +1,2 @@
+define case1()
+  under "85 Is this cancellation protected against classification as breach?" if ביטול_שאינו_הפרה(@חוזה85, @20131002)

@@ -1,0 +1,2 @@
+define case1()
+  under "57 Does the new entry 19 in the enforcement law's third schedule cover the meal subsidy?" if not (תשלום_בתוספת_השלישית(@משימת_לאה57, @לאה57, @תקן_ארוחות_במזנון57, @20130930))

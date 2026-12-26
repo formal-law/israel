@@ -1,0 +1,2 @@
+define case1()
+  under "27 Is this notice sufficient?" if not (הודיע_כדין_טרם_התקשרות(@חוזה27, @נמל27, @קליר27, @20130807))

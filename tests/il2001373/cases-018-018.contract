@@ -1,0 +1,2 @@
+define case1()
+  under "18 Is the one-time grant an agreed condition for Lea on that date?" if תנאי_מוסכם_חל(@משימת_לאה18, @לאה18, @תקן_מענק_חד_פעמי18, @20260101)

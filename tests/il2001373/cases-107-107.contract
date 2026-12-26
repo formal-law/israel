@@ -1,0 +1,2 @@
+define case1()
+  under "107 Has Port met its transitional notice duty on time?" if הודיע_במועד_במעבר(@חוזה107, @נמל107, @קליר107, @20130816)

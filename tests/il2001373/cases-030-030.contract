@@ -1,0 +1,2 @@
+define case1()
+  under "30 Must the Finance Minister make an order specifying the components and amounts for the scheduled subjects?" if חובת_התקנת_צו_עד_ראשון_בספטמבר(@אוצר, @20130828)

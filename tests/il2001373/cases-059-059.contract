@@ -1,0 +1,2 @@
+define case1()
+  under "59 Does the new entry 19 in the enforcement law's third schedule cover the one-time grant?" if not (תשלום_בתוספת_השלישית(@משימת_לאה59, @לאה59, @תקן_מענק_חד_פעמי59, @20260101))

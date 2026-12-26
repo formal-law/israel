@@ -1,0 +1,2 @@
+define case1()
+  under "80 Has the notice taken effect by the end of 31 October?" if בוטל_בשל_החוק(@חוזה80, @20131031)

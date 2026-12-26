@@ -1,0 +1,2 @@
+define case1()
+  under "52 Does the new entry 17 in part C of the enforcement law's second schedule cover the pension contribution?" if תשלום_בתוספת_השנייה(@משימת_לאה52, @לאה52, @תקן_גמל_לקצבה52, @20130930)

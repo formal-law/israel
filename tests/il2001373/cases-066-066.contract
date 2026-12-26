@@ -1,0 +1,2 @@
+define case1()
+  under "66 Does the agreed study fund term apply there under section 2?" if תנאי_מוסכם_חל(@משימת_לאה66, @לאה66, @תקן_השתלמות66, @20131101)

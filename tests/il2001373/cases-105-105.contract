@@ -1,0 +1,2 @@
+define case1()
+  under "105 Does the Act protect the option exercise against treatment as a tender violation?" if מוגן_לפי_חוק_המכרזים(@פעולה105, @חוזה105, @נמל105, @20131010)

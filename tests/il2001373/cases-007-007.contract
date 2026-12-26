@@ -1,0 +1,2 @@
+define case1()
+  under "7 Does the agreed guarding supervisor's wage apply to Ben?" if תנאי_מוסכם_חל(@משימת_בן7, @בן7, @תקן_שכר7, @20130902)

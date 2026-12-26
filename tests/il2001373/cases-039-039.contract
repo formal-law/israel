@@ -1,0 +1,2 @@
+define case1()
+  under "39 May the Finance Minister change the schedule solely on this update?" if not (רשאי_לשנות_תוספת(@אוצר, @נוסח_תוספת39, @אירוע39, @20131002))

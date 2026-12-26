@@ -1,0 +1,2 @@
+define case1()
+  under "92 Must Clear pay Port the value of the equipment instead?" if across some record (חייב_לשלם_שווי(@קבלת_ציוד92, @קליר92, @נמל92, @20131002)) and across some record (not (חייב_לשלם_שווי(@קבלת_ציוד92, @קליר92, @נמל92, @20131002)))

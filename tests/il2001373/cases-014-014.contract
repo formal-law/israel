@@ -1,0 +1,2 @@
+define case1()
+  under "14 Does this Act give Lea the 35 rate?" if תנאי_מחייב(@משימת_לאה14, @לאה14, @תקן_שכר14, @חלופת_שכר14, @20130903)

@@ -1,0 +1,2 @@
+define case1()
+  under "16 Must the contractual gift prevail as more favorable?" if across some record (התנאי_המיטיב_חל(@משימת_לאה16, @לאה16, @חלופת_שי_ומתנה_בטובין16, @תקן_שי_ומתנה_בטובין16, @20130903)) and across some record (not (התנאי_המיטיב_חל(@משימת_לאה16, @לאה16, @חלופת_שי_ומתנה_בטובין16, @תקן_שי_ומתנה_בטובין16, @20130903)))

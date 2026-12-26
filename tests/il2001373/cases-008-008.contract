@@ -1,0 +1,2 @@
+define case1()
+  under "8 Do the agreed conditions apply to Ora?" if not (סעיף_2_חל(@משימת_אורה8, @אורה8, @20130902))

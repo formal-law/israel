@@ -1,0 +1,2 @@
+define case1()
+  under "48 Does the new entry 17 in part C of the enforcement law's second schedule cover the wage?" if תשלום_בתוספת_השנייה(@משימת_לאה48, @לאה48, @תקן_שכר48, @20130930)

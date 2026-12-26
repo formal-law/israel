@@ -1,0 +1,2 @@
+define case1()
+  under "73 Is Port entitled to give this cancellation notice under the transition provision that day?" if not (הודעת_ביטול_כדין(@ביטול73, @חוזה73, @20130806))

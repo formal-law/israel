@@ -1,0 +1,2 @@
+define case1()
+  under "69 Does section 2 itself apply to Lea's work on 2 September?" if not (סעיף_2_חל(@משימת_לאה69, @לאה69, @20130902))

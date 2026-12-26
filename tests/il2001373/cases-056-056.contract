@@ -1,0 +1,2 @@
+define case1()
+  under "56 Does the new entry 19 in the enforcement law's third schedule cover the recuperation pay?" if תשלום_בתוספת_השלישית(@משימת_לאה56, @לאה56, @תקן_הבראה56, @20130930)

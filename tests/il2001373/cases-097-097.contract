@@ -1,0 +1,2 @@
+define case1()
+  under "97 Does the transition provision bar the extension on these terms?" if שינוי_אסור(@פעולה97, @חוזה97, @נמל97, @20131001)

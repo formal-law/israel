@@ -1,0 +1,2 @@
+define case1()
+  under "67 Does the agreed recuperation pay term apply to Lea under section 2?" if תנאי_מוסכם_חל(@משימת_לאה67, @לאה67, @תקן_הבראה67, @20131101)

@@ -1,0 +1,2 @@
+define case1()
+  under "74 Does the Act protect Port's cancellation against being treated as a breach?" if across some record (ביטול_שאינו_הפרה(@חוזה74, @20131031)) and across some record (not (ביטול_שאינו_הפרה(@חוזה74, @20131031)))

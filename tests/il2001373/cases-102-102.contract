@@ -1,0 +1,2 @@
+define case1()
+  under "102 Was Port barred by the transition provision from exercising the option at 09:00?" if שינוי_אסור(@פעולה102, @חוזה102, @נמל102, @20131010)

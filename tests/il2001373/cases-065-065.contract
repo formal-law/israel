@@ -1,0 +1,2 @@
+define case1()
+  under "65 Do the agreed wages apply to Lea's work that day under section 2?" if תנאי_מוסכם_חל(@משימת_לאה65, @לאה65, @תקן_שכר65, @20131101)

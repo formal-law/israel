@@ -1,0 +1,2 @@
+define case1()
+  under "40 May the Finance Minister amend the order to match the new rules?" if רשאי_לתקן_צו(@אוצר, @נוסח_צו40, @צו40, @אירוע40, @20131002)

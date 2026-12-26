@@ -1,0 +1,2 @@
+define case1()
+  under "21 Must the company include a floor clause at signing?" if not (חובה_לכלול_בחוזה(@חוזה21, @חברה21, @קליר21, @20130806))

@@ -1,0 +1,2 @@
+define case1()
+  under "60 Does the new entry 17 in part C of the enforcement law's second schedule cover this payment?" if not (תשלום_בתוספת_השנייה(@משימת_שכיר60, @שכיר60, @שכר_פרטי60, @20130930))

@@ -1,0 +1,2 @@
+define case1()
+  under "31 Has the minister fulfilled the initial order duty on time?" if הותקן_צו_כנדרש_במועד(@צו31, @20130901)

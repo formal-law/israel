@@ -1,0 +1,2 @@
+define case1()
+  under "41 May the Finance Minister amend the schedule to match the new rules?" if רשאי_לשנות_תוספת(@אוצר, @נוסח_תוספת41, @אירוע41, @20131002)

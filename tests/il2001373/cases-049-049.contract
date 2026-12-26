@@ -1,0 +1,2 @@
+define case1()
+  under "49 Does the new entry 17 in part C of the enforcement law's second schedule cover the bonus?" if not (תשלום_בתוספת_השנייה(@משימת_לאה49, @לאה49, @תקן_מצוינות49, @20130930))

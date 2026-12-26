@@ -1,0 +1,2 @@
+define case1()
+  under "82 Do agreed terms apply to Lea's work under section 2 on 1 November?" if not (סעיף_2_חל(@משימת_לאה82, @לאה82, @20131101))

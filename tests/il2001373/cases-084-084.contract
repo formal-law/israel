@@ -1,0 +1,2 @@
+define case1()
+  under "84 Is the west contract deemed to contain a floor clause on 1 November?" if רואים_כאילו_נכללה_הוראה(@מערב84, @20131101)

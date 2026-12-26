@@ -1,0 +1,2 @@
+define case1()
+  under "53 Does the new entry 17 in part C of the enforcement law's second schedule cover the study fund contribution?" if not (תשלום_בתוספת_השנייה(@משימת_לאה53, @לאה53, @תקן_השתלמות53, @20130930))

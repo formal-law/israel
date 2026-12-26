@@ -1,0 +1,2 @@
+define case1()
+  under "89 Must Port pay Clear the value of the cleaning work received?" if חייב_לשלם_שווי(@קבלת_שירות89, @נמל89, @קליר89, @20131002)

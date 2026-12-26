@@ -1,0 +1,2 @@
+define case1()
+  under "45 May the Finance Minister now make the matching schedule amendment?" if not (רשאי_לשנות_תוספת(@אוצר, @נוסח_תוספת45, @אירוע45, @20131002))

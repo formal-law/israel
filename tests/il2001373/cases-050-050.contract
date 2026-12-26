@@ -1,0 +1,2 @@
+define case1()
+  under "50 Does the new entry 19 in the enforcement law's third schedule cover the bonus?" if not (תשלום_בתוספת_השלישית(@משימת_לאה50, @לאה50, @תקן_מצוינות50, @20130930))

@@ -1,0 +1,2 @@
+define case1()
+  under "68 Does the agreed cafeteria meal subsidy apply to Lea under section 2?" if תנאי_מוסכם_חל(@משימת_לאה68, @לאה68, @תקן_ארוחות_במזנון68, @20131101)

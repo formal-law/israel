@@ -1,0 +1,2 @@
+define case1()
+  under "24 Has Port discharged its notice duty toward Clear?" if הודיע_כדין_טרם_התקשרות(@חוזה24, @נמל24, @קליר24, @20130806)

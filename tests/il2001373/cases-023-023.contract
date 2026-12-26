@@ -1,0 +1,2 @@
+define case1()
+  under "23 Has Port met its contract drafting duty?" if חובה_לכלול_בחוזה(@חוזה23, @נמל23, @קליר23, @20130806) and not הפר_חובת_הכללה(@חוזה23, @נמל23, @קליר23, @20130806)

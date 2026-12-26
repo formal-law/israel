@@ -1,0 +1,2 @@
+define case1()
+  under "90 Must Clear pay Port the value of the equipment instead?" if חייב_לשלם_שווי(@קבלת_ציוד90, @קליר90, @נמל90, @20131002)

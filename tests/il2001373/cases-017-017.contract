@@ -1,0 +1,2 @@
+define case1()
+  under "17 Is commuting an agreed condition under this Act?" if not (תחולת_התנאים_בנושא(@משימת_לאה17, @לאה17, @נושא_אחר, @20130903))

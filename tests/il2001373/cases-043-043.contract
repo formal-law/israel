@@ -1,0 +1,2 @@
+define case1()
+  under "43 May the Finance Minister now make the conforming amendment to the order?" if not (רשאי_לתקן_צו(@אוצר, @נוסח_צו43, @צו43, @אירוע43, @20131002))

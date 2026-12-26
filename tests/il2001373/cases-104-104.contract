@@ -1,0 +1,2 @@
+define case1()
+  under "104 Does the Act protect this price change against treatment as a tender violation?" if not (מוגן_לפי_חוק_המכרזים(@פעולה104, @חוזה104, @נמל104, @20131010))

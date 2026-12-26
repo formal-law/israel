@@ -1,0 +1,2 @@
+define case1()
+  under "26 Has Port discharged its notice duty toward Watch?" if not (הודיע_כדין_טרם_התקשרות(@שמירה_חוזה26, @נמל26, @וואץ26, @20130806))

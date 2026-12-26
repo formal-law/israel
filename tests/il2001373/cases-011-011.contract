@@ -1,0 +1,2 @@
+define case1()
+  under "11 Does the agreed cleaner's wage apply to Lea?" if across some record (תנאי_מוסכם_חל(@משימת_לאה11, @לאה11, @תקן_שכר11, @20130902)) and across some record (not (תנאי_מוסכם_חל(@משימת_לאה11, @לאה11, @תקן_שכר11, @20130902)))

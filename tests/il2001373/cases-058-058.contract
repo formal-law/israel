@@ -1,0 +1,2 @@
+define case1()
+  under "58 Does the new entry 19 in the enforcement law's third schedule cover the holiday gift payment?" if תשלום_בתוספת_השלישית(@משימת_לאה58, @לאה58, @תקן_שי_ומתנה_בטובין58, @20260101)

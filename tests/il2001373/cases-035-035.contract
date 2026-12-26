@@ -1,0 +1,2 @@
+define case1()
+  under "35 Has the minister fulfilled the initial order duty?" if not (חובת_התקנת_צו_עד_ראשון_בספטמבר(@אוצר, @20130901) and not טרם_קוימה_חובת_התקנה(@אוצר, @20130901))

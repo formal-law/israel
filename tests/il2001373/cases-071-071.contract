@@ -1,0 +1,2 @@
+define case1()
+  under "71 Is Clear entitled to give this cancellation notice under the transition provision that day?" if הודעת_ביטול_כדין(@ביטול71, @חוזה71, @20130806)

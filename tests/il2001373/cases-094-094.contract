@@ -1,0 +1,2 @@
+define case1()
+  under "94 (disputed) Does the transition provision bar Port from making the change?" if שינוי_אסור(@תיקון_כתובת94, @חוזה94, @נמל94, @20131101)

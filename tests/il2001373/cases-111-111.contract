@@ -1,0 +1,2 @@
+define case1()
+  under "111 Does the ten-day transition rule make this notice timely?" if not (הודיע_במועד_במעבר(@חוזה111, @נמל111, @קליר111, @20130816))

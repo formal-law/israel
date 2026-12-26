@@ -1,0 +1,2 @@
+define case1()
+  under "29 Do the agreed pension fund contributions apply to Lea?" if תנאי_מוסכם_חל(@משימת_לאה29, @לאה29, @תקן_גמל_לקצבה29, @20130903)

@@ -1,0 +1,2 @@
+define case1()
+  under "36 May the Finance Minister make this change?" if רשאי_לתקן_צו(@אוצר, @נוסח_צו36, @צו36, @אירוע36, @20131002)

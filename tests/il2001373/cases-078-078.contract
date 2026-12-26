@@ -1,0 +1,2 @@
+define case1()
+  under "78 Is this notice within the statutory cancellation window?" if not (בתקופת_המעבר(@20131102))

@@ -1,0 +1,2 @@
+define case1()
+  under "51 Does the new entry 19 in the enforcement law's third schedule cover the wage?" if תשלום_בתוספת_השלישית(@משימת_לאה51, @לאה51, @תקן_שכר51, @20130930)

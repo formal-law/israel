@@ -1,0 +1,2 @@
+define case1()
+  under "55 Does the new entry 19 in the enforcement law's third schedule cover the pension contribution?" if תשלום_בתוספת_השלישית(@משימת_לאה55, @לאה55, @תקן_גמל_לקצבה55, @20130930)
