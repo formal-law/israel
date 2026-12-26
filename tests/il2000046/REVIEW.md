@@ -1,6 +1,6 @@
 # Basic Law on Human Dignity and Liberty
 
-First approximation. Author checks only. No lawyer reviewed this model. [Consolidation, CC BY-SA 4.0](https://he.wikisource.org/w/index.php?oldid=2934201). [Gazette amendment §11](https://fs.knesset.gov.il/13/law/13_lsr_211049.PDF). This edition starts on publication, 10 March 1994. The new principles, renumbering and express delegation route appear only in the amended period. No earlier edition is inferred.
+First approximation. Author checks only. No lawyer reviewed this model. [Consolidation, CC BY-SA 4.0](https://he.wikisource.org/w/index.php?oldid=2934201). [Gazette amendment §11](https://fs.knesset.gov.il/13/law/13_lsr_211049.PDF). Assume original commencement on 25 March 1992 from the publication register. The amendment on 10 March 1994 added §1 principles, renumbered the existing purpose and added the express delegation route to §8. The purpose, substantive rights, direct statutory test and other unchanged provisions continue across that date.
 
 At `1a55bdb5` refrigerator safety informed separating entry from search, military rescue the matching of people, acts and changing status. Both had two clean model readings without legal review.
 
