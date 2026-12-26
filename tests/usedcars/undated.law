@@ -20,11 +20,11 @@
 כן ביטח(company,car,1)
 כן סכום_תגמולים(advice,car)
 כן מחזיק(company,advice,20220601)
-כן חלפו_שבע_שנים_מהגעת_המידע(company,advice,20220601)
+כן ממצא_גיל(company,advice,20220601,שבע_שנים_לפחות)
 
 # 3(b) A second delivery of the same item starts another period
 כן מסר_מידע(broker,advice,company,2)
-לא חלפו_שבע_שנים_מהגעת_המידע(company,advice,20220604)
+כן ממצא_גיל(company,advice,20220604,פחות_משבע_שנים)
 
 # 3(b) The age of another item is unknown and no new event concerns it
 כן פירוט_נזק_או_ירידת_ערך(report,car)

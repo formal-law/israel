@@ -1,0 +1,31 @@
+# Written by tools/cases.py from paired-insurers.facts. Change that file.
+סוג אדם = red, blue
+סוג טופס = אין
+סוג מבחן = אין
+סוג מידע = report
+סוג עסקה = אין
+סוג פגיעה = אין
+סוג קילומטרים = אין
+סוג רגע = 1
+סוג רכב = car
+סוג שנים = 7
+סוג תאריך = 20110101, 20180101, 20200101, 20210101, 20250101, 20280101
+סוג תקנות = אין
+סוג תשלום = אין
+
+# 3(b) Two insurers received the same assessment at different times
+כן יום_המועד(1,20110101)
+כן מבטח_לפי_חוק_הפיקוח(red)
+כן מבטח_לפי_חוק_הפיקוח(blue)
+כן ביטח(red,car,1)
+כן ביטח(blue,car,1)
+כן פירוט_נזק_או_ירידת_ערך(report,car)
+כן מחזיק(red,report,20180101)
+כן מחזיק(blue,report,20180101)
+משתנה ממצא_גיל(red,report,20200101,שבע_שנים_לפחות) = redFirst
+משתנה ממצא_גיל(red,report,20200101,פחות_משבע_שנים) = אינו redFirst
+משתנה ממצא_גיל(blue,report,20200101,שבע_שנים_לפחות) = אינו redFirst
+משתנה ממצא_גיל(blue,report,20200101,פחות_משבע_שנים) = redFirst
+
+# 3(b) Receipt of a duplicate by one insurer starts a new period for it alone
+כן הגיע(report,blue,20210101)

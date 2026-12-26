@@ -1,0 +1,24 @@
+## 3(b) Two insurers received the same assessment at different times
+סוג שנים = 7
+כן יום_המועד(1,20110101)
+כן מבטח_לפי_חוק_הפיקוח(red)
+כן מבטח_לפי_חוק_הפיקוח(blue)
+כן ביטח(red,car,1)
+כן ביטח(blue,car,1)
+כן פירוט_נזק_או_ירידת_ערך(report,car)
+כן מחזיק(red,report,20180101)
+כן מחזיק(blue,report,20180101)
+משתנה ממצא_גיל(red,report,20200101,שבע_שנים_לפחות) = redFirst
+משתנה ממצא_גיל(red,report,20200101,פחות_משבע_שנים) = אינו redFirst
+משתנה ממצא_גיל(blue,report,20200101,שבע_שנים_לפחות) = אינו redFirst
+משתנה ממצא_גיל(blue,report,20200101,פחות_משבע_שנים) = redFirst
+? yes: עדיין_חייב_לשמור(@red,@report,@20200101) or עדיין_חייב_לשמור(@blue,@report,@20200101)
+? no: עדיין_חייב_לשמור(@red,@report,@20200101) and עדיין_חייב_לשמור(@blue,@report,@20200101)
+? yes: עדיין_חייב_לשמור(@red,@report,@20180101) or עדיין_חייב_לשמור(@blue,@report,@20180101)
+
+## 3(b) Receipt of a duplicate by one insurer starts a new period for it alone
+כן הגיע(report,blue,20210101)
+? yes: עדיין_חייב_לשמור(@blue,@report,@20210101)
+? no: עדיין_חייב_לשמור(@red,@report,@20250101)
+? yes: עדיין_חייב_לשמור(@blue,@report,@20250101)
+? no: עדיין_חייב_לשמור(@blue,@report,@20280101)

@@ -5,7 +5,7 @@
 סוג מידע = אין
 סוג עסקה = אין
 סוג פגיעה = אין
-סוג קילומטרים = 7620
+סוג קילומטרים = other, 7620
 סוג רגע = 1, 2, 3, 4, 5
 סוג רכב = car, second
 סוג שנים = 7
@@ -30,3 +30,5 @@
 כן מבחן_שנתי(later,station,second,4)
 כן הודיע_לרשות_הרישוי(station,second,later,7620,3)
 כן הודיע_לרשות_הרישוי(station,second,later,7620,5)
+
+# 6(a) The distance reported at the later test might differ from the actual one

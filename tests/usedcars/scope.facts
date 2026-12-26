@@ -5,6 +5,7 @@
 כן יום_המועד(4,20110302)
 כן יום_המועד(5,20110302)
 סוג שנים = 7
+סוג קילומטרים = other
 כן ניתן_רישיון_רכב(car,1)
 משתנה נרשם_לפי_פקודת_התעבורה(car,1) = registered
 כן מבחן_שנתי(check,station,car,2)
@@ -22,3 +23,8 @@
 ? no: חייבת_לציין_ברישיון(@second,@7620,@20110301,@20110301)
 ? no: הודעת_תחנה(@second,@7620,@3)
 ? yes: חייבת_לציין_ברישיון(@second,@7620,@20110302,@20110302)
+
+## 6(a) The distance reported at the later test might differ from the actual one
+? open: חייבת_למסור_מרחק(@station,@later,@7620)
+? open: חייבת_למסור_מרחק(@station,@later,@other)
+? yes: חייבת_למסור_מרחק(@station,@later,@7620) or חייבת_למסור_מרחק(@station,@later,@other)

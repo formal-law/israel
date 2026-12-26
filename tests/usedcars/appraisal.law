@@ -24,4 +24,4 @@
 
 # 3(a) The garage later receives another copy and the new period runs independently
 כן מסר_מידע(assessor,report,shop,2)
-לא חלפו_שבע_שנים_מהגעת_המידע(shop,report,20230101)
+כן ממצא_גיל(shop,report,20230101,פחות_משבע_שנים)

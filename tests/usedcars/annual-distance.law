@@ -1,0 +1,27 @@
+# Written by tools/cases.py from annual-distance.facts. Change that file.
+סוג אדם = station, other
+סוג טופס = אין
+סוג מבחן = check, later
+סוג מידע = אין
+סוג עסקה = אין
+סוג פגיעה = אין
+סוג קילומטרים = 12000, 12001
+סוג רגע = 1, 2, 3
+סוג רכב = car
+סוג שנים = 7
+סוג תאריך = 20150101, 20160101, 20170101
+סוג תקנות = אין
+סוג תשלום = אין
+
+# 6(a) The annual distance is one of two values, with neither yet established
+כן יום_המועד(1,20150101)
+כן יום_המועד(2,20160101)
+כן נרשם_לפי_פקודת_התעבורה(car,1)
+כן ניתן_רישיון_רכב(car,1)
+כן מבחן_שנתי(check,station,car,2)
+
+# 6(a),6(b) At another test only one actual figure remains possible, but the station reports the other
+כן יום_המועד(3,20170101)
+כן מבחן_שנתי(later,other,car,3)
+לא קילומטרים_בשנה_שקדמה_למבחן(later,12001)
+כן הודיע_לרשות_הרישוי(other,car,later,12001,3)

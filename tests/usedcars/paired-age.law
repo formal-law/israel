@@ -1,0 +1,27 @@
+# Written by tools/cases.py from paired-age.facts. Change that file.
+סוג אדם = shop
+סוג טופס = אין
+סוג מבחן = אין
+סוג מידע = front, back
+סוג עסקה = אין
+סוג פגיעה = אין
+סוג קילומטרים = אין
+סוג רגע = 1
+סוג רכב = car
+סוג שנים = 7
+סוג תאריך = 20180101, 20200101, 20200102, 20250101
+סוג תקנות = אין
+סוג תשלום = אין
+
+# 3(a) Exactly one of two photographs had reached the garage at least seven years ago
+כן יום_המועד(1,20180101)
+כן מוסך(shop)
+כן תוקן_או_טופל(car,shop,1)
+כן מעיד_על_מצב(front,car)
+כן מעיד_על_מצב(back,car)
+כן מחזיק(shop,front,20180101)
+כן מחזיק(shop,back,20180101)
+משתנה ממצא_גיל(shop,front,20200101,שבע_שנים_לפחות) = olderFront
+משתנה ממצא_גיל(shop,front,20200101,פחות_משבע_שנים) = אינו olderFront
+משתנה ממצא_גיל(shop,back,20200101,שבע_שנים_לפחות) = אינו olderFront
+משתנה ממצא_גיל(shop,back,20200101,פחות_משבע_שנים) = olderFront

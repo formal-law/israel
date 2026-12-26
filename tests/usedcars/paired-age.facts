@@ -1,0 +1,21 @@
+## 3(a) Exactly one of two photographs had reached the garage at least seven years ago
+סוג שנים = 7
+כן יום_המועד(1,20180101)
+כן מוסך(shop)
+כן תוקן_או_טופל(car,shop,1)
+כן מעיד_על_מצב(front,car)
+כן מעיד_על_מצב(back,car)
+כן מחזיק(shop,front,20180101)
+כן מחזיק(shop,back,20180101)
+משתנה ממצא_גיל(shop,front,20200101,שבע_שנים_לפחות) = olderFront
+משתנה ממצא_גיל(shop,front,20200101,פחות_משבע_שנים) = אינו olderFront
+משתנה ממצא_גיל(shop,back,20200101,שבע_שנים_לפחות) = אינו olderFront
+משתנה ממצא_גיל(shop,back,20200101,פחות_משבע_שנים) = olderFront
+? open: עדיין_חייב_לשמור(@shop,@front,@20200101)
+? open: עדיין_חייב_לשמור(@shop,@back,@20200101)
+? yes: עדיין_חייב_לשמור(@shop,@front,@20200101) or עדיין_חייב_לשמור(@shop,@back,@20200101)
+? no: עדיין_חייב_לשמור(@shop,@front,@20200101) and עדיין_חייב_לשמור(@shop,@back,@20200101)
+? yes: ממצא_גיל(@shop,@front,@20200101,@שבע_שנים_לפחות) or עדיין_חייב_לשמור(@shop,@front,@20180101)
+? no: ממצא_גיל(@shop,@front,@20200101,@שבע_שנים_לפחות) and עדיין_חייב_לשמור(@shop,@front,@20200102)
+? open: עדיין_חייב_לשמור(@shop,@front,@20200101) and not עדיין_חייב_לשמור(@shop,@front,@20200102)
+? no: עדיין_חייב_לשמור(@shop,@front,@20250101) or עדיין_חייב_לשמור(@shop,@back,@20250101)
