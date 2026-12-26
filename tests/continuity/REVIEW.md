@@ -1,25 +1,20 @@
-# חוק רציפות הדיון בהצעות חוק
+# Continuity of proceedings on bills
 
-[Gazette 1413, p. 60](https://fs.knesset.gov.il/13/law/13_lsr_210960.PDF)
-and [consolidation](https://he.wikisource.org/wiki/חוק_רציפות_הדיון_בהצעות_חוק).
-Use publication as the replacement date pending review. The repealed
-1964 law and its amendments require separate historical work.
+This first approximation is a language model's reading of [Sefer HaHukkim 1413, p. 60](https://fs.knesset.gov.il/13/law/13_lsr_210960.PDF). The earlier notes also cite the [consolidation](https://he.wikisource.org/wiki/חוק_רציפות_הדיון_בהצעות_חוק). Only author checks have been run on this draft. No lawyer has reviewed it.
 
-One record fixes one bill, the Knesset transition, one plenary notification
-and at most one objection. Record the complete sponsor roster. §3 requires
-the same sponsor to serve again and consent. Verify committee identity in
-member bills. Treat the effective extension, distinct from the request,
-as a finding. Count days externally. Model the first 21 days, extension
-to 42 and consent to earlier discussion. Assume a day-14 objection is
-timely and an unopposed record closes only after the window expires.
+Use sequential House numbers and record the first sitting of each relevant House. Supply moments as YYYYMMDDnn in chronological order, including distinct steps on one day, and list their dates for the shared calendar. Identify one outgoing bill per legislative history, each scheduled discussion, each plenary notice and each objection separately. Supply complete events, sponsors and snapshots of government, committee, faction and individual membership when tested. Use varying rows for contested facts. Committee jurisdiction and the effect of an extension request can remain open.
 
-The no-objection path requires evidence of a complete register. The case
-ספק leaves it open. Decisions are supplied as effective parliamentary acts.
-The implementation does not decide how procedural defects affect votes,
-how several objections interact or how deadlines change on nonworking days.
+- §§1–2. First reading must precede referral to an outgoing House committee. A sitting government formed in the immediate successor House may notify on any qualifying bill. The committee route covers member and committee bills. It follows the recipient committee, with a subject-matter successor if necessary. Authority and actual plenary notice are separate. See [government](government.facts) and [meeting](meeting.facts).
+- §3. On either route one original sponsor must both be serving and have given unwithdrawn consent at notification. The draft treats consent as covering continuity for that bill. A later withdrawal leaves the earlier act unchanged. See [sponsors](sponsors.facts).
+- §4. The draft requires notice to the government and an actual discussion at the scheduled time before the plenary notice. Supply a new discussion and its applicable notice if rescheduled. Check committee competence at government notification, discussion and plenary notice. Count calendar days from day zero. Consent to an earlier meeting can operate even on day zero. The model assumes a single government for the advance-notice process and records operative consent. Effects of a change of government, late requests and withdrawal of acceleration consent need further work.
+- §5. A faction may file after notice through day 14 inclusive. Government may object only to a committee notice. Each timely objection calls for explanation by a member of its submitting body, a reply from the notifying body and a Knesset vote. Pending duties end on performance or disposal. Record the effective vote separately. The draft does not invalidate votes for procedural defects or decide who replaces a notifying body that ceases to exist.
+- §6. The unopposed route needs a complete register after day 14. Missing confirmation leaves it open. The Speaker must announce and the House vote without debate. Either a positive decision on that route or rejection of objections triggers continued consideration and the distinct discretion to treat earlier proceedings on that bill as its own. End the pending duty on completion or House turnover. See [continuity](continuity.facts). Nonworking-day adjustments and repeated or contradictory votes are outside scope.
+- §7. Assume repeal of the 1964 law and commencement on publication, 11 February 1993. Earlier readings and referrals can support later notices. The prior statute, amendments and unfinished procedures under it need historical work.
 
-## Second reading
+At `1a55bdb5`, refrigerator safety informed the distinction between a power and its exercise, and military rescue the tracking of several participants and successive events in one proceeding.
 
-§§4–6. Day zero can work with affirmative government consent. Same-day objection and review are possible. Only a member of the submitting faction or government as appropriate may explain the objection. Rejection must concern the objection on this notice.
+## Questions for review
 
-The original context identifies one bill, notice and at most one objection, including its vote. Submitting body and speaker are now explicit. Closed membership and explanation evidence concerns that notice. No invalidity inferred for a procedural defect. Simultaneous objections remain outside scope. 11 checks passed. Borrowing membership failed speaker. Excluding zero in אפשרויות הממשלה failed zero. Excluding zero in המתנה או הסכמה failed zero, speaker. Excluding zero in הצעת סיעה failed zero. Excluding zero in תוך שבועיים failed zero, speaker. Disallowing assessment on filing day failed zero, speaker.
+1. §2. Committee A proposed a bill and B received it after first reading. Both remain competent. [wait.facts](wait.facts) selects B because the referral also identifies a committee for a member bill. A sponsor-based reading would select A for a committee bill. Check the referral rules.
+2. §4. Government requests an extension and there is no evidence of a grant. A meeting takes place on day 21. Automatic extension would postpone the meeting until day 42 absent consent. [wait.facts](wait.facts) leaves the effect open. Check whether a request alone changes the deadline before applying this pattern to other statutes.
+3. §§5–6. Two timely objections are pending and one is rejected. [objections.facts](objections.facts) waits for both rejections. A literal single-rejection reading would trigger continuity immediately. The draft checks all filings known by the inquiry moment, without requiring the window to close on this route. A later timely filing can therefore interrupt the result. Check how the House disposes of competing motions, especially mixed outcomes.
