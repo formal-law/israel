@@ -1,0 +1,39 @@
+# Written by tools/cases.py from status.facts. Change that file.
+סוג אדם = owner, agent, buyer
+סוג טופס = אין
+סוג מבחן = אין
+סוג מידע = אין
+סוג סדר_קבלה = 0
+סוג עסקה = early, first, unlicensed
+סוג פגיעה = אין
+סוג קילומטרים = אין
+סוג רכב = car, new
+סוג שנים = 7
+סוג תאריך = 20081205, 20081206, 20081207
+סוג תקנות = אין
+סוג תשלום = אין
+
+# 4(d),9(a) An unregistered seller the day before commencement
+כן נרשם_לפי_פקודת_התעבורה(car,20081205)
+כן ניתן_רישיון_רכב(car,20081205)
+כן עסקה_למכירת(early,car)
+כן מועד_העסקה(early,20081205)
+כן בעל_הרכב(owner,car,20081205)
+כן מוכר(agent,early)
+כן רוכש(buyer,early)
+
+# 4(d),9(a) The first day of the presumption
+כן עסקה_למכירת(first,car)
+כן מועד_העסקה(first,20081206)
+כן בעל_הרכב(owner,car,20081206)
+כן מוכר(agent,first)
+כן רוכש(buyer,first)
+
+# 1,4(d) The licence only arrives after the sale
+כן נרשם_לפי_פקודת_התעבורה(new,20081206)
+כן ניתן_רישיון_רכב(new,20081207)
+כן עסקה_למכירת(unlicensed,new)
+כן מועד_העסקה(unlicensed,20081206)
+כן בעל_הרכב(owner,new,20081206)
+כן מוכר(agent,unlicensed)
+כן רוכש(buyer,unlicensed)

@@ -1,0 +1,33 @@
+## 4(d),9(a) An unregistered seller the day before commencement
+סוג שנים = 7
+כן נרשם_לפי_פקודת_התעבורה(car,20081205)
+כן ניתן_רישיון_רכב(car,20081205)
+כן עסקה_למכירת(early,car)
+כן מועד_העסקה(early,20081205)
+כן בעל_הרכב(owner,car,20081205)
+כן מוכר(agent,early)
+כן רוכש(buyer,early)
+? yes: רכב_משומש(@car,@20081205)
+? no: נחשב_לעוסק(@agent,@early)
+? no: חייב_בטופס_גילוי(@agent,@early)
+
+## 4(d),9(a) The first day of the presumption
+כן עסקה_למכירת(first,car)
+כן מועד_העסקה(first,20081206)
+כן בעל_הרכב(owner,car,20081206)
+כן מוכר(agent,first)
+כן רוכש(buyer,first)
+? yes: נחשב_לעוסק(@agent,@first)
+? yes: חייב_בטופס_גילוי(@agent,@first)
+? no: חייב_לגלות_עיסוק(@agent,@first)
+
+## 1,4(d) The licence only arrives after the sale
+כן נרשם_לפי_פקודת_התעבורה(new,20081206)
+כן ניתן_רישיון_רכב(new,20081207)
+כן עסקה_למכירת(unlicensed,new)
+כן מועד_העסקה(unlicensed,20081206)
+כן בעל_הרכב(owner,new,20081206)
+כן מוכר(agent,unlicensed)
+כן רוכש(buyer,unlicensed)
+? no: נחשב_לעוסק(@agent,@unlicensed)
+? no: חייב_בטופס_גילוי(@agent,@unlicensed)

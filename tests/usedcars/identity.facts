@@ -1,0 +1,36 @@
+## 4(b)(1)–(3) All particulars of the seller, corporate owner and known leasing company
+סוג שנים = 7
+כן נרשם_לפי_פקודת_התעבורה(car,20110601)
+כן ניתן_רישיון_רכב(car,20110601)
+כן עסקה_למכירת(sale,car)
+כן מועד_העסקה(sale,20140601)
+כן מוכר(seller,sale)
+כן רוכש(buyer,sale)
+כן בעל_הרכב(owner,car,20140601)
+כן תאגיד(owner)
+כן נחתם_חוזה(sale,seller,buyer,20140601)
+כן חתם_על_טופס(seller,form,20140601)
+כן מסר_טופס(seller,form,buyer,20140601)
+כן אישר_קבלה_בחתימה(buyer,form,20140601)
+כן נפרד_מהחוזה(form,sale)
+כן פירט_שם_מלא(form,seller)
+כן פירט_מען_מלא(form,seller)
+משתנה פירט_מספר_זהות(form,seller) = sellerID
+כן פירט_שם_מלא(form,owner)
+כן פירט_מען_מלא(form,owner)
+משתנה פירט_מספר_זהות(form,owner) = ownerID
+כן פירט_סוג_תאגיד(form,owner)
+משתנה פירט_מספר_תאגיד(form,owner) = corporateNumber
+כן פירט_מען_תאגיד(form,owner)
+כן פירט_מספר_בעלים(form,car)
+כן ידע_על_חברת_החכר(seller,lessor,car,20140601)
+כן פירט_שם_חברת_החכר(form,lessor)
+משתנה פירט_מספר_חברת_החכר(form,lessor) = leasingNumber
+כן פירט_סכום(form,sale)
+? yes: חייב_בטופס_גילוי(@seller,@sale)
+? open: גילוי_נאות(@seller,@sale)
+? yes: not (פירט_מספר_זהות(@form,@seller) and פירט_מספר_זהות(@form,@owner) and פירט_מספר_תאגיד(@form,@owner) and פירט_מספר_חברת_החכר(@form,@lessor)) or גילוי_נאות(@seller,@sale)
+? yes: פירט_מספר_זהות(@form,@seller) or הפר_חובת_גילוי(@seller,@sale)
+? yes: פירט_מספר_זהות(@form,@owner) or הפר_חובת_גילוי(@seller,@sale)
+? yes: פירט_מספר_תאגיד(@form,@owner) or הפר_חובת_גילוי(@seller,@sale)
+? yes: פירט_מספר_חברת_החכר(@form,@lessor) or הפר_חובת_גילוי(@seller,@sale)

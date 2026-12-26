@@ -1,0 +1,37 @@
+# Written by tools/cases.py from expenses.facts. Change that file.
+סוג אדם = first, second, garage, other, insurer
+סוג טופס = אין
+סוג מבחן = אין
+סוג מידע = photo, payout
+סוג סדר_קבלה = 0
+סוג עסקה = אין
+סוג פגיעה = אין
+סוג קילומטרים = אין
+סוג רכב = car
+סוג שנים = 7
+סוג תאריך = 20180504, 20180505, 20190505, 20200505
+סוג תקנות = אין
+סוג תשלום = postage, copy
+
+# 2(b) Two successive buyers are each entitled to the same photo
+כן נרשם_לפי_פקודת_התעבורה(car,20180504)
+כן ניתן_רישיון_רכב(car,20180504)
+כן רכש(first,car,20180505)
+כן רכש(second,car,20190505)
+כן מוסך(garage)
+כן תוקן_או_טופל(car,garage,20180504)
+כן מעיד_על_מצב(photo,car)
+כן מחזיק(garage,photo)
+כן בעד_הוצאות_מסירה(postage,photo,garage,first)
+
+# 2(b) Another garage has a copy but did not incur this expense
+כן מוסך(other)
+כן תוקן_או_טופל(car,other,20190505)
+כן מחזיק(other,photo)
+
+# 2(b) The insurer has costs of its own for supplying a payout record
+כן מבטח_לפי_חוק_הפיקוח(insurer)
+כן ביטח(insurer,car)
+כן סכום_תגמולים(payout,car)
+כן מחזיק(insurer,payout)
+כן בעד_הוצאות_מסירה(copy,payout,insurer,second)

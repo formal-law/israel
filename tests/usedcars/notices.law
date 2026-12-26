@@ -1,0 +1,28 @@
+# Written by tools/cases.py from notices.facts. Change that file.
+סוג אדם = station
+סוג טופס = אין
+סוג מבחן = check, unrelated
+סוג מידע = אין
+סוג סדר_קבלה = 2, 1, 3
+סוג עסקה = אין
+סוג פגיעה = אין
+סוג קילומטרים = 3800, 8300, 9500
+סוג רכב = car
+סוג שנים = 7
+סוג תאריך = 20180504, 20220504, 20220503, 20220505, 20220506
+סוג תקנות = אין
+סוג תשלום = אין
+
+# 6(a),6(b) A correction on the test day, listed before the original
+כן נרשם_לפי_פקודת_התעבורה(car,20180504)
+כן ניתן_רישיון_רכב(car,20180504)
+כן מבחן_שנתי(check,station,car,20220504)
+כן קילומטרים_בשנה_שקדמה_למבחן(check,3800)
+כן הודיע_לרשות_הרישוי(station,car,check,3800,20220504,2)
+כן הודיע_לרשות_הרישוי(station,car,check,8300,20220504,1)
+
+# 6(b) A later message about a different test cannot rely on the old test
+כן הודיע_לרשות_הרישוי(station,car,unrelated,9500,20220504,3)
+
+# 6(b) A later day outranks a later position and the licence follows the figure received
+כן הודיע_לרשות_הרישוי(station,car,check,9500,20220506,1)

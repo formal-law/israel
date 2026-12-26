@@ -1,0 +1,31 @@
+## 2(b) Two successive buyers are each entitled to the same photo
+סוג שנים = 7
+כן נרשם_לפי_פקודת_התעבורה(car,20180504)
+כן ניתן_רישיון_רכב(car,20180504)
+כן רכש(first,car,20180505)
+כן רכש(second,car,20190505)
+כן מוסך(garage)
+כן תוקן_או_טופל(car,garage,20180504)
+כן מעיד_על_מצב(photo,car)
+כן מחזיק(garage,photo)
+כן בעד_הוצאות_מסירה(postage,photo,garage,first)
+? yes: זכאי_לקבל(@second,@photo,@garage,@20200505)
+? yes: רשאי_לגבות(@garage,@first,@postage,@20200505)
+? no: רשאי_לגבות(@garage,@second,@postage,@20200505)
+
+## 2(b) Another garage has a copy but did not incur this expense
+כן מוסך(other)
+כן תוקן_או_טופל(car,other,20190505)
+כן מחזיק(other,photo)
+? yes: זכאי_לקבל(@first,@photo,@other,@20200505)
+? no: רשאי_לגבות(@other,@first,@postage,@20200505)
+
+## 2(b) The insurer has costs of its own for supplying a payout record
+כן מבטח_לפי_חוק_הפיקוח(insurer)
+כן ביטח(insurer,car)
+כן סכום_תגמולים(payout,car)
+כן מחזיק(insurer,payout)
+כן בעד_הוצאות_מסירה(copy,payout,insurer,second)
+? yes: רשאי_לגבות(@insurer,@second,@copy,@20200505)
+? no: רשאי_לגבות(@insurer,@first,@copy,@20200505)
+? no: רשאי_לגבות(@insurer,@second,@copy,@20180505)
