@@ -1,14 +1,18 @@
-# חוק קרן קיימת לישראל, תשי״ד–1953
+# Jewish National Fund Law 1953
 
-[Gazette](https://fs.knesset.gov.il/2/law/2_lsr_209371.PDF). Assumed commencement on publication.
+[Gazette 138, pp. 34–35](https://fs.knesset.gov.il/2/law/2_lsr_209371.PDF). The correction on p. 35 concerns another publication. This is a first approximation by a language model. Author checks only, no lawyer has reviewed it. At revision `1a55bdb5` refrigerator safety informed the distinction between an agreed object and its actual transfer. Military rescue informed the separate times for qualifying events and later effects. Both examples had two clean model readings and no legal review.
 
-Printed pp. 34–35. The correction on p. 35 concerns a different publication.
-One case concerns one company, provision, transaction and obligation as relevant. Facts are as of the selected day. §1 property and liability classifications rely on external Companies Ordinance §119A findings. §5 refers specifically to §121(1). Review historical replacements of the referenced provisions, document validity, transaction scope and the §10 causal link. The §9 publication duty covers all three channels together.
+## Reading and record
 
-## Second reading
+Use synthetic YYYYMMDDnn moments in event order, assuming commencement on publication, 3 December 1953. Closed lists include all relevant events, grants, agreed terms, prior debts, causes, exclusive security and causal links. Mark disputed rows variable. Open findings include statutory classifications and prior floating charges.
 
-§§8–10 supersede one claim per case. The snapshot fixes the two statutory corporations and time. Agreements, property, obligations and taxable acts can vary independently. Expected a prior cause to suffice at delivery for the individual property route. Exclusive security bars that obligation only. A different asset or an agreement transferring a class cannot borrow the individual transfer. Each charge needs its own causal link. Floating security stays open independently of joint liability. The remaining closed observations exhaust the stipulated agreement classifications and claims at each snapshot. Question selectors preserve the earlier checks. Formation, entity status and authority in §§1–7 remain snapshot-level. The §9 implementation exemption can precede delivery.
-Replacing שעבוד_הרכוש_המועבר_בלבד(מ,ה,נ,ח) with שעבוד_הרכוש_המועבר_בלבד(מ,ה,נ,@חובא) failed check6, Claim.
-Replacing וגם אינו לפי_חל_סעיף_119א_בשינויים(מ,ה) with  failed check3, Asset.
+- §§1–3 identify the existing company by name. Each proposal pairs exact versions of the memorandum and articles. Prior submission can support later authority. Both approvals must be within the Justice Minister's power. Track Gazette publication and copies to the registrar separately for each document. The published approval notice alone after both approvals starts deemed registration and licensing under §23(1) for the new company and its documents. Assume one incorporation, without later invalidation or dissolution.
+- §§4–7 test current grants without requiring exercise, exclude §112 and only paragraphs two and three of §121(1), and limit local authority treatment to land acquisition §22. Each company's lifetime estate business is excluded from insurance supervision regardless of its insurance character.
+- §8 requires a transfer agreement from the old to the constituted new company. Keep each complete arrangement or class arrangement distinct. Apply Companies Ordinance §119A subject to the three exclusions. The §119A(7) limit on the approving order reaches only outside the agreed class. Supply class membership and §119A property and obligation classifications externally. The Ordinance's other effects, validity of instruments, registration and subsequent legislation remain outside the model.
+- §9 requires three separate publications by the new company for specific property outside §8. The foreign daily must circulate in the country of incorporation. An effective transfer starts both companies' joint and several liability even if notices are outstanding. Use one action per transfer of an item or bundle, and one claim per creditor and cause. Supply the old company's positions immediately before that action. A prior cause suffices. Security confined to the transferred property bars that claim only. A floating charge extends independently. Record subsequent termination of the obligation or charge.
+- §10 checks each payment to the state or a local authority on the date of the underlying act. It covers the transfer itself and linked acts including register corrections. Supply the actual causal or implementation link for each further act.
 
-11 checks including the original prefix.
+## Questions for review
+
+- §4. A regulation alone grants a benefit. The draft reads “law” narrowly and withholds the matching benefit. A broader reading would include it. Check the scope of that term against the Foundation Law's “enactment” in [formation.facts](formation.facts).
+- §10. A state fee concerns preparatory work on a signed §9 agreement before delivery. The draft exempts it because implementation suffices. Requiring completed transfer would deny it. Compare the final example in [transfers.facts](transfers.facts) with the Foundation Law, whose wording ties the exemption to transfer.
