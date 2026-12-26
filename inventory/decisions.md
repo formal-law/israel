@@ -28,7 +28,10 @@ The linked reviews give the actual choices and outstanding questions for each dr
 | A civil claim or remedy | [Bereaved parents](#bereaved-parents), [shops](#shops) and the [benefits review](../tests/il2000605/REVIEW.md) | Keep the allegation and change the proof. Ask separately about the forum, the violation and each remedy. |
 
 See [questions from 19 more titles](first-pass-questions.md) for timing, changes of wording or contracting
-party, separate duties and the scope of exceptions. Each entry links to the current review and author checks.
+party, separate duties and the scope of exceptions. The [comparison of related provisions](related-provisions.md)
+covers five laws affected by one membership amendment and seven annual observances. Check the signature
+conditions and the differences between moving a date, an activity and a sitting. Both notes link to the
+individual reviews and author checks.
 
 ## Students
 
