@@ -1,0 +1,2 @@
+define case1()
+  under "37 Is Market exempt from liability to Dana?" if across some record (פטור_הספק(@מרקט37,@מנורה37,@כוויה37,@19820530)) and across some record (not (פטור_הספק(@מרקט37,@מנורה37,@כוויה37,@19820530)))

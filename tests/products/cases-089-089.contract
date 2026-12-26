@@ -1,0 +1,2 @@
+define case1()
+  under "89 Does the ceiling permit using all 3,000 shekels a month?" if בסיס_לפני_מס(@חישוב89,@3000)

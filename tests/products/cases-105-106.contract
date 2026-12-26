@@ -1,0 +1,4 @@
+define case1()
+  under "105 Is the claim within the three-year period?" if בתוך_שלוש_שנים(@19820612,@19850612)
+define case2()
+  under "106 Is the claim within the three-year period?" if not (בתוך_שלוש_שנים(@19820612,@19850613))

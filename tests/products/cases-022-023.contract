@@ -1,0 +1,4 @@
+define case1()
+  under "22 Does Amir's death qualify as bodily harm?" if נזק_גוף(@נזק22)
+define case2()
+  under "23 Does the illness qualify as bodily harm?" if נזק_גוף(@נזק23)

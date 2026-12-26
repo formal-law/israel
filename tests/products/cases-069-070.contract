@@ -1,0 +1,4 @@
+define case1()
+  under "69 Does the maker have the defence for involuntary loss of control?" if not (הגנה(@מפעל69,@מסור69,@תקלה69,@פציעה69))
+define case2()
+  under "70 Does the maker have the defence for involuntary loss of control?" if not (הגנה(@מפעל70,@מסור70,@תקלה70,@פציעה70))

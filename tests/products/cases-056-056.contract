@@ -1,0 +1,2 @@
+define case1()
+  under "56 Does Oak have the later-defect defence?" if not (הגנה(@אוק56,@קומקום56,@תרמוסטט56,@כוויה56))

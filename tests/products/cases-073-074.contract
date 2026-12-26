@@ -1,0 +1,4 @@
+define case1()
+  under "73 Does the maker have the defence of voluntary exposure?" if not (הסתכנות_מרצון(@פציעה73,@תקלה73))
+define case2()
+  under "74 Does the maker have the defence of voluntary exposure?" if not (הסתכנות_מרצון(@פציעה74,@תקלה74))

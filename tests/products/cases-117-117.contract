@@ -1,0 +1,2 @@
+define case1()
+  under "117 Does Ari's household use prevent the maker from obtaining indemnity from the shop under section 7?" if not (אסור_להיפרע_בשיפוי(@יצרן117,@חנות117,@מערבל117,@19820508))

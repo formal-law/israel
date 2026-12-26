@@ -1,0 +1,4 @@
+define case1()
+  under "1 Is Gil a manufacturer of the red stool?" if יצרן(@גיל1,@שרפרף1,@19820508)
+define case2()
+  under "2 Is Gil a manufacturer of the red stool?" if not (יצרן(@גיל2,@שרפרף2,@19820508))

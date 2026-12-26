@@ -1,0 +1,4 @@
+define case1()
+  under "43 Is the pan defective?" if מוצר_פגום(@מחבת43)
+define case2()
+  under "44 Is the pan defective?" if not (מוצר_פגום(@מחבת44))

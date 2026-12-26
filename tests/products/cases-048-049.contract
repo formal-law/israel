@@ -1,0 +1,4 @@
+define case1()
+  under "48 Is the press defective?" if מוצר_פגום(@מכבש48)
+define case2()
+  under "49 Is the press defective?" if מוצר_פגום(@מכבש49)

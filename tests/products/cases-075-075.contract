@@ -1,0 +1,2 @@
+define case1()
+  under "75 Does the maker have the voluntary exposure defence against Lior?" if not (הסתכנות_מרצון(@פגיעת_ליאור75,@ליקוי75))

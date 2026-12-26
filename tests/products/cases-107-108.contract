@@ -1,0 +1,4 @@
+define case1()
+  under "107 Is the filing within the ten-year limit?" if not מחסום_עשר_שנים(@יצרן107,@מקדחה107,@19911231)
+define case2()
+  under "108 Is the filing within the ten-year limit?" if not (not מחסום_עשר_שנים(@יצרן108,@מקדחה108,@19920101))

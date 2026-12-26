@@ -1,0 +1,2 @@
+define case1()
+  under "62 Is the burn presumed to have been caused by a defect arising after release?" if not (חזקת_האיחור(@אוק62,@קומקום_א62,@תקלה62))

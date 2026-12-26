@@ -1,0 +1,4 @@
+define case1()
+  under "5 Does Cedar owe Ilan compensation under this law?" if חייב_לפצות(@סידר5,@אילן5,@קומקום5,@כוויה5,@19820508)
+define case2()
+  under "6 Does Cedar owe Ilan compensation under this law?" if חייב_לפצות(@סידר6,@אילן6,@קומקום6,@כוויה6,@19820508)

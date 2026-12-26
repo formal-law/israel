@@ -1,0 +1,4 @@
+define case1()
+  under "140 May the Minister of Justice make these regulations?" if שר_המשפטים_רשאי_להתקין_תקנות(@תקנות140,@19820508)
+define case2()
+  under "141 May the Minister of Justice make these regulations?" if not (שר_המשפטים_רשאי_להתקין_תקנות(@תקנות141,@19820508))

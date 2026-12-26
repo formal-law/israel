@@ -1,0 +1,2 @@
+define case1()
+  under "78 Does the maker have the later-defect defence against Lia?" if הגנה(@יצרן78,@צעצוע78,@ליקוי78,@פגיעה78)

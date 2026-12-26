@@ -1,0 +1,6 @@
+define case1()
+  under "127 Are the tomatoes excluded from this law's scope?" if מוחרג(@עגבניות127)
+define case2()
+  under "128 Are the tomatoes excluded from this law's scope?" if מוחרג(@עגבניות128)
+define case3()
+  under "129 Are the tomatoes excluded from this law's scope?" if מוחרג(@עגבניות129)

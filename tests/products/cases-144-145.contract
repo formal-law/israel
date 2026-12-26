@@ -1,0 +1,4 @@
+define case1()
+  under "144 Is the law already in force on that date?" if not (תחולה(@19800930))
+define case2()
+  under "145 Is the law in force on that date?" if תחולה(@19801001)

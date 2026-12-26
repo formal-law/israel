@@ -1,0 +1,2 @@
+define case1()
+  under "55 Does Oak have a defence under section 4(a)(1)?" if not (הגנה(@אוק55,@קומקום55,@תקלה55,@כוויה55))

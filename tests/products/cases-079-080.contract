@@ -1,0 +1,4 @@
+define case1()
+  under "79 Is that contributory negligence a defence to liability under this law?" if not (הגנה(@יצרן79,@מסור79,@ליקוי79,@פגיעה79))
+define case2()
+  under "80 Is that contributory negligence itself a defence to liability under this law?" if not (הגנה(@יצרן80,@מסור80,@ליקוי80,@פגיעה80))

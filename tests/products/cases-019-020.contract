@@ -1,0 +1,4 @@
+define case1()
+  under "19 Must Pine compensate the passerby for the watch under this law?" if not (חייב_לפצות(@פיין19,@עובר_אורח19,@סולם19,@שעון19,@19820508))
+define case2()
+  under "20 Must Pine compensate her for the fracture under this law?" if not (חייב_לפצות(@פיין20,@עובר_אורח20,@סולם20,@שבר20,@19820508))

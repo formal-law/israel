@@ -1,0 +1,2 @@
+define case1()
+  under "136 Does section 9(b) exclude Ron's burn?" if not (not בגדר_החוק(@קומקום136,@כוויית_רון136))

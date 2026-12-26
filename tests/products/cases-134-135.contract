@@ -1,0 +1,4 @@
+define case1()
+  under "134 Does this law apply to Noa's burn?" if not (בגדר_החוק(@קומקום134,@כוויית_נועה134))
+define case2()
+  under "135 Does this law apply to Noa's burn?" if בגדר_החוק(@קומקום135,@כוויית_נועה135)

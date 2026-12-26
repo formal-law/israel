@@ -1,0 +1,2 @@
+define case1()
+  under "42 (disputed) Is Market exempt even from its liability as importer?" if not (not אחריות(@מרקט42,@מנורה42,@כוויה42,@19820508))

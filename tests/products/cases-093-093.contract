@@ -1,0 +1,2 @@
+define case1()
+  under "93 Is the whole 500 deducted?" if ניכוי_לפי_החוק(@חישוב93,@500)

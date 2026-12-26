@@ -1,0 +1,10 @@
+# 92
+כן קביעת_פיצויים(חישוב92,הפסד92,19820508)
+כן אבדן_השתכרות(חישוב92)
+כן הכנסה(חישוב92,2000)
+# Use an illustrative average of 1,000 to represent the stipulation that 2,000 is below the ceiling.
+כן שכר_ממוצע_לפי_הלשכה_ערב(19820508,1000)
+לא הפיצויים_פטורים_ממס_הכנסה(חישוב92)
+# The injury-date tax was 200. The tax input refers to the assessment date.
+כן מס_הכנסה_בעת_הקביעה(חישוב92,400)
+? ניכוי_לפי_החוק(@חישוב92,@400)

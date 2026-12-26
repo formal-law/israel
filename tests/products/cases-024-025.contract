@@ -1,0 +1,4 @@
+define case1()
+  under "24 Must Pine compensate Tal under this law?" if חייב_לפצות(@פיין24,@טל24,@תנור24,@נזק24,@19820508)
+define case2()
+  under "25 Must Pine compensate Tal under this law?" if חייב_לפצות(@פיין25,@טל25,@תנור25,@נזק25,@19820508)

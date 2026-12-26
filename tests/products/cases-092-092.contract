@@ -1,0 +1,2 @@
+define case1()
+  under "92 Does this law require a deduction of 400 shekels from monthly income for tax?" if not (ניכוי_לפי_החוק(@חישוב92,@400))

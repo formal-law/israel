@@ -1,0 +1,2 @@
+define case1()
+  under "91 Is the monthly income after the required tax deduction 1,600 shekels?" if הכנסה_לחישוב_ההפסד(@חישוב91,@1600)

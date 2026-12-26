@@ -1,0 +1,2 @@
+define case1()
+  under "98 Does the ceiling in section 5(b) prohibit this amount?" if not (חריגה_מתקרת_נזק_לא_ממוני(@חישוב98,@60001))

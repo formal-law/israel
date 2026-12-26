@@ -1,0 +1,4 @@
+define case1()
+  under "84 May the court reduce compensation for Lia's negligence?" if not (רשאי_להפחית_לפי_מידת_ההתרשלות(@פגיעה84))
+define case2()
+  under "85 May the court reduce compensation for Lia's negligence?" if רשאי_להפחית_לפי_מידת_ההתרשלות(@פגיעה85)

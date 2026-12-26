@@ -1,0 +1,4 @@
+define case1()
+  under "113 Does section 7 permit the maker to enforce this indemnity?" if זכות_שיפוי_שמורה(@יצרן113,@מאפייה113,@מערבל113,@19820508)
+define case2()
+  under "114 Does section 7 permit the maker to enforce this indemnity against Ari?" if not (זכות_שיפוי_שמורה(@יצרן114,@ארי114,@מערבל114,@19820508))

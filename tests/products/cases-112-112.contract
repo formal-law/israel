@@ -1,0 +1,2 @@
+define case1()
+  under "112 Is the release clause void?" if תנאי_בטל(@שחרור112,@19820508)

@@ -1,0 +1,2 @@
+define case1()
+  under "139 Is the Minister of Justice responsible for implementation?" if שר_המשפטים_ממונה(@19820508)

@@ -1,0 +1,2 @@
+define case1()
+  under "40 Is Market exempt from liability to Dana?" if not (פטור_הספק(@מרקט40,@מנורה40,@כוויה40,@19820508))

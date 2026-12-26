@@ -1,0 +1,2 @@
+define case1()
+  under "29 Must Ash compensate Dina under this law?" if חייב_לפצות(@אש29,@דינה29,@מתג29,@כוויה29,@19820508)

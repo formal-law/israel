@@ -1,0 +1,2 @@
+define case1()
+  under "133 Must Boxworks compensate the buyer under this law?" if חייב_לפצות(@בוקסוורקס133,@קונה133,@קרטון133,@פגיעה133,@19820508)

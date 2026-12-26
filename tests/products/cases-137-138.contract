@@ -1,0 +1,4 @@
+define case1()
+  under "137 Does this law take away that right?" if not (not נשמרות_זכויות_לפי_פקודת_הנזיקין(@19820508))
+define case2()
+  under "138 Does this law take away that right?" if not (not נשמרות_זכויות_לפי_דין_אחר(@19820508))

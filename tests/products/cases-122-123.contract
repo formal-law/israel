@@ -1,0 +1,4 @@
+define case1()
+  under "122 Is the carp excluded from this law's scope?" if מוחרג(@קרפיון122)
+define case2()
+  under "123 Is the paste excluded from this law's scope by section 9(a)?" if not (מוחרג(@ממרח_קרפיון123))

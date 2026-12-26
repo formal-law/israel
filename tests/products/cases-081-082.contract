@@ -1,0 +1,4 @@
+define case1()
+  under "81 May the court reduce compensation under section 4(b) for this negligence?" if not (רשאי_להפחית_לפי_מידת_ההתרשלות(@פגיעה81))
+define case2()
+  under "82 May the court reduce compensation under section 4(b) for this negligence?" if רשאי_להפחית_לפי_מידת_ההתרשלות(@פגיעה82)

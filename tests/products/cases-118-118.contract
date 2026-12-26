@@ -1,0 +1,2 @@
+define case1()
+  under "118 Is the Ordinance provision applicable with the necessary modifications?" if חלה_פקודת_הנזיקין_בשינויים_המחויבים(@חלוקת_נטל118,@מקדחה118,@פגיעה118)

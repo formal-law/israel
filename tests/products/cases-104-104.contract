@@ -1,0 +1,2 @@
+define case1()
+  under "104 Is the proposed award within the ceiling?" if not (not חריגה_מתקרת_נזק_לא_ממוני(@חישוב104,@96001))

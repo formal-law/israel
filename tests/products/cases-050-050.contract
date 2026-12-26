@@ -1,0 +1,2 @@
+define case1()
+  under "50 Is the press defective?" if across some record (מוצר_פגום(@מכבש50)) and across some record (not (מוצר_פגום(@מכבש50)))

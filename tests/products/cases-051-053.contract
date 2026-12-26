@@ -1,0 +1,6 @@
+define case1()
+  under "51 Does the statutory presumption that the bottle was defective arise?" if חזקת_פגם(@חשד51)
+define case2()
+  under "52 Does the statutory presumption that the bottle was defective arise?" if not (חזקת_פגם(@חשד52))
+define case3()
+  under "53 Does the statutory presumption that the bottle was defective arise?" if not (חזקת_פגם(@חשד53))

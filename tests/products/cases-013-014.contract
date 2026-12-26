@@ -1,0 +1,4 @@
+define case1()
+  under "13 Is the jar itself a product?" if מוצר(@צנצנת13)
+define case2()
+  under "14 Is the bolt itself a product?" if מוצר(@בורג14)

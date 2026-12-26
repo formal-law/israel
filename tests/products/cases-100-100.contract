@@ -1,0 +1,2 @@
+define case1()
+  under "100 May the Minister of Justice raise the ceiling on that basis?" if not (רשאי_להגדיל(@צו100,@19820508))

@@ -1,0 +1,4 @@
+define case1()
+  under "9 Does Yael owe Noa compensation under this law?" if חייב_לפצות(@יעל9,@נועה9,@מאוורר9,@חתך9,@19820508)
+define case2()
+  under "10 Does Yael owe Noa compensation under this law?" if not (חייב_לפצות(@יעל10,@נועה10,@מאוורר10,@חתך10,@19820508))

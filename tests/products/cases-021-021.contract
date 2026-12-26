@@ -1,0 +1,2 @@
+define case1()
+  under "21 Must Pine compensate the passerby under this law?" if across some record (חייב_לפצות(@פיין21,@עובר_אורח21,@סולם21,@שבר21,@19820508)) and across some record (not (חייב_לפצות(@פיין21,@עובר_אורח21,@סולם21,@שבר21,@19820508)))

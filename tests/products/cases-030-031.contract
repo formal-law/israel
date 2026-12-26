@@ -1,0 +1,4 @@
+define case1()
+  under "30 Does Market owe Dana compensation under this law?" if חייב_לפצות(@מרקט30,@דנה30,@מנורה30,@כוויה30,@19820508)
+define case2()
+  under "31 Does Market owe Dana compensation under this law?" if not (חייב_לפצות(@מרקט31,@דנה31,@מנורה31,@כוויה31,@19820508))

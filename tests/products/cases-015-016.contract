@@ -1,0 +1,4 @@
+define case1()
+  under "15 Is the installed lift a product?" if מוצר(@מעלית15)
+define case2()
+  under "16 Is the building itself a product?" if מוצר(@טחנה16)

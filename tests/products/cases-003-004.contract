@@ -1,0 +1,4 @@
+define case1()
+  under "3 Is Ora a manufacturer of the blue bicycle?" if יצרן(@אורה3,@אופניים3,@19820508)
+define case2()
+  under "4 Is Ora a manufacturer of the blue bicycle?" if not (יצרן(@אורה4,@אופניים4,@19820508))

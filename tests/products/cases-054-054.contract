@@ -1,0 +1,2 @@
+define case1()
+  under "54 Does Oak have a defence under section 4(a)(1)?" if הגנה(@אוק54,@קומקום54,@תקלה54,@כוויה54)

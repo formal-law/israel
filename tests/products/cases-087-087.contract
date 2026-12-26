@@ -1,0 +1,2 @@
+define case1()
+  under "87 Can all 3,000 shekels a month be counted under the income ceiling?" if בסיס_לפני_מס(@חישוב87,@3000)

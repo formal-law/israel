@@ -1,0 +1,2 @@
+define case1()
+  under "143 Does section 11 authorize these regulations?" if not (שר_המשפטים_רשאי_להתקין_תקנות(@תקנות143,@19820508))
