@@ -1,0 +1,4 @@
+define case1()
+  under "No underlying obligation, gift intent alone changes recovery" if not (זכות_חזרה(@ינואר,@דן,@טל,@20,@20250101))
+define case2()
+  under "No underlying obligation, gift intent alone changes recovery (2)" if זכות_חזרה(@ינואר,@גל,@טל,@20,@20250101)

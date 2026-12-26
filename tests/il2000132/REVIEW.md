@@ -1,1 +1,13 @@
-Current consolidation: https://he.wikisource.org/w/index.php?oldid=2977055 (CC BY-SA 4.0). Latest gazette: https://fs.knesset.gov.il/9/law/9_lsr_208110.PDF. Section 1 replaces parent section 2 on publication. Corrected mirror typo לא to לו in 2(a)(3) against the gazette. Jurisdiction and disciplinary jurisdiction are case inputs.
+# Preventing disturbance in religious courts · first approximation
+
+[Consolidation](https://he.wikisource.org/w/index.php?oldid=2977055) (CC BY-SA 4.0). [Gazette 925, p. 46](https://fs.knesset.gov.il/9/law/9_lsr_208110.PDF) §1 replaces §2 from assumed publication commencement on 1 February 1979. The earlier comparison corrected the pronoun for interference with an officer in §2(a)(3). Assume registered publication on 18 March 1965 for §§1 and 3. The older §2 is unavailable. A negative result under the replacement says nothing about earlier powers.
+
+- §1 identifies rabbinical, Sharia, Christian community and Druze religious courts sitting within statutory competence. Each hearing fixes one tribunal and matter. List all events in order (YYYYMMDDnn), including changes within a day.
+- §2(a), (c). Supply the actor, location and conduct during proceedings. Noise needs a purpose of expressing agreement or disagreement with a legal act or tribunal decision. Other interference may qualify independently. Bar discipline for the same matter and professional presence in the courtroom together exclude §2. Jurisdiction, purpose and disregard of a warning can remain open. [Disturbance](il2000132.facts) distinguishes immediate removal from punishment following an ignored warning. Zero months denotes a fine. The text gives no fine amount.
+- §§2(b), 3. Identify each actual order under the Act once with its subject, sanction and time. The duty to notify the Supreme Court president immediately in writing arises on imposition. Later delivery ends the outstanding obligation without adjudicating delay. Give all requests, summonses, cancellations and current judicial designations. Review allows cancellation or mitigation. Only a surviving fine uses ordinary court-fine collection. Collection mechanics and payments remain external. [Order checks](review.facts) keep alleged procedural defects separate from whether an order was in fact made.
+
+Refrigerator safety informed the distinction between powers and their exercise. Military rescue informed following the same affected person and order through review. Both had two clean model readings at `1a55bdb5`. Author checks only. No lawyer has reviewed this work.
+
+## Questions for review
+
+§2(b). A designated judge summons the applicant, then the president considers reducing the penalty. The draft requires the reviewer to have summoned the applicant after the request. A court-wide summons reading would allow either reviewer in [review.facts](review.facts). The text requires no attendance. Other delegated reviews may raise the same distinction.

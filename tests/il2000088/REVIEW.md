@@ -1,7 +1,12 @@
-Verified against the original gazette and Wikisource revision 2933985.
+# Prohibition of genetic intervention, 2024 amendment
 
-https://fs.knesset.gov.il/25/law/25_lsr_4267688.pdf
+First approximation by a language model, author checks only and no lawyer review. Earlier source checks cite the [original Gazette](https://fs.knesset.gov.il/25/law/25_lsr_4267688.pdf) and [Wikisource revision 2933985](https://he.wikisource.org/w/index.php?oldid=2933985), CC BY-SA 4.0. Covers amendment 5 §§1–4 and the consolidated temporary law. At `1a55bdb5`, refrigerator safety informed the separation of a prohibition, performance and penalty. Military rescue informed the distinction between general authority, regulation and individual coverage. Both examples had two clean model readings and no lawyer review.
 
-Whole amendment, sections 1–4. Current reading from publication on 27 March 2024 through 31 May 2028 inclusive. Dates use YYYYMMDD within this reading and annual deadlines use MMDD. Permit regulations and other applicable law are external inputs. The fine multiplier uses Penal Law §61(a)(4).
+* **§§1–3, 8.** The amended title and scope include other cells. Assume publication on 27 March 2024 through 31 May 2028 inclusive. Earlier events are outside this reading. Purposes guide interpretation. The statutory classifications use supplied facts about particular acts. Unknown intent, permanence and purpose can remain open. Each act has a distinct identity, and all event lists are complete. Use YYYYMMDDnn, with separate moments for successive acts.
+* **§4.** Record the committee's appointment status at each relevant moment. Monitoring, advice, recommendations and ministerial duties are ongoing. The annual deadline falls on 1 March for each document and each recipient. The first covered deadline is in 2025. Discussion follows receipt even after a late filing.
+* **§§5, 9.** The Health Minister implements the law. For each proposed class the draft requires the appointed committee's recommendation, the dignity finding and all prescribed regulatory subjects. Record issue, commencement and lapse separately. Individual authorization must cover this actor and act and precede performance under effective regulations. Terms are an external finding. Prior-edition instruments, defective grants and retroactivity are outside scope.
+* **§§6–7.** The exception concerns only §3(2). A separate §3(1) prohibition and outside provisions survive. The alternatives are four years or six times the Penal Law §61(a)(4) fine. General criminal liability and sentencing remain external.
 
-Consolidated source (CC BY-SA 4.0): https://he.wikisource.org/w/index.php?oldid=2933985
+## Questions for review
+
+* **§§5, 9.** A draft has all special recommendations and findings but lacks Science and Technology Committee approval. `permits.facts` applies the general approval requirement to §5. A self-contained special power would differ. The interaction matters in other laws with both specific and general regulation powers.

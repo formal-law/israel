@@ -1,0 +1,8 @@
+define case1()
+  under "A sibling can cover need, but a parent may be available first" if קרבה_בסולם(@גל,@טל,@5,@20250101)
+define case2()
+  under "A sibling can cover need, but a parent may be available first (2)" if across some record (חובת_מזונות_לקרוב(@גל,@טל,@20250101)) and across some record (not (חובת_מזונות_לקרוב(@גל,@טל,@20250101)))
+define case3()
+  under "A sibling can cover need, but a parent may be available first (3)" if חובת_מזונות_לקרוב(@גל,@טל,@20250101) or ניתן_להיפרע_מקרוב(@טל,@דן,@20250101)
+define case4()
+  under "A sibling can cover need, but a parent may be available first (4)" if not (חובת_מזונות_לקרוב(@גל,@טל,@20250101) and ניתן_להיפרע_מקרוב(@טל,@דן,@20250101))
