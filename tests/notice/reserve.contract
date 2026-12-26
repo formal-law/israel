@@ -1,0 +1,8 @@
+define case1()
+  under "Reserve candidate hired on day fourteen versus day fifteen" if חייב_בדחייה(@א,@20240102) and חייב_בדחייה(@ב,@20240102)
+define case2()
+  under "Reserve candidate hired on day fourteen versus day fifteen (2)" if מועד_דחייה(@ב,@20240116) and not מועד_דחייה(@א,@20240116)
+define case3()
+  under "Reserve candidate hired on day fourteen versus day fifteen (3)" if not (חייב_בדחייה(@א,@20240117) or חייב_בדחייה(@ב,@20240117))
+define case4()
+  under "Reserve candidate hired on day fourteen versus day fifteen (4)" if הפרת_דחייה(@ב,@20240117) and not הפרת_דחייה(@א,@20240117)

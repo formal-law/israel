@@ -9,6 +9,7 @@
 # Place the civil claim and court assessment after the stated failure. Use the stipulated state of mind at assessment.
 כן תביעה_אזרחית_לפי_החוק(הליך142,עדה142,אייפקס142,20250905)
 כן בשל_מעשה(הליך142,מחדל142)
+# Treat the stipulated knowing omission as found by the court.
 כן נמצא_שביודעין(הליך142,מחדל142,20250910)
 # No indices are supplied. The stipulated NIS 16,500 ordinary ceiling places NIS 20,000 above it.
 לא בגבול_כשחסר_מדד(20000,20250910)

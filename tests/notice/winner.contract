@@ -1,0 +1,4 @@
+define case1()
+  under "A reserve candidate actually hired before the deadline" if not (חייב_בדחייה(@בקשה,@20250311))
+define case2()
+  under "A reserve candidate actually hired before the deadline (2)" if not (הפרת_דחייה(@בקשה,@20250323))

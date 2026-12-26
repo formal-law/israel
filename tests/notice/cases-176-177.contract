@@ -1,4 +1,4 @@
 define case1()
-  under "176 Did the passage of 30 days after commencement alone trigger a missed initial notice deadline?" if not (הפרת_הודעה_ראשונה(@עבודה176,@20020721))
+  under "176 Did the passage of 30 days after commencement alone trigger a missed initial notice deadline?" if not (חסר_בסוף_המועד(@עבודה176,@20020721))
 define case2()
-  under "177 Did Apex miss an initial notice deadline?" if הפרת_הודעה_ראשונה(@עבודה177,@20020721)
+  under "177 Did Apex miss an initial notice deadline?" if חסר_בסוף_המועד(@עבודה177,@20020721)

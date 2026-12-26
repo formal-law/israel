@@ -5,8 +5,10 @@
 לא חוזה_קצוב(עבודה170)
 # Use a weekly schedule for regular hours.
 לא לפי_יום(עבודה170)
-# The possible delivery stands for provision of the required notice by the assessment.
+# Assess the omission after expiry. The alternative histories include timely,
+# late and absent delivery. A late delivery is independently uncertain.
 משתנה מסר(אייפקס170,הודעה170,עדה170,20250610) = delivered170
+משתנה מסר(אייפקס170,הודעה170,עדה170,20250708) = late170
 כן בכתב(הודעה170)
 כן הודעת_תנאים(הודעה170,עבודה170)
 כן שם_הממונה(הודעה170,עבודה170)

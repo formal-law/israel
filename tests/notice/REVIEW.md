@@ -1,5 +1,9 @@
 # Employment and applicant notices
 
+Language models wrote the rules and tests. No lawyer has reviewed them.
+
+## Sources and dates
+
 Current text adapted from [Hebrew Wikisource revision 2963882](https://he.wikisource.org/w/index.php?oldid=2963882)
 (CC BY-SA 4.0), via sefer-hachukim/laws revision 714bd03fb8789e3d4cb096028027253a88a6d5e9,
 Knesset ID 2000282. Removed markup and editorial notes, restored §8 from
@@ -12,11 +16,10 @@ The consolidated year is retained pending review. §5(b)(4) retains the
 awkward למעסיק. The employee is the beneficiary under §5(b)(1).
 
 [Amendment 6](https://fs.knesset.gov.il/19/law/19_lsr_306601.pdf), pp. 64–65,
-was checked against the gazette image. It starts 45 days after publication
-on 30 January 2015. Where recruitment had already begun but nobody had
+was checked against the gazette image. It took effect on 30 January 2015,
+45 days after publication. Where recruitment had already begun but nobody had
 been hired, the first progress notice is due within two months of commencement.
-Its §§6–8 change references in three other acts. Carry those changes into
-the same publication when those statutes are covered.
+Its §§6–8 change references in three other acts. Those amendments belong in the affected acts.
 
 This is a current reading. §12 starts the main act on 21 June 2002 and
 §4 on 21 September 2002. Exemplary damages only cover notices due from
@@ -26,19 +29,22 @@ notice window. [Amendment 3](https://fs.knesset.gov.il/18/law/18_lsr_300960.pdf)
 started after 45 days on 10 September 2009 with a seven-day window for
 existing minors. Those historical windows are outside this snapshot.
 
-One case per recipient, issue, notice and relevant deadline. Duration and
-employee count thresholds, deadline expiry, timeliness, CPI indexation,
-knowledge, qualifying evidence and judicial findings need outside data.
-Regulatory exemptions remain open. §5(a) jurisdiction assumes a civil
-proceeding under this statute. A discretionary remedy need not be awarded.
-The annual January adjustment uses the latest published CPI compared with
-July 2011. No current monetary amount is calculated here. Review partial
-notice defects, the exact start of deadline calculations and how later
-procedural rules interact with strict liability.
+## Record and interpretation
 
-## Second reading
-Expected under §§1–5א and 9–12. The three inclusive starts (21 June and 21 September 2002, 11 December 2011) each exclude the preceding day. The exemplary award also requires an eligible delivery deadline. A complete agreement delivered to another employee does not cure non-delivery. Testimony needs the same employee and disputed detail. Durations 7/8 (minor) and 30/31 (adult), staffing 25/26 and a different vacancy change the duties. Timely rejection concerns a different hire in that very vacancy. A complete rejection delivered on day 14 suffices and on day 15 leaves a civil violation.
+* Give each employment spell, change of one term, document, recruitment and participation its own identity. Rehiring the same person starts a new spell. Closed tables list events, document contents and exceptions exhaustively. Enter disputed events or exemptions as varying. Youth status, fixed term, daily versus weekly basis and missing measurements can remain open. Supply classifications from other statutes including youth, manpower contractor, actual employer, payslip and affidavit status.
+* §§1, 9, 10 count both working endpoints. Supply the original duration, any effective amendments as new total days, and the actual inclusive end when known. The latest agreement controls until the actual end. For several revisions on one day supply the final length. The trigger day is excluded from the 7, 14 and 30 day clocks. Test absence at the close of the last day and the offence from the next day. No holiday adjustment. A late delivery can end an outstanding duty while preserving a missed deadline. For incumbents use the first written demand received on or after commencement.
+* §§2(a)–(d) require complete accurate particulars in one writing delivered to this employee. “No later than” allows an advance agreement for this specific new hire, subject to review. Each field covers the entire category, including all applicable unions, client contracts, extra particulars and all §2(b) sources. The profile, agreements and exemptions describe that spell. §2(a)(8) takes a first remittance to each body and same-day order when relevant. Separate notice has no specified interval. Civil delay requires a supplied finding.
+* §3 counts from first employer knowledge, using youth status then. A payment update needs statutory or contractual authority and a §2(a)(5) item. The worker’s statutory payslip must show this change by expiry. §3 alone does not expressly require writing. Before any written demand, §10(2) covers a listed change for an incumbent without a prior notice.
+* §3A uses job duration and employer-wide headcount at participation. Record every outside screener. The document gives the selection start, while the individual clock starts at first interview or test. An ongoing unfilled selection on 30 January 2015 gives existing participants through 30 March. A later entrant uses their own start. Two calendar months shorten to month end if necessary. Rejection, withdrawal, final closure or hire ends progress updates. Final cancellation without hire counts as nonacceptance, though an individual-decision reading is possible. The 14-day deadline needs an actual hire. Link only interchangeable vacancies in one intake. A reserve hire ends that person’s rejection duty, preserving any earlier missed deadline.
+* §§4–5 refer each alleged omission, finding, conviction, fine and award to the same act. Strict liability and Penal Law §61(a)(1) exposure cover initial and change duties including §10. Fine amounts and outside defences remain external. Civil jurisdiction follows the claim. Discretionary remedies need the breach. The rules cover direct claims and supplied court findings. Standing, appeals and award prediction are outside scope.
+* §5(b) excludes exemplary awards in class actions. Compare proposed whole shekels exactly against the indexed limit using the July 2011 CPI publication and the last release strictly before each January update on a common scale. Supply those releases for every year assessed. The increase-only reading floors the result at NIS 15,000, subject to review. Special reasons to be recorded permit departures. Other relief survives. Prior sanctions and final awards are discretionary considerations only.
+* §5A requires employee testimony or qualifying affidavit on the disputed detail still missing after expiry. Late cure and the effect of a partially defective writing on other details remain interpretive choices. §§6–8 preserve the listed information rights, treat the state like other employers and record the schedule amendment. §§2(c), 3A(d) and 11 distinguish approval and consultation from general implementation powers. Effective regulations are separate inputs.
 
-One assessment per obligation, employer, recipient, job, issue and due period. Delivery links those parties, vacancy, document and elapsed days from the applicable statutory trigger. Multiple deliveries are permitted. Content and timeliness must coincide on one document to that recipient. Candidate acceptance records identify the employer, successful person and vacancy within that assessment. For changes the payslip or notice must address the same detail. Employee testimony links the party and disputed item. No aggregation of different omissions. Rosters, durations, delivery records, testimony and document contents are complete for these checks. Use nonnegative elapsed days, a single staffing count per employer at assessment and one duration per job. The 7/30-day tests use statutory starts including the incumbent demand and knowledge of change as applicable. Calendar computation of expiry, the rolling two-month window, adequacy of particulars, wrongdoing findings and fines remain external. Regulatory exemptions stay open. Earlier single-notice and threshold assumptions above are superseded.
+## Independent comparisons
 
-24 checks. Allowing acceptance for a different vacancy failed noticevacancy. A strict day 14 cutoff failed noticeday. Strict commencement comparisons failed noticestart, noticepenalty and noticeaward. A separate strict delivery-due-date cutoff initially survived, then failed noticeaward once a later hearing with the precise 11 December 2011 deadline was included.
+The first comparison at `0aaf754` had 183 matches including six undecided, three differences, six disputed and three gaps among 195 questions. After seeing the answers we changed rules and encodings. All questions now serve as regression tests. The original questions and answers are unchanged.
+
+* **13** exposed the lost extension of a short contract. The record gives the day-19 extension and the §9 query isolates duration. **95** treated two jointly filled openings as separate applications. A common intake now distinguishes these from independent jobs. **177** asked about absence by the end of day 30, while the query checked for the later offence. The two instants now have separate checks.
+* **39, 129, 169** now test named day limits, permission versus compulsion and a dispute outside §2. **187–188** ask about form and delivery for the two opposite notice pairs. **170** assumes testimony after expiry and allows absent, timely and late delivery. **142** treats knowing omission as judicially found and the stated award as above the stipulated ordinary limit.
+* **76** uses the terms actually detailed. **83** uses rolling gaps. **90** excludes audio-only messages despite the electronic medium. **136** treats knowingly omitted pay terms as non-delivery. **149–150** follow the employee-beneficiary reading above. Each has the alternative set out in the question file.
+* The first reader’s four findings reproduced. A candidate hired within the window no longer needs a rejection. Pre-Act remittances do not create new duties. Later funds subject to separate notice do not shift proof of an unrelated initial omission. Timely complete delivery is tested independently of when employment duration becomes known. The advance-contract and cancelled-selection readings above were also disputed.

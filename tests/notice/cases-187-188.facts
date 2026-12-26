@@ -1,7 +1,7 @@
 # 187
 # Test the implementation power for initial form and change delivery in the default year.
-? רשאי_להתקין_תקנות_ביצוע(@20250601)
+? רשאי_להסדיר_הודעה(@תנאים,@צורה,@20250601) and רשאי_להסדיר_הודעה(@עדכון_תנאים,@דרך_מסירה,@20250601)
 
 # 188
 # Test the implementation power for change form and initial delivery in the default year.
-? רשאי_להתקין_תקנות_ביצוע(@20250601)
+? רשאי_להסדיר_הודעה(@עדכון_תנאים,@צורה,@20250601) and רשאי_להסדיר_הודעה(@תנאים,@דרך_מסירה,@20250601)

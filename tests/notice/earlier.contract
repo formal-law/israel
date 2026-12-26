@@ -1,0 +1,2 @@
+define case1()
+  under "Both contract and first transfer preceded the Act" if not (חייב_בנפרד(@קבוע,@קרן,@19990501,@20150201))

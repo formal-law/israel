@@ -1,0 +1,8 @@
+define case1()
+  under "Fixed-term job actually lasts 37 days, with a complete notice on day one" if כל_תנאי_העבודה(@חוזה,@משרה,@20250202)
+define case2()
+  under "Fixed-term job actually lasts 37 days, with a complete notice on day one (2)" if תחולה_לעובד(@משרה,@20250310)
+define case3()
+  under "Fixed-term job actually lasts 37 days, with a complete notice on day one (3)" if not (עדיין_חייב_בראשונה(@משרה,@20250310))
+define case4()
+  under "Fixed-term job actually lasts 37 days, with a complete notice on day one (4)" if not (הפרת_הודעה_ראשונה(@משרה,@20250310))

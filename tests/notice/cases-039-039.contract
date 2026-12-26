@@ -1,0 +1,2 @@
+define case1()
+  under "39 Does §2(a)(8) itself set a 30-day deadline for the separate notice?" if not (מניין_ימים_בחוק(@התחלת_העברות,@30))

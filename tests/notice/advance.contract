@@ -1,0 +1,6 @@
+define case1()
+  under "Signed complete employment agreement handed over before work begins" if כל_תנאי_העבודה(@חוזה,@משרה,@20250130)
+define case2()
+  under "Signed complete employment agreement handed over before work begins (2)" if ההסכם_ממלא_את_החובה(@משרה,@חוזה,@20250310)
+define case3()
+  under "Signed complete employment agreement handed over before work begins (3)" if not (הפרת_הודעה_ראשונה(@משרה,@20250310))

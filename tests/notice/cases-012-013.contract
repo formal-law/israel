@@ -1,4 +1,4 @@
 define case1()
   under "12 Was an initial notice required?" if across some record (חובת_הודעה_ראשונה(@עבודה12,@20250612)) and across some record (not (חובת_הודעה_ראשונה(@עבודה12,@20250612)))
 define case2()
-  under "13 Is Ada excluded solely because the original agreement was for 20 days?" if not (not תחולה_לעובד(@עבודה13,@20250715))
+  under "13 Is Ada excluded solely because the original agreement was for 20 days?" if not (סייג_לתקופה_קצרה(@עבודה13,@20250715))

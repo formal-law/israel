@@ -1,0 +1,8 @@
+define case1()
+  under "Legal change, wage updates, payslip and one unresolved fact" if not (חובת_שינוי(@חוק,@20240103) or חובת_שינוי(@עדכון,@20240103) or חובת_שינוי(@הסכם,@20240103))
+define case2()
+  under "Legal change, wage updates, payslip and one unresolved fact (2)" if חובת_שינוי(@מנוחה,@20240103)
+define case3()
+  under "Legal change, wage updates, payslip and one unresolved fact (3)" if across some record (חובת_שינוי(@ספק,@20240103)) and across some record (not (חובת_שינוי(@ספק,@20240103)))
+define case4()
+  under "Legal change, wage updates, payslip and one unresolved fact (4)" if הפרת_שינוי(@מנוחה,@20240203)

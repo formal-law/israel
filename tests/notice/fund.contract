@@ -1,0 +1,4 @@
+define case1()
+  under "Notice omits supervisor, later transfer separately disclosed" if not (חייב_בנפרד(@משרה,@קרן,@20250406,@20250806))
+define case2()
+  under "Notice omits supervisor, later transfer separately disclosed (2)" if not (נטל_ההוכחה_על_המעסיק(@הליך,@משרה,@גופים,@20250806))

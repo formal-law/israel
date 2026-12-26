@@ -1,0 +1,6 @@
+define case1()
+  under "Same candidate and date, independent positions and a pooled alternative" if not (חובת_דחייה(@א,@20240102) or חובת_דחייה(@ב,@20240102))
+define case2()
+  under "Same candidate and date, independent positions and a pooled alternative (2)" if חובת_דחייה(@ג,@20240102)
+define case3()
+  under "Same candidate and date, independent positions and a pooled alternative (3)" if אותו_מיון(@א,@ב) and not אותו_מיון(@א,@ג)

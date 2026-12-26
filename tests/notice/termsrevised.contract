@@ -1,0 +1,8 @@
+define case1()
+  under "Effective extensions and later shortening of the same term" if סייג_לתקופה_קצרה(@ראשון,@20240101) and not חובת_הודעה_ראשונה(@ראשון,@20240101)
+define case2()
+  under "Effective extensions and later shortening of the same term (2)" if חובת_הודעה_ראשונה(@ראשון,@20240119) and משך_מוסכם(@ראשון,@45,@20240119)
+define case3()
+  under "Effective extensions and later shortening of the same term (3)" if not (חובת_הודעה_ראשונה(@ראשון,@20240120) or משך_מוסכם(@ראשון,@45,@20240120))
+define case4()
+  under "Effective extensions and later shortening of the same term (4)" if סייג_לתקופה_קצרה(@שני,@20240120) and not סייג_לתקופה_קצרה(@שני,@20240214)

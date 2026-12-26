@@ -1,0 +1,8 @@
+define case1()
+  under "A complete early agreement and scope established by the elapsed days" if across some record (חובת_הודעה_ראשונה(@א,@20240101)) and across some record (not (חובת_הודעה_ראשונה(@א,@20240101)))
+define case2()
+  under "A complete early agreement and scope established by the elapsed days (2)" if חובת_הודעה_ראשונה(@א,@20240201)
+define case3()
+  under "A complete early agreement and scope established by the elapsed days (3)" if ההסכם_ממלא_את_החובה(@א,@הסכם,@20240201)
+define case4()
+  under "A complete early agreement and scope established by the elapsed days (4)" if not (הפרת_הודעה_ראשונה(@א,@20240201))

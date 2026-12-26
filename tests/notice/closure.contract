@@ -1,0 +1,4 @@
+define case1()
+  under "Hiring cancelled without a hire, rejection letter or separate decision" if חייב_בדחייה(@בקשה,@20250323)
+define case2()
+  under "Hiring cancelled without a hire, rejection letter or separate decision (2)" if not (הפרת_דחייה(@בקשה,@20250323))

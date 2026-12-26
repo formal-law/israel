@@ -1,0 +1,8 @@
+define case1()
+  under "Recruitment date, not participation date, goes on the letter" if not (תוכן_למועמד(@חסר,@א) or תוכן_למועמד(@תאריך,@א) or תוכן_למועמד(@תואר,@א))
+define case2()
+  under "Recruitment date, not participation date, goes on the letter (2)" if תוכן_למועמד(@שלם,@א) and דחייה_בזמן(@א,@20240103)
+define case3()
+  under "Recruitment date, not participation date, goes on the letter (3)" if not (חובת_דחייה(@ב,@20240103) or חובת_עדכון(@ב,@20240103))
+define case4()
+  under "Recruitment date, not participation date, goes on the letter (4)" if not (מסירת_דחייה(@ב,@20240103))

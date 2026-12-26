@@ -1,0 +1,8 @@
+define case1()
+  under "Long job, no hiring result, short month, headcounts of 26 and 25" if מועד_עדכון(@ראשון,@20250228)
+define case2()
+  under "Long job, no hiring result, short month, headcounts of 26 and 25 (2)" if not (הפרת_עדכון(@ראשון,@20250228))
+define case3()
+  under "Long job, no hiring result, short month, headcounts of 26 and 25 (3)" if הפרת_עדכון(@ראשון,@20250301)
+define case4()
+  under "Long job, no hiring result, short month, headcounts of 26 and 25 (4)" if not (חובת_עדכון(@שני,@20250301))

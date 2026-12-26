@@ -1,0 +1,8 @@
+define case1()
+  under "Rejection before acceptance elsewhere and eventual hire on this vacancy" if חובת_דחייה(@א,@20240102) and not חובת_עדכון(@א,@20240102)
+define case2()
+  under "Rejection before acceptance elsewhere and eventual hire on this vacancy (2)" if not (קבלת_אחר(@א,@20240102) or הפרת_דחייה(@א,@20240201))
+define case3()
+  under "Rejection before acceptance elsewhere and eventual hire on this vacancy (3)" if קבלת_אחר(@א,@20240201) and מועד_דחייה(@א,@20240215)
+define case4()
+  under "Rejection before acceptance elsewhere and eventual hire on this vacancy (4)" if הפרת_דחייה(@א,@20240216)

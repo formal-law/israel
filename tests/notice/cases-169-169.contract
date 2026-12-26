@@ -1,0 +1,2 @@
+define case1()
+  under "169 Does §5A put the burden for the loan on Apex?" if not (נטל_ההוכחה_על_המעסיק(@הליך169,@עבודה169,@מחוץ_לתנאים,@20250910))
