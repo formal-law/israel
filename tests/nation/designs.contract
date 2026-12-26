@@ -1,0 +1,8 @@
+define case1()
+  under "A flag with the star in the centre and one with the star off centre" if תואם_לתיאור_הדגל(@ראשון,@2018072600)
+define case2()
+  under "A flag with the star in the centre and one with the star off centre (2)" if not (תואם_לתיאור_הדגל(@שני,@2018072600))
+define case3()
+  under "A second branch is missing on one emblem" if תואם_לתיאור_הסמל(@שלם,@2018072600) and ייקבע_בחוק(@פרטי_הסמלים,@2018072600)
+define case4()
+  under "A second branch is missing on one emblem (2)" if not (תואם_לתיאור_הסמל(@חסר,@2018072600))

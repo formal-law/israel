@@ -1,15 +1,17 @@
-# חוק־יסוד: ישראל – מדינת הלאום של העם היהודי
+# Basic Law on Israel as the Nation-State of the Jewish People
 
-[Gazette](https://fs.knesset.gov.il/20/law/20_lsr_504220.pdf). Assumed commencement on publication.
+This first approximation has author checks only. Language models wrote the rules and records. No lawyer has checked them. At `1a55bdb5`, refrigerator safety illustrated how to test several attributes of the same object and track removal and return. Military rescue illustrated how to match a person's status, the relevant episode and its cause.
 
-Each record describes one issue. Declarative principles and duties are propositions of this enactment. No individual remedy or determination of compliance follows automatically. Review the disjunctive reading of distress and captivity in §6(a), the grounds of individual protection and the relevance of case law. Prior Arabic status stays open. Calendar identification and statutory details remain external. §11 tests form and membership majority, leaving other constitutional tests outside the model.
+[Gazette 2743, p. 898](https://fs.knesset.gov.il/20/law/20_lsr_504220.pdf). Assume commencement on publication, 26 July 2018. Use Gregorian YYYYMMDDnn to order changes within each day. Supply calendar facts for the day of each observation.
 
-## Second pass
+- §§1–3. The declarations cover homeland, foundation, statehood, the four aspects of self-determination, unique national exercise, name, anthem and capital. [Designs](designs.facts) test flag and emblem features on one design at a time. Further statutory details and judgments such as proximity to the edge remain external.
+- §4. Distinguish the status of each language, the legislative form for regulating Arabic within or before a state institution, and protection of particular earlier de facto status against impairment by this section. Record every dated grant plus evidence about any undated earlier status. If earlier status is unproved, leave it open. No specific service or general rule against other legislation follows.
+- §§5–7. Openness to immigration and ingathering, efforts in the diaspora to preserve ties, heritage among diaspora Jewry, and the value and promotion of settlement are state commitments. The model grants no individual remedy and decides no policy's compliance. See [declarations and language](nation.facts).
+- §6(a). List all entries into and exits from each condition per person and episode, even before commencement. Use separate moments for changes on the same day. Status is assessed at the time asked about. Supply causation per person and episode. The duty is one of effort and has no diaspora restriction.
+- §§8–10. Both calendars are official. Supply observance dates and personal days of rest. A non-Jew's right to observe their own Sabbath or festivals can arise on an ordinary day. [Calendar](calendar.facts) distinguishes that right from fixed days of rest. Use of the calendars and details of rest require legislation.
+- §11. A Basic Law needs at least 61 of 120 members on the decisive division. Supply each text's form and vote count. [Amendments](nation.facts) include an uncertain tally. As in Referendum §5, the draft leaves which readings count and other constitutional requirements to further review.
 
-§§6,10–11. Attribute the protective duty to the person affected in the specific episode. Read distress and captivity as alternative protected circumstances. Match the causal ground to that person's status. Rest follows the person's own Sabbath or holiday. The amendment rule needs 61 votes for the particular basic-law proposal. Added queries use the same publication gate as the original. Calendar and symbol provisions retain their original scope. The date is an assessment date, with all occurrences observed in that snapshot.
+## Questions for review
 
-All 14 checks passed with the original contract prefix retained. The record is a finite snapshot. Legacy closed facts remain limited to that fixture. Added observations are open unless explicitly affirmed or denied.
-
-Changing `ראיית_בשל_אזרחותו(א,ע)` to `(קיים ב:יחיד (ראיית_בשל_אזרחותו(ב,ע)))` failed second0.
-
-Changing `ק >= 61` to `ק > 61` failed second2, second3.
+- §6(a). A citizen held because of citizenship is released but remains in distress. Does the duty continue? The draft provisionally requires both distress and captivity in the same episode. The inclusive reading would cover either, as the earlier tests assumed. [Protection](protection.facts) retains the earlier captivity-only example with its changed answer and checks distress alone after release. The scope of the conjunction requires review before applying it to other protective duties.
+- §4(c). A public body granted a practice before commencement, then withdrew it before publication. Does the section preserve only status still enjoyed at commencement? The draft recognises the earlier grant for the limited non-impairment rule without reviving a discontinued practice. [Earlier status](nation.facts) varies the grant date. A narrower reading would also need the withdrawal date. Compare other savings clauses and their exact cutoffs.

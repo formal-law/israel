@@ -1,0 +1,24 @@
+# Written by tools/cases.py from offices.facts. Change that file.
+סוג חדר = אין
+סוג חוק = אין
+סוג טקס = אין
+סוג מוסד = אין
+סוג נושא_לימוד = א, ב
+סוג פעילות = אין
+סוג רשות = אין
+סוג שנה = 0
+סוג תאריך = 20170807, 20170806
+סוג תכנית = אין
+סוג תקנות = א, ב
+
+# Only the named minister implements the Act and may regulate
+כן תקנות_לביצוע_החוק(א,20170807)
+לא תקנות_לביצוע_החוק(ב,20170807)
+
+# Encouragement and budget responsibilities also apply outside May
+
+# Relevant topics include the special emphasis on Jewish fighters
+כן נוגע_למטרה(א,דגש_על_גבורת_הלוחמים_היהודים)
+לא נוגע_למטרה(ב,דגש_על_גבורת_הלוחמים_היהודים)
+לא נוגע_למטרה(ב,הנצחת_גבורת_לוחמי_בעלות_הברית)
+לא נוגע_למטרה(ב,ציון_ניצחון_בעלות_הברית_על_גרמניה_הנאצית)
