@@ -1,13 +1,16 @@
-The 21 May 2018 publication changes the representative in all three separate treaty statutes (il2000098, il2000100, il2000102). Each instrument governs its own amounts and privileges. Signature date, sums due and conformity of instruments with treaty obligations are external facts. The 2018 change is read at publication.
+# International Finance Corporation agreement
 
-Gazette https://fs.knesset.gov.il/20/law/20_lsr_501303.pdf
-Consolidated Wikisource revision (CC BY-SA 4.0) https://he.wikisource.org/w/index.php?oldid=2935186
+This is a first approximation by a language model. Author checks only. No lawyer has reviewed it.
 
+[Gazette 2718, p. 664](https://fs.knesset.gov.il/20/law/20_lsr_501303.pdf) and [Wikisource consolidation, CC BY-SA 4.0](https://he.wikisource.org/w/index.php?oldid=2935186). The register dates original publication to 3 August 1956. The sole supplied edition includes the 2018 amendment.
 
-## Scope and checks
+- §§1 and 5 identify the establishing Articles and start the whole Act on the day Israel signs. Supply that first day in YYYYMMDD, including a signature before the period under study. Missing dates remain possible. For a known unsigned agreement explicitly deny signature on all candidate days. Test dates of signature are hypothetical.
+- §2 permits Finance to pay the Corporation on behalf of the state. Supply each installment and the amount payable under the Articles on the day in question in consistent units. Prior payments and treaty calculations enter through that finding. The power leaves actual payment undecided.
+- §3 assigns every membership matter to the Bank of Israel until amendment §2 substitutes Finance from assumed commencement at publication on 21 May 2018. These are offices. No finding of actual representation or membership follows.
+- §4 assigns implementation to Finance. The direction to make regulations is mandatory at subject level. Supply all listed subject and role pairs, marking disputed rows as varying. Listed subjects count directly, as in il2000100 and il2000101. Other treaty links and sufficiency of coverage are external findings. Record all issuances and expiries, with a fresh identifier per enactment. The outstanding task is assessed at day end, without deciding delay, validity under other laws or personal immunities.
 
-The record is a current-law scenario. Office labels identify institutions or portfolios across changes of incumbent. Representation assigns the Finance Minister the membership function. It does not show anyone performed it. External inputs remain open. Each unknown-evidence contract compares the result to the missing input in every completion.
+At `1a55bdb5`, refrigerator safety informed the separation of a [signature](signature.facts) from its effects and [missing evidence](unknown.facts). Military rescue informed the distinction between a regulatory duty and [particular enactments](regulations.facts). Both examples had two clean model readings without legal review.
 
-Each statute fixes one institution as payee and one constitutive agreement. Amounts identify sums within a treaty, without distinguishing installments of equal value. Signature by an evaluation time is supplied per treaty and time, including the boundary. The record supplies the chronology externally and the rules do not enforce monotonicity. The timing contrasts apply the consolidated text hypothetically. Regulation topics group the listed institution and officers together and do not decide an individual's entitlement.
+## Questions for review
 
-Section 5 starts all provisions on the signature day. Section 2 permits payments and §4 requires regulations. unknownSignature leaves the date evidence open. Fixing the implementation query to signature day regardless of evaluation day failed beforeSignature in a temporary copy.
+- §4. If the sole regulations on an alternate director's immunity expire, must Finance make replacements? The draft treats the task as outstanding again in [regulations](regulations.facts). A one-time issuance duty would remain discharged. The subject's continuing need for regulation under the Articles and the effect of expiry matter. This issue could recur in other mandatory rulemaking provisions.

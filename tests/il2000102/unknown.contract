@@ -1,0 +1,6 @@
+define case1()
+  under "The first possible signature day is uncertain" if across some record (מייצג_את_המדינה_בכל_ענייני_החברות(@שר_האוצר,@פרקי_הסכם_כינון_החברה_הבינלאומית_למימון,@20180521)) and across some record (not (מייצג_את_המדינה_בכל_ענייני_החברות(@שר_האוצר,@פרקי_הסכם_כינון_החברה_הבינלאומית_למימון,@20180521)))
+define case2()
+  under "The first possible signature day is uncertain (2)" if across some record (ממונה_על_הביצוע(@שר_האוצר,@20180521)) and across some record (not (ממונה_על_הביצוע(@שר_האוצר,@20180521)))
+define case3()
+  under "The first possible signature day is uncertain (3)" if across some record (חייב_להסדיר_בתקנות(@שר_האוצר,@הגנה,@20180521)) and across some record (not (חייב_להסדיר_בתקנות(@שר_האוצר,@הגנה,@20180521)))
