@@ -1,0 +1,8 @@
+define case1()
+  under "A qualifying phase set the harm in motion. The injury happens while carrying the person to safety later." if הוחלף_שלב(@משייה,@1970010105)
+define case2()
+  under "A qualifying phase set the harm in motion. The injury happens while carrying the person to safety later. (2)" if דין_נכה_צבא_הגנה_לישראל(@רן,@משייה,@יד,@1970010105)
+define case3()
+  under "A qualifying phase set the harm in motion. The injury happens while carrying the person to safety later. (3)" if not (דין_נכה_צבא_הגנה_לישראל(@רן,@נשיאה,@יד,@1970010105))
+define case4()
+  under "Same timing, only the later phase caused the harm" if not (some a:פעולה (דין_נכה_צבא_הגנה_לישראל(@רן,a,@רגל,@1970010105)))

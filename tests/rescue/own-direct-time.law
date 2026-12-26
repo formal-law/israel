@@ -7,7 +7,7 @@
 סוג פעולה = כניסה
 סוג תכלית = אין
 
-# The same direct act produces harm during its course, with onset or death later
+# The direct act causes both effects. Exposure time determines participation but does not undo causation.
 כן פעל_להצלת(כניסה,רות,טל,2000010100)
 כן פסקה_ההשתתפות(כניסה,2000010103)
 כן סכנת_קיפוח_חיים(טל,כניסה)
@@ -25,5 +25,7 @@
 כן נפטר(רות,2000010201)
 כן הקריב_חייו(רות,כניסה)
 כן המוות_עקב_הפעולה(רות,כניסה)
+# If exposure happened at the stop, the rescuer had already stepped out.
+לא החשיפה_סיימה_את_ההשתתפות(כניסה,כניסה,2000010103)
 משתנה מועד_חשיפה_למוות(כניסה,רות,2000010102) = active
 משתנה מועד_חשיפה_למוות(כניסה,רות,2000010103) = אינו active
