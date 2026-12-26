@@ -1,0 +1,8 @@
+define case1()
+  under "6 Known absence of release by filing" if חסר_מועד_למניין(@חברה,@מכונה,@חתך)
+define case2()
+  under "6 Known absence of release by filing (2)" if הגשה_בתוך_שתי_התקופות(@חברה,@מכונה,@חתך,@20110301)
+define case3()
+  under "6 Known absence of release by filing (3)" if not (מחסום_עשר_שנים(@חברה,@מכונה,@20110301))
+define case4()
+  under "6 Known absence of release by filing (4)" if across some record (מחסום_עשר_שנים(@חברה,@מכונה,@20210302)) and across some record (not (מחסום_עשר_שנים(@חברה,@מכונה,@20210302)))

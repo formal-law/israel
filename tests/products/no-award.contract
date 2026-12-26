@@ -1,0 +1,8 @@
+define case1()
+  under "4 Private maker with no liability under the Act" if not (אחריות(@חובב,@עגלה,@נפילה,@20110301))
+define case2()
+  under "4 Private maker with no liability under the Act (2)" if not (רשאי_להפחית_לפי_מידת_ההתרשלות(@נפילה))
+define case3()
+  under "4 Private maker with no liability under the Act (3)" if not (רשאי_להפחית_במועד(@נפילה,@20110301))
+define case4()
+  under "4 Private maker with no liability under the Act (4)" if not (הפחתה_לפי_בחירת_בית_המשפט(@הצעה,@נפילה))
