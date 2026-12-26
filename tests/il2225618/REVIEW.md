@@ -1,3 +1,15 @@
-https://fs.knesset.gov.il/25/law/25_lsr_13004914.pdf
+# Legal representation funding · first approximation
 
-Consolidation: https://he.wikisource.org/w/index.php?oldid=3016591 (CC BY-SA 4.0). Amendment published 2026-05-13; scope: §37. Original effective date 16 December 2024. Assess each paid fee separately. External classifications use §35(b), the emergency regulations and implementation laws. The quarter-end transfer aggregates eligible fees.
+[Gazette 3527, §37](https://fs.knesset.gov.il/25/law/25_lsr_13004914.pdf) · [consolidation](https://he.wikisource.org/w/index.php?oldid=3016591) (CC BY-SA 4.0). Original start 16 December 2024. Assume the added indictment route applies on publication, 13 May 2026. No general bar on appointments or Treasury payments is inferred from the title.
+
+- §§1–2. Record each court appointment with one client, lawyer and time (YYYYMMDDnn). List the represented offences and statuses at appointment. The §35(b) security classification and whether the specified extended detention regulations applied to this person for that offence by then remain open. A filed indictment under the 2026 Act is an alternative for that person and matter. Illustrative classifications in [status](status.facts) are hypothetical.
+- §§2–3. The draft uses appointment time. From 7 October 2023 to 15 December 2024 inclusive it covers suspects and accused persons. Later appointments include convicted persons. List every Treasury fee payment once against the appointment and actual payee, and every Israeli government transfer available at quarter-end once. Use unique IDs even for identical amounts. Give positive amounts and candidate totals in one currency unit. An omitted payment or transfer means none. The end date is YYYYMMDD with its own year. Only payments through that date enter the sum.
+- §§1, 2, 4. The Finance Minister administers the Act and must deduct the full total at each calendar quarter-end. Independently test available funds. Only the designated chapters of the 1994 Gaza–Jericho and 1995 preparatory transfer laws count. Whether the recipient is the Council under the updated emergency regulations stays open. A shortfall does not decide partial withholding or carry-forward. No actual collection ledger is inferred.
+
+Refrigerator safety informed separating payment, source funds and statutory duty. Military rescue informed keeping qualifications bound to the appointment's parties, offence and time. Both had two clean model readings at `1a55bdb5`. Author checks only. No lawyer has reviewed this work.
+
+## Questions for review
+
+- §3. Counsel appointed on 6 October 2023 and paid on 7 October would qualify under a payment-window reading. The draft tests the appointment and excludes it. Conversely a qualifying old appointment paid in 2025 still counts. See [status](status.facts) and [payments](il2225618.facts). This distinction recurs in transitional benefits.
+- §§2–3. A 2023 payment cannot be deducted at its original quarter-end under the draft. It enters the first operative quarter-end on 31 December 2024. The text does not specify whether to reopen historical accounts. [Payments](il2225618.facts) checks that later quarters do not count it again.
+- §2 as amended. A court appoints counsel just before the specified indictment and pays later. A status-at-payment test could include that fee. The draft requires the indictment by appointment and ties it to the represented matter. A person-wide reading would also cover a second unrelated matter. Compare [amendment](amendment.facts).
