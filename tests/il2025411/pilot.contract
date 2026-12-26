@@ -1,0 +1,8 @@
+define case1()
+  under "pilot reposted same day" if מוחרג(@דן,@2026030100)
+define case2()
+  under "pilot reposted same day (2)" if not (אסור_לחייב_בפרישה_בשל_גיל(@חברה,@דן,@מפעל,@2026030100))
+define case3()
+  under "A posting that ended later the same day did not continue to the cap" if not (מוחרג(@רות,@2026030100))
+define case4()
+  under "A posting that ended later the same day did not continue to the cap (2)" if אסור_לחייב_בפרישה_בשל_גיל(@חברה,@רות,@מפעל,@2026030100)

@@ -1,0 +1,4 @@
+define case1()
+  under "rehired same day eleven years before age" if אסור_לחייב_בפרישה_בשל_גיל(@חברה,@דן,@מפעל,@2026030100)
+define case2()
+  under "Start then stop on the same day at a second workplace and return too late" if not (אסור_לחייב_בפרישה_בשל_גיל(@חברה,@דן,@חנות,@2026030100))
