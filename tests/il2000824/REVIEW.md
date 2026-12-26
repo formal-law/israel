@@ -1,6 +1,6 @@
 # Exchange of tax information
 
-[Wikisource](https://he.wikisource.org/w/index.php?oldid=2935443), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [Gazette](https://fs.knesset.gov.il/9/law/9_lsr_208908.PDF) amending §§1–3. Assumed commencement at publication on 31 March 1981.
+[Wikisource](https://he.wikisource.org/w/index.php?oldid=2935443), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [Gazette](https://fs.knesset.gov.il/9/law/9_lsr_208908.PDF) amending §§1–3. Use the revised definitions, §3 and §3A from publication on 31 March 1981. For unchanged §5 use the register’s original publication date of 16 August 1967 as assumed commencement. Earlier manager status and earlier lawful receipts require separate historical findings. Other decisions under the prior text are outside scope.
 
 First approximation with author checks only. No lawyer has reviewed it. The refrigerator example at `1a55bdb5` informed the separation of custody and disclosure. Military rescue at the same revision informed the links between receipt and later consequences.
 
