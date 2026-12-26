@@ -1,3 +1,14 @@
-https://fs.knesset.gov.il/5/law/5_lsr_209513.PDF
-https://he.wikisource.org/w/index.php?oldid=2935346
-Gazette correction https://fs.knesset.gov.il/5/law/5_lsr_ec_317392.PDF changes ״או תקנה בת-פועל, תחיקתי״ to ״או תקנה בת-פועל תחיקתי״ in section 7. update.he.txt preserves the original comma. Calendar inputs are elapsed units at assessment; the six-month clock runs from the later of commencement and the tenth anniversary. A case is one holder, beneficiary and asset. Other registration defects and court permission are determined externally.
+# Protection of deposited property, 1964
+
+First approximation. Language models wrote these rules and the 16 author checks. No lawyer has reviewed them. At `1a55bdb5`, refrigerator safety informed the distinction between an act and the condition it produces, and military rescue informed the links between people, events and later consequences. Both examples had two clean model readings.
+
+The [official text](https://fs.knesset.gov.il/5/law/5_lsr_209513.PDF) was published on 8 January 1965. The [gazette correction](https://fs.knesset.gov.il/5/law/5_lsr_ec_317392.PDF) removes the stray comma in §7. The original punctuation remains in the publication extract. See also [Hebrew Wikisource revision 2935346](https://he.wikisource.org/w/index.php?oldid=2935346). Assume commencement on publication.
+
+- **§§1–4, 7** — Record a separate authority for each holder, beneficiary, asset and engagement, including renewed grants. Record all events in order even within a day. The duty starts on the tenth anniversary of the latest qualifying event during the engagement, subject to commencement. Only written notice to the statutory recipient in that window counts as timely. The six-month limit includes its last day and starts at commencement if ten years already passed. February 29 anniversaries use February 28 in shorter years. Closed lists are complete. External roles, knowledge and revocability may be unknown.
+- **§5** — A timely incomplete filing may bar prosecution until an unanswered request for omitted particulars. A later supplement can remove that ground again. See [details](details.facts). The fine uses historical liras. Include candidate month counts in the duration domain. A diagnostic flags a missing count. Compute successive months directly from the original anchor with shorter months ending on their last day. No separate criminal-law defenses or sentencing rules.
+- **§§6–8** — Test each representative's revocable authority from its original date independently of the notice clock. An instruction does not refresh it. Written consent is specific to the appointing person and act and expires on its first anniversary, even if filed later. Court leave leaves other defects open. Apply statutory, legislative-regulation and court exemptions to the particular engagement. Ministerial responsibility and rulemaking are separate. See [register](register.facts).
+
+## Questions for review
+
+1. **§§2, 4–5** — The first instruction after a missed deadline restarts the current clock. In [notice](notice.facts) it also stops continuing accrual while preserving the earlier violation. The duty might instead continue until notification. Check whether a later instruction cures an overdue filing in this law before applying that rule to other notice duties.
+2. **§5** — One day late gives 2,500 liras in [notice](notice.facts), counting any part of a continuing month. A completed-months reading gives 2,000. Check the convention for continuing monthly penalties.

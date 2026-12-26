@@ -1,0 +1,6 @@
+define case1()
+  under "A qualified candidate promising to move during probation outranks a similar nonresident" if עדיפות_מקומית(@א,@ב,@אזור,@2025080100)
+define case2()
+  under "A qualified candidate promising to move during probation outranks a similar nonresident (2)" if not (עדיפות_מקומית(@ב,@א,@אזור,@2025080100))
+define case3()
+  under "A qualified candidate promising to move during probation outranks a similar nonresident (3)" if not (עדיפות_מקומית(@א,@א,@אזור,@2025080100))

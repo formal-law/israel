@@ -1,0 +1,6 @@
+define case1()
+  under "Two texts, only one clear delegation and subsequent publication" if not (חובת_פרסום_ברשומות(@עיר,@גן,@2) or חובת_פרסום_ברשומות(@עיר,@גן,@4))
+define case2()
+  under "Two texts, only one clear delegation and subsequent publication (2)" if חובת_פרסום_ברשומות(@עיר,@גן,@3)
+define case3()
+  under "Two texts, only one clear delegation and subsequent publication (3)" if across some record (חובת_פרסום_ברשומות(@עיר,@חוף,@3)) and across some record (not (חובת_פרסום_ברשומות(@עיר,@חוף,@3)))
