@@ -52,6 +52,18 @@ including where they differ from a provisional recommendation. These are languag
 | Changes to clocks, earlier contracts, continuing security | [Seasonal time and leases](questions/legacy.md) |
 | Eligibility, employment, school duties, appeals and assistance | [Workers, pupils, transport and support](questions/workers.md) |
 | Expiry, claimants, restoration duties, enforcement and interest | [Housing, compensation, roads and interest](questions/claims.md) |
+| Qualifying periods, overlapping duties and related claimants | [Eligibility, pay and family support](questions/eligibility.md) |
+| Membership counts, school years and claims for earlier events | [Studies, committees and benefits](questions/institutions.md) |
+| Service, continuing status and conflicting preferences | [Rights and public procurement](questions/equality.md) |
+| Treaty privileges, double counting, priority and repayment | [Funding, set-off and taxes](questions/funding.md) |
+| Pending proceedings, absence and prior orders | [Proceedings, service and transitional rules](questions/proceedings.md) |
+| Observance hours, old regulations and official permission | [Public events, property and permissions](questions/service.md) |
+| Treaties, competing dates, notices and counterparties | [Foreign obligations, priority and transfers](questions/obligations.md) |
+| Late filings, earlier applications and phased licensing | [Registration, passports and electricity](questions/licensing.md) |
+| Appointments, public property, delay and election scope | [Offices and elections](questions/offices.md) |
+| Partial compliance, recovery, residence and expiry | [Orders, trade and temporary measures](questions/orders.md) |
+| Component exceptions, consultation and overlapping prohibitions | [Land use, approvals and prohibitions](questions/land.md) |
+| Old approvals, special commencement and extensions | [Housing, prior agreements and transport](questions/housing.md) |
 
 ## Three comparisons with the preceding rules
 
@@ -100,10 +112,18 @@ These targeted examples cannot estimate accuracy across the lawbook.
 | [Shipping](../tests/vessels/REVIEW.md) | 19 | 0 | 67 | 18 | 7 |
 | [Movables, latest edition](../tests/movables/REVIEW.md) | 19 | 5 | 45 | 12 | 4 |
 | [Economic policy, §§19–22 only](../tests/il2000337/REVIEW.md) | 28 | 8 | 50 | 25 | 12 |
+| [Tax set-off](../tests/il2001176/REVIEW.md) | 21 | 1 | 46 | 14 | 7 |
+| [Cross-Israel Highway](../tests/il2000700/REVIEW.md) | 25 | 1 | 62 | 22 | 4 |
 
 In economic policy, 16 earlier differences cleared and nine persisted. Three other answers began to
 differ when the model stopped assuming an allocation. The [allocation checks](../tests/il2000337/allocation.facts)
 supply the missing evidence separately.
+
+In tax set-off, the [replay](../tests/il2001176/REVIEW.md#independent-sample-and-replay) supplied
+the affected refund and dated balances to the revised model. Eight differences cleared and one new
+difference concerned a request before the amendment. The highway replay kept the original records.
+Two remaining differences name the successor authority in 2005, one assumes conversion from permission,
+and one infers invalidity from missing panel data.
 
 For later drafts, carry forward the following questions.
 
@@ -117,6 +137,10 @@ For later drafts, carry forward the following questions.
 - Which clauses changed? Try the same transaction on both sides of an amendment and check the earlier
   rule for each consequence. If the earlier text is unavailable, record what cannot be decided.
   See [assessment](../tests/il2000337/assessment.facts) and [investment timing](../tests/il2000337/timing.facts).
+- Can one claim divert another payment? Fix the taxpayer and change only the [refund subject to a seizure](../tests/il2001176/review.facts).
+  Check later [payments](../tests/il2000700/payment.facts) against both the outstanding debt and the original decision.
+- Did the right office take the step? Move the [conversion](../tests/il2000700/cutoff.facts) across the change of authority.
+  Distinguish permission from the completed act.
 
 ## Students
 
