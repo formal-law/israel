@@ -1,0 +1,8 @@
+define case1()
+  under "Total participation cannot fall below a known right" if not (סך_ההשתתפות(@שלישי,@20031001,@2000))
+define case2()
+  under "Total participation cannot fall below a known right (2)" if across some record (סך_ההשתתפות(@שלישי,@20031001,@5000)) and across some record (not (סך_ההשתתפות(@שלישי,@20031001,@5000)))
+define case3()
+  under "Total participation cannot fall below a known right (3)" if not (ניתן_לבדוק_ניכוי(@שלישי,@20031001,@5000))
+define case4()
+  under "Total participation cannot fall below a known right (4)" if ניתן_לבדוק_ניכוי(@שלישי,@20031001,@2000)

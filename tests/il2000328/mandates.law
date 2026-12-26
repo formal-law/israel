@@ -1,0 +1,17 @@
+# Written by tools/cases.py from mandates.facts. Change that file.
+סוג אדם = אין
+סוג הלוואה = אין
+סוג השתתפות = אין
+סוג כסף = 0
+סוג לימודים = אין
+סוג מוסד = אין
+סוג משך = 0
+סוג נוסח = אין
+סוג שיקול = אין
+סוג שנת_לימודים = אין
+סוג תאריך = 20031001, 20030930
+סוג תואר = אין
+
+# Duties and powers attach to the right organs only after commencement
+
+# A loan-term subject and a discretionary subject

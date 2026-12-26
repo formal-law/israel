@@ -1,4 +1,4 @@
 define case1()
-  under "60 Do the ministers have general authority to issue implementation regulations on that subject?" if רשאים_להתקין_תקנות_ביצוע(@שר_האוצר,@שר_החינוך,@20031101)
+  under "60 Do the ministers have general authority to issue implementation regulations on that subject?" if רשאים_להסדיר_עניין_ביצוע_אחר(@שר_האוצר,@שר_החינוך,@טופס60,@20031101)
 define case2()
   under "61 Does the general implementation provision itself oblige them to issue that particular regulation?" if not (חייב_להסדיר(@שר_האוצר,@ביצוע_אחר,@20031101) and חייב_להסדיר(@שר_החינוך,@ביצוע_אחר,@20031101))

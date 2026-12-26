@@ -1,0 +1,2 @@
+define case1()
+  under "14 (disputed) Does the Israeli term satisfy the location requirement for a loan for that year?" if לומד_במקום_מזכה(@רישום14,@20050930)

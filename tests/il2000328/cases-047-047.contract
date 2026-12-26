@@ -1,0 +1,2 @@
+define case1()
+  under "47 Does section 2(a) permit consideration of the additional factor?" if רשאי_לשקול_גם(@שר_האוצר,@נוסח47,@עלות_הקורס,@20031101)

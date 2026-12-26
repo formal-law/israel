@@ -1,0 +1,4 @@
+define case1()
+  under "Same joint enrollment, amounts at the annual limit" if זכאי_לסכום(@טל,@א,@20041101,@5000) and זכאי_לסכום(@טל,@ב,@20041101,@5000)
+define case2()
+  under "Same joint enrollment, amounts at the annual limit (2)" if not (חריגה_שנתית(@ב,@20041101))

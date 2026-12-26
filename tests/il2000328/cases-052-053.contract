@@ -1,4 +1,4 @@
 define case1()
-  under "52 May the Finance Minister include that additional repayment term?" if רשאי_לקבוע_תנאי_הלוואה(@שר_האוצר,@הודעה52,@20031101)
+  under "52 May the Finance Minister include that additional repayment term?" if רשאי_לקבוע_תנאי_בנושא(@שר_האוצר,@הודעה52,@תנאי_קשור_אחר,@20031101)
 define case2()
   under "53 Has the Finance Minister met the approval requirements for setting the rate?" if not (רשאי_לקבוע_תנאי_הלוואה(@שר_האוצר,@ריבית53,@20031101))

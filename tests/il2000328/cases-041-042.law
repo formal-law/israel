@@ -7,17 +7,18 @@
 סוג מוסד = אין
 סוג משך = 4
 סוג נוסח = תקופה41, תקופה42
+סוג שיקול = אין
 סוג שנת_לימודים = אין
-סוג תאריך = 20031101
+סוג תאריך = 20031030, 20031201, 20031101
 סוג תואר = אין
 
 # 41
-# Use the default date for the undated ministerial decision. Procedure is recorded at adoption.
+# Use the default decision date and representative procedural dates preserving the stated order.
 # Consultation took place a month after adoption.
 כן עוסק_בנושא(תקופה41,תקופה_אחרת)
 לא בתקנות(תקופה41)
-כן הסכמת_שר_החינוך(תקופה41,20031101)
-לא התייעצות_עם_המועצה_להשכלה_גבוהה(תקופה41,20031101)
+כן נתן_שר_החינוך_הסכמה(תקופה41,20031030)
+כן נועץ_במועצה(תקופה41,20031201,עמדה_לא_ידועה)
 לא אישור_ועדת_החינוך_והתרבות_של_הכנסת(תקופה41,20031101)
 כן קבע(שר_האוצר,תקופה41,20031101)
 כן נשקל_סוג_התואר(תקופה41)
@@ -25,14 +26,16 @@
 כן אורך_תקופה_אחרת(תקופה41,4)
 
 # 42
-# Use the default date for the undated ministerial decision. Procedure is recorded at adoption.
+# Use the default decision date and representative procedural dates preserving the stated order.
 # The Council supported the period.
 כן עוסק_בנושא(תקופה42,תקופה_אחרת)
 לא בתקנות(תקופה42)
 לא הסכמת_שר_החינוך(תקופה42,20031101)
-כן התייעצות_עם_המועצה_להשכלה_גבוהה(תקופה42,20031101)
+כן נועץ_במועצה(תקופה42,20031030,תמיכה)
 לא אישור_ועדת_החינוך_והתרבות_של_הכנסת(תקופה42,20031101)
 כן קבע(שר_האוצר,תקופה42,20031101)
 כן נשקל_סוג_התואר(תקופה42)
 לא נשקל_סוג_המוסד(תקופה42)
 כן אורך_תקופה_אחרת(תקופה42,4)
+
+# Later consultation cannot establish compliance on the decision date
