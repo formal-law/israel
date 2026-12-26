@@ -1,0 +1,6 @@
+define case1()
+  under "The second half of a six-month contract starts on April 1" if מחצית_שניה(@דפוס,@20240701) and דמי_הודעה_לפי_הספר(@מוקדמת,@דפוס,@20240701,@300)
+define case2()
+  under "The second half of a six-month contract starts on April 1 (2)" if not (חצי_שנה(@דפוס,@20240701) or רווח_בבסיס_ההודעה(@דפוס,@לפני,@100) or חסר_ספר(@דפוס,@20240701))
+define case3()
+  under "The second half of a six-month contract starts on April 1 (3)" if across some record (רשאי_לשנות_דמי_הודעה(@מוקדמת,@20240701)) and across some record (not (רשאי_לשנות_דמי_הודעה(@מוקדמת,@20240701)))

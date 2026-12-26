@@ -1,15 +1,24 @@
-# חוק חוזה סוכנות (סוכן מסחרי וספק)
+# Commercial Agency Contract Law (Commercial Agent and Supplier), 2012
+
+This is a first approximation by a language model. The 62 checks in eight records are author checks only. No lawyer has reviewed the text, model or tests.
 
 [Gazette 2338, pp. 174–175](https://fs.knesset.gov.il/18/law/18_lsr_300949.pdf).
 Transcription adapted from [Hebrew Wikisource contributors](https://he.wikisource.org/w/index.php?title=חוק_חוזה_סוכנות_(סוכן_מסחרי_וספק)&oldid=970549)
 ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)).
-The start date uses sixty days from publication. The assessment date and
-month ordinal are separate findings. For renewed contracts count from the
-original start. Supply notice compliance, reasonable duration, judicial
-findings and causation explicitly. The model selects the averaging period,
-cap and compensation rule. Review partial years, profit attribution, actual
-amounts and judicial variations separately.
 
-## Second reading
+Two examples at revision `1a55bdb5` informed the model. Refrigerator safety helped separate the standing relationship from a notice, order or termination. Military rescue helped link the agent's contribution during the contract to later benefits from that same transaction. Both examples had two clean model readings and no legal review.
 
-26 checks. One dated contract with ordered agent, supplier and product. Closed role ledger distinguishes authorization, marketing and purchase objective. §5 ties agent causation and later supplier benefit to one new deal or business increase. Judicial discretion open. Test both sides of notice tiers including ordinal zero, commencement equality, one-year eligibility, 36-month averaging and 144-month cap. Independent transaction fails Fruit. Strict cap fails Cap. Existing compliance and profit findings remain inputs, no partial-year calculation.
+## Reading and limits
+
+- **§§1–3.** Match occupation, purchase objective, marketing, manufacture or both rights, and continuing authority to the same parties and goods. Either trademark registration status works. Loyalty runs both ways while the agency is in force. Use one contract per continuous relationship with stable roles, consideration and exclusions. Marketing, rights and occupations are stable across the record. A separate employment agreement has its own ID. Changes of status within an agency, transfers and gaps in service need further treatment.
+- **§4(a), (b), (d).** Count from the original start, including after an expired fixed term continues without a new end date. Test writing, reasonable advance time and the minimum at delivery. Use the latest agreed period per party then in force, in whole months up to 36. Assume binding terms. The supplier must also meet any longer agent period. The rules flag an unequal term and do not decide contractual remedies. See [extension](extension.facts), [years](years.facts) and [amounts](amounts.facts).
+- **§4(c).** Only the supplier can order an immediate stop, after either party's notice. Assume immediate compliance. Show accrual of the payment duty and calculate the statutory amount where actual termination matches the notice. Use daily profit in the final six months or, under one year, the second half of the term. Include the six-month boundary in the calendar or check the missing-date warning. For an odd number of days a dated profit counts from the start of its day. Special reasons, a just and proper finding and consideration of changes in the market or industry govern judicial variation. See [short](short.facts).
+- **§5.** Record the actual end independently of notice. A party must end the contract after at least a year. Match a new customer deal or significant existing business growth to the agent's effective contribution during the term. Benefits must arise after the end and by the assessment date. Lawful cancellation by the supplier for the agent's breach defeats this entitlement. See [termination](termination.facts). Once eligible, count attributable profit from all qualifying contributions over the shorter of the term and three years, without a second continuing-benefit test for each profit line. A court may reduce or deny payment on its own finding for that outcome.
+- **§§4–5 records.** Use complete closed lists, separate IDs for each delivery, transaction and profit entry, and dated events. Use varying rows for disputed events. Omitted open findings await evidence. Dates use the shared calendar. Contract and notice intervals include the start and exclude the end. Intra-day order is outside scope. Amount checks require a certified complete ledger of nonnegative net profits in one unit, with each attributable line linked to its transaction. Missing books have a separate warning. The rules check exact proposed amounts before judicial adjustment. No rounding, losses, court awards or outstanding balances are computed. A partial month in a §5 averaging window shorter than three years is flagged and no book amount is established.
+- **§§6–9.** Assess each departure separately for benefit to the agent, including before performance. Other law is preserved and the Justice Minister administers the Act. The model does not apply outside law. Count sixty days from publication on 27 February 2012. Apply the Act from 27 April to ongoing contracts, counting earlier service. See [agency](agency.facts).
+
+## Questions for review
+
+1. **§4(c)(1).** A timely oral notice reaches the other party. Does delivery alone support the supplier's stop order, or must the notice satisfy §4(a)? [Notice](notice.facts) requires compliance. Check how a defective notice affects incidental powers, a question shared with other notice laws.
+2. **§4(c)(1)–(2).** The agent works October of an October–December notice then stops on order. At ten units a day [amounts](amounts.facts) gives 920 for the literal full period. Limiting the formula to the interruption in paragraph (1) gives 610. Check whether that paragraph changes the multiplier. The conflict is specific to this wording.
+3. **§5(b).** At 143 months [cap](cap.facts) uses eleven completed years. Prorating gives 11 and 11/12 monthly means, counting years begun gives twelve. Check treatment of a partial service year in per-year compensation provisions before transferring this choice.
