@@ -1,0 +1,4 @@
+# Only the original 2000 end from orders.json is in this partial record.
+type שנה = 2000, 2005
+type גבול = 200010220100
+yes סיום(2000,200010220100)

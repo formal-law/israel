@@ -1,3 +1,10 @@
-yes מבוסס_על_זמן_אטומי()
-yes מותאם_לתנועת_כדור_הארץ()
-yes נקבע_במעבדה_הלאומית_לפיסיקה()
+# Two otherwise identical scales. Only one is determined at the national laboratory.
+type סולם = local, remote
+yes בסיס_זמן_מקובל_בעולם(local)
+yes מבוסס_על_קצב_הזמן_האטומי(local)
+yes מותאם_לתנועת_כדור_הארץ(local)
+yes נקבע_במלפ(local)
+yes בסיס_זמן_מקובל_בעולם(remote)
+yes מבוסס_על_קצב_הזמן_האטומי(remote)
+yes מותאם_לתנועת_כדור_הארץ(remote)
+no נקבע_במלפ(remote)

@@ -1,0 +1,7 @@
+# Historical observations without a proposed plan.
+type תכנית = unused
+type מועד = 199203190000
+type תאריך = 19920319
+type שנה = 1992
+type מספר_יום = 33682
+yes מספרו_בלוח(19920319,33682)

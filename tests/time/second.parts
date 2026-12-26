@@ -1,0 +1,6 @@
+book ../../publications/2012-11-15-2386-0031/files/חוק-קביעת-הזמן/rules.law as זמן lexicon ../../../hereby/lexicons/he.txt
+book ../shared/calendar/clock.law as לוח
+include ../shared/calendar/week.parts
+record utc.law as זמן
+record second.law as לוח
+book second-observations.law

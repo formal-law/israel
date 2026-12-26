@@ -1,11 +1,16 @@
-# A case may provide just one boundary. Unprovided dates remain unresolved.
-input התחלה(לוח.רגע) closed
-input סיום(לוח.רגע) closed
-define תחילה_ידועה()
-  under "One start" if count t:לוח.רגע (התחלה(t)) = 1
-define סוף_ידוע()
-  under "One end" if count t:לוח.רגע (סיום(t)) = 1
-define התחיל(t:לוח.רגע) when תחילה_ידועה()
-  under "Ordered start reached" for s:לוח.רגע if התחלה(s) and t >= s
-define הסתיים(t:לוח.רגע) when סוף_ידוע()
-  under "Ordered end reached" for e:לוח.רגע if סיום(e) and t >= e
+# Each order supplies a start, an end or both on the fixed UTC+2 clock.
+# A missing or ambiguous boundary leaves its own side of the comparison open.
+unit שנה = 1
+unit גבול = 1
+input התחלה(שנה,גבול) closed
+input סיום(שנה,גבול) closed
+define באותה_שנה(t:לוח.רגע,y:שנה)
+  under "Query season" if t >= y * 100000000 and t < y * 100000000 + 100000000
+define תחילה_ידועה(t:לוח.רגע)
+  under "One start this season" for y:שנה if באותה_שנה(t,y) and count s:גבול (התחלה(y,s)) = 1
+define סוף_ידוע(t:לוח.רגע)
+  under "One end this season" for y:שנה if באותה_שנה(t,y) and count e:גבול (סיום(y,e)) = 1
+define התחיל(t:לוח.רגע) when תחילה_ידועה(t)
+  under "Ordered start reached" for y:שנה if באותה_שנה(t,y) and some s:גבול (התחלה(y,s) and t >= s)
+define הסתיים(t:לוח.רגע) when סוף_ידוע(t)
+  under "Ordered end reached" for y:שנה if באותה_שנה(t,y) and some e:גבול (סיום(y,e) and t >= e)

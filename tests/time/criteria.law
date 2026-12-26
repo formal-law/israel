@@ -1,13 +1,39 @@
-# Hypothetical proposal near each of the three limits. Kept independent of
-# the effective dates in an order, whose validity is a separate question.
-type ימים = 149, 150
-type שנים = 2, 3
-type חודשים = 5, 6
-vary ימי_הקדמה(149) = not enoughDays
-vary ימי_הקדמה(150) = enoughDays
-vary תקופה_מראש(2) = not enoughYears
-vary תקופה_מראש(3) = enoughYears
-vary שינוי_מראש(5) = not enoughMonths
-vary שינוי_מראש(6) = enoughMonths
-vary קבע_שר_הפנים() = minister
-vary בתיאום_עם_הוועדה() = coordinated
+# A first determination in 1992, proposed changes to its first autumn date in 1993.
+type תכנית = actual, later
+type מועד = 199203180900, 199203190900, 199205010900, 199205010901, 199301290859, 199301290900, 199301300900, 199302280900, 200503060000
+type תאריך = 19930129, 19930130, 19930228, 19930301, 19930728, 19930729, 19930801, 19940301, 19940729, 19950301, 19950729
+type שנה = 1993, 1994, 1995
+type מספר_יום = 33998, 33999, 34028, 34029, 34178, 34179, 34182, 34394, 34544, 34759, 34909
+yes מספרו_בלוח(19930129,33998)
+yes מספרו_בלוח(19930130,33999)
+yes מספרו_בלוח(19930228,34028)
+yes מספרו_בלוח(19930301,34029)
+yes מספרו_בלוח(19930728,34178)
+yes מספרו_בלוח(19930729,34179)
+yes מספרו_בלוח(19930801,34182)
+yes מספרו_בלוח(19940301,34394)
+yes מספרו_בלוח(19940729,34544)
+yes מספרו_בלוח(19950301,34759)
+yes מספרו_בלוח(19950729,34909)
+
+# Three March 1 to July 29 seasons of 150 days. Vary the first by a day and the total by a year.
+yes פתיחה(actual,19930301)
+vary חזרה(actual,19930728) = not enoughDays
+vary חזרה(actual,19930729) = enoughDays
+yes פתיחה(actual,19940301)
+yes חזרה(actual,19940729)
+vary פתיחה(actual,19950301) = enoughYears
+vary חזרה(actual,19950729) = enoughYears
+yes פתיחה(later,19930301)
+yes חזרה(later,19930801)
+yes פתיחה(later,19940301)
+yes חזרה(later,19940729)
+yes פתיחה(later,19950301)
+yes חזרה(later,19950729)
+
+yes תיאם(שר_הפנים,ועדה_אחרת,actual,199203190900)
+yes תיאם(שר_אחר,ועדת_הפנים_ואיכות_הסביבה_של_הכנסת,actual,199203190900)
+vary תיאם(שר_הפנים,ועדת_הפנים_ואיכות_הסביבה_של_הכנסת,actual,199205010901) = coordinated
+vary קבע(שר_הפנים,actual,199205010901) = minister
+vary קבע(שר_אחר,actual,199205010901) = not minister
+vary תיאם(שר_הפנים,ועדת_הפנים_ואיכות_הסביבה_של_הכנסת,later,199301290900) = coordinatedChange

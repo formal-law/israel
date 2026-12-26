@@ -1,0 +1,16 @@
+type זמן.שנה = 2005, 2010, 2012
+input covered(לוח.רגע) closed
+input summer(לוח.רגע) closed
+yes covered(200503060000)
+yes covered(200504010159)
+yes covered(200504010200)
+yes summer(200504010200)
+yes covered(201003260159)
+yes covered(201003260200)
+yes summer(201003260200)
+yes covered(201004020159)
+yes summer(201004020159)
+yes covered(201009120059)
+yes summer(201009120059)
+yes covered(201009120100)
+yes covered(201211142359)

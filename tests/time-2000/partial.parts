@@ -1,0 +1,12 @@
+book ../../publications/1992-03-19-1389-0137/files/חוק-קביעת-הזמן/rules.law as זמן lexicon ../../../hereby/lexicons/he.txt
+book ../shared/calendar/clock.law as לוח
+book ../../publications/1997-03-06-1613-0078/files/חוק-קביעת-הזמן-הוראת-שעה-1997/rules.law as ז97 lexicon ../../../hereby/lexicons/he.txt
+book ../../publications/2000-07-28-1748-0249/files/חוק-קביעת-הזמן-הוראת-שעה-2000/rules.law as ס00 lexicon ../../../hereby/lexicons/he.txt
+record ../time/utc.law as זמן
+record ../time/no-plan.law as זמן
+book ../time/order.law as צו
+record partial.law as צו
+interpretation ../time/precedence00.law as זמן
+supply זמן.החלה_ההקדמה
+supply זמן.הסתיימה_ההקדמה
+record instants.law as לוח

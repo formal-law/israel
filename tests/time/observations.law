@@ -1,4 +1,16 @@
+type זמן.שנה = 2013, 2014
+input covered(לוח.רגע) closed
 input summer(לוח.רגע) closed
-yes summer(201303290200)
+yes covered(201307110000)
+yes summer(201307110000)
+yes covered(201310060100)
 yes summer(201310060100)
+yes covered(201310270059)
 yes summer(201310270059)
+yes covered(201310270100)
+yes covered(201403280159)
+yes covered(201403280200)
+yes summer(201403280200)
+yes covered(201410260059)
+yes summer(201410260059)
+yes covered(201410260100)

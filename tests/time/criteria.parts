@@ -1,0 +1,5 @@
+book ../../publications/1992-03-19-1389-0137/files/חוק-קביעת-הזמן/rules.law as זמן lexicon ../../../hereby/lexicons/he.txt
+book ../shared/calendar/clock.law as לוח
+record utc.law as זמן
+record criteria.law as זמן
+book query.law

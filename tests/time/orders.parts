@@ -1,0 +1,10 @@
+book ../../publications/1992-03-19-1389-0137/files/חוק-קביעת-הזמן/rules.law as זמן lexicon ../../../hereby/lexicons/he.txt
+book ../shared/calendar/clock.law as לוח
+record utc.law as זמן
+record no-plan.law as זמן
+book order.law as צו
+record source-orders.law as צו
+interpretation orders.law as זמן
+supply זמן.החלה_ההקדמה
+supply זמן.הסתיימה_ההקדמה
+book orders-observations.law

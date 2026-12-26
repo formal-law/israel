@@ -1,0 +1,5 @@
+type לוח.רגע = 199304010000
+define proposed()
+  under "3a-b Sufficient plan and coordination regardless of exercise" if זמן.חזרה(@actual,@19930729) and זמן.פתיחה(@actual,@19950301) and זמן.תיאם(@שר_הפנים,@ועדת_הפנים_ואיכות_הסביבה_של_הכנסת,@actual,@199205010901)
+define made()
+  under "3a-b Requirements of authority and exercise" if proposed() and זמן.קבע(@שר_הפנים,@actual,@199205010901)
