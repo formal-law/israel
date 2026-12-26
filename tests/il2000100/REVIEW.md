@@ -1,15 +1,17 @@
-The 21 May 2018 publication changes the representative in all three separate treaty statutes (il2000098, il2000100, il2000102). Each instrument governs its own amounts and privileges. Signature date, sums due and conformity of instruments with treaty obligations are external facts. The 2018 change is read at publication.
+# Inter-American Development Bank agreement
 
-Gazette https://fs.knesset.gov.il/20/law/20_lsr_501303.pdf
-Consolidated Wikisource revision (CC BY-SA 4.0) https://he.wikisource.org/w/index.php?oldid=2935491
+This is a first approximation by a language model. Author checks only. No lawyer has reviewed it.
 
+[Gazette 2718, p. 664](https://fs.knesset.gov.il/20/law/20_lsr_501303.pdf) and [Wikisource consolidation, CC BY-SA 4.0](https://he.wikisource.org/w/index.php?oldid=2935491). The sole supplied edition includes the amendment. The register gives 9 April 1976 for original publication. With no special commencement in the supplied texts, publication is assumed to start each enactment.
 
-## Scope and checks
+- §1 identifies the Articles establishing this Bank. §2 alone requires signature on behalf of Israel. Use YYYYMMDDnn for ordered instants. Include the first signature even if earlier than the events in question. Missing evidence stays open. Explicitly deny all candidate instants for a known unsigned agreement.
+- §2(1) concerns the amount payable to this Bank for a specific installment at the proposed payment time. Supply the outstanding amount under the treaty, including the effect of prior payments, in consistent units. §2(2) separately tests each note's negotiability, interest, payment on demand, face value and treaty conformity at issue. Neither power establishes performance.
+- §3 assigns membership representation to the Bank of Israel until the 2018 amendment §4 substitutes Finance on 21 May 2018. The offices denote portfolios across changes in personnel. Membership and actual representation are outside the model.
+- §4 tests government authority when consenting. Supply all committee approvals and withdrawals for each exact amendment text, marking disputed acts as varying. A later vote leaves an earlier answer unchanged. No rule establishes that an international amendment took effect.
+- §5 assigns implementation to Finance and permits regulations. Supply all listed subject and role pairs per proposal and any other treaty links. The draft tests subject matter, leaving individual entitlements and any unrelated riders outside scope.
 
-The record is a current-law scenario. Office labels identify institutions or portfolios across changes of incumbent. Representation assigns the Finance Minister the membership function. It does not show anyone performed it. External inputs remain open. Each unknown-evidence contract compares the result to the missing input in every completion.
+The refrigerator example at `1a55bdb5` informed the separate note terms and time of issuance in [payment](payment.facts). Military rescue at the same revision informed the authority, version and approval sequence in [offices](offices.facts). Both examples had two clean model readings, without legal review.
 
-Each statute fixes one institution as payee and one constitutive agreement. Amounts identify sums within a treaty, without distinguishing installments of equal value. Signature by an evaluation time is supplied per treaty and time, including the boundary. The record supplies the chronology externally and the rules do not enforce monotonicity. The timing contrasts apply the consolidated text hypothetically. Regulation topics group the listed institution and officers together and do not decide an individual's entitlement.
+## Questions for review
 
-Only §2 powers start at the moment of signature. Regulations are discretionary. One note denotes one proposed issuance on behalf of the state. Transferability, interest, demand and face value are assessed separately on it. Treaty compliance is supplied for that treaty and note. unknownTerms leaves compliance open.
-
-Compliance refers to the Inter-American Development Bank agreement. Section 4 permits government consent independently of §2. One proposal denotes one exact version. Finance Committee approval concerns the ordered treaty and version pair. Binding approval to the original proposal for all versions failed approval and unknownApproval in a temporary copy.
+- §5. Does a proposal about a director's alternate's privileges need independent evidence linking it to a particular treaty obligation? The express list supports inclusion in [offices](offices.facts). A narrower reading would leave the power unresolved until the treaty basis is supplied. The same issue arises in il2000101 and il2000102.
