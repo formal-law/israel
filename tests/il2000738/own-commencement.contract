@@ -1,0 +1,4 @@
+define case1()
+  under "Original publication boundary" if not (רשאי_לעכב(@שלום_חיפה,@תיק,@צו1,@3))
+define case2()
+  under "Original publication boundary (2)" if רשאי_לעכב_בהחלטה_מנומקת_וקצובה(@שלום_חיפה,@תיק,@תחילה,@מאזן_הנזק,@4)

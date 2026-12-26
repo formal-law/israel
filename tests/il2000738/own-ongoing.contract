@@ -1,0 +1,8 @@
+define case1()
+  under "Work underway before two applications, one of them sufficiently early" if רשאי_לעכב_בהחלטה_מנומקת_וקצובה(@שלום_חיפה,@תיק,@תחילה,@שלום_בית,@5)
+define case2()
+  under "Work underway before two applications, one of them sufficiently early (2)" if not (פעולה_כעת(@מאמץ1,@פנייה1,@2))
+define case3()
+  under "Work underway before two applications, one of them sufficiently early (3)" if פעולה_כעת(@מאמץ1,@פנייה1,@3)
+define case4()
+  under "Work underway before two applications, one of them sufficiently early (4)" if not (פנייה_קודמת(@פנייה2,@תיק))
