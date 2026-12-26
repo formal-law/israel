@@ -1,0 +1,4 @@
+define case1()
+  under "33 Have the sea regulations received the approval required by the Act?" if not (אישור_ועדת_העבודה(@ים33,@1965091001))
+define case2()
+  under "34 Have the river regulations received the approval required by the Act?" if אישור_ועדת_העבודה(@נהר34,@1965091001)

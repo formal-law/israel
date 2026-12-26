@@ -1,0 +1,4 @@
+define case1()
+  under "3 Must Yael be treated as a disabled member of the Israel Defence Forces for that purpose?" if דין_נכה_צבא_הגנה_לישראל(@יעל3,@הצלה3,@פגיעה3,@1965091001)
+define case2()
+  under "4 Must Yael be treated as a disabled member of the Israel Defence Forces when her claim is considered?" if דין_נכה_צבא_הגנה_לישראל(@יעל4,@הצלה4,@פגיעה4,@1965091001)

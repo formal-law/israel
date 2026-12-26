@@ -1,0 +1,4 @@
+define case1()
+  under "8 Must Yael be treated for all purposes as a soldier who fell in battle?" if דין_חייל_שנספה_במערכה(@יעל8,@הצלה8,@1965091001)
+define case2()
+  under "9 Must Yael be treated for all purposes as a soldier who fell in battle?" if not (דין_חייל_שנספה_במערכה(@יעל9,@הצלה9,@1965091001))

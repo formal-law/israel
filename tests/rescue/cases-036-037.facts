@@ -1,0 +1,10 @@
+# 36
+# Use 10 September 1965 for undated post-commencement events.
+סוג מועד = 1965091000
+? ממונה_על_הביצוע(@שר_הבטחון,@1965091000)
+
+# 37
+# Use 10 September 1965 for undated post-commencement events.
+סוג מועד = 1965091000
+# The Knesset Labour Committee is the other, non-ministerial authority.
+? ממונה_על_הביצוע(@גורם_אחר,@1965091000)

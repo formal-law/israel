@@ -1,0 +1,6 @@
+define case1()
+  under "30 Has the prescribed method for defining rescue circumstances been followed?" if נקבעו_נסיבות_כדין(@נוסח30,@1965091001)
+define case2()
+  under "31 Has the prescribed method for defining rescue circumstances been followed?" if not (נקבעו_נסיבות_כדין(@נוסח31,@1965091001))
+define case3()
+  under "32 Has the prescribed method for defining rescue circumstances been followed?" if not (נקבעו_נסיבות_כדין(@נוסח32,@1965091001))

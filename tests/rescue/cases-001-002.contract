@@ -1,0 +1,4 @@
+define case1()
+  under "1 Does the Act already confer that power on the Minister?" if not (רשאי_להתקין_תקנות_ביצוע(@שר_הבטחון,@1965073100))
+define case2()
+  under "2 Does the Act already confer that power on the Minister?" if רשאי_להתקין_תקנות_ביצוע(@שר_הבטחון,@1965080100)

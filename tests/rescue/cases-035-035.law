@@ -1,0 +1,14 @@
+# Written by tools/cases.py from cases-035-035.facts. Change that file.
+סוג אדם = אין
+סוג מועד = 1965091000, 1965091001
+סוג נוסח = נוסח35
+סוג פגיעה = אין
+סוג פעולה = אין
+
+# 35
+# Use 10 September 1965 for undated post-commencement events.
+# Any approval in question would precede issuance.
+כן קובע_נסיבות_הצלה(נוסח35)
+כן לביצוע_חוק_זה(נוסח35)
+משתנה אישר(ועדת_העבודה_של_הכנסת,נוסח35,1965091000) = approval35
+כן התקין(שר_הבטחון,נוסח35,תקנות,1965091001)

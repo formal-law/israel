@@ -1,0 +1,2 @@
+define case1()
+  under "35 Has the prescribed method for defining rescue circumstances been followed?" if across some record (נקבעו_נסיבות_כדין(@נוסח35,@1965091001)) and across some record (not (נקבעו_נסיבות_כדין(@נוסח35,@1965091001)))

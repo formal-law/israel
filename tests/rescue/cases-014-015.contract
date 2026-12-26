@@ -1,0 +1,4 @@
+define case1()
+  under "14 Has Yael already qualified for treatment as a disabled member of the Israel Defence Forces?" if not (דין_נכה_צבא_הגנה_לישראל(@יעל14,@הצלה14,@פגיעה14,@1965091900))
+define case2()
+  under "15 Has Yael already qualified for treatment as a disabled member of the Israel Defence Forces?" if דין_נכה_צבא_הגנה_לישראל(@יעל15,@הצלה15,@פגיעה15,@1965092001)

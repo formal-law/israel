@@ -1,0 +1,14 @@
+# 38
+# Use 10 September 1965 for undated post-commencement events.
+סוג מועד = 1965091000
+לא קובע_נסיבות_הצלה(רישום38)
+כן לביצוע_חוק_זה(רישום38)
+? רשאי_לקבוע(@שר_הבטחון,@רישום38,@תקנות,@1965091000)
+
+# 39
+# Use 10 September 1965 for undated post-commencement events.
+סוג מועד = 1965091000
+# The Minister of Labour is the other minister.
+לא קובע_נסיבות_הצלה(רישום39)
+כן לביצוע_חוק_זה(רישום39)
+? רשאי_לקבוע(@שר_אחר,@רישום39,@תקנות,@1965091000)

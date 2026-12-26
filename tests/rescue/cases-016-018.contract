@@ -1,0 +1,6 @@
+define case1()
+  under "16 Must Yael be treated as a soldier who fell in battle for that purpose?" if דין_חייל_שנספה_במערכה(@יעל16,@הצלה16,@1965091001)
+define case2()
+  under "17 Must Yael be treated as a soldier who fell in battle under this Act?" if not (דין_חייל_שנספה_במערכה(@יעל17,@הצלה17,@1965091001))
+define case3()
+  under "18 Does her earlier qualification on grounds of disability itself give her the treatment of a soldier who fell in battle?" if not (דין_חייל_שנספה_במערכה(@יעל18,@הצלה18,@1965091002))

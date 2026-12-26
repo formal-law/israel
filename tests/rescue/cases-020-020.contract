@@ -1,0 +1,2 @@
+define case1()
+  under "20 Does Oren qualify for treatment as a soldier who fell in battle?" if דין_חייל_שנספה_במערכה(@אורן20,@הצלתאורן20,@1965091001)

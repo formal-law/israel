@@ -1,0 +1,29 @@
+# Written by tools/cases.py from cases-030-032.facts. Change that file.
+סוג אדם = אין
+סוג מועד = 1965091000, 1965091001
+סוג נוסח = נוסח30, נוסח31, נוסח32
+סוג פגיעה = אין
+סוג פעולה = אין
+
+# 30
+# Use 10 September 1965 for undated post-commencement events.
+כן קובע_נסיבות_הצלה(נוסח30)
+כן לביצוע_חוק_זה(נוסח30)
+כן אישר(ועדת_העבודה_של_הכנסת,נוסח30,1965091000)
+כן התקין(שר_הבטחון,נוסח30,תקנות,1965091001)
+
+# 31
+# Use 10 September 1965 for undated post-commencement events.
+# The Finance Committee is the other approving body.
+כן קובע_נסיבות_הצלה(נוסח31)
+כן לביצוע_חוק_זה(נוסח31)
+כן אישר(גוף_אחר,נוסח31,1965091000)
+כן התקין(שר_הבטחון,נוסח31,תקנות,1965091001)
+
+# 32
+# Use 10 September 1965 for undated post-commencement events.
+# The internal circular is the other means of issuance.
+כן קובע_נסיבות_הצלה(נוסח32)
+כן לביצוע_חוק_זה(נוסח32)
+כן אישר(ועדת_העבודה_של_הכנסת,נוסח32,1965091000)
+כן התקין(שר_הבטחון,נוסח32,דרך_אחרת,1965091001)
