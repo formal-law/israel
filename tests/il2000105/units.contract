@@ -1,0 +1,8 @@
+define case1()
+  under "A campus has elementary grades and a qualifying network kindergarten" if מסלול_לתלמיד(@גיל,@משותף,@20181104)
+define case2()
+  under "A campus has elementary grades and a qualifying network kindergarten (2)" if not (מסלול_לתלמיד(@יעל,@משותף,@20181104))
+define case3()
+  under "A campus has elementary grades and a qualifying network kindergarten (3)" if across some record (מסלול_לתלמיד(@טל,@משותף,@20181104)) and across some record (not (מסלול_לתלמיד(@טל,@משותף,@20181104)))
+define case4()
+  under "The network route still depends on weekly hours" if across some record (יום_מזכה(@משותף,@20181105)) and across some record (not (יום_מזכה(@משותף,@20181105)))
