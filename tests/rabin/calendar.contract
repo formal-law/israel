@@ -1,0 +1,8 @@
+define case1()
+  under "Hypothetical Saturday branch only, no claim about Hebrew calendar feasibility" if יום_זיכרון_ממלכתי(@20201029)
+define case2()
+  under "Hypothetical Saturday branch only, no claim about Hebrew calendar feasibility (2)" if not (יום_זיכרון_ממלכתי(@20201030) or יום_זיכרון_ממלכתי(@20201031))
+define case3()
+  under "Missing weekday and missing Thursday" if across some record (יום_זיכרון_ממלכתי(@20181021)) and across some record (not (יום_זיכרון_ממלכתי(@20181021)))
+define case4()
+  under "Missing weekday and missing Thursday (2)" if חסר_מועד_בלוח(@1999)
