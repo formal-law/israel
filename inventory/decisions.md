@@ -87,6 +87,7 @@ including where they differ from a provisional recommendation. These are languag
 | Orders, deadlines and extensions of existing duties | [Justice and public service](questions/remedies.md) |
 | Application to earlier acts and cross-border effects | [Heritage and international relations](questions/relations.md) |
 | Earlier acts, territory and transitional restrictions | [Land use and conduct](questions/jurisdiction.md) |
+| Overlapping claims, review dates and separate decision makers | [Work, property and compensation](questions/payroll.md) |
 
 ## Three comparisons with the preceding rules
 
