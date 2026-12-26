@@ -1,0 +1,8 @@
+define case1()
+  under "Expenses only by ministerial choice in the transition" if החזר_לאוצר(@איגוד,@וועידה,@ציוד,@100,@1981040201) and not תחולה(@וועידה,@תחנות,@1981040201)
+define case2()
+  under "Expenses only by ministerial choice in the transition (2)" if not (החזר_לאוצר(@איגוד,@וועידה,@שכר,@100,@1981040201) or החזר_לאוצר(@איגוד,@וועידה,@שיטור,@100,@1981040201))
+define case3()
+  under "Partial and final credits belong to the same payer and item" if חייב_לשלם_יתרה(@איגוד,@וועידה,@ציוד,@100,@1981040201) and not חייב_לשלם_יתרה(@זר,@וועידה,@ציוד,@100,@1981040201)
+define case4()
+  under "Partial and final credits belong to the same payer and item (2)" if חייב_לשלם_יתרה(@איגוד,@וועידה,@ציוד,@60,@1981040202) and not חייב_לשלם_יתרה(@איגוד,@וועידה,@ציוד,@60,@1981040203)

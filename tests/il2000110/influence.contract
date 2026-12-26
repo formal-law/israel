@@ -1,0 +1,8 @@
+define case1()
+  under "A job offer aimed at a voter and one aimed at a non-voter" if שחיתות(@גל,@עבודה) and not שחיתות(@גל,@אחר)
+define case2()
+  under "Accepting a benefit for another to influence a third person" if שחיתות(@טל,@קבלה) and not שחיתות(@גל,@קבלה)
+define case3()
+  under "Job loss threatened against a third party for a specific vote, compared to turnout generally" if חלופת_עונש(@גל,@פיטורים,@שחיתות,@36,@2500) and not שחיתות(@גל,@כללי)
+define case4()
+  under "Job loss threatened against a third party for a specific vote, compared to turnout generally (2)" if across some record (חלופת_עונש(@גל,@עבודה,@שחיתות,@36,@2500)) and across some record (not (חלופת_עונש(@גל,@עבודה,@שחיתות,@36,@2500)))
