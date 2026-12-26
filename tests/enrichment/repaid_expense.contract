@@ -1,0 +1,8 @@
+define case1()
+  under "Partial and then full restitution of a payment made to protect property" if יתרת_שווי(@א,@דן,@רות,@40,@20251102) and סכום_לשיפוי(@הגנה,@דן,@רות,@תשלום,@40,@20251102)
+define case2()
+  under "Partial and then full restitution of a payment made to protect property (2)" if not (סכום_לשיפוי(@הגנה,@דן,@רות,@תשלום,@100,@20251102))
+define case3()
+  under "Partial and then full restitution of a payment made to protect property (3)" if not (חייב_לשפות(@הגנה,@דן,@רות,@תשלום,@20251103) or חובת_השבה(@א,@דן,@רות,@20251103))
+define case4()
+  under "A different expense for the same rescue is still due" if סכום_לשיפוי(@הגנה,@דן,@רות,@נסיעה,@100,@20251103)

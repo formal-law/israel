@@ -1,0 +1,8 @@
+define case1()
+  under "The asset is found after 99 of 100 was paid. Keep the payment record when the remedy changes." if יתרת_שווי(@א,@דן,@רות,@1,@20251102)
+define case2()
+  under "The asset is found after 99 of 100 was paid. Keep the payment record when the remedy changes. (2)" if not (סולקה_חובת_השווי(@א,@20251103) or חייב_לשלם_שווי(@א,@דן,@רות,@20251103))
+define case3()
+  under "The asset is found after 99 of 100 was paid. Keep the payment record when the remedy changes. (3)" if חייב_להשיב_בעין(@א,@דן,@רות,@20251103) and סך_ששולם_על_חשבון_השווי(@א,@דן,@רות,@99,@20251103)
+define case4()
+  under "The asset is found after 99 of 100 was paid. Keep the payment record when the remedy changes. (4)" if not (סך_ששולם_על_חשבון_השווי(@א,@דן,@רות,@100,@20251103) or סך_ששולם_על_חשבון_השווי(@א,@דן,@רון,@99,@20251103))

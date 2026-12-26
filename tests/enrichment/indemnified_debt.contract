@@ -1,0 +1,8 @@
+define case1()
+  under "The payer of another's debt was indemnified as a rescuer for that same expense" if יתרת_שווי(@א,@דן,@רות,@100,@20251101) and חייב_לשפות(@הגנה,@דן,@רות,@תשלום,@20251101)
+define case2()
+  under "The payer of another's debt was indemnified as a rescuer for that same expense (2)" if not (חובת_השבה(@א,@דן,@רות,@20251102) or חייב_לשפות(@הגנה,@דן,@רות,@תשלום,@20251102))
+define case3()
+  under "The payer of another's debt was indemnified as a rescuer for that same expense (3)" if הפורע_שופה(@א,@רות,@20251102)
+define case4()
+  under "Separate debt of the same amount, same day, same people" if יתרת_שווי(@ב,@דן,@רות,@100,@20251102)

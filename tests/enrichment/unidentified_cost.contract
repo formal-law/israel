@@ -1,0 +1,4 @@
+define case1()
+  under "Matching people, dates and amounts do not establish the identity of the outlay" if across some record (חייב_לשפות(@הגנה,@דן,@רות,@תשלום,@20251102)) and across some record (not (חייב_לשפות(@הגנה,@דן,@רות,@תשלום,@20251102)))
+define case2()
+  under "Matching people, dates and amounts do not establish the identity of the outlay (2)" if across some record (סכום_לשיפוי(@הגנה,@דן,@רות,@תשלום,@100,@20251102)) and across some record (not (סכום_לשיפוי(@הגנה,@דן,@רות,@תשלום,@100,@20251102)))
