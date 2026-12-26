@@ -1,0 +1,4 @@
+define case1()
+  under "Original commencement with a separate day for removal by the ministers" if not תחילה(@1996033199) and מעבר(@שמן,@קביעה,@1996040100) and חיוב_שנתי(@גל,@שמן,@1996040100) and רשאי_לבקש_גריעה(@גל,@שמן,@1996040100) and not מעבר(@שמן,@קביעה,@1996040101)
+define case2()
+  under "Newspaper commencement followed by the authoritative Gazette text" if פרסום_מוקדם(@צו,@19960401) and פרק_ו(@גל,@שמן,@1996040101) and הגנת_עיתון(@גל,@צו,@מכר) and not נוסח_רשומות_מחייב(@צו,@1996040101) and נוסח_רשומות_מחייב(@צו,@1996040200)

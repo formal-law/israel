@@ -1,0 +1,2 @@
+define case1()
+  under "Appeal time runs from notice to the applicant, despite an earlier decision" if זכות_ערר(@גל,@שיטה,@מתכונת_מפקח,@2024060399) and not זכות_ערר(@גל,@שיטה,@מתכונת_מפקח,@2024060400) and not זכות_ערר(@טל,@שיטה,@מתכונת_מפקח,@2024060399)

@@ -1,0 +1,4 @@
+define case1()
+  under "Publication of default activates a restriction on the named defaulter" if חובת_פרסום_מחדל(@גל,@טיפול,@שנתי,@2025010201) and not חובת_פרסום_מחדל(@חן,@טיפול,@שנתי,@2025010201) and not פרק_ו(@גל,@טיפול,@2025010201)
+define case2()
+  under "Publication of default activates a restriction on the named defaulter (2)" if חייב_בקשה_מנומקת(@גל,@טיפול,@2025010202) and איסור_הקפאה(@גל,@טיפול,@76,@2025010202) and not איסור_הקפאה(@גל,@טיפול,@75,@2025010202) and not פרק_ו(@חן,@טיפול,@2025010202)

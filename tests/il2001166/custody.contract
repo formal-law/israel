@@ -1,0 +1,4 @@
+define case1()
+  under "A seizure from August 31 reaches the end of February and is returned later in the day" if חובת_השבה(@חן,@גל,@ספר,@2024022999) and not איחור_בהשבה(@חן,@גל,@ספר,@2024022999) and איחור_בהשבה(@חן,@גל,@ספר,@2024030101) and not איחור_בהשבה(@חן,@גל,@ספר,@2024030102)
+define case2()
+  under "An indictment does not displace the duty for a different document" if תחולת_פקודת_חיפוש(@ספר,@2023083102) and not תחולת_פקודת_חיפוש(@קבלה,@2023083102) and not חובת_השבה(@חן,@גל,@קבלה,@2024022999)

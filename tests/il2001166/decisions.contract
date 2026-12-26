@@ -1,0 +1,6 @@
+define case1()
+  under "A timely details request pushes the deadline beyond day thirty" if קצה_בדיקה(@יוקר,@20240213) and not קצה_בדיקה(@יוקר,@20240212) and קצה_הדיון(@יוקר,@20240221)
+define case2()
+  under "Approval after committee silence is distinct from the inspector's permit" if אישור_למחרת(@יוקר,@20240222) and not אישור_למחרת(@יוקר,@20240221) and חובה_לתת_היתר(@יוקר,@5,@2024022201)
+define case3()
+  under "Approval after committee silence is distinct from the inspector's permit (2)" if אסור_עד_היתר(@יוקר,@2024022201) and not אסור_עד_היתר(@יוקר,@2024022202) and not חובה_לתת_היתר(@יוקר,@5,@2024022202)

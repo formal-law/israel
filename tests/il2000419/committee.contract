@@ -1,0 +1,4 @@
+define case1()
+  under "A nine-member board drawn from the required council seats" if השר_רשאי_למנות_ועד(@ראש_הממשלה,@נכון,@2024010100)
+define case2()
+  under "A nine-member board drawn from the required council seats (2)" if not (השר_רשאי_למנות_ועד(@ראש_הממשלה,@מורחב,@2024010100))

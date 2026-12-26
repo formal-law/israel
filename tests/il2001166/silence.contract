@@ -1,0 +1,8 @@
+define case1()
+  under "Three requests for the same seller under the transition to chapter VI" if קצה_בדיקה(@אחת,@20240212) and not קצה_בדיקה(@אחת,@20240211) and not היתר_בשתיקה(@אחת,@5,@105,@2024021299)
+define case2()
+  under "Three requests for the same seller under the transition to chapter VI (2)" if היתר_בשתיקה(@אחת,@5,@105,@2024021300) and מחיר_קובע(@חן,@לחם,@105,@2024021300)
+define case3()
+  under "A timely referral blocks the permit, an unresolved notice leaves the result open" if אסור_עד_היתר(@אחרת,@2024021300) and not היתר_בשתיקה(@אחרת,@5,@105,@2024021300)
+define case4()
+  under "A timely referral blocks the permit, an unresolved notice leaves the result open (2)" if across some record (היתר_בשתיקה(@חסרה,@5,@105,@2024021300)) and across some record (not (היתר_בשתיקה(@חסרה,@5,@105,@2024021300)))

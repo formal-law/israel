@@ -1,0 +1,2 @@
+define case1()
+  under "An existing covered seller may seek change before applying and a missed deadline triggers forwarding" if רשאי_לבקש_שינוי(@גל,@שמן,@תקרה,@2024090101) and not רשאי_לבקש_שינוי(@חן,@שמן,@תקרה,@2024090101) and חובת_העברת_שינוי(@בחינה,@2024090201) and חובה_להביא_בקשה_לשרים(@בחינה,@2024111900) and not חובה_להביא_בקשה_לשרים(@בחינה,@2024111899)

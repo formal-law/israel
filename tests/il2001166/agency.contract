@@ -1,0 +1,4 @@
+define case1()
+  under "The worker proves instructions from only one of two principals" if הגנת_עובד(@חן,@דן,@פרטים) and not הגנת_עובד(@חן,@רן,@פרטים) and שנת_מאסר_למעביד_ללא_הוכחת_אשם(@דן,@חן,@פרטים) and not שנת_מאסר_למעביד_ללא_הוכחת_אשם(@רן,@חן,@פרטים)
+define case2()
+  under "A service notice falls within the false-report provision but a goods notice does not" if מאסר_נקוב(@חן,@שירות,@36) and not מאסר_נקוב(@חן,@מוצר,@36) and not חלופת_קנס_לפי_חוק_העונשין(@חן,@שירות)

@@ -1,0 +1,4 @@
+define case1()
+  under "Prior fixed cap outranks later permission and a smaller new article scales by weight" if מחיר_קובע(@גל,@שמן,@100,@2020050102) and not מחיר_קובע(@גל,@שמן,@110,@2020050102) and מחיר_לחדש(@גל,@קטן,@50,@2020050102) and not מחיר_לחדש(@גל,@קטן,@100,@2020050102) and חייב_בתיאור_ומחירים(@גל,@קטן,@2020050102)
+define case2()
+  under "An upstream increase cannot be exceeded downstream" if שרשור(@מאוחר,@גל,@שמן,@10,@2020050102) and not שרשור(@מאוחר,@גל,@שמן,@11,@2020050102)

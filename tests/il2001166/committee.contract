@@ -1,0 +1,8 @@
+define case1()
+  under "Two representatives suffice for quorum, the denominator on two unanimous votes is disputed" if הרכב_מחירים(@מועט) and מניין_חוקי(@מועט)
+define case2()
+  under "Two representatives suffice for quorum, the denominator on two unanimous votes is disputed (2)" if across some record (החלטת_מחירים(@מועט)) and across some record (not (החלטת_מחירים(@מועט)))
+define case3()
+  under "A tie sets the highest minimum-price proposal" if החלטת_מחירים(@מלא) and not החלטת_מחירים(@תיקו) and אין_רוב(@תיקו)
+define case4()
+  under "A tie sets the highest minimum-price proposal (2)" if הצעת_הוועדה(@רצפה,@תיקו,@40) and not הצעת_הוועדה(@רצפה,@תיקו,@30)

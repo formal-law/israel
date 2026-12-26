@@ -1,0 +1,4 @@
+define case1()
+  under "A personal cap takes effect on delivery before one of two offers that day" if הפרת_מחיר(@דן,@מאוחר) and not הפרת_מחיר(@דן,@מוקדם) and מאסר_נקוב(@דן,@מאוחר,@36) and חלופת_קנס_לפי_חוק_העונשין(@דן,@מאוחר) and עוולה_והחלת_הגנת_הצרכן(@דן,@מאוחר)
+define case2()
+  under "A price at the cap with worse credit terms and a buyer paying the cap" if הפרת_מחיר(@דן,@חוזה) and תשלום_מוגן(@חן,@חוזה,@2020020103) and אין_תביעה_להפרש(@חן,@חוזה,@2020020103) and not תשלום_מוגן(@חן,@חוזה,@2020020102) and not תשלום_מוגן(@דן,@חוזה,@2020020103)
