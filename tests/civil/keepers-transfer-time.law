@@ -1,0 +1,36 @@
+# Written by tools/cases.py from keepers-transfer-time.facts. Change that file.
+סוג אדם = dan, ruth, noa, avi
+סוג הוצאה = אין
+סוג חוב = אין
+סוג מלון = אין
+סוג נזק = harm, early, late
+סוג נכס = car
+סוג עניין = שמירה, אחריות, תביעה, השבה, פעולה, שיפוי, עכבון, קיזוז
+סוג פיצוי = אין
+סוג פעולה = אין
+סוג תאריך = 20200101, 20200110, 20200115
+
+# 3,11 The refusal preceded the unauthorized transfer
+כן מחזיק_כדין(dan,car)
+כן מחזיק_בשביל(dan,car,ruth)
+כן תמורה(dan,car)
+כן לשמירה_אישית(dan,car)
+כן תחילת_השמירה(dan,car,20200101)
+כן זכאי_להחזיר(dan,car,20200110)
+כן עשה_להחזרה(dan,car,ruth,20200110)
+כן לא_קיבל(ruth,car,dan,20200110)
+כן מסר(dan,car,noa,20200110)
+כן מסירה_אחרי_סירוב(dan,ruth,car,noa,20200110)
+כן אבדן_או_נזק(harm,car)
+כן אירע(harm,20200115)
+כן אבדן_או_נזק(early,car)
+כן אירע(early,20200110)
+כן לפני_המסירה_אל(noa,early)
+כן אבדן_או_נזק(late,car)
+כן אירע(late,20200110)
+
+# 3,11 A different owner refused only after the transfer
+כן מחזיק_בשביל(dan,car,avi)
+כן עשה_להחזרה(dan,car,avi,20200110)
+כן לא_קיבל(avi,car,dan,20200110)
+כן לפני_הסירוב(dan,avi,late)

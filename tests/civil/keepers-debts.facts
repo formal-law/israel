@@ -28,3 +28,7 @@
 כן נכללו_באותה_שמירה(keeper,owner,second,fourth)
 כן כוונה_אחרת(keeper,fourth,קיזוז)
 ? no: ניתנים_לקיזוז(@fee,@loss,@owner,@keeper)
+
+## 9 Lien for the same deposit on a second parcel
+? yes: עכבון(@keeper,@second,@fee,@20240101)
+? no: עכבון(@keeper,@third,@fee,@20240101)

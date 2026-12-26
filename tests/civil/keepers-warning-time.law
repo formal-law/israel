@@ -1,0 +1,36 @@
+# Written by tools/cases.py from keepers-warning-time.facts. Change that file.
+סוג אדם = dan, ruth
+סוג הוצאה = אין
+סוג חוב = אין
+סוג מלון = אין
+סוג נזק = harm, other, miss
+סוג נכס = car, bike
+סוג עניין = שמירה, אחריות, תביעה, השבה, פעולה, שיפוי, עכבון, קיזוז
+סוג פיצוי = אין
+סוג פעולה = אין
+סוג תאריך = 20200101, 20200120, 20200103, 20200110
+
+# 2(d) Damage within the reasonable time to notify
+כן מחזיק_כדין(dan,car)
+כן מחזיק_בשביל(dan,car,ruth)
+כן תחילת_השמירה(dan,car,20200101)
+כן אבדן_או_נזק(harm,car)
+כן אירע(harm,20200120)
+כן טרם_חלף_זמן_סביר_להזהיר(dan,ruth,harm)
+כן נודע(dan,harm,20200120)
+כן יכול_למנוע_אילו_ידע(ruth,harm)
+כן אבדן_או_נזק(other,car)
+כן אירע(other,20200120)
+כן נודע(dan,other,20200120)
+כן יכול_למנוע_אילו_ידע(ruth,other)
+
+# 11 The only attempt at return preceded entitlement
+כן מחזיק_כדין(dan,bike)
+כן מחזיק_בשביל(dan,bike,ruth)
+כן תמורה(dan,bike)
+כן תחילת_השמירה(dan,bike,20200101)
+כן עשה_להחזרה(dan,bike,ruth,20200103)
+כן זכאי_להחזיר(dan,bike,20200110)
+כן לא_קיבל(ruth,bike,dan,20200110)
+כן אבדן_או_נזק(miss,bike)
+כן אירע(miss,20200120)

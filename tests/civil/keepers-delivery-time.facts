@@ -1,0 +1,37 @@
+## 3,7 Damage before the evening transfer to a borrower
+סוג עניין = שמירה, אחריות, תביעה, השבה, פעולה, שיפוי, עכבון, קיזוז
+כן מחזיק_כדין(dan,bike)
+כן מחזיק_בשביל(dan,bike,ruth)
+כן תחילת_השמירה(dan,bike,20200101)
+כן לשמירה_אישית(dan,bike)
+כן מסר(dan,bike,noa,20200110)
+כן אבדן_או_נזק(harm,bike)
+כן אירע(harm,20200110)
+כן לפני_המסירה_אל(noa,harm)
+? no: אחראי(@dan,@ruth,@harm)
+כן מחזיק_בשביל(noa,bike,dan)
+כן תחילת_השמירה(noa,bike,20200110)
+כן שימוש_בלי_תמורה(noa,bike)
+כן אחריות_נוספת_כלפי(noa,dan,harm)
+כן זכות_כלפי(noa,refund,insurer,harm)
+? no: אחראי(@noa,@dan,@harm)
+? no: אחראי(@noa,@ruth,@harm)
+? no: רשאי_לתבוע(@dan,@noa,@harm,@refund)
+
+## 3,7 A second loss after the transfer
+כן אבדן_או_נזק(later,bike)
+כן אירע(later,20200110)
+? yes: אחראי(@dan,@ruth,@later)
+? yes: אחראי(@noa,@dan,@later)
+? yes: אחראי(@noa,@ruth,@later)
+
+## 2(d),5 A loss already complete before the handover
+כן נודע(noa,harm,20200110)
+כן יכול_למנוע_אילו_ידע(dan,harm)
+? no: ידע_במהלך_השמירה(@noa,@harm)
+כן אבדן_או_נזק(delayed,bike)
+כן אירע(delayed,20200101)
+כן התממש(delayed,20200110)
+כן התממש_לפני_המסירה_אל(noa,delayed)
+כן זכות_כלפי(noa,cover,insurer,delayed)
+? no: רשאי_לתבוע(@dan,@noa,@delayed,@cover)

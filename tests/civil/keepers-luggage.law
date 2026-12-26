@@ -1,0 +1,37 @@
+# Written by tools/cases.py from keepers-luggage.facts. Change that file.
+סוג אדם = hotelier, guest
+סוג הוצאה = אין
+סוג חוב = bill
+סוג מלון = inn
+סוג נזק = אין
+סוג נכס = suitcase, bag, pack
+סוג עניין = שמירה, אחריות, תביעה, השבה, פעולה, שיפוי, עכבון, קיזוז
+סוג פיצוי = אין
+סוג פעולה = אין
+סוג תאריך = 20200101, 20200105, 20200107, 20200109, 20200106, 20200108, 20200104
+
+# 12(e) An unpaid bill and a suitcase still held on site after checkout
+כן בעלים_של_מלון(hotelier,inn)
+כן ניתן_מקום_לינה(guest,inn,20200101)
+כן תום_האירוח(guest,inn,20200105)
+כן נכס_של(suitcase,guest)
+כן נמצא_במלון(suitcase,inn)
+כן מחזיק_כדין(hotelier,suitcase)
+כן מחזיק_בשביל(hotelier,suitcase,guest)
+כן תחילת_השמירה(hotelier,suitcase,20200101)
+כן חייב_עקב_אירוח(guest,hotelier,bill,inn)
+כן הוצא_מהמלון(suitcase,inn,20200107)
+כן הוחזר_למלון(suitcase,inn,20200109)
+
+# 12(e) Ordinary luggage delivered to reception and returned after checkout
+כן נכס_של(bag,guest)
+כן נמצא_במלון(bag,inn)
+כן תחילת_השמירה(hotelier,bag,20200101)
+כן מסר(guest,bag,hotelier,20200104)
+כן מסר(hotelier,bag,guest,20200107)
+
+# 12(e) A bag taken out on the last lodging day
+כן נכס_של(pack,guest)
+כן נמצא_במלון(pack,inn)
+כן תחילת_השמירה(hotelier,pack,20200101)
+כן הוצא_מהמלון(pack,inn,20200105)

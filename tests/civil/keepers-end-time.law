@@ -1,0 +1,34 @@
+# Written by tools/cases.py from keepers-end-time.facts. Change that file.
+סוג אדם = dan, ruth, insurer
+סוג הוצאה = אין
+סוג חוב = אין
+סוג מלון = אין
+סוג נזק = harm, earlier
+סוג נכס = car
+סוג עניין = שמירה, אחריות, תביעה, השבה, פעולה, שיפוי, עכבון, קיזוז
+סוג פיצוי = refund
+סוג פעולה = tow
+סוג תאריך = 20200101, 20200110
+
+# 1,2 An explicit end in the morning and subsequent damage
+כן מחזיק_כדין(dan,car)
+כן מחזיק_בשביל(dan,car,ruth)
+כן שימוש_בלי_תמורה(dan,car)
+כן תחילת_השמירה(dan,car,20200101)
+כן תום_השמירה(dan,car,20200110)
+כן אבדן_או_נזק(harm,car)
+כן אירע(harm,20200110)
+כן אחרי_ההחזרה(dan,harm)
+כן זכות_כלפי(dan,refund,insurer,harm)
+כן אבדן_או_נזק(earlier,car)
+כן אירע(earlier,20200110)
+
+# 2(d),6 The same end preceded discovery and a rescue attempt
+כן נודע(dan,harm,20200110)
+כן יכול_למנוע_אילו_ידע(ruth,harm)
+כן דחופה(tow)
+כן בלתי_צפויה(tow)
+כן דרושה_באופן_סביר_למניעת_נזק(tow,car)
+כן ביצע(dan,tow,20200110)
+כן פעל_אחרי_ההחזרה(dan,tow)
+כן נודע_אחרי_ההחזרה(dan,harm)

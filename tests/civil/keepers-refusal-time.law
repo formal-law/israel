@@ -1,0 +1,54 @@
+# Written by tools/cases.py from keepers-refusal-time.facts. Change that file.
+סוג אדם = dan, ruth
+סוג הוצאה = tarp, lock, fee
+סוג חוב = אין
+סוג מלון = אין
+סוג נזק = harm, later, crack, dent
+סוג נכס = car, bike
+סוג עניין = שמירה, אחריות, תביעה, השבה, פעולה, שיפוי, עכבון, קיזוז
+סוג פיצוי = אין
+סוג פעולה = move
+סוג תאריך = 20200101, 20200110
+
+# 11 A borrower causes damage before the evening refusal
+כן מחזיק_כדין(dan,car)
+כן מחזיק_בשביל(dan,car,ruth)
+כן שימוש_בלי_תמורה(dan,car)
+כן תחילת_השמירה(dan,car,20200101)
+כן זכאי_להחזיר(dan,car,20200110)
+כן עשה_להחזרה(dan,car,ruth,20200110)
+כן לא_קיבל(ruth,car,dan,20200110)
+כן אבדן_או_נזק(harm,car)
+כן אירע(harm,20200110)
+כן לפני_הסירוב(dan,ruth,harm)
+כן אבדן_או_נזק(later,car)
+כן אירע(later,20200110)
+
+# 8,11 A paid keeper incurs one expense before refusal and another afterwards
+כן מחזיק_כדין(dan,bike)
+כן מחזיק_בשביל(dan,bike,ruth)
+כן תמורה(dan,bike)
+כן תחילת_השמירה(dan,bike,20200101)
+כן זכאי_להחזיר(dan,bike,20200110)
+כן עשה_להחזרה(dan,bike,ruth,20200110)
+כן לא_קיבל(ruth,bike,dan,20200110)
+כן הוצאה_סבירה_עקב_שמירה(tarp,dan,bike)
+כן הוצאה_ביום(tarp,20200110)
+כן הוצאה_לפני_סירוב(tarp,ruth)
+כן הוצאה_סבירה_עקב_שמירה(lock,dan,bike)
+כן הוצאה_ביום(lock,20200110)
+כן אבדן_או_נזק(crack,bike)
+כן אירע(crack,20200110)
+כן לפני_הסירוב(dan,ruth,crack)
+כן אבדן_או_נזק(dent,bike)
+כן אירע(dent,20200110)
+
+# 6,8(b) Emergency expense before refusal has an independent ground
+כן דחופה(move)
+כן בלתי_צפויה(move)
+כן דרושה_באופן_סביר_למניעת_נזק(move,bike)
+כן ביצע(dan,move,20200110)
+כן הוצאה_סבירה_עקב_פעולה(fee,move)
+כן הוצאה_סבירה_עקב_שמירה(fee,dan,bike)
+כן הוצאה_ביום(fee,20200110)
+כן הוצאה_לפני_סירוב(fee,ruth)

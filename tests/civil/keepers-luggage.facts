@@ -1,0 +1,34 @@
+## 12(e) An unpaid bill and a suitcase still held on site after checkout
+סוג עניין = שמירה, אחריות, תביעה, השבה, פעולה, שיפוי, עכבון, קיזוז
+כן בעלים_של_מלון(hotelier,inn)
+כן ניתן_מקום_לינה(guest,inn,20200101)
+כן תום_האירוח(guest,inn,20200105)
+כן נכס_של(suitcase,guest)
+כן נמצא_במלון(suitcase,inn)
+כן מחזיק_כדין(hotelier,suitcase)
+כן מחזיק_בשביל(hotelier,suitcase,guest)
+כן תחילת_השמירה(hotelier,suitcase,20200101)
+כן חייב_עקב_אירוח(guest,hotelier,bill,inn)
+? yes: עכבון(@hotelier,@suitcase,@bill,@20200105)
+? yes: עכבון(@hotelier,@suitcase,@bill,@20200106)
+? no: דין_מלון(@hotelier,@suitcase,@guest,@20200106)
+כן הוצא_מהמלון(suitcase,inn,20200107)
+כן הוחזר_למלון(suitcase,inn,20200109)
+? no: עכבון(@hotelier,@suitcase,@bill,@20200108)
+? no: עכבון(@hotelier,@suitcase,@bill,@20200109)
+
+## 12(e) Ordinary luggage delivered to reception and returned after checkout
+כן נכס_של(bag,guest)
+כן נמצא_במלון(bag,inn)
+כן תחילת_השמירה(hotelier,bag,20200101)
+כן מסר(guest,bag,hotelier,20200104)
+כן מסר(hotelier,bag,guest,20200107)
+? yes: עכבון(@hotelier,@bag,@bill,@20200106)
+? no: עכבון(@hotelier,@bag,@bill,@20200108)
+
+## 12(e) A bag taken out on the last lodging day
+כן נכס_של(pack,guest)
+כן נמצא_במלון(pack,inn)
+כן תחילת_השמירה(hotelier,pack,20200101)
+כן הוצא_מהמלון(pack,inn,20200105)
+? no: עכבון(@hotelier,@pack,@bill,@20200106)

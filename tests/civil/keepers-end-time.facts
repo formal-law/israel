@@ -1,0 +1,28 @@
+## 1,2 An explicit end in the morning and subsequent damage
+סוג עניין = שמירה, אחריות, תביעה, השבה, פעולה, שיפוי, עכבון, קיזוז
+כן מחזיק_כדין(dan,car)
+כן מחזיק_בשביל(dan,car,ruth)
+כן שימוש_בלי_תמורה(dan,car)
+כן תחילת_השמירה(dan,car,20200101)
+כן תום_השמירה(dan,car,20200110)
+כן אבדן_או_נזק(harm,car)
+כן אירע(harm,20200110)
+כן אחרי_ההחזרה(dan,harm)
+? no: אחראי(@dan,@ruth,@harm)
+כן זכות_כלפי(dan,refund,insurer,harm)
+? no: רשאי_לתבוע(@ruth,@dan,@harm,@refund)
+כן אבדן_או_נזק(earlier,car)
+כן אירע(earlier,20200110)
+? yes: אחראי(@dan,@ruth,@earlier)
+
+## 2(d),6 The same end preceded discovery and a rescue attempt
+כן נודע(dan,harm,20200110)
+כן יכול_למנוע_אילו_ידע(ruth,harm)
+כן דחופה(tow)
+כן בלתי_צפויה(tow)
+כן דרושה_באופן_סביר_למניעת_נזק(tow,car)
+כן ביצע(dan,tow,20200110)
+כן פעל_אחרי_ההחזרה(dan,tow)
+כן נודע_אחרי_ההחזרה(dan,harm)
+? no: ידע_במהלך_השמירה(@dan,@harm)
+? no: רשאי_לפעול(@dan,@tow,@car,@20200110)

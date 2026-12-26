@@ -1,0 +1,8 @@
+define case1()
+  under "2(d) Damage within the reasonable time to notify" if not (אחראי(@dan,@ruth,@harm))
+define case2()
+  under "2(d) Damage within the reasonable time to notify (2)" if אחראי(@dan,@ruth,@other)
+define case3()
+  under "11 The only attempt at return preceded entitlement" if אחראי(@dan,@ruth,@miss)
+define case4()
+  under "11 The only attempt at return preceded entitlement (2)" if not (רשאי_לבקש_הוראות(@dan,@bike,@20200110))

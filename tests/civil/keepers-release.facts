@@ -1,0 +1,62 @@
+## 5,14 Agreed release from liability leaves the insurance claim
+סוג עניין = שמירה, אחריות, תביעה, השבה, פעולה, שיפוי, עכבון, קיזוז
+כן מחזיק_כדין(dan,bike)
+כן מחזיק_בשביל(dan,bike,ruth)
+כן תמורה(dan,bike)
+כן תחילת_השמירה(dan,bike,20200101)
+כן כוונה_אחרת(dan,bike,אחריות)
+כן אבדן_או_נזק(harm,bike)
+כן אירע(harm,20200110)
+כן פטור_לפי_הסדר_אחר(dan,ruth,harm)
+כן זכות_כלפי(dan,payout,insurer,harm)
+? no: אחראי(@dan,@ruth,@harm)
+? yes: רשאי_לתבוע(@ruth,@dan,@harm,@payout)
+? no: זכאי_לפיצויים(@ruth,@dan,@harm)
+
+## 5,14 The contract actually makes the keeper liable for another loss
+כן אבדן_או_נזק(dent,bike)
+כן אירע(dent,20200110)
+כן חבות_לפי_הסדר_אחר(dan,ruth,dent)
+כן זכות_כלפי(dan,refund,insurer,dent)
+? yes: אחראי(@dan,@ruth,@dent)
+? yes: זכאי_לפיצויים(@ruth,@dan,@dent)
+? no: רשאי_לתבוע(@ruth,@dan,@dent,@refund)
+
+## 14 The contract governs but its outcome on a third loss is unknown
+כן אבדן_או_נזק(scrape,bike)
+כן אירע(scrape,20200110)
+כן זכות_כלפי(dan,cover,insurer,scrape)
+? no: רשאי_לתבוע(@ruth,@dan,@scrape,@cover)
+? yes: חסרה_הכרעה_בהסדר_אחר(@dan,@ruth,@scrape)
+
+## 5,14 Two possible readings of the agreement
+כן אבדן_או_נזק(break,bike)
+כן אירע(break,20200110)
+כן זכות_כלפי(dan,money,insurer,break)
+משתנה פטור_לפי_הסדר_אחר(dan,ruth,break) = waived
+משתנה חבות_לפי_הסדר_אחר(dan,ruth,break) = אינו waived
+? open: אחראי(@dan,@ruth,@break)
+? open: זכאי_לפיצויים(@ruth,@dan,@break)
+? open: רשאי_לתבוע(@ruth,@dan,@break,@money)
+? no: חסרה_הכרעה_בהסדר_אחר(@dan,@ruth,@break)
+
+## 5,14 Separate exclusion of claims
+כן מחזיק_כדין(dan,bag)
+כן מחזיק_בשביל(dan,bag,ruth)
+כן תחילת_השמירה(dan,bag,20200101)
+כן תמורה(dan,bag)
+כן כוונה_אחרת(dan,bag,תביעה)
+כן אבדן_או_נזק(loss,bag)
+כן אירע(loss,20200110)
+כן פטור_לפי_הסדר_אחר(dan,ruth,loss)
+כן זכות_כלפי(dan,insurance,insurer,loss)
+? no: אחראי(@dan,@ruth,@loss)
+? no: רשאי_לתבוע(@ruth,@dan,@loss,@insurance)
+
+## 7 The release given to the keeper leaves the subkeeper's own liability
+כן מסר(dan,bike,helper,20200101)
+כן מחזיק_בשביל(helper,bike,dan)
+כן תחילת_השמירה(helper,bike,20200101)
+כן ברשלנות(harm,helper)
+? yes: אחראי(@helper,@dan,@harm)
+? yes: אחראי(@helper,@ruth,@harm)
