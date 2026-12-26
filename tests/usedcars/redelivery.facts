@@ -1,0 +1,20 @@
+## 3(a) Redelivery of an outside report starts a dated period despite an earlier undated receipt
+כן יום_המועד(1,20100101)
+כן יום_המועד(2,20230101)
+כן מוסך(shop)
+כן תוקן_או_טופל(car,shop,1)
+כן על_תיקון_או_טיפול(report,car,shop,1)
+כן נוצר(report,assessor,20140101)
+כן מחזיק(shop,report,20180101)
+כן מסר_מידע(assessor,report,shop,2)
+? yes: עדיין_חייב_לשמור(@shop,@report,@20291231)
+? no: עדיין_חייב_לשמור(@shop,@report,@20300101)
+
+## 3(a) Another assessment reached the garage on a recorded date
+כן על_תיקון_או_טיפול(dated,car,shop,1)
+כן נוצר(dated,assessor,20140101)
+כן הגיע(dated,shop,20150101)
+כן מחזיק(shop,dated,20180101)
+? yes: חייב_לשמור(@shop,@dated,@7,@20150101,@20180101)
+? yes: עדיין_חייב_לשמור(@shop,@dated,@20210101)
+? no: עדיין_חייב_לשמור(@shop,@dated,@20220101)

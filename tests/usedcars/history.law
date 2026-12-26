@@ -1,0 +1,29 @@
+# Written by tools/cases.py from history.facts. Change that file.
+סוג אדם = first, second
+סוג טופס = אין
+סוג מבחן = אין
+סוג מידע = history, original
+סוג עסקה = אין
+סוג פגיעה = אין
+סוג קילומטרים = אין
+סוג רגע = 1, 2
+סוג רכב = car
+סוג שנים = 7
+סוג תאריך = 20100101, 20140101, 20180101, 20210101, 20250101
+סוג תקנות = אין
+סוג תשלום = אין
+
+# 3(a) One record covers two visits, the later one to another garage
+כן יום_המועד(1,20100101)
+כן יום_המועד(2,20140101)
+כן מוסך(first)
+כן מוסך(second)
+כן תוקן_או_טופל(car,first,1)
+כן תוקן_או_טופל(car,second,2)
+כן על_תיקון_או_טיפול(history,car,first,1)
+כן על_תיקון_או_טיפול(history,car,second,2)
+כן מחזיק(first,history,20180101)
+
+# 3(a) A separate record of the first garage's own work has no other origin
+כן על_תיקון_או_טיפול(original,car,first,1)
+כן מחזיק(first,original,20180101)

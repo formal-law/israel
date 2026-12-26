@@ -1,0 +1,30 @@
+# Written by tools/cases.py from redelivery.facts. Change that file.
+סוג אדם = shop, assessor
+סוג טופס = אין
+סוג מבחן = אין
+סוג מידע = report, dated
+סוג עסקה = אין
+סוג פגיעה = אין
+סוג קילומטרים = אין
+סוג רגע = 1, 2
+סוג רכב = car
+סוג שנים = 7
+סוג תאריך = 20100101, 20230101, 20140101, 20180101, 20291231, 20300101, 20150101, 20210101, 20220101
+סוג תקנות = אין
+סוג תשלום = אין
+
+# 3(a) Redelivery of an outside report starts a dated period despite an earlier undated receipt
+כן יום_המועד(1,20100101)
+כן יום_המועד(2,20230101)
+כן מוסך(shop)
+כן תוקן_או_טופל(car,shop,1)
+כן על_תיקון_או_טיפול(report,car,shop,1)
+כן נוצר(report,assessor,20140101)
+כן מחזיק(shop,report,20180101)
+כן מסר_מידע(assessor,report,shop,2)
+
+# 3(a) Another assessment reached the garage on a recorded date
+כן על_תיקון_או_טיפול(dated,car,shop,1)
+כן נוצר(dated,assessor,20140101)
+כן הגיע(dated,shop,20150101)
+כן מחזיק(shop,dated,20180101)

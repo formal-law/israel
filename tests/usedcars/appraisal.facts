@@ -1,0 +1,21 @@
+## 3(a) The garage holds an outside assessment of its own earlier repair
+כן יום_המועד(1,20100101)
+כן יום_המועד(2,20230101)
+כן מוסך(shop)
+כן תוקן_או_טופל(car,shop,1)
+כן על_תיקון_או_טיפול(report,car,shop,1)
+כן נוצר(report,assessor,20140101)
+כן מחזיק(shop,report,20180101)
+? no: עדיין_חייב_לשמור(@shop,@report,@20170101)
+? no: חייב_לשמור(@shop,@report,@7,@20140101,@20180101)
+? no: חייב_לשמור(@shop,@report,@7,@20180101,@20180101)
+? yes: עדיין_חייב_לשמור(@shop,@report,@20180101)
+? yes: עדיין_חייב_לשמור(@shop,@report,@20201231)
+? open: עדיין_חייב_לשמור(@shop,@report,@20210101)
+? open: עדיין_חייב_לשמור(@shop,@report,@20220101)
+? no: not עדיין_חייב_לשמור(@shop,@report,@20210101) and עדיין_חייב_לשמור(@shop,@report,@20220101)
+
+## 3(a) The garage later receives another copy and the new period runs independently
+כן מסר_מידע(assessor,report,shop,2)
+לא חלפו_שבע_שנים_מהגעת_המידע(shop,report,20230101)
+? yes: חייב_לשמור(@shop,@report,@7,@20230101,@20230101)

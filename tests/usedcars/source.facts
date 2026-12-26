@@ -1,0 +1,28 @@
+## 3(a) The age finding concerns receipt of an outside report, even though the work date is known
+סוג שנים = 7
+כן יום_המועד(1,20100101)
+כן מוסך(shop)
+כן תוקן_או_טופל(car,shop,1)
+כן על_תיקון_או_טיפול(report,car,shop,1)
+כן נוצר(report,assessor,20110101)
+כן מחזיק(shop,report,20180101)
+לא חלפו_שבע_שנים_מהגעת_המידע(shop,report,20190101)
+? yes: עדיין_חייב_לשמור(@shop,@report,@20180101)
+? yes: עדיין_חייב_לשמור(@shop,@report,@20190101)
+? open: עדיין_חייב_לשמור(@shop,@report,@20200101)
+? no: עדיין_חייב_לשמור(@shop,@report,@20250101)
+
+## 3(a) The garage itself reprints the invoice for that repair
+כן על_תיקון_או_טיפול(copy,car,shop,1)
+כן נוצר(copy,shop,20140101)
+כן מחזיק(shop,copy,20180101)
+? no: עדיין_חייב_לשמור(@shop,@copy,@20180101)
+
+## 3(a) A description of that repair may include a fresh condition finding
+כן על_תיקון_או_טיפול(note,car,shop,1)
+כן מעיד_על_מצב(note,car)
+כן נוצר(note,shop,20140101)
+משתנה ממצא_מצב_חדש(note,shop,20140101) = fresh
+? open: עדיין_חייב_לשמור(@shop,@note,@20180101)
+? yes: not ממצא_מצב_חדש(@note,@shop,@20140101) or עדיין_חייב_לשמור(@shop,@note,@20180101)
+? no: not ממצא_מצב_חדש(@note,@shop,@20140101) and עדיין_חייב_לשמור(@shop,@note,@20180101)

@@ -1,0 +1,34 @@
+# Written by tools/cases.py from source.facts. Change that file.
+סוג אדם = shop, assessor
+סוג טופס = אין
+סוג מבחן = אין
+סוג מידע = report, copy, note
+סוג עסקה = אין
+סוג פגיעה = אין
+סוג קילומטרים = אין
+סוג רגע = 1
+סוג רכב = car
+סוג שנים = 7
+סוג תאריך = 20100101, 20110101, 20180101, 20190101, 20200101, 20250101, 20140101
+סוג תקנות = אין
+סוג תשלום = אין
+
+# 3(a) The age finding concerns receipt of an outside report, even though the work date is known
+כן יום_המועד(1,20100101)
+כן מוסך(shop)
+כן תוקן_או_טופל(car,shop,1)
+כן על_תיקון_או_טיפול(report,car,shop,1)
+כן נוצר(report,assessor,20110101)
+כן מחזיק(shop,report,20180101)
+לא חלפו_שבע_שנים_מהגעת_המידע(shop,report,20190101)
+
+# 3(a) The garage itself reprints the invoice for that repair
+כן על_תיקון_או_טיפול(copy,car,shop,1)
+כן נוצר(copy,shop,20140101)
+כן מחזיק(shop,copy,20180101)
+
+# 3(a) A description of that repair may include a fresh condition finding
+כן על_תיקון_או_טיפול(note,car,shop,1)
+כן מעיד_על_מצב(note,car)
+כן נוצר(note,shop,20140101)
+משתנה ממצא_מצב_חדש(note,shop,20140101) = fresh

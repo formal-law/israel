@@ -1,0 +1,20 @@
+## 3(a) One record covers two visits, the later one to another garage
+סוג שנים = 7
+כן יום_המועד(1,20100101)
+כן יום_המועד(2,20140101)
+כן מוסך(first)
+כן מוסך(second)
+כן תוקן_או_טופל(car,first,1)
+כן תוקן_או_טופל(car,second,2)
+כן על_תיקון_או_טיפול(history,car,first,1)
+כן על_תיקון_או_טיפול(history,car,second,2)
+כן מחזיק(first,history,20180101)
+? yes: עדיין_חייב_לשמור(@first,@history,@20180101)
+? open: עדיין_חייב_לשמור(@first,@history,@20210101)
+? no: עדיין_חייב_לשמור(@first,@history,@20250101)
+? no: עדיין_חייב_לשמור(@second,@history,@20180101)
+
+## 3(a) A separate record of the first garage's own work has no other origin
+כן על_תיקון_או_טיפול(original,car,first,1)
+כן מחזיק(first,original,20180101)
+? no: עדיין_חייב_לשמור(@first,@original,@20180101)
