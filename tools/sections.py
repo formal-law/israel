@@ -1,6 +1,9 @@
 """Local publication identifiers, section boundaries and citations."""
+from pathlib import Path
 import re
 from history import require
+
+CALENDAR = Path(__file__).with_name("calendar.law").read_text().splitlines()
 
 # Stable addresses survive replay, renumbering of the catalogue and later insertions.
 TITLES = {
@@ -155,14 +158,27 @@ def references(label, keys):
 
 def definitions(rules, keys):
     out = []
-    for n, raw in enumerate(rules.splitlines(), 1):
+    lines = rules.splitlines()
+    calendar_end = 0
+    for n, raw in enumerate(lines, 1):
+        # Only the unchanged calendar block has arithmetic labels in place
+        # of citations. Keep the full label for the engine's matching clause.
+        if raw == CALENDAR[0] and lines[n-1:n-1+len(CALENDAR)] == CALENDAR:
+            calendar_end = n + len(CALENDAR) - 1
         if raw.startswith("הגדרה "):
             name = raw.split()[1].split("(")[0]
             out.append(dict(name=name, line=n, sections=[]))
         elif raw.strip().startswith("לפי "):
             label = raw.strip().split('"')[1]
             item = out[-1]
-            for key in references(label.split()[0], keys):
+            if n <= calendar_end:
+                item["calendar"] = label
+                continue
+            try:
+                cited = references(label.split()[0], keys)
+            except ValueError as exc:
+                raise ValueError(f"line {n}: {exc}") from exc
+            for key in cited:
                 if key not in item["sections"]:
                     item["sections"].append(key)
     require(out, "Missing definitions")

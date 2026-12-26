@@ -15,6 +15,7 @@ from sections import TITLES, sections, definitions, references
 from compile_terms import compile_terms
 
 ENGINE = ROOT.parent/'hereby'
+PLANNER = ENGINE/'experiments/planner'
 
 
 def encode(data):
@@ -39,43 +40,54 @@ def edition(job, law, lexicon, dest):
         for rel,row in zip(doc['relations'],rows):
             rel['line'] = row['line']
             for clause in rel['clauses']:
-                clause['sections'] = references(clause['label'].split()[0], keys)
+                label = clause['label']
+                clause['sections'] = [] if label == row.get('calendar') else references(label.split()[0], keys)
         doc.update(title=title, sections=items, source=source, text=text.decode(), edition=sha, id=slug)
         data = gzip.compress(encode(doc),compresslevel=5,mtime=0)
         digest = sha256(data).hexdigest()
         (dest/(digest+'.gz')).write_bytes(data)
         return dict(file=digest,title=title,rules=len(rows),sections=len(items))
     except Exception as exc:
-        raise ValueError(f'{slug} {sha[:8]}: {exc}') from exc
+        identity = sha if '-' in sha else sha[:8]  # draft publication name or release commit
+        raise ValueError(f'{slug} {identity}: {exc}') from exc
+
+
+def word_lists():
+    collections = [('sample.json','words'),('transfer.json','words-transfer'),('whole.json','words-whole')]
+    # A list for a whole law replaces the list for its sampled rules.
+    return {item['book']:PLANNER/words/f'{i:02}.txt' for sample,words in collections
+            for i,item in enumerate(json.loads((PLANNER/sample).read_text()),1)}
+
+
+def compile_record(destination,book,source):
+    latest = book['editions'][-1]['file']
+    target = destination/'records'/(book['id']+'.json')
+    with TemporaryDirectory() as tmp:
+        structure = Path(tmp)/'structure.json'
+        structure.write_bytes(gzip.decompress((destination/'data'/(latest+'.gz')).read_bytes()))
+        result = subprocess.run(['node',PLANNER/'words.mjs',source,structure,
+                                 '--out',target],capture_output=True,text=True)
+    if result.returncode:
+        target.unlink(missing_ok=True)
+    return result
 
 
 def compile_records(destination,books,names):
     """Compile each annotator's words against the latest structure of its book."""
-    planner = ENGINE/'experiments/planner'
-    out = destination/'records'
-    out.mkdir(exist_ok=True)
-    collections = [('sample.json','words'),('transfer.json','words-transfer'),('whole.json','words-whole')]
-    # A list for a whole law replaces the list for its sampled rules.
-    work = {item['book']:planner/words/f'{i:02}.txt' for sample,words in collections
-            for i,item in enumerate(json.loads((planner/sample).read_text()),1)}
+    (destination/'records').mkdir(exist_ok=True)
+    work = word_lists()
     outdated = []
     for book,source in work.items():
         key = names[book]
-        latest = books[key]['editions'][-1]['file']
-        with TemporaryDirectory() as tmp:
-            structure = Path(tmp)/'structure.json'
-            structure.write_bytes(gzip.decompress((destination/'data'/(latest+'.gz')).read_bytes()))
-            result = subprocess.run(['node',planner/'words.mjs',source,structure,
-                                     '--out',out/(key+'.json')],capture_output=True,text=True)
+        result = compile_record(destination,books[key],source)
         if result.returncode:
-            (out/(key+'.json')).unlink(missing_ok=True)
             outdated.append(key)
         else:
             print(key,result.stderr,sep=': ',end='',flush=True)
     # The words were written for rules that have since been reworked. The reader words such a book without them.
     print(len(work)-len(outdated),'books with their own words. Outdated words:',*outdated or ['none'])
     for script in ['planner.mjs','languages.mjs','contract.mjs','outputs.mjs']:
-        shutil.copyfile(planner/script,destination/script)
+        shutil.copyfile(PLANNER/script,destination/script)
 
 
 def build(destination,law,lexicon,examples=None):
@@ -115,6 +127,14 @@ def build(destination,law,lexicon,examples=None):
             if i%200==0:print(i,'editions processed',flush=True)
     require(not failed,f'{len(failed)} editions failed')
     index = dict(pin=PIN,publications=len(history),books=list(books.values()))
+    copy_assets(destination)
+    compile_terms(destination,books,[ROOT/'terms',*([examples] if examples else [])])
+    compile_records(destination,books,names)
+    (destination/'index.json').write_bytes(encode(index))
+    print(len(books),'documents',len(tasks),'editions')
+
+
+def copy_assets(destination):
     for asset in (ROOT/'reader').iterdir():
         if asset.suffix in {'.js','.html','.css','.ttf'} or asset.name=='OFL.txt':
             shutil.copyfile(asset,destination/asset.name)
@@ -122,10 +142,6 @@ def build(destination,law,lexicon,examples=None):
         shutil.copyfile(ROOT.parent/'lawbook-tools'/script,destination/script)
     for script in ['structure.js','plan.js','subjects.mjs','declarations.js','layout.js','atom.js','vocabulary.js','hebrew-terms.js','descriptions.js','measurements.js','hebrew.js','inflection.js','verbs.js']:
         shutil.copyfile(ROOT.parent/'reader/register'/script,destination/script)
-    compile_terms(destination,books,[ROOT/'terms',*([examples] if examples else [])])
-    compile_records(destination,books,names)
-    (destination/'index.json').write_bytes(encode(index))
-    print(len(books),'documents',len(tasks),'editions')
 
 
 if __name__=='__main__':
