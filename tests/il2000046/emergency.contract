@@ -1,0 +1,8 @@
+define case1()
+  under "Statutory declaration expires while another continues" if מותר_להתקין_תקנות_מגבילות(@צו,@א,@עוצר,@חירות_אישית,@2001010100)
+define case2()
+  under "Statutory declaration expires while another continues (2)" if not (מותר_להתקין_תקנות_מגבילות(@צו,@א,@עוצר,@חירות_אישית,@2001010101) or מותר_להתקין_תקנות_מגבילות(@צו,@ב,@עוצר,@חירות_אישית,@2001010101))
+define case3()
+  under "Changing the Basic Law stays beyond emergency powers" if חריגה_מסמכות_תקנות_חירום(@תיקון,@2001010101)
+define case4()
+  under "Changing the Basic Law stays beyond emergency powers (2)" if not (מותר_להתקין_תקנות_מגבילות(@תיקון,@ב,@עוצר,@חירות_אישית,@2001010101))

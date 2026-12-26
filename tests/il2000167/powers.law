@@ -1,0 +1,11 @@
+# Written by tools/cases.py from powers.facts. Change that file.
+סוג אישום = אין
+סוג הליך = אין
+סוג מועד = 1961020600, 1961020599
+סוג נאשם = אין
+סוג שופט = אין
+סוג תקנה = סדר, אחרת
+
+# Restoration and regulation authority are separate
+כן לביצוע_החוק(סדר,1961020600)
+לא לביצוע_החוק(אחרת,1961020600)

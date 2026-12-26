@@ -1,16 +1,19 @@
-First reading of החוק המסחרי העותומני
+# Ottoman Commercial Law · first approximation
 
-https://fs.knesset.gov.il/14/law/14_lsr_207657.TIF
-https://olaw.org.il/laws/law-1636.pdf
-Gazette pages checked: issue 1636 pp. 222, 227 §§29, 31 rendered archive scan, compared with text extraction.
-Consolidation from https://he.wikisource.org/w/index.php?oldid=2865524 (CC BY-SA 4.0). Only surviving articles. The repealed chapter and §§56–69 are absent in the mirror, consistent with §29 effective 7 May 1998. Hebrew captions describe the uncaptioned articles. Ottoman original has no registered scan URL. No modern successor to the commercial court is inferred.
+A language model wrote these rules and author checks. No lawyer or independent reader reviewed this draft.
 
-Earlier publication links not separately reconstructed. Their operative wording follows the pinned consolidation, not a fresh edition of each earlier text.
+[Consolidation, revision 2865524](https://he.wikisource.org/w/index.php?oldid=2865524), CC BY-SA 4.0, surviving articles with editorial Hebrew headings. Earlier notes compared [issue 1636](https://olaw.org.il/laws/law-1636.pdf) pp. 222, 227, §§29 and 31 with the [Gazette record](https://fs.knesset.gov.il/14/law/14_lsr_207657.TIF). The 27 July 1850 entry 6002/2002053 has no registered scan URL. Earlier publications remain unreconstructed. No modern successor to the commercial court is inferred.
 
-- 6002/2002053 1850-07-27 None p. None החוק המקורי 
+The refrigerator safety example at `1a55bdb5` informed the order of marking and writing. Military rescue at that revision informed testing agent status at the advance and following the same shipment through later events.
 
-### Model
+## Scope
 
-Each book belongs to a merchant. Entries and formalities attach to that book and its period. Production for a limited inquiry differs from general disclosure. An advance belongs to a particular agent, principal and shipment. The lien on proceeds requires completed sale and delivery for that principal. Expect priority after both, no priority for a different principal or undelivered goods, open if delivery is unknown. The nine-month repeal boundary is inclusive.
+- §§1, 3–5. Use YYYYMMDDnn in chronological order. Supply commercial activity and written commercial contracting, book opening and use, correspondence and relationships, authorized clerks, page counts, and each journal year-end. Duties exist before opening a book. Completeness and frequency are findings per book and date. The engine checks marking, signatures, sequence and improper alterations. Each annual closing uses one moment for presentation and marking.
+- §§6–9. Exclusion needs a formal defect and the separate adverse finding about management. Distinguish party demands, commercial court orders in the three exceptions, targeted inspection on the court's initiative, and admissibility between traders. [Books](books.facts) tests these independently.
+- §§53–55. Supply a separate agency for one agent, principal and shipment, including all related advances, accrued interest, expenses and recoveries with unique movement identifiers. Check for missing amounts. A requested positive sum must fit both the remaining claim and available value or price. A bill suffices before arrival. Supply proof of deposit and current custody or supervision after arrival. No calculation of interest rates, allocation across partial sales or ranking between competing agents.
+- Transport Services Law §§29, 31 remove the fifth chapter heading and §§56–69 on 7 May 1998, nine months after publication. Surviving provisions span that date. [Price](price.facts) tests the boundary and a partial recovery.
 
-Mutation check in a temporary copy changed `י >= 19980507` to `י > 19980507`. Contract `date` failed as expected.
+## Questions for review
+
+- §5 refers to two books after listing three. A [letter register](books.facts) lacks preliminary marks. The draft applies marking to journal and inventory. Including the letter register could instead affect admissibility under §§6–8. Check the historical wording. This ambiguity is specific to the list.
+- §§54–55. Goods sold and delivered for the principal, with no earlier custody evidence. [Price](price.facts) allows priority over the principal's creditors in proceeds. [Goods](goods.facts) tests disputed delivery. Requiring the earlier proof would exclude the first claim. Check whether the cross-reference imports only the qualifying advance or also the security conditions. Other proceeds provisions can raise this issue.
