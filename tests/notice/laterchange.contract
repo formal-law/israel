@@ -1,0 +1,4 @@
+define case1()
+  under "agreed 365 days expired and work goes on, change afterwards" if חובת_שינוי(@ש1,@20240501)
+define case2()
+  under "agreed 365 days expired and work goes on, change afterwards (2)" if הפרת_שינוי(@ש1,@20240501)

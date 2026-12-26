@@ -1,0 +1,4 @@
+define case1()
+  under "agreed 20 days no end recorded" if תחולה_לעובד(@ע1,@20240501)
+define case2()
+  under "agreed 20 days no end recorded (2)" if מועסק_ביום(@ע1,@20240501)

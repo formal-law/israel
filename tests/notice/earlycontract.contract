@@ -1,0 +1,6 @@
+define case1()
+  under "agreement handed over before commencement" if ההסכם_ממלא_את_החובה(@ע1,@מ1,@20020801)
+define case2()
+  under "agreement handed over before commencement (2)" if not (הפרת_הודעה_ראשונה(@ע1,@20020801))
+define case3()
+  under "agreement handed over before commencement (3)" if not (חובת_הודעה_ראשונה(@ע1,@20020615))

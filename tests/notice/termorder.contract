@@ -1,0 +1,4 @@
+define case1()
+  under "Same day first notice with order still unknown" if across some record (הפרת_שינוי(@ש1,@20240301)) and across some record (not (הפרת_שינוי(@ש1,@20240301)))
+define case2()
+  under "Same day first notice with order still unknown (2)" if (פירט_לפני_השינוי_באותו_יום(@מ1,@ש1) and הפרת_שינוי(@ש1,@20240301)) or (not פירט_לפני_השינוי_באותו_יום(@מ1,@ש1) and not הפרת_שינוי(@ש1,@20240301))

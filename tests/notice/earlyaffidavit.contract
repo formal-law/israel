@@ -1,0 +1,6 @@
+define case1()
+  under "affidavit sworn one day before filing" if נטל_ההוכחה_על_המעסיק(@ה1,@ע1,@סך_השכר,@20240301)
+define case2()
+  under "affidavit sworn one day before filing (2)" if not (נטל_ההוכחה_על_המעסיק(@ה1,@ע1,@סך_השכר,@20240101))
+define case3()
+  under "affidavit sworn one day before filing (3)" if נטל_ההוכחה_על_המעסיק(@ה1,@ע1,@סך_השכר,@20240102)

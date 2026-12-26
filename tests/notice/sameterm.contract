@@ -1,0 +1,4 @@
+define case1()
+  under "first notice on day of change states the new term" if not (הפרת_שינוי(@ש1,@20240301))
+define case2()
+  under "first notice on day of change states the new term (2)" if not (חובת_שינוי(@ש1,@20240301))

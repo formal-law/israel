@@ -1,0 +1,4 @@
+define case1()
+  under "Only preparation of the internal source triggers notice" if קמה_חובת_הודעה(@חברה,@פנימי,@רות,@20240401)
+define case2()
+  under "Only preparation of the internal source triggers notice (2)" if not (קמה_חובת_הודעה(@חברה,@פומבי,@רות,@20240401))

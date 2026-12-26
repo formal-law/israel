@@ -1,0 +1,4 @@
+define case1()
+  under "No comparison for a single-sex group" if not (מסר_מידע_שנתי(@חברה,@דוחא,@רות,@20240401))
+define case2()
+  under "A single marker in a fresh version" if מסר_מידע_שנתי(@חברה,@דוחא,@רות,@20240402)

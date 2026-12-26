@@ -1,0 +1,8 @@
+define case1()
+  under "Both channels complete by April 2, website first" if פרסום_ישיר(@חברה,@דוחא,@דוחב,@20240402)
+define case2()
+  under "Both channels complete by April 2, website first (2)" if not (נותר_לפרסם_באתר(@חברה,@2023,@20240402))
+define case3()
+  under "Both channels complete by April 2, website first (3)" if not (פרסום_ישיר(@חברה,@דוחא,@דוחב,@20240401))
+define case4()
+  under "Both channels complete by April 2, website first (4)" if פרסום_עם_העריכה(@חברה,@דוחא,@דוחב,@20240402)

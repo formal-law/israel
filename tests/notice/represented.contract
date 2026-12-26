@@ -1,0 +1,4 @@
+define case1()
+  under "class action led by another worker" if רשאי_לצוות_על_תיקון(@ה1,@מח1,@20240301)
+define case2()
+  under "class action led by another worker (2)" if not (פיצויים_לדוגמה_אפשריים(@ה1,@מח1,@20240301))

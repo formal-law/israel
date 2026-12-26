@@ -1,0 +1,8 @@
+define case1()
+  under "No men, explicit absence and zero placeholder, therefore zero in both subsets" if שיעור_מתחת_לממוצע(@דוחא,@גבר)
+define case2()
+  under "No men, explicit absence and zero placeholder, therefore zero in both subsets (2)" if שיעור_השלמה(@דוחא,@גבר)
+define case3()
+  under "No men, explicit absence and zero placeholder, therefore zero in both subsets (3)" if שיעור_השלמה_מכלל_העובדים(@דוחא,@גבר)
+define case4()
+  under "Positive receipt count remains inconsistent with absence" if not (שיעור_השלמה(@דוחב,@גבר) or שיעור_השלמה_מכלל_העובדים(@דוחב,@גבר))

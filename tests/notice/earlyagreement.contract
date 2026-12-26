@@ -1,0 +1,8 @@
+define case1()
+  under "Collective coverage already in force at hire" if הפרת_הודעה_ראשונה(@ע1,@20200301)
+define case2()
+  under "Collective coverage already in force at hire (2)" if עבירת_אחריות_קפידה(@חברה,@מח1,@20200301)
+define case3()
+  under "Collective coverage already in force at hire (3)" if not (חובת_שינוי(@ש1,@20230901))
+define case4()
+  under "Collective coverage already in force at hire (4)" if נדרש_ארגון(@ע1)

@@ -1,0 +1,8 @@
+define case1()
+  under "Both complete slices explicitly have one sex with an absence marker" if פערי_קבוצות(@דוחא)
+define case2()
+  under "Both complete slices explicitly have one sex with an absence marker (2)" if פערי_היקפים(@דוחא)
+define case3()
+  under "Both complete slices explicitly have one sex with an absence marker (3)" if עקביות_הפערים(@דוחא)
+define case4()
+  under "A mixed workforce cannot also be a single-sex workforce" if not (עקביות_הפערים(@אחר))

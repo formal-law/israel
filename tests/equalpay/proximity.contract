@@ -1,0 +1,6 @@
+define case1()
+  under "Publication explicitly remote from preparation" if not (פרסום_עם_העריכה(@חברה,@דוחא,@דוחב,@20241201))
+define case2()
+  under "Publication explicitly remote from preparation (2)" if עמד_בדיווח_השנתי(@חברה,@2023,@20241201)
+define case3()
+  under "Publication explicitly remote from preparation (3)" if not (עמד_בדיווח_השנתי(@חברה,@2023,@20241130))

@@ -13,120 +13,118 @@ outside this title. Amendment §6 is in the publication’s update.
 
 ## Record conventions
 
-Use a fresh identity for each employment assignment, proposal, suit,
-disputed pair and pay item in that suit, appointment, judgment, information
-request and document version. Dates are YYYYMMDD. Closed tables list
-all relevant events, roles, classifications, stated contents and exceptions.
-Use a varying row for an unsettled entry. Supply explicit negatives for
-known-false open findings. Enter pair findings once in either order, with
-no conflicting reverse answer. A headcount is a snapshot. Consent to file
-runs from grant until, but excluding, expiry or withdrawal. Events on the
-same day are simultaneous.
+Give distinct IDs to assignments, proposals, suits, disputes and pay
+items, appointments, judgments, requests and document versions. Use
+YYYYMMDD. Same-day events are simultaneous. Closed tables list all
+relevant events, roles, classifications, contents and exceptions.
+Use a varying row for an unsettled entry. Explicitly negate known-false
+open findings. Enter symmetric findings once in either order.
 
 ## Pay and process
 
-* §§1–3, 6, 13–14. The purpose guides the reading. No separate intent test.
-  One assignment fixes worker, employer, job, place and any state unit from
-  first through last day. Start another on transfer or rehire. Use the
-  same job ID for identical work. Equal weight is a judgment on the
-  nonexclusive factors in §3. A state place is a ministry under Civil
-  Service (Appointments) §1. List each designation by joint order with
-  approval, adoption and any repeal. Each group of units stays together
-  within one ministry. If one instrument separately designates units in
-  two ministries, use two IDs. Inconsistent orders need interpretation.
-* Compare each homogeneous pay or benefit component at the same date and
-  scale. Enter comparable rates or give totals and positive quantities
-  for both workers to compare per unit. Include zero for no payment.
-  Supply unpriced differences in treatment. Cover indirect remuneration
-  given to or for the worker. Missing sex or benefit form leaves that
-  test open. Explicitly record absence of remuneration.
-  Birth and parenting benefits are disregarded throughout, including
-  taxable reporting. Distinguish the base right, §6(a) justification, actual
-  breach and §6(b) burden. Supply the finding that a listed or other reason
-  requires this difference separately from any allegation. It explains
-  the full gap unless a directional maximum per unit limits it. Reversing
-  the query does not reverse which worker may benefit. The measured
-  shortfall carries no automatic judicial award.
-* §§4–5. Filing and closure days included. The labour court has exclusive
-  jurisdiction and discretion over additional damages even without
-  pecuniary loss. Party requests count during proceedings until withdrawal.
-  The court's need and special circumstances matter independently.
-  Treat a court appointment as operative even if its authorization is
-  doubtful. Completion or resignation ends the expert's remit. Fee powers
-  continue during the suit unless the appointment is annulled from inception.
-  Treasury payment needs special circumstances and recorded reasons.
-  We read §5(c) to require consultation and Finance consent for a fee ceiling.
-* §§7, 7A, 8. Split demands into severable items. Delivery counts only
-  for its own demand. Check five years per supplied accrual date, inclusive
-  anniversary and no tolling. Enter all dates. The whole suit is within
-  time only if all are. An empty list leaves it open. Coverage under
-  the Wage Protection Law for each award is external. Count calendar days
-  eight and seventeen after judgment. A stay excludes delay compensation
-  from judgment through appeal decision inclusive, assessed as of the
-  last argument. A contrary appellate direction matters from that
-  decision and is taken to cover the whole interval. No compensation
-  amount under the other law is computed.
-* §§9–10, 12. Standing is distinct from timeliness. List representative
-  unions under the Collective Agreements Act across assignments at the
-  workplace in issue. The member's union needs explicit evidence that
-  there is no representative union. §10 imports membership and absence of a
-  representative union, without requiring permission to file. A women's
-  rights organization can be heard without consent. The court determines
-  procedure. No waiver or condition removes a statutory right.
-* §§15–17. Rulemaking approvals attach to a particular proposal. §§8(a)
-  and 11 are repealed. Original commencement and repeal of the 1964 Act
-  assumed 21 September 1996. Amendment 6, published 25 August 2020, is
-  taken to operate from 25 October 2020. Earlier valid acts in continuing
-  matters survive the amendment. For older rights confirm the applicable
-  wording by subject and date. Until confirmed, the corresponding test
-  remains open. A different historical rule requires a separate edition.
+* §§1–3, 14. The purpose adds no intent test. Each assignment fixes
+  worker, employer, job, place and state unit from first through last
+  day. Use a new ID on transfer or rehire. Use one job ID for identical
+  work. Equal weight is a judgment on §3's nonexclusive factors.
+  A state place is a ministry under Civil Service (Appointments) §1.
+  List each designation by joint order, with approval, adoption and
+  repeal. A group of units must be within one ministry. Use two IDs if
+  one instrument designates groups separately in two ministries.
+* §§2, 6, 13. Compare each homogeneous component on the same day.
+  Enter comparable rates or totals with positive quantities for both
+  workers. Include zero for no payment. Supply unpriced differences and
+  include indirect remuneration. Missing sex or benefit form leaves
+  that test open. Birth and parenting benefits are disregarded even in
+  taxable reporting. Separate entitlement, justification, breach and
+  burden of proof. Supply the finding that a ground requires this
+  differential separately from any allegation. It covers the full gap
+  unless limited by a directional maximum per unit. A positive cap needs
+  comparable figures. Zero excludes any actual gap. Reversing the query
+  preserves the direction. The court decides any award.
+* §§4–5. Include filing and closure days. The labour court has exclusive
+  jurisdiction and discretion over additional damages even without loss.
+  Requests count during proceedings until withdrawal. Need and special
+  circumstances matter separately. Treat a court appointment as operative
+  even if authorization is doubtful. Completion ends the expert's remit.
+  Fee powers continue during the suit unless the appointment is annulled
+  from inception. Treasury payment needs special circumstances and
+  recorded reasons. We read §5(c) to require consultation and Finance
+  consent for a fee ceiling.
+* §§7, 7A, 8. Split demands into severable items. Delivery applies to
+  its own demand. Check five years per supplied accrual date, inclusive
+  anniversary, no tolling. The whole suit is timely only if all dates
+  are. An empty list leaves it open. Supply Wage Protection Law coverage
+  per award. Count calendar days eight and seventeen after judgment.
+  A stay excludes delay compensation from judgment through appeal
+  decision inclusive. The last argument sets the assessment date.
+  A contrary appellate direction takes effect on decision and is taken
+  to cover the interval. No compensation amount is computed.
+* §§9–10, 12. Standing is distinct from timeliness. Consent to file runs
+  from grant to expiry or withdrawal, end date excluded. List representative
+  unions under the Collective Agreements Act. A member's union needs
+  explicit evidence of absence of representation. Findings either way
+  apply across the workplace that day. §10 imports membership and absence
+  of representation without requiring consent. The court determines how
+  to hear participants, including women's rights organizations. No waiver
+  or condition removes a statutory right.
+* §§15–17. Approvals attach to particular proposals. §§8(a) and 11 are
+  repealed. Assume commencement and repeal of the 1964 Act on 21 September
+  1996. Amendment 6, published 25 August 2020, applies from 25 October
+  2020. Earlier valid acts in continuing matters survive. For older
+  rights, confirmation of the wording by subject and date is required.
+  A different historical rule needs its own edition.
 
 ## Reporting
 
-* §6A and Schedule 1. Supply duties under Budget Foundations §33A,
+* §6A, Schedule 1. Supply duties under Budget Foundations §33A,
   Associations §36(b), Securities reporting regulation 21 and Water and
   Sewerage reporting rule 11(5) on the assessment date. Corporate form
-  alone cannot establish them. §6B(b) alternatively uses employer-wide
-  headcount. A missing count leaves the size ground unresolved. A §6B(g)
-  extension needs an actual order from 1 June 2022. Read its number as an
-  inclusive lower bound through 518. §§6B(h), 6A identify amendment powers.
-  Later schedule changes would require their texts.
-* §6B(a)–(e). Require §2(2) tax for wages and other remuneration. Supply
-  trade-secret status under Commercial Torts §5 and the national security
-  judgment. Inventory all information, including combinations permitting
-  identification. Give employer, payroll year, distinct group IDs for each
-  payroll, and all groups and employment extents across workplaces.
-  Record one notice per internal version and worker, with group, types
-  and gap. Other-law restrictions on §7 requests and annual notices are
-  separate findings. The duty arises at preparation. Distinguish notice due
-  before delivery from outstanding at day's end. Later notice, publication or
-  posting can complete the respective duty. Same-day performance satisfies
-  “with” preparation. For later completion supply a proximity finding.
-  Annual completion checks both reports within the reporting year. It
-  does not certify proximity or individual notices.
-* Schedules 2 and 3. Supply measured averages and gaps on the statutory
-  wage basis. No gap denominator is specified. Give one value per cell,
-  a separate extent for each fraction and full counts for both sexes.
-  Below-average and contractual minimum-wage supplement percentages use
-  the denominator within sex. Schedule 2(5) additionally checks recipients
-  of that sex against all workers. This reading merits review. If a reported
-  percentage needs rounding to the nearest whole number, half up, supply
-  whether that convention is acceptable. Only whole percentages are
-  supported. For a single-sex workforce, group or extent, record the
-  absence and mark comparisons unavailable. Zero can stand for unavailable
-  if that convention is established. A blank cell alone is insufficient.
-  Zero workers out of a positive workforce remains a measurable share.
-  No reconstruction of payroll, classifications or overlapping groups.
+  cannot establish them. §6B(b) alternatively uses employer-wide headcount
+  that day. An absent count leaves the size ground open. §6B(g) requires
+  an actual order from 1 June 2022. Read its number as an inclusive lower
+  bound through 518. §§6A and 6B(h) identify powers to change schedules.
+  Later changes need their texts.
+* §6B(a)–(e). Require §2(2) tax for wages and other remuneration.
+  Supply trade-secret status under Commercial Torts §5 and the national
+  security judgment. Inventory all information, including combinations
+  permitting identification. Give employer, payroll year, distinct
+  group IDs per payroll and distinct internal and public report IDs.
+* §6B(c). Only internal preparation triggers notice. Enter first delivery
+  under the internal report ID and worker. For a correction, link a fresh
+  document ID to the original via `הודעה_לפי_דוח`. Enter receipt, one
+  group, types and one gap or no-comparison marker. Keep other-law and
+  proximity findings with the original. §7 restrictions are separate.
+  A valid correction ends the duty on receipt, preserving the failed
+  delivery. A second preparation denotes an independent internal report.
+* §6B(d). Record general release and website posting separately in either
+  order after preparation. If a web post also constitutes public release,
+  record both that day. Same-day delivery or publication satisfies “with”
+  preparation. For later performance supply a proximity finding. Annual
+  completion tests both reports within the year. Promptness and individual
+  notices are separate.
+* Schedules 2 and 3. Enter measured averages and gaps on the statutory
+  wage basis. No gap denominator is specified. Supply all groups and
+  employment extents across workplaces. Use one value per cell and a
+  separate extent per fraction. Assume two partitions into nonempty cells.
+  The overall mean must lie strictly between the extremes of a partition
+  with unequal exact means. A constant partition fixes it. This check
+  cannot verify payroll weights or account for overlapping groups.
+* Supply counts for both sexes. Below-average and contractual minimum-wage
+  supplement rates use within-sex denominators. Schedule 2(5) also checks
+  recipients of that sex against all workers. This merits review. Only
+  whole percentages are supported. Confirm any rounding to nearest,
+  half up. Mark unavailable comparisons for a single-sex workforce, group
+  or extent. A blank alone is insufficient. A zero code requires a known
+  convention. An absent sex has zero workers in each subset, even without
+  separate counts. Its share of a positive workforce is measurable.
 * §6B(f). The commissioner must publish the submitted Schedule 3 data.
   Supply §33A status at transfer, form, requested data and timeliness.
   This route discharges publication including the website. We read the
-  exception to permit publication before preparation. Deemed publication
-  stands on its own date. The combined annual check still requires
-  agreement with the internal figures. The notices remain separate.
-  Amendment §6(b) requires first reports by 1 June 2022 for the previous
-  year. The draft also uses the preceding calendar year for subsequent
-  annual reports, without prescribing a later annual deadline. The text
-  says “once a year” and may also allow current-year figures at year end.
+  exception to permit publication before preparation. The annual check
+  still requires agreement with internal figures. Amendment §6(b)
+  requires first reports by 1 June 2022 for the previous year. We use the
+  preceding calendar year for later annual reports without prescribing a
+  deadline. “Once a year” may also allow current-year figures at year end.
 
 ## Independent comparisons
 
@@ -162,3 +160,10 @@ Nos. 94, 96 and 100 now record the stipulated absence of a representative
 union. Two large exploratory reports exceeded the engine's limit of 16
 Boolean parameters per query. Narrower versions reproduced the relevant
 results. Large records with unresolved reporting duties may hit this limit.
+
+The third reading prompted 11 records covering the cap, means, missing
+comparisons, zero subsets, union evidence, notice contents, corrections,
+document identity and publication sequence. The correction example now
+uses an explicit link instead of inferring a shared source from repeated
+figures. For the eight-month delay the draft still finds eventual annual
+completion, with a separate negative result on promptness.

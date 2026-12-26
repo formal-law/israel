@@ -1,0 +1,2 @@
+define case1()
+  under "Positive evidence that the employer had no knowledge" if not (הפרת_שינוי(@ש1,@20240501))

@@ -1,0 +1,6 @@
+define case1()
+  under "stale index publication" if בגבול_הרגיל(@15450,@20130301)
+define case2()
+  under "stale index publication (2)" if not (בגבול_הרגיל(@17000,@20130301))
+define case3()
+  under "stale index publication (3)" if across some record (בגבול_הרגיל(@17000,@20240301)) and across some record (not (בגבול_הרגיל(@17000,@20240301)))
