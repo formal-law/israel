@@ -160,3 +160,25 @@ python3 -B tools/draft.py estimate tests/ID/NAME.parts                  # its si
 ```
 
 `law` itself (`../hereby/.lake/build/bin/law`) takes the same commands. On a test of this repository it reads the released rules, so its answers are not about your draft.
+
+## Trying compact test files
+
+This is a reversible trial. Keep the original `.facts`, `.law`, `.parts` and `.contract` files until all the tools that read them support `.worlds`.
+`pack` checks the generated files and stores each `.facts` file as a separate world. It freezes disputed answers from the existing contracts
+for regression tests. `render` rebuilds the files in an empty folder. You can discard the scratch folder after the comparison.
+
+```sh
+scratch=$(mktemp -d)
+python3 -B tools/worlds.py pack tests/gift "$scratch/packed"
+python3 -B tools/worlds.py render "$scratch/packed" "$scratch/restored" --evidence tests/gift
+python3 -B tools/check_worlds.py gift --packed "$scratch/packed"
+python3 -B tools/check_worlds.py gift --packed "$scratch/packed" --draft --engine cases-068-069 cases-074-074 own-special
+python3 -B tools/check_worlds.py gift --packed "$scratch/packed" --draft --all
+```
+
+`check_worlds.py` renders afresh and compares every world's files and paths. Omit `--packed` to make a fresh pack too.
+Only `--engine` (named worlds) and `--all` (all worlds of this title) run the engine. Each runs both forms without a cache.
+Omit `--draft` to run against the released rules.
+
+Keep `cases.md`, `skips.txt` and `.answers.json` separately. The checker includes the extra JSON queries in both runs.
+Manual, historical and sliced jobs stay separate. Run `tools/test.py` for the full suite.
