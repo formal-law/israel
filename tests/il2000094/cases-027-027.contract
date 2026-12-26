@@ -1,0 +1,2 @@
+define case1()
+  under "27 Must the Labour Court award exactly 100 shekels under this Act?" if not (פסיקה_בגובה_הנזק(@הליך27,@קיבל27,@100,@חובה,@2))

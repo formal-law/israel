@@ -1,2 +1,6 @@
 define case1()
   under "46 Does the presumption against Tal stand?" if חזקת_הפרה(@טל46,@תאגיד46,@קיבל46,@2)
+define case2()
+  under "Verify the underlying offence separately from any presumption" if עבירה_בתאגיד(@תאגיד46,@קיבל46)
+define case3()
+  under "Verify the underlying offence separately from any presumption (2)" if not (חזקת_הפרה(@מירה46,@תאגיד46,@קיבל46,@2))

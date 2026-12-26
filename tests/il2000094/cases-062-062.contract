@@ -1,2 +1,4 @@
 define case1()
-  under "62 Does her agreement make C's receipt lawful?" if not (not הניסיון_אינו_גורע(@הסכם62,@דנה62,@הגנה_מקבלה62,@1) and not קבלה_אסורה(@קיבל62,@דנה62,@לקוח62))
+  under "62 Does her agreement make C's receipt lawful?" if not (not קבלה_אסורה(@קיבל62,@דנה62,@לקוח62))
+define case2()
+  under "The term or waiver remains ineffective when the employer acts" if הניסיון_אינו_גורע(@הסכם62,@דנה62,@הגנה_מקבלה62,@2)

@@ -4,17 +4,22 @@
 כן פקיד(טל43,תאגיד43,1)
 כן אחריות_מטעם_התאגיד(טל43,תאגיד43,גיוס43,1)
 # Represent the stipulated offence by taking cash from a job applicant as a hiring condition.
-# The specified employee is the offending employer and also works for the corporation.
+# Reconstruct the offence as a corporate recruitment act performed through that employee.
 כן עובד_אצל(עובד43,תאגיד43,1)
-כן מועמד_אצל(מועמד43,עובד43,1)
+כן מועמד_אצל(מועמד43,תאגיד43,1)
 כן סיווג_הנכס(כסף43,כסף_מזומן)
 כן העמיד(פיקדון43,מועמד43,כסף43)
 לא שועבד(פיקדון43)
 לא להבטחת_הישארות(פיקדון43)
 כן כתנאי_לקבלה(פיקדון43)
 כן מועד_המעשה(קיבל43,1)
-כן פעולה(קיבל43,פיקדון43,עובד43,קבלה_ישירה)
+כן פעולה(קיבל43,פיקדון43,תאגיד43,קבלה_עקיפה)
+כן ביצע_מטעם(קיבל43,עובד43,תאגיד43)
 כן בוצע(קיבל43)
 כן תחום_המעשה(קיבל43,גיוס43)
 כן יום_המועד(2,20140715)
 ? חזקת_הפרה(@טל43,@תאגיד43,@קיבל43,@2)
+
+## Verify the underlying offence separately from any presumption
+? yes: עבירה_בתאגיד(@תאגיד43,@קיבל43)
+? yes: עבירה_בידי_עובד(@עובד43,@תאגיד43,@קיבל43)

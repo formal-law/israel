@@ -1,2 +1,4 @@
 define case1()
-  under "61 Does the waiver make the forfeiture lawful?" if not (not הניסיון_אינו_גורע(@הסכם61,@דנה61,@הגנה_ממימוש61,@2) and not מימוש_אסור(@מימש61,@דנה61,@אלי61))
+  under "61 Does the waiver make the forfeiture lawful?" if not (not מימוש_אסור(@מימש61,@דנה61,@אלי61))
+define case2()
+  under "The term or waiver remains ineffective when the employer acts" if הניסיון_אינו_גורע(@הסכם61,@דנה61,@הגנה_ממימוש61,@3)

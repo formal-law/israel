@@ -1,2 +1,6 @@
 define case1()
   under "43 Is Tal presumed to have breached the officer's duty?" if חזקת_הפרה(@טל43,@תאגיד43,@קיבל43,@2)
+define case2()
+  under "Verify the underlying offence separately from any presumption" if עבירה_בתאגיד(@תאגיד43,@קיבל43)
+define case3()
+  under "Verify the underlying offence separately from any presumption (2)" if עבירה_בידי_עובד(@עובד43,@תאגיד43,@קיבל43)

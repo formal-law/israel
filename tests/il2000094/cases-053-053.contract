@@ -1,2 +1,6 @@
 define case1()
   under "53 Does H's enforcement fall under the prohibition?" if מימוש_אסור(@מימש53,@דנה53,@מארח53)
+define case2()
+  under "The host did not receive the note and the contractor did not enforce it" if not (קבלה_אסורה(@קיבל53,@דנה53,@מארח53) or מימוש_אסור(@מימש53,@דנה53,@אלי53))
+define case3()
+  under "The host did not receive the note and the contractor did not enforce it (2)" if אסור_לממש(@פיקדון53,@דנה53,@מארח53,@2) and הפרה_שבפרט_16(@מימש53,@מארח53)

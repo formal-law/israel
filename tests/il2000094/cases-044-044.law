@@ -20,17 +20,20 @@
 כן פקיד(טל44,תאגיד44,1)
 כן אחריות_מטעם_התאגיד(טל44,תאגיד44,גיוס44,1)
 # Represent the stipulated offence by taking cash from a job applicant as a hiring condition.
-# The specified employee is the offending employer and also works for the corporation.
+# Reconstruct the offence as a corporate recruitment act performed through that employee.
 כן עובד_אצל(עובד44,תאגיד44,1)
-כן מועמד_אצל(מועמד44,עובד44,1)
+כן מועמד_אצל(מועמד44,תאגיד44,1)
 כן סיווג_הנכס(כסף44,כסף_מזומן)
 כן העמיד(פיקדון44,מועמד44,כסף44)
 לא שועבד(פיקדון44)
 לא להבטחת_הישארות(פיקדון44)
 כן כתנאי_לקבלה(פיקדון44)
 כן מועד_המעשה(קיבל44,1)
-כן פעולה(קיבל44,פיקדון44,עובד44,קבלה_ישירה)
+כן פעולה(קיבל44,פיקדון44,תאגיד44,קבלה_עקיפה)
+כן ביצע_מטעם(קיבל44,עובד44,תאגיד44)
 כן בוצע(קיבל44)
 כן תחום_המעשה(קיבל44,גיוס44)
 כן יום_המועד(2,20140715)
-כן הוכיח_שעשה_כל_שניתן(טל44,תאגיד44,קיבל44,2)
+כן הוכיח(טל44,תאגיד44,קיבל44,עשה_כל_שניתן_למילוי_חובתו,2)
+
+# Verify the underlying offence separately from any presumption

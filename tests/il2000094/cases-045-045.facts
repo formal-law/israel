@@ -4,18 +4,24 @@
 כן פקיד(טל45,תאגיד45,1)
 כן אחריות_מטעם_התאגיד(טל45,תאגיד45,גיוס45,1)
 # Represent the stipulated offence by taking cash from a job applicant as a hiring condition.
-# The specified employee is the offending employer and also works for the corporation.
+# Reconstruct the offence as a corporate recruitment act performed through that employee.
 כן עובד_אצל(עובד45,תאגיד45,1)
-כן מועמד_אצל(מועמד45,עובד45,1)
+כן מועמד_אצל(מועמד45,תאגיד45,1)
 כן סיווג_הנכס(כסף45,כסף_מזומן)
 כן העמיד(פיקדון45,מועמד45,כסף45)
 לא שועבד(פיקדון45)
 לא להבטחת_הישארות(פיקדון45)
 כן כתנאי_לקבלה(פיקדון45)
 כן מועד_המעשה(קיבל45,1)
-כן פעולה(קיבל45,פיקדון45,עובד45,קבלה_ישירה)
+כן פעולה(קיבל45,פיקדון45,תאגיד45,קבלה_עקיפה)
+כן ביצע_מטעם(קיבל45,עובד45,תאגיד45)
 כן בוצע(קיבל45)
 כן תחום_המעשה(קיבל45,גיוס45)
 כן יום_המועד(2,20140715)
-# The only proof concerns nonreceipt by Tal personally.
+כן הוכיח(טל45,תאגיד45,קיבל45,לא_קיבל_בעצמו,2)
 ? חזקת_הפרה(@טל45,@תאגיד45,@קיבל45,@2)
+
+## Verify the underlying offence separately from any presumption
+? yes: עבירה_בתאגיד(@תאגיד45,@קיבל45)
+? yes: עבירה_בידי_עובד(@עובד45,@תאגיד45,@קיבל45)
+? no: הוכיח_שעשה_כל_שניתן(@טל45,@תאגיד45,@קיבל45,@2)
