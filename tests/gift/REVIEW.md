@@ -13,85 +13,87 @@ Signatures and the legislative history footnote are omitted. Visual comparison w
 
 ## Reading and record
 
-Give each attempted disposition and each undertaking one donor, recipient, asset and date. Identify
-the promise that a later gift is meant to fulfill with לשם_קיום. Give distinct names to different conditions,
-duties, changes of position, incidents and instruments. Omitted closed facts are false.
-Use משתנה for uncertain events or classifications, including an unknown special-law exception.
-Open findings stay unresolved when omitted. Use YYYYMMDD throughout, or YYYYMMDDhhmm throughout
-when order within a day matters. Equal values include events at that instant. The engine orders
-numbers and does not validate dates.
+Give each attempted disposition and each undertaking one donor, recipient, asset and date. Link
+the two with לשם_קיום when a gift is intended to satisfy a promise. Use distinct identifiers for
+different conditions, duties, changes of position, incidents and documents. Record YYYYMMDD
+throughout, or YYYYMMDDhhmm throughout for order within a day. An event counts at the instant
+shown. The engine orders numbers and does not validate dates. Omitted closed facts are false.
+Use משתנה for uncertain events or exceptions. Open findings stay unresolved when omitted.
 
-* **§§1–2.** Record property type, consideration and donor intent separately. An unknown kind
-  leaves eligibility open. An accomplished waiver of the donor's right against the recipient
-  or forgiveness of the recipient's debt to the donor needs no handover. Its validity is
-  supplied independently of the §6 title routes. A gift completes at the first qualifying
-  conveyance with agreement. Express assent lasts until a subsequent rejection or a finding
-  of dissent. The recipient can assent again. A finding of dissent defeats assent at that instant.
-* **§3.** The recipient's presumed assent can be displaced by notice to this donor within
-  a reasonable time of first knowledge. Supply the first date if known. A donor's notice
-  can date knowledge unless earlier awareness is already apparent. Assent or rejection shows
-  awareness by that time. It cannot date first knowledge precisely. If that date remains
-  unknown, assess timeliness using זמן_סביר_בלי_תאריך_ידיעה. A purported rejection before
-  an expressly recorded first learning date is disregarded.
-  Notice can count before delivery if it identifies this gift. Another reading would require
-  the act of giving first.
-  A timely later rejection removes the presumption when assessing the earlier conveyance as
-  of the later date. Independent proof of agreement can still stand. No remedy is inferred.
-* **§4.** A condition alone imposes no duty. Record מתלה as yes for a suspensive condition and
-  no for a terminating one. Omission leaves the effect open. Only record fulfillment that
-  the term covers, including an earlier event if the term expressly counts it.
-  Duties to act or abstain must concern the asset. An express start, fulfillment or expiry
-  limits demands by the donor, the beneficiary or, with public interest in that duty, the
-  Attorney General or representative. Fulfillment counts from the agreed start, even before
-  conveyance, or from formation if the parties set no start. Demands require an operative
-  gift. Record recurring installments separately.
-* **§5(a).** The future disposition is of property, including a promised waiver or remission.
-  Identify the creditor and debtor when specifying either. A written instrument is required
-  before §5 withdrawal applies. An oral undertaking fails the form test. Lack of a §5
-  permission says nothing about whether the donor is otherwise bound.
-* **§5(b)–(c).** Actual change in reliance or a written waiver bars ordinary withdrawal.
-  Date a waiver when it takes effect. Signing a document before the promise does not by
-  itself settle whether the waiver takes effect on delivery. A particular incident of disgraceful conduct toward the donor or a family member, or
-  substantial financial deterioration of the donor, can independently justify it. Each
-  judgment concerns the same incident. This reading counts incidents from the promise
-  onward. Earlier misconduct discovered later is debatable. A valid withdrawal ends permission
-  after exercise. Fulfillment or other expiry also ends it. Performance requires an operative
-  gift here. An alternative would count the formation of a conditional gift. A transfer
-  arriving after cancellation or effective withdrawal may still complete a gift in its
-  own right. It cannot then fulfill an ended undertaking. The rules do not decide remedies.
+* **§§1–2.** Record property type, consideration and donative intent separately. A waiver
+  of the donor's right against the recipient or forgiveness of the recipient's debt to
+  the donor needs no handover. Where another law governs that very release, record the
+  special procedure under §6. The gift completes at the first qualifying conveyance with
+  agreement. If donor assent ends before conveyance, record פסקה_כוונת_הנותן. A new
+  proposal needs its own identifier. An earlier completed gift survives a change of mind.
+* **§3.** Notice of rejection to the donor within a reasonable time of first knowledge
+  defeats the presumption. A donor's notice can date knowledge unless earlier awareness
+  is apparent. Assent or rejection shows awareness by that time. If the first date is still
+  unknown, assess timeliness with זמן_סביר_בלי_תאריך_ידיעה. An objection before the stated
+  first learning date is disregarded. An identifiable rejection can count before dispatch.
+  A timely later rejection removes the presumption when reassessing an earlier transfer.
+  Independent assent survives unless withdrawn before conveyance. A finding of dissent
+  ends prior assent and defeats the presumption at that instant. Its persistence is
+  debatable. Renewed consent after rejection needs a fresh act of transfer, for example
+  donor notice to a holder.
+* **§4.** A condition alone imposes no duty. Record מתלה as yes for a suspensive condition
+  and no for a terminating one. Omission leaves the effect open. Supply only events that
+  count under the term, including prior events if the term covers them.
+  Each act or abstention must concern the asset. Record recurring installments separately.
+  Fulfillment counts from the agreed start, or by default from the attempted disposition,
+  even before conveyance. An earlier act needs a term admitting early performance.
+  Demands require an operative gift and an outstanding duty whose start has arrived.
+  Claimants are the donor, the beneficiary and, given public interest in that duty,
+  the Attorney General or representative.
+* **§5(a).** A promise needs its own finding of donative intent, even for a transfer
+  without payment. A trustee's return of property may lack that intent. Identify creditor
+  and debtor for a promised release. Writing is required before §5 withdrawal applies.
+  This leaves the effect of retracting an oral promise to other law. A later document
+  counts only if it embodies an undertaking. Record any external termination.
+* **§5(b)–(c).** Change of position in reliance or a written waiver bars ordinary withdrawal.
+  Date the waiver when it takes effect. Signing in advance does not establish whether
+  it operates on delivery. Disgraceful conduct toward the donor or family, or substantial
+  financial deterioration of the donor, may independently justify withdrawal. Findings
+  must concern the same incident. This reading counts incidents from the promise onward.
+  Earlier misconduct discovered later remains debatable.
+  Withdrawal, fulfillment or other expiry ends permission. A transfer after termination
+  may complete an independent gift. An ordinary promise requires an operative gift for
+  performance. If the promise expressly calls for a conditional gift, formation on the
+  same terms suffices. Conditions governing the undertaking's own validity are external.
+  Record its effective date and any expiry. The rules do not decide remedies.
 * **§6.** Delivery, delivery of an entitling instrument, and donor notice to a current holder
-  are distinct routes. Possession and entitlement are findings for the relevant instant.
-  Special provisions on this transfer displace all three throughout the disposition.
-  Each הוראות_מיוחדות_להעברה row identifies the transfer and a possible vesting date under
-  that law. A registration date does not start the special regime. The external outcome
-  on each candidate date stays open until supplied.
-  Title here means passage by this gift, assuming authority to convey. Supply מנוע_מלהקנות
-  if the donor lacks authority at that time, including after an earlier disposition.
-  The model does not trace chains of ownership. Without that finding two dispositions
-  of one asset can both appear effective.
+  are distinct routes. Possession and entitlement are findings at that instant. Each
+  הוראות_מיוחדות_להעברה row identifies a disposition governed throughout by special law
+  and a candidate date for external vesting. Record all such dates. The outcome on each
+  stays open until supplied. If a successful external act only extinguishes a right,
+  supply סילוק_בלבד_בדין_המיוחד. The alternative reading confines the proviso to title
+  routes and takes any §1(c) release as already effective.
+  Title here assumes authority to convey. Supply מנוע_מלהקנות when authority is absent,
+  including after an earlier disposition. The rules do not trace ownership chains.
+  Without that finding two dispositions of one asset can both appear effective.
 * **§§7–8.** Book VII of the Mejelle is repealed from commencement. The saving applies
-  separately to earlier gifts and undertakings. Case 74 treats post-commencement performance
-  of an earlier promise as a new gift. The alternative carries the old regime through performance.
-  Questions ending in לפי_הדין_החל defer to an outside source for prior law and transactions
-  outside this Act, including sales.
+  separately to earlier gifts and undertakings. Case 74 treats later performance of an
+  earlier promise as a new gift. The alternative carries the old regime through performance.
+  Questions ending in לפי_הדין_החל defer to an outside source for prior law and other
+  transactions outside this Act, including sales.
 
 ## Checks
 
 The independent [situations](cases.md) matched on 35 yes, 34 no and four undecided questions
-at the first blind checkpoint, with one disputed question and none skipped. After the answers
-were visible, review led to changes for paid exchanges, promised releases, intraday order
-and notice before dispatch. A second model's 23 probes led to changes for missing knowledge
-dates, continuing assent, unspecified conditions and asset kinds, special-law coverage,
-early performance and evidence of authority. After translating one terminating-condition
-flag to the new notation, 16 of 23 probe records agreed in full. Five differed on the
-readings above concerning accomplished waiver, conditional performance, an oral promise,
-a pre-existing condition or earlier misconduct. Two assumed automatic tracking of title.
-A third reading prompted changes for earlier evidence of awareness, performance before
-conveyance and cancellation before delivery. Twenty of its 21 questions then matched.
-The other assumes a waiver signed in advance takes effect on delivery. Both timings
-are illustrated in [own-instrument.facts](own-instrument.facts).
+at the first blind checkpoint, with one disputed question and none skipped. All subsequent
+changes came after seeing the answers. These examples now serve as regressions.
 
-The original situations now serve as regressions. The `own-*.facts` records test the
-earlier examples, timing, identities, missing findings and combinations
-of the grounds for withdrawal. The JSON checks distinguish prior-law referrals from an
-unresolved special-law finding.
+The first three readings prompted changes to scope, promised releases, intraday order,
+knowledge, assent, conditions, early performance, title assumptions and cancellation.
+The fourth prompted changes to special releases, intent, the default start for performance
+and conditional gifts promised expressly. After supplying the new intent finding from
+the stated contexts, 19 of 23 usable probes agreed in full. Four took different readings
+of earlier dissent, renewed assent and conditional performance.
+
+The translated records for 31–32, 34–52 and 72–74 now state the assumption that an
+undertaking “to give” the named asset with no other stated purpose expresses donative
+intent. Without that inference, §5 and the regime may be undecided. The numbered questions
+and expected answers are unchanged. The [purpose tests](own-purpose.facts) exercise missing
+and negative intent. Other `own-*.facts` cover the earlier examples, timing, identities,
+missing findings and combinations of the grounds for withdrawal. JSON checks distinguish
+prior-law referrals from an unresolved special-law finding.
