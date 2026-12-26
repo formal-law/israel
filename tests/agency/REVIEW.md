@@ -81,7 +81,12 @@ exhaustiveness of the history or uniqueness of every item identifier.
   ratification. The claim for loss follows withdrawal. Even a purported
   personal legal act can induce reliance. This reading allows the §6(b) remedy
   though §1(b) bars ratification. Applying §1(b) to all of §6 would deny that
-  remedy. Protection of a prior purchaser preserves the same identified right
+  remedy. The principal can ratify a sale to the agent beyond the price
+  limit. Section 8(3) contemplates self-contracting. Section 1(a) could
+  instead require a distinct counterparty for all of §6. Here the agent
+  knows the principal and has no §6(b) election against himself. Ratification
+  of the transaction alone does not erase any §8 breach.
+  Protection of a prior purchaser preserves the same identified right
   against conflicting ratification or adoption. It leaves other rights and
   general attribution intact. Use the same right identifier and indicate
   prejudice. A separate contractual claim for equivalent value is outside the
@@ -117,7 +122,10 @@ exhaustiveness of the history or uniqueness of every item identifier.
   principal, including in hidden agency. A fresh receipt begins separate
   custody. The lien covers those assets until possession ends or the
   corresponding balance is discharged. It suspends delivery of the retained
-  document alone. A promise can breach §8(4) without being an actual benefit
+  document alone. On repeated receipt of the same deed under one mandate,
+  the lien suspends every pending demand for that deed. Delivery satisfies
+  demands arising from earlier receipts, never later ones. A promise can
+  breach §8(4) without being an actual benefit
   under §10(b). The result for profit records accrual. Fees and other debts
   must be independently established. Reasonably incurred expenses and
   commitments are included in the amounts due. Set-off is available for
@@ -130,7 +138,10 @@ exhaustiveness of the history or uniqueness of every item identifier.
   allocation and other legislation are outside the rules.
 * For §§6, 10–13 link receipts and debts to their particular act where
   authority for that act matters. Otherwise an established mandate is the
-  source. Without such a grant, a single prior act under the claimed mandate is
+  source. An excess of authority during the mandate does not of itself
+  defeat recovery of related gains or set-off of independently established
+  debts arising from the agency. It does not establish indemnity either.
+  Without such a grant, a single prior act under the claimed mandate is
   taken as the source of a related receipt or expense. If there are several
   possibilities give the link explicitly, or leave attribution unsettled.
   Ratification takes effect for these questions once given and accounts for
@@ -143,7 +154,7 @@ exhaustiveness of the history or uniqueness of every item identifier.
 
 ## Checks
 
-There are 477 checks across 100 assemblies. The original 19 author records
+There are 526 checks across 106 assemblies. The original 19 author records
 include former situations on commencement, gifts, notice, protected mandates,
 ratification and adverse rights, undisclosed principals, breach and retention.
 They exercise repeated mandates and receipts, two equal payments, changing time
@@ -185,3 +196,9 @@ account fact. Merely acting in one's own name can be consistent with a hidden
 agency. The earlier retention test now identifies the old payment with its own
 debt. Additional controls cover expiry of security, an adverse right and an
 actual subagent appointment.
+
+
+A third independent review led to controls for benefits and agreed debts
+linked to an unauthorized waiver, temporary custody and renewed possession of
+one deed, and the disputed self-contracting example. The existing section
+8 duty remains a separate question from attribution of the transaction.

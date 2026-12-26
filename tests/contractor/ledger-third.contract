@@ -1,0 +1,6 @@
+define case1()
+  under "Third party beneficiary with a remedy established by another source" if שמירת_תרופות_אחרות(@ח,@20240102)
+define case2()
+  under "Third party beneficiary with a remedy established by another source (2)" if נשמר_סעד(@ס,@ה,@ד,@ק,@20240102)
+define case3()
+  under "Third party beneficiary with a remedy established by another source (3)" if not (נשמר_סעד(@ס,@ה,@מ,@ק,@20240102) or נשמר_סעד(@ס,@ה,@ד,@מ,@20240102))

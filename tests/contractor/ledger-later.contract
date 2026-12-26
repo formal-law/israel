@@ -1,0 +1,6 @@
+define case1()
+  under "No reasonable pickup time had elapsed even the day after damage" if פטור(@ח,@מ,@ק,@20240105)
+define case2()
+  under "No reasonable pickup time had elapsed even the day after damage (2)" if not (איחר_לקבל(@ט,@20240103))
+define case3()
+  under "No reasonable pickup time had elapsed even the day after damage (3)" if across some record (איחר_לקבל(@ט,@20240105)) and across some record (not (איחר_לקבל(@ט,@20240105)))

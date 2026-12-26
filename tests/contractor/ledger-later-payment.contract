@@ -1,0 +1,8 @@
+define case1()
+  under "Money later paid on the first line cannot carry its credit to a second" if יתרת_שכר(@ח,@60,@20240103)
+define case2()
+  under "Money later paid on the first line cannot carry its credit to a second (2)" if יתרת_שכר(@ח,@50,@20240104)
+define case3()
+  under "Money later paid on the first line cannot carry its credit to a second (3)" if not (עכבון_לחוב(@ט,@א,@20240104))
+define case4()
+  under "Money later paid on the first line cannot carry its credit to a second (4)" if סכום_מובטח(@ט,@ב,@50,@20240104)

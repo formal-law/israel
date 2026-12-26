@@ -1,0 +1,8 @@
+define case1()
+  under "Ratifying a sale does not erase the breach of the duty against self-dealing" if הפרת_חובה(@הפרה,@עצמו)
+define case2()
+  under "Ratifying a sale does not erase the breach of the duty against self-dealing (2)" if תרופות_חוזיות(@הפרה,@2023010300)
+define case3()
+  under "Ratifying a sale does not erase the breach of the duty against self-dealing (3)" if מחייב_את_השולח(@ע,@2023010300)
+define case4()
+  under "Ratifying a sale does not erase the breach of the duty against self-dealing (4)" if not (ברירה_לצד(@ע,@2023010200))

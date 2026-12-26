@@ -1,0 +1,6 @@
+define case1()
+  under "Assigned remedy for a breach against the customer" if נשמר_סעד(@ס,@ה,@ד,@ק,@20240103)
+define case2()
+  under "Assigned remedy for a breach against the customer (2)" if not (נשמר_סעד(@ס,@ה,@מ,@ק,@20240103) or נשמר_סעד(@ס,@ה,@ד,@ק,@20240102))
+define case3()
+  under "Assigned remedy for a breach against the customer (3)" if not (נשמר_סעד(@ס,@ה,@ד,@ק,@20240104))

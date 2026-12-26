@@ -1,0 +1,6 @@
+define case1()
+  under "Simultaneous overdraw of one line has no artificial priority" if not (ניכה_כדין(@פ,@א,@40,@20240103) or ניכה_כדין(@ל,@א,@40,@20240103))
+define case2()
+  under "Simultaneous overdraw of one line has no artificial priority (2)" if יתרת_שכר(@ח,@100,@20240103)
+define case3()
+  under "Simultaneous overdraw of one line has no artificial priority (3)" if סכום_מובטח(@ט,@א,@50,@20240103)

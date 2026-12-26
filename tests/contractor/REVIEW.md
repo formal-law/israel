@@ -22,7 +22,9 @@ an unresolved event with a varying row. Open findings include employment,
 remuneration if no positive fee is given, principal materials, repairability,
 adequacy, reasonableness and responsibility for a loss. A supplied reasonable
 deadline controls. Otherwise record expiry or an express finding that time
-has not yet run. Once established, expiry from the same trigger persists.
+has not yet run. Expiry from the same trigger persists. A finding that
+time still remained also covers earlier instants from that trigger. These
+findings bound the interval, including for retrospective inquiries.
 Silence on elapsed time, missing valuations and unquantified settlements
 can leave results open. Open amounts on different queries are independent.
 For consistent alternatives supply linked varying amounts.
@@ -34,9 +36,15 @@ For consistent alternatives supply linked varying amounts.
   promise from a payment due today. Specify work and service separately.
   Where itemized, the dated tasks exhaust that kind of performance. Cancel a
   replaced task and add the replacement on the amendment date. Report
-  completion on each asset separately. Record a wage change on its effective
-  date. A prior payment in full credits the old agreed amount. Record any
-  corresponding changes to charges separately. Ending future obligations
+  completion on each asset separately. A positive fee agreed later establishes
+  paid work from that date, leaving classification at formation unchanged.
+  Payment in full covers the instalments under the terms then in force,
+  including advances. If a charge made on old terms falls due after a price
+  change, use `נקבע_חיוב` to give its agreement date. Otherwise its due date
+  identifies the terms. Record corresponding changes to charges separately.
+  A release extinguishes the unpaid part of a wage charge without ending
+  performance. A known unpaid instalment can establish a duty even if the
+  overall amount remains unknown. Ending future obligations
   preserves wage charges already due until payment, exemption or separate
   extinction. Supply the charge schedule to identify accrued rights.
 * §3. Record departures from what was agreed, actual or constructive discovery
@@ -61,16 +69,23 @@ For consistent alternatives supply linked varying amounts.
   smaller of the defect-specific decline and the fee left unpaid before
   elections. Record a deduction separately against a due wage charge, with
   that day's valuation. A new valid election replaces the prior total for
-  this defect. Withdrawal or cure ends the credit. Restitution after
-  payment, splitting one deduction across charges, invalid excess claims and
-  allocation between overlapping losses remain outside. Supply
-  nonoverlapping amounts within the combined balance.
+  this defect. Withdrawal or cure ends the credit. Earlier credits on the
+  same instalment reduce the room for another deduction. We reject an
+  excessive election as submitted. If simultaneous elections together
+  exceed the available amount on one instalment, that group fails and the
+  prior balance stands. The text supplies no priority or partial acceptance
+  rule. Restitution, splitting one deduction across charges and allocation
+  between overlapping losses remain outside. Give nonoverlapping losses
+  and a consistent schedule within the overall fee.
 * §5. A lien requires present custody from customer delivery for performance
   and an outstanding charge from the same transaction. Link each payment to
   its charge and identify wage lines. A separate full settlement credits a
   quantified line once. An exercised deduction reduces the wage, the charge
-  and the lien. Distinguish a fully paid line of unknown size from payment
-  of the entire fee.
+  and the lien. A later payment cannot transfer excess credit to another
+  charge. A wage lien is bounded by the total unpaid fee. After a price
+  reduction affecting multiple charges, supply the revised allocation. A
+  single cap cannot apportion the reduction. Distinguish a fully paid line
+  of unknown size from payment of the entire fee.
 * §6. We read collection as physical receipt from the contractor, so there
   is no duty to pick up an asset already with the customer. If the contractor
   missed the agreed date, treat it as unusable and fall back to reasonable
@@ -85,11 +100,13 @@ For consistent alternatives supply linked varying amounts.
   entire fee. The Act gives no express reinstatement on later recovery or
   making good. Both scope and persistence are contestable. Ultimate keeper
   liability remains outside this book.
-* §§7–10. §7 preserves independently established breach remedies, creating
-  no tariff. §8(a) displaces rules by matter, with separate inputs for
-  substituted compliance or collection standards. Record the combined
-  interval of overlapping overrides of one kind. §8(b) routes supply to the
-  Sale Law on the undertaking to furnish principal materials for that asset.
+* §§7–10. §7 preserves independently established remedies for a party's
+  breach. The other source identifies the holder and obligor, including
+  rights of a beneficiary or assignee. §8(a) displaces rules by matter,
+  with separate inputs for substitute compliance or collection standards.
+  Record the combined interval of overlapping overrides of one kind.
+  §8(b) routes supply to the Sale Law on the undertaking to furnish
+  principal materials for that asset.
   Model severable supplies separately. The referral covers the unit recorded
   as a supply contract, with no main-purpose test for a mixed engagement.
   §§9–10 follow the covered matter. A broader reading could exclude both
@@ -123,4 +140,14 @@ or late completion, and notice with missing discovery evidence. Its
 deduction record specified only payment of the remainder. The revised
 record specifies the election too. The account and work records check
 those repairs, the unused deduction, replacement and cure, and an agreed
-wage increase. No independent legal assessment has been made.
+wage increase.
+
+We reproduced the third reader’s findings. Two deductions could exceed
+one instalment and a fee increase could revive a prepaid charge. The draft
+also missed a release, a known unpaid balance in the absence of an overall
+fee, bounds on waiting times and third-party rights. The ledger records
+check the repairs and the disputed effect of a dated positive fee. They
+also exercise simultaneous elections, an election that exactly fits,
+payment after a deduction, a charge due under revised terms and a fee
+reduction. The alternative readings of knowledge in §4 and the exclusions
+in §§9–10 remain as above. No independent legal assessment has been made.

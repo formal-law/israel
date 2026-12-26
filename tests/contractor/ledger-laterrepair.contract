@@ -1,0 +1,4 @@
+define case1()
+  under "A nonurgent repair before the later finding that reasonable time had not elapsed" if not (החזר_הוצאה(@ה,@מ,@ק,@25,@20240105))
+define case2()
+  under "A nonurgent repair before the later finding that reasonable time had not elapsed (2)" if not (היתר_בעת_התיקון(@פ,@20240103))

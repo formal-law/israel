@@ -1,0 +1,6 @@
+define case1()
+  under "Original line matures after a price increase, with a new charge for the extra fee" if not (עכבון_לחוב(@ט,@א,@20240105))
+define case2()
+  under "Original line matures after a price increase, with a new charge for the extra fee (2)" if יתרת_שכר(@ח,@50,@20240105)
+define case3()
+  under "Original line matures after a price increase, with a new charge for the extra fee (3)" if סכום_מובטח(@ט,@ב,@50,@20240105)

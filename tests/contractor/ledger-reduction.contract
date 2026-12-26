@@ -1,0 +1,8 @@
+define case1()
+  under "A reduced fee bounds security on a larger original instalment" if סכום_מובטח(@ט,@א,@60,@20240103)
+define case2()
+  under "A reduced fee bounds security on a larger original instalment (2)" if יתרת_שכר(@ח,@40,@20240104)
+define case3()
+  under "A reduced fee bounds security on a larger original instalment (3)" if סכום_מובטח(@ט,@א,@40,@20240104)
+define case4()
+  under "A reduced fee bounds security on a larger original instalment (4)" if not (סכום_מובטח(@ט,@א,@60,@20240104))
