@@ -36,6 +36,14 @@ The linked reviews give the actual choices and outstanding questions for each dr
   an enforceable earlier duty is unresolved. Avoid inventing an earlier commencement or a penalty. A first plan
   submitted on 1 November and approved on 16 November meets the submission deadline. Submission on 2 November misses it
   even if approved before commencement. Neither submission alone establishes the §1(a) plan.
+- **§1(a).** Test consultation and approval for the same plan at the time of adoption. Later approval leaves the
+  earlier answer unchanged. The draft requires fresh adoption. Retrospective validation would need separate support.
+  Compare [adoption before and after approval](../tests/students/submission.facts) and
+  [late submission](../tests/students/late.facts).
+- **§1(b)–(c).** Provisionally attach recognition to the institution. In the
+  [allocation example](../tests/students/allocation.facts) recognition for one degree can qualify the institution
+  for electives in another. A degree-specific reading would change the outcome. Leave the status of that other
+  degree and constraints from the external statute to the relevant sources.
 
 ## Shops
 
@@ -56,6 +64,9 @@ The linked reviews give the actual choices and outstanding questions for each dr
   services alongside shop operation, a principal-purpose reading could protect the shop where the recommended reading
   excludes the contract. Leave disputed purpose and necessity as facts.
 
+Compare [closure by party and day](../tests/shops/shops.facts) and
+[combined and separate contracts](../tests/shops/service.facts).
+
 ## School first aid
 
 [Draft review](../tests/il2000753/REVIEW.md) · [Test records](../tests/il2000753/)
@@ -63,7 +74,9 @@ The linked reviews give the actual choices and outstanding questions for each dr
 - **Original §§5–7.** The register confirms publication on 7 August 2001. Preserve first-plan preparation within six
   months and commencement at the end of six months as separate questions. Apply §3 teaching after commencement and
   school designation during the rollout from school year 5762 to the start of 5765. Designation before commencement
-  alone does not activate teaching.
+  alone does not activate teaching. The draft counts 7 February 2002 as both timely for preparation and the
+  first day of teaching at a selected school. Check the time-counting convention before reusing that choice.
+  Starting the next day would change the supervisor example in [timing](../tests/il2000753/timing.facts).
 - **2018 amendment §5.** Apply the amended provisions, including the expanded school definition and §§3A–C, by school
   from year 5779 through full coverage by the start of 5781. Keep §3 teaching continuous because the amendment leaves
   it unchanged. Reading the new rollout as restarting the whole Act would suspend teaching at an undesignated
@@ -82,6 +95,10 @@ The linked reviews give the actual choices and outstanding questions for each dr
   instructions reach those devices cannot be determined from the Act alone. Kit or signage failures alone do not
   trigger this fine.
 
+Compare [the two rollouts](../tests/il2000753/rollout.facts),
+[teaching at commencement](../tests/il2000753/timing.facts) and
+[device thresholds and upkeep](../tests/il2000753/equipment.facts).
+
 ## Bereaved parents
 
 [Draft review](../tests/il2025411/REVIEW.md) · [Test records](../tests/il2025411/)
@@ -99,6 +116,21 @@ The linked reviews give the actual choices and outstanding questions for each dr
   age. No express requirement fixes parental loss at that birthday. A death in year two leaves an earlier act
   unaffected, protects against a later act in year three and does not extend protection into year five. An eligibility
   snapshot at the birthday would deny protection in year three.
+
+Compare [employment changes and the forum for a disputed claim](../tests/il2025411/employment.facts)
+and [loss during the four-year period](../tests/il2025411/window.facts).
+
+## First-pass sample
+
+The four titles above have 14 records and 248 author checks. Each review keeps three questions open for a fresh
+reader. The author checks establish what the drafts do, including where the answer still depends on evidence.
+
+Against revision `1a55bdb5`, the survey count of inputs tied to an anonymous case fell from 42 to zero.
+Two titles had no dated inputs. Both now distinguish dates. To check the change in behaviour, compare the two
+schools in the rollout record. The old record used a single school year per assessment. In the new example the
+schools have the same enrolment and different designations. Teaching continues at both while equipment duties
+begin at different times. The next reader should check the amendment's application clause as well as the
+consolidated text.
 
 ## What transfers
 
