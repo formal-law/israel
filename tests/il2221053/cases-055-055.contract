@@ -1,0 +1,2 @@
+define case1()
+  under "55 May Lior decide to sell Adam's rights subject to family court approval?" if היתר_ניהול_לילד(@ליאור55,@פטירתדינה55,@א55,@החלטה55,@2025040112)

@@ -1,0 +1,2 @@
+define case1()
+  under "43 Must the court give management directions because of Dan?" if not (זיקת_קטין_לניהול(@דן43,@פטירתדינה43,@א43,@2025040112) and הוראות_בית_משפט_לניהול(@פטירתדינה43,@א43,@2025040112))

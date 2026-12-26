@@ -1,0 +1,2 @@
+define case1()
+  under "29 (disputed) Does this Act dispense with Cara's consent?" if not (ללא_הסכמת_מקבל_הזכות(@חלקקארה29,@קארה29,@החלטה29,@פטירתדינה29,@2025040112))

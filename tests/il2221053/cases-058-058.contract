@@ -1,0 +1,2 @@
+define case1()
+  under "58 Does Adam retain his right to 3,000 shekels of that rent during the proceedings?" if נשמר_חלק_יחסי(@אדם58,@החלטה58,@פטירתדינה58,@2025040112) and די_בכספים(@כסף58,@3000,@2025040112)

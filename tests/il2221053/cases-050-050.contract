@@ -1,0 +1,2 @@
+define case1()
+  under "50 May Lior make the sale decision under this Act while the charge is pending?" if not (היתר_ניהול_לילד(@ליאור50,@פטירתדינה50,@א50,@החלטה50,@2025040112))

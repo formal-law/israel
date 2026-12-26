@@ -1,0 +1,2 @@
+define case1()
+  under "21 Can Lior rely on that order for a decision about use on 1 April 2025?" if היתר_ניהול_לילד(@ליאור21,@פטירתדינה21,@א21,@החלטה21,@2025040112)

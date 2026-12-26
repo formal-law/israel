@@ -1,0 +1,2 @@
+define case1()
+  under "54 (disputed) May Lior decide to sell Adam's rights before the appeal ends?" if not (היתר_ניהול_לילד(@ליאור54,@פטירתדינה54,@א54,@החלטה54,@2025040112))

@@ -1,0 +1,2 @@
+define case1()
+  under "2 Can Lior make this decision without Adam's consent?" if היתר_ניהול_לילד(@ליאור2,@פטירתדינה2,@א2,@החלטה2,@2025040112) and ללא_הסכמת_בן_הזוג(@אדם2,@החלטה2,@פטירתדינה2,@2025040112)

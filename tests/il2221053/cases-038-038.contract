@@ -1,0 +1,2 @@
+define case1()
+  under "38 Must the decision receive family court approval under section 2(a)(2)?" if not (טעונה_אישור_משפחה(@החלטה38,@פטירתדינה38,@2025040112))

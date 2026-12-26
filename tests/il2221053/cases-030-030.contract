@@ -1,0 +1,2 @@
+define case1()
+  under "30 Does Lior's management power override Ruth's occupancy right?" if not (היתר_ניהול_לילד(@ליאור30,@פטירתדינה30,@א30,@החלטה30,@2025040112) and not שמירת_זכות_צד_שלישי(@מגוריורות30,@רות30,@פטירתדינה30,@א30,@2025040112))

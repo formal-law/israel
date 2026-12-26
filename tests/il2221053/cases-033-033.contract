@@ -1,0 +1,2 @@
+define case1()
+  under "33 Can Lior decide to mortgage A without Adam's consent under the management power?" if not (היתר_ניהול_לילד(@ליאור33,@פטירתדינה33,@א33,@החלטה33,@2025040112) and ללא_הסכמת_בן_הזוג(@אדם33,@החלטה33,@פטירתדינה33,@2025040112))

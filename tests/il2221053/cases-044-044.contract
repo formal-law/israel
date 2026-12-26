@@ -1,0 +1,2 @@
+define case1()
+  under "44 Had Lior acquired management power under this Act by 10:00?" if not (היתר_ניהול_לילד(@ליאור44,@פטירתדינה44,@א44,@החלטה44,@2024100110))

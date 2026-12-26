@@ -1,0 +1,2 @@
+define case1()
+  under "20 Does Lior's absence prevent A from qualifying?" if not (not דירה_משותפת(@פטירתדינה20,@א20))

@@ -1,0 +1,2 @@
+define case1()
+  under "67 Does this Act reduce the court's existing section 8 power?" if not (not שמירת_סמכות_בית_המשפט(@חלוקה67,@2025040112))

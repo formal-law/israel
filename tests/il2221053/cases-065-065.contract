@@ -1,0 +1,2 @@
+define case1()
+  under "65 Does section 3 itself authorize offset against that warehouse rent?" if not (סכום_מותר_לקיזוז(@חוב65,@כסף65,@פטירתדינה65,@1200,@2025040112))

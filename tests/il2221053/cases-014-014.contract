@@ -1,0 +1,2 @@
+define case1()
+  under "14 Do both siblings belong to the group that makes this decision?" if היתר_ניהול_לילד(@ליאור14,@פטירתדינה14,@א14,@החלטה14,@2025040112) and היתר_ניהול_לילד(@מאיה14,@פטירתדינה14,@א14,@החלטה14,@2025040112)

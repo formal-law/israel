@@ -1,0 +1,2 @@
+define case1()
+  under "61 May Lior elect to deduct the 1,200 shekels from Adam's rent share?" if סכום_מותר_לקיזוז(@חוב61,@כסף61,@פטירתדינה61,@1200,@2025040112)

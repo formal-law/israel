@@ -1,0 +1,2 @@
+define case1()
+  under "13 Is Lior a child entitled to take that management decision?" if across some record (היתר_ניהול_לילד(@ליאור13,@פטירתדינה13,@א13,@החלטה13,@2025040112)) and across some record (not (היתר_ניהול_לילד(@ליאור13,@פטירתדינה13,@א13,@החלטה13,@2025040112)))

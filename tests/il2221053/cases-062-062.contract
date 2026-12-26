@@ -1,0 +1,2 @@
+define case1()
+  under "62 Does section 3 itself authorize deducting the 1,200 shekels from Adam's rent share?" if not (סכום_מותר_לקיזוז(@חוב62,@כסף62,@פטירתדינה62,@1200,@2025040112))

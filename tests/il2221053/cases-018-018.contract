@@ -1,0 +1,2 @@
+define case1()
+  under "18 Does the ordinary shared dwelling definition cover A?" if דירה_משותפת(@פטירתדינה18,@א18)

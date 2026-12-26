@@ -1,0 +1,2 @@
+define case1()
+  under "26 Does this Act dispense with Ben's consent to the rental?" if not (ללא_הסכמת_מקבל_הזכות(@חלקבן26,@בן26,@החלטה26,@פטירתדינה26,@2025040112))

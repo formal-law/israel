@@ -1,0 +1,2 @@
+define case1()
+  under "34 Has the approval procedure required by this Act been followed?" if some r:אישור (אישור_כנדרש(r,@החלטה34,@פטירתדינה34,@2025041018))

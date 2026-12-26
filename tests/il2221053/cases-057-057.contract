@@ -1,0 +1,2 @@
+define case1()
+  under "57 May Lior decide on the lease under this Act?" if not (היתר_ניהול_לילד(@ליאור57,@פטירתדינה57,@א57,@החלטה57,@2025040212))

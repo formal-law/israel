@@ -1,0 +1,2 @@
+define case1()
+  under "7 Did this Act govern that decision when made?" if החלטה_בדירה_מוגנת(@החלטה7,@פטירתדינה7,@2024071812)

@@ -1,0 +1,2 @@
+define case1()
+  under "10 Is Lior a child entitled to take that management decision?" if היתר_ניהול_לילד(@ליאור10,@פטירתדינה10,@א10,@החלטה10,@2025040112)

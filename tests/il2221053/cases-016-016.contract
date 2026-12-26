@@ -1,0 +1,2 @@
+define case1()
+  under "16 Can A qualify as a shared dwelling through those rights?" if דירה_משותפת(@פטירתדינה16,@א16)
