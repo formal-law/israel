@@ -1,0 +1,6 @@
+define case1()
+  under "31 Does section 2(c) discharge Neta for paying Shai?" if not (הפטר(@המחאה_31,@דמי_שכירות_31,@1971050400))
+define case2()
+  under "32 May Tom deduct the extra 4 pounds?" if מותר_לנכות(@המחאה_32,@עמלה_נוספת_32,@400,@1971060300)
+define case3()
+  under "33 May Tom deduct the ordinary 2-pound fee under section 3?" if not (מותר_לנכות(@המחאה_33,@עמלה_רגילה_33,@200,@1971060300))

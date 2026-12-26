@@ -1,0 +1,6 @@
+define case1()
+  under "50 Must Irit sign the filing at Oren's request?" if חובת_ביצוע(@המחאה_50,@משאית_50,@חתימת_טופס_50,@1971080200)
+define case2()
+  under "51 Is Irit already obliged by section 5 to sign the filing on 2 August?" if not (חובת_ביצוע(@המחאה_51,@משאית_51,@חתימת_טופס_51,@1971080200))
+define case3()
+  under "52 Must Irit sign that extra copy under section 5?" if not (חובת_ביצוע(@המחאה_52,@משאית_52,@חתימת_עותק_52,@1971080200))

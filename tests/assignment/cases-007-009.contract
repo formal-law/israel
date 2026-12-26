@@ -1,0 +1,6 @@
+define case1()
+  under "7 May Tal assign this right to Ben?" if not (זכות_עבירה(@המחאה_7,@1971030400))
+define case2()
+  under "8 Can Bar assign the right before the ship arrives?" if עבירה_אף_שהיא_מותנית(@המחאה_8,@1971030500)
+define case3()
+  under "9 Can Bar assign that future right now?" if עבירה_אף_שהיא_עתידה(@המחאה_9,@1971030500)

@@ -1,0 +1,4 @@
+define case1()
+  under "64 Was the defence available to Dov against Boaz at assignment?" if not (הגנת_הנמחה(@המחאה_64,@הגנה_64,@1971100401))
+define case2()
+  under "65 Does section 7 carry that defence over to Dov?" if not (הגנת_הנמחה(@המחאה_65,@הגנה_65,@1971100500))

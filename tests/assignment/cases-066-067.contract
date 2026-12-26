@@ -1,0 +1,4 @@
+define case1()
+  under "66 Does the assignment extinguish Hila's guarantee?" if הפקעת_בטוחה(@המחאה_66,@ערבות_הילה_66,@1971110200)
+define case2()
+  under "67 Does the assignment extinguish Eva's guarantee?" if not (הפקעת_בטוחה(@המחאה_67,@ערבות_אווה_67,@1971110200))

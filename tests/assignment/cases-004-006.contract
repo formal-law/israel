@@ -1,0 +1,6 @@
+define case1()
+  under "4 May Gil assign the claim to Lea?" if not (זכות_עבירה(@המחאה_4,@1971030300))
+define case2()
+  under "5 May Gil assign the claim to Hill Bank without further consent from Dina?" if אפשר_בלי_הסכמת_החייב(@המחאה_5,@1971030300)
+define case3()
+  under "6 May Tal assign the claim to Ben?" if not (זכות_עבירה(@המחאה_6,@1971030400))

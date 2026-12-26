@@ -1,0 +1,4 @@
+define case1()
+  under "59 May Noa assign all 301 to Udi?" if not (חבות_עבירה(@המחאה_59,@1971090101))
+define case2()
+  under "60 May Noa assign the 300 to Udi under this agreement?" if across some record (חבות_עבירה(@המחאה_60,@1971090101)) and across some record (not (חבות_עבירה(@המחאה_60,@1971090101)))

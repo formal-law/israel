@@ -1,0 +1,4 @@
+define case1()
+  under "77 Does this Act apply to that assignment?" if not (תחולה(@המחאה_77,@הכל,@1971120400))
+define case2()
+  under "78 Does this Act apply to that assignment?" if תחולה(@המחאה_78,@הכל,@1971120400)

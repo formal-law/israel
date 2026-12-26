@@ -1,0 +1,4 @@
+define case1()
+  under "68 Does the assignment extinguish the charge on Ran's tractor?" if הפקעת_בטוחה(@המחאה_68,@טרקטור_68,@1971110200)
+define case2()
+  under "69 Does the assignment extinguish the charge on Ran's tractor?" if not (הפקעת_בטוחה(@המחאה_69,@טרקטור_69,@1971110200))

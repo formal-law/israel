@@ -1,0 +1,4 @@
+define case1()
+  under "23 Does section 2(b) discharge Neta for paying Uri?" if not (הפטר(@המחאה_23,@דמי_שכירות_23,@1971050400))
+define case2()
+  under "24 Is Neta discharged as to the rent?" if הפטר(@המחאה_24,@דמי_שכירות_24,@1971050400)

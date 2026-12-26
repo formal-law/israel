@@ -1,0 +1,8 @@
+define case1()
+  under "86 Has this Act already repealed Book Four on that date?" if ביטול_המגילה(@1970010100)
+define case2()
+  under "87 Has this Act already repealed that Ordinance on that date?" if not (ביטול_הפקודה(@1969123100))
+define case3()
+  under "88 Has this Act already repealed that Ordinance on that date?" if ביטול_הפקודה(@1970010100)
+define case4()
+  under "89 Is the Assignment of Obligations Act in force on the proposed assignment date?" if not (לאחר_תחילה(@1969123100))

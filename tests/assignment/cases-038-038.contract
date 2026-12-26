@@ -1,0 +1,2 @@
+define case1()
+  under "38 As of 6 July does the claim belong to Ron?" if בעל_זכות_מכוח_ההמחאה(@שנייה_38,@רון_38,@1971070600)

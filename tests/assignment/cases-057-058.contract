@@ -1,0 +1,4 @@
+define case1()
+  under "57 May Noa assign the liability to Udi?" if not (חבות_עבירה(@המחאה_57,@1971090101))
+define case2()
+  under "58 May Noa assign the agreed amount to Udi?" if חבות_עבירה(@המחאה_58,@1971090101)

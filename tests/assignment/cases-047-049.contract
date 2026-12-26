@@ -1,0 +1,6 @@
+define case1()
+  under "47 Does the reporting right pass to Oren?" if הכללת_נלווית(@המחאה_47,@דוחות_47,@1971080100)
+define case2()
+  under "48 Does the reporting right pass to Oren?" if not (הכללת_נלווית(@המחאה_48,@דוחות_48,@1971080100))
+define case3()
+  under "49 Does Alon's guarantee pass to Oren?" if not (הכללת_נלווית(@המחאה_49,@ערבות_אלון_49,@1971080100))

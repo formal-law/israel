@@ -1,0 +1,2 @@
+define case1()
+  under "42 Does Ron acquire the piano claim by priority under section 4?" if not (עדיפות_שני(@ראשונה_42,@שנייה_42,@1971070600))

@@ -1,0 +1,4 @@
+define case1()
+  under "75 Does this Act govern whether Ada may assign that right?" if not (תחולה(@המחאה_75,@עבירות,@1971120300))
+define case2()
+  under "76 Does this Act govern whether Ada may assign that right?" if תחולה(@המחאה_76,@עבירות,@1971120300)

@@ -1,0 +1,34 @@
+# Written by tools/cases.py from cases-062-063.facts. Change that file.
+סוג אדם = בועז_62, עליזה_62, דב_62, בועז_63, עליזה_63, דב_63
+סוג הוצאה = אין
+סוג המחאה = המחאה_62, המחאה_63
+סוג חלק = אין
+סוג טענה = הגנה_63
+סוג כסף = 0
+סוג מועד = 1971100301, 1971100300, 1971100400
+סוג מושא = חבות_62, חבות_63
+סוג נלווית = אין
+סוג פעולה = אין
+סוג תשלום = אין
+
+# 62
+# The stated valid assignment is recorded with agreement and creditor approval at the transfer.
+כן נושה_של(חבות_62,בועז_62)
+כן חייב_של(חבות_62,עליזה_62)
+כן עסקת_חבות(המחאה_62,חבות_62,עליזה_62,דב_62)
+כן הסכימו_להעברת_חבות(עליזה_62,דב_62,המחאה_62,1971100301)
+כן אישור_הנושה(בועז_62,המחאה_62,1971100301)
+# The term at issue is the original 1 December due date.
+
+# 63
+# The stated valid assignment is recorded with agreement and creditor approval at the transfer.
+כן נושה_של(חבות_63,בועז_63)
+כן חייב_של(חבות_63,עליזה_63)
+כן עסקת_חבות(המחאה_63,חבות_63,עליזה_63,דב_63)
+כן הסכימו_להעברת_חבות(עליזה_63,דב_63,המחאה_63,1971100301)
+כן אישור_הנושה(בועז_63,המחאה_63,1971100301)
+כן טענת(הגנה_63,עליזה_63,בועז_63)
+# The existing defence is recorded from the start of 3 October, expiring at the start of 4 October.
+כן קמה_טענה(הגנה_63,חבות_63,1971100300)
+כן חדלה_הטענה(הגנה_63,1971100400)
+# Dov learns of the defence on 5 October. This is knowledge of a defence, separate from notice of an assignment.

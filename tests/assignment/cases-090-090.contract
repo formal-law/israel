@@ -1,0 +1,2 @@
+define case1()
+  under "90 Is the Assignment of Obligations Act in force on the proposed assignment date?" if לאחר_תחילה(@1970010100)

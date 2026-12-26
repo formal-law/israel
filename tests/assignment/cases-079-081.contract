@@ -1,0 +1,6 @@
+define case1()
+  under "79 May Leah make this partial assignment without Ben's consent?" if not (אפשר_בלי_הסכמת_החייב(@המחאה_79,@1970010500))
+define case2()
+  under "80 May Leah make this partial assignment without Ben's consent?" if אפשר_בלי_הסכמת_החייב(@המחאה_80,@1970010500)
+define case3()
+  under "81 May Leah make this partial assignment to Aviv?" if זכות_עבירה(@המחאה_81,@1970010500)

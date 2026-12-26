@@ -1,0 +1,6 @@
+define case1()
+  under "10 May they make the assignment conditional on arrival?" if מותרת_על_תנאי(@המחאה_10,@1971030500)
+define case2()
+  under "11 May Bar make that partial assignment as security?" if מותרת_בדרך_שעבוד(@המחאה_11,@1971030500)
+define case3()
+  under "12 May Bar assign the 200 to Dan?" if across some record (זכות_עבירה(@המחאה_12,@1971030500)) and across some record (not (זכות_עבירה(@המחאה_12,@1971030500)))

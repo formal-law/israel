@@ -1,0 +1,4 @@
+define case1()
+  under "43 Does Alon's guarantee pass to Oren?" if הכללת_נלווית(@המחאה_43,@ערבות_אלון_43,@1971080100)
+define case2()
+  under "44 Does Nur's guarantee pass to Oren?" if not (הכללת_נלווית(@המחאה_44,@ערבות_נור_44,@1971080100))

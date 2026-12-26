@@ -1,0 +1,4 @@
+define case1()
+  under "73 Do the Act's provisions on assignment of rights apply to this proposed transfer?" if תחולה(@המחאה_73,@הכל,@1971120300)
+define case2()
+  under "74 Do the Act's provisions on assignment of liabilities apply to this proposed transfer?" if תחולה(@המחאה_74,@הכל,@1971120300)

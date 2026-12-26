@@ -1,0 +1,4 @@
+define case1()
+  under "45 Does the truck charge pass to Oren?" if הכללת_נלווית(@המחאה_45,@משאית_45,@1971080100)
+define case2()
+  under "46 Does the van charge pass to Oren?" if not (הכללת_נלווית(@המחאה_46,@מסחרית_46,@1971080100))

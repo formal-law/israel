@@ -1,0 +1,25 @@
+# 64
+# The stated valid assignment is recorded with agreement and creditor approval at the transfer.
+כן נושה_של(חבות_64,בועז_64)
+כן חייב_של(חבות_64,עליזה_64)
+כן עסקת_חבות(המחאה_64,חבות_64,עליזה_64,דב_64)
+כן הסכימו_להעברת_חבות(עליזה_64,דב_64,המחאה_64,1971100401)
+כן אישור_הנושה(בועז_64,המחאה_64,1971100401)
+כן טענת(הגנה_64,עליזה_64,בועז_64)
+# The existing defence is recorded from the start of 3 October, expiring at the start of 4 October.
+כן קמה_טענה(הגנה_64,חבות_64,1971100300)
+כן חדלה_הטענה(הגנה_64,1971100400)
+# Dov learns of the defence on 5 October. This is knowledge of a defence, separate from notice of an assignment.
+? הגנת_הנמחה(@המחאה_64,@הגנה_64,@1971100401)
+
+# 65
+# The stated valid assignment is recorded with agreement and creditor approval at the transfer.
+כן נושה_של(חבות_65,בועז_65)
+כן חייב_של(חבות_65,עליזה_65)
+כן עסקת_חבות(המחאה_65,חבות_65,עליזה_65,דב_65)
+כן הסכימו_להעברת_חבות(עליזה_65,דב_65,המחאה_65,1971100301)
+כן אישור_הנושה(בועז_65,המחאה_65,1971100301)
+כן טענת(הגנה_65,עליזה_65,בועז_65)
+כן קמה_טענה(הגנה_65,חבות_65,1971100400)
+# Dov learns of the defence on 5 October. This is knowledge of a defence, separate from notice of an assignment.
+? הגנת_הנמחה(@המחאה_65,@הגנה_65,@1971100500)

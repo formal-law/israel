@@ -1,0 +1,6 @@
+define case1()
+  under "25 Is Neta discharged by paying Gal?" if הפטר(@המחאה_25,@דמי_שכירות_25,@1971050400)
+define case2()
+  under "26 Does section 2(c) discharge Neta for paying Gal?" if not (הפטר(@המחאה_26,@דמי_שכירות_26,@1971050400))
+define case3()
+  under "27 Is Neta discharged by paying Gal?" if הפטר(@המחאה_27,@דמי_שכירות_27,@1971050400)

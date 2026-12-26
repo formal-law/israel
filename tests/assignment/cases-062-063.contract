@@ -1,0 +1,4 @@
+define case1()
+  under "62 Does the original 1 December payment term survive?" if שימור_החבות(@המחאה_62,@1971100301)
+define case2()
+  under "63 Was the defence available to Dov against Boaz at assignment?" if הגנת_הנמחה(@המחאה_63,@הגנה_63,@1971100301)

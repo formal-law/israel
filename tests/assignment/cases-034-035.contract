@@ -1,0 +1,4 @@
+define case1()
+  under "34 May Tom deduct the extra 4 pounds under section 3?" if not (מותר_לנכות(@המחאה_34,@עמלה_נוספת_34,@400,@1971060300))
+define case2()
+  under "35 May Tom deduct Ada's fee under section 3?" if not (ניכוי(@המחאה_35,@עמלה_נוספת_35,@1971060300))
