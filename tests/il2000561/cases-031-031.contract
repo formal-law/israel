@@ -1,0 +1,2 @@
+define case1()
+  under "31 Does this Act empower Dana to hear the quorum claim?" if not (מוסמך_בבירור_השגה(@דנה31,@השגה31,@טענה31,@לדון,@20060104))

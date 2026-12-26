@@ -1,0 +1,2 @@
+define case1()
+  under "34 May the committee consider the alleged area error in this appeal?" if מוסמכת_בבירור_ערר(@ועדה34,@ערר34,@טענה34,@לדון,@20060312)

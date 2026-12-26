@@ -1,2 +1,2 @@
 define case1()
-  under "87 Has Mira brought her appeal before the body specified for this stage?" if not (ערר_כדין(@ערר87))
+  under "87 Has Mira brought her appeal before the body specified for this stage?" if not (ערר_בפני_ועדה(@ערר87,@מועצה87,@20060312))

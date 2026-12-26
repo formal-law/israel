@@ -1,0 +1,2 @@
+define case1()
+  under "41 Must the judge grant leave because Mira meets those conditions?" if not (אופן_מתן_היתר(@תביעת_גביה41,@טענה41,@20060410,@חובה))

@@ -1,0 +1,2 @@
+define case1()
+  under "35 Does this Act empower the committee to decide the quorum claim?" if not (מוסמכת_בבירור_ערר(@ועדה35,@ערר35,@נוספת35,@להחליט,@20060312))

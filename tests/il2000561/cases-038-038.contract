@@ -1,0 +1,2 @@
+define case1()
+  under "38 Does the controlling-owner ground empower Dana under this Act to decide the legality of the council's general decision?" if not (מוסמך_בבירור_השגה(@דנה38,@השגה38,@נוספת38,@להחליט,@20060104))

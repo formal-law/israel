@@ -1,0 +1,2 @@
+define case1()
+  under "32 Does this Act empower Dana to decide the rate-setting claim?" if not (מוסמך_בבירור_השגה(@דנה32,@השגה32,@טענה32,@להחליט,@20060104))

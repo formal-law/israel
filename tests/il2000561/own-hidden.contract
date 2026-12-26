@@ -1,0 +1,8 @@
+define case1()
+  under "Missing grant duration leaves only the possible extension interval unresolved" if not (התקבלה_בהעדר_תשובה(@א,@דנה,@20240229))
+define case2()
+  under "Missing grant duration leaves only the possible extension interval unresolved (2)" if across some record (התקבלה_בהעדר_תשובה(@א,@דנה,@20240301)) and across some record (not (התקבלה_בהעדר_תשובה(@א,@דנה,@20240301)))
+define case3()
+  under "Missing grant duration leaves only the possible extension interval unresolved (3)" if across some record (התקבלה_בהעדר_תשובה(@א,@דנה,@20240302)) and across some record (not (התקבלה_בהעדר_תשובה(@א,@דנה,@20240302)))
+define case4()
+  under "Missing grant duration leaves only the possible extension interval unresolved (4)" if התקבלה_בהעדר_תשובה(@א,@דנה,@20240401)

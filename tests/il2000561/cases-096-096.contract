@@ -1,0 +1,2 @@
+define case1()
+  under "96 Does section 6(b) give Mira a direct appeal from Dana's reply?" if not (ביקורת_על_תשובה(@מירה96,@תשובה96,@לענינים_מינהליים,@20060312))

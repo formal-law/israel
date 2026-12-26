@@ -1,0 +1,2 @@
+define case1()
+  under "33 Does this Act empower the committee to hear the challenge to the rate-setting vote?" if not (מוסמכת_בבירור_ערר(@ועדה33,@ערר33,@נוספת33,@לדון,@20060312))

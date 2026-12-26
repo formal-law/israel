@@ -1,0 +1,2 @@
+define case1()
+  under "97 Does the 30-day limit in this Act itself bar this judicial appeal?" if not (תקופת_הגשה_בחוק(@ערעור,@30) and חלפו_יותר_מ(@30,@20060510,@20060611) and not רשאי_לערער(@מירה97,@פסק97,@לענינים_מינהליים,@20060611))

@@ -1,0 +1,2 @@
+define case1()
+  under "115 Does the absence of regulations alone violate section 8?" if not (some x:ענין (אופן_התקנת_תקנות(@פנים,x,@חובה)))

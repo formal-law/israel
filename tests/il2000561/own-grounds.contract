@@ -1,0 +1,8 @@
+define case1()
+  under "Claims are propositions about this notice and property" if רשאי_להשיג(@דנה,@מס,@א,@20240331)
+define case2()
+  under "Claims are propositions about this notice and property (2)" if not (רשאי_להשיג(@דנה,@מס,@א,@20240401))
+define case3()
+  under "Claims are propositions about this notice and property (3)" if not (רשאי_להשיג(@דנה,@מס,@ב,@20240331))
+define case4()
+  under "Claims are propositions about this notice and property (4)" if across some record (רשאי_להשיג(@דנה,@מס,@ג,@20240331)) and across some record (not (רשאי_להשיג(@דנה,@מס,@ג,@20240331)))

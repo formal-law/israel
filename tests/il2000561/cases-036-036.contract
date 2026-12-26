@@ -1,0 +1,2 @@
+define case1()
+  under "36 May Dana hear this claim despite its description as illegality?" if מוסמך_בבירור_השגה(@דנה36,@השגה36,@טענה36,@לדון,@20060104)

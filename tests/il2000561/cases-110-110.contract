@@ -1,0 +1,2 @@
+define case1()
+  under "110 Does section 7A expressly extend the objection period to cover this filing?" if not (הודעה_חסרה(@רשות110,@חשבון110) and חלפו_יותר_מ(@90,@20051201,@20060302) and רשאי_להשיג_לפני(@מירה110,@חשבון110,@טענה110,@דנה110,@20060302))
