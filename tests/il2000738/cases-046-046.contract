@@ -1,0 +1,2 @@
+define case1()
+  under "46 May the judge cancel immediately on 1 March?" if רשאי_לבטל(@משפט46,@עיכוב46,@5)

@@ -1,0 +1,4 @@
+2: No predicate for a duty to stay the hearing. Permission cannot express obligation.
+48: No predicate for a duty to cancel on the spouses' joint request, only a power to cancel.
+60: No predicate for a duty to assign a conciliator, only a power to assign.
+63: The interface can test preservation of an existing power, but cannot ask whether section 2 confers a new power.

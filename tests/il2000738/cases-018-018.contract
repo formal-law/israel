@@ -1,0 +1,2 @@
+define case1()
+  under "18 Does the judge have a statutory ground for a stay on 1 March?" if across some record (עילה_לעיכוב(@משפט18,@כינור18,@תחילה,@שלום_בית,@7) or עילה_לעיכוב(@משפט18,@כינור18,@תחילה,@מאזן_הנזק,@7)) and across some record (not (עילה_לעיכוב(@משפט18,@כינור18,@תחילה,@שלום_בית,@7) or עילה_לעיכוב(@משפט18,@כינור18,@תחילה,@מאזן_הנזק,@7)))

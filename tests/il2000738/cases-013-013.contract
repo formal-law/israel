@@ -1,0 +1,2 @@
+define case1()
+  under "13 May the judge impose the stay by that decision?" if not (רשאי_לעכב(@משפט13,@כינור13,@עיכוב13,@4))

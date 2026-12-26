@@ -1,0 +1,2 @@
+define case1()
+  under "30 Does that assessment support a stay under section 1(a)(2)?" if not (עילה_לעיכוב(@משפט30,@כינור30,@תחילה,@מאזן_הנזק,@4))

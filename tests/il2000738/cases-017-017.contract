@@ -1,0 +1,2 @@
+define case1()
+  under "17 Does the application provide a ground for a stay under section 1(a)(1)?" if not (עילה_לעיכוב(@משפט17,@כינור17,@תחילה,@שלום_בית,@5))

@@ -1,0 +1,2 @@
+define case1()
+  under "27 May the judge rely on those efforts alone for a stay?" if not (רשאי_לעכב_מטעם(@משפט27,@כינור27,@עיכוב27,@שלום_בית,@5))

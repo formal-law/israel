@@ -1,0 +1,2 @@
+define case1()
+  under "22 Does the second judge's work qualify as work by another court under section 1(a)(1)?" if not (שלום_בית_בערכאה_אחרת(@כינור22,@משפט22,@פיוס22,@6))

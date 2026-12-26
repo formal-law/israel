@@ -1,0 +1,2 @@
+define case1()
+  under "54 May the judge assign Gil to that task?" if across some record (רשאי_למנות_לפשר(@משפט54,@כינור54,@עיכוב54,@גיל54,@נזק_לכינור54,@5)) and across some record (not (רשאי_למנות_לפשר(@משפט54,@כינור54,@עיכוב54,@גיל54,@נזק_לכינור54,@5)))

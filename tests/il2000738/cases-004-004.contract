@@ -1,0 +1,2 @@
+define case1()
+  under "4 (disputed) Does the filing qualify as a suit against a spouse under section 1(a)?" if not (הגשה_נגד_בן_זוג(@כינור4,@משפט4,@2))

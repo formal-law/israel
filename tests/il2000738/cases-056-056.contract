@@ -1,0 +1,2 @@
+define case1()
+  under "56 May the judge assign Gil on the strength of that stay?" if not (רשאי_למנות_לפשר(@משפט56,@כינור56,@עיכוב56,@גיל56,@נזק_לכינור56,@7))

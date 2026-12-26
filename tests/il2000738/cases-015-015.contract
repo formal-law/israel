@@ -1,0 +1,2 @@
+define case1()
+  under "15 May the trial judge stay the action on 1 March?" if רשאי_לעכב(@משפט15,@כינור15,@עיכוב15,@6)

@@ -1,0 +1,2 @@
+define case1()
+  under "39 Is the hearing still stayed on 1 June?" if not (עיכוב_בתוקף(@משפט39,@כינור39,@עיכוב39,@5))

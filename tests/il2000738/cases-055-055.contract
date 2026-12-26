@@ -1,0 +1,2 @@
+define case1()
+  under "55 May the judge use the violin stay to assign Gil to conciliate over the school fees?" if not (רשאי_למנות_לפשר(@משפט55,@כינור55,@עיכוב55,@גיל55,@שכר_לימוד55,@5))

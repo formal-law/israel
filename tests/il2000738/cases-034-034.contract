@@ -1,0 +1,2 @@
+define case1()
+  under "34 Does the predicted harm from attending in June alone justify staying commencement now under section 1(a)(2)?" if not (עילה_לעיכוב(@משפט34,@כינור34,@תחילה,@מאזן_הנזק,@4))

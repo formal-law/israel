@@ -1,0 +1,2 @@
+define case1()
+  under "10 May the judge stay further hearings on the complaint?" if רשאי_לעכב(@משפט10,@כינור10,@עיכוב10,@5)

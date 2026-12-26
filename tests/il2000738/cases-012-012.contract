@@ -1,0 +1,2 @@
+define case1()
+  under "12 May the judge stay the action against Ben on this ground?" if רשאי_לעכב_מטעם(@משפט12,@כינור12,@עיכוב12,@מאזן_הנזק,@4)

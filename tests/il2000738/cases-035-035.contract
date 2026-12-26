@@ -1,0 +1,2 @@
+define case1()
+  under "35 May the judge set that initial period?" if not (רשאי_לעכב(@משפט35,@כינור35,@עיכוב35,@4))

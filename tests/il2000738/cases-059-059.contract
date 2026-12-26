@@ -1,0 +1,2 @@
+define case1()
+  under "59 May the judge assign Gil to conciliate over the subject of the complaint?" if רשאי_למנות_לפשר(@משפט59,@כינור59,@עיכוב59,@גיל59,@נזק_לכינור59,@5)

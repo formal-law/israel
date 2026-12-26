@@ -1,0 +1,2 @@
+define case1()
+  under "41 Does that decision meet the requirements for extension?" if not (רשאי_להאריך(@משפט41,@עיכוב41,@הארכה41,@5))

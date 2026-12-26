@@ -1,0 +1,2 @@
+define case1()
+  under "42 May the judge grant that extension without fixing a further period?" if not (רשאי_להאריך(@משפט42,@עיכוב42,@הארכה42,@5))

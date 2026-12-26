@@ -1,0 +1,2 @@
+define case1()
+  under "52 May the judge assign Gil to that task despite Ben's objection?" if רשאי_למנות_לפשר(@משפט52,@כינור52,@עיכוב52,@גיל52,@נזק_לכינור52,@5)

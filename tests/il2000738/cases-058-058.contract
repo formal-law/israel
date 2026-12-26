@@ -1,0 +1,2 @@
+define case1()
+  under "58 May the judge assign Gil under section 1(c) on 2 March?" if not (רשאי_למנות_לפשר(@משפט58,@כינור58,@עיכוב58,@גיל58,@נזק_לכינור58,@5))

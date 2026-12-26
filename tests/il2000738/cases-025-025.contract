@@ -1,0 +1,2 @@
+define case1()
+  under "25 Does the pending application alone give the judge a ground on 1 March?" if not (עילה_לעיכוב(@משפט25,@כינור25,@תחילה,@שלום_בית,@5))

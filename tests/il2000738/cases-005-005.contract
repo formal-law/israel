@@ -1,0 +1,2 @@
+define case1()
+  under "5 May the judge use section 1(a)(2) to stay this action?" if not (רשאי_לעכב_מטעם(@משפט5,@כינור5,@עיכוב5,@מאזן_הנזק,@3))

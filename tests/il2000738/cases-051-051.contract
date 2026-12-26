@@ -1,0 +1,2 @@
+define case1()
+  under "51 May the judge assign Ruth to that task?" if רשאי_למנות_לפשר(@משפט51,@כינור51,@עיכוב51,@רות51,@נזק_לכינור51,@5)

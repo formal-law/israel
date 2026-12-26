@@ -1,0 +1,2 @@
+define case1()
+  under "33 Does the counsellor's view alone supply the ground in section 1(a)(2)?" if not (עילה_לעיכוב(@משפט33,@כינור33,@תחילה,@מאזן_הנזק,@4))

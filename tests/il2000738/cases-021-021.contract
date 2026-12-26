@@ -1,0 +1,2 @@
+define case1()
+  under "21 May the trial judge rely on that session alone to stay the action?" if not (רשאי_לעכב_מטעם(@משפט21,@כינור21,@עיכוב21,@שלום_בית,@6))

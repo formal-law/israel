@@ -1,0 +1,2 @@
+define case1()
+  under "8 May the judge stay that prosecution under section 1(a)?" if not (רשאי_לעכב(@משפט8,@כינור8,@עיכוב8,@4))

@@ -1,0 +1,2 @@
+define case1()
+  under "36 May the judge set that shorter period?" if רשאי_לעכב(@משפט36,@כינור36,@עיכוב36,@4)

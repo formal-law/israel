@@ -1,0 +1,2 @@
+define case1()
+  under "64 Does the amendment leave the text of former subsection 18(a) in force in section 18?" if not (not בוטל_בפקודת_הנזיקין(@סעיף_18_א) and סומן_כסעיף_18(@סעיף_18_א))

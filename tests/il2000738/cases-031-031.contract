@@ -1,0 +1,2 @@
+define case1()
+  under "31 May the judge use Ben's weak interest to stay the case under section 1(a)(2)?" if not (רשאי_לעכב_מטעם(@משפט31,@כינור31,@עיכוב31,@מאזן_הנזק,@4))

@@ -1,0 +1,2 @@
+define case1()
+  under "44 May the judge grant this three-month extension?" if רשאי_להאריך(@משפט44,@עיכוב44,@הארכה44,@5)

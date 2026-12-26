@@ -1,0 +1,2 @@
+define case1()
+  under "45 (disputed) May the judge grant this extension in one decision?" if רשאי_להאריך(@משפט45,@עיכוב45,@הארכה45,@5)

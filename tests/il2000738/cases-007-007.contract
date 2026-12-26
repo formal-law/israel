@@ -1,0 +1,2 @@
+define case1()
+  under "7 May the judge stay the start of the complaint hearing on 1 March?" if רשאי_לעכב(@משפט7,@כינור7,@עיכוב7,@4)

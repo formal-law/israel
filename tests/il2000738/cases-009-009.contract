@@ -1,0 +1,2 @@
+define case1()
+  under "9 May the judge stay further hearings on the civil action through 31 May?" if רשאי_לעכב(@משפט9,@כינור9,@עיכוב9,@5)

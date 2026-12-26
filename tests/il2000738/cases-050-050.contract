@@ -1,0 +1,2 @@
+define case1()
+  under "50 May the judge assign Ruth to conciliate between Ada and Ben over the violin?" if not (רשאי_למנות_לפשר(@משפט50,@כינור50,@עיכוב50,@רות50,@נזק_לכינור50,@5))
