@@ -1,0 +1,2 @@
+define case1()
+  under "34 May Mira deduct 20 pounds without waiting for a repair period to expire?" if שיעור_הניכוי(@ליקוי34,@20,@19741027)

@@ -1,0 +1,2 @@
+define case1()
+  under "65 Does the previous law continue to govern this contract under section 11?" if not (דין_קודם(@חוזה65,@19741101))

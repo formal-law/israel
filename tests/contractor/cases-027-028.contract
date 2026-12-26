@@ -1,0 +1,4 @@
+define case1()
+  under "27 Can Mira demand reimbursement of the 25 pounds under this Act?" if החזר_הוצאה(@הוצאה27,@מירה27,@גיל27,@25,@19741027)
+define case2()
+  under "28 Can Mira demand reimbursement of the 25 pounds under this Act?" if not (החזר_הוצאה(@הוצאה28,@מירה28,@גיל28,@25,@19741027))

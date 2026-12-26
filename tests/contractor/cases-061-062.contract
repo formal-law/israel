@@ -1,0 +1,4 @@
+define case1()
+  under "61 Does section 8(b) direct that the Sale Law of 1968 apply?" if across some record (מכר(@חוזה61,@19741020)) and across some record (not (מכר(@חוזה61,@19741020)))
+define case2()
+  under "62 Does Book Two of the Mejelle apply to this question?" if not (not אי_תחולת_המגלה(@חוזה62,@פגם,@19741101))

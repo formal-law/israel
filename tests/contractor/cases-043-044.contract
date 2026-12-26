@@ -1,0 +1,4 @@
+define case1()
+  under "43 Was Mira overdue in taking back the desk on 1 November?" if איחר_לקבל(@טיפול43,@19741101)
+define case2()
+  under "44 Was Mira overdue in taking back the desk on 30 October?" if across some record (איחר_לקבל(@טיפול44,@19741030)) and across some record (not (איחר_לקבל(@טיפול44,@19741030)))

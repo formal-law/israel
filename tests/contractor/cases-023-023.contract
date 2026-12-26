@@ -1,0 +1,2 @@
+define case1()
+  under "23 May Mira rely on the omission as a defect?" if רשאי_להסתמך(@ליקוי23,@מירה23,@גיל23,@19741027)

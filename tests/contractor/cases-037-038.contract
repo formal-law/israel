@@ -1,0 +1,4 @@
+define case1()
+  under "37 Does Gil have a right under this Act to retain the desk to secure the loan?" if not (עכבון_לחוב(@טיפול37,@קרן_ההלוואה37,@19741101))
+define case2()
+  under "38 Does Gil have a right under this Act to retain the lamp to secure the desk fee?" if not (עכבון_לחוב(@טיפול_במנורה38,@חוב38,@19741101))

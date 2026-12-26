@@ -1,0 +1,4 @@
+define case1()
+  under "1 Is this a contract for work or services within the Act?" if חוזה_קבלנות(@חוזה1)
+define case2()
+  under "2 Is this a contract for work or services within the Act?" if חוזה_קבלנות(@חוזה2)

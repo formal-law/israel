@@ -1,0 +1,4 @@
+define case1()
+  under "35 May Mira deduct 20 pounds immediately?" if not (שיעור_הניכוי(@ליקוי35,@20,@19741027))
+define case2()
+  under "36 Does Gil have a right under this Act to retain the desk to secure the 100 pounds?" if עכבון_לחוב(@טיפול36,@חוב36,@19741101)

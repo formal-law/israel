@@ -1,0 +1,2 @@
+define case1()
+  under "54 Does this Act's default rule on collection time apply to that issue?" if not (תחולה(@חוזה54,@קבלה,@19741101))

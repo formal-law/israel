@@ -1,0 +1,4 @@
+define case1()
+  under "13 May Mira rely on the defect?" if not (רשאי_להסתמך(@ליקוי13,@מירה13,@גיל13,@19741130))
+define case2()
+  under "14 May Mira rely on the defect?" if not (רשאי_להסתמך(@ליקוי14,@מירה14,@גיל14,@19741130))

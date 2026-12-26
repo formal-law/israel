@@ -1,0 +1,4 @@
+define case1()
+  under "17 Did Mira fulfil her obligations under section 3(a)?" if not (קיום(@ליקוי17,@19741027))
+define case2()
+  under "18 May Mira rely on the defect?" if not (רשאי_להסתמך(@ליקוי18,@מירה18,@גיל18,@19741101))

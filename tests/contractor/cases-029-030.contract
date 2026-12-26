@@ -1,0 +1,4 @@
+define case1()
+  under "29 Does urgency alone entitle Mira to an immediate deduction of 30 pounds from the price?" if not (שיעור_הניכוי(@ליקוי29,@30,@19741027))
+define case2()
+  under "30 May Mira deduct exactly 30 pounds from the price on 1 November?" if שיעור_הניכוי(@ליקוי30,@30,@19741101)

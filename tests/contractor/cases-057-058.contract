@@ -1,0 +1,4 @@
+define case1()
+  under "57 Does the statutory rule on fee exemption govern their dispute?" if תחולה(@חוזה57,@סיכון,@19741101)
+define case2()
+  under "58 Does this Act direct that the Sale Law of 1968 apply to that contract?" if מכר(@חוזה58,@19741020)

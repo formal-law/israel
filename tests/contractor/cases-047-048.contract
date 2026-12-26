@@ -1,0 +1,4 @@
+define case1()
+  under "47 Is Mira exempt from paying the agreed fee under this Act?" if פטור(@חוזה47,@מירה47,@גיל47,@197410301300)
+define case2()
+  under "48 Is Mira exempt from paying the agreed fee under this Act?" if פטור(@חוזה48,@מירה48,@גיל48,@197410301300)

@@ -1,0 +1,4 @@
+define case1()
+  under "49 Does section 6(b)(2) exempt Mira from paying the fee?" if not (פטור(@חוזה49,@מירה49,@גיל49,@197410301300))
+define case2()
+  under "50 For the purposes of the Bailees Law of 1967, does this Act treat Gil as a paid bailee whose safekeeping is not incidental to the main purpose of possession?" if שומר_שכר_עיקרי(@פגיעה50,@גיל50,@197410301300)

@@ -1,0 +1,4 @@
+define case1()
+  under "59 Does this Act direct that the Sale Law of 1968 apply to that contract?" if not (מכר(@חוזה59,@19741020))
+define case2()
+  under "60 Does this Act direct that the Sale Law of 1968 apply to that contract?" if מכר(@חוזה60,@19741020)

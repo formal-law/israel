@@ -1,0 +1,4 @@
+define case1()
+  under "55 Does this Act's default rule on collection time apply to that issue?" if תחולה(@חוזה55,@קבלה,@19741101)
+define case2()
+  under "56 Does the statutory fee exemption govern their dispute?" if not (תחולה(@חוזה56,@סיכון,@19741101))

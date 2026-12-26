@@ -1,0 +1,2 @@
+define case1()
+  under "51 Does section 6(b)(1) impose its paid-bailee status on Gil for this damage?" if not (שומר_שכר_עיקרי(@פגיעה51,@גיל51,@197410301300))

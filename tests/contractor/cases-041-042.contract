@@ -1,0 +1,4 @@
+define case1()
+  under "41 Must Mira take back the desk on 30 October?" if קבלה_במועד(@טיפול41,@מירה41,@19741030,@19741030)
+define case2()
+  under "42 Does completion alone start the reasonable time for Mira to take back the desk?" if not (קבלה_בזמן_סביר(@טיפול42,@מירה42,@19741027))

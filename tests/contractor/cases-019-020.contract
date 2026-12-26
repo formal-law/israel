@@ -1,0 +1,4 @@
+define case1()
+  under "19 May Mira rely on the defect?" if רשאי_להסתמך(@ליקוי19,@מירה19,@גיל19,@19741101)
+define case2()
+  under "20 May Mira rely on the defect?" if across some record (רשאי_להסתמך(@ליקוי20,@מירה20,@גיל20,@19741101)) and across some record (not (רשאי_להסתמך(@ליקוי20,@מירה20,@גיל20,@19741101)))

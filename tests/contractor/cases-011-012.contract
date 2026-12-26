@@ -1,0 +1,4 @@
+define case1()
+  under "11 Is the choice of handles a defect under this Act?" if פגם(@בחירת_הידיות11,@19741027)
+define case2()
+  under "12 May Mira rely on the defect?" if רשאי_להסתמך(@ליקוי12,@מירה12,@גיל12,@19741027)

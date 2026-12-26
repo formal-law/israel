@@ -1,0 +1,2 @@
+define case1()
+  under "31 May Mira deduct 45 pounds from the price on 1 November on the basis of the repair estimate?" if not (שיעור_הניכוי(@ליקוי31,@45,@19741101))

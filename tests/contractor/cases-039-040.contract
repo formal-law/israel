@@ -1,0 +1,4 @@
+define case1()
+  under "39 Does Gil have a right under this Act to retain the desk to secure the valuation fee?" if עכבון_לחוב(@טיפול39,@חוב39,@19741101)
+define case2()
+  under "40 Does section 5 already give Gil a right to retain the desk to secure an amount due today?" if not (עכבון_לחוב(@טיפול40,@חוב40,@19741101))

@@ -1,0 +1,2 @@
+define case1()
+  under "25 Can Mira demand reimbursement of the 25 pounds under this Act?" if החזר_הוצאה(@הוצאה25,@מירה25,@גיל25,@25,@197411011200)

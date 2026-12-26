@@ -1,0 +1,4 @@
+define case1()
+  under "63 Does Article 46 apply to this question?" if not (not עצמאות(@חוזה63,@פגם,@19741101))
+define case2()
+  under "64 Does the previous law continue to govern this contract?" if דין_קודם(@חוזה64,@19741101)
