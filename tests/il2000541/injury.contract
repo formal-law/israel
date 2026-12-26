@@ -1,0 +1,8 @@
+define case1()
+  under "Later assessment of service on the two sides of June 5" if דין_נפגע_ספר_ופגיעת_ספר(@גד,@נזק,@19700730) and דין_נפגע_ספר_ופגיעת_ספר(@גד,@חבלה,@19700730)
+define case2()
+  under "Later assessment of service on the two sides of June 5 (2)" if נפגע_איבה(@גד,@חבלה,@19700730) and תחולה_לתלוי(@דנה,@גד,@חבלה,@19700730)
+define case3()
+  under "Later assessment of service on the two sides of June 5 (3)" if not (נפגע_איבה(@גד,@חבלה,@19700729) or נפגע_איבה(@גד,@נזק,@19700730) or נפגע_איבה(@דן,@מכה,@19700730))
+define case4()
+  under "Later assessment of service on the two sides of June 5 (4)" if not (תחולה_לתלוי(@דנה,@גד,@נזק,@19700730) or תחולה_לתלוי(@דן,@גד,@חבלה,@19700730))
