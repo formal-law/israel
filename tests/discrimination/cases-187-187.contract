@@ -1,0 +1,2 @@
+define case1()
+  under "187 Must it hear the matter behind closed doors?" if not (דיון_בדלתיים_סגורות(@דיון187,@חובה))

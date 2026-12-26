@@ -1,0 +1,2 @@
+define case1()
+  under "181 May it order her to cease business at the shop for six months in addition to a fine?" if רשאי_לצוות_הפסקה_בנוסף_לעונש(@נאשם181,@פעולה181,@עסק181,@20180701,@6,@קנס)

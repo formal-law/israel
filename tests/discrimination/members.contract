@@ -1,0 +1,8 @@
+define case1()
+  under "Nonprofit club banking for member needs" if שירות_ציבורי(@חשבון_חיסכון) and עסקה_מכוסה(@חשבון) and סייג_קבוצה(@חשבון) and not הפליה_אסורה(@חשבון)
+define case2()
+  under "Needs of another group" if הפליה_אסורה(@זר)
+define case3()
+  under "Contradicting the statutory purpose" if הפליה_אסורה(@פגיעה)
+define case4()
+  under "Same organization after it becomes commercial" if הפליה_אסורה(@מסחרי)

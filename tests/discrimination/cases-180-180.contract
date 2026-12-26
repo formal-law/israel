@@ -1,0 +1,2 @@
+define case1()
+  under "180 Must it order her to cease business at the shop?" if not (צו_הפסקת_עיסוק(@נאשם180,@פעולה180,@עסק180,@20180701,@חובה))

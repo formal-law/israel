@@ -1,0 +1,8 @@
+define case1()
+  under "Necessary and justified separation" if סייג_הפרדה(@נפרד) and עסקה_מכוסה(@נפרד) and not הפליה_אסורה(@נפרד)
+define case2()
+  under "Another session, access would be possible" if הפליה_אסורה(@מיותר) and not סייג_הפרדה(@מיותר)
+define case3()
+  under "Justification missing" if across some record (הפליה_אסורה(@ספק)) and across some record (not (הפליה_אסורה(@ספק)))
+define case4()
+  under "Nature and essence are alternative findings" if not (הפליה_אסורה(@אופי) or הפליה_אסורה(@מהות))

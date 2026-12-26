@@ -1,0 +1,2 @@
+define case1()
+  under "197 Does this Act assign implementation to the Minister of Health?" if not (השר_הממונה_על_הביצוע(@בריאות,@20180701))

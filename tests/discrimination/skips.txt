@@ -1,9 +1,0 @@
-58: The interface takes supply at the business as an open finding. It has no separate inputs for where the seller acts and where delivery occurs, so resolving this would require assuming the classification the question asks for.
-110: The interface states conditional incorporation of the Ordinance but has no predicate for a conflicting provision overriding the Act. Negating incorporation would also cover no incorporation.
-115: Authority to award a sum without proof and the indexed ceiling are represented, but an obligation to award a sum is not.
-119: Neither proved damages nor the effect of the no-proof ceiling on a proved claim is represented.
-153: The interface has a predicate for permission to hear an organization, but none for a duty to hear it.
-180: The interface allows a question about permission to order cessation, but has no predicate for a duty to order it.
-181: The cessation predicate has no duration or accompanying fine argument. The combined order for six months plus a fine cannot be tested.
-187: The interface records discretion to close the hearing. It has no predicate for compulsory closure.
-197: The implementation predicate refers only to the Minister of Justice. No predicate addresses the Minister of Health or exclusive responsibility.

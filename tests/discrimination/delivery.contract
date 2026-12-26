@@ -1,0 +1,4 @@
+define case1()
+  under "Offer from the store for delivery at home" if החלטה_במקום_העסק(@משלוח) and not מסירה_בעסק(@משלוח) and not הפליה_אסורה(@משלוח)
+define case2()
+  under "Order accepted remotely for pickup at the store" if not החלטה_במקום_העסק(@איסוף) and מסירה_בעסק(@איסוף) and הפליה_אסורה(@איסוף)
