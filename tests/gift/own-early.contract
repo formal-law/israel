@@ -1,0 +1,6 @@
+define case1()
+  under "4 The recipient fulfilled the duty after formation but before the condition was met" if not (חייב_לעשות(@הקניה,@רות,@צביעה,@מבנה,@20200110) or רשאי_לדרוש(@דן,@רות,@הקניה,@צביעה,@20200110))
+define case2()
+  under "4 The recipient fulfilled the duty after formation but before the condition was met (2)" if not (רשאי_לדרוש(@דן,@רות,@הקניה,@ניקוי,@20200105))
+define case3()
+  under "4 The recipient fulfilled the duty after formation but before the condition was met (3)" if חייב_לעשות(@הקניה,@רות,@ניקוי,@מבנה,@20200110) and רשאי_לדרוש(@דן,@רות,@הקניה,@ניקוי,@20200110)

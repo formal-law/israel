@@ -21,34 +21,50 @@ Open findings stay unresolved when omitted. Use YYYYMMDD throughout, or YYYYMMDD
 when order within a day matters. Equal values include events at that instant. The engine orders
 numbers and does not validate dates.
 
-* **§§1–2.** Record property type, consideration and donor intent separately. An accomplished
-  waiver of the donor's right against the recipient or forgiveness of the recipient's debt to
-  the donor needs no handover. The validity of those acts comes from the record. A gift
-  completes at the first qualifying conveyance with agreement. Proof of actual assent or dissent
-  concerns that moment. A finding of dissent prevails if both are recorded.
+* **§§1–2.** Record property type, consideration and donor intent separately. An unknown kind
+  leaves eligibility open. An accomplished waiver of the donor's right against the recipient
+  or forgiveness of the recipient's debt to the donor needs no handover. Its validity is
+  supplied independently of the §6 title routes. A gift completes at the first qualifying
+  conveyance with agreement. Express assent lasts until a subsequent rejection or a finding
+  of dissent. The recipient can assent again. A finding of dissent defeats assent at that instant.
 * **§3.** The recipient's presumed assent can be displaced by notice to this donor within
-  a reasonable time of first knowledge. Reasonableness is a judgment. Notice can count before
-  delivery if it identifies this gift. Another reading would require the act of giving first.
+  a reasonable time of first knowledge. Supply the first date if known. A donor's notice also
+  establishes knowledge. If neither dates it, rejection still calls for a timeliness judgment.
+  Notice can count before delivery if it identifies this gift. Another reading would require
+  the act of giving first.
   A timely later rejection removes the presumption when assessing the earlier conveyance as
   of the later date. Independent proof of agreement can still stand. No remedy is inferred.
-* **§4.** A condition alone imposes no duty. Explicit suspensive or terminating terms affect
-  operation separately from formation. Their meaning and fulfillment are supplied. Each act
-  or abstention must concern the donated asset. A separate start, fulfillment or expiry
-  limits a demand by the donor, the beneficiary, or, given public interest in that duty,
-  the Attorney General or the authorized representative. Record recurring installments separately.
+* **§4.** A condition alone imposes no duty. Record מתלה as yes for a suspensive condition and
+  no for a terminating one. Omission leaves the effect open. Only record fulfillment that
+  the term covers, including an earlier event if the term expressly counts it.
+  Duties to act or abstain must concern the asset. An express start, fulfillment or expiry
+  limits demands by the donor, the beneficiary or, with public interest in that duty, the
+  Attorney General or representative. Absent an express start, accepted performance after
+  formation can discharge a duty even while a suspensive term is pending. Record recurring
+  installments separately.
 * **§5(a).** The future disposition is of property, including a promised waiver or remission.
   Identify the creditor and debtor when specifying either. A written instrument is required
-  before the withdrawal rules apply. The rules do not decide formalities imposed by other law.
+  before §5 withdrawal applies. An oral undertaking fails the form test. Lack of a §5
+  permission says nothing about whether the donor is otherwise bound.
 * **§5(b)–(c).** Actual change in reliance or a written waiver bars ordinary withdrawal.
   A particular incident of disgraceful conduct toward the donor or a family member, or
   substantial financial deterioration of the donor, can independently justify it. Each
   judgment concerns the same incident. This reading counts incidents from the promise
   onward. Earlier misconduct discovered later is debatable. A valid withdrawal ends permission
-  after exercise. Fulfillment or other expiry also ends it. The rules do not decide remedies.
+  after exercise. Fulfillment or other expiry also ends it. Performance requires an operative
+  gift here. An alternative would count the formation of a conditional gift. Withdrawal under
+  §5 addresses the undertaking. The model does not rescind a separate conditional disposition
+  or decide remedies.
 * **§6.** Delivery, delivery of an entitling instrument, and donor notice to a current holder
   are distinct routes. Possession and entitlement are findings for the relevant instant.
-  Special provisions on this transfer displace all three. Their outcome is an open finding.
-  The title question concerns this gift alone. Later dealings in the asset are outside the model.
+  Special provisions on this transfer displace all three throughout the disposition.
+  Each הוראות_מיוחדות_להעברה row identifies the transfer and a possible vesting date under
+  that law. A registration date does not start the special regime. The external outcome
+  on each candidate date stays open until supplied.
+  Title here means passage by this gift, assuming authority to convey. Supply מנוע_מלהקנות
+  if the donor lacks authority at that time, including after an earlier disposition.
+  The model does not trace chains of ownership. Without that finding two dispositions
+  of one asset can both appear effective.
 * **§§7–8.** Book VII of the Mejelle is repealed from commencement. The saving applies
   separately to earlier gifts and undertakings. Case 74 treats post-commencement performance
   of an earlier promise as a new gift. The alternative carries the old regime through performance.
@@ -60,7 +76,10 @@ numbers and does not validate dates.
 The independent [situations](cases.md) matched on 35 yes, 34 no and four undecided questions
 at the first blind checkpoint, with one disputed question and none skipped. After the answers
 were visible, review led to changes for paid exchanges, promised releases, intraday order
-and notice before dispatch. These situations now serve as regressions. The `own-*.facts`
-records also test the earlier examples, timing, identities, missing findings and combinations
+and notice before dispatch. A second model's 23 probes led to changes for missing knowledge
+dates, continuing assent, unspecified conditions and asset kinds, special-law coverage,
+early performance and evidence of authority. The contested interpretations above remain
+open to legal review. The original situations now serve as regressions. The `own-*.facts`
+records test the earlier examples, timing, identities, missing findings and combinations
 of the grounds for withdrawal. The JSON checks distinguish prior-law referrals from an
 unresolved special-law finding.

@@ -1,0 +1,6 @@
+define case1()
+  under "2,6 Authority to convey is an external finding for this donor, thing and time" if עברה_הבעלות(@ראשונה,@רות,@שעון,@20200110)
+define case2()
+  under "2,6 Authority to convey is an external finding for this donor, thing and time (2)" if not (נגמרה_מתנה(@שנייה,@20200110) or עברה_הבעלות(@שנייה,@גד,@שעון,@20200110))
+define case3()
+  under "2,6 Authority to convey is an external finding for this donor, thing and time (3)" if עברה_הבעלות(@שלישית,@גד,@שעון,@20200110)
