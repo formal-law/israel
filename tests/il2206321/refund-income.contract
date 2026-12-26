@@ -1,0 +1,6 @@
+define case1()
+  under "Same prior-year refund and no current payment" if החזר_רווח_מחושב_בקבלה(@שילוב_גל,@2025,@0,@2025010101,@52)
+define case2()
+  under "Unregistered business has excess income at receipt" if שילוב_רווח_מעסק_או_משלח_יד_בקבלה(@שילוב_שי,@2025,@0,@2025010101,@52)
+define case3()
+  under "Microbusiness exclusion also blocks this route to income" if not (שילוב_רווח_מעסק_או_משלח_יד_בקבלה(@שילוב_גל,@2025,@0,@2025010101,@52))

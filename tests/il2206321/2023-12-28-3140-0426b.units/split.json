@@ -27,6 +27,7 @@
     },
     "homes": {
       "books": [
+        "identity.law",
         "homes.law"
       ],
       "record": "homes.cases.law",
@@ -48,6 +49,7 @@
     },
     "small": {
       "books": [
+        "identity.law",
         "small.law"
       ],
       "record": "small.cases.law",
@@ -62,6 +64,7 @@
     },
     "tax": {
       "books": [
+        "identity.law",
         "tax.law"
       ],
       "record": "tax.cases.law",

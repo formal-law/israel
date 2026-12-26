@@ -1,0 +1,6 @@
+define case1()
+  under "The annual payment total is missing" if across some record (החזר_ניכוי_מחושב(@רות,@2025,@100,@0)) and across some record (not (החזר_ניכוי_מחושב(@רות,@2025,@100,@0)))
+define case2()
+  under "Equal principal and annual payments leave zero" if החזר_ניכוי_מחושב(@רון,@2025,@100,@0)
+define case3()
+  under "Equality cannot produce excess income" if not (החזר_רווח_מחושב_בקבלה(@רון,@2025,@100,@2025010101,@0))
