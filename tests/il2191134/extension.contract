@@ -1,0 +1,8 @@
+define case1()
+  under "Hypothetical term extension and quota order on the same day" if רשאית_הממשלה_להאריך(@שנה,@2) and not רשאית_הממשלה_להאריך(@יותר,@2)
+define case2()
+  under "Hypothetical term extension and quota order on the same day (2)" if תחולה(@3) and תקף(@20280314) and not תחולה(@4)
+define case3()
+  under "Hypothetical term extension and quota order on the same day (3)" if רשאי_השר_לקבוע_מכסה(@הגבלה,@2) and not רשאי_השר_לקבוע_מכסה(@הגבלה,@1)
+define case4()
+  under "Hypothetical term extension and quota order on the same day (4)" if מכסה_שנתית(@1,@2) and מכסה_שנתית(@2,@3) and not מכסה_שנתית(@1,@3)

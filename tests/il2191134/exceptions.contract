@@ -1,0 +1,8 @@
+define case1()
+  under "Cumulative temporary purpose across grants" if רשאי_המפקד_לתת_היתר(@מפקד_כוחות_יהודה_ושומרון,@שנים,@2) and אסורה_הענקה(@מפקד_כוחות_יהודה_ושומרון,@שלושה,@2)
+define case2()
+  under "The same risk determination on medical and work applications" if רשאי_המפקד_לתת_היתר(@מפקד_כוחות_יהודה_ושומרון,@טיפול,@2) and אסורה_הענקה(@מפקד_כוחות_יהודה_ושומרון,@עבודה,@2)
+define case3()
+  under "Special state interest finding for a listed country's citizen" if across some record (שיקול_דעת_השר(@מיוחדת,@1)) and across some record (not (שיקול_דעת_השר(@מיוחדת,@1)))
+define case4()
+  under "Special state interest finding for a listed country's citizen (2)" if שיקול_דעת_השר(@מיוחדת,@2) and not אסורה_הענקה(@שר_הפנים,@מיוחדת,@2)

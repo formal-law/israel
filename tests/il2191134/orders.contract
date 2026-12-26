@@ -1,0 +1,8 @@
+define case1()
+  under "A hypothetical schedule change needs approval from the designated committee" if across some record (רשאית_הממשלה_לשנות_תוספת(@עדכון,@1)) and across some record (not (רשאית_הממשלה_לשנות_תוספת(@עדכון,@1)))
+define case2()
+  under "A hypothetical schedule change needs approval from the designated committee (2)" if רשאית_הממשלה_לשנות_תוספת(@עדכון,@2) and בתוספת(@איראן,@2)
+define case3()
+  under "A hypothetical schedule change needs approval from the designated committee (3)" if בתוספת(@לבנון,@3) and not בתוספת(@איראן,@3)
+define case4()
+  under "A hypothetical schedule change needs approval from the designated committee (4)" if תחולה(@3) and not תחולה(@4)

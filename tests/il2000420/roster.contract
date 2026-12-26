@@ -1,0 +1,6 @@
+define case1()
+  under "All 15 seats including both groups of evacuees" if תנאי_הרכב_ומינוי(@ראש_הממשלה,@מליאה,@2024030101)
+define case2()
+  under "All 15 seats including both groups of evacuees (2)" if not (תנאי_הרכב_ומינוי(@שר_אחר,@מליאה,@2024030101))
+define case3()
+  under "One seat missing" if not (מכסות_המועצה(@חסרה,@2024030101))

@@ -1,0 +1,4 @@
+define case1()
+  under "Three journeys and annual totals of 72 versus 73 days" if not (שלילת_תשלום_בשל_יציאה(@גל,@20240331))
+define case2()
+  under "Three journeys and annual totals of 72 versus 73 days (2)" if שלילת_תשלום_בשל_יציאה(@טל,@20240331)

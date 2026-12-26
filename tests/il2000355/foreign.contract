@@ -1,0 +1,6 @@
+define case1()
+  under "Foreign child award and the parent with custody. Count 24 distinct months" if not (יום_הפסק_לתושבות(@החלטה,@20230101))
+define case2()
+  under "Foreign child award and the parent with custody. Count 24 distinct months (2)" if יום_הפסק_לתושבות(@החלטה,@20240101)
+define case3()
+  under "Foreign child award and the parent with custody. Count 24 distinct months (3)" if across some record (רשאי_לבקש_תשלום_חודשי(@טל,@החלטה,@20240101)) and across some record (not (רשאי_לבקש_תשלום_חודשי(@טל,@החלטה,@20240101)))

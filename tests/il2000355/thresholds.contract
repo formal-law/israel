@@ -1,0 +1,8 @@
+define case1()
+  under "Strict schedule thresholds at nine and thirteen percent" if not (שינוי_כספי_מעל_הסף(@גל,@מעט,@20240301))
+define case2()
+  under "Strict schedule thresholds at nine and thirteen percent (2)" if שינוי_כספי_מעל_הסף(@גל,@עבר,@20240301)
+define case3()
+  under "Strict schedule thresholds at nine and thirteen percent (3)" if not (שינוי_כספי_מעל_הסף(@טל,@בדיוק,@20240301))
+define case4()
+  under "Strict schedule thresholds at nine and thirteen percent (4)" if שינוי_כספי_מעל_הסף(@טל,@יותר,@20240301)

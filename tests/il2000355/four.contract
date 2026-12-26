@@ -1,0 +1,6 @@
+define case1()
+  under "A fourth departure restricts its month, except a certified employer-funded journey" if not (ארבע_יציאות(@גל,@20240505))
+define case2()
+  under "A fourth departure restricts its month, except a certified employer-funded journey (2)" if שלילת_תשלום_בשל_יציאה(@גל,@20240507)
+define case3()
+  under "A fourth departure restricts its month, except a certified employer-funded journey (3)" if not (שלילת_תשלום_בשל_יציאה(@גל,@20240630))

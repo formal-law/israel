@@ -1,0 +1,6 @@
+define case1()
+  under "Age fourteen uses a licence, not the older child's permit" if שיקול_דעת_השר(@רישיון,@1) and not שיקול_דעת_השר(@היתר,@1)
+define case2()
+  under "Age fourteen uses a licence, not the older child's permit (2)" if שיקול_דעת_השר(@היתר,@2) and not שיקול_דעת_השר(@המשך,@2) and not שיקול_דעת_השר(@רישיון,@2)
+define case3()
+  under "Age fourteen uses a licence, not the older child's permit (3)" if סעיף_11_נוגע_לבקשה(@היתר,@2) and not סעיף_11_נוגע_לבקשה(@רישיון,@1)

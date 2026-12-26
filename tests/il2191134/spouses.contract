@@ -1,0 +1,8 @@
+define case1()
+  under "Strict age and ministerial approval before commander action" if שיקול_דעת_השר(@זוגית,@2) and not שיקול_דעת_השר(@זוגית,@1)
+define case2()
+  under "Strict age and ministerial approval before commander action (2)" if אסורה_הענקה(@מפקד_כוחות_יהודה_ושומרון,@זוגית,@2) and רשאי_המפקד_לתת_היתר(@מפקד_כוחות_יהודה_ושומרון,@זוגית,@3)
+define case3()
+  under "Strict age and ministerial approval before commander action (3)" if not (רשאי_המפקד_לתת_היתר(@מוסמך_עזה,@זוגית,@3) or אסורה_הענקה(@מפקד_כוחות_יהודה_ושומרון,@זוגית,@3))
+define case4()
+  under "A different spouse's temporary licence needs the same permit" if שיקול_דעת_השר(@ארעי,@3) and not שיקול_דעת_השר(@ארעי,@2)
