@@ -9,6 +9,10 @@ Author’s first approximation. Author checks only, no lawyer. The earlier sourc
 - §§6–8 take one complete procedural history per award, including any appeal, notice and representation. Use separate identifiers also for nonjudicial compensation. The appellate decision controls finality. The first anniversary is within the claim period and ordinary payment can follow after that day. Record effective orders, unpaid claims and receipts separately. The Authority’s use immunity survives a contrary discharge order. The transfer exemption follows the replacement property.
 - §§9–10 separate the signed action certificate and regulations. Supply the qualifying first use and official capacity. Only acts strictly between calendar dates are covered. Intra-day conflicts, leap-day substitutions, delivery disputes and external limits remain unresolved. Closed inputs require complete lists. Use variable rows for doubtful events.
 
+## Succession check
+
+A comparison check exposed a lost filing on transfer. In transfer, the eve holder filed on 23 March 1954. The holder on 23 March 1955 had succeeded to that entire interest. Sections 1 and 4(2) now follow the same original right through the change. Supply the holder on the filing and assessment dates. Treat full substitution as including any pending compensation claim. A filing on another interest or by an unrelated person does not count. Split assignments or retained claims require separate evidence and distinct interest identifiers.
+
 ## Questions for review
 
 - §6(a)–(b). In deposit, notice reached a claimant who never appeared. The printed disjunction makes the decision binding yet permits a new claim within one year. Reading the two absences cumulatively would bar that claim. Check authority on finality for a notified absentee. Relevant to similarly overlapping procedural remedies.

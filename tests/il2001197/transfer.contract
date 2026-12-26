@@ -1,0 +1,8 @@
+define case1()
+  under "A filing follows only the same interest through full succession" if זכאי_לפיצוי_מרשות_הפיתוח(@שדה,@יעל,@19540323) and not זכאי_לפיצוי_מרשות_הפיתוח(@שדה,@יעל,@19550322)
+define case2()
+  under "A filing follows only the same interest through full succession (2)" if תביעה_לאותה_זכות(@שדה,@דן,@19540323,@19550323) and not תביעה_לאותה_זכות(@כרם,@דן,@19540323,@19550323)
+define case3()
+  under "A filing follows only the same interest through full succession (3)" if not (חלפה_שנה_ללא_תביעה(@שדה,@דן,@19550323) or המחוזי_יקבע_זכות_ושיעור(@שדה,@דן,@דרום,@19550323))
+define case4()
+  under "A filing follows only the same interest through full succession (4)" if חלפה_שנה_ללא_תביעה(@כרם,@דן,@19550323) and המחוזי_יקבע_זכות_ושיעור(@כרם,@דן,@דרום,@19550323)
