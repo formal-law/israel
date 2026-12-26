@@ -44,6 +44,7 @@
 כן מניין_קולות(Z,בעד,7)
 כן מניין_קולות(Z,נגד,3)
 כן מניין_קולות(Z,נמנע,0)
+# The missing count may tie Ben and leave the last seat awaiting a decision.
 
 # 11C(a)(6) A known lower candidate cannot win one seat when an unresolved candidate is added
 כן אסיפה_כללית(B,N,20261015)

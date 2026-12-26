@@ -27,7 +27,14 @@
 ? open: בחירה(@Ben,@B,@M)
 ? open: בחירה(@Cy,@B,@M)
 ? no: בחירה(@Ben,@B,@M) and בחירה(@Cy,@B,@M)
-? yes: בחירה(@Ben,@B,@M) or בחירה(@Cy,@B,@M)
+# The missing count may tie Ben and leave the last seat awaiting a decision.
+? open: בחירה(@Ben,@B,@M) or בחירה(@Cy,@B,@M)
+? no: תיקו_על_משרה(@Ada,@B,@M)
+? open: תיקו_על_משרה(@Ben,@B,@M)
+? open: תיקו_על_משרה(@Cy,@B,@M)
+? no: תיקו_על_משרה(@Ben,@B,@M) and not תיקו_על_משרה(@Cy,@B,@M)
+? no: תיקו_על_משרה(@Cy,@B,@M) and not תיקו_על_משרה(@Ben,@B,@M)
+? yes: בחירה(@Ben,@B,@M) or בחירה(@Cy,@B,@M) or תיקו_על_משרה(@Ben,@B,@M)
 
 ## 11C(a)(6) A known lower candidate cannot win one seat when an unresolved candidate is added
 כן אסיפה_כללית(B,N,20261015)
@@ -53,3 +60,6 @@
 ? no: בחירה(@Ben,@B,@N)
 ? open: בחירה(@Cy,@B,@N)
 ? no: בחירה(@Ada,@B,@N) and בחירה(@Cy,@B,@N)
+? no: תיקו_על_משרה(@Ben,@B,@N)
+? open: תיקו_על_משרה(@Ada,@B,@N)
+? open: תיקו_על_משרה(@Cy,@B,@N)
