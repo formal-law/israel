@@ -1,0 +1,8 @@
+define case1()
+  under "A locally made lamp has no identifiable local maker and cannot have a qualifying importer" if ספק_כיצרן(@דן,@מנורה,@19811101)
+define case2()
+  under "Origin alone cannot settle a missing identification of an eligible importer" if across some record (ספק_כיצרן(@דן,@זר,@19811101)) and across some record (not (ספק_כיצרן(@דן,@זר,@19811101)))
+define case3()
+  under "An identified reimporter of domestic goods is outside the statutory importer category" if ספק_כיצרן(@דן,@אחר,@19811101)
+define case4()
+  under "An importer named on a unit of unknown origin may be a reimporter" if across some record (ספק_כיצרן(@דן,@ספק,@19811101)) and across some record (not (ספק_כיצרן(@דן,@ספק,@19811101)))

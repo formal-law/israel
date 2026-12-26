@@ -1,0 +1,4 @@
+define case1()
+  under "A self-employed furniture maker hurts herself with her own defective chair" if not (חייב_לפצות(@רות,@רות,@כסא,@פצע,@19820102))
+define case2()
+  under "A different producer remains liable to the injured maker" if חייב_לפצות(@דן,@רות,@כסא,@פצע,@19820102)

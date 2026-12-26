@@ -1,0 +1,6 @@
+define case1()
+  under "A visitor was injured at the factory on dispatch day with no evidence which occurred first" if across some record (חייב_לפצות(@דן,@אור,@מקדחה,@פצע,@19810104)) and across some record (not (חייב_לפצות(@דן,@אור,@מקדחה,@פצע,@19810104)))
+define case2()
+  under "The same release can precede one visitor's injury and follow another" if not (חייב_לפצות(@דן,@אור,@מקדחה,@פגיעה,@19810104))
+define case3()
+  under "The same release can precede one visitor's injury and follow another (2)" if חייב_לפצות(@דן,@אור,@מקדחה,@חתך,@19810104)

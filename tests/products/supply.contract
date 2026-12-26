@@ -1,0 +1,6 @@
+define case1()
+  under "The reseller handed over the same unidentified product on the date of an injury, with the order unknown" if across some record (חייב_לפצות(@דן,@רות,@תנור,@כוויה,@19810222)) and across some record (not (חייב_לפצות(@דן,@רות,@תנור,@כוויה,@19810222)))
+define case2()
+  under "Supply timing binds only the relevant injury" if not (אחריות(@דן,@תנור,@חום,@19810222))
+define case3()
+  under "Supply timing binds only the relevant injury (2)" if אחריות(@דן,@תנור,@כאב,@19810222)

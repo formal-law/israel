@@ -1,0 +1,44 @@
+# Written by tools/cases.py from local.facts. Change that file.
+סוג אדם = דן
+סוג גיל = 0
+סוג מדד = 0
+סוג מספר_יום = 29891
+סוג מענה = אין
+סוג מפגע = אין
+סוג נזק = אין
+סוג ענין = אין
+סוג פריט = מנורה, זר, אחר, ספק
+סוג צו = אין
+סוג קביעה = אין
+סוג שנה = 1981
+סוג שקלים = 0
+סוג תאריך = 19811101
+סוג תנאי = אין
+
+# לוח השנה
+כן מספרו_בלוח(19811101,29891)
+
+# A locally made lamp has no identifiable local maker and cannot have a qualifying importer
+כן מוצר_רגיל(מנורה)
+לא יוצר_בחוץ_לארץ(מנורה)
+לא יצרן_בארץ_מזוהה_על_פניו(מנורה)
+כן סיפק(דן,מנורה,19811101)
+
+# Origin alone cannot settle a missing identification of an eligible importer
+כן מוצר_רגיל(זר)
+כן יוצר_בחוץ_לארץ(זר)
+לא יצרן_בארץ_מזוהה_על_פניו(זר)
+כן סיפק(דן,זר,19811101)
+
+# An identified reimporter of domestic goods is outside the statutory importer category
+כן מוצר_רגיל(אחר)
+כן יבואן_מזוהה_על_פניו(אחר)
+לא יצרן_בארץ_מזוהה_על_פניו(אחר)
+לא יוצר_בחוץ_לארץ(אחר)
+כן סיפק(דן,אחר,19811101)
+
+# An importer named on a unit of unknown origin may be a reimporter
+כן מוצר_רגיל(ספק)
+כן יבואן_מזוהה_על_פניו(ספק)
+לא יצרן_בארץ_מזוהה_על_פניו(ספק)
+כן סיפק(דן,ספק,19811101)
