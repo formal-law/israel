@@ -1,0 +1,42 @@
+# Written by tools/cases.py from continuity.facts. Change that file.
+סוג אדם = head, staff
+סוג דוח = report
+סוג הסמכה = אין
+סוג חומר = אין
+סוג מחשב = אין
+סוג מידע = detail
+סוג מניין = 0
+סוג מספר_יום = 45266, 45833, 45834, 46015, 46016, 46022, 46387
+סוג מצלמה = אין
+סוג פעולה = item
+סוג רשימה = entry
+סוג שנה = 2023, 2025, 2026
+סוג תאריך = 20231206, 20250625, 20250626, 20251224, 20251225, 20251231, 20261231
+
+# לוח השנה
+כן מספרו_בלוח(20231206,45266)
+כן מספרו_בלוח(20250625,45833)
+כן מספרו_בלוח(20250626,45834)
+כן מספרו_בלוח(20251224,46015)
+כן מספרו_בלוח(20251225,46016)
+כן מספרו_בלוח(20251231,46022)
+כן מספרו_בלוח(20261231,46387)
+
+# The reporter, report and recipients are unchanged across Amendment 5
+כן ראש_השירות(head,20251224)
+כן ראש_השירות(head,20251225)
+כן דוח_חודשי(report,שבכ,20251224)
+כן נכלל_בדוח(report,מספר_החיילים)
+
+# The written record and notice remain outstanding
+כן אישר_רשימה(head,שבכ,entry,20251224)
+כן הפעלת_סמכות(item,שבכ,20251224)
+
+# The stated expiry changes on publication while ordinary supervision continues
+
+# The same official and item are subject to the same privacy restriction
+כן משמש_בתפקיד(staff,עובד_שירות,20251224)
+כן משמש_בתפקיד(staff,עובד_שירות,20251225)
+כן מידע_אישי_לפי_חוק_הגנת_הפרטיות(detail)
+כן מידע_במסגרת_הפעלת_הסמכות(staff,detail,20251224)
+כן מידע_במסגרת_הפעלת_הסמכות(staff,detail,20251225)
