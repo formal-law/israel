@@ -80,6 +80,7 @@ including where they differ from a provisional recommendation. These are languag
 | Conflicts between line items, summaries and statutory totals | [The 2024 and 2026 budgets](questions/ceilings.md) |
 | Household priority, notice and calendar changes | [Support and health](questions/assistance.md) |
 | An earlier transaction, an amended threshold or a later remedy | [Rentals, transport and transactions](questions/transport.md) |
+| Printing corrections, commencement and postponed repeals | [Corrected texts and later amendments](questions/printing.md) |
 
 ## Three comparisons with the preceding rules
 
