@@ -37,7 +37,11 @@ Each author had the text and commencement information. A different agent wrote t
 | [Protection of the family home](../tests/il2221053/REVIEW.md) | 67 | 62 | 1 | 2 | 2 | bd2f3c47 |
 | [Municipal tax objections and appeals](../tests/il2000561/REVIEW.md) | 117 | 91 | 9 | 3 | 14 | bf347504 |
 | [Commercial activity in schools](../tests/schools/REVIEW.md) | 129 | 110 | 1 | 13 | 5 | 66e7ca7f |
-| Total | 2,313 | 2,081 | 41 | 63 | 128 | |
+| [Special continuing tenants in public housing](../tests/il2215833/REVIEW.md) | 103 | 97 | 1 | 2 | 3 | d7475edb |
+| [Benefits for a child orphaned by family violence](../tests/il2000605/REVIEW.md) | 71 | 66 | 0 | 1 | 4 | 53f45e77 |
+| [Free education for sick children](../tests/il2000663/REVIEW.md) | 120 | 97 | 1 | 6 | 16 | 59b8dcd2 |
+| [Employment conditions for contract cleaners and guards in public bodies](../tests/il2001373/REVIEW.md) | 111 | 108 | 0 | 2 | 1 | e9d1a322 |
+| Total | 2,718 | 2,449 | 43 | 74 | 152 | |
 
 The assignment differences concern an unstated date and the identity of the creditor asked about. The four Civil Defence cases omit a trial. Keep the original question, show how it was translated and test both the given facts and the version with an express proceeding. Three rows cover selected provisions only. The rest of the Civil Defence Law, the Banking Ordinance and the Planning and Building Law fall outside this comparison.
 
@@ -117,12 +121,25 @@ The seventh reader restarted `random.Random(42)` and drew eight translated quest
 
 In the spouses' cases 33 and 34, a counsellor's assessment and a prediction about a later month both became the same negative finding by the judge. In family home 30 the query tested whether a safeguard was absent. That alone could not show whether a decision could override another person's right.
 
+The eighth reader restarted `random.Random(42)` and drew eight translated questions per folder in table order. The random samples now cover 228 questions. Of 19 targets, 16 added distinct translations. Question 59 in il2001373 was already in the draw. Question 45 in il2000605 and question 109 in il2000663 had no translation.
+
+| Test folder | Random sample | Additional targets |
+| --- | --- | --- |
+| il2215833 | 4, 15, 18, 29, 32, 36, 83, 98 | 42, 43, 44, 66, 89 |
+| il2000605 | 2, 5, 6, 12, 14, 15, 58, 71 | 46, 47, 48 |
+| il2000663 | 4, 26, 71, 78, 85, 92, 101, 103 | 106, 107, 108, 115, 116 |
+| il2001373 | 1, 29, 36, 55, 59, 71, 77, 105 | 18, 19, 58 |
+
+In public housing 42–44 the records gave the dates of decisions and notices but omitted the classification of the military action. That omission could mask both contrasts. In family violence 46 the query excluded a half share without testing the exact amount. In education 115–116 the records never established that the two named pupils were the last still to be included. In il2001373 18–19 the records varied the worker's general coverage while leaving the separate grant restriction untested.
+
 ## Regression examples
 
 * Pregnancy leave matched every scorable case. A reader still constructed a record in which an absence could be debited twice because payroll posted it a day early. Retain a case for each ordering of the debit, absence and inquiry.
 * A lost dog could be sold a second time after the proceeds had already replaced it. Test the effect on the original object when rights or duties pass to another object or person.
 * The lost-property tests at 8bcc8fd detected 47 of 100 sampled deletions. They missed 48 and five variants could not run. New controls at 9360d2c cover recurring finds, deposits and deadlines. The rules changed too, so the old deletion counts cannot be compared directly with a run on this draft.
 * Unjust enrichment matched all 57 questions. An independent reader still found that two people rescued together could each owe the entire cost of a single taxi ride, even after one had reimbursed it. Check obligations again after a payment by someone else.
+* The [refrigerator safety tests](../tests/fridges/REVIEW.md) detected 95 of 100 deletions sampled from 126 at `0f082640`. With added controls, all five misses were detected on the same rules. All variants ran. The other 26 were outside the sample.
+* The [gift tests](../tests/gift/REVIEW.md) detected 82 of 100 sampled deletions at `8be9d420`. Replaying the 18 misses on unchanged rules at `195f7a4f` detected 17. All variants ran. The last deletion removed a duplicate intent check. The sample predates later changes to §§5 and 8.
 * The used-car tests detected 60 of 100 sampled deletions on the rules at 7f84c34. With eight additional records, all 40 misses were detected on the same rules at 89e70ac. A fresh reader still found cases involving information created on a different day and multiple signatures on one contract. The deletion check tests conditions the author included. It cannot reveal every omitted condition.
 
 For current coverage see [revised.json](revised.json) and each title's review. Carry a confirmed issue into an executable test, preserve a plausible alternative in the review, and reset the run of clean readings after a material repair. Only count a clean reading for the version actually examined. Compare all editions and rerun tests that use the title, even from a different test folder.
