@@ -53,6 +53,36 @@ including where they differ from a provisional recommendation. These are languag
 | Eligibility, employment, school duties, appeals and assistance | [Workers, pupils, transport and support](questions/workers.md) |
 | Expiry, claimants, restoration duties, enforcement and interest | [Housing, compensation, roads and interest](questions/claims.md) |
 
+## Three comparisons with the preceding rules
+
+A model checked selected provisions against the local Hebrew texts and ran `law ask` on the
+`0fb850e8` rules and the first approximations. The old records included small variations made in
+scratch. The answers below came from the engine. Limits on which facts could be supplied came
+from reading the declarations. These are targeted comparisons across two batches. No lawyer has
+reviewed them.
+
+- **Holocaust denial §§2–5.** Add an independent denial and intent to protect the perpetrator to
+  the old fair report. With one publication the engine found the elements of denial but let the
+  reporting defence cover it all. In [one article](../tests/denial/mixed.facts) the draft protects
+  the quotation and finds an offence for the author's own denial of the same act. Under §5 the old
+  rule barred filing when only the outgoing Attorney General had consented. The [draft](../tests/denial/charges.facts)
+  bars Ron before consent, lifts the bar after the office changes and restores it on withdrawal.
+  Whether consent survives succession remains disputed.
+- **Labour Department §7.** Both versions find an offence when Gil deliberately supplies false
+  wage data in response to a demand served on him. The old rule could record who received the
+  notice but had no separate addressee. The [draft](../tests/il2001278/il2001278.facts) binds Gil
+  on 16 July 2014 for his own copy, with no duty on 15 July before service. The copy addressed
+  to Ram and delivered to Gil binds neither.
+- **Local asset declarations §§2–3.** Both versions reject Tal's consent for Dan's declaration.
+  The old permission covered a whole document. The [draft](../tests/il2001185/secrecy.facts)
+  permits disclosure of Dan's salary alone under his consent and of the apartment in Tal's own
+  declaration under a court demand. A separate check exposed lost coverage. Dan files a complete
+  declaration on the day of a material change during his term. The old rule found performance.
+  The initial draft found the duty and complete delivery, yet its only test linking them required
+  a filing window. Section 2(b) gives no fixed period for changes. The correction recognises
+  Dan's response without imposing a deadline. In the [new control](../tests/il2001185/change.facts),
+  Ron's filing answers the change on 1 January and leaves the one on 30 December unanswered.
+
 ## What the blind samples changed
 
 Claude received the supplied text, the draft rules, relevant amendment material and access to the engine.
