@@ -158,6 +158,17 @@ These targeted examples cannot estimate accuracy across the lawbook.
 | [Cross-Israel Highway](../tests/il2000700/REVIEW.md) | 25 | 1 | 62 | 22 | 4 |
 | [Mandatory tenders](../tests/il2000652/REVIEW.md) | 26 | 6 | 59 | 20 | 11 |
 | [Financial corporation remuneration](../tests/il2002364/REVIEW.md) | 30 | 4 | 97 | 33 | 12 |
+| [Basic Law on the President](../tests/il2000050/REVIEW.md) | 26 | 5 | 54 | 20 | 3 |
+| [Beverage deposits, §§6, 7 and 22 only](../tests/il2000493/REVIEW.md) | 13 | 1 | 32 | 12 | 1 |
+
+For the President, 18 differences cleared, two persisted and one new difference appeared.
+Two [ballot](../tests/il2000050/ballot.facts) answers now stay open when no one can tell
+which runoff came first. The third difference concerns the effect of an afternoon
+[incapacity decision](../tests/il2000050/medical.facts) on service that morning.
+
+The deposit replay cleared 11 differences. The [outlet controls](../tests/il2000493/venues.facts)
+distinguish the shop that sold a drink from the one receiving the empty container.
+The remaining difference concerns a large container bought the day before the extension.
 
 In economic policy, 16 earlier differences cleared and nine persisted. Three other answers began to
 differ when the model stopped assuming an allocation. The [allocation checks](../tests/il2000337/allocation.facts)
