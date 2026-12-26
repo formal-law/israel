@@ -103,6 +103,10 @@ Compare [closure by party and day](../tests/shops/shops.facts) and
   instructions reach those devices cannot be determined from the Act alone. Kit or signage failures alone do not
   trigger this fine.
 
+Use [the location example](../tests/il2000753/locations.facts) to test an additional device. Under the second
+approximation one central accessible device suffices if additional devices satisfy the applicable placement rules.
+Check [issue of instructions](../tests/il2000753/issue.facts) separately from the standing duty.
+
 Compare [the two rollouts](../tests/il2000753/rollout.facts),
 [teaching at commencement](../tests/il2000753/timing.facts) and
 [device thresholds and upkeep](../tests/il2000753/equipment.facts).
@@ -125,6 +129,10 @@ Compare [the two rollouts](../tests/il2000753/rollout.facts),
   unaffected, protects against a later act in year three and does not extend protection into year five. An eligibility
   snapshot at the birthday would deny protection in year three.
 
+The second approximation provisionally applies the supplied amended wording from 2 April 2025. The model
+leaves earlier coverage from 2018 open instead of applying later amendments to an earlier demand.
+Test [advance notice](../tests/il2025411/notice.facts) separately from compulsion at retirement age.
+
 Compare [employment changes and the forum for a disputed claim](../tests/il2025411/employment.facts)
 and [loss during the four-year period](../tests/il2025411/window.facts).
 
@@ -140,6 +148,34 @@ schools in the rollout record. The old record used a single school year per asse
 schools have the same enrolment and different designations. Teaching continues at both while equipment duties
 begin at different times. The next reader should check the amendment's application clause as well as the
 consolidated text.
+
+## What the blind readings found
+
+A fresh Claude reading of each of the four first approximations used the draft, source texts and a record runner
+without the authors' notes or tests. The table counts the engine logs at the first-approximation revision above.
+Some records repeat a situation with a different control. Rejected records produced no answers. A disagreement
+is a reason to check the model, the record and the proposed reading. These figures cannot estimate error rates.
+
+| Title | Runnable records | Rejected records | Questions | Initial disagreements |
+| --- | ---: | ---: | ---: | ---: |
+| [Students](../tests/students/REVIEW.md) | 19 | 2 | 56 | 6 |
+| [Shops](../tests/shops/REVIEW.md) | 17 | 0 | 39 | 19 |
+| [School first aid](../tests/il2000753/REVIEW.md) | 21 | 3 | 48 | 14 |
+| [Bereaved parents](../tests/il2025411/REVIEW.md) | 21 | 1 | 40 | 12 |
+| **Total** | **78** | **6** | **183** | **51** |
+
+Editors replayed all 51 differences before revising the drafts. The four second approximations have 389 author
+and regression checks across 29 records. They retain disputed readings. Consult the individual reviews for limits. No lawyer has checked these interpretations.
+
+- **A change of holder.** Test who owes a duty today and whether the object is still there. A transferred
+  [shop](../tests/shops/transfer.facts) can have a different rest day. The [school's installed device](../tests/il2000753/successor.facts)
+  may still be there after a change of licence holder. Compare [water coolers](../tests/water/devices.facts).
+- **Two changes on the same day.** Reverse the order of [employment ending and restarting](../tests/il2025411/restart.facts).
+  When the record lacks the order of [removal and return](../tests/il2000753/returns.facts), check whether either outcome remains possible.
+- **Decisions that outlast a change.** Check [consultation on a revised proposal](../tests/students/revision.facts)
+  separately from approval of the final text. Compare [training requests](../tests/training/changes.facts).
+- **Earlier events under later wording.** Preserve earlier service when assessing a demand after amendment.
+  Asking about [the earlier demand itself](../tests/il2025411/history.facts) can require an earlier version.
 
 ## What transfers
 
