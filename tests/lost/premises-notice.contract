@@ -1,0 +1,6 @@
+define case1()
+  under "3 An earlier notice and one about a different item do not count" if חייב_להודיע_לבעל_הרשות(@אבי,@ספר,@רון,@19740102)
+define case2()
+  under "3 An earlier notice and one about a different item do not count (2)" if not (חייב_להודיע_לבעל_הרשות(@אבי,@ספר,@רון,@19740103))
+define case3()
+  under "3 An earlier notice and one about a different item do not count (3)" if not (חייב_להודיע_לבעל_הרשות(@אבי,@מטבע,@רון,@19740102))

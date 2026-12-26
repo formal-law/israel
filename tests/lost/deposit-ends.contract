@@ -1,0 +1,6 @@
+define case1()
+  under "7 The agreed final expiry controls an extended deposit" if not (הוזנח(@תיק,@רון,@19740401))
+define case2()
+  under "7 The agreed final expiry controls an extended deposit (2)" if הוזנח(@תיק,@רון,@19740801)
+define case3()
+  under "7 The agreed final expiry controls an extended deposit (3)" if not (הוזנח(@תיק,@רון,@19740731))

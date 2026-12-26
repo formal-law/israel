@@ -1,0 +1,6 @@
+define case1()
+  under "2 Owner recovery before notification ends the duty" if not (חייב_להשיב(@אבי,@טבעת,@דנה,@19740103))
+define case2()
+  under "2 Owner recovery before notification ends the duty (2)" if חייב_להשיב(@אבי,@טבעת,@דנה,@19740102)
+define case3()
+  under "2 Owner recovery before notification ends the duty (3)" if not (מוצא(@דנה,@טבעת,@19740103))

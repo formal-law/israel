@@ -1,0 +1,6 @@
+define case1()
+  under "4 The finder only delivers personally after vesting" if המוצא_זכה(@אבי,@תיק,@19740501)
+define case2()
+  under "4 The finder only delivers personally after vesting (2)" if not (המדינה_זכתה(@תיק,@19740701))
+define case3()
+  under "4 The finder only delivers personally after vesting (3)" if בעלים_לפי_4(@אבי,@תיק,@19740701)

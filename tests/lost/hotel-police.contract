@@ -1,0 +1,6 @@
+define case1()
+  under "2,7,9 Police return the hotel phone before the two months end" if not (חייב_להשיב(@רון,@טלפון,@דנה,@19740301))
+define case2()
+  under "2,7,9 Police return the hotel phone before the two months end (2)" if not (חייב_להחזיר_לבעלים(@רון,@טלפון,@דנה,@19740301))
+define case3()
+  under "2,7,9 Police return the hotel phone before the two months end (3)" if not (מאסר_ששה_חדשים_או_קנס_2000_לירות(@רון,@טלפון,@19740301))

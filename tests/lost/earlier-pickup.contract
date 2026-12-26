@@ -1,0 +1,6 @@
+define case1()
+  under "7 A previous pickup precedes both a fresh leaving and a fresh deposit" if הוזנח(@תיק,@רון,@19740401)
+define case2()
+  under "7 A previous pickup precedes both a fresh leaving and a fresh deposit (2)" if not (הוזנח(@ספר,@רון,@19740401))
+define case3()
+  under "7 A previous pickup precedes both a fresh leaving and a fresh deposit (3)" if הוזנח(@ספר,@רון,@19740501)

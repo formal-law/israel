@@ -1,0 +1,6 @@
+define case1()
+  under "2,4,5 A later loss after redemption creates a fresh duty" if זכה(@אבי,@שעון,@19740502)
+define case2()
+  under "2,4,5 A later loss after redemption creates a fresh duty (2)" if חייב_להשיב(@גיל,@שעון,@דנה,@19750101)
+define case3()
+  under "2,4,5 A later loss after redemption creates a fresh duty (3)" if not (בעלים_לפי_4(@אבי,@שעון,@19750101))

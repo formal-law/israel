@@ -1,0 +1,8 @@
+define case1()
+  under "2,3 The visitor takes the umbrella only on the first occasion" if not (חייב_להשיב(@אבי,@מטריה,@דנה,@19740601))
+define case2()
+  under "2,3 The visitor takes the umbrella only on the first occasion (2)" if חייב_להשיב(@אבי,@מטריה,@דנה,@19740102)
+define case3()
+  under "2,3 The visitor takes the umbrella only on the first occasion (3)" if not (חייב_להודיע_לבעל_הרשות(@אבי,@מטריה,@רון,@19740102))
+define case4()
+  under "2,3 The visitor takes the umbrella only on the first occasion (4)" if חייב_להודיע_לבעל_הרשות(@אבי,@מטריה,@רון,@19740601)

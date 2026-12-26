@@ -1,0 +1,6 @@
+define case1()
+  under "4,6 The buyer has the dog when the finder acquires the proceeds" if רשאי_למכור(@אבי,@מכירה1,@19740110)
+define case2()
+  under "4,6 The buyer has the dog when the finder acquires the proceeds (2)" if בעלים_לפי_4(@אבי,@כסף,@19740502)
+define case3()
+  under "4,6 The buyer has the dog when the finder acquires the proceeds (3)" if not (בעלים_לפי_4(@אבי,@כלב,@19740502))

@@ -1,0 +1,8 @@
+define case1()
+  under "5 A premature gift and a substantial change after vesting" if זכאי_לפדות(@דנה,@טבעת,@אבי,@19740501)
+define case2()
+  under "5 A premature gift and a substantial change after vesting (2)" if not (זכאי_לפדות(@דנה,@טבעת,@רון,@19740501))
+define case3()
+  under "5 A premature gift and a substantial change after vesting (3)" if not (זכאי_לפדות(@דנה,@טבעת,@אבי,@19740601))
+define case4()
+  under "5 A premature gift and a substantial change after vesting (4)" if not (שנת_הפדיון(@טבעת,@רון,@19740501,@19740501))

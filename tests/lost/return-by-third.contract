@@ -1,0 +1,4 @@
+define case1()
+  under "4 A third party returning the ring prevents State acquisition" if הבעלים_התגלה(@דנה,@טבעת,@19740102)
+define case2()
+  under "4 A third party returning the ring prevents State acquisition (2)" if not (המדינה_זכתה(@טבעת,@19740501))

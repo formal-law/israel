@@ -1,0 +1,6 @@
+define case1()
+  under "2,3,12 Own premises and a separate item subject to special law" if not (חייב_להודיע_לבעל_הרשות(@אבי,@טבעת,@אבי,@19740102))
+define case2()
+  under "2,3,12 Own premises and a separate item subject to special law (2)" if not (רשאי_למסור_למשטרה(@אבי,@ספר,@19740102))
+define case3()
+  under "2,3,12 Own premises and a separate item subject to special law (3)" if not (חייב_למסור_למשטרה(@אבי,@ספר,@19740102))

@@ -1,0 +1,8 @@
+define case1()
+  under "2,8 A guardian who received the watch subsequently loses it" if אבידה(@שעון,@19740301)
+define case2()
+  under "2,8 A guardian who received the watch subsequently loses it (2)" if חייב_להשיב(@גיל,@שעון,@אורי,@19740301)
+define case3()
+  under "2,8 A guardian who received the watch subsequently loses it (3)" if not (נכס_של_נעדר(@שעון,@19740301))
+define case4()
+  under "2,8 A guardian who received the watch subsequently loses it (4)" if not (עדיין_מוצא(@גיל,@שעון,@19740101))

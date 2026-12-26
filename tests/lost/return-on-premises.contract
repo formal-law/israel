@@ -1,0 +1,6 @@
+define case1()
+  under "3 Return to the owner ends duties to the occupier" if חייב_למסור_לבעל_הרשות(@אבי,@טבעת,@רון,@19740101)
+define case2()
+  under "3 Return to the owner ends duties to the occupier (2)" if not (חייב_למסור_לבעל_הרשות(@אבי,@טבעת,@רון,@19740103))
+define case3()
+  under "3 Return to the owner ends duties to the occupier (3)" if not (חייב_להודיע_לבעל_הרשות(@אבי,@טבעת,@רון,@19740103))

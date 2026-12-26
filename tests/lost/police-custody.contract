@@ -1,0 +1,4 @@
+define case1()
+  under "2 Only after police release the bag can the finder return it" if not (חייב_להחזיר_לבעלים(@אבי,@תיק,@דנה,@19740102))
+define case2()
+  under "2 Only after police release the bag can the finder return it (2)" if חייב_להחזיר_לבעלים(@אבי,@תיק,@דנה,@19740103)

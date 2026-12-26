@@ -1,0 +1,6 @@
+define case1()
+  under "2 A police demand predating this find does not impose a new duty" if רשאי_למסור_למשטרה(@אבי,@טבעת,@19740102)
+define case2()
+  under "2 A police demand predating this find does not impose a new duty (2)" if not (חייב_למסור_למשטרה(@אבי,@טבעת,@19740102))
+define case3()
+  under "2 A police demand predating this find does not impose a new duty (3)" if קיים_את_סעיף_2(@אבי,@טבעת,@19740102)

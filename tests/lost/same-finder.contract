@@ -1,0 +1,6 @@
+define case1()
+  under "2 The same finder takes the same umbrella on two occasions" if חייב_להשיב(@אבי,@מטריה,@דנה,@19740601)
+define case2()
+  under "2 The same finder takes the same umbrella on two occasions (2)" if not (חייב_להשיב(@אבי,@מטריה,@דנה,@19740103))
+define case3()
+  under "2 The same finder takes the same umbrella on two occasions (3)" if חייב_להשיב(@אבי,@מטריה,@דנה,@19740102)

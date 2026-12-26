@@ -1,0 +1,4 @@
+define case1()
+  under "7 An earlier handover to a stranger does not show return to the owner" if הוזנח(@תיק,@רון,@19740303)
+define case2()
+  under "7 An earlier handover to a stranger does not show return to the owner (2)" if not (הוחזר_מהמוסד(@תיק,@מלון,@19740101))

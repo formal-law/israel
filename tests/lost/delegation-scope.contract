@@ -1,0 +1,8 @@
+define case1()
+  under "10,14 Delegation requires commencement, a local authority and ministerial consent" if not (רשאי_לאצול_את_תפקידי_המשטרה(@חיפה,@19730830))
+define case2()
+  under "10,14 Delegation requires commencement, a local authority and ministerial consent (2)" if רשאי_לאצול_את_תפקידי_המשטרה(@חיפה,@19730831)
+define case3()
+  under "10,14 Delegation requires commencement, a local authority and ministerial consent (3)" if not (רשאי_לאצול_את_תפקידי_המשטרה(@ארגון,@19730831))
+define case4()
+  under "10,14 Delegation requires commencement, a local authority and ministerial consent (4)" if not (רשאי_לאצול_את_תפקידי_המשטרה(@עכו,@19730831))

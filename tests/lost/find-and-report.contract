@@ -1,0 +1,6 @@
+define case1()
+  under "4 Four months run from prompt notice when it follows the find" if not (המוצא_זכה(@אבי,@טבעת,@19740501))
+define case2()
+  under "4 Four months run from prompt notice when it follows the find (2)" if המוצא_זכה(@אבי,@טבעת,@19740502)
+define case3()
+  under "4 Four months run from prompt notice when it follows the find (3)" if not (זכה(@דנה,@טבעת,@19740502))

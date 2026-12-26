@@ -1,0 +1,6 @@
+define case1()
+  under "8 Receipt by an unauthorized stranger does not terminate the extension" if not (אבידה(@שעון,@19740301))
+define case2()
+  under "8 Receipt by an unauthorized stranger does not terminate the extension (2)" if חייב_להשיב(@גיל,@שעון,@דנה,@19740301)
+define case3()
+  under "8 Receipt by an unauthorized stranger does not terminate the extension (3)" if נכס_של_נעדר(@שעון,@19740301)

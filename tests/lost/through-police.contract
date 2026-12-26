@@ -1,0 +1,4 @@
+define case1()
+  under "7 Return through police without an identified guest finder" if not (הוזנח(@תיק,@רון,@19740301))
+define case2()
+  under "7 Return through police without an identified guest finder (2)" if not (חייב_להשיב(@רון,@תיק,@דנה,@19740301))

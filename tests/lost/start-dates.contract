@@ -1,0 +1,6 @@
+define case1()
+  under "4,7,14 Only a qualifying event supplies an initial discovery date" if not (נמצא_לראשונה(@אבי,@שעון,@19730830,@19730830))
+define case2()
+  under "4,7,14 Only a qualifying event supplies an initial discovery date (2)" if not (נמצא_לראשונה(@רון,@תיק,@19730830,@19730830))
+define case3()
+  under "4,7,14 Only a qualifying event supplies an initial discovery date (3)" if נמצא_לראשונה(@רון,@תיק,@19731030,@19730830)

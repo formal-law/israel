@@ -1,0 +1,4 @@
+define case1()
+  under "2,4 A report of unknown promptness leaves both outcomes open" if across some record (זכה(@אבי,@טבעת,@19740502)) and across some record (not (זכה(@אבי,@טבעת,@19740502)))
+define case2()
+  under "2,4 A report of unknown promptness leaves both outcomes open (2)" if across some record (זכה(@המדינה,@טבעת,@19740502)) and across some record (not (זכה(@המדינה,@טבעת,@19740502)))

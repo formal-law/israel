@@ -1,0 +1,6 @@
+define case1()
+  under "2,6 Police demand the proceeds of the dog sale" if not (חייב_למסור_למשטרה(@אבי,@כסף,@19740110))
+define case2()
+  under "2,6 Police demand the proceeds of the dog sale (2)" if חייב_למסור_למשטרה(@אבי,@כסף,@19740111)
+define case3()
+  under "2,6 Police demand the proceeds of the dog sale (3)" if not (חייב_למסור_למשטרה(@אבי,@כלב,@19740111))
