@@ -1,0 +1,2 @@
+define case1()
+  under "40 Does Oren owe the officer's duty?" if חובת_נושא_המשרה(@אורן40,@תאגיד40,@פיקוח40)

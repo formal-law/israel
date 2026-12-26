@@ -1,0 +1,2 @@
+define case1()
+  under "53 Does H's enforcement fall under the prohibition?" if מימוש_אסור(@מימש53,@דנה53,@מארח53)

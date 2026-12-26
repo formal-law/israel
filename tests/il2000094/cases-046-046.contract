@@ -1,0 +1,2 @@
+define case1()
+  under "46 Does the presumption against Tal stand?" if חזקת_הפרה(@טל46,@תאגיד46,@קיבל46,@2)

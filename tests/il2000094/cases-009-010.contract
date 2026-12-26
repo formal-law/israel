@@ -1,0 +1,4 @@
+define case1()
+  under "9 (disputed) Is Eli's acceptance prohibited?" if not (הפרת_סעיף_2(@קיבל9,@אלי9))
+define case2()
+  under "10 Was taking the note prohibited?" if קבלה_אסורה(@קיבל10,@דנה10,@אלי10)

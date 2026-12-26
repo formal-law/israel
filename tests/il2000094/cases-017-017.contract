@@ -1,0 +1,2 @@
+define case1()
+  under "17 Did the original receipt violate this Act?" if הפרת_סעיף_2(@קיבל17,@אלי17)

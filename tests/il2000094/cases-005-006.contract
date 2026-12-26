@@ -1,0 +1,4 @@
+define case1()
+  under "5 Was taking the money prohibited?" if across some record (קבלה_אסורה(@קיבל5,@דנה5,@אלי5)) and across some record (not (קבלה_אסורה(@קיבל5,@דנה5,@אלי5)))
+define case2()
+  under "6 Did Eli receive prohibited security?" if קבלה_אסורה(@קיבל6,@דנה6,@אלי6)

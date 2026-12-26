@@ -1,0 +1,2 @@
+define case1()
+  under "68 Is this forfeiture within the conduct described by the new item (16) on that day?" if הפרה_שבפרט_16(@מימש68,@אלי68)

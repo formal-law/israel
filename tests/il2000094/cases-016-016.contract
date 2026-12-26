@@ -1,0 +1,2 @@
+define case1()
+  under "16 Did the original receipt violate this Act?" if not (הפרת_סעיף_2(@קיבל16,@אלי16))

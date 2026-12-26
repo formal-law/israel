@@ -1,0 +1,4 @@
+define case1()
+  under "38 Does Oren's omission carry a fine of F under the officer provision?" if קנס_נושא_משרה(@אורן38,@תאגיד38,@פיקוח38,@100,@1)
+define case2()
+  under "39 Does Oren's omission carry a fine of F under the officer provision?" if not (קנס_נושא_משרה(@אורן39,@תאגיד39,@פיקוח39,@100,@2))

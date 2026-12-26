@@ -1,0 +1,2 @@
+define case1()
+  under "47 Does that offence raise a presumption against Tal?" if not (חזקת_הפרה(@טל47,@תאגיד47,@קיבל47,@2) or חזקת_הפרה(@טל47,@גוף47,@קיבל47,@2))

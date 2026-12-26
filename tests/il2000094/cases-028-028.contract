@@ -1,0 +1,2 @@
+define case1()
+  under "28 May the Labour Court restrain Eli from forfeiting the deposit?" if רשאי_לתת_צו(@הליך28,@קיבל28,@צו_מניעה,@2)

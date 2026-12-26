@@ -1,0 +1,2 @@
+define case1()
+  under "20 Did returning it violate this Act?" if not (הפרת_סעיף_2(@החזיר20,@אלי20))

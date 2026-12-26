@@ -1,0 +1,2 @@
+define case1()
+  under "13 Has Eli received the money in breach of the Act?" if not (קבלה_אסורה(@קיבל13,@דנה13,@אלי13))

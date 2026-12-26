@@ -1,0 +1,2 @@
+define case1()
+  under "15 Did Eli violate section 2 as to Dana?" if הפרת_סעיף_2(@קיבל15,@אלי15)

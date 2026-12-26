@@ -1,0 +1,4 @@
+define case1()
+  under "24 Does the Labour Court have exclusive jurisdiction under this Act?" if סמכות_ייחודית(@בית_הדין_לעבודה,@הליך24,@קיבל24,@2)
+define case2()
+  under "25 Does section 3 itself confer exclusive jurisdiction over this prosecution?" if not (סמכות_ייחודית(@בית_הדין_לעבודה,@הליך25,@קיבל25,@4))

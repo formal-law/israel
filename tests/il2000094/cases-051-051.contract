@@ -1,0 +1,2 @@
+define case1()
+  under "51 Does section 5 extend the prohibition to H for this receipt?" if not (קבלה_אסורה(@קיבל51,@דנה51,@מארח51))

@@ -1,0 +1,4 @@
+define case1()
+  under "65 Was the section 8 entry covering receipt already in force in Part C of the Second Schedule of the Increased Enforcement of Labour Laws Act?" if not (תוקף_פרט_16_בחלק_ג(@1))
+define case2()
+  under "66 Was the section 8 entry covering receipt already in force in Part C of the Second Schedule of the Increased Enforcement of Labour Laws Act?" if תוקף_פרט_16_בחלק_ג(@2)

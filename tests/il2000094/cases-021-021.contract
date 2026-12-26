@@ -1,0 +1,2 @@
+define case1()
+  under "21 Was collection on the first note prohibited by this Act?" if not (מימוש_אסור(@מימש_ראשון21,@דנה21,@אלי21))

@@ -1,0 +1,4 @@
+define case1()
+  under "70 Is that minister nevertheless responsible for implementing the Act?" if ממונה_על_ביצוע(@שר_התעשייה_המסחר_והתעסוקה,@1)
+define case2()
+  under "71 May that minister make the regulation?" if סמכות_להתקין_תקנות(@שר_התעשייה_המסחר_והתעסוקה,@נוסח71,@רשות,@2)

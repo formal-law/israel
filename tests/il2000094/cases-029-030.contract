@@ -1,0 +1,4 @@
+define case1()
+  under "29 May the Labour Court direct Eli to give the deposit back?" if רשאי_לתת_צו(@הליך29,@קיבל29,@צו_עשה,@2)
+define case2()
+  under "30 May the Labour Court award compensation under section 3 for this receipt?" if not (סמכות_לסעד(@הליך30,@קיבל30,@פיצויים,@רשות,@4))

@@ -1,0 +1,2 @@
+define case1()
+  under "58 Does the penalty provision for realisation reach C?" if עבירת_מעסיק(@לקוח58,@מימש58)

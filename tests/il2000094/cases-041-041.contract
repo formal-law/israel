@@ -1,0 +1,2 @@
+define case1()
+  under "41 Is Tal presumed to have breached the officer's duty?" if חזקת_הפרה(@טל41,@תאגיד41,@קיבל41,@2)

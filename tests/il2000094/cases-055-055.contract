@@ -1,0 +1,2 @@
+define case1()
+  under "55 Does the Labour Court have exclusive jurisdiction over this claim?" if סמכות_ייחודית(@בית_הדין_לעבודה,@הליך55,@קיבל55,@2)

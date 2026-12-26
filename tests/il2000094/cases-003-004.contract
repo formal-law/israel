@@ -1,0 +1,4 @@
+define case1()
+  under "3 Was taking the money prohibited?" if not (קבלה_אסורה(@קיבל3,@דנה3,@אלי3))
+define case2()
+  under "4 Was taking the money prohibited?" if קבלה_אסורה(@קיבל4,@דנה4,@אלי4)

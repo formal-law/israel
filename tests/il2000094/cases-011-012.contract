@@ -1,0 +1,4 @@
+define case1()
+  under "11 Was taking the note prohibited?" if not (קבלה_אסורה(@קיבל11,@דנה11,@אלי11))
+define case2()
+  under "12 Has Eli received the deposit in breach of the Act?" if קבלה_אסורה(@קיבל12,@דנה12,@אלי12)

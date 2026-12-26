@@ -1,0 +1,2 @@
+define case1()
+  under "32 Does the forfeiture carry the statutory alternative of six months' imprisonment or a fine of twice F?" if מאסר_בחודשים(@אלי32,@מימש32,@6) and קנס_כפול(@אלי32,@מימש32)

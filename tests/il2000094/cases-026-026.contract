@@ -1,0 +1,2 @@
+define case1()
+  under "26 May the Labour Court award Dana compensation?" if סמכות_לסעד(@הליך26,@קיבל26,@פיצויים,@רשות,@2)

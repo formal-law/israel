@@ -1,0 +1,2 @@
+define case1()
+  under "48 Did Mira breach her duty?" if across some record (הפרה_מוכחת(@מירה48,@תאגיד48,@פיקוח48,@1)) and across some record (not (הפרה_מוכחת(@מירה48,@תאגיד48,@פיקוח48,@1)))

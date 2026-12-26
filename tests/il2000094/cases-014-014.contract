@@ -1,0 +1,2 @@
+define case1()
+  under "14 Did Eli violate section 2 as to Ben?" if not (הפרת_סעיף_2(@קיבל_מבן14,@אלי14))

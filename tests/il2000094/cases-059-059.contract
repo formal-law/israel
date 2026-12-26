@@ -1,0 +1,2 @@
+define case1()
+  under "59 (disputed) Does section 5 extend the prohibition to H?" if not (קבלה_אסורה(@קיבל59,@דנה59,@מארח59))

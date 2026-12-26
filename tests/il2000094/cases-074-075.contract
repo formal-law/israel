@@ -1,0 +1,4 @@
+define case1()
+  under "74 May that minister make the regulation under section 9?" if not (סמכות_להתקין_תקנות(@שר_התעשייה_המסחר_והתעסוקה,@נוסח74,@רשות,@1))
+define case2()
+  under "75 Must the minister make the regulation once approval is obtained?" if not (סמכות_להתקין_תקנות(@שר_התעשייה_המסחר_והתעסוקה,@נוסח75,@חובה,@2))

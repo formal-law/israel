@@ -1,0 +1,2 @@
+define case1()
+  under "69 Does the new item (16) list that supervisory breach?" if not (הפרה_שבפרט_16(@פיקוח69,@מירה69))

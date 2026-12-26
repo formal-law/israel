@@ -1,0 +1,4 @@
+define case1()
+  under "36 Has Mira breached her statutory duty?" if not (הפרה_מוכחת(@מירה36,@תאגיד36,@פיקוח36,@1))
+define case2()
+  under "37 Does Mira owe the section 4(b) duty on those facts?" if not (חובת_נושא_המשרה(@מירה37,@תאגיד37,@פיקוח37))

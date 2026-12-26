@@ -1,0 +1,2 @@
+define case1()
+  under "19 Did the forfeiture violate this Act?" if מימוש_אסור(@מימש19,@דנה19,@אלי19)

@@ -1,0 +1,2 @@
+define case1()
+  under "54 Is Eli's own receipt still prohibited?" if קבלה_אסורה(@קיבל54,@דנה54,@אלי54)

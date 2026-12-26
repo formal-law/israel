@@ -1,0 +1,4 @@
+define case1()
+  under "1 Was taking the money prohibited?" if קבלה_אסורה(@קיבל1,@דנה1,@אלי1)
+define case2()
+  under "2 Has Eli violated section 2 by making the request alone?" if not (הפרת_סעיף_2(@ביקש2,@אלי2))

@@ -1,0 +1,2 @@
+define case1()
+  under "57 Does section 5 extend the prohibition to C for this receipt?" if across some record (קבלה_אסורה(@קיבל57,@דנה57,@לקוח57)) and across some record (not (קבלה_אסורה(@קיבל57,@דנה57,@לקוח57)))

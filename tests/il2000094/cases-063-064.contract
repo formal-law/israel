@@ -1,0 +1,4 @@
+define case1()
+  under "63 Was section 7 already in force to add this Act's title at the end of that schedule?" if not (נוסף_לתוספת_השנייה_לחוק_בית_הדין_לעבודה(@1))
+define case2()
+  under "64 Was section 7 already in force to add this Act's title at the end of that schedule?" if נוסף_לתוספת_השנייה_לחוק_בית_הדין_לעבודה(@2)

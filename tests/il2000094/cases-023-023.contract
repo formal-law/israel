@@ -1,0 +1,2 @@
+define case1()
+  under "23 Did the forfeiture violate this Act?" if across some record (מימוש_אסור(@מימש23,@דנה23,@אלי23)) and across some record (not (מימוש_אסור(@מימש23,@דנה23,@אלי23)))

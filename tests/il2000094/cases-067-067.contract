@@ -1,0 +1,2 @@
+define case1()
+  under "67 Was receipt already prohibited by section 2?" if קבלה_אסורה(@קיבל67,@דנה67,@אלי67)

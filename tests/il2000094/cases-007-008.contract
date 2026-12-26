@@ -1,0 +1,4 @@
+define case1()
+  under "7 Did Eli receive prohibited security?" if not (קבלה_אסורה(@קיבל7,@דנה7,@אלי7))
+define case2()
+  under "8 Did Eli receive prohibited security?" if קבלה_אסורה(@קיבל8,@דנה8,@אלי8)

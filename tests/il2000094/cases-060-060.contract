@@ -1,0 +1,2 @@
+define case1()
+  under "60 Does the agreed condition make the receipt lawful?" if not (not הניסיון_אינו_גורע(@הסכם60,@דנה60,@הגנה_מקבלה60,@1) and not קבלה_אסורה(@קיבל60,@דנה60,@אלי60))
