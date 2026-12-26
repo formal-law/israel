@@ -1,0 +1,8 @@
+define case1()
+  under "3,6(c) The finder gives the premises holder notice about the proceeds" if חייב_להודיע_לבעל_הרשות(@מרים,@כלב,@יעל,@19740101)
+define case2()
+  under "3,6(c) The finder gives the premises holder notice about the proceeds (2)" if חייב_להודיע_לבעל_הרשות(@מרים,@כסף,@יעל,@19740110)
+define case3()
+  under "3,6(c) The finder gives the premises holder notice about the proceeds (3)" if not (חייב_להודיע_לבעל_הרשות(@מרים,@כלב,@יעל,@19740110))
+define case4()
+  under "3,6(c) The finder gives the premises holder notice about the proceeds (4)" if not (חייב_להודיע_לבעל_הרשות(@מרים,@כסף,@יעל,@19740112))

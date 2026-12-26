@@ -1,0 +1,6 @@
+define case1()
+  under "2(a) Finder promptly returned the watch directly to its owner" if קיים_את_סעיף_2(@מרים,@שעון,@19740101)
+define case2()
+  under "2(a) Finder promptly returned the watch directly to its owner (2)" if not (חייב_להשיב(@מרים,@שעון,@דוד,@19740101))
+define case3()
+  under "2(a) Finder promptly returned the watch directly to its owner (3)" if not (קיים_את_סעיף_2(@דוד,@שעון,@19740101))

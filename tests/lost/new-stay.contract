@@ -1,0 +1,6 @@
+define case1()
+  under "7(a) Hotel guest retrieves deposited bag and later forgets it on a new stay" if חייב_להשיב(@מרים,@תיק,@דוד,@19740601)
+define case2()
+  under "7(a) Hotel guest retrieves deposited bag and later forgets it on a new stay (2)" if not (מוצא(@מרים,@תיק,@19740301))
+define case3()
+  under "7(a) Hotel guest retrieves deposited bag and later forgets it on a new stay (3)" if not (חייב_להחזיר_לבעלים(@מרים,@תיק,@דוד,@19740601))

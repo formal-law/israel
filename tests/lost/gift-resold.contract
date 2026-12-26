@@ -1,0 +1,8 @@
+define case1()
+  under "5 A gratuitous recipient sold the watch for value before redemption" if המוצא_זכה(@מרים,@שעון,@19740501)
+define case2()
+  under "5 A gratuitous recipient sold the watch for value before redemption (2)" if not (זכאי_לפדות(@דוד,@שעון,@יעל,@19740520))
+define case3()
+  under "5 A gratuitous recipient sold the watch for value before redemption (3)" if זכאי_לפדות(@דוד,@שעון,@יעל,@19740505)
+define case4()
+  under "5 A gratuitous recipient sold the watch for value before redemption (4)" if not (זכאי_לפדות(@דוד,@שעון,@רון,@19740520))

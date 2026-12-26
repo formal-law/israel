@@ -1,0 +1,4 @@
+define case1()
+  under "7(a) The guest claimed the bag during the agreed deposit" if not (הוזנח(@תיק,@מרים,@19740601))
+define case2()
+  under "7(a) The guest claimed the bag during the agreed deposit (2)" if not (חייב_להשיב(@מרים,@תיק,@דוד,@19740601))

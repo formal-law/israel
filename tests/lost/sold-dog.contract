@@ -1,0 +1,8 @@
+define case1()
+  under "6(c) A finder has already sold the dog" if במקום(@כסף,@כלב,@19740111)
+define case2()
+  under "6(c) A finder has already sold the dog (2)" if not (רשאי_למכור(@מרים,@שניה,@19740111))
+define case3()
+  under "6(c) A finder has already sold the dog (3)" if רשאי_למכור(@מרים,@ראשונה,@19740110)
+define case4()
+  under "6(c) A finder has already sold the dog (4)" if not (במקום(@כלב,@כלב,@19740111))

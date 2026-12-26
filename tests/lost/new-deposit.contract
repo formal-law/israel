@@ -1,0 +1,8 @@
+define case1()
+  under "7(a) After the first stay the luggage was returned. The next deposit went unclaimed" if מוצא(@מרים,@תיק,@19740601)
+define case2()
+  under "7(a) After the first stay the luggage was returned. The next deposit went unclaimed (2)" if חייב_להשיב(@מרים,@תיק,@דוד,@19740601)
+define case3()
+  under "7(a) After the first stay the luggage was returned. The next deposit went unclaimed (3)" if not (מוצא(@מרים,@תיק,@19740301))
+define case4()
+  under "7(a) After the first stay the luggage was returned. The next deposit went unclaimed (4)" if not (חייב_להחזיר_לבעלים(@מרים,@תיק,@דוד,@19740601))
