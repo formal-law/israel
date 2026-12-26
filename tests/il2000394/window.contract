@@ -1,0 +1,4 @@
+define case1()
+  under "Both ends of the earlier allowance window" if מענק_שאיר(@אלמנה,@אחרון,@20060801) and מענק_שאיר(@גבול,@ראשון,@20060801)
+define case2()
+  under "Both ends of the earlier allowance window (2)" if not (מענק_שאיר(@גבול,@ראשון,@20060731) or מענק_שאיר(@גבול,@ראשון,@20060802) or מענק_שאיר(@טרם,@מוקדם,@20060801))

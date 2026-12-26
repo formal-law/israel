@@ -1,0 +1,8 @@
+define case1()
+  under "Earlier allowance follows the worker. Only the matching annual grant clears the duty." if מענק_בסיס_לאחר_קיזוז(@דן,@4675) and מענק_טרם_שולם(@דן,@גל,@20060801,@20060802)
+define case2()
+  under "Earlier allowance follows the worker. Only the matching annual grant clears the duty. (2)" if not (מענק_טרם_שולם(@דן,@גל,@20060801,@20060901))
+define case3()
+  under "Earlier allowance follows the worker. Only the matching annual grant clears the duty. (3)" if מענק_שאיר(@גל,@דן,@20090701)
+define case4()
+  under "Earlier allowance follows the worker. Only the matching annual grant clears the duty. (4)" if not (מענק_שאיר(@גל,@דן,@20090702))

@@ -1,0 +1,8 @@
+define case1()
+  under "Residence and a qualifying parent" if תוספת_עשירית_לסיוע_בשכר_דירה(@תושב) and מעקב_רפואי_במרכז_שקבע_שר_הבריאות(@ילד)
+define case2()
+  under "Residence and a qualifying parent (2)" if not (תוספת_עשירית_לסיוע_בשכר_דירה(@חוץ) or מעקב_רפואי_במרכז_שקבע_שר_הבריאות(@טרם))
+define case3()
+  under "First certificates" if תחילת_זכאות(@מעבר,@20010801)
+define case4()
+  under "First certificates (2)" if not (תחילת_זכאות(@מעבר,@20010731))
