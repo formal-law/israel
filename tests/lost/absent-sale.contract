@@ -1,0 +1,8 @@
+define case1()
+  under "6,8 The buyer takes title on the day the missing owner’s horse is sold" if נמכר(@סוס,@עסקה,@20240201)
+define case2()
+  under "6,8 The buyer takes title on the day the missing owner’s horse is sold (2)" if בעלים_במועד(@רחל,@סוס,@20240201)
+define case3()
+  under "6,8 The buyer takes title on the day the missing owner’s horse is sold (3)" if בעלים_במועד(@גד,@כסף,@20240201)
+define case4()
+  under "6,8 The buyer takes title on the day the missing owner’s horse is sold (4)" if not (בעלים_במועד(@רחל,@כסף,@20240201))

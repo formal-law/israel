@@ -1,0 +1,8 @@
+define case1()
+  under "4,6,8 The buyer’s later loss gives the earlier finder no title to the proceeds" if נמכר(@סוס,@עסקה,@20240201)
+define case2()
+  under "4,6,8 The buyer’s later loss gives the earlier finder no title to the proceeds (2)" if not (זכה_בנכס(@דן,@כסף,@20240501))
+define case3()
+  under "4,6,8 The buyer’s later loss gives the earlier finder no title to the proceeds (3)" if אבידה(@סוס,@20240501)
+define case4()
+  under "4,6,8 The buyer’s later loss gives the earlier finder no title to the proceeds (4)" if בעלים_במועד(@גד,@כסף,@20240501)

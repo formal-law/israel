@@ -1,0 +1,8 @@
+define case1()
+  under "4 A prior claim during the same loss also prevents a State award" if הבעלים_התגלה(@גד,@טבעת,@20240101)
+define case2()
+  under "4 A prior claim during the same loss also prevents a State award (2)" if not (זכה_בנכס(@המדינה,@טבעת,@20240502))
+define case3()
+  under "4 A prior claim during the same loss also prevents a State award (3)" if ידוע_כשנמצא(@גד,@טבעת,@20240102)
+define case4()
+  under "4 A prior claim during the same loss also prevents a State award (4)" if בעלים_במועד(@גד,@טבעת,@20240502)

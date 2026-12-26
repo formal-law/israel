@@ -1,0 +1,8 @@
+define case1()
+  under "4 The police received the owner’s claim before the finder brought the ring" if הבעלים_התגלה(@גד,@טבעת,@20240101)
+define case2()
+  under "4 The police received the owner’s claim before the finder brought the ring (2)" if not (זכה_בנכס(@דן,@טבעת,@20240502))
+define case3()
+  under "4 The police received the owner’s claim before the finder brought the ring (3)" if ידוע_כשנמצא(@גד,@טבעת,@20240102)
+define case4()
+  under "4 The police received the owner’s claim before the finder brought the ring (4)" if בעלים_במועד(@גד,@טבעת,@20240502)

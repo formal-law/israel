@@ -1,0 +1,8 @@
+define case1()
+  under "4 Winner receives the watch directly on the day after acquiring it" if זכה_בנכס(@דן,@שעון,@20240501)
+define case2()
+  under "4 Winner receives the watch directly on the day after acquiring it (2)" if אצל_המשטרה(@שעון,@20240501)
+define case3()
+  under "4 Winner receives the watch directly on the day after acquiring it (3)" if not (אצל_המשטרה(@שעון,@20240502))
+define case4()
+  under "4 Winner receives the watch directly on the day after acquiring it (4)" if not (זכה_בנכס(@המדינה,@שעון,@20240701))
