@@ -1,0 +1,4 @@
+define case1()
+  under "6(b) An agreement shortens the work left under both resignation letters" if חייב_על_ויתור(@חברה,@דן,@שחרור,@20240701)
+define case2()
+  under "6(b) An agreement shortens the work left under both resignation letters (2)" if not (חייב_על_ויתור(@חברה,@דן,@שחרור,@20240710) or חייב_על_ויתור(@חברה,@דן,@שחרור,@20240801) or שוחרר_עד(@עבודה,@20240801))

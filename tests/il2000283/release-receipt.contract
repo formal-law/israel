@@ -1,0 +1,4 @@
+define case1()
+  under "6(a),6(b) An unpriced receipt follows uninterrupted coverage but cannot bridge a gap" if not (חייב_על_ויתור(@חברה,@דן,@ראשון,@20240101))
+define case2()
+  under "6(a),6(b) An unpriced receipt follows uninterrupted coverage but cannot bridge a gap (2)" if (הודיע_על_ויתור(@חברה,@שני,@התפטרותי,@20240102) and not חייב_על_ויתור(@חברה,@דן,@שני,@20240104)) or (הודיע_על_ויתור(@חברה,@שני,@התפטרותי,@20240104) and חייב_על_ויתור(@חברה,@דן,@שני,@20240104))

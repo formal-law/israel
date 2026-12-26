@@ -1,0 +1,6 @@
+define case1()
+  under "6(a),7(a) An agreed earlier dismissal followed by a timely postponement" if סכום_על_ויתור_ביום(@שחרור,@1800,@20240701) and סכום_על_ויתור_ביום(@שחרור,@600,@20240710) and סכום_על_ויתור_ביום(@שחרור,@1100,@20240716)
+define case2()
+  under "6(a),7(a) An agreed earlier dismissal followed by a timely postponement (2)" if סכום_על_ויתור(@שחרור,@1100) and נחשב_עד(@עבודה,@פיטורים,@20240801)
+define case3()
+  under "6(a),7(a) An agreed earlier dismissal followed by a timely postponement (3)" if not (חייב_פיצוי(@חברה,@דן,@עבודה,@20240801))

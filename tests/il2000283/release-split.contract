@@ -1,0 +1,6 @@
+define case1()
+  under "6(a),6(b) Withdrawal splits a shared period into two separate debts" if ויתורים_לאותו_חוב(@שני,@שלישי,@20240101) and not ויתורים_לאותו_חוב(@שני,@שלישי,@20240102)
+define case2()
+  under "6(a),6(b) Withdrawal splits a shared period into two separate debts (2)" if (בעד_ויתור(@העברה,@ראשון) and נדרש_פיצול_התשלום(@העברה,@20240102)) or (בעד_ויתור(@העברה,@שני) and not נדרש_פיצול_התשלום(@העברה,@20240102) and not חייב_על_ויתור(@חברה,@דן,@שני,@20240102))
+define case3()
+  under "6(a),6(b) Withdrawal splits a shared period into two separate debts (3)" if not (תשלום_בעד_התקופה(@העברה,@שני,@20240102) and תשלום_בעד_התקופה(@העברה,@שלישי,@20240102))

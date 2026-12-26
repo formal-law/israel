@@ -1,0 +1,6 @@
+define case1()
+  under "6(b),7(b) A release after a mutual shortening starts before or after the agreed last day" if יום_התוקף(@מכתב,@20240720,@20240712) and נחשב_עד(@עבודה,@התפטרות,@20240801)
+define case2()
+  under "6(b),7(b) A release after a mutual shortening starts before or after the agreed last day (2)" if (ויתור_מיום(@שחרור,@20240715) and סכום_על_ויתור_ביום(@שחרור,@600,@20240712) and סכום_על_ויתור(@שחרור,@600)) or (ויתור_מיום(@שחרור,@20240721) and not חייב_על_ויתור(@חברה,@דן,@שחרור,@20240712) and not חייב_על_ויתור(@חברה,@דן,@שחרור,@20240801))
+define case3()
+  under "6(b),7(b) A release after a mutual shortening starts before or after the agreed last day (3)" if not (סכום_על_ויתור(@שחרור,@1800) or שוחרר_עד(@עבודה,@20240801) or חייב_פיצוי(@דן,@חברה,@עבודה,@20240801))

@@ -1,0 +1,6 @@
+define case1()
+  under "6(a),6(b) A payment before withdrawal belongs to the surviving release" if ויתורים_לאותו_חוב(@ראשון,@שני,@20240103) and not ויתורים_לאותו_חוב(@ראשון,@שני,@20240104)
+define case2()
+  under "6(a),6(b) A payment before withdrawal belongs to the surviving release (2)" if (שילם(@חברה,@העברה,@דן,@20240103) and סכום_התשלום(@העברה,@500) and not חייב_על_ויתור(@חברה,@דן,@שני,@20240103) and not חייב_על_ויתור(@חברה,@דן,@שני,@20240104)) or ((שילם(@חברה,@העברה,@דן,@20240104) or סכום_התשלום(@העברה,@400)) and חייב_על_ויתור(@חברה,@דן,@שני,@20240103) and חייב_על_ויתור(@חברה,@דן,@שני,@20240104))
+define case3()
+  under "6(a),6(b) A payment before withdrawal belongs to the surviving release (3)" if not (חייב_על_ויתור(@חברה,@דן,@ראשון,@20240104))
