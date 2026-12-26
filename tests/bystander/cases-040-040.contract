@@ -1,0 +1,2 @@
+define case1()
+  under "40 Must the court order Oren to reimburse Lia?" if not (סמכות_בית_המשפט_בשיפוי(@אורן40,@ליה40,@סכנה40,@שכירות40,@1,@חובה))

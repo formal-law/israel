@@ -1,2 +1,2 @@
 define case1()
-  under "18 Must Lia throw the ring?" if not (חלה_חובת_עזרה(@ליה18,@דן18,@סכנה18,@1))
+  under "18 Must Lia throw the ring?" if not (דרך_יחידה_לקיום_החובה(@ליה18,@סכנה18,@גלגל18,@1))

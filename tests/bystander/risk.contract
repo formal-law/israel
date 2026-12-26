@@ -1,0 +1,8 @@
+define case1()
+  under "All available aid would now endanger others" if not (חלה_חובת_עזרה(@דן,@רות,@טביעה,@2))
+define case2()
+  under "All available aid would now endanger others (2)" if not (עדיין_חייב_להושיט_עזרה(@דן,@טביעה,@2))
+define case3()
+  under "All available aid would now endanger others (3)" if עדיין_חייב_להושיט_עזרה(@דן,@טביעה,@1)
+define case4()
+  under "All available aid would now endanger others (4)" if not (בשעת_החובה(@דן,@טביעה,@2) or דינו_קנס(@דן,@טביעה,@2))

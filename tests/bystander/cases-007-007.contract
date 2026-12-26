@@ -1,0 +1,2 @@
+define case1()
+  under "7 (disputed) Is Dan before Lia's eyes for purposes of the duty?" if across some record (רואה_את_הנפגע(@ליה7,@סכנה7,@1)) and across some record (not (רואה_את_הנפגע(@ליה7,@סכנה7,@1)))

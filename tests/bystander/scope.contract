@@ -1,0 +1,8 @@
+define case1()
+  under "Limits on event, timing, protected interest and intensity" if not (עניין_מוגן(@רכוש) or דינו_קנס(@רות,@רכוש,@1))
+define case2()
+  under "Limits on event, timing, protected interest and intensity (2)" if not (דינו_קנס(@רות,@קלה,@1) or דינו_קנס(@רות,@רחוקה,@1))
+define case3()
+  under "Limits on event, timing, protected interest and intensity (3)" if not (סכנה_עקב_אירוע_פתאומי(@הדרגתית) or סכנה_עקב_אירוע_פתאומי(@מנותקת) or סכנה_עקב_אירוע_פתאומי(@מוקדמת))
+define case4()
+  under "Limits on event, timing, protected interest and intensity (4)" if not (דינו_קנס(@רות,@הדרגתית,@1) or דינו_קנס(@רות,@מנותקת,@1) or דינו_קנס(@רות,@מוקדמת,@1))

@@ -1,0 +1,2 @@
+define case1()
+  under "53 Does satisfying this Act by notice discharge the separate direct rescue requirement?" if not (קיים_את_החובה(@ליה53,@סכנה53,@1) and not נשמרת_חובת_סיוע_אחרת(@חובת_הצלה_ישירה,@ליה53,@דן53,@סכנה53,@1))

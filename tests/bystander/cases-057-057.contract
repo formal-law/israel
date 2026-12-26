@@ -1,0 +1,2 @@
+define case1()
+  under "57 Does the Act fix the fine at 500 shekels?" if not (קנס_לפי_חוק_זה(@ליה57,@סכנה57,@1,@סכום_נקוב))

@@ -1,0 +1,2 @@
+define case1()
+  under "59 Is this the minister designated by the Act?" if not (ממונה_על_ביצוע(@שר_אחר,@1))
