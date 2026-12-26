@@ -16,7 +16,7 @@ check its review before reusing it.
 
 ## How to use the answers
 
-A reviewer considered the questions below against the enacted texts without reading the draft rules.
+A reviewer considered the first-pass questions against the enacted texts without reading the draft rules.
 Give new authors the relevant modelling choices. Keep the alternative readings and the examples that distinguish them.
 During a second pass, let the fresh reader report independently before the editor compares findings with these notes.
 The linked reviews give the actual choices and outstanding questions for each draft.
@@ -36,10 +36,14 @@ The linked reviews give the actual choices and outstanding questions for each dr
   an enforceable earlier duty is unresolved. Avoid inventing an earlier commencement or a penalty. A first plan
   submitted on 1 November and approved on 16 November meets the submission deadline. Submission on 2 November misses it
   even if approved before commencement. Neither submission alone establishes the §1(a) plan.
-- **§1(a).** Test consultation and approval for the same plan at the time of adoption. Later approval leaves the
+- **§1(a).** Keep committee approval specific to the adopted text. [Consultation on an earlier version](../tests/students/revision.facts)
+  can cover a revision if it addressed the substance of the change. Later approval leaves the
   earlier answer unchanged. The draft requires fresh adoption. Retrospective validation would need separate support.
   Compare [adoption before and after approval](../tests/students/submission.facts) and
-  [late submission](../tests/students/late.facts).
+  [late submission](../tests/students/late.facts). Check [delayed effect](../tests/students/timing.facts)
+  separately from adoption.
+- **§1(b).** [Annual hours](../tests/students/hours.facts) can be set before the first individual placement.
+  A proposal needs its own qualifying facts.
 - **§1(b)–(c).** Provisionally attach recognition to the institution. In the
   [allocation example](../tests/students/allocation.facts) recognition for one degree can qualify the institution
   for electives in another. A degree-specific reading would change the outcome. Leave the status of that other
@@ -49,6 +53,10 @@ The linked reviews give the actual choices and outstanding questions for each dr
 
 [Draft review](../tests/shops/REVIEW.md) · [Test records](../tests/shops/)
 
+- **§§1–2.** Keep the formation cutoff fixed. Check participants, the owner's rest day and the other party's
+  role on the operating day. In the [transfer example](../tests/shops/transfer.facts) a buyer continues the
+  original lease but has different rest days. Check [a new business](../tests/shops/opening.facts) and
+  [a change in service needs](../tests/shops/security.facts) independently.
 - **§§1–3.** Require the owner's rest day in §2. Use the §1 statutory rest day in §3, which omits the owner qualifier
   and requires no §2 term. Reading the definite article as carrying forward the owner qualifier is plausible. On a
   statutory rest day outside the owner's own rest days, §2 does not bar enforcement of a matching opening term, but §3
@@ -122,8 +130,9 @@ and [loss during the four-year period](../tests/il2025411/window.facts).
 
 ## First-pass sample
 
-The four titles above have 14 records and 248 author checks. Each review keeps three questions open for a fresh
-reader. The author checks establish what the drafts do, including where the answer still depends on evidence.
+The first approximations at `739b1177` had 14 records and 248 author checks across these four titles.
+Each review raised three questions. The checks establish what the drafts do, including where the answer depends
+on evidence.
 
 Against revision `1a55bdb5`, the survey count of inputs tied to an anonymous case fell from 42 to zero.
 Two titles had no dated inputs. Both now distinguish dates. To check the change in behaviour, compare the two

@@ -31,13 +31,17 @@ Keep the next pass through the drafts separate from this review of questions.
 
 1. **Assign a batch.** Give each author the enacted text, the guide, two [worked examples](inventory/decisions.md)
    and the relevant decisions. Give one editor responsibility for the editions and shared definitions of a large law.
-   Check the publication's `update.he.txt` when present. A commencement, transition or application clause can appear
-   only in the amendment. Give the question reviewer the same source passages and publication dates as the author.
+   Check `publications/EVENT/update.he.txt` beside `files/` when present. A commencement, transition or application
+   clause can appear only in the amendment. Give each reader the same source passages and publication dates.
+   When the consolidated text merely names the amended law, check the original publication for the operative words.
+   Separate the period covered by each version from earlier events needed to decide a later question.
    Record the examples used and their revision in the law's review so that a correction can be traced to users of the example.
 2. **Make a first approximation.** Check the whole text, write a few small contrasting records and preserve useful
    old tests. Send difficult points back as they arise. For each one give the section, the smallest ordinary situation
    where two readings give different answers, the current treatment and the test or missing input. Keep working on
-   independent sections. Store the questions with the draft in `tests/ID/REVIEW.md`.
+   independent sections. Store the questions with the draft in `tests/ID/REVIEW.md`. Where relevant, try changing
+   who holds an ongoing role, reversing two acts on one day, or asking about a right before it is exercised.
+   Keep the distinguishing case even when the answer is disputed.
 3. **Review common questions.** Group reports by the decision they require. Check each provision before generalising.
    In the [decision notes](inventory/decisions.md) record the working answer, reason, limits, affected IDs and a test
    that could reveal a mistake. Keep genuine differences of interpretation visible. Send the answer to all affected
@@ -46,7 +50,9 @@ Keep the next pass through the drafts separate from this review of questions.
 4. **Start the next pass with the findings.** A fresh reader first compares the text and rules without seeing
    reports or expected answers. After that reading, give the editor both the new findings and the earlier decisions.
    Reproduce problems on the engine, repair them with controls and record what remains open. Collect new questions
-   in the same way. A decision is ready to close for a law when its distinguishing example has been checked there.
+   in the same way. Record runnable questions and rejected records separately using the engine log. Recheck
+   disagreements before counting repairs. A decision is ready to close for a law when its distinguishing example
+   has been checked there.
 
 Run `python3 -B tools/survey.py --passes` to count titles and words at each level.
 Add `--csv` for a list of candidate IDs, editions, lengths and survey signs. Partial reviews count as awaiting a
