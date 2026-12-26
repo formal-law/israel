@@ -1,0 +1,8 @@
+define case1()
+  under "Swap only the installation site and solar conversion" if across some record (תכנון_חיוב_לאחר_פטורים(@בעלים,@שדה,@שינוי,@20260801)) and across some record (not (תכנון_חיוב_לאחר_פטורים(@בעלים,@שדה,@שינוי,@20260801)))
+define case2()
+  under "Swap only the installation site and solar conversion (2)" if תא_הקמה_בקרקע(@התקנה,@לוחות,@שדה) or תכנון_חיוב_לאחר_פטורים(@בעלים,@שדה,@שינוי,@20260801)
+define case3()
+  under "Swap only the installation site and solar conversion (3)" if תא_המרה_ישירה_משמש(@לוחות) or תכנון_חיוב_לאחר_פטורים(@בעלים,@שדה,@שינוי,@20260801)
+define case4()
+  under "Swap only the installation site and solar conversion (4)" if not (תא_הקמה_בקרקע(@התקנה,@לוחות,@שדה) and תא_המרה_ישירה_משמש(@לוחות) and תכנון_חיוב_לאחר_פטורים(@בעלים,@שדה,@שינוי,@20260801))

@@ -1,0 +1,2 @@
+define case1()
+  under "32 Must the committee collect NIS 1,000 for the pilot?" if תכנון_גביית_קרן(@ועדה32,@יעל32,@שדה32,@עליה32,@20270730,@100000)

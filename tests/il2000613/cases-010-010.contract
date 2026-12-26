@@ -1,2 +1,2 @@
 define case1()
-  under "10 Must the local committee collect the ordinary levy?" if across some record (תכנון_גבייה_לאחר_פטורים(@ועדה10,@יעל10,@שדה10,@עליה10,@20261115)) and across some record (not (תכנון_גבייה_לאחר_פטורים(@ועדה10,@יעל10,@שדה10,@עליה10,@20261115)))
+  under "10 Must the local committee collect the ordinary levy?" if across some record (תכנון_גביית_קרן(@ועדה10,@יעל10,@שדה10,@עליה10,@20261115,@10000000)) and across some record (not (תכנון_גביית_קרן(@ועדה10,@יעל10,@שדה10,@עליה10,@20261115,@10000000)))

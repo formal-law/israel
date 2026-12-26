@@ -1,7 +1,7 @@
-# slice il2000613.slices.json levy
+# slice il2000613.slices.json principal
 # 24
 # Use the 15th for dates stated only by month.
-# The question concerns committee responsibility for the levy in principle.
+# Values and principal are in agorot. Shares and incremental realization are in ten-thousandths.
 # The entire gain has one of two mutually exclusive causes under the same plan.
 כן תל_שטח_פוטו(עליה24,8000)
 כן תכ_ועדה_מקומית(ועדה24,20261015)
@@ -91,4 +91,9 @@
 לא תל_בניין_לייצור_אנרגיה(עליה24)
 לא תל_מועצה_בתחום_החלטה(ועדה24,שדה24,עליה24)
 לא תל_בחרה_אפס(ועדה24,שדה24,עליה24)
-? תכנון_גבייה_לאחר_פטורים(@ועדה24,@יעל24,@שדה24,@עליה24,@20261115)
+לא תל_העניקה_חלק(ועדה24,יעל24,שדה24,עליה24)
+לא תל_בחרה_רבע(ועדה24,שדה24,עליה24)
+כן תכ_עליית_ערך_הקרקע(שדה24,עליה24,20000000)
+כן תכ_חלק_בבעלות_או_בחכירה(יעל24,שדה24,עליה24,10000)
+כן תכ_היקף_פעולה(יעל24,שדה24,עליה24,היתר24,10000)
+? תכנון_גביית_קרן(@ועדה24,@יעל24,@שדה24,@עליה24,@20261115,@10000000)

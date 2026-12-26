@@ -1,0 +1,4 @@
+define case1()
+  under "20 May the committee assess a NIS 100,000 betterment levy on the sales income?" if not (תכ_סכום_להערכת_היטל(@ועדה20,@יעל20,@שדה20,@עליה20,@20261115,@20000000,@10000000))
+define case2()
+  under "Supporting checks for 20" if not (תכט_השבחה(@שדה20,@עליה20))

@@ -1,7 +1,6 @@
 # slice il2000613.slices.json levy
 # 3
 # Use the 15th for dates stated only by month.
-# The question concerns committee responsibility for the levy in principle.
 # The council voted against solar relief. No discretionary relief was requested or granted.
 כן תל_שטח_פוטו(עליה3,8000)
 כן תכ_ועדה_מקומית(ועדה3,20261015)
@@ -86,4 +85,4 @@
 לא תל_בניין_לייצור_אנרגיה(עליה3)
 לא תל_מועצה_בתחום_החלטה(ועדה3,שדה3,עליה3)
 לא תל_בחרה_אפס(ועדה3,שדה3,עליה3)
-? not תכנון_גבייה_לאחר_פטורים(@ועדה3,@יעל3,@שדה3,@עליה3,@20261115)
+? תכ_פטור_זמני(@שדה3,@עליה3,@20261015) and not תכנון_חיוב_לאחר_פטורים(@יעל3,@שדה3,@עליה3,@20261015) and not תכנון_גבייה_לאחר_פטורים(@ועדה3,@יעל3,@שדה3,@עליה3,@20261115)

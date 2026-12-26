@@ -33,7 +33,8 @@
     "p31",
     "p32",
     "road",
-    "levy"
+    "levy",
+    "principal"
   ],
   "assemblies": {
     "p01": {
@@ -276,6 +277,16 @@
       ],
       "record": "levy-merged.cases.law",
       "contract": "levy.contract"
+    },
+    "principal": {
+      "books": [
+        "levy-deps.law",
+        "levy.law",
+        "principal-deps.law",
+        "principal.law"
+      ],
+      "record": "principal.cases.law",
+      "contract": "principal.contract"
     }
   }
 }

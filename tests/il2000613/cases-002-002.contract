@@ -1,0 +1,6 @@
+define case1()
+  under "2 Must the local committee collect NIS 100,000 from Yael on this betterment?" if not (תכנון_גביית_קרן(@ועדה2,@יעל2,@שדה2,@עליה2,@20261115,@10000000))
+define case2()
+  under "Supporting checks for 2" if תכ_פטור_זמני(@שדה2,@עליה2,@20261015)
+define case3()
+  under "Supporting checks for 2 (2)" if not (תכ_קרן_חלקו(@יעל2,@שדה2,@עליה2,@10000000))

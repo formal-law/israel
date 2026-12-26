@@ -1,0 +1,8 @@
+define case1()
+  under "Individual amount dispute at and beyond the ordinary deadline" if across some record (תכנון_בקשת_מכריע_לשומה_אישית(@לאה,@שדה,@שינוי,@45)) and across some record (not (תכנון_בקשת_מכריע_לשומה_אישית(@לאה,@שדה,@שינוי,@45)))
+define case2()
+  under "Individual amount dispute at and beyond the ordinary deadline (2)" if not (תכנון_בקשת_מכריע_לשומה_אישית(@לאה,@שדה,@שינוי,@46))
+define case3()
+  under "Individual amount dispute at and beyond the ordinary deadline (3)" if across some record (תכנון_ערר_על_שומה_אישית(@לאה,@שדה,@שינוי,@45)) and across some record (not (תכנון_ערר_על_שומה_אישית(@לאה,@שדה,@שינוי,@45)))
+define case4()
+  under "Individual amount dispute at and beyond the ordinary deadline (4)" if not (תכנון_ערר_על_שומה_אישית(@לאה,@שדה,@שינוי,@46))

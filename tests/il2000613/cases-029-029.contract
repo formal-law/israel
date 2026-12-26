@@ -1,0 +1,2 @@
+define case1()
+  under "29 Must the committee collect NIS 1,000 for the pilot under this edition?" if not (תכנון_גביית_קרן(@ועדה29,@יעל29,@שדה29,@עליה29,@20260729,@100000))

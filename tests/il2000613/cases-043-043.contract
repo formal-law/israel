@@ -1,0 +1,8 @@
+define case1()
+  under "43 Must the local committee collect the NIS 100,000 from Oren?" if not (תכנון_גביית_קרן(@ועדה43,@אורן43,@שדה43,@עליה43,@20261115,@10000000))
+define case2()
+  under "Supporting checks for 43" if not (תכנון_גביית_קרן(@ועדה43,@יעל43,@שדה43,@עליה43,@20261115,@10000000))
+define case3()
+  under "Supporting checks for 43 (2)" if not (תכט_חיוב_ראשוני(@יעל43,@שדה43,@עליה43))
+define case4()
+  under "Supporting checks for 43 (3)" if תכט_חיוב_ראשוני(@אורן43,@שדה43,@עליה43)

@@ -1,0 +1,6 @@
+define case1()
+  under "56 May she use the decisive appraiser procedure in Schedule §14(b)(1) to resolve that liability issue?" if not (תכנון_בקשת_מכריע_לשומה_אישית(@יעל56,@שדה56,@עליה56,@10))
+define case2()
+  under "Supporting checks for 56" if תכ_פטור_זמני(@שדה56,@עליה56,@20261015)
+define case3()
+  under "Supporting checks for 56 (2)" if תכנון_ערר_על_שומה_אישית(@יעל56,@שדה56,@עליה56,@10)

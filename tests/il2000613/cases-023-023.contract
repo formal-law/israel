@@ -1,0 +1,8 @@
+define case1()
+  under "23 Is the total principal collectible by the local committee NIS 25,000?" if not (תכנון_קרן_כוללת(@ועדה23,@יעל23,@שדה23,@20261115,@2500000))
+define case2()
+  under "Supporting checks for 23" if תכנון_קרן_כוללת(@ועדה23,@יעל23,@שדה23,@20261115,@10000000)
+define case3()
+  under "Supporting checks for 23 (2)" if תכנון_גביית_קרן(@ועדה23,@יעל23,@שדה23,@עליית_מחסן23,@20261115,@2500000)
+define case4()
+  under "Supporting checks for 23 (3)" if תכנון_גביית_קרן(@ועדה23,@יעל23,@שדה23,@עליה23,@20261115,@7500000)

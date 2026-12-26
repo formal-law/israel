@@ -1,2 +1,2 @@
 define case1()
-  under "35 (disputed) Does paragraph (15) protect this gain from collection at the permit stage?" if תכ_פטור_זמני(@שדה35,@עליה35,@20261015) and not תכנון_גבייה_לאחר_פטורים(@ועדה35,@יעל35,@שדה35,@עליה35,@20270915)
+  under "35 (disputed) Does paragraph (15) protect this gain from collection at the permit stage?" if תכ_פטור_זמני(@שדה35,@עליה35,@20261015) and not תכנון_גביית_קרן(@ועדה35,@יעל35,@שדה35,@עליה35,@20270915,@10000000)

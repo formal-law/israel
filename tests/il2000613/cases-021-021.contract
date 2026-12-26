@@ -1,0 +1,4 @@
+define case1()
+  under "21 Must the committee collect NIS 100,000 on the shed gain?" if תכנון_גביית_קרן(@ועדה21,@יעל21,@שדה21,@עליית_מחסן21,@20261115,@10000000)
+define case2()
+  under "Supporting checks for 21" if not (תכ_פטור_זמני(@שדה21,@עליית_מחסן21,@20261015))

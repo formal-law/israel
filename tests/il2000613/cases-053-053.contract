@@ -1,0 +1,4 @@
+define case1()
+  under "53 Must the committee return the assessment fee to Yael?" if תכנון_החזר_אגרה_עקב_פטור(@ועדה53,@יעל53,@שדה53,@עליה53,@היתר53)
+define case2()
+  under "Supporting checks for 53" if תכ_פטור_לעניין_אגרה(@יעל53,@שדה53,@עליה53)

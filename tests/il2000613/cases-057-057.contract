@@ -1,0 +1,6 @@
+define case1()
+  under "57 Must the entire principal be returned to Yael?" if תכנון_השבת_קרן_עודפת(@יעל57,@שדה57,@עליה57,@10000000)
+define case2()
+  under "Supporting checks for 57" if תכ_פטור_זמני(@שדה57,@עליה57,@20261015)
+define case3()
+  under "Supporting checks for 57 (2)" if not (תכנון_השבת_קרן_עודפת(@יעל57,@שדה57,@עליה57,@5000000))

@@ -1,0 +1,8 @@
+define case1()
+  under "A different energy route on a later day" if not (תכ_פטור_זמני(@שדה,@שינוי,@20270729))
+define case2()
+  under "A different energy route on a later day (2)" if across some record (תכנון_חיוב_לאחר_פטורים(@בעלים,@שדה,@שינוי,@20270729)) and across some record (not (תכנון_חיוב_לאחר_פטורים(@בעלים,@שדה,@שינוי,@20270729)))
+define case3()
+  under "A different energy route on a later day (3)" if תל_מאגר_מים_קולחין_דגים_או_דפנות(@שינוי) or תכנון_חיוב_לאחר_פטורים(@בעלים,@שדה,@שינוי,@20270729)
+define case4()
+  under "A different energy route on a later day (4)" if not (תל_מאגר_מים_קולחין_דגים_או_דפנות(@שינוי) and תכנון_חיוב_לאחר_פטורים(@בעלים,@שדה,@שינוי,@20270729))

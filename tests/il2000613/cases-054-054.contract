@@ -1,0 +1,4 @@
+define case1()
+  under "54 Must the committee return the fee under the exemption refund provision?" if not (תכנון_החזר_אגרה_עקב_פטור(@ועדה54,@יעל54,@שדה54,@עליה54,@היתר54))
+define case2()
+  under "Supporting checks for 54" if not (תכ_פטור_לעניין_אגרה(@יעל54,@שדה54,@עליה54))

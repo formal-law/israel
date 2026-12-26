@@ -1,0 +1,6 @@
+define case1()
+  under "52 Does that outstanding levy block the ordinary building permit despite the exemption for the array?" if תכנון_עיכוב_היתר_בניה(@שדה52,@בקשה52,@20261115)
+define case2()
+  under "Supporting checks for 52" if תכ_פטור_זמני(@שדה52,@עליה52,@20261015)
+define case3()
+  under "Supporting checks for 52 (2)" if not (תכ_חלק_המונע_היתר(@יעל52,@שדה52,@עליה52,@בקשה52,@20261115))

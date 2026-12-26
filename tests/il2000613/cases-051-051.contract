@@ -1,0 +1,6 @@
+define case1()
+  under "51 Does this betterment alone create a levy obstacle to issuing the permit?" if not (תכנון_עיכוב_היתר_בניה(@שדה51,@בקשה51,@20261115))
+define case2()
+  under "Supporting checks for 51" if תכ_פטור_זמני(@שדה51,@עליה51,@20261015)
+define case3()
+  under "Supporting checks for 51 (2)" if not (תכ_חלק_המונע_היתר(@יעל51,@שדה51,@עליה51,@בקשה51,@20261115))

@@ -1,0 +1,6 @@
+define case1()
+  under "49 Is NIS 50,000 of principal payable by the first permit?" if תכ_קרן_שמועדה_הגיע(@יעל49,@שדה49,@עליה49,@20261115,@5000000)
+define case2()
+  under "Supporting checks for 49" if not (תכ_קרן_שמועדה_הגיע(@יעל49,@שדה49,@עליה49,@20261115,@10000000))
+define case3()
+  under "Supporting checks for 49 (2)" if תכ_קרן_שמועדה_הגיע(@יעל49,@שדה49,@עליה49,@20261215,@10000000)

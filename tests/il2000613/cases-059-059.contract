@@ -1,0 +1,4 @@
+define case1()
+  under "59 May the municipality collect that sum in the committee's name?" if not (תכנון_רשאית_לגבות_בשם_הוועדה(@עירייה59,@ועדה59,@שדה59,@רכיב59,@20261115,@10000000))
+define case2()
+  under "Supporting checks for 59" if not (תכנון_חובת_גבייה(@ועדה59,@יעל59,@שדה59,@עליה59,@רכיב59,@20261115))

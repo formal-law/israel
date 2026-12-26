@@ -1,0 +1,8 @@
+define case1()
+  under "Application for chargeable rights before issuance" if across some record (תכנון_עיכוב_היתר_בניה(@שדה62,@בקשה62,@20261115)) and across some record (not (תכנון_עיכוב_היתר_בניה(@שדה62,@בקשה62,@20261115)))
+define case2()
+  under "Application for chargeable rights before issuance (2)" if תכנון_עיכוב_היתר_בניה(@שדה62,@בקשה62,@20261115) or תכ_תשלום_או_ערובה_לחלק_המבוקש(@יעל62,@שדה62,@עליה62,@בקשה62,@20261115)
+define case3()
+  under "Application for chargeable rights before issuance (3)" if not (תכנון_עיכוב_היתר_בניה(@שדה62,@בקשה62,@20261115) and תכ_תשלום_או_ערובה_לחלק_המבוקש(@יעל62,@שדה62,@עליה62,@בקשה62,@20261115))
+define case4()
+  under "Application for chargeable rights before issuance (4)" if not (תכנון_גביית_קרן(@ועדה62,@יעל62,@שדה62,@עליה62,@20261115,@10000000))

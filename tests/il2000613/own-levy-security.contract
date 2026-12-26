@@ -1,0 +1,6 @@
+define case1()
+  under "Security and the location of an earlier debt" if across some record (תכנון_עיכוב_היתר_בניה(@שדה,@בקשה,@20261201)) and across some record (not (תכנון_עיכוב_היתר_בניה(@שדה,@בקשה,@20261201)))
+define case2()
+  under "Security and the location of an earlier debt (2)" if not (תכנון_עיכוב_היתר_בניה(@שטח,@חלופה,@20261201))
+define case3()
+  under "Security and the location of an earlier debt (3)" if תכנון_עיכוב_היתר_בניה(@שדה,@בקשה,@20261201) or תכ_ערובה_ליתרה(@רכיב,@20261201)

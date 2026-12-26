@@ -1,0 +1,4 @@
+define case1()
+  under "44 Must the committee collect NIS 25,000 from Oren for his share?" if תכנון_גביית_קרן(@ועדה44,@אורן44,@שדה44,@עליה44,@20261115,@2500000)
+define case2()
+  under "Supporting checks for 44" if תכנון_גביית_קרן(@ועדה44,@יעל44,@שדה44,@עליה44,@20261115,@7500000)

@@ -1,0 +1,6 @@
+define case1()
+  under "A disputed causal link on one identified component" if across some record (תכנון_חיוב_לאחר_פטורים(@בעלים,@שדה,@שינוי,@20260801)) and across some record (not (תכנון_חיוב_לאחר_פטורים(@בעלים,@שדה,@שינוי,@20260801)))
+define case2()
+  under "A disputed causal link on one identified component (2)" if תכ_הקמה_גרמה_לעליית_שווי(@התקנה,@שדה,@שינוי) or תכנון_חיוב_לאחר_פטורים(@בעלים,@שדה,@שינוי,@20260801)
+define case3()
+  under "A disputed causal link on one identified component (3)" if not (תכ_הקמה_גרמה_לעליית_שווי(@התקנה,@שדה,@שינוי) and תכנון_חיוב_לאחר_פטורים(@בעלים,@שדה,@שינוי,@20260801))

@@ -1,0 +1,8 @@
+define case1()
+  under "A full or partial hardship grant on exceptional use" if across some record (תל_מלא_חומרי(@יעל63,@שדה63,@עליה63)) and across some record (not (תל_מלא_חומרי(@יעל63,@שדה63,@עליה63)))
+define case2()
+  under "A full or partial hardship grant on exceptional use (2)" if across some record (תל_חלקי_חומרי(@ועדה63,@יעל63,@שדה63,@עליה63)) and across some record (not (תל_חלקי_חומרי(@ועדה63,@יעל63,@שדה63,@עליה63)))
+define case3()
+  under "A full or partial hardship grant on exceptional use (3)" if across some record (תכנון_חיוב_לאחר_פטורים(@יעל63,@שדה63,@עליה63,@20260915)) and across some record (not (תכנון_חיוב_לאחר_פטורים(@יעל63,@שדה63,@עליה63,@20260915)))
+define case4()
+  under "A full or partial hardship grant on exceptional use (4)" if not (תכנון_גביית_קרן(@ועדה63,@יעל63,@שדה63,@עליה63,@20261115,@10000000))

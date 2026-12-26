@@ -1,2 +1,2 @@
 define case1()
-  under "5 Must the local committee collect the ordinary levy?" if תכנון_גבייה_לאחר_פטורים(@ועדה5,@יעל5,@שדה5,@עליה5,@20261115)
+  under "5 Must the local committee collect the ordinary levy?" if תכנון_גביית_קרן(@ועדה5,@יעל5,@שדה5,@עליה5,@20261115,@10000000)

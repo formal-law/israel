@@ -1,0 +1,4 @@
+define case1()
+  under "A reduction and two equal payments before judgment" if תכנון_השבת_קרן_עודפת(@חנה,@כרם,@שינוי,@600000)
+define case2()
+  under "A reduction and two equal payments before judgment (2)" if not (תכנון_השבת_קרן_עודפת(@חנה,@כרם,@שינוי,@1600000))

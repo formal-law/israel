@@ -1,2 +1,2 @@
 define case1()
-  under "3 Does the committee still have to leave this gain free of levy?" if not תכנון_גבייה_לאחר_פטורים(@ועדה3,@יעל3,@שדה3,@עליה3,@20261115)
+  under "3 Does the committee still have to leave this gain free of levy?" if תכ_פטור_זמני(@שדה3,@עליה3,@20261015) and not תכנון_חיוב_לאחר_פטורים(@יעל3,@שדה3,@עליה3,@20261015) and not תכנון_גבייה_לאחר_פטורים(@ועדה3,@יעל3,@שדה3,@עליה3,@20261115)

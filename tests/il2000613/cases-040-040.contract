@@ -1,0 +1,8 @@
+define case1()
+  under "40 Must the committee waive the whole levy because of that hardship?" if not (not תכ_רשאית_להותיר_חיוב_חרף_קושי(@ועדה40,@יעל40,@שדה40,@עליה40))
+define case2()
+  under "Supporting checks for 40" if תל_סמכות_פטור_חומרי(@ועדה40,@יעל40,@שדה40,@עליה40)
+define case3()
+  under "Supporting checks for 40 (2)" if not (תל_מלא_חומרי(@יעל40,@שדה40,@עליה40))
+define case4()
+  under "Supporting checks for 40 (3)" if תכנון_גביית_קרן(@ועדה40,@יעל40,@שדה40,@עליה40,@20261115,@10000000)

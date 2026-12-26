@@ -1,0 +1,8 @@
+define case1()
+  under "26 Must the local committee collect NIS 20,000 for the battery?" if not (תכנון_גביית_קרן(@ועדה26,@יעל26,@שדה26,@עליית_סוללה26,@20261115,@2000000))
+define case2()
+  under "Supporting checks for 26" if not (תכ_פטור_זמני(@שדה26,@עליית_סוללה26,@20261015))
+define case3()
+  under "Supporting checks for 26 (2)" if תל_פטור_אגירה(@שדה26,@עליית_סוללה26)
+define case4()
+  under "Supporting checks for 26 (3)" if תכ_פטור_זמני(@שדה26,@עליה26,@20261015)

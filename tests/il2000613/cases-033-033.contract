@@ -1,0 +1,2 @@
+define case1()
+  under "33 Must the committee collect NIS 1,000 for the pilot?" if across some record (תכנון_גביית_קרן(@ועדה33,@יעל33,@שדה33,@עליה33,@20270730,@100000)) and across some record (not (תכנון_גביית_קרן(@ועדה33,@יעל33,@שדה33,@עליה33,@20270730,@100000)))
