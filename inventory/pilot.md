@@ -4,7 +4,7 @@ All the readings, expected answers and reviews here are the work of language mod
 
 ## First comparison with cases written from the text
 
-Each author had the text and commencement information. A different agent wrote the rules. A third encoded the questions without the answers or rule bodies. The table counts each numbered situation once. **Match** includes a question whose answer was meant to remain open and did. **Disputed** records the draft's choice as a regression only. **Gap** means the translator could not ask the question faithfully. The snapshots identify the first comparison, before resolving discrepancies. Later tests and repairs do not improve these scores.
+Each author had the text and commencement information. A different agent wrote the rules. A third encoded the questions without the answers or rule bodies. The table counts each numbered situation once. **Match** includes a question whose answer was meant to remain open and did. **Disputed** records the draft's choice as a regression only. **Gap** counts questions the translator could not express faithfully and two records too large for the engine to answer. A disputed question without an engine answer counts only as a gap. The snapshots identify the first comparison, before resolving discrepancies. Later tests and repairs do not improve these scores.
 
 | Title and scope | Cases | Match | Difference | Disputed | Gap | Comparison |
 | --- | ---: | ---: | ---: | ---: | ---: | --- |
@@ -22,11 +22,24 @@ Each author had the text and commencement information. A different agent wrote t
 | [Residential security services](../tests/guards/REVIEW.md) | 125 | 107 | 3 | 5 | 10 | dd63551 |
 | [Discrimination in goods and services](../tests/discrimination/REVIEW.md) | 201 | 182 | 6 | 4 | 9 | e026e99 |
 | [Employment and applicant notices](../tests/notice/REVIEW.md) | 195 | 183 | 3 | 6 | 3 | 0aaf754 |
-| Total | 1,401 | 1,310 | 19 | 22 | 50 | |
+| [Refrigerator safety](../tests/fridges/REVIEW.md) | 44 | 38 | 0 | 3 | 3 | 037fd08a |
+| [Security from workers](../tests/il2000094/REVIEW.md) | 75 | 70 | 2 | 2 | 1 | 96bf82bb |
+| [Tuition loans](../tests/il2000328/REVIEW.md) | 61 | 56 | 0 | 1 | 4 | 48304c50 |
+| [Public employee suspension](../tests/il2073988/REVIEW.md) | 78 | 72 | 0 | 2 | 4 | 8d5812f3 |
+| [Military rescuers](../tests/rescue/REVIEW.md) | 41 | 38 | 0 | 2 | 1 | 5024a8d9 |
+| [Municipal accessibility](../tests/accessible/REVIEW.md) | 54 | 39 | 7 | 3 | 5 | 5e9f9484 |
+| [Health fund restrictions](../tests/il2001175/REVIEW.md) | 56 | 54 | 0 | 2 | 0 | 88e2eac1 |
+| [Residential rental income exemption](../tests/il2001057/REVIEW.md) | 65 | 60 | 0 | 2 | 3 | 5e9f9484 |
+| [Planning and Building §196A and third schedule §19(b)(15), both 29 July 2026 editions](../tests/il2000613/REVIEW.md) | 59 | 22 | 1 | 4 | 32 | 85655a6e |
+| Total | 1,934 | 1,759 | 29 | 43 | 103 | |
 
-The assignment differences concern an unstated date and the identity of the creditor asked about. The four Civil Defence cases omit a trial. Keep the original question, show how it was translated and test both the given facts and the version with an express proceeding. The two rows for selected provisions leave the rest of those laws outside this comparison.
+The assignment differences concern an unstated date and the identity of the creditor asked about. The four Civil Defence cases omit a trial. Keep the original question, show how it was translated and test both the given facts and the version with an express proceeding. Three rows cover selected provisions only. The rest of the Civil Defence Law, the Banking Ordinance and the Planning and Building Law fall outside this comparison.
 
 Equal pay 68 asks about a report transmitted to the Commissioner. The original translation records a reporting status on the day of inquiry but omits it on the earlier day of transmission. The engine left the result open. Three other equal pay questions concern an entire appeal period. Checking only its endpoints would have tested a weaker claim.
+
+The engine allowed 16 Boolean parameters per query. The first record for municipal accessibility 40 at `8bdfa2bb` needed 36 and the first for rental income 36 at `cb874ef7` needed 264. Neither returned an answer. The rental question was disputed and counts only as a gap.
+
+Each Planning and Building question specified one edition, SH 3576 or SH 3577. Of the 32 gaps, 19 concerned levy amounts the rules could not calculate from the facts given. A correction to the citation label for the third schedule left the results of all 27 checks unchanged. The generated contracts matched byte for byte. The replay adds no independent evidence.
 
 ## What the independent checks add
 
