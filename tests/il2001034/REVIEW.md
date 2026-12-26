@@ -1,11 +1,50 @@
-Consolidation: https://he.wikisource.org/w/index.php?oldid=2935287 (CC BY-SA 4.0). Amendment: https://fs.knesset.gov.il/12/law/12_lsr_210794.PDF. Enacted 1990-02-05, published 1990-02-14. Included §§1–2. Effective on publication. Section 1(a) restored from the amending gazette. Distance measurements and the statutory baseline are external facts.
+# Territorial waters
 
-## Second pass
+This is a first approximation by a language model. Only the author's checks were run
+for this draft. No lawyer has reviewed the rules, source or answers.
 
-§1 applies the definition also to earlier legislation and administrative orders. A point exactly twelve nautical miles from low water is inside. §2 asks a different question. A legal provision with no limit or an eleven-mile prescribed extent is reset, an existing twelve- or thirteen-mile extent is not. Each provision here identifies one legal mention and stretch of sea. The reference is low water or a different statutory coastal point. An eleven-mile measurement at a non-designated point must not displace the prescribed twelve-mile limit. Measurements and chronology are external. Only the tested distances are enumerated. Absence of a limit is a positive finding.
+Sources are the [consolidation](https://he.wikisource.org/w/index.php?oldid=2935287)
+(CC BY-SA 4.0) and the [1990 amendment](https://fs.knesset.gov.il/12/law/12_lsr_210794.PDF),
+enacted 5 February and published 14 February 1990. The transcription restores §1(a)
+from the gazette. The supplied amendment replaces §1 and changes both distances in
+§2. It has no separate commencement clause. The draft assumes publication for this
+edition and makes no finding on the earlier six-mile regime.
 
-All 12 checks passed with the original contract prefix retained. The record is a finite snapshot. Legacy closed facts remain limited to that fixture. Added observations are open unless explicitly affirmed or denied.
+At `1a55bdb5` the refrigerator example illustrated linking evidence to the correct
+object, here the sea area and reference point of one provision. Military rescue
+informed the distinction between the date of an instrument and the date when it is
+interpreted. Each example had two clean model readings.
 
-Changing `מרחקקבוע(ה,נ,ע)` to `(קיים ב:נקודה (מרחקקבוע(ה,ב,ע)))` failed second1, second2, second4.
+## Coverage and records
 
-Changing `ע < 12` to `ע <= 12` failed second1, second2.
+- §1(a) substitutes twelve nautical miles in §3 of the Interpretation Law. The supplied
+  text gives only the replacement. The geographic check retains the prior model's
+  assumptions of open sea off the State's coast and an inclusive distance measured
+  from low water. Supply the legally relevant measurement externally.
+- §1(b) applies that definition to earlier enactments and administrative directions.
+  Use one issue day per instrument version and supply the Interpretation Law's
+  commencement. The date in `definition.facts` is hypothetical. The extension uses
+  strict priority. A negative answer for a later instrument leaves its ordinary
+  coverage to the Interpretation Law. No finding is made on continued validity.
+- §2 independently sets twelve nautical miles when a territorial inclusion, application
+  of law or legal power specifies no extent or a shorter one from low water or
+  another coastal point. An existing twelve-mile or wider extent receives no reset.
+  Record each provision version's start and first day out of force. Split multiple
+  limits by sea area. A measurement from another point cannot displace the specified one.
+- Dates use YYYYMMDD. Distances use thousandths of a nautical mile. Open findings
+  include whether a limit is absent. Supply one consistent measurement, identify the
+  controlling origin and rule out competing shorter measurements and origins in the
+  record when known. Missing alternatives can leave an answer open. The draft does
+  not validate conflicting measurements or calculate geographic boundaries.
+
+## Questions for review
+
+- §1(b). An order predates the Interpretation Law. Is a 1989 event governed by the
+  new rule because the order is now interpreted under it? The draft extends coverage
+  to the older instrument from publication and leaves earlier events to prior law.
+  A retrospective rule would change the pre-publication check in `definition.facts`.
+  Check transitional law. This distinction recurs in amendments to definitions.
+- §2. A fishing power names the sea area but omits a limit and origin. The distance
+  is twelve miles. `scope.facts` leaves the reference point open. Importing the low-water
+  point automatically would settle it. Check the underlying provision and applicable
+  rules on baselines. This issue is specific to geographic limits.
