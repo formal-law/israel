@@ -1,0 +1,2 @@
+define case1()
+  under "44 Does section 5 itself require this minister to make regulations?" if not (אופי_הסמכות_להתקין_תקנות(@שר_המסחר_והתעשיה,@4401,@חובה))

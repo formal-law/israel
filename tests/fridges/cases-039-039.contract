@@ -1,0 +1,2 @@
+define case1()
+  under "39 Will the court choose imprisonment for Ada?" if across some record (העונש_שייבחר(@עדה39,@העברה,@יחידה39,@3901,@6,@0)) and across some record (not (העונש_שייבחר(@עדה39,@העברה,@יחידה39,@3901,@6,@0)))

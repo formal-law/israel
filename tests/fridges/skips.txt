@@ -1,3 +1,0 @@
-21: The interface cannot state that no implementing regulations exist. Assigning a conformity finding would decide how to treat that absence.
-39: The interface records statutory penalty alternatives and has no finding for which sentence the court will choose.
-44: The interface represents ministerial powers and responsibility, with no predicate for a duty to issue regulations.
