@@ -241,6 +241,7 @@
     },
     "p30": {
       "books": [
+        "p30-deps.law",
         "p30.law"
       ],
       "record": "p30.cases.law",
