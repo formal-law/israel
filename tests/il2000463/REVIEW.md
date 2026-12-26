@@ -1,6 +1,7 @@
 # Safe transport for children and toddlers with disabilities
 
-This first approximation has model author checks only. No lawyer has reviewed it.
+This first approximation has model author checks and a targeted date regression.
+No lawyer has reviewed it.
 Earlier verification compared the [gazette](https://fs.knesset.gov.il/20/law/20_lsr_367063.pdf)
 and the [consolidated text](https://he.wikisource.org/w/index.php?oldid=2934226)
 by Hebrew Wikisource contributors, CC BY-SA 4.0. The supplied edition includes
@@ -30,7 +31,13 @@ notices to a particular defect and distinguishing a power from its exercise.
 - §3(c). Give a separate defect per toddler and centre. The centre owes prompt
   notice to the home authority and statutory inspector. Recording both notices
   alone does not establish promptness. First knowledge by any route triggers
-  action by the informed authority. Supply urgency, gravity and prospective harm
+  action by the informed authority. Apply the edition at knowledge, with the
+  toddler's status and centre licence assessed at the incident. Amendment 5
+  changed committee procedures. It leaves §3(c) intact. In the [date regression](knowledge.facts)
+  both a 15 January and a 16 January 2017 defect first reach the centre and
+  authority on 16 January. Both trigger duties then. The draft does not decide
+  earlier first knowledge or continuing obligations from an earlier edition.
+  Supply urgency, gravity and prospective harm
   findings. Test written reports to both recipients separately. An action can
   fall short even when reported on time. Dates are YYYYMMDD. Same-day steps
   count in causal order, and the draft cannot distinguish reversed steps that day.
