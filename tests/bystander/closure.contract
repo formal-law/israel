@@ -1,0 +1,8 @@
+define case1()
+  under "An expressly uncertain closing time and an ongoing opportunity" if across some record (דינו_קנס(@דנה,@סכנה1,@2)) and across some record (not (דינו_קנס(@דנה,@סכנה1,@2)))
+define case2()
+  under "An expressly uncertain closing time and an ongoing opportunity (2)" if across some record (עדיין_חייב_להושיט_עזרה(@דנה,@סכנה1,@2)) and across some record (not (עדיין_חייב_להושיט_עזרה(@דנה,@סכנה1,@2)))
+define case3()
+  under "An expressly uncertain closing time and an ongoing opportunity (3)" if עדיין_חייב_להושיט_עזרה(@רון,@סכנה1,@2)
+define case4()
+  under "An expressly uncertain closing time and an ongoing opportunity (4)" if not (דינו_קנס(@רון,@סכנה1,@2))

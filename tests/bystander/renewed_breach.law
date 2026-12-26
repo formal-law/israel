@@ -10,7 +10,7 @@
 סוג רגע = 1, 2, 3
 סוג תאריך = 20240605
 
-# A second opportunity to help after fulfilling the first duty
+# A new means of helping with the same danger after an effective report
 כן יום_המועד(1,20240605)
 כן יום_המועד(2,20240605)
 כן יום_המועד(3,20240605)

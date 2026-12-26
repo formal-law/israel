@@ -1,0 +1,8 @@
+define case1()
+  under "Summoning the victim and directly helping the victim are distinct" if not (רואים_כאילו_הושיט_עזרה(@פנייה,@רון,@סכנה1,@1))
+define case2()
+  under "Summoning the victim and directly helping the victim are distinct (2)" if not (רואים_כאילו_הושיט_עזרה(@קריאה,@דנה,@סכנה1,@1))
+define case3()
+  under "Summoning the victim and directly helping the victim are distinct (3)" if not (רואים_כאילו_הושיט_עזרה(@אזהרה,@דנה,@סכנה1,@1))
+define case4()
+  under "Summoning the victim and directly helping the victim are distinct (4)" if הושיט_עזרה(@אזהרה,@דנה,@סכנה1,@1)

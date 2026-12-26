@@ -1,0 +1,8 @@
+define case1()
+  under "Both defects, excess and revocation, knowledge of either bars election" if ידיעת_הצד(@ראשון,@חריגה,@1965102302)
+define case2()
+  under "Both defects, excess and revocation, knowledge of either bars election (2)" if not (ברירה_לצד(@ראשון,@1965102302))
+define case3()
+  under "Both defects, excess and revocation, knowledge of either bars election (3)" if ברירה_לצד(@שני,@1965102303)
+define case4()
+  under "Both defects, excess and revocation, knowledge of either bars election (4)" if not (ברירה_לצד(@שלישי,@1965102302))

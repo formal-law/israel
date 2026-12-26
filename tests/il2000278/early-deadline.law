@@ -1,0 +1,38 @@
+# Written by tools/cases.py from early-deadline.facts. Change that file.
+סוג אדם = Dana
+סוג ארגון = אין
+סוג הכרזה = אין
+סוג חודשי_מאסר = 0
+סוג חפץ = Oil
+סוג מועד = 2, 1, 3, 4
+סוג מספר = 0
+סוג מעשה = Early, Unclear, Later, Future
+סוג מקום = אין
+סוג סגירה = אין
+סוג פעולה = אין
+סוג פריט_לבוש = אין
+סוג צו = Notice, Other
+סוג רשות = אין
+סוג שטח = City
+סוג תאריך = 20240101
+
+# 24(b)(1) A deadline predating delivery supplies no usable deadline
+כן ניתן_צו(Notice,Dana,Oil,2)
+כן לפי_תקנות_22ב_א_2(Notice)
+כן מועד_אחרון_בצו(Notice,1)
+כן מעשה_בשטח(Dana,Early,City,2)
+כן המעשה_נוגע_לקיום_צו(Early,Notice)
+לא הגיע_זמן_הביצוע_בהעדר_מועד_בצו(Notice,Dana,2)
+כן מעשה_בשטח(Dana,Unclear,City,3)
+כן המעשה_נוגע_לקיום_צו(Unclear,Notice)
+כן מעשה_בשטח(Dana,Later,City,4)
+כן המעשה_נוגע_לקיום_צו(Later,Notice)
+כן הגיע_זמן_הביצוע_בהעדר_מועד_בצו(Notice,Dana,4)
+כן נשפט_על_אי_קיום(Dana,Notice,4)
+
+# 24(b)(1) A usable future deadline still governs
+כן ניתן_צו(Other,Dana,Oil,2)
+כן לפי_תקנות_22ב_א_2(Other)
+כן מועד_אחרון_בצו(Other,4)
+כן מעשה_בשטח(Dana,Future,City,3)
+כן המעשה_נוגע_לקיום_צו(Future,Other)

@@ -1,0 +1,42 @@
+# Written by tools/cases.py from disposal.facts. Change that file.
+סוג אדם = Dana
+סוג ארגון = אין
+סוג הכרזה = אין
+סוג חודשי_מאסר = 0
+סוג חפץ = Acid, Oil, Gas
+סוג מועד = 1, 3, 2, 4
+סוג מספר = 0
+סוג מעשה = First, Second, Third
+סוג מקום = אין
+סוג סגירה = אין
+סוג פעולה = אין
+סוג פריט_לבוש = אין
+סוג צו = Move, Secure, Guard
+סוג רשות = אין
+סוג שטח = Port
+סוג תאריך = 20240101
+
+# 22B and 24(b)(1) Executing this order by sale before its deadline precludes later default
+כן ניתן_צו(Move,Dana,Acid,1)
+כן לפי_תקנות_22ב_א_2(Move)
+כן מועד_אחרון_בצו(Move,3)
+כן נמכר_החומר(Acid,2)
+כן מכירה_למימוש_הצו(Move,Dana,Acid,2)
+כן מעשה_בשטח(Dana,First,Port,4)
+כן המעשה_נוגע_לקיום_צו(First,Move)
+
+# 24(b)(1) The whole lot was destroyed before the deadline
+כן ניתן_צו(Secure,Dana,Oil,1)
+כן לפי_תקנות_22ב_א_2(Secure)
+כן מועד_אחרון_בצו(Secure,3)
+כן הושמד_כל_החומר(Oil,2)
+כן מעשה_בשטח(Dana,Second,Port,4)
+כן המעשה_נוגע_לקיום_צו(Second,Secure)
+
+# 22B Another order and no executed sale
+כן ניתן_צו(Guard,Dana,Gas,1)
+כן לפי_תקנות_22ב_א_2(Guard)
+כן מועד_אחרון_בצו(Guard,3)
+כן מכירה_למימוש_הצו(Guard,Dana,Gas,2)
+כן מעשה_בשטח(Dana,Third,Port,4)
+כן המעשה_נוגע_לקיום_צו(Third,Guard)

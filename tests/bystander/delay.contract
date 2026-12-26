@@ -1,0 +1,8 @@
+define case1()
+  under "The timeliness of a late report can depend on the end of the actual opportunity" if across some record (קיים_את_החובה(@דנה,@סכנה1,@3)) and across some record (not (קיים_את_החובה(@דנה,@סכנה1,@3)))
+define case2()
+  under "The timeliness of a late report can depend on the end of the actual opportunity (2)" if across some record (דינו_קנס(@דנה,@סכנה1,@3)) and across some record (not (דינו_קנס(@דנה,@סכנה1,@3)))
+define case3()
+  under "The timeliness of a late report can depend on the end of the actual opportunity (3)" if רואים_כאילו_הושיט_עזרה(@שיחה,@דנה,@סכנה1,@2)
+define case4()
+  under "The timeliness of a late report can depend on the end of the actual opportunity (4)" if across some record (הרחבת_סעיף_5(@שיחה,@דנה,@יוסי)) and across some record (not (הרחבת_סעיף_5(@שיחה,@דנה,@יוסי)))

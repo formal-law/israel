@@ -1,5 +1,5 @@
 ## 22C A sale solely in execution of another order, same holder and lot
-# A broader reading would end the closure on any enforcement sale of this lot.
+# Sale of this lot ends closure even though the containment duty is separate.
 כן ניתן_צו(Contain,Tom,Drums,1)
 כן לפי_תקנות_22ב_א_2(Contain)
 כן מועד_אחרון_בצו(Contain,2)
@@ -14,10 +14,26 @@
 כן נמכר_החומר(Drums,4)
 כן מכירה_למימוש_הצו(Remove,Tom,Drums,4)
 ? yes: בתוך_תקופת_הסגירה(@Closing,@3)
-? yes: בתוך_תקופת_הסגירה(@Closing,@4)
+? no: בתוך_תקופת_הסגירה(@Closing,@4)
 ? no: טרם_בוצע_וטרם_נמכר(@Tom,@Remove,@Drums,@4)
-? yes: טרם_בוצע_וטרם_נמכר(@Tom,@Contain,@Drums,@4)
+? no: טרם_בוצע_וטרם_נמכר(@Tom,@Contain,@Drums,@4)
+
+## 22C The parallel sale bars another judicial sale, with separate containment work still required
+כן נשפט_על_אי_קיום(Tom,Contain,4)
+כן בעל_המפעל_בעת_הדיון(Tom,Plant,4)
+כן משתמש_לייצור(Plant,Drums,4)
+כן מקום_ביצוע_הצו(Contain,Port,4)
+כן תקנות_מסמיכות_לביצוע(City,Contain,Port,4)
+כן מתקיימים_תנאי_התקנות_לביצוע(City,Contain,Port,4)
+כן שעת_התקפה_במועד(Port,4)
+? yes: רשאי_לצוות_על_מכירת_החומר(@Tom,@Contain,@Drums,@3)
+? no: רשאי_לצוות_על_מכירת_החומר(@Tom,@Contain,@Drums,@4)
+? no: רשאי_לסגור_מפעל(@Tom,@Contain,@Drums,@Plant,@4)
+? yes: נותר_חיוב_לביצוע(@Tom,@Contain,@Drums,@4)
+? yes: רשאי_לצוות_על_ביצוע_במקום_הנשפט_ועל_חשבונו(@Tom,@Contain,@Drums,@4)
+? yes: ביצוע_מינהלי_במקום_הנמען_ועל_חשבונו(@City,@Tom,@Contain,@Drums,@Port,@4)
 
 ## 22C Subsequent release from the remaining duty
 כן בוטל_חיוב_הנמען(Contain,Tom,5)
 ? no: בתוך_תקופת_הסגירה(@Closing,@5)
+? no: נותר_חיוב_לביצוע(@Tom,@Contain,@Drums,@5)

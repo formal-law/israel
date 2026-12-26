@@ -1,0 +1,35 @@
+## 24(b) General declaration status belongs to the undated snapshot only
+כן הכרזה_תקפה(Port)
+כן הכרזת_ממשלה(Port)
+כן מעשה_בשטח(Ada,Wear,Port,1)
+כן לבש_מדי_הגא(Ada,Wear,Coat)
+לא הוסמך_ללבוש(Ada,Wear,Coat)
+? yes: חירום(@Port)
+? yes: חודשי_מאסר_או_קנס(@Ada,@Wear,@Port,@1,@3)
+? no: חודשי_מאסר_או_קנס(@Ada,@Wear,@Port,@1,@12)
+
+## 24(b) A possible declaration on the day of the act must be recorded
+משתנה תחילת_תוקף_לפי_9ג(Maybe,Port,2) = began
+כן מעשה_בשטח(Ada,Again,Port,2)
+כן לבש_מדי_הגא(Ada,Again,Coat)
+לא הוסמך_ללבוש(Ada,Again,Coat)
+? open: חודשי_מאסר_או_קנס(@Ada,@Again,@Port,@2,@3)
+? open: חודשי_מאסר_או_קנס(@Ada,@Again,@Port,@2,@12)
+
+## 24(b)(3) Undated appointment and membership, absent on one date and uncertain on another
+כן קצין(Bo)
+כן המלצת_רמטכל(Bo)
+כן מינוי_שר_בטחון(Bo)
+כן חייל_שנשלח(Bo)
+כן מעשה_בשטח(Ada,First,Port,1)
+כן הפריע(Ada,First,Bo)
+כן ההפרעה_ביודעין(Ada,First,Bo)
+כן מילא_תפקיד_בהגא(Bo,First)
+כן מעשה_בשטח(Ada,Second,Port,2)
+כן הפריע(Ada,Second,Bo)
+כן ההפרעה_ביודעין(Ada,Second,Bo)
+כן מילא_תפקיד_בהגא(Bo,Second)
+משתנה חייל_שנשלח_להגא_באותה_עת(Bo,2) = assigned
+? yes: פיקוד_ראשי(@Bo) and חבר_הגא(@Bo)
+? no: עבירה_לפי_24ב3(@Ada,@First,@Port,@1)
+? open: עבירה_לפי_24ב3(@Ada,@Second,@Port,@2)

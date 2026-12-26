@@ -30,7 +30,7 @@
 כן מעשה_בשטח(Keeper,Failed,North,30)
 כן המעשה_נוגע_לקיום_צו(Failed,Move)
 
-# 22B and 22C Another sale leaves custody unchanged and a different order is irrelevant
+# 22B and 22C A purported enforcement sale with no order actually given leaves custody unchanged
 כן נמכר_החומר(Oil,35)
 כן מכירה_למימוש_הצו(Other,Keeper,Oil,35)
 כן מקום_ביצוע_הצו(Move,North,40)

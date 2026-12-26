@@ -1,0 +1,45 @@
+# Written by tools/cases.py from undated.facts. Change that file.
+סוג אדם = Ada, Bo
+סוג ארגון = אין
+סוג הכרזה = Maybe
+סוג חודשי_מאסר = 3, 12
+סוג חפץ = אין
+סוג מועד = 1, 2
+סוג מספר = 0
+סוג מעשה = Wear, Again, First, Second
+סוג מקום = אין
+סוג סגירה = אין
+סוג פעולה = אין
+סוג פריט_לבוש = Coat
+סוג צו = אין
+סוג רשות = אין
+סוג שטח = Port
+סוג תאריך = 20240101
+
+# 24(b) General declaration status belongs to the undated snapshot only
+כן הכרזה_תקפה(Port)
+כן הכרזת_ממשלה(Port)
+כן מעשה_בשטח(Ada,Wear,Port,1)
+כן לבש_מדי_הגא(Ada,Wear,Coat)
+לא הוסמך_ללבוש(Ada,Wear,Coat)
+
+# 24(b) A possible declaration on the day of the act must be recorded
+משתנה תחילת_תוקף_לפי_9ג(Maybe,Port,2) = began
+כן מעשה_בשטח(Ada,Again,Port,2)
+כן לבש_מדי_הגא(Ada,Again,Coat)
+לא הוסמך_ללבוש(Ada,Again,Coat)
+
+# 24(b)(3) Undated appointment and membership, absent on one date and uncertain on another
+כן קצין(Bo)
+כן המלצת_רמטכל(Bo)
+כן מינוי_שר_בטחון(Bo)
+כן חייל_שנשלח(Bo)
+כן מעשה_בשטח(Ada,First,Port,1)
+כן הפריע(Ada,First,Bo)
+כן ההפרעה_ביודעין(Ada,First,Bo)
+כן מילא_תפקיד_בהגא(Bo,First)
+כן מעשה_בשטח(Ada,Second,Port,2)
+כן הפריע(Ada,Second,Bo)
+כן ההפרעה_ביודעין(Ada,Second,Bo)
+כן מילא_תפקיד_בהגא(Bo,Second)
+משתנה חייל_שנשלח_להגא_באותה_עת(Bo,2) = assigned

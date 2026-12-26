@@ -1,0 +1,46 @@
+# Written by tools/cases.py from intervention.facts. Change that file.
+סוג אדם = Ada
+סוג ארגון = אין
+סוג הכרזה = New
+סוג חודשי_מאסר = 3, 12
+סוג חפץ = Acid, Oil
+סוג מועד = 1, 2, 3, 4, 5
+סוג מספר = 0
+סוג מעשה = Before, After, First, Next
+סוג מקום = אין
+סוג סגירה = אין
+סוג פעולה = אין
+סוג פריט_לבוש = אין
+סוג צו = Move, Guard
+סוג רשות = City
+סוג שטח = Port
+סוג תאריך = 20240101
+
+# 24(b) A late enforcement sale preserves the old default and bars a fresh one
+כן ניתן_צו(Move,Ada,Acid,1)
+כן לפי_תקנות_22ב_א_2(Move)
+כן מועד_אחרון_בצו(Move,2)
+כן מעשה_בשטח(Ada,Before,Port,3)
+כן המעשה_נוגע_לקיום_צו(Before,Move)
+כן נמכר_החומר(Acid,4)
+כן מכירה_למימוש_הצו(Move,Ada,Acid,4)
+כן תחילת_תוקף_לפי_9ג(New,Port,5)
+כן מעשה_בשטח(Ada,After,Port,5)
+כן המעשה_נוגע_לקיום_צו(After,Move)
+
+# 22B and 24(b) Total destruction after default ends prospective execution and later alleged omissions
+כן ניתן_צו(Guard,Ada,Oil,1)
+כן לפי_תקנות_22ב_א_2(Guard)
+כן מועד_אחרון_בצו(Guard,2)
+כן מקום_ביצוע_הצו(Guard,Port,3)
+כן תקנות_מסמיכות_לביצוע(City,Guard,Port,3)
+כן מתקיימים_תנאי_התקנות_לביצוע(City,Guard,Port,3)
+כן שעת_התקפה_במועד(Port,3)
+כן הושמד_כל_החומר(Oil,4)
+כן מקום_ביצוע_הצו(Guard,Port,5)
+כן תקנות_מסמיכות_לביצוע(City,Guard,Port,5)
+כן מתקיימים_תנאי_התקנות_לביצוע(City,Guard,Port,5)
+כן מעשה_בשטח(Ada,First,Port,3)
+כן המעשה_נוגע_לקיום_צו(First,Guard)
+כן מעשה_בשטח(Ada,Next,Port,5)
+כן המעשה_נוגע_לקיום_צו(Next,Guard)
