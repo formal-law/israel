@@ -1,0 +1,6 @@
+define case1()
+  under "A 2023 order and a preference rule still in force for the 2026 purchase only" if איסור_חוץ(@צו,@חברה,@רכש,@3) and התקשרות_בניגוד_לצו_חוץ(@צו,@חברה,@רכש,@3)
+define case2()
+  under "A 2023 order and a preference rule still in force for the 2026 purchase only (2)" if כקביעת_ממשלה_לפי_חוק_החברות_הממשלתיות(@צו,@חברה,@3) and כקביעת_ממשלה_לפי_חוק_החברות_הממשלתיות(@תקנה,@חברה,@3)
+define case3()
+  under "A 2023 order and a preference rule still in force for the 2026 purchase only (3)" if not (איסור_חוץ(@צו,@חברה,@רכש,@4) or כקביעת_ממשלה_לפי_חוק_החברות_הממשלתיות(@צו,@חברה,@4) or כקביעת_ממשלה_לפי_חוק_החברות_הממשלתיות(@תקנה,@חברה,@4))

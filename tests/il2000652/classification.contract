@@ -1,0 +1,8 @@
+define case1()
+  under "A later company and an earlier approval. Classification can exempt, require competition or leave the result unresolved" if פטור_ממכרז(@חברה,@פטורה,@3) and חובה_במכרז_פומבי_שווה(@חברה,@פומבית,@3) and התקשרות_בניגוד_לחובה(@חברה,@פומבית,@3)
+define case2()
+  under "A later company and an earlier approval. Classification can exempt, require competition or leave the result unresolved (2)" if not (פטור_ממכרז(@חברה,@פומבית,@3) or חובה_במכרז_פומבי_שווה(@חברה,@פטורה,@3) or התקשרות_בניגוד_לחובה(@חברה,@פטורה,@3))
+define case3()
+  under "A later company and an earlier approval. Classification can exempt, require competition or leave the result unresolved (3)" if across some record (פטור_ממכרז(@חברה,@עמומה,@3)) and across some record (not (פטור_ממכרז(@חברה,@עמומה,@3)))
+define case4()
+  under "A later company and an earlier approval. Classification can exempt, require competition or leave the result unresolved (4)" if across some record (חובה_במכרז_פומבי_שווה(@חברה,@עמומה,@3)) and across some record (not (חובה_במכרז_פומבי_שווה(@חברה,@עמומה,@3)))
