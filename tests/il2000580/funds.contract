@@ -1,0 +1,8 @@
+define case1()
+  under "The audit and all three addressees must concern the same report" if דוח_שנתי_מלא(@מלא,@2026)
+define case2()
+  under "The audit and all three addressees must concern the same report (2)" if not (דוח_שנתי_מלא(@חסר,@2025) or דוח_שנתי_מלא(@מלא,@2025))
+define case3()
+  under "Spending must serve the statutory functions" if שימוש_מותר_בהכנסה(@ראשון) and הרשות_תאגיד_מבוקר(@1992010100)
+define case4()
+  under "Spending must serve the statutory functions (2)" if not (שימוש_מותר_בהכנסה(@שני) or חוק_הנגב_הקודם_בטל(@1991123100))
