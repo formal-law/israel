@@ -1,0 +1,22 @@
+## 4(a),4(c),4(d) A dealer makes the transaction for the private seller
+סוג שנים = 7
+כן נרשם_לפי_פקודת_התעבורה(car,20210610)
+כן ניתן_רישיון_רכב(car,20210610)
+כן עסקה_למכירת(sale,car)
+כן מועד_העסקה(sale,20220610)
+כן בעל_הרכב(owner,car,20220610)
+כן רשום_כבעלים(owner,car,20220610)
+כן מוכר(owner,sale)
+כן רוכש(buyer,sale)
+כן עוסק_לפי_חוק_הגנת_הצרכן(broker,20220610)
+כן עיסוקו_מכירת_רכב_משומש(broker,20220610)
+כן עשה_עסקה(broker,sale)
+? yes: חייב_בטופס_גילוי(@broker,@sale)
+? no: נחשב_לעוסק(@broker,@sale)
+? no: חייב_לגלות_עיסוק(@broker,@sale)
+? no: חייב_בטופס_גילוי(@owner,@sale)
+
+## 4(a) A second dealer took no part in this sale
+כן עוסק_לפי_חוק_הגנת_הצרכן(other,20220610)
+כן עיסוקו_מכירת_רכב_משומש(other,20220610)
+? no: חייב_בטופס_גילוי(@other,@sale)

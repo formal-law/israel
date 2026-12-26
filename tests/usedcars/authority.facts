@@ -1,0 +1,10 @@
+## 7,9(a) Committee approval and the start of the power
+סוג שנים = 7
+כן תקנות_לביצוע(delivery)
+כן אישור_ועדת_הכלכלה(delivery)
+? no: רשאי_להתקין_תקנות(@delivery,@20081205)
+? yes: רשאי_להתקין_תקנות(@delivery,@20081206)
+
+## 7 The committee also approves a proposal unrelated to implementing the statute
+כן אישור_ועדת_הכלכלה(other)
+? no: רשאי_להתקין_תקנות(@other,@20081206)

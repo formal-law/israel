@@ -1,0 +1,6 @@
+define case1()
+  under "7,9(a) Committee approval and the start of the power" if not (רשאי_להתקין_תקנות(@delivery,@20081205))
+define case2()
+  under "7,9(a) Committee approval and the start of the power (2)" if רשאי_להתקין_תקנות(@delivery,@20081206)
+define case3()
+  under "7 The committee also approves a proposal unrelated to implementing the statute" if not (רשאי_להתקין_תקנות(@other,@20081206))

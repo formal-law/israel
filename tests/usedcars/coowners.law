@@ -1,0 +1,39 @@
+# Written by tools/cases.py from coowners.facts. Change that file.
+סוג אדם = seller, parent, buyer, stranger
+סוג טופס = אין
+סוג מבחן = אין
+סוג מידע = אין
+סוג סדר_קבלה = 0
+סוג עסקה = alone, joint
+סוג פגיעה = אין
+סוג קילומטרים = אין
+סוג רכב = own, shared, mixed
+סוג שנים = 7
+סוג תאריך = 20210610, 20220610
+סוג תקנות = אין
+סוג תשלום = אין
+
+# 4(d) A seller owns the vehicle alone but is absent from its registration
+כן קרוב_מדרגה_ראשונה(seller,parent)
+כן נרשם_לפי_פקודת_התעבורה(own,20210610)
+כן ניתן_רישיון_רכב(own,20210610)
+כן עסקה_למכירת(alone,own)
+כן מועד_העסקה(alone,20220610)
+כן בעל_הרכב(seller,own,20220610)
+כן מוכר(seller,alone)
+כן רוכש(buyer,alone)
+
+# 4(d) The seller and a parent co-own a second vehicle registered to the parent
+כן נרשם_לפי_פקודת_התעבורה(shared,20210610)
+כן ניתן_רישיון_רכב(shared,20210610)
+כן עסקה_למכירת(joint,shared)
+כן מועד_העסקה(joint,20220610)
+כן בעל_הרכב(seller,shared,20220610)
+כן בעל_הרכב(parent,shared,20220610)
+כן רשום_כבעלים(parent,shared,20220610)
+כן מוכר(seller,joint)
+כן רוכש(buyer,joint)
+
+# 4(d) Under the chosen reading an unrelated co-owner prevents the exception
+כן בעל_הרכב(stranger,mixed,20220610)
+כן בעל_הרכב(parent,mixed,20220610)

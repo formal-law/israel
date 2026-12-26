@@ -1,0 +1,40 @@
+## 3(a),9(a) A service the day before commencement
+כן מוסך(garage)
+כן תוקן_או_טופל(car,garage,20081205)
+כן על_תיקון_או_טיפול(workOrder,car,20081205)
+כן נוצר(workOrder,garage,20081205)
+? no: חייב_לשמור(@garage,@workOrder,@7,@20081205,@20081205)
+? yes: חייב_לשמור(@garage,@workOrder,@7,@20081205,@20081206)
+? no: חייב_לשמור(@garage,@workOrder,@6,@20081205,@20081206)
+
+## 3(a) An outside report about the work arrives after commencement
+כן על_תיקון_או_טיפול(report,car,20081205)
+כן הגיע(report,garage,20081207)
+? no: חייב_לשמור(@garage,@report,@7,@20081205,@20081206)
+? yes: חייב_לשמור(@garage,@report,@7,@20081207,@20081207)
+
+## 3(a) The garage gets its own work order back later
+כן הגיע(workOrder,garage,20081207)
+? no: חייב_לשמור(@garage,@workOrder,@7,@20081207,@20081206)
+? yes: חייב_לשמור(@garage,@workOrder,@7,@20081207,@20081207)
+
+## 3(a) At the next visit the garage makes a duplicate invoice for the old work
+כן תוקן_או_טופל(car,garage,20081207)
+כן על_תיקון_או_טיפול(duplicate,car,20081205)
+כן נוצר(duplicate,garage,20081207)
+? yes: חייב_לשמור(@garage,@duplicate,@7,@20081205,@20081207)
+? no: חייב_לשמור(@garage,@duplicate,@7,@20081207,@20081207)
+
+## 3(b) A payout amount made by the insurer, damage details it receives, and a general photo
+כן מבטח_לפי_חוק_הפיקוח(insurer)
+כן ביטח(insurer,car)
+כן סכום_תגמולים(payout,car)
+כן נוצר(payout,insurer,20081206)
+כן פירוט_נזק_או_ירידת_ערך(details,car)
+כן הגיע(details,insurer,20081207)
+כן מעיד_על_מצב(photo,car)
+כן הגיע(photo,insurer,20081207)
+? yes: חייב_לשמור(@insurer,@payout,@7,@20081206,@20081206)
+? no: חייב_לשמור(@insurer,@payout,@6,@20081206,@20081206)
+? yes: עדיין_חייב_לשמור(@insurer,@details,@20081207)
+? no: עדיין_חייב_לשמור(@insurer,@photo,@20081207)

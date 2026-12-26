@@ -1,0 +1,40 @@
+# Written by tools/cases.py from signatures.facts. Change that file.
+סוג אדם = dealer, buyer
+סוג טופס = form
+סוג מבחן = אין
+סוג מידע = אין
+סוג סדר_קבלה = 0
+סוג עסקה = sale
+סוג פגיעה = אין
+סוג קילומטרים = אין
+סוג רכב = car
+סוג שנים = 7
+סוג תאריך = 20190802, 20200802, 20200803
+סוג תקנות = אין
+סוג תשלום = אין
+
+# 4(a) An otherwise complete sale with a contract signed on the day or the next day
+כן נרשם_לפי_פקודת_התעבורה(car,20190802)
+כן ניתן_רישיון_רכב(car,20190802)
+כן עסקה_למכירת(sale,car)
+כן מועד_העסקה(sale,20200802)
+כן בעל_הרכב(dealer,car,20200802)
+כן רשום_כבעלים(dealer,car,20200802)
+כן מוכר(dealer,sale)
+כן רוכש(buyer,sale)
+כן עוסק_לפי_חוק_הגנת_הצרכן(dealer,20200802)
+כן עיסוקו_מכירת_רכב_משומש(dealer,20200802)
+משתנה נחתם_חוזה(sale,dealer,buyer,20200802) = timely
+משתנה נחתם_חוזה(sale,dealer,buyer,20200803) = אינו timely
+כן מסר_טופס(dealer,form,buyer,20200802)
+כן אישר_קבלה_בחתימה(buyer,form,20200802)
+משתנה חתם_על_טופס(dealer,form,20200802) = signed
+משתנה נפרד_מהחוזה(form,sale) = separate
+כן פירט_שם_מלא(form,dealer)
+כן פירט_מספר_זהות(form,dealer)
+כן פירט_מען_מלא(form,dealer)
+כן פירט_מספר_בעלים(form,car)
+כן פירט_סכום(form,sale)
+
+# 4(c),5 Even a complete form does not replace disclosure of business status
+משתנה גילה_את_עיסוקו(dealer,buyer,sale) = disclosed

@@ -1,0 +1,33 @@
+## 2(a),9(a) A pre-existing purchase, repair and damage settlement
+סוג שנים = 7
+כן נרשם_לפי_פקודת_התעבורה(car,20081201)
+כן ניתן_רישיון_רכב(car,20081201)
+כן רכש(buyer,car,20081205)
+כן מוסך(workshop)
+כן תוקן_או_טופל(car,workshop,20081201)
+כן מעיד_על_מצב(photo,car)
+כן מחזיק(workshop,photo)
+כן מבטח_לפי_חוק_הפיקוח(insurer)
+כן ביטח(insurer,car)
+כן פירוט_נזק_או_ירידת_ערך(claimDetails,car)
+כן מחזיק(insurer,claimDetails)
+? no: זכאי_לקבל(@buyer,@photo,@workshop,@20081205)
+? yes: זכאי_לקבל(@buyer,@photo,@workshop,@20081206)
+? no: זכאי_לקבל(@buyer,@claimDetails,@insurer,@20081205)
+? yes: זכאי_לקבל(@buyer,@claimDetails,@insurer,@20081206)
+
+## 1,2(a) The insurer also holds a general condition photo and the garage has lost its invoice
+כן מחזיק(insurer,photo)
+כן על_תיקון_או_טיפול(invoice,car,20081201)
+? no: זכאי_לקבל(@buyer,@photo,@insurer,@20081206)
+? no: זכאי_לקבל(@buyer,@invoice,@workshop,@20081206)
+
+## 2(a),3(a) A second garage gets a photo before its first service of this vehicle
+כן מוסך(second)
+כן הגיע(photo,second,20081206)
+כן מחזיק(second,photo)
+כן תוקן_או_טופל(car,second,20081207)
+? no: זכאי_לקבל(@buyer,@photo,@second,@20081206)
+? yes: זכאי_לקבל(@buyer,@photo,@second,@20081207)
+? no: עדיין_חייב_לשמור(@second,@photo,@20081206)
+? yes: חייב_לשמור(@second,@photo,@7,@20081206,@20081207)

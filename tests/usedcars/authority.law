@@ -1,0 +1,21 @@
+# Written by tools/cases.py from authority.facts. Change that file.
+סוג אדם = אין
+סוג טופס = אין
+סוג מבחן = אין
+סוג מידע = אין
+סוג סדר_קבלה = 0
+סוג עסקה = אין
+סוג פגיעה = אין
+סוג קילומטרים = אין
+סוג רכב = אין
+סוג שנים = 7
+סוג תאריך = 20081205, 20081206
+סוג תקנות = delivery, other
+סוג תשלום = אין
+
+# 7,9(a) Committee approval and the start of the power
+כן תקנות_לביצוע(delivery)
+כן אישור_ועדת_הכלכלה(delivery)
+
+# 7 The committee also approves a proposal unrelated to implementing the statute
+כן אישור_ועדת_הכלכלה(other)
