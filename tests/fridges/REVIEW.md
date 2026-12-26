@@ -10,6 +10,15 @@ The rules changed after the answers were known. All 44 situations now run as reg
 
 Reviewers also found that the initial usage inputs could exclude new and disused refrigerators, and that the rules required one person to have removed every door ever recorded. See `function.facts` and `together.facts`. A further review found that a door falling off could only be entered by inventing a remover. Separate evidence of detachment now affects both the doors needing a release (§2) and those still attached at abandonment or neglect (§3). See `remaining.facts`, `detachment.facts` and `attribution.facts`.
 
+## Independent readings
+
+Both readers checked the same text and rules. The first replay matched all 56 expectations in 13 records. The Claude replay matched 47 of 49 in 20 records. Only executed questions count, including checks of record conventions. The two differences turn on the following defensible readings. Neither reviewer found a clear fault.
+
+* **§2, temporary removal.** The rules require a door that can be opened at transfer. If the only door is off for delivery but the unit still meets §1, a release left in the body fails this test. The words about a mechanism fixed in the unit could instead cover one that works once the door is refitted. See `delivery.facts`.
+* **§3, joint abandonment.** “After he removed” supports testing each actor's participation. Removing the only door protects the remover, while a second person who did nothing can still violate §3. If each removed one door and both are off, both qualify. A reading based solely on eliminating the hazard would protect both in either situation. See `coowners.facts`.
+
+SHA-256 before and after both readings matched the text `5245d5587fb03763bf6889d2e3db0c8aa0836a1b9993029ca7ebc07721e2c651` and rules `8b9dca590c58197880ed17773475354430dfcc4956d7ce62d52a6c1690c5c290`.
+
 ## Reading and limits
 
 * **§1.** Test enclosure by construction. Briefly opening a door does not change it. Actual storage for cooling or an assigned function of storage for cooling suffices. A newly manufactured or unplugged unit can retain that function. If it has been converted, assess the new function. Whether a stripped cabinet still qualifies as enclosed needs a finding.
@@ -23,7 +32,7 @@ Reviewers also found that the initial usage inputs could exclude new and disused
 
 Give every moment a number and one YYYYMMDD date. Use successive numbers for repeated acts or changes, including within a day. Record neglect at each instant being assessed. Repeat open findings at each relevant moment. For a negative classification consider both actual use and designated function.
 
-List all acts, door and mechanism fittings, removals and refittings, including relevant pre-commencement events. Omitted events are absent. Mark disputed events and rival orders explicitly as varying. Keep a door identifier for a particular opening across replacements. A recorded removal proves detachment. For a fall use `ניתקה_דלת` alone. If detachment is certain but responsibility is disputed, use this row and a varying `הוריד_דלת` at the same instant.
+List all acts, door and mechanism fittings, removals and refittings, including relevant pre-commencement events. Omitted events are absent. Mark disputed events and rival orders explicitly as varying. For one certain removal on one of two dates, use the same key and its complement as in `coowners.facts`. Independent keys allow no removal at all. Keep a door identifier for a particular opening across replacements. A recorded removal proves detachment. For a fall use `ניתקה_דלת` alone. If detachment is certain but responsibility is disputed, use this row and a varying `הוריד_דלת` at the same instant.
 
 Enter existing equipment as fitted at the start. A review exposed an ambiguity about histories starting with removal. A strict inventory convention would reject a missing initial fitting. We also accept a first removal as evidence of initial presence, given a complete history of changes. This holds separately for each door and mechanism on the unit. If the first change is a fitting, nothing is inferred before it. A later removal can establish that a door was present during an earlier transfer but cannot satisfy the requirement for earlier removal. See `initial-doors.facts`, `initial-equipment.facts` and `initial-transfer.facts`.
 
