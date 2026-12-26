@@ -1,14 +1,17 @@
-Gazette pp. 15–16, checked against the consolidated transcription. The appendix image is cropped from page 16. Each case supplies the relevant act, official, or provision. Attached material includes wax. External statutory authority, the forgery determination under section 332 and the 1945 definition of official seal remain open.
+# State Seal · first approximation
 
-https://fs.knesset.gov.il/1/law/1_lsr_208402.PDF
-The statutory illustration is included beside the transcription as תוספת.png.
+The earlier comparison checked [Gazette 28, pp. 15–16](https://fs.knesset.gov.il/1/law/1_lsr_208402.PDF) against the consolidated transcription. The [statutory illustration](תוספת.png) was cropped from p. 16 and is also beside that transcription. I assume commencement on publication, 7 December 1949. Moments are YYYYMMDDnn, with the last digits ordering same-day events.
 
-## Second pass
+- §1 and schedule. Supply the purported object's kind and evidence of resemblance to the illustration. Shape alone establishes neither authenticity nor forgery.
+- §§2–3. Assess official status and applicable government or statutory authority at stamping. The §2 prohibition can be asked before an act. Silence about a private document gives no affirmative permission. List every stamping, its intended document, each distinct carrier (including wax), initial attachment and subsequent changes. Completion by a given time is historical. Later removal alone leaves earlier completion intact. [Documents](seal.facts) and [attachment](attachment.facts) separate authority, actor and physical method.
+- §§4, 7. The Minister of Justice has custody and implementation responsibility. Regulation-making is discretionary. Relevance to implementation is open for each proposal.
+- §5(a), (c). Record acts on purported impressions and seals. Both count as documents for the imported 1936 Criminal Code Ordinance §332 test. Supply that finding separately for each act. [Forgery](forgery.facts) tests the seven-year cap.
+- §5(b). List manufacture, orders, impressions and other uses of the State seal. Separate repeated actions by time and simultaneous participants by identity. Compliance with the minister's direction is an open finding for each actor, seal, action and moment. A §2 or §3 defect alone cannot establish this offence. [Use](use.facts) tests up to three years, up to 1,000 pounds or both. Zero omits one component. These are statutory bounds, with no conversion, later amendments, sentence prediction or aggregation across offences.
+- §6. List the provisions in each law on the eve of commencement. Whether that law then existed and which provisions concern the official seal under the 1945 Interpretation Ordinance remain external findings. Only those provisions are repealed. See [repeal and powers](powers.facts).
 
-§§1–5. Document authority does not supply the ministerial direction for a specific actor's use. A material must be attached to the very document. Test both the direct and indirect media, a forged impression and unauthorized commissioning. The terms are upper limits under the text, no conversion of pounds or update of the 1936 offence reference. Figure matching, the imported forgery finding and the content of directions remain evidence. §§6–7 retain the original repeal and administration readings.
+Refrigerator safety informed the separation of physical attachment from the actor's conduct and the tests of punishment alternatives. Military rescue informed the separation of the act, later completion and imported statutory findings. Both had two clean model readings at `1a55bdb5`. Author checks only. No lawyer has reviewed this work.
 
-All 11 checks passed with the original contract prefix retained. The record is a finite snapshot. Legacy closed facts remain limited to that fixture. Added observations are open unless explicitly affirmed or denied.
+## Questions for review
 
-Changing `מחוברלכתב(ד,ח)` to `(קיים ב:מסמך (מחוברלכתב(ב,ח)))` failed second0.
-
-Changing `נ <= 1000` to `נ < 1000` failed second3, second5.
+- §3(b). Does loose stamped wax complete the method? Reading the relative clause as modifying only “other material” would allow it. The draft requires attachment of either material to the intended document. “Will be attached” allows later completion without inferring any deadline. Compare the same wax before and after attachment in [attachment.facts](attachment.facts). The scope of a trailing modifier recurs across laws.
+- §§2–3. If authority ends after stamping loose wax for an official document but before attachment, which time controls §2? The draft uses stamping, the act named by §2. An attachment reading would require authority when the wax reaches the document and could also leave a never-attached impression outside §2. In [attachment.facts](attachment.facts) authority ends before attachment. A new stamping on parchment then breaches §2, while the earlier wax stamping remains authorised. This also matters for other acts completed in stages.
