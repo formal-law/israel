@@ -14,13 +14,20 @@ Each author had the text and commencement information. A different agent wrote t
 | [Liability for defective products](../tests/products/REVIEW.md) | 145 | 137 | 0 | 1 | 7 | fbd002e |
 | [Civil Defence §§22C and 24(b)](../tests/il2000278/REVIEW.md) | 64 | 56 | 4 | 1 | 3 | e2feed2 |
 | [Banking Ordinance §11C(a)](../tests/il2000851/REVIEW.md) | 64 | 62 | 0 | 1 | 1 | 0e8cdf5 |
-| Total | 483 | 457 | 6 | 6 | 14 | |
+| [Unjust enrichment](../tests/enrichment/REVIEW.md) | 57 | 57 | 0 | 0 | 0 | d690398 |
+| [Contract for services](../tests/contractor/REVIEW.md) | 65 | 63 | 0 | 0 | 2 | 315d295 |
+| [Agency](../tests/agency/REVIEW.md) | 105 | 104 | 0 | 1 | 0 | 5e1998f |
+| [Equal pay](../tests/equalpay/REVIEW.md) | 111 | 104 | 1 | 0 | 6 | 2f84550 |
+| [Duty to assist](../tests/bystander/REVIEW.md) | 59 | 53 | 0 | 0 | 6 | bffb596 |
+| Total | 880 | 838 | 7 | 7 | 28 | |
 
 The assignment differences concern an unstated date and the identity of the creditor asked about. The four Civil Defence cases omit a trial. Keep the original question, show how it was translated and test both the given facts and the version with an express proceeding. The two rows for selected provisions leave the rest of those laws outside this comparison.
 
+Equal pay 68 asks about a report transmitted to the Commissioner. The original translation records a reporting status on the day of inquiry but omits it on the earlier day of transmission. The engine left the result open. Three other equal pay questions concern an entire appeal period. Checking only its endpoints would have tested a weaker claim.
+
 ## What the independent checks add
 
-An independent reader compared six first-pass translations per row with their questions and input declarations, without the answers, rules or engine results. Two of the 36 needed a closer check. Banking 15 distinguished appointments but left the approved nominee's identity in a comment. The vacancy date could also decide the result. Products 72 tested knowledge of a danger without asking whether the maker had the defence. For both, isolate the issue and check the final consequence with a positive and a negative control.
+Independent readers compared samples of first-pass translations with their questions and input declarations, without the answers, rules or engine results. Two of the first 36 needed a closer check. Banking 15 distinguished appointments but left the approved nominee's identity in a comment. The vacancy date could also decide the result. Products 72 tested knowledge of a danger without asking whether the maker had the defence. For both, isolate the issue and check the final consequence with a positive and a negative control.
 
 To reproduce the draw, take the represented numbers in ascending order in each of the six initial comparisons. Use one Python `random.Random(42)` and call `sample(numbers, 6)` in table order. The sample covers only cases with an initial translation.
 
@@ -33,10 +40,23 @@ To reproduce the draw, take the represented numbers in ascending order in each o
 | il2000278 | 1, 11, 52, 55, 59, 64 |
 | il2000851 | 11, 15, 19, 23, 29, 46 |
 
+The second reader restarted the generator with the same seed and drew eight cases in each of four more laws. In contractor 7 the date of the promised service appeared only as the inquiry date. In equal pay 87 the payment date was available to the engine but lacked a link to the judgment. Check the legal role of each date, including when the expected answer and the engine agree.
+
+| Test folder | Questions |
+| --- | --- |
+| enrichment | 2, 8, 9, 15, 16, 18, 41, 48 |
+| contractor | 7, 8, 36, 39, 45, 49, 60, 65 |
+| agency | 4, 5, 12, 28, 30, 55, 65, 78 |
+| equalpay | 4, 28, 57, 73, 75, 87, 96, 98 |
+
+Separate targeted checks concerned the missing notice deadline in contractor 18, the carrier's maturity and payment in agency 72 and the link between reporting date and payroll year in equal pay 44.
+
 ## Regression examples
 
 * Pregnancy leave matched every scorable case. A reader still constructed a record in which an absence could be debited twice because payroll posted it a day early. Retain a case for each ordering of the debit, absence and inquiry.
 * A lost dog could be sold a second time after the proceeds had already replaced it. Test the effect on the original object when rights or duties pass to another object or person.
+* The lost-property tests at 8bcc8fd detected 47 of 100 sampled deletions. They missed 48 and five variants could not run. New controls at 9360d2c cover recurring finds, deposits and deadlines. The rules changed too, so the old deletion counts cannot be compared directly with a run on this draft.
+* Unjust enrichment matched all 57 questions. An independent reader still found that two people rescued together could each owe the entire cost of a single taxi ride, even after one had reimbursed it. Check obligations again after a payment by someone else.
 * The used-car tests detected 60 of 100 sampled deletions on the rules at 7f84c34. With eight additional records, all 40 misses were detected on the same rules at 89e70ac. A fresh reader still found cases involving information created on a different day and multiple signatures on one contract. The deletion check tests conditions the author included. It cannot reveal every omitted condition.
 
 For current coverage see [revised.json](revised.json) and each title's review. Carry a confirmed issue into an executable test, preserve a plausible alternative in the review, and reset the run of clean readings after a material repair. Only count a clean reading for the version actually examined. Compare all editions and rerun tests that use the title, even from a different test folder.
