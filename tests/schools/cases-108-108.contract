@@ -1,2 +1,2 @@
 define case1()
-  under "108 Does the separate prohibition remain in force under section 5?" if נשמרים_דינים_אחרים(@2012051510)
+  under "108 Does the separate prohibition remain in force under section 5?" if נשמרת_הוראה_חיצונית(@נור_108,@תצוגה_108,@2012051510,@איסור)

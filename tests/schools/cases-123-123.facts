@@ -5,6 +5,14 @@
 # A single date choice links the request, issue and reasons on the alternative 15 Sivan dates.
 משתנה פנה(נור_123,היתר_123,2012060410) = early123
 כן לעניין_מסוים(היתר_123,עניין_123)
+# The question stipulates a section 4 approval. Use a proposed display at Cedar
+# to specify its scope, after any possible issue instant. No actual use is inferred.
+כן רשמי_לפי_חוק_לימוד_חובה(ארז_123,2013052411)
+כן בשטח_המוסד(עניין_123,ארז_123,2013052411)
+כן מוכר_נכס_דרך_עיסוק(דיו_123,2013052411)
+כן מטעם(עניין_123,דיו_123)
+כן פרסומת_רגילה(כרזה_123)
+כן הצגה(עניין_123,כרזה_123)
 כן מנכל_משרד_החינוך(מנכל_123,2012060510)
 משתנה העניק(מנכל_123,היתר_123,2012060510) = early123
 משתנה נרשמו_טעמים(היתר_123,2012060510) = early123

@@ -1,2 +1,2 @@
 define case1()
-  under "121 (disputed) Must that report cover the approval issued at 09:00 on the reporting day?" if not (not דיווח_מספיק_עד(@דוח_121,@5774,@2013110412))
+  under "121 (disputed) Must that report cover the approval issued at 09:00 on the reporting day?" if not (נדרש_בדוח_בעת_המסירה(@היתר_121,@דוח_121,@5774,@2013110412))

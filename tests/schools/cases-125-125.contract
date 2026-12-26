@@ -1,0 +1,2 @@
+define case1()
+  under "125 Does section 7 require the Minister of Education to make regulations?" if not (מעמד_התקנת_תקנות(@שר_125,@2012051510,@חיוב))

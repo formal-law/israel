@@ -1,0 +1,2 @@
+define case1()
+  under "82 Does section 4 require the Director-General to approve the display on Noor's request?" if not (מעמד_מתן_אישור(@מנכל_82,@היתר_82,@2012050310,@חיוב))

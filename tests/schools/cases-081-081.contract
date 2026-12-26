@@ -1,2 +1,2 @@
 define case1()
-  under "81 Does the other law's duty of confidentiality towards Dana remain in force under section 3?" if נשמרת_חובת_סודיות_לפי_דין_אחר(@2012051510)
+  under "81 Does the other law's duty of confidentiality towards Dana remain in force under section 3?" if סודיות_כלפי_נמען_נשמרת(@מירה_81,@כתובת_81,@דנה_81,@2012051510)

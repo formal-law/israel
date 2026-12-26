@@ -4,12 +4,19 @@
 # For annual reporting, an unspecified section 4 approval concerns one particular matter.
 כן פנה(נור_122,היתר_122,2013110310)
 כן לעניין_מסוים(היתר_122,עניין_122)
+# The question stipulates a section 4 approval. Use a proposed display at Cedar
+# to specify its scope, after any possible issue instant. No actual use is inferred.
+כן רשמי_לפי_חוק_לימוד_חובה(ארז_122,2013110415)
+כן בשטח_המוסד(עניין_122,ארז_122,2013110415)
+כן מוכר_נכס_דרך_עיסוק(דיו_122,2013110415)
+כן מטעם(עניין_122,דיו_122)
+כן פרסומת_רגילה(כרזה_122)
+כן הצגה(עניין_122,כרזה_122)
 כן מנכל_משרד_החינוך(מנכל_122,2013110412)
 כן העניק(מנכל_122,היתר_122,2013110412)
 כן נרשמו_טעמים(היתר_122,2013110412)
 כן מנכל_משרד_החינוך(מנכל_122,2013110409)
 כן דוח_לשנה(דוח_122,5774)
 כן נמסר_דוח(מנכל_122,דוח_122,ועדת_החינוך_התרבות_והספורט,2013110409)
-# With a proper delivery and only this one omitted grant, test whether its omission makes the report insufficient at delivery.
 לא נכלל_בדוח(היתר_122,דוח_122)
-? not דיווח_מספיק_עד(@דוח_122,@5774,@2013110409)
+? נדרש_בדוח_בעת_המסירה(@היתר_122,@דוח_122,@5774,@2013110409)
