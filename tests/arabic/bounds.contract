@@ -1,0 +1,8 @@
+define case1()
+  under "A late government appointment and both roster boundaries" if הרכב_ראשון(@קבוצה,@2008010200) and גבולות_ההרכב(@2010010100)
+define case2()
+  under "A late government appointment and both roster boundaries (2)" if not (מינוי_ראשון_בזמן(@קבוצה,@2008010200) or גבולות_ההרכב(@2010010101) or גבולות_ההרכב(@2010010200))
+define case3()
+  under "A late government appointment and both roster boundaries (3)" if not (מקום_לתוספת_שנתית(@2010,@2010010100))
+define case4()
+  under "A late government appointment and both roster boundaries (4)" if מקום_לתוספת_שנתית(@2010,@2010010200)

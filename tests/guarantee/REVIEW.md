@@ -1,74 +1,76 @@
-# חוק הערבות
+# Guarantee Law 1967
 
-Current consolidation only. Text adapted from [Hebrew Wikisource
-contributors](https://he.wikisource.org/w/index.php?oldid=2935261)
+This is a first approximation of the supplied consolidation by a language model.
+The eight records are author checks only. No lawyer has checked this reading.
+
+Text adapted from [Hebrew Wikisource contributors](https://he.wikisource.org/w/index.php?oldid=2935261)
 ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)) via
 [Open Statute Book](https://github.com/sefer-hachukim/laws/blob/714bd03fb8789e3d4cb096028027253a88a6d5e9/laws/2000489-חוק-הערבות-התשכז-1967.md).
-Removed amendment labels, secondary references and stale 2014 illustrations
-of indexed limits. Use §19 statutory amounts only with §20 adjustments.
-
-[Gazette 3117, §24](https://fs.knesset.gov.il/25/law/25_lsr_3568695.pdf#page=17)
-changes §9. This is the same publication as Sale and Remedies. Merge excerpts
-in section order and retain §116 once. The [deferral order](https://www.gov.il/BlobFolder/legalinfo/standards_law/he/laws_standards-law_law11484.pdf#page=2)
-moves the effective date to 1 January 2025. The interest tests use ordinary
-accrual dates only. Review §117 separately for outstanding balances and orders.
-No accrued amount, compounding or index series is calculated.
+The transcription removed amendment labels, secondary references and stale 2014 indexed examples.
 
 [1997 amendment §2](https://fs.knesset.gov.il/14/law/14_lsr_211444.PDF)
-points to 1 June 1998, after six months from 14 November 1997.
-We apply the revised chapter from that day. Review the boundary and earlier
-guarantees separately. Earlier chapter B rights are outside this reading.
+is read to apply the supplied Chapter B from 1 June 1998, following six months
+from 14 November 1997. Check this boundary and older contracts separately.
+[Gazette 3117 §24](https://fs.knesset.gov.il/25/law/25_lsr_3568695.pdf#page=17)
+amends §9. Under §116 and the cited [deferral order](https://www.gov.il/BlobFolder/legalinfo/standards_law/he/laws_standards-law_law11484.pdf#page=2)
+the ordinary interest rule changes on 1 January 2025. The amendment is shared with
+Sale and Remedies. Keep §116 once when merging excerpts. The model does not resolve
+§117 balances crossing commencement, earlier decisions or pending proceedings.
 
-Each case identifies one guarantor, one obligation and the affected portion
-of the debt. Closed omissions are stipulations. Supply the applicable indexed
-thresholds, allocation across all guarantors, interest differential in
-percentage points, notice deadlines, court findings and applicable exemptions.
-Missing thresholds cannot establish lack of protection. Illustrative amounts
-are synthetic. Disclosure failures are measured at the times prescribed by
-§22. Test each item independently against proven knowledge. A procedural
-bar does not settle the existence or extent of liability. Review overlapping
-releases, election of remedies, variable rates, the regulations under §34,
-and interactions between the §8 demand and the broader §27 collection bar.
+## Reading and limits
 
-### Second review, expectations before implementation
+At revision `1a55bdb5`, refrigerator safety informed the separation of delivery,
+recipient and resulting state. Military rescue informed the treatment of several
+participants, a later loss and the distinction between authority and exercise.
+Both examples had two clean model readings.
 
-Under §§1–3 a promise or agreement by another guarantor or for another
-creditor cannot form this guarantee. Under §15 a written cancellation by
-the guarantor to that creditor for that debt before creation gives rise
-to compensation for resulting creditor loss. A different recipient, debt
-or sender or a delivery at creation must fail. Consenting debtors suffering
-loss from omitted advance notice have a separate remedy. Timely notice to
-someone else cannot defeat it. An unresolved loss should remain unresolved.
-The chapter B start includes 19980601. Full-rate accrual excludes 20250101.
-Housing protection extends through the indexed ceiling. At equal share
-the strict §29(c) reduction does not operate.
+Give successive acts distinct ordered moments, even on the same day. Closed
+registers are exhaustive, including exceptions, consent, acts and details known
+or ascertainable for future debts. Mark disputed entries as varying. Use one
+debtor and creditor per obligation and one guarantor per undertaking. A joint
+instrument needs separate entries. Supply consistent facts for a creditor on
+all its debts. Transfers of parties and mixed defects need separate review.
 
-Further expectations from §§3 and 29. A private undertaking can be made
-by notice to the correct creditor in the absence of agreement. An authority
-order instead requires delivery of the instrument to the authority.
-A single guarantor has no §29 allocation even when a hypothetical share
-is given. Another borrower's consent or loss does not establish §15(b).
+- §§1–3, 14–17 distinguish agreement, notice and ordered delivery. Identify the
+  first guarantee and its obligation separately for a second guarantee. Give
+  validity at each relevant moment. Future cancellation and damage from lack of
+  warning are separate. An isolated capacity or representation defect leads to
+  indemnity without §§9, 11 or 12.
+- §§4–8, 13, 21, 29–30 compare a proposed principal amount with the current
+  balance, increases, agreed limits and equal shares. Supply a balance already
+  reflecting reductions. Test ancillary sums, defences, limitation and partial
+  releases separately. Combining losses, amortising increases and reconciling
+  several elections remain outside this calculation.
+- §§9–12 cover recourse per payment, reasonable expenses, interest from each
+  outlay, pre-performance remedies and transfer on completion. Split payments
+  into portions for defences. Supply reasonableness and prejudice to the creditor.
+  No interest amounts, compounding or later recovery ledger are calculated.
+- §§18–24 use comparable CPI values including July 1997 and the last publication
+  strictly before the applicable update. Confirm coverage. Missing index evidence
+  leaves protection open. The cumulative ratio assumes no intermediate rounding
+  or floor on decreases. Tests use synthetic figures. Correct disclosure, changes
+  before signature, proof of knowledge and copies are tracked separately.
+- §§25–28 distinguish permitted additions, acceleration and procedural barriers.
+  Supply current rates in whole percentage points, regulatory facts and official
+  findings. The tests cover a reply on day 15, security after death, exhaustion,
+  joinder and collection after partial payment. A missing procedural bar alone
+  establishes no liability. Late replies and defective notice content need review.
+- §§31–34 cover priority, invalid terms, preservation of other law and powers
+  for a proposed regulation. External enactments and actual regulations are
+  outside the record.
 
-Verified 29 contracts including the 15 unchanged originals with the default
-engine. The new §§1, 3, 9 and 15 relations follow the chosen guarantor
-and debt, its creditor and borrower. A case is one undertaking in a
-separate factual scenario. Role names and debt examples repeat across
-alternative scenarios. The written delivery tuple records the act, with
-ordered instants relative to creation. The timeline is complete through
-delivery. A future guarantee may have been cancelled before eventual
-creation. A loss on the disputed record is open and loss() checks both
-completions. The other registers are exhaustive for these tests. Contrary
-claims of harm cannot substitute for missing statutory prerequisites.
-Section 29(c) now requires multiple guarantors. Amounts 500 and 501 test
-the supplied indexed housing limit through §27 setoff.
+## Questions for review
 
-Scratch mutations substituting bank B for the recipient failed recipient(),
-and admitting simultaneous creation failed creation(). Excluding the
-first chapter B day or the exact housing ceiling failed ceiling(). Including
-20250101 at the full rate failed interest(). Including equality under
-§29(c) failed share(). The existing observations on valid debt, authority
-delivery, reasonableness and causation remain supplied. The record assumes
-one creditor and one debtor per debt and distinct roles. Joint creditors,
-calculation of indexed limits or shares, and migration of remaining
-case-level provisions including §§4–8, 10–14 and chapter B disclosures
-and enforcement to separate events are outside this review.
+1. Under §§19–20 a guarantee exceeds the indexed ceiling by one shekel and
+   falls below the next ceiling. [Protection](protection.facts) keeps the
+   position disclosed at formation under §22(b)(1). Reassessment when collecting
+   would bar setoff. Check when indexed classifications attach in comparable laws.
+2. Under §§25–26 a complete registered notice goes to the supplied address on
+   day 90 and arrives on day 91. [Notices](notices.facts) uses dispatch for
+   §26(a). A receipt rule could release the guarantor to the extent of loss.
+   The express receipt clocks give day 107 for default interest. Distinguish
+   sending from receipt in other statutory deadlines too.
+3. Under §29 three guarantors cover 120,000 and one is exempt under §23.
+   [Enforcement](enforcement.facts) counts all three, giving the first a
+   ceiling of 40,000. Counting only collectible guarantees gives 60,000.
+   Check whether an exemption changes membership in a statutory allocation.
