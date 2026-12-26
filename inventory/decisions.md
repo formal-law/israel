@@ -76,6 +76,10 @@ including where they differ from a provisional recommendation. These are languag
 | Sale proceeds, recovery, dates and temporary terms | [Permissions and temporary arrangements](questions/powers.md) |
 | Competing priorities, conduct dates and new exceptions | [Allocation, exclusions and enforcement](questions/limits.md) |
 | The effect of a new restriction on an existing act or role | [Basic laws, identity and tenders](questions/named.md) |
+| What changes at election, appointment or replacement | [Judicial selection and powers](questions/bench.md) |
+| Conflicts between line items, summaries and statutory totals | [The 2024 and 2026 budgets](questions/ceilings.md) |
+| Household priority, notice and calendar changes | [Support and health](questions/assistance.md) |
+| An earlier transaction, an amended threshold or a later remedy | [Rentals, transport and transactions](questions/transport.md) |
 
 ## Three comparisons with the preceding rules
 
@@ -229,6 +233,12 @@ These targeted examples cannot estimate accuracy across the lawbook.
 | [Basic Law on the President](../tests/il2000050/REVIEW.md) | 26 | 5 | 54 | 20 | 3 |
 | [Beverage deposits, §§6, 7 and 22 only](../tests/il2000493/REVIEW.md) | 13 | 1 | 32 | 12 | 1 |
 | [Daily meal for pupils](../tests/il2000105/REVIEW.md) | 15 | 1 | 48 | 14 | 7 |
+| [Family courts](../tests/il2000119/REVIEW.md) | 31 | 11 | 36 | 13 | 4 |
+
+In the family courts sample, ten differences cleared, three persisted and one new answer
+remained open. Supplying evidence of attendance at the relevant referral and of the absence
+of another court's reserved power resolved two questions in separate controls. Two readings
+remain disputed, concerning concurrent jurisdiction and a written waiver for future material.
 
 The school meal sample cleared eight differences. Six persisted and one new difference appeared.
 Two competing rate orders had no dates, so either could be the later one. The draft leaves
