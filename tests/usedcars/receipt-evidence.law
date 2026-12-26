@@ -1,0 +1,35 @@
+# Written by tools/cases.py from receipt-evidence.facts. Change that file.
+סוג אדם = buyer, shop, company
+סוג טופס = אין
+סוג מבחן = אין
+סוג מידע = photo, report
+סוג עסקה = אין
+סוג פגיעה = אין
+סוג קילומטרים = אין
+סוג רגע = 1
+סוג רכב = car
+סוג שנים = 7
+סוג תאריך = 20100101, 20180101, 20171231, 20180102, 20241231, 20250101
+סוג תקנות = אין
+סוג תשלום = אין
+
+# 2(a),3(a) An audit establishes recent receipt although the garage has lost the photograph
+כן יום_המועד(1,20100101)
+כן נרשם_לפי_פקודת_התעבורה(car,1)
+כן ניתן_רישיון_רכב(car,1)
+כן רכש(buyer,car,1)
+כן מוסך(shop)
+כן תוקן_או_טופל(car,shop,1)
+כן מעיד_על_מצב(photo,car)
+כן ממצא_גיל(shop,photo,20180101,פחות_משבע_שנים)
+
+# 2(a),3(b) The insurer finds its copy later without receiving a new one
+כן מבטח_לפי_חוק_הפיקוח(company)
+כן ביטח(company,car,1)
+כן פירוט_נזק_או_ירידת_ערך(report,car)
+כן ממצא_גיל(company,report,20180101,פחות_משבע_שנים)
+כן מחזיק(company,report,20250101)
+
+# 3(a),3(b) Each item fits both categories but there is no evidence that the other provider received it
+כן מעיד_על_מצב(report,car)
+כן פירוט_נזק_או_ירידת_ערך(photo,car)

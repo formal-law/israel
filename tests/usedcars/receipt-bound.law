@@ -1,0 +1,33 @@
+# Written by tools/cases.py from receipt-bound.facts. Change that file.
+סוג אדם = company, shop
+סוג טופס = אין
+סוג מבחן = אין
+סוג מידע = report, inspection, advice
+סוג עסקה = אין
+סוג פגיעה = אין
+סוג קילומטרים = אין
+סוג רגע = 1
+סוג רכב = car
+סוג שנים = 7
+סוג תאריך = 20100101, 20250101, 20190101, 20171231, 20180101, 20241231, 20250102, 20200101, 20140101
+סוג תקנות = אין
+סוג תשלום = אין
+
+# 3(b) The insurer had received the report at least seven years before the finding in 2025
+כן יום_המועד(1,20100101)
+כן מבטח_לפי_חוק_הפיקוח(company)
+כן ביטח(company,car,1)
+כן סכום_תגמולים(report,car)
+כן ממצא_גיל(company,report,20250101,שבע_שנים_לפחות)
+כן נוצר(report,company,20190101)
+
+# 3(a) Receipt of a report about the garage's own repair is recent even though the repair is old
+כן מוסך(shop)
+כן תוקן_או_טופל(car,shop,1)
+כן על_תיקון_או_טיפול(inspection,car,shop,1)
+כן ממצא_גיל(shop,inspection,20180101,פחות_משבע_שנים)
+
+# 3(b) The latest possible receipt day is absent from the record and still precedes the reprint
+כן סכום_תגמולים(advice,car)
+כן ממצא_גיל(company,advice,20200101,שבע_שנים_לפחות)
+כן נוצר(advice,company,20140101)

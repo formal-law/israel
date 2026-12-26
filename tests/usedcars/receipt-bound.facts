@@ -1,0 +1,31 @@
+## 3(b) The insurer had received the report at least seven years before the finding in 2025
+סוג שנים = 7
+כן יום_המועד(1,20100101)
+כן מבטח_לפי_חוק_הפיקוח(company)
+כן ביטח(company,car,1)
+כן סכום_תגמולים(report,car)
+כן ממצא_גיל(company,report,20250101,שבע_שנים_לפחות)
+כן נוצר(report,company,20190101)
+? no: המידע_היה_אצלו(@company,@report,@20171231)
+? yes: המידע_היה_אצלו(@company,@report,@20180101)
+? open: עדיין_חייב_לשמור(@company,@report,@20180101)
+? no: נוצר_מידע_חדש(@report,@company,@20190101)
+? open: עדיין_חייב_לשמור(@company,@report,@20241231)
+? no: עדיין_חייב_לשמור(@company,@report,@20250101)
+? no: עדיין_חייב_לשמור(@company,@report,@20250102)
+
+## 3(a) Receipt of a report about the garage's own repair is recent even though the repair is old
+כן מוסך(shop)
+כן תוקן_או_טופל(car,shop,1)
+כן על_תיקון_או_טיפול(inspection,car,shop,1)
+כן ממצא_גיל(shop,inspection,20180101,פחות_משבע_שנים)
+? yes: עדיין_חייב_לשמור(@shop,@inspection,@20180101)
+? open: עדיין_חייב_לשמור(@shop,@inspection,@20190101)
+? no: עדיין_חייב_לשמור(@shop,@inspection,@20250101)
+
+## 3(b) The latest possible receipt day is absent from the record and still precedes the reprint
+כן סכום_תגמולים(advice,car)
+כן ממצא_גיל(company,advice,20200101,שבע_שנים_לפחות)
+כן נוצר(advice,company,20140101)
+? no: נוצר_מידע_חדש(@advice,@company,@20140101)
+? no: עדיין_חייב_לשמור(@company,@advice,@20200101)

@@ -1,0 +1,35 @@
+# Written by tools/cases.py from renewed.facts. Change that file.
+סוג אדם = company, shop
+סוג טופס = אין
+סוג מבחן = אין
+סוג מידע = report, invoice, photo
+סוג עסקה = אין
+סוג פגיעה = אין
+סוג קילומטרים = אין
+סוג רגע = 1
+סוג רכב = car
+סוג שנים = 7
+סוג תאריך = 20100101, 20180101, 20170101, 20180102, 20250101, 20190101, 20160101, 20190102
+סוג תקנות = אין
+סוג תשלום = אין
+
+# 3(b) Receipt within the past seven years concerns information the insurer first created in 2010
+כן יום_המועד(1,20100101)
+כן מבטח_לפי_חוק_הפיקוח(company)
+כן ביטח(company,car,1)
+כן סכום_תגמולים(report,car)
+כן נוצר(report,company,20100101)
+כן ממצא_גיל(company,report,20180101,פחות_משבע_שנים)
+
+# 3(a) Receipt within the past seven years concerns the shop's old invoice
+כן מוסך(shop)
+כן תוקן_או_טופל(car,shop,1)
+כן על_תיקון_או_טיפול(invoice,car,shop,1)
+כן נוצר(invoice,shop,20100101)
+כן ממצא_גיל(shop,invoice,20180101,פחות_משבע_שנים)
+
+# 3(a) A recent receipt cannot belong to the same period as the garage's old copy
+כן מעיד_על_מצב(photo,car)
+כן מחזיק(shop,photo,20100101)
+כן ממצא_גיל(shop,photo,20180101,פחות_משבע_שנים)
+כן ממצא_גיל(shop,photo,20190101,פחות_משבע_שנים)
