@@ -23,10 +23,3 @@
 ? no: הפטר(@specific,@p,@1970010101) or הפטר(@other,@p,@1970010101)
 ? no: תחולה(@specific,@פירעון,@1970010100)
 ? yes: תחולה(@specific,@שימור,@1970010100)
-
-## External decision on assignability remains unsettled
-כן עסקת_זכות(external,right,A,B)
-כן בוצעה_פעולת_המחאה(external,1970010100)
-כן דין_מיוחד(external,עבירות)
-? no: זכות_עבירה(@external,@1970010100)
-? open: שימור_הזכות(@external,@1970010100)

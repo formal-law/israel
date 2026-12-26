@@ -1,0 +1,4 @@
+define case1()
+  under "External decision on assignability remains unsettled" if not (זכות_עבירה(@external,@1970010100))
+define case2()
+  under "External decision on assignability remains unsettled (2)" if across some record (שימור_הזכות(@external,@1970010100)) and across some record (not (שימור_הזכות(@external,@1970010100)))

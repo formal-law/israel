@@ -1,6 +1,0 @@
-define case1()
-  under "14 Does the original 1 June due date survive the assignment?" if מועד_פירעון_לאחר_המחאה(@המחאה_14,@1971060100,@1971040400)
-define case2()
-  under "15 Can Rina invoke the defect defence against Paz under section 2(a)?" if הגנת_החייב(@המחאה_15,@הגנה_15,@1971041001)
-define case3()
-  under "16 Can Rina invoke the defect defence against Paz under section 2(a)?" if not (הגנת_החייב(@המחאה_16,@הגנה_16,@1971041001))

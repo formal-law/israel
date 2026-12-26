@@ -1,0 +1,33 @@
+# Written by tools/cases.py from successors.facts. Change that file.
+סוג אדם = A, D, B, C, F
+סוג הוצאה = אין
+סוג המחאה = first, second, third
+סוג חלק = אין
+סוג טענה = old, late
+סוג כסף = 0
+סוג מועד = 2024010101, 2024010100, 2024010103, 2024010102, 2024010104
+סוג מושא = d
+סוג נלווית = אין
+סוג פעולה = אין
+סוג תשלום = wrong
+
+# Defenses survive an onward assignment of the same right
+כן נושה_של(d,A)
+כן חייב_של(d,D)
+כן עסקת_זכות(first,d,A,B)
+כן בוצעה_פעולת_המחאה(first,2024010101)
+כן טענת(old,D,A)
+כן קמה_טענה(old,d,2024010100)
+כן טענת(late,D,A)
+כן קמה_טענה(late,d,2024010103)
+כן הודיע(A,D,first,2024010102)
+כן עסקת_זכות(second,d,B,C)
+כן בוצעה_פעולת_המחאה(second,2024010103)
+כן הודיע(B,D,second,2024010104)
+
+# A stranger cannot convey the same debt
+כן עסקת_זכות(third,d,F,A)
+כן בוצעה_פעולת_המחאה(third,2024010103)
+כן הודיע(F,D,third,2024010103)
+כן שילם(wrong,D,A,2024010104)
+כן לפירעון(wrong,d)

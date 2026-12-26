@@ -1,0 +1,4 @@
+define case1()
+  under "70 Does section 8 extinguish the charge on Maya's tractor?" if not (הפקעת_בטוחה(@המחאה_70,@טרקטור_70,@1971110200))
+define case2()
+  under "71 Does assignment of the rent debt extinguish the tractor charge?" if not (הפקעת_בטוחה(@המחאה_71,@טרקטור_71,@1971110200))

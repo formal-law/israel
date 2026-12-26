@@ -40,6 +40,7 @@
 ## Payment and defenses
 כן שילם(p,D,Y,1972072001)
 כן לפירעון(p,loan)
+כן תשלום_על_חשבון(p,two)
 כן טענת(defense,D,L)
 כן קמה_טענה(defense,loan,1972072000)
 ? yes: הפטר(@two,@p,@1972072001) and הגנת_החייב(@two,@defense,@1972072000)

@@ -1,0 +1,8 @@
+define case1()
+  under "A new creditor assigns the same right twice" if זכות_בידי_הנמחה(@source,@2024010100)
+define case2()
+  under "A new creditor assigns the same right twice (2)" if עדיפות_ראשון(@t,@u,@2024010102)
+define case3()
+  under "A new creditor assigns the same right twice (3)" if עדיפות_שני(@t,@u,@2024010103) and זכות_בידי_הנמחה(@u,@2024010103)
+define case4()
+  under "A new creditor assigns the same right twice (4)" if not (זכות_בידי_הנמחה(@source,@2024010103) or זכות_בידי_הנמחה(@t,@2024010103))

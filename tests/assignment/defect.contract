@@ -1,0 +1,6 @@
+define case1()
+  under "Even if transferability is unresolved" if across some record (המחאת_זכות(@s,@2026010103)) and across some record (not (המחאת_זכות(@s,@2026010103)))
+define case2()
+  under "Even if transferability is unresolved (2)" if הפטר(@s,@q,@2026010103)
+define case3()
+  under "Even if transferability is unresolved (3)" if across some record (הפטר(@s,@r,@2026010103)) and across some record (not (הפטר(@s,@r,@2026010103)))

@@ -1,0 +1,18 @@
+# Written by tools/cases.py from undated.facts. Change that file.
+סוג אדם = L, D, B
+סוג הוצאה = אין
+סוג המחאה = unknown
+סוג חלק = x
+סוג טענה = אין
+סוג כסף = 0
+סוג מועד = 1970010100
+סוג מושא = noDate
+סוג נלווית = אין
+סוג פעולה = אין
+סוג תשלום = אין
+
+# No source date, no silent exemption
+כן נושה_של(noDate,L)
+כן חייב_של(noDate,D)
+כן עסקת_זכות(unknown,noDate,L,B)
+כן מקצת(unknown,x)

@@ -1,0 +1,12 @@
+# 72
+# The stated valid assignment is recorded with agreement and creditor approval at the transfer.
+כן נושה_של(חוב_72,עומר_72)
+כן חייב_של(חוב_72,מאיה_72)
+כן עסקת_חבות(המחאה_72,חוב_72,מאיה_72,גיל_72)
+כן הסכימו_להעברת_חבות(מאיה_72,גיל_72,המחאה_72,1971110200)
+כן אישור_הנושה(עומר_72,המחאה_72,1971110200)
+# The pre-existing securities are dated 31 October, before the consent and assignment dates.
+כן ערבות(ערבות_אווה_72,חוב_72,אווה_72,1971103100)
+# 1 November represents any prior consent for the unknown finding.
+משתנה הסכמה_להמחאה(אווה_72,ערבות_אווה_72,המחאה_72,1971110100) = הסכמת_אווה_72
+? הפקעת_בטוחה(@המחאה_72,@ערבות_אווה_72,@1971110200)

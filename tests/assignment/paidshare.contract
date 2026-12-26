@@ -1,0 +1,8 @@
+define case1()
+  under "Payment of one share does not restore the old creditor" if not (נושה_במועד(@u,@A,@2024010102) or נושה_במועד(@u,@A,@2024010103))
+define case2()
+  under "Payment of one share does not restore the old creditor (2)" if נושה_במועד(@u,@B,@2024010103) and המחאת_חבות(@u,@2024010103)
+define case3()
+  under "Payment of one share does not restore the old creditor (3)" if not (חבות_במנה(@u,@x,@2024010103))
+define case4()
+  under "Payment of one share does not restore the old creditor (4)" if חבות_במנה(@u,@y,@2024010103)

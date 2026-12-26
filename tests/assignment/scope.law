@@ -1,7 +1,7 @@
 # Written by tools/cases.py from scope.facts. Change that file.
 סוג אדם = A, D, B
 סוג הוצאה = אין
-סוג המחאה = early, note, other, specific, external
+סוג המחאה = early, note, other, specific
 סוג חלק = אין
 סוג טענה = אין
 סוג כסף = 0
@@ -29,8 +29,3 @@
 כן דין_מיוחד(specific,פירעון)
 כן שילם(p,D,A,1970010101)
 כן לפירעון(p,right)
-
-# External decision on assignability remains unsettled
-כן עסקת_זכות(external,right,A,B)
-כן בוצעה_פעולת_המחאה(external,1970010100)
-כן דין_מיוחד(external,עבירות)

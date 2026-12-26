@@ -1,0 +1,6 @@
+define case1()
+  under "A defense arises between the two transfers before the debtor knows either" if הגנת_חייב_זה(@u,@offset,@D,@2024010105)
+define case2()
+  under "A defense arises between the two transfers before the debtor knows either (2)" if not (הגנת_חייב_זה(@u,@late,@D,@2024010105))
+define case3()
+  under "A defense arises between the two transfers before the debtor knows either (3)" if not (הגנת_חייב_זה(@t,@offset,@D,@2024010105))

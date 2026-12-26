@@ -1,0 +1,8 @@
+define case1()
+  under "A rival takes priority over the source of the onward transfer" if זכות_בידי_הנמחה(@u,@2024010102)
+define case2()
+  under "A rival takes priority over the source of the onward transfer (2)" if not (זכות_בידי_הנמחה(@v,@2024010102))
+define case3()
+  under "A rival takes priority over the source of the onward transfer (3)" if עדיפות_שני(@t,@v,@2024010103) and זכות_בידי_הנמחה(@v,@2024010103)
+define case4()
+  under "A rival takes priority over the source of the onward transfer (4)" if not (זכות_בידי_הנמחה(@u,@2024010103) or זכות_בידי_הנמחה(@t,@2024010103))

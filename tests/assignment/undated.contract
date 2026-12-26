@@ -1,0 +1,4 @@
+define case1()
+  under "No source date, no silent exemption" if across some record (נדרשת_הסכמה(@unknown,@1970010100)) and across some record (not (נדרשת_הסכמה(@unknown,@1970010100)))
+define case2()
+  under "No source date, no silent exemption (2)" if across some record (זכות_עבירה(@unknown,@1970010100)) and across some record (not (זכות_עבירה(@unknown,@1970010100)))

@@ -1,0 +1,8 @@
+define case1()
+  under "Reacquisition starts a new sequence" if זכות_בידי_הנמחה(@t,@2024010100) and זכות_בידי_הנמחה(@back,@2024010101)
+define case2()
+  under "Reacquisition starts a new sequence (2)" if not (מתחרות(@t,@u,@2024010102))
+define case3()
+  under "Reacquisition starts a new sequence (3)" if זכות_בידי_הנמחה(@u,@2024010102)
+define case4()
+  under "Reacquisition starts a new sequence (4)" if not (זכות_בידי_הנמחה(@back,@2024010102) or זכות_בידי_הנמחה(@t,@2024010102))

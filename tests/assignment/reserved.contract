@@ -1,0 +1,6 @@
+define case1()
+  under "Only the accessory already conveyed can pass on" if not (הכללת_נלווית(@t,@g,@2024010101) or הכללת_נלווית(@u,@g,@2024010102))
+define case2()
+  under "Only the accessory already conveyed can pass on (2)" if הכללת_נלווית(@t,@h,@2024010101) and הכללת_נלווית(@u,@h,@2024010102)
+define case3()
+  under "The original parties barred a particular onward transfer" if not (זכות_עבירה(@v,@2024010102) or זכות_בידי_הנמחה(@v,@2024010102))

@@ -1,0 +1,2 @@
+define case1()
+  under "Earlier transaction is known to be ineffective" if בעל_זכות_מכוח_ההמחאה(@w,@C,@1970010101)

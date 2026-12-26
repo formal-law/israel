@@ -1,0 +1,8 @@
+define case1()
+  under "Former title controls whose approval counts" if not (המחאת_חבות(@t,@1970010101))
+define case2()
+  under "Former title controls whose approval counts (2)" if מועד_המחאת_חבות(@t,@1970010102)
+define case3()
+  under "Consent cannot complete an expired act" if הסכמת_החייב(@late,@1970010102)
+define case4()
+  under "Consent cannot complete an expired act (2)" if not (המחאת_זכות(@late,@1970010102))

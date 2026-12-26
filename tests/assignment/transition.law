@@ -1,12 +1,12 @@
 # Written by tools/cases.py from transition.facts. Change that file.
 סוג אדם = L, D, B
 סוג הוצאה = cost
-סוג המחאה = split, all, edge, unknown
-סוג חלק = part, x
+סוג המחאה = split, all, edge
+סוג חלק = part
 סוג טענה = אין
 סוג כסף = 0
 סוג מועד = 1969123199, 1970010100, 1970010101
-סוג מושא = earlier, onDay, noDate
+סוג מושא = earlier, onDay
 סוג נלווית = אין
 סוג פעולה = אין
 סוג תשלום = אין
@@ -33,9 +33,3 @@
 כן בוצעה_פעולת_המחאה(edge,1970010100)
 כן הוציא(cost,B,1970010101)
 כן עקב_הפיצול(cost,edge)
-
-# No source date, no silent exemption
-כן נושה_של(noDate,L)
-כן חייב_של(noDate,D)
-כן עסקת_זכות(unknown,noDate,L,B)
-כן מקצת(unknown,x)

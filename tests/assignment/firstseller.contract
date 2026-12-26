@@ -1,0 +1,8 @@
+define case1()
+  under "Payment to the original assignor before either notice" if הפטר(@t,@p,@2024010102) and סולקה_מנה(@d,@x,@2024010102)
+define case2()
+  under "Payment to the original assignor before either notice (2)" if not (הפטר(@t,@q,@2024010104) or נפרע_במלואו(@d,@2024010104))
+define case3()
+  under "Payment to the original assignor before either notice (3)" if not (נותרה_מנה(@u,@x,@2024010105))
+define case4()
+  under "Payment to the original assignor before either notice (4)" if נותרה_מנה(@u,@y,@2024010105)

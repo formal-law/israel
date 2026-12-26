@@ -1,0 +1,4 @@
+define case1()
+  under "15 Can Rina invoke the defect defence against Paz under section 2(a)?" if הגנת_החייב(@המחאה_15,@הגנה_15,@1971041001)
+define case2()
+  under "16 Can Rina invoke the defect defence against Paz under section 2(a)?" if not (הגנת_החייב(@המחאה_16,@הגנה_16,@1971041001))

@@ -1,0 +1,6 @@
+define case1()
+  under "Special law permits transfer but the record does not state whether consent is needed" if across some record (שימור_החבות(@t,@2024010101)) and across some record (not (שימור_החבות(@t,@2024010101)))
+define case2()
+  under "Express waiver" if שימור_החבות(@u,@2024010101)
+define case3()
+  under "Consent still required" if not (שימור_החבות(@v,@2024010101))

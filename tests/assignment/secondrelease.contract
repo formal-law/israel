@@ -1,0 +1,8 @@
+define case1()
+  under "Only surviving security can expire at the second substitution" if הפקעת_בטוחה(@t,@g,@2024010101)
+define case2()
+  under "Only surviving security can expire at the second substitution (2)" if not (הפקעת_בטוחה(@t,@h,@2024010101))
+define case3()
+  under "Only surviving security can expire at the second substitution (3)" if not (פקעה_בהמחאה(@u,@g,@2024010102))
+define case4()
+  under "Only surviving security can expire at the second substitution (4)" if פקעה_בהמחאה(@u,@h,@2024010102)

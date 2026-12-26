@@ -1,0 +1,6 @@
+define case1()
+  under "The new debtor takes over two defenses against different creditors" if הגנת_הנמחה(@sub,@first,@2024010102) and הגנת_הנמחה(@sub,@second,@2024010102)
+define case2()
+  under "The new debtor takes over two defenses against different creditors (2)" if הגנת_חייב_זה(@u,@second,@C,@2024010103)
+define case3()
+  under "The new debtor takes over two defenses against different creditors (3)" if not (הגנת_חייב_זה(@u,@first,@C,@2024010103))

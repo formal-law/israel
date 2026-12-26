@@ -1,0 +1,6 @@
+define case1()
+  under "Priority on the same share after a substitution" if עדיפות_שני(@t,@u,@2024010101) and המחאת_חבות(@sub,@2024010102)
+define case2()
+  under "Priority on the same share after a substitution (2)" if זכות_בידי_הנמחה(@u,@2024010103) and עדיפות_שני(@t,@u,@2024010104)
+define case3()
+  under "Priority on the same share after a substitution (3)" if not (זכות_בידי_הנמחה(@t,@2024010104))

@@ -1,0 +1,4 @@
+define case1()
+  under "External priority supplied explicitly" if בעל_זכות_מכוח_ההמחאה(@n,@C,@2024010102)
+define case2()
+  under "External priority supplied explicitly (2)" if not (בעל_זכות_מכוח_ההמחאה(@m,@B,@2024010102))

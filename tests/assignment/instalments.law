@@ -1,0 +1,41 @@
+# Written by tools/cases.py from instalments.facts. Change that file.
+סוג אדם = A, D, B, C
+סוג הוצאה = אין
+סוג המחאה = t, u
+סוג חלק = x, y
+סוג טענה = אין
+סוג כסף = 0
+סוג מועד = 2020010100, 2024010100, 2024010101, 2024010102, 2024010103, 2024010104, 2024010105
+סוג מושא = d
+סוג נלווית = אין
+סוג פעולה = אין
+סוג תשלום = maybe, other, p, duplicate, balance
+
+# One debit without allocation, one explicitly outside and one paying off the slice
+כן נושה_של(d,A)
+כן חייב_של(d,D)
+כן מנות_המושא(d,x)
+כן מנות_המושא(d,y)
+כן נוצר_החיוב(d,2020010100)
+כן עסקת_זכות(t,d,A,B)
+כן מקצת(t,x)
+כן בוצעה_פעולת_המחאה(t,2024010100)
+כן שילם(maybe,D,A,2024010101)
+כן לפירעון(maybe,d)
+כן שילם(other,D,A,2024010101)
+כן לפירעון(other,d)
+לא תשלום_על_חשבון(other,t)
+כן שילם(p,D,A,2024010102)
+כן לפירעון(p,d)
+כן פרע_חלק(p,x)
+
+# Later payments under the sale of the whole outstanding right
+כן עסקת_זכות(u,d,A,C)
+כן בוצעה_פעולת_המחאה(u,2024010103)
+כן הודיע(A,D,u,2024010103)
+כן שילם(duplicate,D,C,2024010104)
+כן לפירעון(duplicate,d)
+כן פרע_חלק(duplicate,x)
+כן שילם(balance,D,C,2024010105)
+כן לפירעון(balance,d)
+כן פרע_חלק(balance,y)

@@ -1,0 +1,6 @@
+define case1()
+  under "Guarantee created with the future obligation" if not (הכללת_נלווית(@t,@g,@2024010100))
+define case2()
+  under "Guarantee created with the future obligation (2)" if הכללת_נלווית(@t,@g,@2024010101)
+define case3()
+  under "Guarantee created with the future obligation (3)" if not (הכללת_נלווית(@t,@later,@2024010102))
