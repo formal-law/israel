@@ -1,0 +1,8 @@
+define case1()
+  under "A manuscript is outside distribution even with unpaid creditors. Ordinary furniture must wait" if העברת_ליבה(@כרך,@מבצע,@דיון)
+define case2()
+  under "A manuscript is outside distribution even with unpaid creditors. Ordinary furniture must wait (2)" if not (העברת_ליבה(@כסא,@מבצע,@דיון))
+define case3()
+  under "A manuscript is outside distribution even with unpaid creditors. Ordinary furniture must wait (3)" if not (העברת_יתרה(@כסא,@מבצע,@דיון))
+define case4()
+  under "A manuscript is outside distribution even with unpaid creditors. Ordinary furniture must wait (4)" if העברת_יתרה(@כסא,@מבצע,@סיום)

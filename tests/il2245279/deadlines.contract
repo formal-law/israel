@@ -1,0 +1,8 @@
+define case1()
+  under "Special meetings by written request and a third request by the same member" if חובת_כינוס_מיוחד(@א) and not חובת_כינוס_מיוחד(@ב)
+define case2()
+  under "Special meetings by written request and a third request by the same member (2)" if מיוחד_בזמן(@א,@ראשונה) and not מיוחד_בזמן(@א,@שנייה)
+define case3()
+  under "Publishing decisions thirty and thirty-one days after the leap-day meeting" if פרסום_בזמן(@דוח) and not פרסום_בזמן(@תמיכה)
+define case4()
+  under "Publishing decisions thirty and thirty-one days after the leap-day meeting (2)" if תדירות_מספקת(@6) and not תדירות_מספקת(@5)

@@ -1,0 +1,8 @@
+define case1()
+  under "Municipal material is preserved by the state even when a public copy is requested" if מסלול_שימור(@יומן,@ארכיון_המדינה,@2028010101) and not מסלול_שימור(@יומן,@ארכיון_הרשות,@2028010101)
+define case2()
+  under "Municipal material is preserved by the state even when a public copy is requested (2)" if הגנז_יעביר_העתק(@יומן,@ארכיון_הרשות,@2028010101) and not הגנז_יעביר_העתק(@יומן,@ציבורי_אחר,@2028010101)
+define case3()
+  under "Municipal material is preserved by the state even when a public copy is requested (3)" if המנהל_ימנה_ממונה_לפי_חוק_הארכיונים(@2028010100) and not המנהל_ימנה_ממונה_לפי_חוק_הארכיונים(@2027123199)
+define case4()
+  under "A private document is not public merely because a copy was requested" if מסלול_שימור(@מכתב,@ארכיון_הרשות,@2028010101) and not הגנז_יעביר_העתק(@מכתב,@ארכיון_הרשות,@2028010101)

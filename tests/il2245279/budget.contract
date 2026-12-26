@@ -1,0 +1,8 @@
+define case1()
+  under "Same proposal, one late submission" if הגשת_תקציב_בזמן(@תקציב,@ראש_הממשלה) and not הגשת_תקציב_בזמן(@תקציב,@אוצר)
+define case2()
+  under "Same proposal, one late submission (2)" if אישורי_תקציב(@תקציב,@2028120100) and המועצה_תקבע_נוהל_קבלה(@תרומות,@2028120100) and not המועצה_תקבע_נוהל_קבלה(@הכנסות,@2028120100)
+define case3()
+  under "Adjusted standards for a body outside the public institution category" if מסלול_תמיכה(@מחקר,@תקציב,@2028120100) and not מסלול_תמיכה(@מלגה,@תקציב,@2028120100)
+define case4()
+  under "An annual audit plan and comments routed to the council" if מסלול_תוכנית_ביקורת(@ביקורת,@2028093099) and not מסלול_תוכנית_ביקורת(@תקציב,@2028093099)
