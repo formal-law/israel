@@ -1,0 +1,8 @@
+define case1()
+  under "The owner withdrew the objection before the act and objected again afterwards" if not (סייג_התנגדות(@הובלה,@דן,@20251102))
+define case2()
+  under "The owner withdrew the objection before the act and objected again afterwards (2)" if התנגדות_בתוקף(@הובלה,@דן,@שימוש,@20251102)
+define case3()
+  under "Another beneficiary withdrew an express objection only after the same intervention" if סייג_התנגדות(@הובלה,@רון,@20251102)
+define case4()
+  under "Another beneficiary withdrew an express objection only after the same intervention (2)" if not (התנגדות_בתוקף(@הובלה,@רון,@שימוש,@20251102))

@@ -1,0 +1,8 @@
+define case1()
+  under "Both notices reached the helper before completion. Their relative order remains unknown." if across some record (חייב_לשפות(@כיסוי,@דן,@רות,@יריעה,@20251102)) and across some record (not (חייב_לשפות(@כיסוי,@דן,@רות,@יריעה,@20251102)))
+define case2()
+  under "Both notices reached the helper before completion. Their relative order remains unknown. (2)" if across some record (התנגדות_בשעת_הפעולה(@כיסוי,@דן,@מעשה,@20251102)) and across some record (not (התנגדות_בשעת_הפעולה(@כיסוי,@דן,@מעשה,@20251102)))
+define case3()
+  under "Both notices reached the helper before completion. Their relative order remains unknown. (3)" if across some record (התנגדות_בתוקף(@כיסוי,@דן,@מעשה,@20251102)) and across some record (not (התנגדות_בתוקף(@כיסוי,@דן,@מעשה,@20251102)))
+define case4()
+  under "Both notices reached the helper before completion. Their relative order remains unknown. (4)" if התנגדות_בתוקף(@כיסוי,@דן,@מעשה,@20251101)

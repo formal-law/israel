@@ -73,13 +73,21 @@ lawyer has reviewed it.
   Record distinct interventions separately when different assets or
   expenses serve different purposes or face different objections.
   An objection to the act or use must stand at the intervention.
-  Withdrawal by then removes it. If either event occurs on the day of
-  the act, say whether it occurred by completion. The date alone leaves
-  that question open. If both preceded completion that day, we assume
-  withdrawal came last. Objections to the amount count at inquiry
-  because the cost may only emerge later. They can end indemnity and
-  prevent a new award. Whether they can end an accrued duty, or affect
-  damages at all, is disputed.
+  Withdrawal by then removes it, but a fresh objection restores the
+  bar. If either event occurs on the day of the act, say whether it
+  occurred by completion. When both are on the same side of completion,
+  or on another day, use `חידש_התנגדות_אחרי_חזרה` to say whether the
+  last objection followed the last withdrawal. An unknown order can
+  leave the duty open. For repeated changes on both sides of completion,
+  record the pair through completion and use
+  `הודעה_נוספת_אחרי_ההשלמה` for the last subsequent notice that day.
+  This preserves both positions without a full transcript. We assume
+  a timely withdrawal matters and later changes cannot rewrite the
+  position at the act. Another reading could take any past objection
+  as sufficient. Objections to the amount count at inquiry because
+  the cost may only emerge later. Supply their order over the whole
+  day. They can end indemnity and prevent a new award. Whether they can
+  end an accrued duty, or affect damages at all, is disputed.
 * **§6(a)–(c).** Supply special-law coverage on each relevant day,
   including an order or deduction day. Record a displacing agreement
   at its effective start, then any end by that start date and the first
@@ -88,7 +96,9 @@ lawyer has reviewed it.
   governing the receipt or act continues to govern it after expiry.
   A later agreement displaces the statute while effective. Testing only
   current coverage could create a statutory claim for events during
-  the former agreement. Assess coverage by receipt for restitution
+  the former agreement. We take special-law coverage as a separate
+  assessment for each day. Any continuing effect of earlier legislation
+  must be included in that assessment. Assess coverage by receipt for restitution
   and by act, pair and remedy for §5. A later settlement displaces the
   current statutory duty to pay damages. The earlier award remains
   visible in `פיצויים_שנפסקו`. A judgment debt may survive independently.
@@ -168,3 +178,9 @@ of the same amount, unclear identity and a partial payment followed by
 a §3 deduction. Six other disagreements concern the readings above on
 commencement, partial substitution, release of a commitment, objection
 to part of a debt, damages without expense and late cost objections.
+
+The fifth reading found that a same-day withdrawal cancelled even a
+later renewed objection. Paired checks reverse the order, omit it, or
+place completion between the two notices. The tests also change the
+order for asset use and expenses. `waived_charge.facts` tests the §3
+reading above by comparing release before and after deduction.

@@ -1,0 +1,6 @@
+define case1()
+  under "One commitment was deducted while valid. An equal charge was released before the first attempt to deduct it." if יתרת_שווי(@א,@רות,@דן,@70,@20251101) and רשאי_לנכות(@א,@רות,@דן,@תיווך,@20251101)
+define case2()
+  under "One commitment was deducted while valid. An equal charge was released before the first attempt to deduct it. (2)" if יתרת_שווי(@א,@רות,@דן,@70,@20251102) and ניכוי_שנעשה(@א,@עמלה,@20251102)
+define case3()
+  under "One commitment was deducted while valid. An equal charge was released before the first attempt to deduct it. (3)" if not (ניכוי_שנעשה(@א,@תיווך,@20251102) or רשאי_לנכות(@א,@רות,@דן,@תיווך,@20251102))

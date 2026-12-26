@@ -1,0 +1,8 @@
+define case1()
+  under "Different beneficiaries on one rescue. The withdrawal and objection to use of a third party's cart were both the day before." if התנגדות_בשעת_הפעולה(@הובלה,@דן,@שימוש,@20251102)
+define case2()
+  under "Different beneficiaries on one rescue. The withdrawal and objection to use of a third party's cart were both the day before. (2)" if not (רשאי_לחייב_בפיצויים(@הובלה,@דן,@גל,@גלגל,@20251102))
+define case3()
+  under "Different beneficiaries on one rescue. The withdrawal and objection to use of a third party's cart were both the day before. (3)" if not (התנגדות_בשעת_הפעולה(@הובלה,@רון,@שימוש,@20251102))
+define case4()
+  under "Different beneficiaries on one rescue. The withdrawal and objection to use of a third party's cart were both the day before. (4)" if רשאי_לחייב_בפיצויים(@הובלה,@רון,@גל,@גלגל,@20251102)

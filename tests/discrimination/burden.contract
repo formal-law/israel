@@ -1,0 +1,8 @@
+define case1()
+  under "Residence and remote delivery, before proof of the delivery site is accepted" if חזקת_הפליה(@תחילה,@מוכר,@סירוב) and not הפליה_אסורה(@סירוב)
+define case2()
+  under "The defendant then proves the refusal was outside the prohibition" if חזקה_ראשונית(@סיום,@מוכר,@סירוב) and not חזקת_הפליה(@סיום,@מוכר,@סירוב)
+define case3()
+  under "A private seller has yet to establish that status at the hearing" if חזקת_הפליה(@מכירה,@שכן,@פרטי) and not הפרת_איסור_הפליה(@שכן,@פרטי)
+define case4()
+  under "One outsider succeeded while another was also refused" if חזקת_הפליה(@השוואה,@מוכר,@בקשה)

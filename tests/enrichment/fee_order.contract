@@ -1,0 +1,6 @@
+define case1()
+  under "Cost objection last on the day of the act, withdrawal last the next day and no order known on day three" if not (חייב_לשפות(@הובלה,@דן,@רות,@דלק,@20251101))
+define case2()
+  under "Cost objection last on the day of the act, withdrawal last the next day and no order known on day three (2)" if חייב_לשפות(@הובלה,@דן,@רות,@דלק,@20251102)
+define case3()
+  under "Cost objection last on the day of the act, withdrawal last the next day and no order known on day three (3)" if across some record (חייב_לשפות(@הובלה,@דן,@רות,@דלק,@20251103)) and across some record (not (חייב_לשפות(@הובלה,@דן,@רות,@דלק,@20251103)))
