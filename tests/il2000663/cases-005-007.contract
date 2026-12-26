@@ -1,0 +1,6 @@
+define case1()
+  under "5 Is Ada a hospitalized child?" if ילד_מאושפז(@ada5,@cedar5,@20190101)
+define case2()
+  under "6 Is Ada a hospitalized child?" if ילד_מאושפז(@ada6,@cedar6,@20190101)
+define case3()
+  under "7 Is Ada a hospitalized child?" if not (ילד_מאושפז(@ada7,@cedar7,@20190101))

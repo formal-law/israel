@@ -1,0 +1,22 @@
+# 33
+# Day one is 1 January. Interval endpoints are inclusive and gaps count only intervening days.
+# Hold the second course fixed. Starting the first course on 1 or 2 January gives a 29 or 28 day break.
+כן תקופה_של(first33,eli33)
+משתנה תחילת_תקופה(first33,20190101) = longGap33
+משתנה סוף_תקופה(first33,20190115) = longGap33
+משתנה תחילת_תקופה(first33,20190102) = אינו longGap33
+משתנה סוף_תקופה(first33,20190116) = אינו longGap33
+כן נובעת_ממצב(first33,illness33)
+כן שהה_בבית(first33)
+כן רופא_הורה_על_שהייה_בבית(first33)
+כן נדרשה_שהייה_בבית(first33)
+כן תקופה_של(second33,eli33)
+כן תחילת_תקופה(second33,20190214)
+כן סוף_תקופה(second33,20190227)
+כן נובעת_ממצב(second33,illness33)
+כן שהה_בבית(second33)
+כן רופא_הורה_על_שהייה_בבית(second33)
+כן נדרשה_שהייה_בבית(second33)
+כן זכאי_לפי_סעיף_6א_לחוק_לימוד_חובה(eli33,20190227)
+לא בעל_צרכים_מיוחדים(eli33,20190227)
+? ילד_חולה(@eli33,@20190227)

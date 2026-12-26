@@ -1,0 +1,2 @@
+define case1()
+  under "87 May the authority charge the state 750 shekels for each pupil using their average?" if not (סכום_למימון_בבית(@מדינה,@authority87,@lea87,@cost_lea87,@20190122,@750) and סכום_למימון_בבית(@מדינה,@authority87,@ron87,@cost_ron87,@20190122,@750))

@@ -1,0 +1,2 @@
+define case1()
+  under "58 Does Lake meet the location requirement at noon?" if ניתן_לחנך_במסגרת(@lea58,@plan58,@lake58,@class58,@20190101)

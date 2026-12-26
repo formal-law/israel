@@ -1,0 +1,6 @@
+define case1()
+  under "91 Can the Education Minister set these contribution provisions despite the objection?" if רשאי_לקבוע_השתתפות_בית_חולים(@contribution91,@20190101)
+define case2()
+  under "92 Are the procedural conditions for these contribution provisions met?" if not (רשאי_לקבוע_השתתפות_בית_חולים(@contribution92,@20190101))
+define case3()
+  under "93 Are the procedural conditions for these contribution provisions met?" if not (רשאי_לקבוע_השתתפות_בית_חולים(@contribution93,@20190101))

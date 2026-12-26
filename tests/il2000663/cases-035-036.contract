@@ -1,0 +1,4 @@
+define case1()
+  under "35 Does adoption despite the objection satisfy the plan requirements?" if קביעה_כדין(@plan35,@תכנית_חינוך,@20190101)
+define case2()
+  under "36 Was consultation complete when the plan was adopted?" if not (התייעץ_עם_הוועדה(@plan36,@20190101))

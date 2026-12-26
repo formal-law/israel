@@ -1,0 +1,2 @@
+define case1()
+  under "65 Does the vacation provision authorize the lesson despite the refusal?" if not (מותר_לחנך_בבית_בחופשה(@pupil65,@plan65,@20190122))

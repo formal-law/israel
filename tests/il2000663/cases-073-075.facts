@@ -1,0 +1,36 @@
+# 73
+# An arbitrary snapshot in 2019.
+כן רשום_כבית_חולים_לפי_הפקודה(cedar73,20190101)
+כן מחלקת_ילדים(cedar73,20190101)
+לא מחלקת_ילדים_ונוער(cedar73,20190101)
+כן מנהל_המוסד(director73,cedar73,20190101)
+כן מאפשר_הקמת_מסגרת(director73,cedar73,20190101)
+כן מאפשר_הפעלת_מסגרת(director73,cedar73,20190101)
+כן הקצה_מקום(director73,cedar73,room73,20190101)
+לא מקום_מתאים_במוסד(room73,cedar73,20190101)
+? קיים_המנהל_את_החובה(@director73,@cedar73,@20190101)
+
+# 74
+# An arbitrary snapshot in 2019.
+כן רשום_כבית_חולים_לפי_הפקודה(cedar74,20190101)
+כן מחלקת_ילדים(cedar74,20190101)
+לא מחלקת_ילדים_ונוער(cedar74,20190101)
+כן מנהל_המוסד(director74,cedar74,20190101)
+כן מאפשר_הקמת_מסגרת(director74,cedar74,20190101)
+כן מאפשר_הפעלת_מסגרת(director74,cedar74,20190101)
+כן הקצה_מקום(director74,cedar74,room74,20190101)
+# The suitable classroom is outside Cedar. It does not provide a suitable space inside Cedar.
+לא מקום_מתאים_במוסד(room74,cedar74,20190101)
+? קיים_המנהל_את_החובה(@director74,@cedar74,@20190101)
+
+# 75
+# An arbitrary snapshot in 2019.
+כן רשום_כבית_חולים_לפי_הפקודה(cedar75,20190101)
+כן מחלקת_ילדים(cedar75,20190101)
+לא מחלקת_ילדים_ונוער(cedar75,20190101)
+כן מנהל_המוסד(director75,cedar75,20190101)
+כן מאפשר_הקמת_מסגרת(director75,cedar75,20190101)
+כן מאפשר_הפעלת_מסגרת(director75,cedar75,20190101)
+כן הקצה_מקום(director75,cedar75,room75,20190101)
+# A shared room suits most pupils, with occasional interruptions during rounds. Suitability is in question.
+? מקום_מתאים_במוסד(@room75,@cedar75,@20190101)

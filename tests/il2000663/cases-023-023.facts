@@ -1,0 +1,14 @@
+# 23
+# Day one is 1 January. The last required treatment day is inclusive.
+כן זכאי_לפי_סעיף_6א_לחוק_לימוד_חובה(dana23,20190129)
+לא בעל_צרכים_מיוחדים(dana23,20190129)
+כן רשום_כבית_חולים_לפי_הפקודה(lake23,20190101)
+כן מחלקת_ילדים(lake23,20190101)
+לא מחלקת_ילדים_ונוער(lake23,20190101)
+כן תקופה_של(course23,dana23)
+כן תחילת_תקופה(course23,20190101)
+כן סוף_תקופה(course23,20190129)
+כן נובעת_ממצב(course23,illness23)
+כן נדרש_טיפול_במוסד(course23,lake23)
+# Treatment is objectively required. It is directed by a nurse.
+? מחלה_מתמשכת(@dana23,@illness23,@20190129)

@@ -1,0 +1,2 @@
+define case1()
+  under "95 Must the Education Minister issue them?" if not (חובת_שר_החינוך_לקבוע(@השתתפות_בהוצאות))

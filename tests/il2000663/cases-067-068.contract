@@ -1,0 +1,4 @@
+define case1()
+  under "67 Are the approvals specified for these general provisions in place?" if תנאי_קביעת_הוראות(@instructions67,@20190101)
+define case2()
+  under "68 Are the approvals specified for these general provisions in place?" if not (תנאי_קביעת_הוראות(@instructions68,@20190101))

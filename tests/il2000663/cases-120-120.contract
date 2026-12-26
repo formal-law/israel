@@ -1,0 +1,2 @@
+define case1()
+  under "120 Does the schedule include Cedar in 5766?" if not (כלול_בקביעת_השר_להחלה(@pupil_cedar120,@מאושפזים,@20060115))

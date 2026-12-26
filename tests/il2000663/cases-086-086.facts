@@ -1,0 +1,30 @@
+# 86
+# One shekel per money unit. The ordinary institutional rates use parts per 10,000.
+# A scheduled home lesson with a consenting resident parent instantiates the stated service under the Law.
+# A 22-day ordered home stay ending today instantiates the stipulated sick-pupil status.
+כן זכאי_לפי_סעיף_6א_לחוק_לימוד_חובה(pupil86,20190122)
+לא בעל_צרכים_מיוחדים(pupil86,20190122)
+כן תקופה_של(stay_pupil86,pupil86)
+כן תחילת_תקופה(stay_pupil86,20190101)
+כן סוף_תקופה(stay_pupil86,20190122)
+כן שהה_בבית(stay_pupil86)
+כן רופא_הורה_על_שהייה_בבית(stay_pupil86)
+כן נדרשה_שהייה_בבית(stay_pupil86)
+כן נושא_המסמך(plan86,תכנית_חינוך)
+כן התכנית_בתוקף(plan86,20190122)
+לא חופשה_בחינוך_הממלכתי(20190122)
+כן נכלל_בהסדרי_התכנית(plan86,pupil86,חולים,20190122)
+לא התכנית_מתירה_חינוך_בחופשה(plan86,pupil86,חולים,20190122)
+כן הורה_לפי_חוק_לימוד_חובה(parent1_pupil86,pupil86,20190122)
+כן מתגורר_עם_הילד(parent1_pupil86,pupil86,20190122)
+כן מסכים_לחינוך_בבית(parent1_pupil86,pupil86,plan86,20190122)
+כן הוראה(lesson_pupil86)
+כן לימוד(lesson_pupil86)
+כן פעילות_בבית_הילד(lesson_pupil86,pupil86,plan86,20190122)
+כן הוצאה_על(cost_pupil86,lesson_pupil86)
+כן סכום_הוצאה(cost_pupil86,1000)
+כן רשות_חינוך_מקומית_לתלמיד(authority86,pupil86,20190122)
+כן שיעור_רגיל_במוסד(מדינה,authority86,pupil86,20190122,7000)
+כן שיעור_רגיל_במוסד(רשות_מקומית,authority86,pupil86,20190122,3000)
+# The private club is outside the statutory institution definition. Only the qualifying institution supplies rates.
+? סכום_למימון_בבית(@מדינה,@authority86,@pupil86,@cost_pupil86,@20190122,@700)

@@ -1,0 +1,2 @@
+define case1()
+  under "60 Is consent in place for Ron's lesson?" if not (הסכמת_הורים_לאשפוז(@ron60,@plan60,@cedar60,@20190101))

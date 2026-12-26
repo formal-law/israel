@@ -1,0 +1,2 @@
+define case1()
+  under "33 Is Eli a sick child?" if across some record (ילד_חולה(@eli33,@20190227)) and across some record (not (ילד_חולה(@eli33,@20190227)))

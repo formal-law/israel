@@ -1,0 +1,2 @@
+define case1()
+  under "57 Would that lesson fulfill the hospital framework requirement?" if not (חינוך_באשפוז_לפי_התכנית(@private57,@lea57,@cedar57,@20190101))

@@ -1,0 +1,2 @@
+define case1()
+  under "81 Are the approvals for operation at Lake in place?" if not (תנאי_קביעת_נוהל(@procedure81,@lake81,@20190101))

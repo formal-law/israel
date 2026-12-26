@@ -1,0 +1,4 @@
+define case1()
+  under "77 Are the approvals required for this procedure in place?" if תנאי_קביעת_נוהל(@procedure77,@cedar77,@20190101)
+define case2()
+  under "78 Are the approvals required for this procedure in place?" if not (תנאי_קביעת_נוהל(@procedure78,@cedar78,@20190101))

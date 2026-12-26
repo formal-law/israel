@@ -1,0 +1,2 @@
+define case1()
+  under "23 (disputed) Does the required treatment establish a continuing illness?" if מחלה_מתמשכת(@dana23,@illness23,@20190129)

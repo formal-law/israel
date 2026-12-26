@@ -1,0 +1,6 @@
+define case1()
+  under "73 Has the director fulfilled the duty concerning space?" if not (קיים_המנהל_את_החובה(@director73,@cedar73,@20190101))
+define case2()
+  under "74 Has the director provided the space specified in section 3(b)?" if not (קיים_המנהל_את_החובה(@director74,@cedar74,@20190101))
+define case3()
+  under "75 (disputed) Does this room meet the suitability standard?" if across some record (מקום_מתאים_במוסד(@room75,@cedar75,@20190101)) and across some record (not (מקום_מתאים_במוסד(@room75,@cedar75,@20190101)))

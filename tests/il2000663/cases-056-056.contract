@@ -1,0 +1,2 @@
+define case1()
+  under "56 Would providing that lesson there fulfill the hospital location requirement?" if not (ניתן_לחנך_במסגרת(@lea56,@plan56,@lake56,@class56,@20190101))

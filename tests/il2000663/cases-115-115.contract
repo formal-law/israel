@@ -1,0 +1,2 @@
+define case1()
+  under "115 Does this schedule satisfy the completion limit in section 7?" if not (not חובה_להשלים_החלה(@20070901) or (כלול_בקביעת_השר_להחלה(@lastHome115,@חולים,@20070901) and כלול_בקביעת_השר_להחלה(@lastInHospital115,@מאושפזים,@20070901)))

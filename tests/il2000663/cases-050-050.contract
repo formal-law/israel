@@ -1,0 +1,2 @@
+define case1()
+  under "50 Can her aunt's consent satisfy the statutory condition?" if not (הסכמת_הורים_לבית(@lea50,@plan50,@20190122))

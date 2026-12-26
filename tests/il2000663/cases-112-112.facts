@@ -1,0 +1,22 @@
+# 112
+# Use January 2019 for the assessment.
+כן הוראה_אחרת_חלה(external112,transport112,20190122)
+# All home lesson conditions are given, including effective resident consent.
+# A 22-day ordered home stay ending today instantiates the stipulated sick-pupil status.
+כן זכאי_לפי_סעיף_6א_לחוק_לימוד_חובה(pupil112,20190122)
+לא בעל_צרכים_מיוחדים(pupil112,20190122)
+כן תקופה_של(stay_pupil112,pupil112)
+כן תחילת_תקופה(stay_pupil112,20190101)
+כן סוף_תקופה(stay_pupil112,20190122)
+כן שהה_בבית(stay_pupil112)
+כן רופא_הורה_על_שהייה_בבית(stay_pupil112)
+כן נדרשה_שהייה_בבית(stay_pupil112)
+כן נושא_המסמך(plan112,תכנית_חינוך)
+כן התכנית_בתוקף(plan112,20190122)
+לא חופשה_בחינוך_הממלכתי(20190122)
+כן נכלל_בהסדרי_התכנית(plan112,pupil112,חולים,20190122)
+לא התכנית_מתירה_חינוך_בחופשה(plan112,pupil112,חולים,20190122)
+כן הורה_לפי_חוק_לימוד_חובה(parent1_pupil112,pupil112,20190122)
+כן מתגורר_עם_הילד(parent1_pupil112,pupil112,20190122)
+כן מסכים_לחינוך_בבית(parent1_pupil112,pupil112,plan112,20190122)
+? חובה_לחנך_בבית(@pupil112,@plan112,@20190122)

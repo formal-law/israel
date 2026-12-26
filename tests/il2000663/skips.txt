@@ -1,0 +1,16 @@
+34: No query asks whether another pupil’s overlapping days can count for Eli. His own interval covers every date of his sister’s stay.
+40: No programme-content input or compliance test for offering lessons to only one of the two required groups.
+41: No programme-content input or compliance test for offering lessons to only one of the two required groups.
+46: No input describes adapting or shortening lessons after consideration, and no query tests whether those changes are permissible.
+55: The consent result cannot show whether a particular objecting parent is excluded solely because of residence.
+69: The document subject combines establishment and operation. It cannot record provisions addressing only establishment.
+82: One mixed procedure received director approval only for its health provisions. The input records approval only for an entire document.
+90: No query tests a local authority’s share of hospital lessons. A sick-pupil rate or state hospital duty would ask a different question.
+94: The power to prescribe a hospital contribution does not test whether the hospital itself owes a fixed share absent any provision.
+96: No document input distinguishes proposed reimbursement of individual tuition from a contribution to framework operating costs.
+97: The interface has no hospital operating-cost amounts, prescribed contribution rates or resulting hospital payment query.
+109: The first-determination deadline query cannot isolate a violation caused by the replacement date alone.
+113: No input or query tests when staged application to both groups must begin. The interface tests individual coverage and the completion deadline.
+114: No input or query tests when staged application to both groups must begin. The interface tests individual coverage and the completion deadline.
+117: The full-coverage deadline is expressible, but no query tests whether the minister may complete staged application early.
+118: No input or query identifies which minister selected the stages. Overall implementation responsibility asks a different question.

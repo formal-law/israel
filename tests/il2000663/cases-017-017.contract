@@ -1,0 +1,2 @@
+define case1()
+  under "17 (disputed) Does Ben already qualify as a sick child on the home stay ground?" if not (ילד_חולה(@ben17,@20190101) and בבית_מעל_21_ימים(@ben17,@20190101))

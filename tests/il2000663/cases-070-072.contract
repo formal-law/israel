@@ -1,0 +1,6 @@
+define case1()
+  under "70 Has the director fulfilled the duty under section 3(b)?" if קיים_המנהל_את_החובה(@director70,@cedar70,@20190101)
+define case2()
+  under "71 Has the director fulfilled the duty under section 3(b)?" if not (קיים_המנהל_את_החובה(@director71,@cedar71,@20190101))
+define case3()
+  under "72 Has the director fulfilled the duty under section 3(b)?" if not (קיים_המנהל_את_החובה(@director72,@cedar72,@20190101))

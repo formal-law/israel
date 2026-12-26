@@ -1,0 +1,2 @@
+define case1()
+  under "53 Must Lea receive the lesson in that framework?" if חובה_לחנך_במסגרת_באשפוז(@lea53,@plan53,@cedar53,@20190101)

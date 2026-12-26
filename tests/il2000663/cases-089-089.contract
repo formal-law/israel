@@ -1,0 +1,2 @@
+define case1()
+  under "89 Must the state bear the entire 1,000 shekels of this pupil's hospital education expenses?" if סכום_למימון_המדינה_באשפוז(@pupil89,@cedar89,@cost89,@20190101,@1000)

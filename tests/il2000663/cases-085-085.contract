@@ -1,0 +1,2 @@
+define case1()
+  under "85 Does this Law impose the 30% share on the neighborhood council?" if not (שיעור_המימון_לחולה(@רשות_מקומית,@council85,@pupil85,@20190122,@3000))

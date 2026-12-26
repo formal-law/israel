@@ -1,0 +1,8 @@
+define case1()
+  under "1 Is Ron a child under the published wording on that day?" if ילד(@ron1,@20170719)
+define case2()
+  under "2 Is Ron a child under the published wording on that day?" if not (ילד(@ron2,@20170719))
+define case3()
+  under "3 Is Ron a child under the published wording on that day?" if ילד(@ron3,@20170719)
+define case4()
+  under "4 Can Ron be classified as a child under this Law?" if across some record (ילד(@ron4,@20190101)) and across some record (not (ילד(@ron4,@20190101)))

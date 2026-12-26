@@ -1,0 +1,2 @@
+define case1()
+  under "83 Must the local education authority bear 300 shekels?" if סכום_למימון_בבית(@רשות_מקומית,@authority83,@pupil83,@cost_pupil83,@20190122,@300)

@@ -1,0 +1,2 @@
+define case1()
+  under "107 Do both acts meet the deadline printed in section 5(b)?" if not (not איחר_בקביעה_הראשונה(@תכנית_חינוך,@20050501) and not איחר_בקביעה_הראשונה(@הקמה_והפעלה,@20050501))

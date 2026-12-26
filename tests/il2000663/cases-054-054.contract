@@ -1,0 +1,2 @@
+define case1()
+  under "54 Is the parental consent condition met?" if not (הסכמת_הורים_לאשפוז(@lea54,@plan54,@cedar54,@20190101))

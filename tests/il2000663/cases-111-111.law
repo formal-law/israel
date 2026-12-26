@@ -1,0 +1,37 @@
+# Written by tools/cases.py from cases-111-111.facts. Change that file.
+סוג דין = external111
+סוג הוצאה = אין
+סוג הוראה_אחרת = inspection111
+סוג הורה = אין
+סוג חדר = room111
+סוג כסף = 0
+סוג מוסד = hospital111
+סוג מחלה_או_ליקוי = אין
+סוג מנהל = director111
+סוג מסגרת = class111
+סוג מסמך = אין
+סוג מספר_יום = 43466
+סוג פעילות = אין
+סוג רשות = אין
+סוג שיעור = 0
+סוג שנה = 2019
+סוג תאריך = 20190101
+סוג תלמיד = אין
+סוג תקופה = אין
+
+# לוח השנה
+כן מספרו_בלוח(20190101,43466)
+
+# 111
+# Use January 2019 for the assessment.
+כן הוראה_אחרת_חלה(external111,inspection111,20190101)
+# One compliant hospital framework witnesses the stated compliance. The external inspection was skipped.
+כן רשום_כבית_חולים_לפי_הפקודה(hospital111,20190101)
+כן מחלקת_ילדים(hospital111,20190101)
+לא מחלקת_ילדים_ונוער(hospital111,20190101)
+כן מנהל_המוסד(director111,hospital111,20190101)
+כן מסגרת_חינוכית_במוסד(class111,hospital111,20190101)
+כן מאפשר_הקמת_מסגרת(director111,hospital111,20190101)
+כן מאפשר_הפעלת_מסגרת(director111,hospital111,20190101)
+כן הקצה_מקום(director111,hospital111,room111,20190101)
+כן מקום_מתאים_במוסד(room111,hospital111,20190101)

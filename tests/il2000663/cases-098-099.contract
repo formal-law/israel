@@ -1,0 +1,4 @@
+define case1()
+  under "98 Does this Law assign overall implementation to the Education Minister?" if ממונה_על_הביצוע(@שר_החינוך)
+define case2()
+  under "99 Is that omission alone a breach of section 5(a)?" if not (חובת_שר_החינוך_לקבוע(@תקנות_ביצוע))

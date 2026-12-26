@@ -1,0 +1,24 @@
+# 62
+# Use dates in January 2019.
+# A 22-day ordered home stay ending today instantiates the stipulated sick-pupil status.
+כן זכאי_לפי_סעיף_6א_לחוק_לימוד_חובה(pupil62,20190128)
+לא בעל_צרכים_מיוחדים(pupil62,20190128)
+כן תקופה_של(stay_pupil62,pupil62)
+כן תחילת_תקופה(stay_pupil62,20190107)
+כן סוף_תקופה(stay_pupil62,20190128)
+כן שהה_בבית(stay_pupil62)
+כן רופא_הורה_על_שהייה_בבית(stay_pupil62)
+כן נדרשה_שהייה_בבית(stay_pupil62)
+# The Monday/Wednesday schedule is evaluated on Monday.
+כן נושא_המסמך(plan62,תכנית_חינוך)
+כן התכנית_בתוקף(plan62,20190128)
+לא חופשה_בחינוך_הממלכתי(20190128)
+כן נכלל_בהסדרי_התכנית(plan62,pupil62,חולים,20190128)
+לא התכנית_מתירה_חינוך_בחופשה(plan62,pupil62,חולים,20190128)
+כן הורה_לפי_חוק_לימוד_חובה(parent1_pupil62,pupil62,20190128)
+כן מתגורר_עם_הילד(parent1_pupil62,pupil62,20190128)
+כן מסכים_לחינוך_בבית(parent1_pupil62,pupil62,plan62,20190128)
+כן הורה_לפי_חוק_לימוד_חובה(parent2_pupil62,pupil62,20190128)
+כן מתגורר_עם_הילד(parent2_pupil62,pupil62,20190128)
+כן מסכים_לחינוך_בבית(parent2_pupil62,pupil62,plan62,20190128)
+? חובה_לחנך_בבית(@pupil62,@plan62,@20190128)

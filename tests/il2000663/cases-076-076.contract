@@ -1,0 +1,2 @@
+define case1()
+  under "76 Does section 3(b) bind this director?" if not (חובת_המנהל_לאפשר_הקמה_והפעלה(@director76,@institution76,@20190101))

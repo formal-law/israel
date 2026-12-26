@@ -1,0 +1,14 @@
+# 111
+# Use January 2019 for the assessment.
+כן הוראה_אחרת_חלה(external111,inspection111,20190101)
+# One compliant hospital framework witnesses the stated compliance. The external inspection was skipped.
+כן רשום_כבית_חולים_לפי_הפקודה(hospital111,20190101)
+כן מחלקת_ילדים(hospital111,20190101)
+לא מחלקת_ילדים_ונוער(hospital111,20190101)
+כן מנהל_המוסד(director111,hospital111,20190101)
+כן מסגרת_חינוכית_במוסד(class111,hospital111,20190101)
+כן מאפשר_הקמת_מסגרת(director111,hospital111,20190101)
+כן מאפשר_הפעלת_מסגרת(director111,hospital111,20190101)
+כן הקצה_מקום(director111,hospital111,room111,20190101)
+כן מקום_מתאים_במוסד(room111,hospital111,20190101)
+? not נשמרת_הוראה_אחרת(@external111,@inspection111,@20190101)

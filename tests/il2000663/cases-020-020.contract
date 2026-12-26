@@ -1,0 +1,2 @@
+define case1()
+  under "20 Is Dana a sick child?" if ילד_חולה(@dana20,@20190129)

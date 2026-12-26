@@ -1,0 +1,57 @@
+# Written by tools/cases.py from cases-073-075.facts. Change that file.
+סוג דין = אין
+סוג הוצאה = אין
+סוג הוראה_אחרת = אין
+סוג הורה = אין
+סוג חדר = room73, room74, room75
+סוג כסף = 0
+סוג מוסד = cedar73, cedar74, cedar75
+סוג מחלה_או_ליקוי = אין
+סוג מנהל = director73, director74, director75
+סוג מסגרת = אין
+סוג מסמך = אין
+סוג מספר_יום = 43466
+סוג פעילות = אין
+סוג רשות = אין
+סוג שיעור = 0
+סוג שנה = 2019
+סוג תאריך = 20190101
+סוג תלמיד = אין
+סוג תקופה = אין
+
+# לוח השנה
+כן מספרו_בלוח(20190101,43466)
+
+# 73
+# An arbitrary snapshot in 2019.
+כן רשום_כבית_חולים_לפי_הפקודה(cedar73,20190101)
+כן מחלקת_ילדים(cedar73,20190101)
+לא מחלקת_ילדים_ונוער(cedar73,20190101)
+כן מנהל_המוסד(director73,cedar73,20190101)
+כן מאפשר_הקמת_מסגרת(director73,cedar73,20190101)
+כן מאפשר_הפעלת_מסגרת(director73,cedar73,20190101)
+כן הקצה_מקום(director73,cedar73,room73,20190101)
+לא מקום_מתאים_במוסד(room73,cedar73,20190101)
+
+# 74
+# An arbitrary snapshot in 2019.
+כן רשום_כבית_חולים_לפי_הפקודה(cedar74,20190101)
+כן מחלקת_ילדים(cedar74,20190101)
+לא מחלקת_ילדים_ונוער(cedar74,20190101)
+כן מנהל_המוסד(director74,cedar74,20190101)
+כן מאפשר_הקמת_מסגרת(director74,cedar74,20190101)
+כן מאפשר_הפעלת_מסגרת(director74,cedar74,20190101)
+כן הקצה_מקום(director74,cedar74,room74,20190101)
+# The suitable classroom is outside Cedar. It does not provide a suitable space inside Cedar.
+לא מקום_מתאים_במוסד(room74,cedar74,20190101)
+
+# 75
+# An arbitrary snapshot in 2019.
+כן רשום_כבית_חולים_לפי_הפקודה(cedar75,20190101)
+כן מחלקת_ילדים(cedar75,20190101)
+לא מחלקת_ילדים_ונוער(cedar75,20190101)
+כן מנהל_המוסד(director75,cedar75,20190101)
+כן מאפשר_הקמת_מסגרת(director75,cedar75,20190101)
+כן מאפשר_הפעלת_מסגרת(director75,cedar75,20190101)
+כן הקצה_מקום(director75,cedar75,room75,20190101)
+# A shared room suits most pupils, with occasional interruptions during rounds. Suitability is in question.

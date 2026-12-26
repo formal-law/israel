@@ -1,0 +1,17 @@
+# 17
+# Count the consecutive days from 1 January, including the final day.
+כן זכאי_לפי_סעיף_6א_לחוק_לימוד_חובה(ben17,20190101)
+לא בעל_צרכים_מיוחדים(ben17,20190101)
+# Only the first day has been spent at home. The full order lasts through day 22.
+כן תקופה_של(stay17a,ben17)
+כן תחילת_תקופה(stay17a,20190101)
+כן סוף_תקופה(stay17a,20190101)
+כן שהה_בבית(stay17a)
+כן רופא_הורה_על_שהייה_בבית(stay17a)
+כן נדרשה_שהייה_בבית(stay17a)
+כן תקופה_של(stay17b,ben17)
+כן תחילת_תקופה(stay17b,20190102)
+כן סוף_תקופה(stay17b,20190122)
+כן רופא_הורה_על_שהייה_בבית(stay17b)
+כן נדרשה_שהייה_בבית(stay17b)
+? ילד_חולה(@ben17,@20190101) and בבית_מעל_21_ימים(@ben17,@20190101)

@@ -1,0 +1,6 @@
+define case1()
+  under "100 Are the approvals required by section 5(a) in place?" if רשאי_להתקין_תקנות(@regulations100,@20190101)
+define case2()
+  under "101 Are the approvals required by section 5(a) in place?" if not (רשאי_להתקין_תקנות(@regulations101,@20190101))
+define case3()
+  under "102 Are the approvals required by section 5(a) in place?" if not (רשאי_להתקין_תקנות(@regulations102,@20190101))

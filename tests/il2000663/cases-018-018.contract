@@ -1,0 +1,2 @@
+define case1()
+  under "18 Does Dana have a continuing illness?" if not (מחלה_מתמשכת(@dana18,@illness18,@20190128))

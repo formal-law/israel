@@ -1,0 +1,17 @@
+# 50
+# Use dates in January 2019.
+# A 22-day ordered home stay ending today instantiates the stipulated sick-pupil status.
+כן זכאי_לפי_סעיף_6א_לחוק_לימוד_חובה(lea50,20190122)
+לא בעל_צרכים_מיוחדים(lea50,20190122)
+כן תקופה_של(stay_lea50,lea50)
+כן תחילת_תקופה(stay_lea50,20190101)
+כן סוף_תקופה(stay_lea50,20190122)
+כן שהה_בבית(stay_lea50)
+כן רופא_הורה_על_שהייה_בבית(stay_lea50)
+כן נדרשה_שהייה_בבית(stay_lea50)
+# The aunt falls outside the statutory list of parents.
+כן נושא_המסמך(plan50,תכנית_חינוך)
+כן הורה_לפי_חוק_לימוד_חובה(parent1_lea50,lea50,20190122)
+כן מתגורר_עם_הילד(parent1_lea50,lea50,20190122)
+לא מסכים_לחינוך_בבית(parent1_lea50,lea50,plan50,20190122)
+? הסכמת_הורים_לבית(@lea50,@plan50,@20190122)

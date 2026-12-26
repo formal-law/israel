@@ -1,0 +1,2 @@
+define case1()
+  under "51 Would that location fulfill the duty to provide the lesson?" if not (חינוך_בבית_לפי_התכנית(@library51,@lea51,@20190122))

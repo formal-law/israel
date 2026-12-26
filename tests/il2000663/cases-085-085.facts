@@ -1,0 +1,31 @@
+# 85
+# One shekel per money unit. The ordinary institutional rates use parts per 10,000.
+# A scheduled home lesson with a consenting resident parent instantiates the stated service under the Law.
+# A 22-day ordered home stay ending today instantiates the stipulated sick-pupil status.
+כן זכאי_לפי_סעיף_6א_לחוק_לימוד_חובה(pupil85,20190122)
+לא בעל_צרכים_מיוחדים(pupil85,20190122)
+כן תקופה_של(stay_pupil85,pupil85)
+כן תחילת_תקופה(stay_pupil85,20190101)
+כן סוף_תקופה(stay_pupil85,20190122)
+כן שהה_בבית(stay_pupil85)
+כן רופא_הורה_על_שהייה_בבית(stay_pupil85)
+כן נדרשה_שהייה_בבית(stay_pupil85)
+כן נושא_המסמך(plan85,תכנית_חינוך)
+כן התכנית_בתוקף(plan85,20190122)
+לא חופשה_בחינוך_הממלכתי(20190122)
+כן נכלל_בהסדרי_התכנית(plan85,pupil85,חולים,20190122)
+לא התכנית_מתירה_חינוך_בחופשה(plan85,pupil85,חולים,20190122)
+כן הורה_לפי_חוק_לימוד_חובה(parent1_pupil85,pupil85,20190122)
+כן מתגורר_עם_הילד(parent1_pupil85,pupil85,20190122)
+כן מסכים_לחינוך_בבית(parent1_pupil85,pupil85,plan85,20190122)
+כן הוראה(lesson_pupil85)
+כן לימוד(lesson_pupil85)
+כן פעילות_בבית_הילד(lesson_pupil85,pupil85,plan85,20190122)
+כן הוצאה_על(cost_pupil85,lesson_pupil85)
+כן סכום_הוצאה(cost_pupil85,1000)
+כן רשות_חינוך_מקומית_לתלמיד(authority85,pupil85,20190122)
+כן שיעור_רגיל_במוסד(מדינה,authority85,pupil85,20190122,7000)
+כן שיעור_רגיל_במוסד(רשות_מקומית,authority85,pupil85,20190122,3000)
+# The volunteering neighbourhood council is distinct from the statutory authority.
+לא רשות_חינוך_מקומית_לתלמיד(council85,pupil85,20190122)
+? שיעור_המימון_לחולה(@רשות_מקומית,@council85,@pupil85,@20190122,@3000)

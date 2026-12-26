@@ -1,0 +1,2 @@
+define case1()
+  under "111 Does compliance with this Law alone excuse the inspection?" if not (not נשמרת_הוראה_אחרת(@external111,@inspection111,@20190101))

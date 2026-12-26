@@ -1,0 +1,2 @@
+define case1()
+  under "31 (disputed) Do these periods establish a continuing illness?" if not (מחלה_מתמשכת(@eli31,@illness31,@20190130))

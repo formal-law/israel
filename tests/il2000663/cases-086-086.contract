@@ -1,0 +1,2 @@
+define case1()
+  under "86 Must the state pay 700 shekels?" if סכום_למימון_בבית(@מדינה,@authority86,@pupil86,@cost_pupil86,@20190122,@700)

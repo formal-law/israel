@@ -1,0 +1,48 @@
+# Written by tools/cases.py from cases-103-105.facts. Change that file.
+סוג דין = אין
+סוג הוצאה = אין
+סוג הוראה_אחרת = אין
+סוג הורה = אין
+סוג חדר = אין
+סוג כסף = 0
+סוג מוסד = אין
+סוג מחלה_או_ליקוי = אין
+סוג מנהל = אין
+סוג מסגרת = אין
+סוג מסמך = regulations103, regulations104, regulations105
+סוג מספר_יום = 43466
+סוג פעילות = אין
+סוג רשות = אין
+סוג שיעור = 0
+סוג שנה = 2019
+סוג תאריך = 20190101
+סוג תלמיד = אין
+סוג תקופה = אין
+
+# לוח השנה
+כן מספרו_בלוח(20190101,43466)
+
+# 103
+# An arbitrary snapshot in 2019.
+כן נושא_המסמך(regulations103,תקנות_ביצוע)
+כן שר_החינוך_קבע(regulations103,20190101)
+כן בתחום_סמכות_שר_הבריאות(regulations103,20190101)
+לא אישור_הוועדה(regulations103,20190101)
+כן אישור_שר_הבריאות(regulations103,20190101)
+לא התייעץ_עם_הוועדה(regulations103,20190101)
+
+# 104
+# An arbitrary snapshot in 2019.
+כן נושא_המסמך(regulations104,תקנות_ביצוע)
+כן שר_החינוך_קבע(regulations104,20190101)
+כן בתחום_סמכות_שר_הבריאות(regulations104,20190101)
+כן אישור_הוועדה(regulations104,20190101)
+כן אישור_שר_הבריאות(regulations104,20190101)
+לא התייעץ_עם_הוועדה(regulations104,20190101)
+
+# 105
+# An arbitrary snapshot in 2019.
+כן נושא_המסמך(regulations105,תקנות_ביצוע)
+כן בתחום_סמכות_שר_הבריאות(regulations105,20190101)
+כן אישור_הוועדה(regulations105,20190101)
+# The Health Minister alone made the regulations. The Education Minister merely approved.

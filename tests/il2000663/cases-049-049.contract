@@ -1,0 +1,2 @@
+define case1()
+  under "49 (disputed) Does one resident parent's consent suffice?" if not (הסכמת_הורים_לבית(@lea49,@plan49,@20190122))

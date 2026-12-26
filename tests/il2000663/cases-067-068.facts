@@ -1,0 +1,15 @@
+# 67
+# An arbitrary snapshot in 2019.
+כן נושא_המסמך(instructions67,הקמה_והפעלה)
+כן שר_החינוך_קבע(instructions67,20190101)
+כן אישור_שר_הבריאות(instructions67,20190101)
+לא אישור_הוועדה(instructions67,20190101)
+? תנאי_קביעת_הוראות(@instructions67,@20190101)
+
+# 68
+# An arbitrary snapshot in 2019.
+כן נושא_המסמך(instructions68,הקמה_והפעלה)
+כן שר_החינוך_קבע(instructions68,20190101)
+לא אישור_שר_הבריאות(instructions68,20190101)
+לא אישור_הוועדה(instructions68,20190101)
+? תנאי_קביעת_הוראות(@instructions68,@20190101)

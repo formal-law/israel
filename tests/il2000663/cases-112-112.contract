@@ -1,0 +1,2 @@
+define case1()
+  under "112 Does this Law still provide for the home lesson?" if חובה_לחנך_בבית(@pupil112,@plan112,@20190122)

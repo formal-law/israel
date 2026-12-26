@@ -1,0 +1,27 @@
+# 103
+# An arbitrary snapshot in 2019.
+כן נושא_המסמך(regulations103,תקנות_ביצוע)
+כן שר_החינוך_קבע(regulations103,20190101)
+כן בתחום_סמכות_שר_הבריאות(regulations103,20190101)
+לא אישור_הוועדה(regulations103,20190101)
+כן אישור_שר_הבריאות(regulations103,20190101)
+לא התייעץ_עם_הוועדה(regulations103,20190101)
+? רשאי_להתקין_תקנות(@regulations103,@20190101)
+
+# 104
+# An arbitrary snapshot in 2019.
+כן נושא_המסמך(regulations104,תקנות_ביצוע)
+כן שר_החינוך_קבע(regulations104,20190101)
+כן בתחום_סמכות_שר_הבריאות(regulations104,20190101)
+כן אישור_הוועדה(regulations104,20190101)
+כן אישור_שר_הבריאות(regulations104,20190101)
+לא התייעץ_עם_הוועדה(regulations104,20190101)
+? רשאי_להתקין_תקנות(@regulations104,@20190101)
+
+# 105
+# An arbitrary snapshot in 2019.
+כן נושא_המסמך(regulations105,תקנות_ביצוע)
+כן בתחום_סמכות_שר_הבריאות(regulations105,20190101)
+כן אישור_הוועדה(regulations105,20190101)
+# The Health Minister alone made the regulations. The Education Minister merely approved.
+? ממונה_על_הביצוע(@שר_הבריאות)

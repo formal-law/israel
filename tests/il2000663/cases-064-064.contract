@@ -1,0 +1,2 @@
+define case1()
+  under "64 Does this Law require a lesson today?" if not (חובה_לחנך_במסגרת_באשפוז(@pupil64,@plan64,@cedar64,@20190101))

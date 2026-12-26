@@ -1,0 +1,53 @@
+# Written by tools/cases.py from cases-083-083.facts. Change that file.
+סוג דין = אין
+סוג הוצאה = cost_pupil83
+סוג הוראה_אחרת = אין
+סוג הורה = parent1_pupil83
+סוג חדר = אין
+סוג כסף = 1000, 300
+סוג מוסד = אין
+סוג מחלה_או_ליקוי = אין
+סוג מנהל = אין
+סוג מסגרת = אין
+סוג מסמך = plan83
+סוג מספר_יום = 43466, 43487
+סוג פעילות = lesson_pupil83
+סוג רשות = authority83
+סוג שיעור = 7000, 3000
+סוג שנה = 2019
+סוג תאריך = 20190101, 20190122
+סוג תלמיד = pupil83
+סוג תקופה = stay_pupil83
+
+# לוח השנה
+כן מספרו_בלוח(20190101,43466)
+כן מספרו_בלוח(20190122,43487)
+
+# 83
+# One shekel per money unit. The ordinary institutional rates use parts per 10,000.
+# A scheduled home lesson with a consenting resident parent instantiates the stated service under the Law.
+# A 22-day ordered home stay ending today instantiates the stipulated sick-pupil status.
+כן זכאי_לפי_סעיף_6א_לחוק_לימוד_חובה(pupil83,20190122)
+לא בעל_צרכים_מיוחדים(pupil83,20190122)
+כן תקופה_של(stay_pupil83,pupil83)
+כן תחילת_תקופה(stay_pupil83,20190101)
+כן סוף_תקופה(stay_pupil83,20190122)
+כן שהה_בבית(stay_pupil83)
+כן רופא_הורה_על_שהייה_בבית(stay_pupil83)
+כן נדרשה_שהייה_בבית(stay_pupil83)
+כן נושא_המסמך(plan83,תכנית_חינוך)
+כן התכנית_בתוקף(plan83,20190122)
+לא חופשה_בחינוך_הממלכתי(20190122)
+כן נכלל_בהסדרי_התכנית(plan83,pupil83,חולים,20190122)
+לא התכנית_מתירה_חינוך_בחופשה(plan83,pupil83,חולים,20190122)
+כן הורה_לפי_חוק_לימוד_חובה(parent1_pupil83,pupil83,20190122)
+כן מתגורר_עם_הילד(parent1_pupil83,pupil83,20190122)
+כן מסכים_לחינוך_בבית(parent1_pupil83,pupil83,plan83,20190122)
+כן הוראה(lesson_pupil83)
+כן לימוד(lesson_pupil83)
+כן פעילות_בבית_הילד(lesson_pupil83,pupil83,plan83,20190122)
+כן הוצאה_על(cost_pupil83,lesson_pupil83)
+כן סכום_הוצאה(cost_pupil83,1000)
+כן רשות_חינוך_מקומית_לתלמיד(authority83,pupil83,20190122)
+כן שיעור_רגיל_במוסד(מדינה,authority83,pupil83,20190122,7000)
+כן שיעור_רגיל_במוסד(רשות_מקומית,authority83,pupil83,20190122,3000)

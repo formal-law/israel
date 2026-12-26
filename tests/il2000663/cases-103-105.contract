@@ -1,0 +1,6 @@
+define case1()
+  under "103 (disputed) Are the approvals required by section 5(a) in place?" if רשאי_להתקין_תקנות(@regulations103,@20190101)
+define case2()
+  under "104 Are the approvals required by section 5(a) in place?" if רשאי_להתקין_תקנות(@regulations104,@20190101)
+define case3()
+  under "105 Were the regulations made by the officer named in section 5(a)?" if not (ממונה_על_הביצוע(@שר_הבריאות))

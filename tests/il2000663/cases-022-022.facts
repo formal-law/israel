@@ -1,0 +1,15 @@
+# 22
+# Day one is 1 January. The last required treatment day is inclusive.
+כן זכאי_לפי_סעיף_6א_לחוק_לימוד_חובה(dana22,20190209)
+לא בעל_צרכים_מיוחדים(dana22,20190209)
+כן רשום_כבית_חולים_לפי_הפקודה(lake22,20190101)
+כן מחלקת_ילדים(lake22,20190101)
+לא מחלקת_ילדים_ונוער(lake22,20190101)
+כן תקופה_של(course22,dana22)
+כן תחילת_תקופה(course22,20190101)
+כן סוף_תקופה(course22,20190110)
+כן נובעת_ממצב(course22,illness22)
+כן נדרש_טיפול_במוסד(course22,lake22)
+# The illness persists through day 40. Voluntary visits on days 11–30 carry no medical need.
+כן ממשיך_לסבול_בהפסקה(illness22,20190209)
+? מחלה_מתמשכת(@dana22,@illness22,@20190209)

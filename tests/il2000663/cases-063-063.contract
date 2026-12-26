@@ -1,0 +1,2 @@
+define case1()
+  under "63 May the lesson take place during this vacation?" if מותר_לחנך_באשפוז_בחופשה(@pupil63,@plan63,@cedar63,@20190101)

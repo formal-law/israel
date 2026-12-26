@@ -1,0 +1,9 @@
+# 76
+# An arbitrary snapshot in 2019.
+כן רשום_כבית_חולים_לפי_הפקודה(institution76,20190101)
+לא מחלקת_ילדים(institution76,20190101)
+לא מחלקת_ילדים_ונוער(institution76,20190101)
+כן מנהל_המוסד(director76,institution76,20190101)
+לא מאפשר_הקמת_מסגרת(director76,institution76,20190101)
+לא מאפשר_הפעלת_מסגרת(director76,institution76,20190101)
+? חובת_המנהל_לאפשר_הקמה_והפעלה(@director76,@institution76,@20190101)
