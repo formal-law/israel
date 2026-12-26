@@ -1,0 +1,8 @@
+define case1()
+  under "The sole filer gets exactly half, as does the second child" if חובה_לחשב_ביחד(@דן46,@תמר46,@רות46,@תמר46,@20220601,@2022063001)
+define case2()
+  under "The sole filer gets exactly half, as does the second child (2)" if תגמול_חודשי_בסכום(@דן46,@תמר46,@20220601,@2022063001,@4000) and תגמול_חודשי_בסכום(@רות46,@תמר46,@20220601,@2022063001,@4000)
+define case3()
+  under "The sole filer gets exactly half, as does the second child (3)" if תגמול_כולל(@תמר46,@20220601,@2022063001,@8000)
+define case4()
+  under "The sole filer gets exactly half, as does the second child (4)" if not (יתרת_תגמול_לתשלום(@דן46,@תמר46,@20220601,@2022063001,@8000))

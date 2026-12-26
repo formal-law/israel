@@ -1,2 +1,2 @@
 define case1()
-  under "47 Must the Institute split that benefit between Dan and Ruth?" if not (חלק_יחסי_אחד_מתוך(@דן47,@תמר47,@20220601,@2022063001,@2) and חלק_יחסי_אחד_מתוך(@רות47,@תמר47,@20220601,@2022063001,@2))
+  under "47 Must the Institute split that benefit between Dan and Ruth?" if not (חובה_לחשב_ביחד(@דן47,@תמר47,@רות47,@תמר47,@20220601,@2022063001))

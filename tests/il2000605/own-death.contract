@@ -1,0 +1,4 @@
+define case1()
+  under "Child dies before mother in same incident" if not (זכאי_לתגמול_חודשי(@דן,@רות,@20240402,@2024040801))
+define case2()
+  under "A sibling survived long enough to become orphaned" if זכאי_לתגמול_חודשי(@גיל,@רות,@20240402,@2024040801)

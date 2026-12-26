@@ -1,1 +1,0 @@
-37: The interface provides a power to amend an order and an initial issuance duty, but no duty to amend after an update.

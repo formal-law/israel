@@ -1,0 +1,4 @@
+define case1()
+  under "Separate deaths on one day each support a full single-child payment" if יתרת_תגמול_לתשלום(@דן48,@תמר48,@20220601,@2022063001,@6000) and יתרת_תגמול_לתשלום(@רות48,@הורה48,@20220601,@2022063001,@6000)
+define case2()
+  under "Separate deaths on one day each support a full single-child payment (2)" if not (יתרת_תגמול_לתשלום(@דן48,@הורה48,@20220601,@2022063001,@6000) or יתרת_תגמול_לתשלום(@רות48,@תמר48,@20220601,@2022063001,@6000))

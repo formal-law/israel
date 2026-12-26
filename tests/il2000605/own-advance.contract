@@ -1,0 +1,8 @@
+define case1()
+  under "Monthly credit paid two days before the representative date" if נזקף_לתגמול(@העברה,@דן,@רות,@20240430,@2024043001)
+define case2()
+  under "Institute owes no second payment" if not (יתרת_תגמול_לתשלום(@דן,@רות,@20240430,@2024043001,@6000))
+define case3()
+  under "The credit cannot reduce a different month" if יתרת_תגמול_לתשלום(@דן,@רות,@20240331,@2024043001,@6000)
+define case4()
+  under "The credit cannot reduce a different month (2)" if not (נזקף_לתגמול(@העברה,@דן,@רות,@20240331,@2024043001))

@@ -1,0 +1,2 @@
+define case1()
+  under "61 Does section 9 compel the minister to make those regulations?" if not (אופי_הסמכות_להתקין(@שר_העבודה_והרווחה,@תקנה61,@2022063001,@חובה))

@@ -1,0 +1,4 @@
+define case1()
+  under "Officeholder and living parent" if not (חובת_הכרעה_בשאלת_הפשע(@אביב,@רות,@2024040201))
+define case2()
+  under "A specific outstanding request" if חובת_הכרעה_בשאלת_הפשע(@אביב,@אב,@2024040201)

@@ -1,0 +1,2 @@
+define case1()
+  under "37 May that court hear the benefit suit?" if not (רשאית_לדון(@אזרחי37,@הליך37,@2022063001))

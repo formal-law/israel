@@ -1,0 +1,6 @@
+define case1()
+  under "Treasury remits 150 against two direct costs of 100" if חובת_האוצר_לשפות_את_המוסד(@אחת,@2024040203) or חובת_האוצר_לשפות_את_המוסד(@שתיים,@2024040203)
+define case2()
+  under "Stipulated allocation of the single remittance" if יתרת_שיפוי(@שתיים,@2024040203,@50)
+define case3()
+  under "Stipulated allocation of the single remittance (2)" if not (חובת_האוצר_לשפות_את_המוסד(@אחת,@2024040203))

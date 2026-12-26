@@ -1,0 +1,2 @@
+define case1()
+  under "37 Must the Finance Minister amend the order?" if not (קביעה_בחובה(@אוצר, @תיקון_צו, @20131002))

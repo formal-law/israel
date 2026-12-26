@@ -1,0 +1,8 @@
+define case1()
+  under "Treasury remits 150 against two direct costs of 100" if חובת_האוצר_לשפות_את_המוסד(@אחת,@2024040203) or חובת_האוצר_לשפות_את_המוסד(@שתיים,@2024040203)
+define case2()
+  under "The split is unknown but cannot exhaust both debts" if across some record (יתרת_שיפוי(@אחת,@2024040203,@50)) and across some record (not (יתרת_שיפוי(@אחת,@2024040203,@50)))
+define case3()
+  under "The split is unknown but cannot exhaust both debts (2)" if across some record (יתרת_שיפוי(@שתיים,@2024040203,@50)) and across some record (not (יתרת_שיפוי(@שתיים,@2024040203,@50)))
+define case4()
+  under "The split is unknown but cannot exhaust both debts (3)" if not (יתרת_שיפוי(@אחת,@2024040203,@50) and יתרת_שיפוי(@שתיים,@2024040203,@50))

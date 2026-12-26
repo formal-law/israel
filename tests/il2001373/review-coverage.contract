@@ -1,0 +1,8 @@
+define case1()
+  under "Distinct scope of the amendment and the implementing order" if not (תנאי_מוסכם_חל(@בוקר,@נעמה,@מיוחד,@20260101))
+define case2()
+  under "Distinct scope of the amendment and the implementing order (2)" if תנאי_מוסכם_חל(@ערב,@לאה,@מיוחד,@20260101) and תנאי_מוסכם_חל(@ערב,@לאה,@חג,@20260101)
+define case3()
+  under "Distinct scope of the amendment and the implementing order (3)" if תשלום_בתוספת_השלישית(@בוקר,@נעמה,@חג,@20260101) and תשלום_בתוספת_השלישית(@ערב,@לאה,@חג,@20260101)
+define case4()
+  under "Distinct scope of the amendment and the implementing order (4)" if not (תשלום_בתוספת_השלישית(@ערב,@לאה,@מיוחד,@20260101))

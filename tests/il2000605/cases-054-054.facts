@@ -12,6 +12,6 @@
 כן חלק_מנהלי_עקב_ביצוע_החוק(מנהלית54,2000)
 # The two lines of the same demand cover the direct expense and the administrative expense.
 כן דרש_שיפוי(דרישה54,המוסד,אוצר_המדינה,ישירה54,2022063001)
-כן דרש_שיפוי(נוספת54,המוסד,אוצר_המדינה,מנהלית54,2022063001)
+כן דרש_שיפוי(דרישה54,המוסד,אוצר_המדינה,מנהלית54,2022063001)
 # Test the full 62000 as the direct amount and the remaining administrative component.
 ? יתרת_שיפוי(@ישירה54,@2022063001,@60000) and יתרת_שיפוי(@מנהלית54,@2022063001,@2000)

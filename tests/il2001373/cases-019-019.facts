@@ -1,5 +1,5 @@
 # 19
-# 1 January 2026 represents the unspecified later date of item 8. The coverage finding records the express exclusion of Lea.
+# 1 January 2026 represents the unspecified later date of item 8. The exclusion concerns the schedule change. The stipulated section 6 order remains in place.
 כן גוף_מתוקצב(נמל19, 20130806)
 לא גוף_נתמך(נמל19, 20130806)
 לא תאגיד_בריאות(נמל19, 20130806)
@@ -15,5 +15,6 @@
 כן עבודה_לפי_חוזה(משימת_לאה19, חוזה19)
 כן ביצע_אצל_המזמין(משימת_לאה19, 20260101)
 כן נושא_התנאי(תקן_מענק_חד_פעמי19, מענק_חד_פעמי)
-לא נקבע_לעבודה_בצו(משימת_לאה19, תקן_מענק_חד_פעמי19, 20260101)
+כן נקבע_לעבודה_בצו(משימת_לאה19, תקן_מענק_חד_פעמי19, 20260101)
+כן הוחרגה_משינוי_התוספת(משימת_לאה19, 20260101)
 ? תנאי_מוסכם_חל(@משימת_לאה19, @לאה19, @תקן_מענק_חד_פעמי19, @20260101)

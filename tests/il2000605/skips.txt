@@ -1,4 +1,0 @@
-37: The interface exposes exclusive jurisdiction only. It cannot test whether an ordinary civil court may hear the suit without necessarily having exclusive jurisdiction.
-45: The 8000-shekel aggregate is given directly. The interface accepts only wage and rate inputs, so exact payments of 4000 each would require inventing those inputs or assuming the calculated aggregate.
-50: The interface exposes incorporation with necessary modifications but has no predicate for a duty to apply a provision unchanged where modifications are required.
-61: The interface expresses ministerial power and responsibility, but no duty to adopt a specified regulation.

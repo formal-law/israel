@@ -1,0 +1,2 @@
+define case1()
+  under "50 Does section 3(b) require unmodified application in those circumstances?" if not (נדרשת_החלה_ללא_שינוי(@דן50,@תמר50,@20220601,@2022063001,@סעיף_141))
