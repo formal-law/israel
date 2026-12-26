@@ -1,0 +1,6 @@
+define case1()
+  under "5 Waiver predating the undertaking, with no operative waiver at delivery" if התחייבות_בכתב(@נדר,@20240102) and רשאי_לחזור(@רון,@נדר,@20240102)
+define case2()
+  under "5 Same signing date, waiver takes effect upon delivery" if התחייבות_בכתב(@הבטחה,@20240102) and ויתור_בכתב(@הבטחה,@20240102)
+define case3()
+  under "5 Same signing date, waiver takes effect upon delivery (2)" if not (רשאי_לחזור(@רון,@הבטחה,@20240102))
