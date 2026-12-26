@@ -1,0 +1,6 @@
+define case1()
+  under "8(a) The free keeper pays to return hired crates the day after returning the piano" if not (שומר(@keeper,@piano,@20240103))
+define case2()
+  under "8(a) The free keeper pays to return hired crates the day after returning the piano (2)" if חייב_לשפות(@owner,@keeper,@crates)
+define case3()
+  under "8(a) A paid keeper incurs a similar bill" if not (חייב_לשפות(@owner,@keeper,@case))

@@ -1,0 +1,24 @@
+# Written by tools/cases.py from keepers-directions.facts. Change that file.
+סוג אדם = keeper, owner, clerk
+סוג הוצאה = אין
+סוג חוב = אין
+סוג מלון = אין
+סוג נזק = loss
+סוג נכס = box
+סוג עניין = שמירה, אחריות, תביעה, השבה, פעולה, שיפוי, עכבון, קיזוז
+סוג פיצוי = אין
+סוג פעולה = אין
+סוג תאריך = 20240101, 20240102, 20240103
+
+# 11 A third party secured the directions after the owner refused return
+כן מחזיק_כדין(keeper,box)
+כן מחזיק_בשביל(keeper,box,owner)
+כן תחילת_השמירה(keeper,box,20240101)
+כן זכאי_להחזיר(keeper,box,20240102)
+כן עשה_להחזרה(keeper,box,owner,20240102)
+כן לא_קיבל(owner,box,keeper,20240102)
+כן פעל_בתום_לב_לפי_הוראות_בית_המשפט(keeper,box,20240103)
+כן לשמירה_אישית(keeper,box)
+כן מסר(keeper,box,clerk,20240103)
+כן אבדן_או_נזק(loss,box)
+כן אירע(loss,20240103)

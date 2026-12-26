@@ -1,0 +1,6 @@
+define case1()
+  under "11 A third party secured the directions after the owner refused return" if פטור_לפי_הוראות(@keeper,@owner,@box,@20240103)
+define case2()
+  under "11 A third party secured the directions after the owner refused return (2)" if not (אחראי(@keeper,@owner,@loss))
+define case3()
+  under "11 A third party secured the directions after the owner refused return (3)" if not (פטור_לפי_הוראות(@keeper,@owner,@box,@20240102))

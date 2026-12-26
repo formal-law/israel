@@ -21,7 +21,7 @@
 ? yes: שומר_שכר(@host,@ring,@20240102)
 
 ## 12(c),12(e) A delivery to the other hotel's manager does not secure the accommodation debt
-כן חייב_עקב_אירוח(guest,host,room)
+כן חייב_עקב_אירוח(guest,host,room,inn)
 כן נכס_של(gold,guest)
 כן תחילת_השמירה(host,gold,20240101)
 כן תחילת_השמירה(manager,gold,20240101)
@@ -41,3 +41,7 @@
 כן הודיע_בזמן_על_אבדן(guest,manager,loss)
 ? yes: פטור_מלון(@host,@guest,@loss)
 ? no: אחראי(@host,@guest,@loss)
+
+## 12(e) Accommodation at the proprietor's other hotel does not secure a lien here
+כן חייב_עקב_אירוח(guest,host,otherRoom,lodge)
+? no: עכבון(@host,@watch,@otherRoom,@20240102)

@@ -1,0 +1,41 @@
+## 2(d),7 A warning given by a subkeeper before returning the plants
+סוג עניין = שמירה, אחריות, תביעה, השבה, פעולה, שיפוי, עכבון, קיזוז
+כן מחזיק_כדין(keeper,plants)
+כן מחזיק_בשביל(keeper,plants,owner)
+כן תחילת_השמירה(keeper,plants,20240101)
+כן מחזיק_בשביל(sub,plants,keeper)
+כן תחילת_השמירה(sub,plants,20240102)
+כן מסר(keeper,plants,sub,20240102)
+כן נודע(keeper,frost,20240102)
+כן הודיע_בזמן(sub,owner,frost)
+כן יום_אזהרה(sub,owner,frost,20240102)
+כן נקט_אמצעים(sub,owner,frost)
+כן מסר(sub,plants,keeper,20240103)
+כן אבדן_או_נזק(frost,plants)
+כן אירע(frost,20240104)
+כן יכול_למנוע_אילו_ידע(owner,frost)
+? no: שומר_משנה(@sub,@keeper,@plants,@20240104)
+? no: אחראי(@keeper,@owner,@frost)
+
+## 2(d),7 The subkeeper alone knew of a different risk and told nobody
+כן נודע(sub,blight,20240102)
+כן אבדן_או_נזק(blight,plants)
+כן אירע(blight,20240104)
+כן יכול_למנוע_אילו_ידע(owner,blight)
+? yes: אחראי(@keeper,@owner,@blight)
+
+## 7 The former subkeeper learned of the third risk after returning the plants
+כן נודע(sub,fire,20240104)
+כן אבדן_או_נזק(fire,plants)
+כן אירע(fire,20240104)
+כן יכול_למנוע_אילו_ידע(owner,fire)
+? no: אחראי(@keeper,@owner,@fire)
+
+## 7 A message sent after return is outside the subkeeper's term
+כן נודע(keeper,heat,20240102)
+כן אבדן_או_נזק(heat,plants)
+כן אירע(heat,20240104)
+כן הודיע_בזמן(sub,owner,heat)
+כן נקט_אמצעים(sub,owner,heat)
+כן יום_אזהרה(sub,owner,heat,20240104)
+? no: הודעה_כדין(@keeper,@owner,@heat)

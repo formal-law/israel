@@ -1,0 +1,20 @@
+## 8(a) The free keeper pays to return hired crates the day after returning the piano
+סוג עניין = שמירה, אחריות, תביעה, השבה, פעולה, שיפוי, עכבון, קיזוז
+כן מחזיק_כדין(keeper,piano)
+כן מחזיק_בשביל(keeper,piano,owner)
+כן תחילת_השמירה(keeper,piano,20240101)
+כן מסר(keeper,piano,owner,20240102)
+כן הוצאה_סבירה_עקב_שמירה(crates,keeper,piano)
+כן הוצאה_ביום(crates,20240103)
+? no: שומר(@keeper,@piano,@20240103)
+? yes: חייב_לשפות(@owner,@keeper,@crates)
+
+## 8(a) A paid keeper incurs a similar bill
+כן מחזיק_כדין(keeper,harp)
+כן מחזיק_בשביל(keeper,harp,owner)
+כן תחילת_השמירה(keeper,harp,20240101)
+כן תמורה(keeper,harp)
+כן מסר(keeper,harp,owner,20240102)
+כן הוצאה_סבירה_עקב_שמירה(case,keeper,harp)
+כן הוצאה_ביום(case,20240103)
+? no: חייב_לשפות(@owner,@keeper,@case)

@@ -1,0 +1,28 @@
+# Written by tools/cases.py from keepers-return-cost.facts. Change that file.
+סוג אדם = keeper, owner
+סוג הוצאה = crates, case
+סוג חוב = אין
+סוג מלון = אין
+סוג נזק = אין
+סוג נכס = piano, harp
+סוג עניין = שמירה, אחריות, תביעה, השבה, פעולה, שיפוי, עכבון, קיזוז
+סוג פיצוי = אין
+סוג פעולה = אין
+סוג תאריך = 20240101, 20240102, 20240103
+
+# 8(a) The free keeper pays to return hired crates the day after returning the piano
+כן מחזיק_כדין(keeper,piano)
+כן מחזיק_בשביל(keeper,piano,owner)
+כן תחילת_השמירה(keeper,piano,20240101)
+כן מסר(keeper,piano,owner,20240102)
+כן הוצאה_סבירה_עקב_שמירה(crates,keeper,piano)
+כן הוצאה_ביום(crates,20240103)
+
+# 8(a) A paid keeper incurs a similar bill
+כן מחזיק_כדין(keeper,harp)
+כן מחזיק_בשביל(keeper,harp,owner)
+כן תחילת_השמירה(keeper,harp,20240101)
+כן תמורה(keeper,harp)
+כן מסר(keeper,harp,owner,20240102)
+כן הוצאה_סבירה_עקב_שמירה(case,keeper,harp)
+כן הוצאה_ביום(case,20240103)

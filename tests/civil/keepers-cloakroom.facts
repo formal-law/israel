@@ -1,0 +1,17 @@
+## 1,7,12 The cloakroom contractor returns the coat directly to the hotel guest
+סוג עניין = שמירה, אחריות, תביעה, השבה, פעולה, שיפוי, עכבון, קיזוז
+כן בעלים_של_מלון(host,inn)
+כן ניתן_מקום_לינה(guest,inn,20240101)
+כן נכס_של(coat,guest)
+כן נמצא_במלון(coat,inn)
+כן תחילת_השמירה(host,coat,20240101)
+כן תחילת_השמירה(clerk,coat,20240101)
+כן מחזיק_בשביל(clerk,coat,host)
+כן תמורה(clerk,coat)
+כן מסר(host,coat,clerk,20240101)
+כן מסר(clerk,coat,guest,20240102)
+כן אבדן_או_נזק(tear,coat)
+כן אירע(tear,20240103)
+? yes: שומר_משנה(@clerk,@host,@coat,@20240102)
+? no: שומר(@clerk,@coat,@20240103)
+? no: אחראי(@clerk,@guest,@tear)

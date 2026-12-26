@@ -1,0 +1,44 @@
+# Written by tools/cases.py from keepers-demand.facts. Change that file.
+סוג אדם = host, manager, guest
+סוג הוצאה = אין
+סוג חוב = אין
+סוג מלון = inn
+סוג נזק = scratch
+סוג נכס = watch, ring
+סוג עניין = שמירה, אחריות, תביעה, השבה, פעולה, שיפוי, עכבון, קיזוז
+סוג פיצוי = אין
+סוג פעולה = אין
+סוג תאריך = 20240101, 20240102, 20240103, 20240104, 20231201, 20231202, 20240105
+
+# 12(c) The manager returns a watch and the guest declines a fresh demand
+כן בעלים_של_מלון(host,inn)
+כן מנהל_מלון(manager,inn)
+כן ניתן_מקום_לינה(guest,inn,20240101)
+כן נכס_של(watch,guest)
+כן נמצא_במלון(watch,inn)
+כן תחילת_השמירה(host,watch,20240101)
+כן תחילת_השמירה(manager,watch,20240101)
+כן חפץ_ערך(watch)
+כן הודיע_על_חפץ(guest,watch,manager,20240101)
+כן דרש_למסור(manager,watch,guest,20240101)
+כן מסר(guest,watch,manager,20240101)
+כן מסר(manager,watch,guest,20240102)
+כן דרש_למסור(host,watch,guest,20240103)
+כן אבדן_או_נזק(scratch,watch)
+כן אירע(scratch,20240104)
+כן הודיע_בזמן_על_אבדן(guest,host,scratch)
+
+# 12(c) The manager's earlier private receipt and return of the ring preceded the stay
+כן נכס_של(ring,guest)
+כן נמצא_במלון(ring,inn)
+כן תחילת_השמירה(host,ring,20240101)
+כן תחילת_השמירה(manager,ring,20240101)
+כן חפץ_ערך(ring)
+כן מסר(guest,ring,manager,20231201)
+כן מסר(manager,ring,guest,20231202)
+כן הודיע_על_חפץ(guest,ring,manager,20240101)
+כן דרש_למסור(manager,ring,guest,20240101)
+כן מסר(guest,ring,host,20240103)
+
+# 12(c) A later delivery satisfies the renewed demand prospectively
+כן מסר(guest,watch,host,20240105)

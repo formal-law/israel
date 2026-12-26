@@ -3,8 +3,8 @@
 סוג הוצאה = אין
 סוג חוב = אין
 סוג מלון = אין
-סוג נזק = loss, dent, crack
-סוג נכס = bag, box
+סוג נזק = loss, dent, crack, tear
+סוג נכס = bag, box, coat
 סוג עניין = שמירה, אחריות, תביעה, השבה, פעולה, שיפוי, עכבון, קיזוז
 סוג פיצוי = refund
 סוג פעולה = אין
@@ -40,3 +40,15 @@
 כן אירע(crack,20240102)
 כן אחריות_נוספת_כלפי(sub,keeper,crack)
 משתנה כוונה_אחרת(sub,box,תביעה) = claims
+
+# 7,14 A finding that the agreement displaces the Act on liability itself
+כן מחזיק_כדין(keeper,coat)
+כן תחילת_השמירה(keeper,coat,20240101)
+כן מחזיק_בשביל(keeper,coat,owner)
+כן תחילת_השמירה(sub,coat,20240101)
+כן מחזיק_בשביל(sub,coat,keeper)
+כן מסר(keeper,coat,sub,20240101)
+כן אבדן_או_נזק(tear,coat)
+כן אירע(tear,20240102)
+כן אחריות_נוספת_כלפי(sub,keeper,tear)
+כן כוונה_אחרת(sub,coat,אחריות)

@@ -1,0 +1,29 @@
+# Written by tools/cases.py from keepers-hotel-debts.facts. Change that file.
+סוג אדם = host, guest
+סוג הוצאה = אין
+סוג חוב = parking, luggage
+סוג מלון = inn
+סוג נזק = אין
+סוג נכס = coat, car, bag
+סוג עניין = שמירה, אחריות, תביעה, השבה, פעולה, שיפוי, עכבון, קיזוז
+סוג פיצוי = אין
+סוג פעולה = אין
+סוג תאריך = 20240101, 20231201, 20231202
+
+# 12(e) A private parking debt unrelated to the hotel
+כן בעלים_של_מלון(host,inn)
+כן ניתן_מקום_לינה(guest,inn,20240101)
+כן נכס_של(coat,guest)
+כן נמצא_במלון(coat,inn)
+כן תחילת_השמירה(host,coat,20240101)
+כן תחילת_השמירה(host,car,20231201)
+כן מחזיק_כדין(host,car)
+כן מחזיק_בשביל(host,car,guest)
+כן מסר(host,car,guest,20231202)
+כן חייב_עקב_שמירה(guest,host,parking,car)
+
+# 12(e) A debt for looking after the guest's luggage at this hotel
+כן נכס_של(bag,guest)
+כן נמצא_במלון(bag,inn)
+כן תחילת_השמירה(host,bag,20240101)
+כן חייב_עקב_שמירה(guest,host,luggage,bag)

@@ -1,7 +1,7 @@
 # Written by tools/cases.py from keepers-branches.facts. Change that file.
 סוג אדם = host, manager, guest
 סוג הוצאה = אין
-סוג חוב = room
+סוג חוב = room, otherRoom
 סוג מלון = inn, lodge
 סוג נזק = loss
 סוג נכס = watch, ring, gold, bag
@@ -30,7 +30,7 @@
 כן דרש_למסור(manager,ring,guest,20240101)
 
 # 12(c),12(e) A delivery to the other hotel's manager does not secure the accommodation debt
-כן חייב_עקב_אירוח(guest,host,room)
+כן חייב_עקב_אירוח(guest,host,room,inn)
 כן נכס_של(gold,guest)
 כן תחילת_השמירה(host,gold,20240101)
 כן תחילת_השמירה(manager,gold,20240101)
@@ -46,3 +46,6 @@
 כן אבדן_או_נזק(loss,bag)
 כן אירע(loss,20240102)
 כן הודיע_בזמן_על_אבדן(guest,manager,loss)
+
+# 12(e) Accommodation at the proprietor's other hotel does not secure a lien here
+כן חייב_עקב_אירוח(guest,host,otherRoom,lodge)

@@ -1,0 +1,4 @@
+define case1()
+  under "12(e) A private parking debt unrelated to the hotel" if not (עכבון(@host,@coat,@parking,@20240101))
+define case2()
+  under "12(e) A debt for looking after the guest's luggage at this hotel" if עכבון(@host,@coat,@luggage,@20240101)
