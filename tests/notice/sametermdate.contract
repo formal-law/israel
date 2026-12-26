@@ -1,0 +1,6 @@
+define case1()
+  under "The prior fixed term was disclosed just before the same-day conversion to indefinite work" if נמסר_לפני_השינוי_באותו_יום(@המשך,@תיק,@20190102)
+define case2()
+  under "The prior fixed term was disclosed just before the same-day conversion to indefinite work (2)" if הפרת_שינוי(@המשך,@20190202)
+define case3()
+  under "The prior fixed term was disclosed just before the same-day conversion to indefinite work (3)" if not (משך_מוסכם(@תיק,@365,@20190202))

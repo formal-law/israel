@@ -1,0 +1,4 @@
+define case1()
+  under "Employment with no disclosure of duration changed to a fixed term" if הפרת_הודעה_ראשונה(@תיק,@20191105)
+define case2()
+  under "Employment with no disclosure of duration changed to a fixed term (2)" if not (הפרת_שינוי(@סיום,@20191105))

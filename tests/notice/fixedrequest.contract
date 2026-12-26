@@ -1,0 +1,6 @@
+define case1()
+  under "Incumbent made fixed-term in November, then extended in December, request the next month" if פרט_נדרש(@תיק,@אורך_התקופה,@20030106)
+define case2()
+  under "Incumbent made fixed-term in November, then extended in December, request the next month (2)" if not (פרט_נדרש(@תיק,@תקופה_לא_קצובה,@20030106))
+define case3()
+  under "Incumbent made fixed-term in November, then extended in December, request the next month (3)" if הפרת_שינוי(@הארכה,@20030105)

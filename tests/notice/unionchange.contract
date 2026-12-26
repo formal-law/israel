@@ -1,0 +1,8 @@
+define case1()
+  under "Incumbent with no request, collective agreement began during employment, then union moved" if הסדרה_במועד(@הסכם,@תיק,@20200101)
+define case2()
+  under "Incumbent with no request, collective agreement began during employment, then union moved (2)" if הפרת_שינוי(@מעבר,@20200215)
+define case3()
+  under "Incumbent with no request, collective agreement began during employment, then union moved (3)" if not (חובת_הודעה_ראשונה(@תיק,@20200215))
+define case4()
+  under "Incumbent with no request, collective agreement began during employment, then union moved (4)" if not (הפרת_שינוי(@מעבר,@20200131))

@@ -1,0 +1,6 @@
+define case1()
+  under "One interview. Candidate accepted for alternative vacancy in the same selection" if המועמד_התקבל(@פניה,@20200110)
+define case2()
+  under "One interview. Candidate accepted for alternative vacancy in the same selection (2)" if not (חייב_בדחייה(@פניה,@20200111))
+define case3()
+  under "One interview. Candidate accepted for alternative vacancy in the same selection (3)" if not (הפרת_דחייה(@פניה,@20200125))

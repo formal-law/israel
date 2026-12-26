@@ -1,0 +1,8 @@
+define case1()
+  under "Power over separate transfer notices" if רשאי_להסדיר_הודעה(@התחלת_העברות,@צורה,@20200101)
+define case2()
+  under "Power over separate transfer notices (2)" if רשאי_להסדיר_הודעה(@התחלת_העברות,@דרך_מסירה,@20200101)
+define case3()
+  under "Power over separate transfer notices (3)" if not (רשאי_להסדיר_הודעה(@התחלת_העברות,@צורה,@20020620))
+define case4()
+  under "Power over separate transfer notices (4)" if not (רשאי_להסדיר_הודעה(@התקדמות,@צורה,@20200101))

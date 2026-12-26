@@ -1,0 +1,6 @@
+define case1()
+  under "Earliest possible knowledge on an unlisted day reaches the exemplary commencement boundary" if not (הפרת_שינוי(@מעבר,@20111211))
+define case2()
+  under "Earliest possible knowledge on an unlisted day reaches the exemplary commencement boundary (2)" if across some record (הפרת_שינוי(@מעבר,@20111212)) and across some record (not (הפרת_שינוי(@מעבר,@20111212)))
+define case3()
+  under "Earliest possible knowledge on an unlisted day reaches the exemplary commencement boundary (3)" if across some record (מועד_מזכה_לדוגמה(@מחדל) and הפרת_שינוי(@מעבר,@20111212)) and across some record (not (מועד_מזכה_לדוגמה(@מחדל) and הפרת_שינוי(@מעבר,@20111212)))

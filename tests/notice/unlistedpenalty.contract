@@ -1,0 +1,6 @@
+define case1()
+  under "Earliest possible knowledge on an unlisted day reaches the criminal commencement boundary" if not (הפרת_שינוי(@מעבר,@20020920))
+define case2()
+  under "Earliest possible knowledge on an unlisted day reaches the criminal commencement boundary (2)" if across some record (הפרת_שינוי(@מעבר,@20020921)) and across some record (not (הפרת_שינוי(@מעבר,@20020921)))
+define case3()
+  under "Earliest possible knowledge on an unlisted day reaches the criminal commencement boundary (3)" if across some record (עבירת_אחריות_קפידה(@מפעל,@מחדל,@20020921)) and across some record (not (עבירת_אחריות_קפידה(@מפעל,@מחדל,@20020921)))

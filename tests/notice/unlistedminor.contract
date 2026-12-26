@@ -1,0 +1,8 @@
+define case1()
+  under "Minor and two days of confirmed ignorance. The next day is absent" if not (חובת_שינוי(@מעבר,@20030103))
+define case2()
+  under "Minor and two days of confirmed ignorance. The next day is absent (2)" if across some record (מועד_אחרון_לשינוי(@מעבר,@20030111)) and across some record (not (מועד_אחרון_לשינוי(@מעבר,@20030111)))
+define case3()
+  under "Minor and two days of confirmed ignorance. The next day is absent (3)" if not (הפרת_שינוי(@מעבר,@20030111))
+define case4()
+  under "Minor and two days of confirmed ignorance. The next day is absent (4)" if across some record (הפרת_שינוי(@מעבר,@20030112)) and across some record (not (הפרת_שינוי(@מעבר,@20030112)))

@@ -1,0 +1,8 @@
+define case1()
+  under "A partial terms notice states the role. Transfers start later" if חובת_הודעה_נפרדת(@תיק,@קרן,@20200120,@20200120)
+define case2()
+  under "A partial terms notice states the role. Transfers start later (2)" if חובת_שינוי(@קידום,@20200401)
+define case3()
+  under "A partial terms notice states the role. Transfers start later (3)" if נמסר_פרט(@תיק,@עיקרי_התפקיד,@20200401)
+define case4()
+  under "A partial terms notice states the role. Transfers start later (4)" if הפרת_הודעה_ראשונה(@תיק,@20200401)

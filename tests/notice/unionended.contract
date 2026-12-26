@@ -1,0 +1,4 @@
+define case1()
+  under "Incumbent with no request, coverage ended before union moved" if not (נדרש_ארגון_במועד(@תיק,@20200101))
+define case2()
+  under "Incumbent with no request, coverage ended before union moved (2)" if not (הפרת_שינוי(@מעבר,@20200215))

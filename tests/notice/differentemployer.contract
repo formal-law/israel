@@ -1,0 +1,4 @@
+define case1()
+  under "A reused intake name with a different employer cannot create a common selection" if not (אותו_מיון(@ראשון,@שני))
+define case2()
+  under "A reused intake name with a different employer cannot create a common selection (2)" if not (הפרת_דחייה(@פניה,@20200125))

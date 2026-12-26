@@ -1,0 +1,8 @@
+define case1()
+  under "One screening, mutually alternative vacancies. A single hire fills the opening via the second vacancy" if אותו_מיון(@ראשון,@שני)
+define case2()
+  under "One screening, mutually alternative vacancies. A single hire fills the opening via the second vacancy (2)" if הפרת_דחייה(@פניה,@20200125)
+define case3()
+  under "One screening, mutually alternative vacancies. A single hire fills the opening via the second vacancy (3)" if מועד_דחייה(@פניה,@20200124)
+define case4()
+  under "One screening, mutually alternative vacancies. A single hire fills the opening via the second vacancy (4)" if not (הפרת_דחייה(@פניה,@20200124))

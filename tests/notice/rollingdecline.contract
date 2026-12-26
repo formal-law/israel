@@ -1,0 +1,6 @@
+define case1()
+  under "More than one hire possible. Another accepted, applicant remains, then rejected shortly after, no second hire" if חובת_דחייה(@פניה,@20200125)
+define case2()
+  under "More than one hire possible. Another accepted, applicant remains, then rejected shortly after, no second hire (2)" if not (הפרת_דחייה(@פניה,@20200125))
+define case3()
+  under "More than one hire possible. Another accepted, applicant remains, then rejected shortly after, no second hire (3)" if not (קבלת_אחר(@פניה,@20200110))

@@ -1,0 +1,8 @@
+define case1()
+  under "First written request after the change and February assessment" if הסדרה_במועד(@הסכם,@תיק,@20200101)
+define case2()
+  under "First written request after the change and February assessment (2)" if הפרת_שינוי(@מעבר,@20200215)
+define case3()
+  under "First written request after the change and February assessment (3)" if not (חובת_הודעה_ראשונה(@תיק,@20200215))
+define case4()
+  under "First written request after the change and February assessment (4)" if פרט_נדרש(@תיק,@מען_הארגון,@20200401)
