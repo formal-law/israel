@@ -1,0 +1,2 @@
+define case1()
+  under "108 Does section 3 prescribe six months' imprisonment for that conduct?" if עונש_מאסר_בחודשים(@גיל108,@משמרת_גיל108,@6)

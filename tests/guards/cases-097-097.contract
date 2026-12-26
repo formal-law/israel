@@ -1,0 +1,2 @@
+define case1()
+  under "97 May the court alter the condition while retaining the approval?" if השלום_רשאי_לפסוק(@תיק97,@שינוי_תנאים,@3)

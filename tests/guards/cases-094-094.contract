@@ -1,0 +1,2 @@
+define case1()
+  under "94 May that court cancel the ban?" if השלום_רשאי_לפסוק(@תיק94,@ביטול,@3)

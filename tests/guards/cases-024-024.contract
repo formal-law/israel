@@ -1,0 +1,2 @@
+define case1()
+  under "24 Does section 2(a) prohibit his work?" if not (איסור_חמושה(@פעילות_גיל24))

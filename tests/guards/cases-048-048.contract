@@ -1,0 +1,2 @@
+define case1()
+  under "48 Does section 2(a) prohibit the 10:00 work?" if not (איסור_חמושה(@פעילות_גיל48))

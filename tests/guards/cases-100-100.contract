@@ -1,0 +1,2 @@
+define case1()
+  under "100 Must a single judge hear the appeal?" if חובת_דיון_בדן_יחיד(@ערעור_דינה100)

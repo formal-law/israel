@@ -1,0 +1,2 @@
+define case1()
+  under "66 May Ruth impose this condition under section 2(c)?" if not (רשאי_להתנות_לא_חמושה(@צו66))

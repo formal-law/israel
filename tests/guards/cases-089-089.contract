@@ -1,0 +1,2 @@
+define case1()
+  under "89 May she apply for cancellation in civil proceedings in the Magistrates' Court?" if רשאי_לפנות_לשלום_בהליך_אזרחי(@אורחת89,@צו89,@ביטול,@2)

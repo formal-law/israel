@@ -1,0 +1,2 @@
+define case1()
+  under "117 Does the conduct fall within the paragraph added by section 5?" if חלופת_השמירה_בהטרדה_מאיימת(@גיל117,@משמרת_גיל117)

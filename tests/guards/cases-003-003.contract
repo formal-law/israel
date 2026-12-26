@@ -1,0 +1,2 @@
+define case1()
+  under "3 Does section 2(a) apply to his shift?" if משמרת_כפופה(@פעילות_גיל3,@שירות_גיל3,@1) and שמירה_חמושה(@פעילות_גיל3)

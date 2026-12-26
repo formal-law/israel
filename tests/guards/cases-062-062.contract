@@ -1,0 +1,2 @@
+define case1()
+  under "62 May Ruth ban that post under section 2(c)?" if not (רשאי_לאסור_לא_חמושה(@החלטה62))

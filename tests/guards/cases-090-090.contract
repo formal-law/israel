@@ -1,0 +1,2 @@
+define case1()
+  under "90 May she apply for cancellation in her own right under section 2(e)?" if not (רשאי_לפנות_לשלום_בהליך_אזרחי(@אורחת90,@צו90,@ביטול,@2))

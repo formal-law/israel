@@ -1,0 +1,2 @@
+define case1()
+  under "88 Does the concurrent Pine approval require senior consent to this Cedar extension?" if not (צורך_באישור_בכיר(@שני88))

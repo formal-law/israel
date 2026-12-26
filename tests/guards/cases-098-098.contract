@@ -1,0 +1,2 @@
+define case1()
+  under "98 May she appeal to the District Court?" if רשאי_לערער_למחוזי(@דינה98,@פסק98,@4)

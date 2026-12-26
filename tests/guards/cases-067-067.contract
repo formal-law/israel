@@ -1,0 +1,2 @@
+define case1()
+  under "67 (disputed) May she impose the condition there under section 2(c)?" if not (רשאי_להתנות_לא_חמושה(@צו67))

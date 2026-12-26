@@ -1,0 +1,2 @@
+define case1()
+  under "28 (disputed) Does the licence bring this shift within section 2(f)?" if not (חריג_ברכוש_משותף(@שירות_גיל28,@1))

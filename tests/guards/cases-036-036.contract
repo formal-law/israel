@@ -1,0 +1,2 @@
+define case1()
+  under "36 May she approve armed guarding here?" if רשאי_לאשר_חמושה(@החלטה36)

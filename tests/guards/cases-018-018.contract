@@ -1,0 +1,2 @@
+define case1()
+  under "18 Does section 2(a) cover Gil's shift?" if across some record (משמרת_כפופה(@פעילות_גיל18,@שירות_גיל18,@1) and שמירה_חמושה(@פעילות_גיל18)) and across some record (not (משמרת_כפופה(@פעילות_גיל18,@שירות_גיל18,@1) and שמירה_חמושה(@פעילות_גיל18)))

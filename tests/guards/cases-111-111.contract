@@ -1,0 +1,2 @@
+define case1()
+  under "111 Does section 3 prescribe the penalty for Tal on these facts?" if not (עונש_מאסר_בחודשים(@טל111,@משמרת_טל111,@6))

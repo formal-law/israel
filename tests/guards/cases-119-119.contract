@@ -1,0 +1,2 @@
+define case1()
+  under "119 Does the Act assign that minister responsibility for implementation?" if ממונה_על_ביצוע(@השר_לביטחון_הפנים,@20090301)

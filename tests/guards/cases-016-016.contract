@@ -1,0 +1,2 @@
+define case1()
+  under "16 Does section 2(a) cover Gil's shift?" if not (משמרת_כפופה(@פעילות_גיל16,@שירות_גיל16,@1) and שמירה_חמושה(@פעילות_גיל16))

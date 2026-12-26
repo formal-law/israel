@@ -1,0 +1,2 @@
+define case1()
+  under "113 Does the approval displace the separate permit requirement?" if not (not שמירת_דינים_בשירותי_שמירה(@20090301))

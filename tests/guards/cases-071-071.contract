@@ -1,0 +1,2 @@
+define case1()
+  under "71 Does section 2(a) prohibit the shift?" if איסור_חמושה(@משמרת_גיל71)

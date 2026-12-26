@@ -1,0 +1,2 @@
+define case1()
+  under "57 May Ruth ban his work because of that protest alone?" if not (רשאי_לאסור_לא_חמושה(@החלטה57))

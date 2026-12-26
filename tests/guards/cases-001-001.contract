@@ -1,0 +1,2 @@
+define case1()
+  under "1 Does this Act forbid his work that day?" if not (איסור_חמושה(@פעילות_גיל1) or איסור_לא_חמושה(@פעילות_גיל1))

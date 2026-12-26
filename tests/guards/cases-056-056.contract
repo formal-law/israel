@@ -1,0 +1,2 @@
+define case1()
+  under "56 May Ruth impose a ban?" if רשאי_לאסור_לא_חמושה(@החלטה56)

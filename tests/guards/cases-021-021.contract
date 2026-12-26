@@ -1,0 +1,2 @@
+define case1()
+  under "21 Does section 2(a) prohibit his work?" if איסור_חמושה(@פעילות_גיל21)

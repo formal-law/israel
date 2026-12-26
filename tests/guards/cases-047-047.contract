@@ -1,0 +1,2 @@
+define case1()
+  under "47 (disputed) Does section 2(b) give her power to impose it?" if not (רשאי_להתנות_חמושה(@החלטה47))

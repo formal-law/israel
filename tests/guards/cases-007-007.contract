@@ -1,0 +1,2 @@
+define case1()
+  under "7 Does section 2 prohibit his work?" if across some record (איסור_חמושה(@פעילות_גיל7) or איסור_לא_חמושה(@פעילות_גיל7)) and across some record (not (איסור_חמושה(@פעילות_גיל7) or איסור_לא_חמושה(@פעילות_גיל7)))

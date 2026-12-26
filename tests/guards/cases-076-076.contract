@@ -1,0 +1,2 @@
+define case1()
+  under "76 Does the shift violate that condition?" if not (הפרת_תנאי(@משמרת_גיל76,@צו76,@תג76))

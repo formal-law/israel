@@ -1,0 +1,2 @@
+define case1()
+  under "104 Does Gil violate section 2?" if עיסוק_בניגוד_לסעיף_2(@גיל104,@משמרת_גיל104)

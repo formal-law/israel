@@ -1,0 +1,2 @@
+define case1()
+  under "34 Does the approval remove the section 2(a) prohibition?" if across some record (אישור_למשמרת(@החלטה34,@פעילות_גיל34)) and across some record (not (אישור_למשמרת(@החלטה34,@פעילות_גיל34)))

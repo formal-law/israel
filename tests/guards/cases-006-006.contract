@@ -1,0 +1,2 @@
+define case1()
+  under "6 Is he engaged in armed guarding under the Act?" if not (שמירה_חמושה(@פעילות_גיל6))

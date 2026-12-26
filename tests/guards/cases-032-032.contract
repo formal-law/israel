@@ -1,0 +1,2 @@
+define case1()
+  under "32 Does the approval remove the section 2(a) prohibition?" if אישור_למשמרת(@החלטה32,@פעילות_גיל32)

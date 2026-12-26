@@ -1,0 +1,10 @@
+39: The interface can test permission to approve armed guarding, but has no predicate for a duty to approve it.
+59: The interface can test permission to ban unarmed guarding, but has no predicate for a duty to ban it.
+63: The prohibition power in the interface targets unarmed service only. No proposal tests power under section 2(c) to prohibit armed service.
+72: There is no test of authority to grant a proposed initial term of a specified length with senior consent. The term-validity test concerns an actual grant and the consent field is for renewals.
+92: The only prospective application power concerns civil proceedings in the Magistrates' Court. Gil has made no filing to test, and a District Court application cannot be proposed.
+93: There is no prospective power to initiate a criminal procedure, and no application was filed to test as an actual filing.
+96: The interface can test the court's powers or record a ruling already given. It cannot predict the outcome of a pending application.
+101: A duty to hear an appeal with one judge can be tested. Absence of such a duty would not establish permission to hear it with three judges.
+121: Neither a duty to issue implementation regulations nor breach by omission is represented. The available test concerns power to issue them.
+125: The procedural-rule power takes only filing or hearing as its subject. Abolishing the need for leave cannot be proposed as either one.

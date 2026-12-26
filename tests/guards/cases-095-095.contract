@@ -1,0 +1,2 @@
+define case1()
+  under "95 May that court uphold the ban?" if השלום_רשאי_לפסוק(@תיק95,@אישור,@3)

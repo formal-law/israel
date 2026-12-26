@@ -1,0 +1,2 @@
+define case1()
+  under "123 Does section 6(b) authorize that measure?" if רשאי_לקבוע_סדרי_דין(@שר_המשפטים,@ערעור_למחוזי,@הגשה,@20090301)

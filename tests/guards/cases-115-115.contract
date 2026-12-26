@@ -1,0 +1,2 @@
+define case1()
+  under "115 Does the conduct fall within paragraph (5) added to section 2(b) of the Prevention of Threatening Harassment Law?" if חלופת_השמירה_בהטרדה_מאיימת(@גיל115,@משמרת_גיל115)

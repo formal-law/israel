@@ -1,0 +1,2 @@
+define case1()
+  under "120 May that minister make implementation regulations on this subject?" if רשאי_להתקין_תקנות_ביצוע(@השר_לביטחון_הפנים,@20090301)

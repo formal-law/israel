@@ -1,0 +1,2 @@
+define case1()
+  under "44 Is Gil's guarding prohibited?" if not (איסור_חמושה(@פעילות_גיל44))

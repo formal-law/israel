@@ -1,0 +1,2 @@
+define case1()
+  under "91 May he seek a change of the condition in civil proceedings in the Magistrates' Court?" if רשאי_לפנות_לשלום_בהליך_אזרחי(@גיל91,@צו91,@שינוי_תנאים,@2)

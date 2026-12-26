@@ -1,0 +1,2 @@
+define case1()
+  under "5 Does section 2 prohibit his work?" if not (איסור_חמושה(@פעילות_גיל5) or איסור_לא_חמושה(@פעילות_גיל5))

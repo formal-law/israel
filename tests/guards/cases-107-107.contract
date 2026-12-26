@@ -1,0 +1,2 @@
+define case1()
+  under "107 Does his shift violate section 2?" if עיסוק_בניגוד_לסעיף_2(@גיל107,@משמרת_גיל107)

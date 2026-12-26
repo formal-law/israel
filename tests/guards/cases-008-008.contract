@@ -1,0 +1,2 @@
+define case1()
+  under "8 Is the shift armed guarding?" if not (שמירה_חמושה(@פעילות_גיל8))

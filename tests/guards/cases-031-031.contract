@@ -1,0 +1,2 @@
+define case1()
+  under "31 Does the purported approval remove the section 2(a) prohibition?" if not (אישור_למשמרת(@החלטה31,@פעילות_גיל31))

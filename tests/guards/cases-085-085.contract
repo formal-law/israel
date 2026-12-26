@@ -1,0 +1,2 @@
+define case1()
+  under "85 May Ruth grant those 91 days as one extension?" if not (רשאי_להאריך(@שלישי85))

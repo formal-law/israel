@@ -1,0 +1,2 @@
+define case1()
+  under "82 Does section 2(a) prohibit Gil's day 181 shift?" if across some record (איסור_חמושה(@משמרת_גיל82)) and across some record (not (איסור_חמושה(@משמרת_גיל82)))

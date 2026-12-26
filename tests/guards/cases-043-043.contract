@@ -1,0 +1,2 @@
+define case1()
+  under "43 Is Tal's guarding prohibited?" if איסור_חמושה(@פעילות_טל43)
