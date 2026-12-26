@@ -1,0 +1,25 @@
+## Two people may participate in the same removal
+כן יום_המועד(1,19691201)
+כן יום_המועד(2,19691202)
+כן יום_המועד(3,19691203)
+כן יום_המועד(4,19691204)
+כן הוריד_דלת(דן,תא,א,1)
+כן הוריד_דלת(טל,תא,א,1)
+כן פורק_מנגנון(ידית,תא,1)
+? yes: הוריד_קודם(@דן,@תא,@א,@2)
+? yes: הוריד_קודם(@טל,@תא,@א,@2)
+
+## Without any refitting, a second detachment of the same door or release is inconsistent
+משתנה ניתקה_דלת(תא,א,2) = impossibleDoor
+משתנה פורק_מנגנון(ידית,תא,2) = impossibleRelease
+? no: ניתקה_דלת(@תא,@א,@2)
+? no: פורק_מנגנון(@ידית,@תא,@2)
+
+## Independent evidence of a later refit allows a new removal to remain uncertain
+כן הורכבה_דלת(תא,א,3)
+כן הותקן_מנגנון(ידית,תא,3)
+משתנה הוריד_דלת(דן,תא,א,4) = possibleDoor
+משתנה פורק_מנגנון(ידית,תא,4) = possibleRelease
+? open: ניתוק_דלת(@תא,@א,@4)
+? open: מנגנון_קבוע(@ידית,@תא,@4)
+? no: הוריד_קודם(@טל,@תא,@א,@4)
