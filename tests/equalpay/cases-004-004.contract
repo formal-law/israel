@@ -1,0 +1,2 @@
+define case1()
+  under "4 Is Dan entitled to equal wages with Lia?" if זכות_לשכר_שווה(@משרת_דן4,@משרת_ליה4,@שכר_בסיס4,@20230601)

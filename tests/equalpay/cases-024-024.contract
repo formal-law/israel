@@ -1,0 +1,2 @@
+define case1()
+  under "24 May the Justice Minister set that tariff?" if not (רשאי_לקבוע_תעריף_מרבי(@הצעה24,@20230601))

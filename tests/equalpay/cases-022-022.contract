@@ -1,0 +1,2 @@
+define case1()
+  under "22 May the Justice Minister prescribe these procedures?" if רשאי_לקבוע_סדרי_מומחה(@הצעה22,@20230601)

@@ -1,0 +1,2 @@
+define case1()
+  under "15 May the court appoint an expert to advise whether the jobs are the same, substantially the same or of equal value?" if רשאי_למנות_מומחה(@הליך15,@20230601)

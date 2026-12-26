@@ -1,0 +1,2 @@
+define case1()
+  under "62 Is the public report compliant?" if not (תוכן_פומבי_תקין(@פומבי62))

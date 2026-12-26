@@ -1,0 +1,4 @@
+define case1()
+  under "98 May that organisation file the claim?" if not (רשאי_להגיש(@ארגון_נשים98,@הליך98,@משרת_ליה98,@20230601))
+define case2()
+  under "99 May the court allow all three to be heard in a manner it directs?" if רשאי_להשמיע(@ארגון_נשים99,@הליך99,@20230601) and רשאי_להשמיע(@דן99,@הליך99,@20230601) and רשאי_להשמיע(@ארגון_א99,@הליך99,@20230601)

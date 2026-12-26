@@ -1,0 +1,2 @@
+define case1()
+  under "109 Was the consultation requirement satisfied when the regulations were issued?" if not (רשאי_להסדיר_הליך_וראיות(@תקנות109,@20230306))

@@ -1,0 +1,2 @@
+define case1()
+  under "55 Has Cedar fulfilled its annual notice obligation to Dan?" if not (מסר_מידע_שנתי(@ארז55,@פנימי55,@דן55,@20220601))

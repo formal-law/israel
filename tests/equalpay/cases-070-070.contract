@@ -1,0 +1,2 @@
+define case1()
+  under "70 Does the transmission alone count as Oak's public report?" if not (פרסום_באמצעות_הממונה(@אלון70,@פומבי70,@20220601))

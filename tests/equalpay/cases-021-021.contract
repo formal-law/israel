@@ -1,0 +1,2 @@
+define case1()
+  under "21 May the court order payment of the expert's fee and expenses from the Treasury?" if not (רשאי_לחייב_את_האוצר(@מינוי21,@20230601))

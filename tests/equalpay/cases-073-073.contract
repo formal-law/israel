@@ -1,0 +1,2 @@
+define case1()
+  under "73 May the minister make this extension order?" if not (רשאי_להרחיב(@צו73,@20220601))

@@ -1,0 +1,2 @@
+define case1()
+  under "19 May the court fix the expert's fee and expenses and charge Cedar alone?" if רשאי_לקבוע_שכר_והוצאות(@מינוי19,@הליך19,@20230601) and רשאי_לחייב_צד(@מינוי19,@ארז19,@20230601)

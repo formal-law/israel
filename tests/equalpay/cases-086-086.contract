@@ -1,0 +1,2 @@
+define case1()
+  under "86 Is 6 March 2024 the payment date for those differences under that law?" if מועד_לתשלום(@פסק86,@ליה86,@20240306)

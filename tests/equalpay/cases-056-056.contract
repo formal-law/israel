@@ -1,0 +1,2 @@
+define case1()
+  under "56 Must Cedar give Lia that prohibited notice?" if not (חייב_להודיע_לעובד(@ארז56,@פנימי56,@ליה56,@20220601))

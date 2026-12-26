@@ -1,0 +1,4 @@
+define case1()
+  under "76 May the minister make the order?" if רשאי_לשנות_שנייה(@צו76,@20220601) and רשאי_לשנות_שלישית(@צו76,@20220601)
+define case2()
+  under "77 May the minister make this order?" if not (רשאי_לשנות_שלישית(@צו77,@20220601))

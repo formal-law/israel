@@ -1,0 +1,2 @@
+define case1()
+  under "28 Does section 6(a) justify the bonus difference?" if הפרש_מותר(@משרת_ליה28,@משרת_דן28,@בונוס28,@20230601)

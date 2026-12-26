@@ -1,0 +1,2 @@
+define case1()
+  under "57 Has Cedar fulfilled the ordinary public reporting obligation?" if not (פרסום_ישיר(@ארז57,@פנימי57,@פומבי57,@20220601))

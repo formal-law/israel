@@ -1,0 +1,2 @@
+define case1()
+  under "67 May Cedar include that explanation?" if not (מותר_לכלול_הסבר(@פומבי67,@הסבר67))

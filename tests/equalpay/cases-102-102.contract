@@ -1,0 +1,2 @@
+define case1()
+  under "102 Can either document deprive Lia of the statutory right?" if not (not אין_להתנות_או_לוותר(@ליה102,@שכר_שווה102,@20230601))

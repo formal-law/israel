@@ -1,0 +1,2 @@
+define case1()
+  under "16 May the court appoint the expert on its own initiative?" if רשאי_למנות_מומחה(@הליך16,@20230601)

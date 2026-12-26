@@ -1,0 +1,4 @@
+define case1()
+  under "92 May Lia herself file?" if רשאי_להגיש(@ליה92,@הליך92,@משרת_ליה92,@20230601)
+define case2()
+  under "93 May Union A file on her behalf under section 9?" if רשאי_להגיש(@ארגון_א93,@הליך93,@משרת_ליה93,@20230601)

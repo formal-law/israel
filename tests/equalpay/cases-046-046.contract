@@ -1,0 +1,2 @@
+define case1()
+  under "46 Does the allowance count as pay for the annual reports?" if not (שכר_לדיווח(@קצובת_ביגוד46))

@@ -1,0 +1,2 @@
+define case1()
+  under "74 Must Cedar prepare its annual internal report?" if חובת_דוח_פנימי(@ארז74,@20230601)

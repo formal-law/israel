@@ -1,0 +1,4 @@
+define case1()
+  under "84 Was the filing within the limitation period?" if בתוך_חמש_שנים(@הליך84,@20260115)
+define case2()
+  under "85 Was the filing within the limitation period?" if not (בתוך_חמש_שנים(@הליך85,@20260116))

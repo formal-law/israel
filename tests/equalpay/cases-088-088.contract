@@ -1,0 +1,2 @@
+define case1()
+  under "88 Does section 8(b) set 6 March as the payment date for that compensation?" if not (מועד_לתשלום(@פסק88,@ליה88,@20240306))

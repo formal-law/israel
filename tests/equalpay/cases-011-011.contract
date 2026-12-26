@@ -1,0 +1,2 @@
+define case1()
+  under "11 Should both benefits enter the equal-pay comparison?" if גמול_לעניין_החוק(@נוכחות11) and גמול_לעניין_החוק(@ציוד11)

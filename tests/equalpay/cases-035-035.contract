@@ -1,0 +1,2 @@
+define case1()
+  under "35 Must it address sex in that report?" if חייב_להתייחס_למין(@תאגיד_מים35,@מים_11_5,@20220601)

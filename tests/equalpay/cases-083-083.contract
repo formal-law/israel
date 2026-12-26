@@ -1,0 +1,2 @@
+define case1()
+  under "83 Must Cedar supply them under this law?" if not (חובת_מידע_לפי_דרישה(@בקשה83,@רמות83,@20230601))

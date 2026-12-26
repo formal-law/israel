@@ -1,0 +1,6 @@
+# 13
+# Use 1 January 2023 for filing, 1 May for preceding procedural events and 1 June for the question.
+כן הוגשה_לפי_החוק(הליך13,20230101)
+כן בעל_דין(הליך13,ליה13)
+# The violation, equal treatment order and absence of pecuniary loss have no separate input fields.
+? רשאי_לפסוק_פיצויים(@הליך13,@20230601)

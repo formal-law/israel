@@ -1,0 +1,4 @@
+define case1()
+  under "71 May the minister make the extension order that day?" if not (רשאי_להרחיב(@צו71,@20220531))
+define case2()
+  under "72 May the minister make the extension order that day?" if רשאי_להרחיב(@צו72,@20220601)

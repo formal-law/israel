@@ -1,0 +1,2 @@
+define case1()
+  under "47 Is this method of segmentation permitted?" if קבוצת_עובדים(@אריזה47) and קבוצת_עובדים(@תחזוקה47)

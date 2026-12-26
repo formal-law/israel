@@ -1,0 +1,2 @@
+define case1()
+  under "30 Has the burden under section 6(b) already shifted to Cedar?" if not (נטל_ההוכחה_על_המעסיק(@הליך30,@ארז30,@מחלוקת30,@20230601))

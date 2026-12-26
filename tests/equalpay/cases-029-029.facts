@@ -1,0 +1,9 @@
+# 29
+# Use 1 January 2023 for filing, 1 May for preceding procedural events and 1 June for the question.
+כן הוגשה_לפי_החוק(הליך29,20230101)
+כן בעל_דין(הליך29,ארז29)
+כן במחלוקת(הליך29,מחלוקת29,ארז29)
+כן מצא_השוואה(מחלוקת29,20230501)
+# The travel allowance justification is an employer claim, without a finding on its merits.
+כן טען_להצדקה(ארז29,מחלוקת29,20230501)
+? נטל_ההוכחה_על_המעסיק(@הליך29,@ארז29,@מחלוקת29,@20230601)

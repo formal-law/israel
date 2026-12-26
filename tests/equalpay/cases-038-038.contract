@@ -1,0 +1,2 @@
+define case1()
+  under "38 May the Economy Minister make the order on that approval?" if not (רשאי_לשנות_ראשונה(@הצעה38,@20220601))

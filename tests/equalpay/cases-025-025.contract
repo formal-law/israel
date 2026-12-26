@@ -1,0 +1,2 @@
+define case1()
+  under "25 Does section 2 allow that difference?" if הפרש_מותר(@משרת_ליה25,@משרת_דן25,@שכר_ליחידה25,@20230601)

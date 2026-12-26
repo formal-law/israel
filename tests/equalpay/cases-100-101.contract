@@ -1,0 +1,4 @@
+define case1()
+  under "100 May the court allow Union B to be heard?" if רשאי_להשמיע(@ארגון_ב100,@הליך100,@20230601)
+define case2()
+  under "101 Does section 10 give the court power to hear that employee on this basis?" if not (רשאי_להשמיע(@דן101,@הליך101,@20230601))

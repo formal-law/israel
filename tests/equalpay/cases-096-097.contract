@@ -1,0 +1,4 @@
+define case1()
+  under "96 May Union B bring the claim?" if not (רשאי_להגיש(@ארגון_ב96,@הליך96,@משרת_ליה96,@20230601))
+define case2()
+  under "97 May the women's rights organisation file?" if רשאי_להגיש(@ארגון_נשים97,@הליך97,@משרת_ליה97,@20230601)

@@ -1,0 +1,2 @@
+define case1()
+  under "2 Does section 2 give Lia a right to equal wages with Dan?" if not (זכות_לשכר_שווה(@משרת_ליה2,@משרת_דן2,@שכר_בסיס2,@20230601))

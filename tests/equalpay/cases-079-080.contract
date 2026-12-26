@@ -1,0 +1,4 @@
+define case1()
+  under "79 Must Cedar supply the requested information?" if חובת_מידע_לפי_דרישה(@בקשה79,@רמות79,@20230601)
+define case2()
+  under "80 Must Oak supply the information to Lia?" if not (חובת_מידע_לפי_דרישה(@בקשה80,@רמות80,@20230601))

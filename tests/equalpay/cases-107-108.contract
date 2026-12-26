@@ -1,0 +1,4 @@
+define case1()
+  under "107 Does the minister responsible for implementation have power to make these regulations?" if שר_העבודה_ממונה_ורשאי_להתקין_תקנות_ביצוע(@20230601)
+define case2()
+  under "108 May the Justice Minister issue those regulations?" if רשאי_להסדיר_הליך_וראיות(@תקנות108,@20230601)

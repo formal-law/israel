@@ -1,0 +1,2 @@
+define case1()
+  under "66 May Cedar include the additional figures in that form?" if not (מותר_לכלול_הסבר(@פומבי66,@הסבר66))

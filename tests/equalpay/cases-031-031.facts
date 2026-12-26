@@ -1,0 +1,9 @@
+# 31
+# Use 1 January 2023 for filing, 1 May for preceding procedural events and 1 June for the question.
+כן הוגשה_לפי_החוק(הליך31,20230101)
+כן בעל_דין(הליך31,ארז31)
+כן בעל_דין(הליך31,ליה31)
+כן במחלוקת(הליך31,מחלוקת31,ארז31)
+כן מצא_השוואה(מחלוקת31,20230501)
+# Only Lia suggests seniority as a reason for the difference.
+? נטל_ההוכחה_על_המעסיק(@הליך31,@ארז31,@מחלוקת31,@20230601)

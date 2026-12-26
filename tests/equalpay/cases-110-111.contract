@@ -1,0 +1,4 @@
+define case1()
+  under "110 Has the 1996 law's repeal of the 1964 Equal Pay Law taken effect?" if not (בוטל_החוק_משנת_1964(@19960920))
+define case2()
+  under "111 Has the 1996 law's repeal of the 1964 Equal Pay Law taken effect?" if בוטל_החוק_משנת_1964(@19960921)

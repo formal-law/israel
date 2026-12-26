@@ -1,0 +1,2 @@
+define case1()
+  under "49 Does the internal report meet the statutory content requirements?" if not (נתוני_תוספת_שנייה(@פנימי49))

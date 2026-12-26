@@ -1,0 +1,2 @@
+define case1()
+  under "32 Must it include a breakdown by sex in that report?" if חייב_להתייחס_למין(@גוף_ציבורי32,@תקציב_33א,@20201025)

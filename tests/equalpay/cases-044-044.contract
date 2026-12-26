@@ -1,0 +1,2 @@
+define case1()
+  under "44 Must it also prepare an internal report for 2022?" if חובת_דוח_פנימי(@ארז44,@20230601)

@@ -1,0 +1,2 @@
+define case1()
+  under "13 May the court also award compensation?" if רשאי_לפסוק_פיצויים(@הליך13,@20230601)

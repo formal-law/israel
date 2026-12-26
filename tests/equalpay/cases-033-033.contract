@@ -1,0 +1,2 @@
+define case1()
+  under "33 Must it address sex in the publication?" if חייב_להתייחס_למין(@עמותה33,@עמותות_36ב,@20201025)

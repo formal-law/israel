@@ -1,0 +1,4 @@
+define case1()
+  under "81 Must Cedar give Lia the maintenance figures?" if not (חובת_מידע_לפי_דרישה(@בקשה81,@נתוני_תחזוקה81,@20230601))
+define case2()
+  under "82 Must Cedar include the names in its reply?" if not (חובת_מידע_לפי_דרישה(@בקשה82,@שמות82,@20230601))

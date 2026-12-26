@@ -1,0 +1,2 @@
+define case1()
+  under "54 Is Cedar required to give Lia this information without a request?" if חייב_להודיע_לעובד(@ארז54,@פנימי54,@ליה54,@20220601)
