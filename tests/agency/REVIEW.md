@@ -1,39 +1,155 @@
 # חוק השליחות
 
-First reading of [ספר החוקים 462, pp. 220–222](https://fs.knesset.gov.il/5/law/5_lsr_209709.PDF).
-Compared the printed text with the upstream excerpts in
-`../law/cases/il-agency/SOURCE.md`. The gazette has שולחים שונים in §8(2).
-The assembly tests the §21 transition, §5 express gift authority, §§14–15
-secured mandates and termination, §18 notice and §9 remedies.
+[ספר החוקים 462, pp. 220–222](https://fs.knesset.gov.il/5/law/5_lsr_209709.PDF),
+published 23 July 1965. The transcription was compared with the excerpts in
+`../law/cases/il-agency/SOURCE.md`. The gazette reads שולחים שונים in §8(2).
+This is a language-model reading of the enacted text. No lawyer has checked it.
 
-One record represents an asserted relationship, act and relevant third
-party. Related findings refer to the same act and relevant time. The date
-for a purported mandate without a relationship is the act date. Three
-months from publication is read as 23 October 1965. Earlier relationships
-retain the former law. A guarded definition outside its domain can have
-an unresolved answer. Always inspect תחולה.
+## Record
 
-Review priorities include whether §6 also applies following termination,
-the third party’s election and notice ordering, claims of independent
-acquirers, and §7 adoption after ratification. A protected right is
-reported separately from attribution of the act. Findings other than
-knowledge of termination already incorporate §18. The closed examples
-stipulate legally effective elections, breaches of duties, reasonable
-expenses, and prior acquisition. §19 flags special law, whose effect
-requires its own reading. §9 refers to remedy classes without quantifying
-loss or selecting a remedy. Check which §8 duties can be displaced
-individually, and how retention under §12 affects delivery under §8(1).
+Use YYYYMMDDnn throughout. The final two digits order events on the same day.
+An event at the query time counts. “Before” requires a strictly earlier time.
+Use separate instants for competing choices. No duration is computed.
+§21 fixes one boundary, read as 23 October 1965. Earlier relationships
+remain governed by former law. A negative result under this Act says
+nothing about the result under that law. §§19–20 preserve applicable
+special law and repeal book eleven of the Mejelle. Supply the special rule's
+substantive effect separately.
 
-## Identity review
+Give each mandate or claimed mandate one principal, agent, subject and
+start, including the date of the purported act if no relationship existed.
+Use a new mandate for every renewal. A performed act identifies its claimed
+mandate, operation, counterparty and instant. Use another act for a different
+counterparty or occasion. Without performance one can ask about proposed
+powers. Event, receipt, right, acquisition, debt and payment identifiers refer
+to individual occurrences. Use separate identifiers for distinct items and
+opposing debts, including repeated dealings between the same people.
+One price or amount per entry, in a common whole currency unit.
 
-Supersedes the single-case assumption. A mandate denotes one asserted undertaking and its creation date, even when no authority was granted. An act denotes a particular transaction evaluated at one time. The principal, agent and addressee share a population, in that order. Each legacy question selects its tuple. Its closed index is exhaustive only for those questions. The ordinary detailed rules use no index. Closed evidence exhausts the small stipulated scenario, including capacity, notices and elections as of that snapshot. Ratification is open. The same gift can be considered against different asserted mandates, and the same mandate can cover multiple acts. The grant and notice alternatives refer to the identified parties. Security must depend on performance for the same right.
+Closed inputs enumerate the history, legal classifications, restrictions,
+exceptions and affirmative evidence of knowledge. Silence on these means
+absence. Use varying facts for uncertain entries. In particular, omit all
+knowledge channels only for actual and constructive ignorance. Legal nature,
+comprehension, reasonable necessity, reliance of a secured right on performance,
+good faith, value given, presence of loss and reasonableness of expenses or
+commitments await evidence. Include comprehension at grant and performance.
+Amounts must be supplied for quantified questions, including candidate
+balances in the money domain. The engine does not validate the calendar,
+exhaustiveness of the history or uniqueness of every item identifier.
 
-Expected under §§5–7 and 14–18. Ratification can bind on a gift outside original authority without defeating a prior purchaser. Notice ends the option. Another addressee gets no such ratification. The separate sale remains unknown. Under §15(b) the termination route to the option requires agent knowledge and third-party ignorance, subject to notice of approval as in §6(b). A separate §6 basis for approval after termination remains possible. A protected mandate survives cancellation. Rights under §7 require permitted adoption for a hidden principal. A separate property cannot be retained on the first asset's evidence.
+## Reading and limits
 
-One election or approval assessment per transaction and party tuple, one alleged breach per act, one time for termination evidence and one acquisition per right and purchaser. The model does not reconstruct sequences of revocations or competing grants. §§8–13 retain aggregate breach and debt findings. Special law, joint-action rebuttal, legal capacity consequences and quantum remain external. Six original and ten additional contracts.
+* §§1–4 distinguish legal and personal acts, capacity for a particular
+  operation, creation of authority, its proof and its effects. The grant
+  describes representation towards a third party. The five forms refer to
+  the beginning of the mandate. Notice and conduct directed at one
+  counterparty do not authorize action towards another. A request enables
+  refusal while neither writing nor copy has been produced. Reading §3(b)
+  to require both would allow refusal after display alone. General capacity
+  law determines the agent's own rights and duties.
+* §§5, 16–17 distinguish direct performance from reasonable incidents.
+  The six exceptional classes need express authority even for an incident.
+  An emergency may exceed ordinary limits. Permission to appoint a subagent
+  does not itself make the appointment or resolve the appointee's capacity.
+  Group individual mandates under one grant for joint action. Rebuttal is
+  evidence for the grant. Subsequent changes to the composition of a joint
+  authority need fresh mandates.
+* §§6, 14–15, 18 distinguish termination, knowledge of it, permission to
+  treat the mandate as continuing and actual reliance. The security
+  exception requires dependence of the same right. Cancellation by an
+  agent implies that agent's knowledge. Other knowledge needs evidence,
+  including what a reasonable person should have known and notices received
+  in the usual way. Notice concerns the particular termination that took
+  place. A definite advance notice counts at the end, even if received
+  earlier. If termination is the only defect, §15(b) adds the
+  §6(b) election only where the agent knew and the counterparty did not at
+  performance. Ordinary excess has a separate §6 route. The principal may
+  ratify after termination. For a company give its actual formation date
+  and identify acts for it.
+* §6(b) permits election until knowledge of approval, even after approval.
+  The first effective election controls. Withdrawal or choosing the agent
+  defeats ratification. The claim for loss follows withdrawal. Even a
+  purported personal legal act can induce reliance. This reading allows
+  the §6(b) remedy though §1(b) bars ratification. Applying §1(b) to
+  all of §6 would deny that remedy. Protection
+  of a prior purchaser is separate from the general attribution of the act.
+  The record identifies the particular prejudice. The text supplies no
+  damages formula, rules for simultaneous incompatible choices, or mechanism
+  for reconciling concurrent grants over one transaction.
+* §§2, 7 apply to an attributed act, including after ratification. Ignorance
+  of either existence or identity at performance suffices. Notice of the
+  grant from the principal identifies both. The agent takes the initial
+  rights in hidden agency. Adoption is separate for each right and may be
+  barred by its nature, terms or circumstances. Imputed knowledge and
+  intent are linked to the act. External law supplies the actual contractual
+  obligations and their values.
+* §§8–9 distinguish acceptance from authority. Displacement affects each
+  numbered duty separately, never basic loyalty or obedience. Use a dated
+  incident for each alleged breach, including one for a missed occasion to
+  perform an outstanding duty. Two simultaneous principals require both
+  consents for one subject. Record a proposed benefit separately if asking
+  before receipt. Relevant information and documents held at acceptance
+  are included. Disclosure, delivery and accounting accrued during a mandate
+  survive termination. Other conduct duties are evaluated while the role
+  lasts. A different reading could continue duties concerning misuse of
+  information afterwards. Contract remedies require an established breach.
+  Additional remedies require causation and the counterparty's cognizance
+  or assent to that breach, a distinct finding under §9(b). Cancellation
+  stops attribution prospectively. Damages, restitution and possible
+  double recovery depend on other law.
+* §§10–13 treat assets received by reason of the agency as held for the
+  principal, including in hidden agency. A fresh receipt begins separate
+  custody. The lien covers those assets until possession ends or the
+  corresponding balance is discharged. It suspends delivery of the retained
+  document alone. A promise can breach §8(4) without being an actual
+  benefit under §10(b). The result for profit records accrual. Fees and
+  other debts must be independently established. Reasonably incurred
+  expenses and commitments are included in the amounts due. Set-off is
+  available for reciprocal debts under the same mandate, without automatic
+  extinction. Identify the creditor and recorded maturity of an agent's
+  commitment when relevant. Paying that creditor and paying the agent are
+  different events. Record full external discharge separately. Principal's
+  indemnity attaches on reasonable incurrence. Competing proprietary
+  interests, payment allocation and other legislation are outside the rules.
+* For §§6, 10–13 link receipts and debts to their particular act where
+  authority for that act matters. Otherwise an established mandate is
+  the source. Without such a grant, a single prior act under the claimed
+  mandate is taken as the source of a related receipt or expense. If there
+  are several possibilities give the link explicitly, or leave attribution
+  unsettled. Ratification takes effect for these questions once given and
+  accounts for earlier payments and releases.
 
-Replacing ת < 19651023 with ת <= 19651023 failed gratuitous, expressGift, ended, security, remedy, Day, Ratified, Recipient, Agent, Rights, Acquirer, OpenAct, End, Lien, Breach.
+## Checks
 
-Replacing ניתן_אישור_בדיעבד(ה,ש,א,צ,פ) with ניתן_אישור_בדיעבד(ה,ש,א,@חן,פ) failed Recipient.
+The original 19 author records contain 238 checks, including former situations
+on commencement, gifts, notice, protected mandates, ratification and adverse
+rights, undisclosed principals, breach and retention. They exercise repeated
+mandates and receipts, two equal payments, changing time order, multiple
+parties, absent evidence and separate remedies. The reader cites all 21
+sections. The reader's existing agency example retains its own vocabulary.
 
-Replacing הזכות_תלויה_בביצוע_נושא_השליחות(ה,ז) with הזכות_תלויה_בביצוע_נושא_השליחות(ה,@זכותב) failed ended, security.
+
+At the first independent comparison (`5e1998f`) all 104 determinate or
+open expectations matched. Case 14 is disputed and records the result under
+the conjunctive reading of §3(b). No case was skipped. These 105 cases
+are regression tests after changes made with the answers available.
+
+The comparison assumes ordinary comprehension where an agency was given
+without a capacity issue, including case 5, and uses an oral grant where
+the form of an existing appointment was unspecified. Neither is an engine
+default. Case 17 tests whether ordinary capacity law still governs the
+minor's own promise. Case 50 tests the obedience duty with reporting
+displaced, taking the garage instruction as within the undertaking.
+Cases 68, 75 and 77 name the unrelated coat and private debts with no
+agency source. This answers the agency question only.
+
+The first independent reading led to repairs for material held before
+acceptance, notice before expiry, ratified purchases, benefits in a
+different mandate and the source of a misused report. Additional controls
+distinguish §16 permission from an incapable appointee and test the
+personal-act reading of §6(b). An encoding review led to separate
+necessity and subject-connection findings in cases 27–30 and 96. Case 30
+now asks specifically about emergency authority. Case 72 originally used
+only the date of incurrence. It now also records the carrier, 1 April
+maturity and absence of payment on 20 March. The `carrier` and `emergency`
+records isolate these conditions.

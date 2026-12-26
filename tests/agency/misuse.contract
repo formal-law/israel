@@ -1,0 +1,8 @@
+define case1()
+  under "H The misused report is expressly an asset obtained through the agency" if בנאמנות(@קבלה,@דוח,@2022010103)
+define case2()
+  under "H The misused report is expressly an asset obtained through the agency (2)" if חובת_שלוח(@מ,@שימוש,@2022010103)
+define case3()
+  under "H The misused report is expressly an asset obtained through the agency (3)" if הפרת_חובה(@הדלפה,@שימוש)
+define case4()
+  under "H The misused report is expressly an asset obtained through the agency (4)" if תרופות_חוזיות(@הדלפה,@2022010103)

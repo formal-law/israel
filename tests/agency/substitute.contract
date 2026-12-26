@@ -1,0 +1,8 @@
+define case1()
+  under "E Proposed substitute known to be incapable of the very transaction" if not (כשר_לשמש_שלוח(@נועם,@רכש,@2022010101))
+define case2()
+  under "E Proposed substitute known to be incapable of the very transaction (2)" if מותר_למנות_משנה(@קניה,@נועם,@2022010101)
+define case3()
+  under "E Proposed substitute known to be incapable of the very transaction (3)" if not (יכול_להתמנות_כמשנה(@קניה,@נועם,@2022010101))
+define case4()
+  under "E Proposed substitute known to be incapable of the very transaction (4)" if יכול_להתמנות_כמשנה(@קניה,@גל,@2022010101)

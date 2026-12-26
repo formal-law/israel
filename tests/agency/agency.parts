@@ -1,2 +1,2 @@
 book ../../../lawbook-israel/חוק-השליחות/rules.law lexicon ../../../hereby/lexicons/he.txt
-record agency.law
+record agency.law lexicon ../../../hereby/lexicons/he.txt

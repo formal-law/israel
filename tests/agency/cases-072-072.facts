@@ -10,9 +10,12 @@
 כן במקום_השולח(מינוי72)
 כן פעולה_משפטית(רכישת_שטיח72)
 כן בר_דעת(עפרה72,רכישת_שטיח72,1966030100)
-# The carrier commitment is incurred on 20 March and payable 1 April. The interface records incurrence and discharge, with no separate due-date input.
+# The carrier is still unpaid on 20 March. Reimbursement by the principal is separate.
 כן מקור_החוב(מוביל72,מינוי72,1966032000)
 כן התחייבות(מוביל72)
+כן נושה_בהתחייבות(מוביל72,חברת_משלוחים72)
+כן מועד_התשלום_לנושה(מוביל72,1966040100)
+לא פרע_לנושה(מוביל72,חברת_משלוחים72,1966032000)
 כן סבירה(מוביל72)
 כן קרן(מוביל72,6)
 ? חייב_לשפות(@מוביל72,@1966032000)

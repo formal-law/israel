@@ -1,4 +1,4 @@
 define case1()
   under "29 May Leah hire storage now despite the restriction?" if not (מותר_לבצע(@מעשה29,@1966030800))
 define case2()
-  under "30 May Leah hire storage for the grain under section 5(b)?" if not (מותר_לבצע(@מעשה30,@1966030800))
+  under "30 May Leah hire storage for the grain under section 5(b)?" if not (מותר_בשעת_דחק(@מעשה30,@1966030800))

@@ -1,0 +1,4 @@
+define case1()
+  under "G Unaware customer paid a purported representative for performance that law requires in person" if not (יכול_לאשר(@עסקה,@2022010101))
+define case2()
+  under "G Unaware customer paid a purported representative for performance that law requires in person (2)" if תביעת_נזק_מהשלוח(@עסקה,@2022010102)
