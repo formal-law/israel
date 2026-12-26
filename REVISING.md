@@ -35,6 +35,11 @@ Keep the next pass through the drafts separate from this review of questions.
    clause can appear only in the amendment. Give each reader the same source passages and publication dates.
    When the consolidated text merely names the amended law, check the original publication for the operative words.
    Separate the period covered by each version from earlier events needed to decide a later question.
+   If an amendment changes only part of a law, test an unchanged provision alongside a changed one.
+   Hold the person, object and other facts fixed on the days just before and after the effective date.
+   Check the commencement and saving clauses before accepting a change in either answer. Identify the
+   earlier source or assumption. When the earlier rule is unavailable, keep the answer open and say
+   which evidence is missing. See the [blind samples](inventory/decisions.md#what-the-blind-samples-changed).
    Record the examples used and their revision in the law's review so that a correction can be traced to users of the example.
 2. **Make a first approximation.** Check the whole text, write a few small contrasting records and preserve useful
    old tests. Send difficult points back as they arise. For each one give the section, the smallest ordinary situation

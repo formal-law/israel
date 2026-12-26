@@ -53,6 +53,41 @@ including where they differ from a provisional recommendation. These are languag
 | Eligibility, employment, school duties, appeals and assistance | [Workers, pupils, transport and support](questions/workers.md) |
 | Expiry, claimants, restoration duties, enforcement and interest | [Housing, compensation, roads and interest](questions/claims.md) |
 
+## What the blind samples changed
+
+Claude received the supplied text, the draft rules, relevant amendment material and access to the engine.
+It had no author notes or expected answers. It chose difficult examples. Each author reproduced disagreements
+and ran the examples again after editing. The replay is an author check. Each sampled title remains a first
+approximation. No lawyer has checked these readings.
+
+A record can ask several questions. A rejected record supplied no answers. The last two columns count
+answers that differ from the reviewer's expectations. They include incomplete records and disputed readings.
+These targeted examples cannot estimate accuracy across the lawbook.
+
+| Scope | Runnable records | Rejected records | Questions | Before | After |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| [Denial](../tests/denial/REVIEW.md) | 20 | 2 | 35 | 5 | 2 |
+| [Shipping](../tests/vessels/REVIEW.md) | 19 | 0 | 67 | 18 | 7 |
+| [Movables, latest edition](../tests/movables/REVIEW.md) | 19 | 5 | 45 | 12 | 4 |
+| [Economic policy, §§19–22 only](../tests/il2000337/REVIEW.md) | 28 | 8 | 50 | 25 | 12 |
+
+In economic policy, 16 earlier differences cleared and nine persisted. Three other answers began to
+differ when the model stopped assuming an allocation. The [allocation checks](../tests/il2000337/allocation.facts)
+supply the missing evidence separately.
+
+For later drafts, carry forward the following questions.
+
+- Which statement does an exception protect? Keep a fair quotation and change the reporter's own words in
+  the same item. Compare [denial](../tests/denial/mixed.facts), [October](../tests/october/REVIEW.md)
+  and [defamation](../tests/defamation/quote.facts).
+- What can the group actually decide? Hold two stakes of 15 fixed and move the blocking threshold between
+  30 and 31. Also change one partner's nationality. See [joint control](../tests/vessels/partners.facts).
+- What ends a continuing remedy? Compare adequate and inadequate security at the time of tender and later.
+  Then change the contractual terms. See [substitution](../tests/movables/substitution.facts).
+- Which clauses changed? Try the same transaction on both sides of an amendment and check the earlier
+  rule for each consequence. If the earlier text is unavailable, record what cannot be decided.
+  See [assessment](../tests/il2000337/assessment.facts) and [investment timing](../tests/il2000337/timing.facts).
+
 ## Students
 
 [Draft review](../tests/students/REVIEW.md) · [Test records](../tests/students/)
