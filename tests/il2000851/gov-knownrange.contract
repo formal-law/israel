@@ -1,0 +1,8 @@
+define case1()
+  under "11C(a)(6) Either one place or two, never zero" if בחירה(@Gal,@B,@M)
+define case2()
+  under "11C(a)(6) Either one place or two, never zero (2)" if across some record (בחירה(@Gal,@B,@M) and not בחירה(@Avi,@B,@M)) and across some record (not (בחירה(@Gal,@B,@M) and not בחירה(@Avi,@B,@M)))
+define case3()
+  under "11C(a)(6) Either one place or two, never zero (3)" if (מספר_המשרות(@M,@1) and not בחירה(@Avi,@B,@M)) or (מספר_המשרות(@M,@2) and בחירה(@Avi,@B,@M))
+define case4()
+  under "11C(a)(6) Either one place or two, never zero (4)" if not (תיקו_על_משרה(@Gal,@B,@M))
