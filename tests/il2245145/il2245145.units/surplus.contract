@@ -1,0 +1,8 @@
+define transfer()
+  under "transfer" if עודף_להעברה_לאוצר(@2026,@66503,@2) and not עודף_להעברה_לאוצר(@2026,@66503,@1)
+define sameDayEarlier()
+  under "sameDayEarlier" if not שימוש_בעודף_בתוכנית(@2026,@ממשלה,@קודם,@66503,@1829001)
+define increase()
+  under "increase" if שימוש_בעודף_בתוכנית(@2026,@ממשלה,@אחרכך,@66503,@1829001)
+define remainder()
+  under "remainder" if not שימוש_בעודף_בתוכנית(@2026,@ממשלה,@אחרכך,@66503,@1829002)

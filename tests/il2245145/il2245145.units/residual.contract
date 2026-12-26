@@ -1,0 +1,6 @@
+define blank()
+  under "blank" if ללא_סכום_התחייבות(@2026,@66503) and not פירוט_הרשאה_להתחייב_ראשונה(@2026,@66503,@1)
+define otherRoute()
+  under "otherRoute" if התחייבות_מכוח_היתרה_ברגיל(@2026,@ממשלה,@רכישה,@66503,@הוצאה)
+define otherColumn()
+  under "otherColumn" if not התחייבות_מכוח_היתרה_ברגיל(@2026,@ממשלה,@רכישה,@66503,@מותנית)

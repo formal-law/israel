@@ -1,0 +1,4 @@
+define expense()
+  under "expense" if הוצאה_עסקית_לפי_ההקצאה_המקורית(@2026,@ממשלה,@דפוס,@בקשה,@72703)
+define otherEnterprise()
+  under "otherEnterprise" if not הוצאה_עסקית_לפי_ההקצאה_המקורית(@2026,@ממשלה,@אחר,@בקשה,@72703)

@@ -1,0 +1,6 @@
+define twoReceipts()
+  under "twoReceipts" if תנאי_הכנסה(@66503,@200)
+define late()
+  under "late" if not תנאי_הכנסה(@66503,@201)
+define otherProgram()
+  under "otherProgram" if not תנאי_הכנסה(@66505,@100)

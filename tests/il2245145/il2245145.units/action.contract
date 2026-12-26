@@ -1,0 +1,8 @@
+define firstDay()
+  under "firstDay" if פעולה_של_הממשלה(@ממשלה,@מוקדמת,@66503,@הוצאה)
+define outside()
+  under "outside" if not פעולה_של_הממשלה(@ממשלה,@מאוחרת,@66503,@הוצאה)
+define wrongActor()
+  under "wrongActor" if not פעולה_של_הממשלה(@רשות,@מוקדמת,@66503,@הוצאה)
+define otherColumn()
+  under "otherColumn" if not פעולה_של_הממשלה(@ממשלה,@מוקדמת,@66503,@התחייבות)

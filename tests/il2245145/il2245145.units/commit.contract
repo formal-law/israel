@@ -1,0 +1,6 @@
+define within()
+  under "within" if התחייבות_לפי_ההקצאה_המקורית(@2026,@ממשלה,@בקשה,@66611)
+define stranger()
+  under "stranger" if not התחייבות_לפי_ההקצאה_המקורית(@2026,@רשות,@בקשה,@66611)
+define differentProgram()
+  under "differentProgram" if not התחייבות_לפי_ההקצאה_המקורית(@2026,@ממשלה,@בקשה,@66605)

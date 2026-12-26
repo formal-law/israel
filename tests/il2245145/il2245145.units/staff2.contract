@@ -1,0 +1,4 @@
+define temporary()
+  under "temporary" if איוש_לפי_תוספת_שנייה(@2026,@ממשלה,@איוש,@72703,@בלתי_צמיתה)
+define otherColumn()
+  under "otherColumn" if not איוש_לפי_תוספת_שנייה(@2026,@ממשלה,@איוש,@72703,@תקן)

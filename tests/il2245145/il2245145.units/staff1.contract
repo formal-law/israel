@@ -1,0 +1,6 @@
+define temporary()
+  under "temporary" if איוש_לפי_תוספת_ראשונה(@2026,@ממשלה,@איוש,@66609,@בלתי_צמיתה)
+define otherColumn()
+  under "otherColumn" if not איוש_לפי_תוספת_ראשונה(@2026,@ממשלה,@איוש,@66609,@תקן)
+define soleAllocation()
+  under "soleAllocation" if איוש_בגבול_סעיף_המבקר(@2026,@ממשלה,@ביקורת,@66116) and not איוש_בגבול_סעיף_המבקר(@2026,@ממשלה,@איוש,@66609)

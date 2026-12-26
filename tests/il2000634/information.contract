@@ -1,0 +1,8 @@
+define case1()
+  under "General consent cannot override a specific prohibition on telling this parent" if בסיס_למסירה(@נועה,@ליאור,@יעל,@תוצאה) and not מסירה_מותרת(@נועה,@ליאור,@יעל,@תוצאה,@בדיקה,@2025040300)
+define case2()
+  under "General consent cannot override a specific prohibition on telling this parent (2)" if מסירה_מותרת(@נועה,@ליאור,@יעל,@תוצאה,@בדיקה,@2025040301)
+define case3()
+  under "A recipient shares confidentiality duties, and private notes stay out of the record" if סודיות(@נועה,@יעל,@תוצאה)
+define case4()
+  under "A recipient shares confidentiality duties, and private notes stay out of the record (2)" if זכות_למידע_והעתקה(@נועה,@תוצאה,@תיק) and not זכות_למידע_והעתקה(@נועה,@פרטי,@תיק)

@@ -1,0 +1,6 @@
+define five()
+  under "five" if בגבול_הפרש_המזומן(@דפוס,@היום)
+define above()
+  under "above" if not בגבול_הפרש_המזומן(@דפוס,@מחר)
+define services()
+  under "services" if בגבול_תקבולי_המפעלים(@2026,@היום,@72701)

@@ -30,7 +30,27 @@
     "bridge7",
     "bridge8",
     "bridge9",
-    "conditional"
+    "action",
+    "allocation",
+    "divisions",
+    "receipts",
+    "conditional",
+    "accounts",
+    "ordinary",
+    "funded",
+    "commit",
+    "personnel",
+    "posts",
+    "staff1",
+    "staff2",
+    "residual",
+    "changes",
+    "surplus",
+    "forecast",
+    "cash",
+    "enterprise",
+    "enterpriseliability",
+    "notes"
   ],
   "assemblies": {
     "body": {
@@ -42,7 +62,6 @@
     },
     "line01": {
       "books": [
-        "deps.law",
         "line01.law"
       ],
       "record": "line01.cases.law",
@@ -50,7 +69,6 @@
     },
     "line02": {
       "books": [
-        "deps.law",
         "line02.law"
       ],
       "record": "line02.cases.law",
@@ -58,7 +76,6 @@
     },
     "line03": {
       "books": [
-        "deps.law",
         "line03.law"
       ],
       "record": "line03.cases.law",
@@ -66,7 +83,6 @@
     },
     "line04": {
       "books": [
-        "deps.law",
         "line04.law"
       ],
       "record": "line04.cases.law",
@@ -74,7 +90,6 @@
     },
     "line05": {
       "books": [
-        "deps.law",
         "line05.law"
       ],
       "record": "line05.cases.law",
@@ -82,7 +97,6 @@
     },
     "line06": {
       "books": [
-        "deps.law",
         "line06.law"
       ],
       "record": "line06.cases.law",
@@ -90,7 +104,6 @@
     },
     "line07": {
       "books": [
-        "deps.law",
         "line07.law"
       ],
       "record": "line07.cases.law",
@@ -98,7 +111,6 @@
     },
     "line08": {
       "books": [
-        "deps.law",
         "line08.law"
       ],
       "record": "line08.cases.law",
@@ -106,7 +118,6 @@
     },
     "line09": {
       "books": [
-        "deps.law",
         "line09.law"
       ],
       "record": "line09.cases.law",
@@ -114,7 +125,6 @@
     },
     "line10": {
       "books": [
-        "deps.law",
         "line10.law"
       ],
       "record": "line10.cases.law",
@@ -122,7 +132,6 @@
     },
     "line11": {
       "books": [
-        "deps.law",
         "line11.law"
       ],
       "record": "line11.cases.law",
@@ -130,7 +139,6 @@
     },
     "line12": {
       "books": [
-        "deps.law",
         "line12.law"
       ],
       "record": "line12.cases.law",
@@ -138,7 +146,6 @@
     },
     "line13": {
       "books": [
-        "deps.law",
         "line13.law"
       ],
       "record": "line13.cases.law",
@@ -146,7 +153,6 @@
     },
     "line14": {
       "books": [
-        "deps.law",
         "line14.law"
       ],
       "record": "line14.cases.law",
@@ -154,7 +160,6 @@
     },
     "line15": {
       "books": [
-        "deps.law",
         "line15.law"
       ],
       "record": "line15.cases.law",
@@ -162,7 +167,6 @@
     },
     "line16": {
       "books": [
-        "deps.law",
         "line16.law"
       ],
       "record": "line16.cases.law",
@@ -170,7 +174,6 @@
     },
     "line17": {
       "books": [
-        "deps.law",
         "line17.law"
       ],
       "record": "line17.cases.law",
@@ -178,7 +181,6 @@
     },
     "line18": {
       "books": [
-        "deps.law",
         "line18.law"
       ],
       "record": "line18.cases.law",
@@ -288,15 +290,260 @@
       "record": "bridge9.cases.law",
       "contract": "bridge9.contract"
     },
+    "action": {
+      "books": [
+        "deps.law",
+        "action.law"
+      ],
+      "record": "action.cases.law",
+      "contract": "action.contract"
+    },
+    "allocation": {
+      "books": [
+        "deps.law",
+        "action.law",
+        "allocation.law"
+      ],
+      "record": "allocation.cases.law",
+      "contract": "allocation.contract"
+    },
+    "divisions": {
+      "books": [
+        "parent1.law",
+        "divisions.law"
+      ],
+      "record": "divisions.cases.law",
+      "contract": "divisions.contract"
+    },
+    "receipts": {
+      "books": [
+        "deps.law",
+        "parent1.law",
+        "divisions.law",
+        "receipts.law"
+      ],
+      "record": "receipts.cases.law",
+      "contract": "receipts.contract"
+    },
     "conditional": {
       "books": [
         "deps.law",
+        "action.law",
+        "allocation.law",
+        "parent1.law",
+        "divisions.law",
+        "receipts.law",
         "line05.law",
         "line07.law",
         "conditional.law"
       ],
       "record": "conditional.cases.law",
       "contract": "conditional.contract"
+    },
+    "accounts": {
+      "books": [
+        "totals.law",
+        "deps.law",
+        "action.law",
+        "parent1.law",
+        "divisions.law",
+        "accounts.law"
+      ],
+      "record": "accounts.cases.law",
+      "contract": "accounts.contract"
+    },
+    "ordinary": {
+      "books": [
+        "totals.law",
+        "deps.law",
+        "action.law",
+        "allocation.law",
+        "parent1.law",
+        "divisions.law",
+        "accounts.law",
+        "line05.law",
+        "bridge1.law",
+        "ordinary.law"
+      ],
+      "record": "ordinary.cases.law",
+      "contract": "ordinary.contract"
+    },
+    "funded": {
+      "books": [
+        "totals.law",
+        "deps.law",
+        "action.law",
+        "allocation.law",
+        "parent1.law",
+        "divisions.law",
+        "accounts.law",
+        "receipts.law",
+        "line07.law",
+        "bridge2.law",
+        "funded.law"
+      ],
+      "record": "funded.cases.law",
+      "contract": "funded.contract"
+    },
+    "commit": {
+      "books": [
+        "annual.law",
+        "deps.law",
+        "action.law",
+        "allocation.law",
+        "parent1.law",
+        "cumulative.law",
+        "line08.law",
+        "bridge3.law",
+        "commit.law"
+      ],
+      "record": "commit.cases.law",
+      "contract": "commit.contract"
+    },
+    "personnel": {
+      "books": [
+        "combined.law",
+        "personnel.law"
+      ],
+      "record": "personnel.cases.law",
+      "contract": "personnel.contract"
+    },
+    "posts": {
+      "books": [
+        "deps.law",
+        "action.law",
+        "posts.law"
+      ],
+      "record": "posts.cases.law",
+      "contract": "posts.contract"
+    },
+    "staff1": {
+      "books": [
+        "combined.law",
+        "stafftotals.law",
+        "deps.law",
+        "action.law",
+        "posts.law",
+        "parent1.law",
+        "line06.law",
+        "line09.law",
+        "allocation.law",
+        "staff1.law"
+      ],
+      "record": "staff1.cases.law",
+      "contract": "staff1.contract"
+    },
+    "staff2": {
+      "books": [
+        "combined.law",
+        "stafftotals.law",
+        "deps.law",
+        "action.law",
+        "posts.law",
+        "parent2.law",
+        "line15.law",
+        "line16.law",
+        "staff2.law"
+      ],
+      "record": "staff2.cases.law",
+      "contract": "staff2.contract"
+    },
+    "residual": {
+      "books": [
+        "annual.law",
+        "deps.law",
+        "action.law",
+        "allocation.law",
+        "line05.law",
+        "line07.law",
+        "line08.law",
+        "parent1.law",
+        "divisions.law",
+        "residual.law"
+      ],
+      "record": "residual.cases.law",
+      "contract": "residual.contract"
+    },
+    "changes": {
+      "books": [
+        "variation.law",
+        "deps.law",
+        "action.law",
+        "changes.law"
+      ],
+      "record": "changes.cases.law",
+      "contract": "changes.contract"
+    },
+    "surplus": {
+      "books": [
+        "variation.law",
+        "changes.law",
+        "line07.law",
+        "deps.law",
+        "action.law",
+        "allocation.law",
+        "parent1.law",
+        "divisions.law",
+        "receipts.law",
+        "surplus.law"
+      ],
+      "record": "surplus.cases.law",
+      "contract": "surplus.contract"
+    },
+    "forecast": {
+      "books": [
+        "line17.law",
+        "forecast.law"
+      ],
+      "record": "forecast.cases.law",
+      "contract": "forecast.contract"
+    },
+    "cash": {
+      "books": [
+        "totals.law",
+        "cumulative.law",
+        "cash.law"
+      ],
+      "record": "cash.cases.law",
+      "contract": "cash.contract"
+    },
+    "enterprise": {
+      "books": [
+        "totals.law",
+        "deps.law",
+        "action.law",
+        "cumulative.law",
+        "cash.law",
+        "parent2.law",
+        "line14.law",
+        "bridge6.law",
+        "enterprise.law"
+      ],
+      "record": "enterprise.cases.law",
+      "contract": "enterprise.contract"
+    },
+    "enterpriseliability": {
+      "books": [
+        "totals.law",
+        "deps.law",
+        "action.law",
+        "cumulative.law",
+        "cash.law",
+        "parent2.law",
+        "line18.law",
+        "bridge7.law",
+        "enterpriseliability.law"
+      ],
+      "record": "enterpriseliability.cases.law",
+      "contract": "enterpriseliability.contract"
+    },
+    "notes": {
+      "books": [
+        "annual.law",
+        "notes.law"
+      ],
+      "record": "notes.cases.law",
+      "contract": "notes.contract"
     }
   }
 }

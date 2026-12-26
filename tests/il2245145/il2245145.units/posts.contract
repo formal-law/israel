@@ -1,0 +1,4 @@
+define proposed()
+  under "proposed" if איוש_בטור(@ממשלה,@גיוס,@66503,@תקן) and not איוש_בטור(@ממשלה,@גיוס,@66503,@בלתי_צמיתה)
+define outside()
+  under "outside" if not הכללת_משרות(@גיוס,@66503,@66502)

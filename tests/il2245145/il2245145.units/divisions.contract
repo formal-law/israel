@@ -1,0 +1,6 @@
+define soleSummary()
+  under "soleSummary" if סעיף_בתקציב_הרגיל(@66116)
+define populationAuthority()
+  under "populationAuthority" if סעיף_בתקציב_הרגיל(@71801) and not סעיף_בפיתוח_והון(@71801)
+define transport()
+  under "transport" if תוכנית_בפיתוח_והון(@72303) and not סעיף_בתקציב_הרגיל(@72301)

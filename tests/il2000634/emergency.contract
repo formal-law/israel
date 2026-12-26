@@ -1,0 +1,6 @@
+define case1()
+  under "Consent is unobtainable and emergency conditions determine whether three physicians can agree" if זכאות_לטיפול(@נועה,@כליות) and זכאות_לטיפול(@גל,@כליות)
+define case2()
+  under "Consent is unobtainable and emergency conditions determine whether three physicians can agree (2)" if ללא_הסכמה(@נועה,@חן,@כליות) and not ללא_הסכמה(@גל,@חן,@כליות)
+define case3()
+  under "A comparable ground gives the civil claim alone" if עוולת_הפליה(@גל,@חן,@נועה,@מקרה) and not קנס_שלישי(@גל,@חן,@נועה,@מקרה)

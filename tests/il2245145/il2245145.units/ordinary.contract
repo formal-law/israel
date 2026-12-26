@@ -1,0 +1,8 @@
+define within()
+  under "within" if הוצאה_לפי_ההקצאה_המקורית(@2026,@ממשלה,@בקשה,@66503)
+define stranger()
+  under "stranger" if not הוצאה_לפי_ההקצאה_המקורית(@2026,@רשות,@בקשה,@66503)
+define differentProgram()
+  under "differentProgram" if not הוצאה_לפי_ההקצאה_המקורית(@2026,@ממשלה,@בקשה,@66502)
+define soleAllocation()
+  under "soleAllocation" if הוצאה_בגבול_סעיף_המבקר(@2026,@ממשלה,@ביקורת,@66116) and not הוצאה_לפי_ההקצאה_המקורית(@2026,@ממשלה,@ביקורת,@66116)

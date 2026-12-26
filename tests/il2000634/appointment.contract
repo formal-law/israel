@@ -1,0 +1,6 @@
+define case1()
+  under "Available spouse, child and named substitute" if מועמד(@נועה,@גל,@רגיל) and not מועמד(@נועה,@יעל,@רגיל)
+define case2()
+  under "Available spouse, child and named substitute (2)" if מועמד(@נועה,@יעל,@מיוחד) and not מועמד(@נועה,@גל,@מיוחד)
+define case3()
+  under "Same urgent intervention and institution" if רשאי_להנפיק(@נועה,@גל,@חן,@דחוף,@מרכז,@רגיל) and not רשאי_להנפיק(@נועה,@יעל,@חן,@דחוף,@מרכז,@רגיל)

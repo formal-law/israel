@@ -1,0 +1,8 @@
+define ordinary()
+  under "ordinary" if גבולות_החלקים(@2026,@פעולהא,@66501,@הוצאה)
+define development()
+  under "development" if גבולות_החלקים(@2026,@פעולהא,@72301,@הוצאה)
+define reversed()
+  under "reversed" if not סעיף_בתוך_חלקו(@פעולהא,@72301,@20,@10)
+define chargeIncluded()
+  under "chargeIncluded" if החיוב_נכלל_בצבר(@פעולהא,@72301) and not החיוב_נכלל_בצבר(@פעולהא,@66501)

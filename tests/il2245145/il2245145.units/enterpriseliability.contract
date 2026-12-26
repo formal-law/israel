@@ -1,0 +1,4 @@
+define obligation()
+  under "obligation" if התחייבות_עסקית_לפי_ההקצאה_המקורית(@2026,@ממשלה,@מקרקעין,@בקשה,@74003)
+define otherEnterprise()
+  under "otherEnterprise" if not התחייבות_עסקית_לפי_ההקצאה_המקורית(@2026,@ממשלה,@אחר,@בקשה,@74003)
