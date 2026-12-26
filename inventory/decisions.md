@@ -179,6 +179,10 @@ A language model checked seven drafts against the supplied texts. Six had facts 
 
 All 57 questions passed after revision, including controls for changing officeholders, separate vacancies, offered gold (il2000096), objections (il2000239) and restoration orders (il2001234). These results cover the selected examples only.
 
+A language model checked four earlier drafts with five records and 27 questions. No lawyer reviewed the readings. Eight answers across three drafts lost a duty before performance. The [housing loan committees](../tests/il2001353/pending.facts) had separate 60-day and 30-day decision periods. A [maintenance recipient](../tests/il2000355/direct.facts) had 30 days to report a direct payment. The [library council](../tests/il2221520/outstanding.facts) had a vacancy and a meeting request. Its chair and another member owed [conflict notices](../tests/il2221520/disclosure.facts) to different offices. The toll road controls (il2000701) kept publication and replacement duties open until the matching section or concession was addressed.
+
+All 45 questions in six records passed after revision. The replay added late decisions, a late payment notice, action on the vacancy, a meeting and notice to the wrong office. These checks cover only the selected examples.
+
 ### Earlier events and later decisions
 
 A language model varied the linked controls and ran 119 engine questions across 20 records in
