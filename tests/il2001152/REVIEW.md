@@ -1,9 +1,61 @@
-Consolidation from Hebrew Wikisource, CC BY-SA 4.0, https://he.wikisource.org/w/index.php?oldid=2935210. Gazette https://fs.knesset.gov.il/16/law/16_lsr_299978.pdf. Amendment enacted 2005-12-13, published 2005-12-22. Includes amendment sections 1–8, including repeal and transitional treatment of unused pre-commencement approvals on either side of 31 December 2000. Underlying obligations and guarantee valuation depend on the referenced legislation and instruments.
+# State Guarantees Law 1958
 
-## Independent identity review
+This first approximation uses the [Hebrew Wikisource consolidation](https://he.wikisource.org/w/index.php?oldid=2935210)
+([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)) and
+[Gazette 2041, pp. 102 onward](https://fs.knesset.gov.il/16/law/16_lsr_299978.pdf).
+The amendment was enacted 13 December 2005. Assume commencement on publication,
+22 December 2005. The five records are author checks only. No lawyer has
+checked this reading.
 
-§§1–4 combine authority, approval, portfolio ceiling and terms. The full export amount is eligible at a properly raised 25% for 18 months. Either excess defeats that route. An expired general approval cannot borrow validity from another. Amendment §8 in SH2041 cancels unused old balances approved through 31 December 2000. Later pre-amendment balances survive two years from amendment commencement. Each unused portion is its own proposal, distinct from issued exposure.
+At `1a55bdb5`, refrigerator safety informed the distinction between permission,
+registration and lasting effects. Military rescue informed the treatment of
+multiple parties and ordered changes. Both had two clean model readings.
 
-One dated snapshot per guarantee. Complete applicable approval scopes, statutory periods, revalued aggregate percentages against the nondevelopment budget, and live government resolutions are supplied, without reconstructing the portfolio. §6 later land requires this party’s consent on this parcel. Priority compares actual effective registered notices against a later charge on the same land, independently of reviewing consent. Days here represent ordered instants, with equality simultaneous. No inference of registration from permission. Consent stays open.
+## Reading and limits
 
-11 contracts. Replacing `משך_אישור(א)` with `קיים ב:אישור (משך_אישור(ב))` failed case1, transition. Replacing `י > 20001231` with `י >= 20001231` failed transition. Replacing `ח <= 18` with `ח < 18` failed export. Replacing `ז > י` with `ז >= י` failed priority.
+- §§1–2 and amendment §§1–2 distinguish the underlying transaction, proposal
+  and committee approval. Export includes financing qualifying transactions
+  and permits indemnity. Record the minister's opinion, terms and class scope.
+  Approval ends at the shorter stated endpoint or at the two-year anniversary.
+- §§3, 8 and amendment §§3, 7–8 distinguish the 1 April 1958 application date
+  from the new portfolio calculation. The Foreign Trade Guarantees Law is
+  repealed. Unused balances under either regime through 31 December 2000 lapse.
+  Later pre-amendment balances remain until 22 December 2007, exclusive.
+  Earlier approval rules and ceilings are outside this consolidation.
+- Count each allocation once. Supply one ceiling per approval, each issued
+  instrument's original amount and the approval it used. Supply the outstanding
+  balance revalued under each live instrument at the moment asked about.
+  Include partial realisations in that valuation. Original utilisation stays
+  deducted after expiry or payment. The budget comparison uses aggregate figures
+  directly. Missing valuations leave it open. Record decisions in whole
+  percentages and months, one per period. Supply a single annual budget and
+  development component. Different acts on a day need ordered moments.
+- §§4–5 and amendment §§4–5 require the applicable terms and security. Full
+  coverage outside export needs a special case and recorded reasons. Fee rates
+  are in basis points. Risk, statutory obligation values, tax recovery facts
+  and external instruments need evidence. §12 of the collection ordinance is
+  excluded. Closed registers are complete, including links and withdrawals.
+  Disputed entries may be marked as varying.
+- §6 separates authority to direct entry from the evidence of effective
+  registration. Supply each person, parcel, ship or ship right and competing
+  charge. A later land acquisition requires consent. The effect of a defective
+  entry and ownership disputes need outside findings.
+- §§7, 9 and amendment §6 cover report contents, publication and implementing
+  powers. Assume calendar financial years. Mark the last instant of December
+  and include the following 1 January in the calendar. The eleven months end
+  with November. Treat publication as filing a complete report. Other-law
+  grants are reported by year. The previous-year balance uses revalued figures.
+
+## Questions for review
+
+1. Under §7(a) the committee approves 100, the State issues 60 and the unused
+   approval expires before year end. [Report](report.facts) includes the
+   remaining 40 in annual approvals because §7 omits §3's continuing-validity
+   condition. Restricting reporting to live balances gives zero. Compare annual
+   disclosure with limits applying at every moment.
+2. Under §6(3), does entering only a specific land charge at the company
+   registry create a floating charge too? The draft requires an entry covering
+   all company property. A broader reading treats either entry as sufficient.
+   [Charges](charges.facts) distinguishes authority for a specific entry
+   from actual general registration. Testing the alternative requires evidence
+   of the specific company entry.

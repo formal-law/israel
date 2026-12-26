@@ -1,0 +1,8 @@
+define case1()
+  under "Two daily papers, one widely circulated, a weekly Arabic paper and the network" if פורסם_בעיתונות_וברשת(@א)
+define case2()
+  under "Two daily papers, one widely circulated, a weekly Arabic paper and the network (2)" if not (פורסם_בעיתונות_וברשת(@ב))
+define case3()
+  under "Direct notice reaches every pupil at just one school" if פורסמה_תקרה_בבית_הספר(@א,@צפון,@5785)
+define case4()
+  under "Direct notice reaches every pupil at just one school (2)" if not (פורסמה_תקרה_בבית_הספר(@א,@דרום,@5785))
