@@ -1,0 +1,2 @@
+define case1()
+  under "118 (disputed) Must this report cover the approval issued on 29 Heshvan 5773?" if not (אישור_לדיווח(@היתר_118,@5774))

@@ -1,0 +1,4 @@
+define case1()
+  under "104 Does section 2 prohibit Noor from allowing the display at 10:00?" if not (איסור_על_מנהל(@נור_104,@ארז_104,@דיו_104,@תצוגה_104))
+define case2()
+  under "105 (disputed) Does section 4 permit the grant to excuse Noor's earlier permission retroactively?" if not (היתר_תקף(@היתר_105,@תצוגה_105))

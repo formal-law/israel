@@ -1,0 +1,2 @@
+define case1()
+  under "95 Does section 2 prohibit Noor from allowing the raffle?" if איסור_על_מנהל(@נור_95,@ארז_95,@דיו_95,@הגרלה_95)

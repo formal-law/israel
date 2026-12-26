@@ -1,0 +1,2 @@
+define case1()
+  under "110 Was the report delivered on time under section 6?" if דווח_במועד(@5774)

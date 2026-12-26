@@ -1,0 +1,4 @@
+define case1()
+  under "79 Did section 3 prohibit that disclosure?" if not (אסור_להעביר(@מירה_79,@כתובת_79,@דיו_79,@2008022810))
+define case2()
+  under "80 Did section 3 prohibit that disclosure?" if אסור_להעביר(@מירה_80,@כתובת_80,@דיו_80,@2008022910)

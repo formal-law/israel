@@ -1,0 +1,2 @@
+define case1()
+  under "87 Does section 2 prohibit Noor from allowing the display?" if across some record (איסור_על_מנהל(@נור_87,@ארז_87,@דיו_87,@תצוגה_87)) and across some record (not (איסור_על_מנהל(@נור_87,@ארז_87,@דיו_87,@תצוגה_87)))

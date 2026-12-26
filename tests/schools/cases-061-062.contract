@@ -1,0 +1,4 @@
+define case1()
+  under "61 Does the Act prohibit Noor from allowing the collection?" if איסור_על_מנהל(@נור_61,@ארז_61,@דיו_61,@איסוף_61)
+define case2()
+  under "62 Does the Act prohibit Noor from allowing the collection?" if איסור_על_מנהל(@נור_62,@ארז_62,@דיו_62,@איסוף_62)

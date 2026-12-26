@@ -1,0 +1,2 @@
+define case1()
+  under "122 Must the report delivered at 09:00 cover the approval issued at 12:00 on the reporting day?" if not (not דיווח_מספיק_עד(@דוח_122,@5774,@2013110409))

@@ -1,0 +1,2 @@
+define case1()
+  under "116 Does section 6 require the report also to cover the refusal?" if not (אישור_לדיווח(@נדחה_116,@5774))

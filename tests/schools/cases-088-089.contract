@@ -1,0 +1,4 @@
+define case1()
+  under "88 Does the office of Minister alone confer power to grant that approval under section 4?" if not (רשאי_לתת_אישור(@שר_88,@היתר_88,@2012050310))
+define case2()
+  under "89 Does section 4 empower the Director-General to issue that approval without a request?" if not (רשאי_לתת_אישור(@מנכל_89,@היתר_89,@2012050310))

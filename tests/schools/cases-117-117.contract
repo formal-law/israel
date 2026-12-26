@@ -1,0 +1,2 @@
+define case1()
+  under "117 Must this report cover the approval issued on 1 Kislev 5773?" if אישור_לדיווח(@היתר_117,@5774)

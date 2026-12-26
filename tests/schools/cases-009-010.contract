@@ -1,0 +1,4 @@
+define case1()
+  under "9 Does the Act prohibit Noor from allowing the display?" if across some record (איסור_על_מנהל(@נור_9,@ארז_9,@דיו_9,@תצוגה_9)) and across some record (not (איסור_על_מנהל(@נור_9,@ארז_9,@דיו_9,@תצוגה_9)))
+define case2()
+  under "10 Does the Act prohibit Noor from allowing the display?" if not (איסור_על_מנהל(@נור_10,@ארז_10,@דיו_10,@תצוגה_10))

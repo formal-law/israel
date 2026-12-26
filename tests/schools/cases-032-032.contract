@@ -1,0 +1,2 @@
+define case1()
+  under "32 Does the Act prohibit Noor from allowing the display?" if not (איסור_על_מנהל(@נור_32,@ארז_32,@דיו_32,@תצוגה_32))

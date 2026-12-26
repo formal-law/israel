@@ -1,0 +1,4 @@
+define case1()
+  under "33 Has Noor breached section 2 by allowing the handout?" if not (הפר_איסור_לאפשר(@נור_33,@ארז_33,@דיו_33,@חלוקה_33))
+define case2()
+  under "34 Does section 2 itself impose the duty to prevent the handout on that teacher?" if not (איסור_על_מנהל(@מורה_34,@ארז_34,@דיו_34,@חלוקה_34))

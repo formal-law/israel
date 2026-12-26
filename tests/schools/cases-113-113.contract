@@ -1,0 +1,2 @@
+define case1()
+  under "113 Has the Director-General fulfilled the section 6 duty for the deadline in 5774?" if not (דווח_במועד(@5774))

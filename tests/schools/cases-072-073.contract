@@ -1,0 +1,4 @@
+define case1()
+  under "72 Does section 3 prohibit Mira from disclosing the result?" if אסור_להעביר(@מירה_72,@ציון_72,@דיו_72,@2012051512)
+define case2()
+  under "73 Does section 3 prohibit Mira from sending the information?" if אסור_להעביר(@מירה_73,@צבע_73,@דיו_73,@2012051512)

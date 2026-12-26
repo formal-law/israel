@@ -1,0 +1,2 @@
+define case1()
+  under "120 (disputed) Does section 6 require coverage of that approval for the 1 Kislev 5774 deadline despite the earlier delivery?" if not (אישור_לדיווח(@היתר_120,@5774))

@@ -1,0 +1,2 @@
+define case1()
+  under "96 Does section 2 prohibit Noor from allowing the display at Cedar?" if איסור_על_מנהל(@נור_96,@ארז_96,@דיו_96,@תצוגה_96)

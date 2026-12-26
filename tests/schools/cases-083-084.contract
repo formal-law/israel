@@ -1,0 +1,4 @@
+define case1()
+  under "83 Does section 2 prohibit Noor from allowing the display?" if not (איסור_על_מנהל(@נור_83,@ארז_83,@דיו_83,@תצוגה_83))
+define case2()
+  under "84 Does section 2 prohibit Noor from allowing the display?" if not (איסור_על_מנהל(@נור_84,@ארז_84,@דיו_84,@תצוגה_84))

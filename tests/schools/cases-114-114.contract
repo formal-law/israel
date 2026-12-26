@@ -1,0 +1,2 @@
+define case1()
+  under "114 Does section 6 require a report for that year?" if חובת_דיווח_שנתית(@5774)

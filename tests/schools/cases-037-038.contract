@@ -1,0 +1,4 @@
+define case1()
+  under "37 Does the Act prohibit Noor from allowing the handout?" if not (איסור_על_מנהל(@נור_37,@ארז_37,@דיו_37,@חלוקה_37) or איסור_על_מנהל(@נור_37,@ארז_37,@עובד_37,@חלוקה_37))
+define case2()
+  under "38 Does the Act prohibit Noor from allowing the handout?" if across some record (איסור_על_מנהל(@נור_38,@ארז_38,@דיו_38,@חלוקה_38) or איסור_על_מנהל(@נור_38,@ארז_38,@עובד_38,@חלוקה_38)) and across some record (not (איסור_על_מנהל(@נור_38,@ארז_38,@דיו_38,@חלוקה_38) or איסור_על_מנהל(@נור_38,@ארז_38,@עובד_38,@חלוקה_38)))

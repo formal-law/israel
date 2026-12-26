@@ -1,0 +1,4 @@
+define case1()
+  under "91 Has the Director-General complied with the requirement concerning reasons in section 4?" if not (not חסר_רישום_טעמים(@היתר_91,@2012051510))
+define case2()
+  under "92 (disputed) Is that grant effective to lift the section 2 prohibition on allowing this display?" if not (היתר_תקף(@היתר_92,@תצוגה_92))

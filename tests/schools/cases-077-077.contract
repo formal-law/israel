@@ -1,0 +1,2 @@
+define case1()
+  under "77 Does section 3 prohibit Mira's 12:00 disclosure?" if אסור_להעביר(@מירה_77,@כתובת_77,@דיו_77,@2012051512)

@@ -1,0 +1,2 @@
+define case1()
+  under "123 Must the report cover this approval?" if across some record (אישור_לדיווח(@היתר_123,@5774)) and across some record (not (אישור_לדיווח(@היתר_123,@5774)))

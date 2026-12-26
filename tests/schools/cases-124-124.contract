@@ -1,0 +1,2 @@
+define case1()
+  under "124 Does section 7 place responsibility for implementation on the Minister of Education?" if ממונה_על_ביצוע(@שר_124,@2012051510)

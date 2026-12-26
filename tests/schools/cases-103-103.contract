@@ -1,0 +1,2 @@
+define case1()
+  under "103 (disputed) Must a period be set under section 4 for this particular approval?" if not (not מתכונת_האישור(@היתר_103))

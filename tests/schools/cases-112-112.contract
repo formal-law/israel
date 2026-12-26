@@ -1,0 +1,2 @@
+define case1()
+  under "112 Has the Director-General fulfilled the section 6 reporting duty?" if not (דווח_במועד(@5774))

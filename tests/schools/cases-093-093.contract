@@ -1,0 +1,2 @@
+define case1()
+  under "93 Does section 2 prohibit Noor from allowing the blue pen poster?" if not (איסור_על_מנהל(@נור_93,@ארז_93,@דיו_93,@תצוגה_כחולה_93))

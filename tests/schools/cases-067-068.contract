@@ -1,0 +1,4 @@
+define case1()
+  under "67 Does section 3 prohibit Mira from sending the address?" if אסור_להעביר(@מירה_67,@כתובת_67,@דיו_67,@2012051512)
+define case2()
+  under "68 Does section 3 prohibit Mira from sending the address?" if not (אסור_להעביר(@מירה_68,@כתובת_68,@דיו_68,@2012051512))

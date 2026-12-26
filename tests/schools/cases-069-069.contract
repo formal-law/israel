@@ -1,0 +1,2 @@
+define case1()
+  under "69 Does section 3 prohibit Mira from sending the address?" if across some record (אסור_להעביר(@מירה_69,@כתובת_69,@דיו_69,@2012051512)) and across some record (not (אסור_להעביר(@מירה_69,@כתובת_69,@דיו_69,@2012051512)))

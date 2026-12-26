@@ -1,0 +1,4 @@
+define case1()
+  under "101 Does section 2 prohibit Noor from allowing the display?" if איסור_על_מנהל(@נור_101,@ארז_101,@דיו_101,@תצוגה_101)
+define case2()
+  under "102 Does the grant meet section 4's requirements for a general approval?" if not (מתכונת_האישור(@היתר_102))
