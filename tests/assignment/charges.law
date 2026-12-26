@@ -1,0 +1,37 @@
+# Written by tools/cases.py from charges.facts. Change that file.
+סוג אדם = A, D, C
+סוג הוצאה = fee, unrelated, early, attempt
+סוג המחאה = t, u
+סוג חלק = rent, deposit
+סוג טענה = אין
+סוג כסף = 240, 350
+סוג מועד = 2024010100, 2024010101, 2024010102, 2024010103, 2024010104
+סוג מושא = d
+סוג נלווית = אין
+סוג פעולה = אין
+סוג תשלום = אין
+
+# A closing charge caused by a split is deductible after it ends
+כן נושה_של(d,A)
+כן חייב_של(d,D)
+כן נוצר_החיוב(d,2024010100)
+כן עסקת_זכות(t,d,A,C)
+כן בוצעה_פעולת_המחאה(t,2024010101)
+כן מקצת(t,rent)
+כן תום_ההמחאה(t,2024010102)
+כן הוציא(fee,D,2024010103)
+כן עקב_הפיצול(fee,t)
+כן עלות(fee,240)
+כן ניכה(D,fee,2024010104)
+כן הוציא(unrelated,D,2024010103)
+כן עלות(unrelated,350)
+כן הוציא(early,D,2024010100)
+כן עקב_הפיצול(early,t)
+
+# A failed attempt at splitting does not qualify
+כן עסקת_זכות(u,d,A,C)
+כן בוצעה_פעולת_המחאה(u,2024010101)
+כן מקצת(u,deposit)
+כן פגם_חיצוני(u)
+כן הוציא(attempt,D,2024010103)
+כן עקב_הפיצול(attempt,u)

@@ -1,0 +1,2 @@
+define case1()
+  under "61 Does the assignment itself reduce the liability to 500 pounds?" if not (סכום_לאחר_המחאה(@המחאה_61,@50000,@1971100301))

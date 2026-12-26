@@ -1,2 +1,3 @@
+# Initial scoring only. Both cases now have post-review amount tests in cases-013-013 and cases-061-061.
 13: The interface can ask whether the terms are preserved but cannot express the specific increase from 600 to 800. Negating preservation would allow unrelated changes.
 61: The interface can ask whether the terms are preserved but cannot express the specific reduction from 700 to 500. Negating preservation would allow unrelated changes.

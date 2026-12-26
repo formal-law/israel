@@ -1,0 +1,29 @@
+# Written by tools/cases.py from inception.facts. Change that file.
+סוג אדם = A, D, B, G
+סוג הוצאה = אין
+סוג המחאה = before, onDay
+סוג חלק = אין
+סוג טענה = אין
+סוג כסף = 0
+סוג מועד = 1969123100, 1969123199, 1970010101, 1970010100
+סוג מושא = old, edge
+סוג נלווית = bond, promise
+סוג פעולה = אין
+סוג תשלום = אין
+
+# A pre-commencement liability transfer remains outside the Act
+כן נושה_של(old,A)
+כן חייב_של(old,D)
+כן עסקת_חבות(before,old,D,B)
+כן הסכימו_להעברת_חבות(D,B,before,1969123100)
+כן אישור_הנושה(A,before,1969123199)
+כן ערבות(bond,old,G,1969123100)
+
+# Earlier assent from a stranger cannot displace commencement-day consent
+כן נושה_של(edge,A)
+כן חייב_של(edge,D)
+כן עסקת_חבות(onDay,edge,D,B)
+כן הסכימו_להעברת_חבות(D,B,onDay,1969123100)
+כן אישור_הנושה(G,onDay,1969123199)
+כן אישור_הנושה(A,onDay,1970010100)
+כן ערבות(promise,edge,G,1969123100)

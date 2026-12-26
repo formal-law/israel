@@ -1,0 +1,8 @@
+define case1()
+  under "5 Positive nominal increase with unknown index change" if רשאי_להגדיל(@הגדלה,@19810101)
+define case2()
+  under "5 Positive nominal increase with unknown index change (2)" if across some record (רשאי_לקבוע_סכום_מוצע(@הגדלה,@19810101)) and across some record (not (רשאי_לקבוע_סכום_מוצע(@הגדלה,@19810101)))
+define case3()
+  under "5 Positive nominal increase with unknown index change (3)" if across some record (הגדלה_תקפה(@הגדלה,@19810101)) and across some record (not (הגדלה_תקפה(@הגדלה,@19810101)))
+define case4()
+  under "5 Positive nominal increase with unknown index change (4)" if across some record (יום_בסיס_ההצמדה(@19810601,@19810101)) and across some record (not (יום_בסיס_ההצמדה(@19810601,@19810101)))

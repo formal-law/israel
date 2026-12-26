@@ -1,0 +1,6 @@
+define case1()
+  under "A demand without any necessary act" if דרישה_בתוקף(@t,@g,@2024010101)
+define case2()
+  under "A demand without any necessary act (2)" if not (חובת_שכלול(@t,@g,@2024010101))
+define case3()
+  under "An unidentified necessary act remains disputed" if across some record (חובת_שכלול(@t,@h,@2024010101)) and across some record (not (חובת_שכלול(@t,@h,@2024010101)))

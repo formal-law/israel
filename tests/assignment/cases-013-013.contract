@@ -1,0 +1,2 @@
+define case1()
+  under "13 Does the assignment itself increase the debt to 800 pounds?" if not (סכום_לאחר_המחאה(@המחאה_13,@80000,@1971040400))

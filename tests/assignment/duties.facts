@@ -22,6 +22,7 @@
 ## Withdrawal, renewal and general completion
 כן זכות_נלווית_אחרת(extra,debt,2024030100)
 כן ניתנת_להעברה(extra,t)
+כן נדרשת_פעולה_נוספת(t,extra)
 כן דרש_שכלול(B,A,t,extra,2024030101)
 כן חזר_מדרישתו(B,t,extra,2024030102)
 כן דרש_שכלול(B,A,t,extra,2024030103)

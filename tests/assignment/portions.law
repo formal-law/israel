@@ -1,0 +1,34 @@
+# Written by tools/cases.py from portions.facts. Change that file.
+סוג אדם = A, D, G, B, C
+סוג הוצאה = אין
+סוג המחאה = sub, t
+סוג חלק = first, second
+סוג טענה = אין
+סוג כסף = 0
+סוג מועד = 2020010100, 2024010100, 2024010101
+סוג מושא = d
+סוג נלווית = g, h, report
+סוג פעולה = אין
+סוג תשלום = אין
+
+# Two guarantees for different installments
+כן נושה_של(d,A)
+כן חייב_של(d,D)
+כן נוצר_החיוב(d,2020010100)
+כן ערבות(g,d,G,2020010100)
+כן נלווית_למנה(g,first)
+כן ערבות(h,d,G,2020010100)
+כן נלווית_למנה(h,second)
+כן עסקת_חבות(sub,d,D,B)
+כן מקצת(sub,first)
+כן הסכימו_להעברת_חבות(D,B,sub,2024010100)
+כן אישור_הנושה(A,sub,2024010100)
+
+# A subsequent partial right assignment carries only its own accessory
+כן עסקת_זכות(t,d,A,C)
+כן מקצת(t,second)
+כן בוצעה_פעולת_המחאה(t,2024010101)
+כן ניתנת_להעברה(h,t)
+כן זכות_נלווית_אחרת(report,d,2020010100)
+כן נלווית_למנה(report,first)
+כן ניתנת_להעברה(report,t)

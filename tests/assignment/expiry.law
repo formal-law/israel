@@ -1,0 +1,33 @@
+# Written by tools/cases.py from expiry.facts. Change that file.
+סוג אדם = A, D, G, C, B
+סוג הוצאה = אין
+סוג המחאה = t, sub, valid
+סוג חלק = אין
+סוג טענה = אין
+סוג כסף = 0
+סוג מועד = 2024010100, 2024010101, 2024010102, 2024010103, 2024010104
+סוג מושא = d, z
+סוג נלווית = g, g2
+סוג פעולה = אין
+סוג תשלום = אין
+
+# Approval after expiry cannot extinguish a guarantee passed with the right
+כן נושה_של(d,A)
+כן חייב_של(d,D)
+כן ערבות(g,d,G,2024010100)
+כן עסקת_זכות(t,d,A,C)
+כן בוצעה_פעולת_המחאה(t,2024010101)
+כן ניתנת_להעברה(g,t)
+כן עסקת_חבות(sub,d,D,B)
+כן הסכימו_להעברת_חבות(D,B,sub,2024010102)
+כן תום_ההמחאה(sub,2024010103)
+כן אישור_הנושה(C,sub,2024010104)
+
+# Approval before expiry extinguishes the guarantee even if the substitution later ends
+כן נושה_של(z,A)
+כן חייב_של(z,D)
+כן ערבות(g2,z,G,2024010100)
+כן עסקת_חבות(valid,z,D,B)
+כן הסכימו_להעברת_חבות(D,B,valid,2024010102)
+כן תום_ההמחאה(valid,2024010104)
+כן אישור_הנושה(A,valid,2024010103)

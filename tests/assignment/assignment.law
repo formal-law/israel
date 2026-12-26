@@ -2,7 +2,7 @@
 סוג אדם = L, D, X, Y
 סוג הוצאה = bill
 סוג המחאה = one, two, sub
-סוג חלק = rent
+סוג חלק = rent, unassigned
 סוג טענה = defense
 סוג כסף = 80
 סוג מועד = 1969123199, 1970010100, 1970010101, 1972072000, 1972072001
@@ -43,8 +43,10 @@
 כן ערבות(bond,loan,Y,1970010100)
 כן ניתנת_להעברה(bond,one)
 כן דרש_שכלול(X,L,one,bond,1970010101)
+כן נדרשת_פעולה_נוספת(one,bond)
 
 # Liability transferred to a third assignee with lender consent
 כן עסקת_חבות(sub,loan,D,X)
+כן מקצת(sub,unassigned)
 כן הסכימו_להעברת_חבות(D,X,sub,1972072000)
 כן אישור_הנושה(L,sub,1972072001)
