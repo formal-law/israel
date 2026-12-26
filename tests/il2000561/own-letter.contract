@@ -1,0 +1,6 @@
+define case1()
+  under "One filing challenges two demands, only one on possession" if not (החמיץ_השגה_על_החזקה(@דנה,@ראשון,@20240401))
+define case2()
+  under "One filing challenges two demands, only one on possession (2)" if החמיץ_השגה_על_החזקה(@דנה,@שני,@20240401)
+define case3()
+  under "One filing challenges two demands, only one on possession (3)" if טענת_מחזיק_בהליך_משפטי(@דנה,@שני,@ג,@גביה,@20240401)

@@ -1,0 +1,8 @@
+define case1()
+  under "A new chair appointment effective the day the former term ends" if יושב_ראש(@בית,@גל,@צוות,@20240101)
+define case2()
+  under "A new chair appointment effective the day the former term ends (2)" if יושב_ראש(@בית,@גל,@צוות,@20240102)
+define case3()
+  under "A new chair appointment effective the day the former term ends (3)" if ועדת_ערר(@צוות,@נוף,@20240103)
+define case4()
+  under "A new chair appointment effective the day the former term ends (4)" if not (ועדת_ערר(@צוות,@נוף,@20240104))

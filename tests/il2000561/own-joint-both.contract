@@ -1,0 +1,6 @@
+define case1()
+  under "The same reply directed to both joint objectors" if השיב_במועד(@משותפת,@20240104)
+define case2()
+  under "The same reply directed to both joint objectors (2)" if not (התקבלה_בהעדר_תשובה(@משותפת,@יעל,@20240303))
+define case3()
+  under "The same reply directed to both joint objectors (3)" if not (התקבלה_בהעדר_תשובה(@משותפת,@דנה,@20240303))

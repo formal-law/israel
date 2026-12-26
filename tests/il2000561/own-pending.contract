@@ -1,0 +1,6 @@
+define case1()
+  under "Standing on an actual decision does not establish timely filing of its grounds" if across some record (מוסמכת_בבירור_ערר(@הרכב,@ע,@א,@לדון,@20240101)) and across some record (not (מוסמכת_בבירור_ערר(@הרכב,@ע,@א,@לדון,@20240101)))
+define case2()
+  under "Standing on an actual decision does not establish timely filing of its grounds (2)" if not (מוסמכת_בבירור_ערר(@הרכב,@ע,@ב,@לדון,@20240101))
+define case3()
+  under "Standing on an actual decision does not establish timely filing of its grounds (3)" if רשאי_לערער(@דנה,@פסק,@לענינים_מינהליים,@20240101)
