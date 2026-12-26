@@ -1,0 +1,2 @@
+define case1()
+  under "89 Does the exclusion of wage-delay compensation run from 1 March until the appeal decision?" if פטור_מהלנה_לכל_התקופה(@פסק89,@ליה89,@20230301,@20230630)

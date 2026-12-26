@@ -1,0 +1,6 @@
+define case1()
+  under "Public report changes both gaps from zero to twenty percent" if דוח_פנימי_תקין(@פנימי,@20230403)
+define case2()
+  under "Public report changes both gaps from zero to twenty percent (2)" if not (פרסום_ישיר(@מפעל,@פנימי,@פומבי,@20230403))
+define case3()
+  under "Public report changes both gaps from zero to twenty percent (3)" if not (עמד_בדיווח_השנתי(@מפעל,@2022,@20230403))

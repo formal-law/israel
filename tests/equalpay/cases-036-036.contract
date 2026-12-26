@@ -1,0 +1,2 @@
+define case1()
+  under "36 Does section 6A require it to address sex in that report?" if not (חייב_להתייחס_למין(@חברה36,@אחר,@20220601))

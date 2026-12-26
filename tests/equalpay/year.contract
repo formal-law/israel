@@ -1,0 +1,8 @@
+define case1()
+  under "An employer covered in the prior cycle, now at 518" if חובת_הכנה_לשנת_שכר(@חברה,@2021,@20220601)
+define case2()
+  under "An employer covered in the prior cycle, now at 518 (2)" if not (חובת_הכנה_לשנת_שכר(@חברה,@2022,@20230601) or חובת_הכנה_לשנת_שכר(@חברה,@2022,@20220601))
+define case3()
+  under "Labour court only and an undecided compensation request" if סמכות_לדון(@בית_הדין_לעבודה,@תביעה,@20230601) and רשאי_לפסוק_פיצויים(@תביעה,@20230601)
+define case4()
+  under "Labour court only and an undecided compensation request (2)" if not (סמכות_לדון(@אחרת,@תביעה,@20230601))

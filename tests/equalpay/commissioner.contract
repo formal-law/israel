@@ -1,0 +1,8 @@
+define case1()
+  under "Alternative route for a body reporting under Budget Foundations 33A" if נתוני_תוספת_שלישית(@גילוי)
+define case2()
+  under "Alternative route for a body reporting under Budget Foundations 33A (2)" if not (פרסום_באמצעות_הממונה(@גוף,@גילוי,@20230401) or פרסום_באמצעות_הממונה(@גוף,@גילוי,@20230402))
+define case3()
+  under "Alternative route for a body reporting under Budget Foundations 33A (3)" if פרסום_באמצעות_הממונה(@גוף,@גילוי,@20230403) and דוח_פומבי_פורסם(@גוף,@גילוי,@20230403)
+define case4()
+  under "Alternative route for a body reporting under Budget Foundations 33A (4)" if not (פרסום_באמצעות_הממונה(@עסק,@גילוי,@20230403) or דוח_פומבי_פורסם(@גוף,@גילוי,@20230404))

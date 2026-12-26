@@ -1,0 +1,2 @@
+define case1()
+  under "12 Does that court share jurisdiction over this claim with the Labour Court?" if not (סמכות_לדון(@בית_משפט_אזרחי,@תביעה12,@20230601))

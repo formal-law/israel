@@ -1,0 +1,2 @@
+define case1()
+  under "Different wage averages and gaps for identical entire workforce" if not (דוח_פנימי_תקין(@פנימי,@20230403))

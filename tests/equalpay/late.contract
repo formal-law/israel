@@ -1,0 +1,6 @@
+define case1()
+  under "Both reports complete one day late" if עמד_בדיווח_השנתי(@חברה,@2021,@20220602) and מועד_ראשון_חלף(@20220602)
+define case2()
+  under "Both reports complete one day late (2)" if not (דוחות_ראשונים_בזמן(@חברה,@20220602) or עמד_בדיווח_השנתי(@חברה,@2021,@20220601))
+define case3()
+  under "Both reports complete one day late (3)" if not (עמד_בדיווח_השנתי(@חברה,@2022,@20230602))

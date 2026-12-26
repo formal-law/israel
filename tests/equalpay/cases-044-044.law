@@ -21,7 +21,7 @@
 סוג קבוצה = אין
 סוג רכיב = אין
 סוג שנה = 2021, 2022, 2023
-סוג שנת_שכר = 2021
+סוג שנת_שכר = 2021, 2022
 סוג תאריך = 20210601, 20220601, 20230601
 סוג תובענה = אין
 
@@ -47,3 +47,4 @@
 כן אתר_קיים(ארז44,20220601)
 כן של_המעסיק(פנימי44,ארז44,2021)
 כן נערך(פנימי44,20220601)
+# Pay is unchanged across the two payroll years. The annual duty has no change-of-pay condition. The 2023 count follows the general default.

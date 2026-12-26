@@ -1,42 +1,129 @@
-# חוק שכר שווה לעובדת ולעובד
+# Equal Pay for Female and Male Employees
 
-Current-only reading of Knesset 2000013. Text adapted from the Hebrew
+Language-model draft. No lawyer has checked the text or the readings.
+
+Knesset 2000013, consolidated after amendment 6. Text adapted from Hebrew
 Wikisource contributors’ [revision 2967518](https://he.wikisource.org/w/index.php?oldid=2967518),
 CC BY-SA 4.0, via sefer-hachukim/laws 714bd03fb8789e3d4cb096028027253a88a6d5e9.
-Editorial amendment tags, markup, signatures and original adoption line
-omitted. Compare [Gazette 2846, pp. 422–424](https://fs.knesset.gov.il/23/law/23_lsr_581462.pdf),
-bill 2085992. Amendment §§2 and 4 use the matching consolidated insertions.
-§5 amends the Equal Opportunities statute and must share this event later.
+Editorial tags, markup, signatures and original adoption line omitted.
+Compare [Gazette 2846, pp. 422–424](https://fs.knesset.gov.il/23/law/23_lsr_581462.pdf),
+bill 2085992. Amendment §§1–4 appear in the consolidation. Amendment §5
+belongs to the Equal Opportunities statute. Its commission powers are
+outside this title. Amendment §6 is in the publication’s update.
 
-Original commencement assumed 21 September 1996. Amendment 6 published
-25 August 2020 and read as effective 25 October 2020. The current-edition
-gate excludes older cases. A false gate does not deny earlier rights.
-The first internal and public reports cover the preceding year and are
-due by 1 June 2022. Power to extend coverage starts that day. A valid
-extension order is an independent open finding. No extension order is
-assumed from the mere existence of authority.
+## Record conventions
 
-A record fixes one date, pair of workers, component of remuneration,
-employer, report or claimant. The §6 justification and evidentiary burden
-are distinct. Job evaluation, appointment decisions and compensation
-amounts require external findings. Test special circumstances and
-§10 standing independently. Check whether §5(c) requires consultation
-as well as consent for the fee ceiling. Dates for back pay and limitation
-are categories pending general limitation, delay and time-counting rules.
+Use a fresh identity for each employment assignment, proposal, suit,
+disputed pair and pay item in that suit, appointment, judgment, information
+request and document version. Dates are YYYYMMDD. Closed tables list
+all relevant events, roles, classifications, stated contents and exceptions.
+Use a varying row for an unsettled entry. Supply explicit negatives for
+known-false open findings. Enter pair findings once in either order, with
+no conflicting reverse answer. A headcount or consent is a snapshot on
+its stated date. Events on the same day are simultaneous.
 
-§6ב uses an exact employer headcount. External duties, state unit orders
-and disclosure restrictions remain open. Schedules identify required
-data groups. No individual payroll is processed. The model identifies
-content requirements separately from actual distribution, its recipients
-and timing. Review the interaction between parental benefits and taxable
-reporting components, and any later schedule orders.
+## Pay and process
 
-## Schedule repair
+* §§1–3, 6, 13–14. The purpose guides the reading. No separate intent test.
+  One assignment fixes worker, employer, job, place and any state unit from
+  first through last day. Start another on transfer or rehire. Use the
+  same job ID for identical work. Equal weight is a judgment on the
+  nonexclusive factors in §3. A state place is a ministry under Civil
+  Service (Appointments) §1. List all units covered by each joint order
+  with approval, adoption and any repeal. Grouped units stay together.
+  Inconsistent orders need interpretation.
+* Compare each homogeneous pay or benefit component at the same date and
+  scale. Include zero for no payment. Supply unpriced differences in
+  treatment. Cover indirect remuneration given to or for the worker.
+  Birth and parenting benefits are disregarded throughout, including
+  taxable reporting. Distinguish the base right, §6(a) justification, actual
+  breach and §6(b) burden. Supply the finding that a listed or other reason
+  requires this difference separately from any allegation. The measured
+  shortfall carries no automatic judicial award.
+* §§4–5. Filing and closure days included. The labour court has exclusive
+  jurisdiction and discretion over additional damages even without
+  pecuniary loss. Party requests count during proceedings until withdrawal.
+  The court's need and special circumstances matter independently.
+  An actual appointment determines the expert's remit and fee powers.
+  Treasury payment needs special circumstances and recorded reasons.
+  We read §5(c) to require consultation and Finance consent for a fee ceiling.
+* §§7, 7A, 8. Split demands into severable items. Delivery counts only
+  for its own demand. Five years assumes an externally supplied start,
+  inclusive anniversary and no tolling. Wage Protection Law coverage for
+  each award is external. Days eight and seventeen count calendar days
+  after judgment. A stay excludes delay compensation from judgment through
+  appeal decision inclusive, assessed as of the last argument. A contrary
+  appellate direction matters from that decision and is taken to cover the
+  whole interval. No compensation amount under the other law is computed.
+* §§9–10, 12. Standing is distinct from timeliness. List representative
+  unions under the Collective Agreements Act at the workplace in issue.
+  §10 imports the alternative union's membership and absence of a
+  representative union, without requiring permission to file. A women's
+  rights organization can be heard without consent. The court determines
+  procedure. No waiver or condition removes a statutory right.
+* §§15–17. Rulemaking approvals attach to a particular proposal. §§8(a)
+  and 11 are repealed. Original commencement and repeal of the 1964 Act
+  assumed 21 September 1996. Amendment 6, published 25 August 2020, is
+  taken to operate from 25 October 2020. Earlier valid acts in continuing
+  matters survive the amendment. Older rights require historical text.
 
-For reporting, one assessment fixes one reporting year, workplace, employer under examination and one pair of annual report versions. נבדק binds assessment and employer. מצבת_עובדים adds the actual headcount. Supply one count for that employer and year, with explicit negatives for alternatives when proving exclusion. The old closed count assumption is replaced with open evidence. External salary publication or reporting duties concern employees and officers under the four listed provisions, including water rule 11(5). No external duty inferred solely from corporate form.
+## Reporting
 
-Schedule rows use assessment, employer, report, then group, employment extent or sex and the reported quantity. נסמך_על orders public before internal. A group's identifier stays internal even when checking public percentages. Group types are the disclosed categories appropriate to the workplace. Report scope requires all actual groups and extents. Use a complete inventory and both sex categories. There must be a group and an extent. Full and partial extent flags are mutually exclusive by data convention. Partial shares exclude zero and 100. Supply one value per cell, a separate report for a revision and a fresh assessment for a different year. The privacy findings apply to this assessment's public version. Distribution, website publication and ministerial orders remain separate findings.
+* §6A and Schedule 1. Supply duties under Budget Foundations §33A,
+  Associations §36(b), Securities reporting regulation 21 and Water and
+  Sewerage reporting rule 11(5) on the assessment date. Corporate form
+  alone cannot establish them. §6B(b) alternatively uses employer-wide
+  headcount. A missing count leaves the size ground unresolved. A §6B(g)
+  extension needs an actual order from 1 June 2022. Read its number as an
+  inclusive lower bound through 518. §§6B(h), 6A identify amendment powers.
+  Later schedule changes would require their texts.
+* §6B(a)–(e). Require §2(2) tax for wages and other remuneration. Supply
+  trade-secret status under Commercial Torts §5 and the national security
+  judgment. Inventory all information, including combinations permitting
+  identification. Give employer, payroll year, distinct group IDs for each
+  payroll, and all groups and employment extents across workplaces.
+  “With” preparation means the same day. Record one notice per internal
+  version and worker, with group, types and gap. Other-law restrictions
+  on §7 requests and annual notices are separate findings.
+* Schedules 2 and 3. Supply measured averages and gaps on the statutory
+  wage basis. No gap denominator is specified. Give one value per cell,
+  a separate extent for each fraction and full counts for both sexes.
+  Below-average and contractual minimum-wage supplement percentages use
+  the denominator within sex. Schedule 2(5) additionally checks recipients
+  of that sex against all workers. This reading merits review. If a reported
+  percentage needs rounding to the nearest whole number, half up, supply
+  whether that convention is acceptable. A zero denominator cannot verify a
+  rate. No reconstruction of payroll, classifications or overlapping groups.
+* §6B(f). The commissioner must publish the submitted Schedule 3 data.
+  Supply §33A status at transfer, form, requested data and timeliness.
+  This route discharges publication including the website. Distinguish
+  the ordinary website requirement from outstanding performance for a
+  payroll year. The internal report and notices remain separate.
+  Amendment §6(b) requires first reports by 1 June 2022 for the previous
+  year. The draft also uses the preceding calendar year for subsequent
+  annual reports, without prescribing a later annual deadline.
 
-Treat wage averages and sex gaps as supplied measurements on the statutory wage basis. The text specifies no gap denominator. Below-average and agreement or arrangement supplement counts come from payroll. For each sex, compare reported percentages to the count within that sex. For a2(5) also check that sex's recipients against all employees. This denominator reading merits review. Include 100 in the rate domain for the percentage unit. Checks use exact cross multiplication, with no rounding tolerance or convention for absent sex categories. Zero denominators cannot verify a rate. No payroll reconstruction, individual employee allocation or independent audit of input counts is claimed.
+## Independent comparisons
 
-The unchanged original 12 queries and 12 added checks passed. The 518 boundary has another employer with 519 and a water duty. The association record has four employees with one supplement recipient among two per sex, giving 50% and 25%. Both employers prepared an internal report. Service has reported cells but is outside the assessed partition. Independent employer and group witnesses failed scheduleEmployer and scheduleGroup respectively. Separate positive and negative claims for the missing internal report at the boundary both failed with opposite open assignments.
+At 2f84550 the first blind comparison matched 104 of 111 questions.
+No. 68 was open instead of yes. Six questions lacked an encoding.
+All later comparisons are regression checks. The original questions and
+answers remain unchanged.
+
+* No. 68 recorded §33A status only on publication day. Nos. 68–70 now
+  record the stipulated status at transfer the day before. Without that
+  evidence the separate transmission check stays open.
+* Added concrete forum and unlisted-provision checks for 12 and 36, and
+  the continuous appeal interval for 89–91. No. 14 remains outside the
+  model because the court has yet to decide whether to grant damages.
+* Nos. 27–28 now use different start dates and positive illustrative bonus
+  amounts. Nos. 39–44 name the payroll year. No. 44 carries the default
+  519 workers forward to an illustrative 1 June 2023 assessment. Unchanged
+  pay is immaterial under the annual rule. A different current headcount
+  can change the result. No. 87 checks both payment and determining dates.
+* A separate reading exposed reversed comparisons, workplace-wide union
+  representation, earlier acts in continuing matters, conflicting figures
+  for a single workforce, public figures differing from the source and
+  missing payroll evidence. All six were reproduced and addressed. The
+  separate questions about website discharge and rounding reflect the
+  interpretations above.

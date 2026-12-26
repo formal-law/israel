@@ -1,0 +1,2 @@
+define case1()
+  under "90 Does section 8(c) exclude wage-delay compensation for the appeal period?" if not (פטור_מהלנה_לכל_התקופה(@פסק90,@ליה90,@20230301,@20230630))

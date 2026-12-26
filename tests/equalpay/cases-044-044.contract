@@ -1,2 +1,2 @@
 define case1()
-  under "44 Must it also prepare an internal report for 2022?" if חובת_דוח_פנימי(@ארז44,@20230601)
+  under "44 Must it also prepare an internal report for 2022?" if חובת_הכנה_לשנת_שכר(@ארז44,@2022,@20230601)

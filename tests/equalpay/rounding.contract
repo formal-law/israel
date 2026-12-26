@@ -1,0 +1,6 @@
+define case1()
+  under "Two to one ratio with an integer displayed percentage" if across some record (שיעור_מתחת_לממוצע(@מסמך,@אישה)) and across some record (not (שיעור_מתחת_לממוצע(@מסמך,@אישה)))
+define case2()
+  under "Permission and refusal to use nearest whole number" if שיעור_מתחת_לממוצע(@מותר,@אישה)
+define case3()
+  under "Permission and refusal to use nearest whole number (2)" if not (שיעור_מתחת_לממוצע(@אסור,@אישה) or שיעור_מתחת_לממוצע(@שגוי,@אישה))

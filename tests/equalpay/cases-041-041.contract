@@ -1,2 +1,2 @@
 define case1()
-  under "41 Must Oak prepare an annual internal report for 2021?" if חובת_דוח_פנימי(@אלון41,@20220601)
+  under "41 Must Oak prepare an annual internal report for 2021?" if חובת_הכנה_לשנת_שכר(@אלון41,@2021,@20220601)

@@ -1,0 +1,2 @@
+define case1()
+  under "91 Does section 8(c) nevertheless exclude that compensation?" if not (פטור_מהלנה_לכל_התקופה(@פסק91,@ליה91,@20230301,@20230630))

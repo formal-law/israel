@@ -1,6 +1,1 @@
-12: The interface can test whether the Labour Court has exclusive jurisdiction, but cannot identify the ordinary civil court or test its specific concurrent jurisdiction.
-14: The court's discretionary power can be queried, but no input or output represents the actual future compensation decision.
-36: Reporting duties and sex breakdowns are keyed only to the four listed provisions. The particular unlisted provision and its report cannot be represented.
-89: Only a per-day exclusion is exposed. Checking every day from judgment through the appeal decision exceeds the calendar grounding limit.
-90: Only a per-day exclusion is exposed. Checking every day from judgment through the appeal decision exceeds the calendar grounding limit.
-91: Only a per-day exclusion is exposed. Checking every day from judgment through the appeal decision exceeds the calendar grounding limit.
+14: Section 4(b) allows a discretionary award. No decision is given, and the model does not predict the court's future exercise of discretion.

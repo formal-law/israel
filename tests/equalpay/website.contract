@@ -1,0 +1,6 @@
+define case1()
+  under "Ministry publication fully completed for reporting body with website" if פרסום_באמצעות_הממונה(@גוף,@דוח,@20230501)
+define case2()
+  under "Ministry publication fully completed for reporting body with website (2)" if חובת_פרסום_באתר(@גוף,@20230501)
+define case3()
+  under "Ministry publication fully completed for reporting body with website (3)" if not (נותר_לפרסם_באתר(@גוף,@2022,@20230501))

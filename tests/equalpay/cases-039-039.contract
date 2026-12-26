@@ -1,2 +1,2 @@
 define case1()
-  under "39 Must Cedar have prepared its first annual internal report for 2021 by 1 June 2022?" if חובת_דוח_פנימי(@ארז39,@20220601) and not מועד_ראשון_חלף(@20220601) and מועד_ראשון_חלף(@20220602)
+  under "39 Must Cedar have prepared its first annual internal report for 2021 by 1 June 2022?" if חובת_הכנה_לשנת_שכר(@ארז39,@2021,@20220601) and not מועד_ראשון_חלף(@20220601) and מועד_ראשון_חלף(@20220602)

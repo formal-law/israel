@@ -15,4 +15,5 @@
 כן אתר_קיים(ארז44,20220601)
 כן של_המעסיק(פנימי44,ארז44,2021)
 כן נערך(פנימי44,20220601)
-? חובת_דוח_פנימי(@ארז44,@20230601)
+# Pay is unchanged across the two payroll years. The annual duty has no change-of-pay condition. The 2023 count follows the general default.
+? חובת_הכנה_לשנת_שכר(@ארז44,@2022,@20230601)

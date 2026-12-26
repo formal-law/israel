@@ -1,2 +1,2 @@
 define case1()
-  under "40 Must Cedar prepare the annual internal report for 2021?" if not (חובת_דוח_פנימי(@ארז40,@20220601))
+  under "40 Must Cedar prepare the annual internal report for 2021?" if not (חובת_הכנה_לשנת_שכר(@ארז40,@2021,@20220601))

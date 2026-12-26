@@ -1,0 +1,8 @@
+define case1()
+  under "A notice and a request with different disclosure rules" if חייב_להודיע_לעובד(@חברה,@פנימי,@רות,@20230101) and מסר_מידע_שנתי(@חברה,@פנימי,@רות,@20230101)
+define case2()
+  under "A notice and a request with different disclosure rules (2)" if not (חובת_מידע_לפי_דרישה(@אחת,@פרטים,@20230101) or חייב_להודיע_לעובד(@חברה,@פנימי,@דן,@20230101))
+define case3()
+  under "A notice and a request with different disclosure rules (3)" if across some record (חייב_להודיע_לעובד(@חברה,@חדש,@דן,@20230101)) and across some record (not (חייב_להודיע_לעובד(@חברה,@חדש,@דן,@20230101)))
+define case4()
+  under "A notice and a request with different disclosure rules (4)" if not (מסר_מידע_שנתי(@חברה,@חדש,@רות,@20230101) or חייב_להודיע_לעובד(@חברה,@פנימי,@רות,@20230102))

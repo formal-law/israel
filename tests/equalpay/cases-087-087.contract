@@ -1,2 +1,2 @@
 define case1()
-  under "87 Is 15 March 2024 the determining day under the Wage Protection Law?" if היום_הקובע(@פסק87,@ליה87,@20240315)
+  under "87 Is 15 March 2024 the determining day under the Wage Protection Law?" if מועד_לתשלום(@פסק87,@ליה87,@20240306) and היום_הקובע(@פסק87,@ליה87,@20240315)

@@ -1,0 +1,2 @@
+define case1()
+  under "Alternative route for a body reporting under Budget Foundations 33A" if across some record (פרסום_באמצעות_הממונה(@גוף,@גילוי,@20230403)) and across some record (not (פרסום_באמצעות_הממונה(@גוף,@גילוי,@20230403)))

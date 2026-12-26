@@ -1,2 +1,2 @@
 define case1()
-  under "43 Has Cedar missed the first deadline?" if חובת_דוח_פנימי(@ארז43,@20220602) and מועד_ראשון_חלף(@20220602) and not דוחות_ראשונים_בזמן(@ארז43,@20220602)
+  under "43 Has Cedar missed the first deadline?" if חובת_הכנה_לשנת_שכר(@ארז43,@2021,@20220602) and מועד_ראשון_חלף(@20220602) and not דוחות_ראשונים_בזמן(@ארז43,@20220602)

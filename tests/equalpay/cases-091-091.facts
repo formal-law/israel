@@ -1,0 +1,10 @@
+# 91
+# Illustrative earlier filing date in a case under this Act. Where awarded, the wage difference amount is illustrative.
+כן הוגשה_לפי_החוק(הליך91,20230201)
+כן ניתן_פסק_דין(פסק91,הליך91,20230301)
+כן נפסקו_הפרשים(פסק91,ליה91,100)
+# Lia stands for the unnamed employee.
+כן עיכב_עד_להכרעה(פסק91,20230301)
+כן הוכרע_הערעור(פסק91,20230630)
+כן נקבע_אחרת_בערעור(פסק91)
+? פטור_מהלנה_לכל_התקופה(@פסק91,@ליה91,@20230301,@20230630)
