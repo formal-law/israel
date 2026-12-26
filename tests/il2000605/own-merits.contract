@@ -1,0 +1,6 @@
+define case1()
+  under "Illegality alleged while the merits of the first payment remain undecided" if across some record (תגמול_בר_תביעת_החזר(@תשלום1,@2023040101)) and across some record (not (תגמול_בר_תביעת_החזר(@תשלום1,@2023040101)))
+define case2()
+  under "Illegality alleged while the merits of the first payment remain undecided (2)" if סמכות_ייחודית(@ערכאה1,@תביעה1,@2023040101)
+define case3()
+  under "Illegality alleged while the merits of the first payment remain undecided (3)" if סמכות_ייחודית(@ערכאה1,@תביעה2,@2023040101)

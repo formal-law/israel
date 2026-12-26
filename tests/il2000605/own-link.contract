@@ -1,0 +1,6 @@
+define case1()
+  under "An adverse ruling in a different proceeding and one with a missing link" if across some record (מתקיים_תנאי_מוקדם_לתביעה(@אם,@2023040101)) and across some record (not (מתקיים_תנאי_מוקדם_לתביעה(@אם,@2023040101)))
+define case2()
+  under "An adverse ruling in a different proceeding and one with a missing link (2)" if across some record (זכאי_לתגמול_חודשי(@ילדה,@אם,@20230301,@2023040101)) and across some record (not (זכאי_לתגמול_חודשי(@ילדה,@אם,@20230301,@2023040101)))
+define case3()
+  under "An adverse ruling in a different proceeding and one with a missing link (3)" if מתקיים_תנאי_מוקדם_לתביעה(@אם,@2023022001)

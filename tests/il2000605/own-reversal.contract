@@ -1,0 +1,8 @@
+define case1()
+  under "Adverse ruling on the same appeal displaces an approval" if מתקיים_תנאי_מוקדם_לתביעה(@אם,@2023022001)
+define case2()
+  under "Adverse ruling on the same appeal displaces an approval (2)" if ערעור_כדין(@ערעור1,@אב,@החלטה1,@ערכאה1,@2023022001)
+define case3()
+  under "Adverse ruling on the same appeal displaces an approval (3)" if not (זכאי_לתגמול_חודשי(@ילדה,@אם,@20230301,@2023040101))
+define case4()
+  under "Adverse ruling on the same appeal displaces an approval (4)" if not (מתקיים_תנאי_מוקדם_לתביעה(@אם,@2023040101))

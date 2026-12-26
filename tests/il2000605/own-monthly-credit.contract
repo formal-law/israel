@@ -1,0 +1,8 @@
+define case1()
+  under "Payment credited once across days in the same month and no award for a day before death" if not (יתרת_תגמול_לתשלום(@ילדה,@אם,@20230401,@2023050101,@1000))
+define case2()
+  under "Payment credited once across days in the same month and no award for a day before death (2)" if not (יתרת_תגמול_לתשלום(@ילדה,@אם,@20230415,@2023050101,@1000))
+define case3()
+  under "Payment credited once across days in the same month and no award for a day before death (3)" if זכאי_לתגמול_חודשי(@ילדה,@אם,@20230315,@2023050101)
+define case4()
+  under "Payment credited once across days in the same month and no award for a day before death (4)" if not (זכאי_לתגמול_חודשי(@ילדה,@אם,@20230301,@2023050101))

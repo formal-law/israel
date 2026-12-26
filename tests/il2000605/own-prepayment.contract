@@ -1,0 +1,6 @@
+define case1()
+  under "Treasury advance allocated to one of two subsequent equal expenses" if יתרת_שיפוי(@אחרת,@2023040101,@1000)
+define case2()
+  under "Treasury advance allocated to one of two subsequent equal expenses (2)" if not (חובת_האוצר_לשפות_את_המוסד(@הוצאה1,@2023040101))
+define case3()
+  under "Treasury advance allocated to one of two subsequent equal expenses (3)" if not (יתרת_שיפוי(@הוצאה1,@2023040101,@1000))

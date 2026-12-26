@@ -1,0 +1,8 @@
+define case1()
+  under "Two suits over the same lawful payment, one alleges mistake and one is on a promise" if not (סמכות_ייחודית(@ערכאה1,@הבטחה,@2023040101))
+define case2()
+  under "Two suits over the same lawful payment, one alleges mistake and one is on a promise (2)" if not (תגמול_בר_תביעת_החזר(@תשלום1,@2023040101))
+define case3()
+  under "Two suits over the same lawful payment, one alleges mistake and one is on a promise (3)" if סמכות_ייחודית(@ערכאה1,@תביעה1,@2023040101)
+define case4()
+  under "Two suits over the same lawful payment, one alleges mistake and one is on a promise (4)" if תביעה_בתחום_הייחודי(@תביעה1,@2023040101)

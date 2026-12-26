@@ -1,0 +1,8 @@
+define case1()
+  under "A second extension the day after expiry of the first" if עבר_מועד_החלטה(@בקשה1,@2023033101)
+define case2()
+  under "A second extension the day after expiry of the first (2)" if not (רשאי_להאריך(@פרקליטה,@בקשה1,@ארכה2,@2023033101))
+define case3()
+  under "A second extension the day after expiry of the first (3)" if not (החלטה_במועד(@בקשה1,@החלטה1,@2023041501))
+define case4()
+  under "A second extension the day after expiry of the first (4)" if איחור_בהחלטה(@בקשה1,@2023041501)
