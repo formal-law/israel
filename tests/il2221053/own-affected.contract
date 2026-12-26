@@ -1,0 +1,6 @@
+define case1()
+  under "Sale while accused with owner row absent" if הגבלה_בתקופת_האישום(@הח,@פט,@2025040100)
+define case2()
+  under "Sale while accused with owner row absent (2)" if not (חל_ההסדר(@פט,@דיר,@2026010100))
+define case3()
+  under "Sale while accused with owner row absent (3)" if not (הגבלה_בתקופת_האישום(@אחרת,@פט,@2025040100))

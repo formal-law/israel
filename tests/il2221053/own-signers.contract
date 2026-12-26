@@ -1,0 +1,4 @@
+define case1()
+  under "Child and killer both signed the lease decision" if נשמר_חלק_יחסי(@אב,@הח,@פט,@2025060100)
+define case2()
+  under "Child and killer both signed the lease decision (2)" if not (נשמר_חלק_יחסי(@אב,@לבד,@פט,@2025060100))
