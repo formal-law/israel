@@ -1,0 +1,4 @@
+define case1()
+  under "33 Does the suspension continue pending the decision?" if השעיה_עד_החלטה(@בקשה33,@השעיה33,@20260401)
+define case2()
+  under "34 Does the suspension continue pending the decision?" if השעיה_עד_החלטה(@בקשה34,@השעיה34,@20260401)

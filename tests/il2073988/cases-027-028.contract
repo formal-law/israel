@@ -1,0 +1,4 @@
+define case1()
+  under "27 Does that filing keep the suspension in force under this Act?" if not (בתוך_גבולות_המשך(@השעיה27,@20260215))
+define case2()
+  under "28 Is the suspension still in force under the rule for pending applications?" if בתוך_גבולות_המשך(@השעיה28,@20260331)

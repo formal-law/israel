@@ -1,0 +1,2 @@
+define case1()
+  under "66 Is that decision appealable as of right?" if ערעור_בזכות(@החלטה66,@20260209)

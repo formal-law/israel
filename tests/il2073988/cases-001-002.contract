@@ -1,0 +1,4 @@
+define case1()
+  under "1 Does keeping Dana suspended today exceed the statutory limit?" if not (חריגה_ממשך_ההשעיה(@השעיה1,@20260214))
+define case2()
+  under "2 Does keeping Dana suspended today exceed the statutory limit?" if חריגה_ממשך_ההשעיה(@השעיה2,@20260215)

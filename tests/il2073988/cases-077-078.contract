@@ -1,0 +1,4 @@
+define case1()
+  under "77 Has the Act commenced?" if not (לאחר_תחילה(@20190125))
+define case2()
+  under "78 Has the Act commenced?" if לאחר_תחילה(@20190126)

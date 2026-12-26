@@ -1,0 +1,2 @@
+define case1()
+  under "71 (disputed) May the court cut her guaranteed wages in this way?" if רשאי_לקבוע_שכר_לתקופת_ההשעיה(@ערכאה71,@בקשה71,@20260209)

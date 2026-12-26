@@ -1,0 +1,4 @@
+define case1()
+  under "3 Does the 45-day limit apply to her suspension?" if תקרת_ארבעים_וחמישה_ימים(@השעיה3,@20260101)
+define case2()
+  under "4 Does the 45-day limit apply to her suspension?" if תקרת_ארבעים_וחמישה_ימים(@השעיה4,@20260101)

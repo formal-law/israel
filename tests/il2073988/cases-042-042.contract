@@ -1,0 +1,2 @@
+define case1()
+  under "42 Does the suspension continue pending the decision?" if across some record (השעיה_עד_החלטה(@בקשה42,@השעיה42,@20260401)) and across some record (not (השעיה_עד_החלטה(@בקשה42,@השעיה42,@20260401)))

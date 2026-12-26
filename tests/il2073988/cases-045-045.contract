@@ -1,0 +1,2 @@
+define case1()
+  under "45 (disputed) Does the single suspension still continue automatically?" if בתוך_גבולות_המשך(@השעיה45,@20260401)

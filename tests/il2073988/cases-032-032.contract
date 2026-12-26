@@ -1,0 +1,2 @@
+define case1()
+  under "32 Is the suspension still in force?" if בתוך_גבולות_המשך(@השעיה32,@20260401)

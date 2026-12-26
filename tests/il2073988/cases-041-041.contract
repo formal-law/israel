@@ -1,0 +1,2 @@
+define case1()
+  under "41 Does the suspension continue pending the decision?" if not (השעיה_עד_החלטה(@בקשה41,@השעיה41,@20260401))

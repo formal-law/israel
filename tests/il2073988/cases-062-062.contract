@@ -1,0 +1,2 @@
+define case1()
+  under "62 May the employer take those 45 days before filing?" if not (not חייב_לפנות_בהקדם(@מעסיק62,@השעיה62,@20260430))

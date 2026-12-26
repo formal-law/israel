@@ -1,0 +1,4 @@
+24: A power to approve is represented, but there is no predicate for a duty to approve an extension.
+25: The question calls for a prediction of the eventual decision. The interface represents present powers and actual decisions only.
+52: The wage power does not represent an obligation to issue wage directions.
+76: The amendment contexts in the interface cover only the two occurrences within section 49(a), with no way to refer to a word outside that subsection.

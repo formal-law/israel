@@ -1,0 +1,4 @@
+define case1()
+  under "43 Is the suspension still in force because of that suspicion?" if not (בתוך_גבולות_המשך(@השעיה43,@20260215))
+define case2()
+  under "44 Is the suspension still in force under the pending application provision?" if not (השעיה_עד_החלטה(@בקשה44,@השעיה44,@20260302))

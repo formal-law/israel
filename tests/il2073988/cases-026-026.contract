@@ -1,0 +1,2 @@
+define case1()
+  under "26 May the judge grant an extension under section 2(a) on that request?" if not (רשאי_לאשר_הארכה(@ערכאה26,@בקשה26,@תקופה26,@20260209))

@@ -1,0 +1,2 @@
+define case1()
+  under "23 May the court approve the full request on those findings?" if not (רשאי_לאשר_הארכה(@ערכאה23,@בקשה23,@תקופה23,@20260209))

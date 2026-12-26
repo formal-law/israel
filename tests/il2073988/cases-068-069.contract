@@ -1,0 +1,4 @@
+define case1()
+  under "68 Does Dana retain that right despite the 45-day limit?" if זכות_נשמרת(@משרה68,@דנה68,@חזרה68,@20260131)
+define case2()
+  under "69 Does Dana retain that right despite the 45-day limit?" if זכות_נשמרת(@משרה69,@דנה69,@חזרה69,@20260131)

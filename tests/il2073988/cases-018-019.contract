@@ -1,0 +1,4 @@
+define case1()
+  under "18 May the court approve all six months?" if רשאי_לאשר_הארכה(@ערכאה18,@בקשה18,@תקופה18,@20260209)
+define case2()
+  under "19 May the court approve the entire period as one extension?" if not (רשאי_לאשר_הארכה(@ערכאה19,@בקשה19,@תקופה19,@20260209))

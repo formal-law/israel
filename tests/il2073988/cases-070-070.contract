@@ -1,0 +1,2 @@
+define case1()
+  under "70 Does section 4 secure that right for Dana?" if not (זכות_נשמרת(@משרה70,@דנה70,@חזרה70,@20260131))

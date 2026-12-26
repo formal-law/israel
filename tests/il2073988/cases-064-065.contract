@@ -1,0 +1,4 @@
+define case1()
+  under "64 Can Dana appeal as of right?" if ערעור_בזכות(@החלטה64,@20260209)
+define case2()
+  under "65 Can the employer appeal as of right?" if ערעור_בזכות(@החלטה65,@20260209)

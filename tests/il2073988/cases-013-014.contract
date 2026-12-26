@@ -1,0 +1,4 @@
+define case1()
+  under "13 Does the 45-day limit apply on that basis?" if not (תקרת_ארבעים_וחמישה_ימים(@השעיה13,@20260101))
+define case2()
+  under "14 Does the 45-day limit apply?" if not (תקרת_ארבעים_וחמישה_ימים(@השעיה14,@20260101))

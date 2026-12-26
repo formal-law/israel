@@ -1,0 +1,2 @@
+define case1()
+  under "57 Does her suspension continue without an application?" if across some record (הארכה_ללא_פנייה(@השעיה57,@20260215)) and across some record (not (הארכה_ללא_פנייה(@השעיה57,@20260215)))

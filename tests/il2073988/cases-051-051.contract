@@ -1,0 +1,2 @@
+define case1()
+  under "51 Does this Act give the court the special power to direct suspension pay in that proceeding?" if not (רשאי_לקבוע_שכר_לתקופת_ההשעיה(@ערכאה51,@תביעתשכר51,@20260209))

@@ -1,0 +1,4 @@
+define case1()
+  under "7 Does this Act limit the company's suspension of her services to 45 days?" if not (תקרת_ארבעים_וחמישה_ימים(@השעיה7,@20260101))
+define case2()
+  under "8 Does this Act impose its 45-day limit on Dana?" if not (תקרת_ארבעים_וחמישה_ימים(@השעיה8,@20260101))

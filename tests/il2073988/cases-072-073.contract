@@ -1,0 +1,4 @@
+define case1()
+  under "72 Is the employer authorized to obtain the information by virtue of this suspension procedure?" if not (not סייג_לקבלת_מידע(@דרישה72,@20260209))
+define case2()
+  under "73 Can the employer rely on that authority despite section 5?" if סמכות_חיצונית_לקבלת_מידע(@דרישה73,@20260209) and not סייג_לקבלת_מידע(@דרישה73,@20260209)

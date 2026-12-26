@@ -1,0 +1,4 @@
+define case1()
+  under "53 Does her suspension continue without an application?" if הארכה_ללא_פנייה(@השעיה53,@20260215)
+define case2()
+  under "54 Does her suspension continue without an application?" if not (הארכה_ללא_פנייה(@השעיה54,@20260215))

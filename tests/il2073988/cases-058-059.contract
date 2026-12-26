@@ -1,0 +1,4 @@
+define case1()
+  under "58 Does her suspension continue without an application?" if not (הארכה_ללא_פנייה(@השעיה58,@20260215))
+define case2()
+  under "59 Must the employer seek approval as soon as possible?" if חייב_לפנות_בהקדם(@מעסיק59,@השעיה59,@20260430)

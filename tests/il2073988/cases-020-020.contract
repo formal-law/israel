@@ -1,0 +1,2 @@
+define case1()
+  under "20 May the court grant another full six months?" if רשאי_לאשר_הארכה(@ערכאה20,@בקשהשניה20,@תקופהשניה20,@20260814)

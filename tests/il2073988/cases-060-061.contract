@@ -1,0 +1,4 @@
+define case1()
+  under "60 Must the employer seek approval as soon as possible?" if חייב_לפנות_בהקדם(@מעסיק60,@השעיה60,@20260430)
+define case2()
+  under "61 Has the employer's duty to seek approval under section 2(d)(2) begun?" if not (חייב_לפנות_בהקדם(@מעסיק61,@השעיה61,@20260430))

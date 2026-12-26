@@ -1,0 +1,4 @@
+define case1()
+  under "9 Does this Act impose its 45-day limit on Dana?" if across some record (תקרת_ארבעים_וחמישה_ימים(@השעיה9,@20260101)) and across some record (not (תקרת_ארבעים_וחמישה_ימים(@השעיה9,@20260101)))
+define case2()
+  under "10 Does the 45-day limit apply?" if תקרת_ארבעים_וחמישה_ימים(@השעיה10,@20260101)

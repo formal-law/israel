@@ -1,0 +1,2 @@
+define case1()
+  under "67 Does section 2(e) give her an appeal as of right against that decision?" if not (ערעור_בזכות(@החלטה67,@20260215))

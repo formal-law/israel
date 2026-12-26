@@ -1,0 +1,2 @@
+define case1()
+  under "46 Is Eli the only one whose suspension still continues automatically?" if בתוך_גבולות_המשך(@השעייתאלי46,@20260401) and not בתוך_גבולות_המשך(@השעיה46,@20260401)

@@ -1,0 +1,20 @@
+# 74
+# Use the first suspension day for the unspecified start of employment.
+כן החל_לעבוד(משרה74,דנה74,מעסיק74,מקום74,20260101)
+כן חברה_ממשלתית(מעסיק74)
+לא חברת_בת_ממשלתית(מעסיק74)
+לא תאגיד_שהוקם_בחוק(מעסיק74)
+לא תאגיד_שהוקם_לפי_חוק(מעסיק74)
+לא כפוף_לחוק_המשמעת(משרה74)
+כן הושעה(השעיה74,משרה74,20260101)
+כן השעיה_לפי_דין(השעיה74)
+# Represent the investigation as open from day 1 where its earlier history is unspecified.
+כן נפתחה_חקירה_פלילית(חקירה74,דנה74,20260101)
+כן הושעה_בשל_חקירה(השעיה74,חקירה74)
+כן הושעה_בשל_עבירה(השעיה74,גניבה74)
+כן סיווג_העבירה(גניבה74,אחר)
+# Use day 40 for the criminal-information request for the suspension application.
+כן דרישת_מידע_פלילי(דרישה74,מעסיק74,דנה74,20260209)
+# The separate recruitment authority is for a different purpose.
+לא הוקנתה_סמכות_בדין_אחר(דרישה74)
+? not סייג_לקבלת_מידע(@דרישה74,@20260209)
