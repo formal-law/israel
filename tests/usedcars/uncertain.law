@@ -36,3 +36,7 @@
 כן מחזיק(shop,report,20210105)
 כן מחזיק(company,report,20210105)
 משתנה מעיד_על_מצב(report,car) = condition
+
+# 3(a),3(b) The same distinction applies when the garage and insurer receive the report
+כן הגיע(report,shop,20210105)
+כן הגיע(report,company,20210105)

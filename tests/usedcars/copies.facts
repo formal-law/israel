@@ -34,7 +34,8 @@
 ? yes: הפר_חובת_גילוי(@dealer,@sale)
 ? yes: קנס_פי_שבעה_מסעיף_61_לחוק_העונשין(@dealer,@sale)
 
-## 4(a)(2) The second buyer first signs at closing and got the form in time
+## 4(a)(2) The second buyer signed earlier in a different deal and gets the form in time for this one
+כן נחתם_חוזה(cancelled,dealer,second,2)
 כן רוכש(second,sale)
 כן נחתם_חוזה(sale,dealer,second,4)
 כן מסר_טופס(dealer,form,second,3)

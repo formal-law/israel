@@ -1,0 +1,34 @@
+# Written by tools/cases.py from returns.facts. Change that file.
+סוג אדם = shop, customer, company
+סוג טופס = אין
+סוג מבחן = אין
+סוג מידע = invoice, assessment
+סוג עסקה = אין
+סוג פגיעה = אין
+סוג קילומטרים = אין
+סוג רגע = 1, 2
+סוג רכב = car
+סוג שנים = 7
+סוג תאריך = 20100101, 20160101, 20151231, 20161231, 20170101, 20221231, 20230101
+סוג תקנות = אין
+סוג תשלום = אין
+
+# 3(a) The garage reprints its invoice and the customer may also return a copy
+כן יום_המועד(1,20100101)
+כן יום_המועד(2,20160101)
+כן מוסך(shop)
+כן תוקן_או_טופל(car,shop,1)
+כן על_תיקון_או_טיפול(invoice,car,shop,1)
+כן נוצר(invoice,shop,20100101)
+כן מחזיק(shop,invoice,20151231)
+כן נוצר(invoice,shop,20160101)
+משתנה מסר_מידע(customer,invoice,shop,2) = invoiceReturned
+
+# 3(b) The insurer reprints its assessment and a copy may also come back from outside
+כן מבטח_לפי_חוק_הפיקוח(company)
+כן ביטח(company,car,1)
+כן פירוט_נזק_או_ירידת_ערך(assessment,car)
+כן נוצר(assessment,company,20100101)
+כן מחזיק(company,assessment,20151231)
+כן נוצר(assessment,company,20160101)
+משתנה הגיע(assessment,company,20160101) = assessmentReturned

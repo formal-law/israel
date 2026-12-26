@@ -30,3 +30,11 @@
 ? open: זכאי_לקבל(@buyer,@report,@shop,@20210105)
 ? no: זכאי_לקבל(@buyer,@report,@shop,@20210105) and not מעיד_על_מצב(@report,@car)
 ? yes: זכאי_לקבל(@buyer,@report,@shop,@20210105) or not מעיד_על_מצב(@report,@car)
+
+## 3(a),3(b) The same distinction applies when the garage and insurer receive the report
+כן הגיע(report,shop,20210105)
+כן הגיע(report,company,20210105)
+? yes: עדיין_חייב_לשמור(@company,@report,@20210105)
+? open: עדיין_חייב_לשמור(@shop,@report,@20210105)
+? no: עדיין_חייב_לשמור(@shop,@report,@20210105) and not מעיד_על_מצב(@report,@car)
+? yes: עדיין_חייב_לשמור(@shop,@report,@20210105) or not מעיד_על_מצב(@report,@car)
