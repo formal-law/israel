@@ -1,0 +1,6 @@
+define case1()
+  under "The issuer of the only possible early notice is unresolved" if across some record (ממשיך_לחול(@פקודה,@ס177,@19771201)) and across some record (not (ממשיך_לחול(@פקודה,@ס177,@19771201)))
+define case2()
+  under "The issuer of the only possible early notice is unresolved (2)" if ממשיך_לחול(@פקודה,@ס177,@19771130)
+define case3()
+  under "The issuer of the only possible early notice is unresolved (3)" if not (ממשיך_לחול(@פקודה,@ס177,@19780209))

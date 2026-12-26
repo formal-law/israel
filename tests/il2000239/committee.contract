@@ -1,0 +1,4 @@
+define case1()
+  under "An order to discontinue the other indictment cannot lift the bar" if not (רשאית_לתת_תעודה(@מופע,@טל,@2025010102))
+define case2()
+  under "An order to discontinue the other indictment cannot lift the bar (2)" if רשאית_לתת_תעודה(@מופע,@טל,@2025010103)

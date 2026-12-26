@@ -1,0 +1,8 @@
+define case1()
+  under "A qualified second member needs the national supervisor's route" if מיקום_במחוז(@נגב,@20241119)
+define case2()
+  under "A qualified second member needs the national supervisor's route (2)" if חובת_מינוי_ועדה_ומזכיר(@ב,@20241119)
+define case3()
+  under "A qualified second member needs the national supervisor's route (3)" if הרכב_ועדה(@א,@20241119)
+define case4()
+  under "A qualified second member needs the national supervisor's route (4)" if not (הרכב_ועדה(@ב,@20241119))

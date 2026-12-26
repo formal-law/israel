@@ -1,0 +1,8 @@
+define case1()
+  under "A delegate acts before revocation. The decision remains specific to one year" if מוסמך_להחליט(@דן,@משטרה,@20250902) and not מוסמך_להחליט(@דן,@צבא,@20250902) and not מוסמך_להחליט(@דן,@משטרה,@20250903)
+define case2()
+  under "A delegate acts before revocation. The decision remains specific to one year (2)" if פעילות_לפי_החלטה(@דן,@משטרה,@20251010,@20250903) and not פעילות_לפי_החלטה(@דן,@משטרה,@20261010,@20250903)
+define case3()
+  under "Two towns and a discretionary school event" if מוסמך_להחליט(@רות,@צפון,@20250902) and not מוסמך_להחליט(@רות,@דרום,@20250902)
+define case4()
+  under "Two towns and a discretionary school event (2)" if חובת_ציון(@דרום,@20251010,@20250901) and not חובת_ציון(@בתי_ספר,@20251010,@20250901) and חובת_ציון(@בתי_ספר,@20251010,@20250902)

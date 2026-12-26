@@ -1,0 +1,23 @@
+# Written by tools/cases.py from sanctions.facts. Change that file.
+סוג אדם = dana, dan
+סוג עונש = old, local, abroad, fine, unknown
+סוג תאריך = 19500731, 19500801, 19500802
+
+# The same sentence across commencement. Its place of execution may differ
+כן מלקות(old)
+כן הטלה_במדינה(old,19500731)
+כן הוטל(old,dana,19500731)
+כן ביצוע_במדינה(old,19500801)
+לא ביצוע_במדינה(old,19500802)
+
+# Domestic fine and foreign penalty alongside a prohibited domestic sentence
+כן מלקות(local)
+כן מלקות(abroad)
+לא מלקות(fine)
+כן הטלה_במדינה(local,19500801)
+כן הטלה_במדינה(fine,19500801)
+לא הטלה_במדינה(abroad,19500801)
+כן הוטל(local,dan,19500801)
+כן הוטל(fine,dan,19500801)
+
+# Four repeals and responsibility on publication

@@ -1,0 +1,8 @@
+define case1()
+  under "A hypothetical authorized notice predates the September postponement and takes effect in December" if ממשיך_לחול(@פקודה,@ס177,@19771130)
+define case2()
+  under "A hypothetical authorized notice predates the September postponement and takes effect in December (2)" if not (ממשיך_לחול(@פקודה,@ס177,@19771201))
+define case3()
+  under "A hypothetical authorized notice predates the September postponement and takes effect in December (3)" if בוטל_במפורש(@פקודה,@ס175,@19771201)
+define case4()
+  under "A hypothetical authorized notice predates the September postponement and takes effect in December (4)" if תחילת_הסימן_בנוסח(@19771201)

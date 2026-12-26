@@ -1,18 +1,11 @@
-# חוק השטחים התת־ימיים
+# Submarine areas, 1953
 
-[Gazette 120, p. 53](https://fs.knesset.gov.il/2/law/2_lsr_208460.PDF)
-and [consolidation](https://he.wikisource.org/wiki/חוק_השטחים_התת-ימיים).
-The first act on this page contains one section and no annex. The small
-coins amendment below the signatures is a separate publication. Assume
-applicability from publication pending review of commencement.
+First approximation with 11 author checks. A language model wrote the rules and tests. No lawyer reviewed them. At `1a55bdb5` refrigerator safety informed dating conditions, and military rescue informed matching the layers to one area. Both had two clean model readings without legal review.
 
-One record selects a location, layer and date. The result only describes
-the extension in §1(a). The statute provides no numerical depth threshold.
-Feasibility at that depth is an open assessment in the record ספק.
-§1(b) preserves the status of overlying waters in the specified area.
-An answer outside this extension says nothing about territorial title
-under a different source. Revisit applicable maritime law, boundaries
-and historical changes before relying on that reading.
+[Gazette 120, p. 53](https://fs.knesset.gov.il/2/law/2_lsr_208460.PDF) and [consolidation](https://he.wikisource.org/wiki/חוק_השטחים_התת-ימיים). The Act has one section and no annex. The small coins amendment below the signatures is separate. Assume commencement on publication, 20 February 1953.
 
-### Second reading
-Seven checks cover both paragraphs. The pilot joins one area, one layer and one date per query, now sharing a column across seabed, subsoil and water and reusing the seabed before publication. Layer classification is complete per layer and area, spatial evidence fixed across these dates, resource feasibility open. Borrowing water from another area fails differentColumn and excluding publication fails layers. Only the statute's own consequences are assessed. The geographic and technical criteria require external findings.
+§1(a) extends territory to the seabed and subsoil in the qualifying area. Supply a complete layer inventory and dated findings on proximity, territorial boundaries and technical feasibility. The Act gives no numerical depth threshold. Answers describe this extension alone. Other maritime law remains outside scope.
+
+## Questions for review
+
+§1(b). The waters over a nearby area beyond the territorial sea are too deep for exploitation. The draft applies the express preservation of high-seas character only above qualifying areas. A broader reading would cover those waters too. Check the reach of “these submarine areas” against `layers.facts`. This issue is specific to the geographic reference.

@@ -1,0 +1,8 @@
+# Written by tools/cases.py from issuer.facts. Change that file.
+סוג הודעה = מסופקת
+סוג יום = 19771130, 19771201, 19780209
+סוג פסק = אין
+
+# The issuer of the only possible early notice is unresolved
+כן פורסמה_ברשומות(מסופקת,19771130)
+כן קובעת_תחילה(מסופקת,19771201)

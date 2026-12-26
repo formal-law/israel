@@ -1,0 +1,6 @@
+define case1()
+  under "The certificate names the handler's role and the marking belongs to this dog" if מטפל_מוגן(@מאומן) and not מטפל_מוגן(@חסר) and הפרת_גישה(@גל,@מאומן) and not הפרת_גישה(@גל,@חסר)
+define case2()
+  under "The commission can seek an injunction only" if רשאי_לבקש_צו_בלבד(@נציבות,@גל,@מאומן,@2016071901) and not רשאי_לבקש_צו_בלבד(@עמותה,@גל,@מאומן,@2016071901) and not אפשר_פיצוי_ללא_הוכחת_נזק(@נציבות,@גל,@מאומן,@10,@2016071901)
+define case3()
+  under "The commission can seek an injunction only (2)" if קנס_לפי_סעיף_שישים_ואחת(@גל,@מאומן,@1,@1) and תחולת_19מה_ו19מט(@גל,@מאומן) and not תחולת_19מח_ב(@גל,@מאומן)

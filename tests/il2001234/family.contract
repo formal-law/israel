@@ -1,0 +1,8 @@
+define case1()
+  under "Another person tried and the judge's surviving parent" if רשאי_לבקש(@שופט,@דן,@2015010101) and רשאי_לבקש(@שופט,@רון,@2015010102)
+define case2()
+  under "Another person tried and the judge's surviving parent (2)" if not (רשאי_לבקש(@שופט,@רון,@2015010101) or רשאית_להורות(@שופט,@נשיא_העליון,@2015010101))
+define case3()
+  under "Another person tried and the judge's surviving parent (3)" if רשאית_להורות(@שופט,@נשיא_העליון,@2015010102) and ניתן_לפצות(@שופט,@ביתדין,@רון,@2015010103)
+define case4()
+  under "Another person tried and the judge's surviving parent (4)" if not (ניתן_לפצות(@שופט,@ביתדין,@דן,@2015010103) or צו_פיצוי_טעון_אישור_מחוזי(@שופט,@רון,@תשלום,@2015010103))

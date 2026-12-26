@@ -1,0 +1,25 @@
+# Written by tools/cases.py from scope.facts. Change that file.
+סוג נכס = abroad, cart, tree, plot
+סוג עסקה = sale
+סוג תאריך = 19600729
+
+# Geography, attachment and a statutory property exception
+כן מהות_הנכס(abroad,בית,19600729)
+כן מהות_הנכס(cart,מיטלטלין,19600729)
+כן מהות_הנכס(tree,מחובר_חיבור_קבע,19600729)
+לא בישראל(abroad,19600729)
+כן בישראל(cart,19600729)
+כן בישראל(tree,19600729)
+כן בבעלות(abroad,רשות_הפיתוח,19600729)
+כן בבעלות(cart,המדינה,19600729)
+כן בבעלות(tree,הקרן_הקימת_לישראל,19600729)
+כן נושא_העסקה(sale,tree,הקרן_הקימת_לישראל)
+כן מכוונת_להעברת_בעלות(sale,tree,מכר)
+כן סוג_מקרקעין_שהוחרג_בחוק(tree,19600729)
+
+# The statute governing exceptions has not yet been checked for this asset
+כן מהות_הנכס(plot,קרקע,19600729)
+כן בישראל(plot,19600729)
+כן בבעלות(plot,המדינה,19600729)
+כן נושא_העסקה(sale,plot,המדינה)
+כן מכוונת_להעברת_בעלות(sale,plot,מכר)
