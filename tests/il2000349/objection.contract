@@ -1,0 +1,6 @@
+define case1()
+  under "A casting vote and timely opposition" if רוב(@דיון,@אחת) and התנגדות_בזמן(@דיון,@אחת,@20240416)
+define case2()
+  under "A casting vote and timely opposition (2)" if not (רוב(@דיון,@שלוש) or החלטה_תקפה(@הדרים,@דיון,@אחת,@20240417) or החלטה_תקפה(@הדרים,@דיון,@שתיים,@20240416))
+define case3()
+  under "A casting vote and timely opposition (3)" if החלטה_תקפה(@הדרים,@דיון,@אחת,@20240420) and החלטה_תקפה(@הדרים,@דיון,@שתיים,@20240417)

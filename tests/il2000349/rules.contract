@@ -1,0 +1,8 @@
+define case1()
+  under "Fourteen days to object, hearings for both sides, a minority product veto" if מינוי_ועדת_מכסות(@הדרים) and שמיעה_לשני_הצדדים(@הדרים,@מגבלה) and אישור_אפשרי(@הדרים,@מגבלה,@20240516)
+define case2()
+  under "Fourteen days to object, hearings for both sides, a minority product veto (2)" if not (אישור_אפשרי(@הדרים,@מגבלה,@20240515) or כלל_ייצוא_מאושר_ופורסם(@הדרים,@מגבלה,@20240516))
+define case3()
+  under "Fourteen days to object, hearings for both sides, a minority product veto (3)" if כלל_ייצוא_מאושר_ופורסם(@הדרים,@מגבלה,@20240517) and וטו(@הדרים,@חלופה)
+define case4()
+  under "Fourteen days to object, hearings for both sides, a minority product veto (4)" if not (אישור_אפשרי(@הדרים,@חלופה,@20240516))

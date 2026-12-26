@@ -1,0 +1,8 @@
+define case1()
+  under "Appointment bars, a three-year holdover and a later successor" if מנוע_מינוי(@דן,@הדרים) and מינוי_נציג_יצרנים(@רן,@הדרים) and ממשיך(@רן,@הדרים,@20230228)
+define case2()
+  under "Appointment bars, a three-year holdover and a later successor (2)" if not (מינוי_נציג_יצרנים(@דן,@הדרים) or מנוע_מינוי(@רן,@הדרים) or ממשיך(@רן,@הדרים,@20230301))
+define case3()
+  under "Appointment bars, a three-year holdover and a later successor (3)" if רשות_העברה(@רן,@הדרים) and חובת_העברה(@שי,@הדרים)
+define case4()
+  under "Appointment bars, a three-year holdover and a later successor (4)" if not (חובת_העברה(@רן,@הדרים) or רשות_העברה(@שי,@הדרים))

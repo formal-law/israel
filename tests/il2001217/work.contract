@@ -1,0 +1,8 @@
+define case1()
+  under "A manpower referral and reserve service of the child's other parent" if הפליה(@סירוב,@חברה,@דן) and כפל_שישים_ואחת(@חברה,@סירוב)
+define case2()
+  under "A manpower referral and reserve service of the child's other parent (2)" if not (הפליה(@אחרת,@חברה,@דן))
+define case3()
+  under "Information request and the affirmative action exception" if על_הנתבע(@אזרחי,@חברה,@דן,@סירוב) and חזקה_פלילית(@פלילי,@חברה,@דן,@סירוב)
+define case4()
+  under "Information request and the affirmative action exception (2)" if not (על_הנתבע(@אזרחי,@חברה,@דן,@אחרת) or חזקה_פלילית(@פלילי,@חברה,@דן,@אחרת))

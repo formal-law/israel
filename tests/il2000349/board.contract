@@ -1,0 +1,8 @@
+define case1()
+  under "A failed principal meeting, rest day deferral and ministerial approval on the third attempt" if חובת_דחייה(@הדרים,@אחת) and חובת_דחייה(@הדרים,@שתיים) and ניהול_סגן(@שתיים)
+define case2()
+  under "A failed principal meeting, rest day deferral and ministerial approval on the third attempt (2)" if not (מנין(@הדרים,@אחת) or מנין(@הדרים,@שתיים))
+define case3()
+  under "A failed principal meeting, rest day deferral and ministerial approval on the third attempt (3)" if החלטה_התקבלה(@הדרים,@שלוש,@הכרעה) and ביצוע_בידי_מועצה(@הדרים,@שלוש,@הכרעה,@20240417)
+define case4()
+  under "A failed principal meeting, rest day deferral and ministerial approval on the third attempt (4)" if not (החלטה_תקפה(@הדרים,@שלוש,@הכרעה,@20240416))

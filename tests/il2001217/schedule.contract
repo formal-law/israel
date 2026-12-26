@@ -1,0 +1,4 @@
+define case1()
+  under "Temporary item while a declaration sunset is known" if חקיקת_שוויון(@הרחבה,@20241009) and חקיקת_שוויון(@הרחבה,@20250430)
+define case2()
+  under "Temporary item while a declaration sunset is known (2)" if not (חקיקת_שוויון(@הרחבה,@20241008) or חקיקת_שוויון(@הרחבה,@20250501))

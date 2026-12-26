@@ -1,0 +1,8 @@
+define case1()
+  under "Signed notices on different days and a single panel" if ערר_מכסה(@דן,@מכסה,@20240324) and ערר_מכסה(@דן,@מכסה,@20240309)
+define case2()
+  under "Signed notices on different days and a single panel (2)" if not (ערר_מכסה(@רן,@מכסה,@20240324) or ערר_מכסה(@דן,@מכסה,@20240308) or ערר_מכסה(@דן,@מכסה,@20240325))
+define case3()
+  under "Signed notices on different days and a single panel (3)" if מנין_ערר(@ערר,@דיון) and רשאית_לאשר_או_לשנות(@ערר,@מכסה)
+define case4()
+  under "Signed notices on different days and a single panel (4)" if not (מנין_ערר(@ערר,@אחר) or החלטה_סופית(@ערר,@מכסה))

@@ -1,0 +1,8 @@
+define case1()
+  under "Partial waiver reduces production but acceptance uses the original ceiling" if חיוב_ייצור(@רן,@מיץ,@7) and חיוב_קבלה(@דן,@רן,@מיץ,@10)
+define case2()
+  under "Partial waiver reduces production but acceptance uses the original ceiling (2)" if not (חיוב_ייצור(@רן,@מיץ,@8) or חיוב_קבלה(@דן,@רן,@מיץ,@11) or חיוב_קבלה(@גל,@רן,@מיץ,@7))
+define case3()
+  under "Partial waiver reduces production but acceptance uses the original ceiling (3)" if החלפה(@רן,@דן,@גל,@מיץ,@20240701)
+define case4()
+  under "Partial waiver reduces production but acceptance uses the original ceiling (4)" if not (החלפה(@רן,@דן,@גל,@מיץ,@20240630) or החלפה(@רן,@דן,@גל,@מיץ,@20240702) or מוסמך_ביום(@דן,@מיץ,@20250101))

@@ -1,0 +1,8 @@
+define case1()
+  under "Use of the day-care place leaves a separate contribution unused" if זכות_הורה(@חברה,@דן,@טל,@השתתפות,@2025010101)
+define case2()
+  under "Use of the day-care place leaves a separate contribution unused (2)" if not (זכות_הורה(@חברה,@דן,@טל,@מעון,@2025010101))
+define case3()
+  under "Historical amendments and partial leave" if היעדרות_ליתר_תקופה(@חופשה,@דן,@רות,@5)
+define case4()
+  under "Historical amendments and partial leave (2)" if not (היעדרות_ליתר_תקופה(@חופשה,@דן,@רות,@8))

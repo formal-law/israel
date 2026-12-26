@@ -1,0 +1,8 @@
+define case1()
+  under "A minister's withholding direction and a separable part" if חובת_מידע_גם_חלק_בטוח(@רשות,@גלוי,@2026123102) and אסור_גילוי(@גד,@גלוי,@2026123103)
+define case2()
+  under "A minister's withholding direction and a separable part (2)" if not (חובת_מידע_גם_חלק_בטוח(@רשות,@חסוי,@2026123102) or אסור_גילוי(@גד,@גלוי,@2026123102))
+define case3()
+  under "Report to one committee and separate outstanding delivery to the other" if חובת_דוח_שנתי_לשר(@נציב,@2026,@2026123103) and נותר_להעביר_לוועדה(@שר,@2026,@עבודה_רווחה_ובריאות,@2027010101)
+define case4()
+  under "Report to one committee and separate outstanding delivery to the other (2)" if not (נותר_להעביר_לוועדה(@שר,@2026,@מעמד_האישה,@2027010101))

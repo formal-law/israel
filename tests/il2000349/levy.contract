@@ -1,0 +1,8 @@
+define case1()
+  under "Two percent and an actual transfer to an approved fund" if היטל_בנקודות_בסיס_ממחיר(@הדרים,@דן,@מיץ,@200)
+define case2()
+  under "Two percent and an actual transfer to an approved fund (2)" if not (היטל_בנקודות_בסיס_ממחיר(@הדרים,@דן,@מיץ,@201) or היטל_בנקודות_בסיס_ממחיר(@הדרים,@רן,@מיץ,@200))
+define case3()
+  under "Two percent and an actual transfer to an approved fund (3)" if פטור_ממס_הכנסה(@הדרים,@קופה) and גביה_כמס(@הדרים,@מכירה,@11)
+define case4()
+  under "Two percent and an actual transfer to an approved fund (4)" if not (פטור_ממס_הכנסה(@שדה,@קופה) or גביה_כמס(@הדרים,@מכירה,@12))

@@ -1,0 +1,8 @@
+define case1()
+  under "The higher weight threshold leaves a requested first appointment right intact" if הגנת_ראשונים(@דן,@הדרים,@עונה,@20240101) and משווק(@דן,@הדרים,@עונה,@20240101) and משווק(@גל,@הדרים,@עונה,@20240101)
+define case2()
+  under "The higher weight threshold leaves a requested first appointment right intact (2)" if not (משווק(@רן,@הדרים,@עונה,@20240101) or עמד_בסף_רכישה(@הדרים,@800))
+define case3()
+  under "Self recommendation, single nominee, duration and number" if הסמכה(@דן,@הדרים,@עונה,@20240101,@12)
+define case4()
+  under "Self recommendation, single nominee, duration and number (2)" if not (הסמכה(@דן,@הדרים,@עונה,@20240101,@13) or המלצה(@רן,@הדרים,@עונה,@20240101) or מספר_יצואני_הדר(@הדרים,@6) or מספר_יצואני_הדר(@הדרים,@8))

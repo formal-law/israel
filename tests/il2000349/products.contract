@@ -1,0 +1,8 @@
+define case1()
+  under "Both schedules, oil exclusion and the same establishment order" if תוצרת(@מיץ) and תוצרת(@אבקה) and הדר(@הדרים,@מיץ) and תאגיד(@הדרים)
+define case2()
+  under "Both schedules, oil exclusion and the same establishment order (2)" if not (תוצרת(@שמן) or צו_כינון(@שדה,@אחר) or מוסדר(@הדרים,@שמן))
+define case3()
+  under "Citrus seats and ordinary representation" if הרכב_הדר(@הדרים) and הרכב_רגיל(@שדה)
+define case4()
+  under "Citrus seats and ordinary representation (2)" if not (הרכב_רגיל(@הדרים) or הרכב_הדר(@שדה))

@@ -1,0 +1,8 @@
+define case1()
+  under "Consultation cannot move between orders" if פיזור(@הדרים,@תקין)
+define case2()
+  under "Consultation cannot move between orders (2)" if not (פיזור(@הדרים,@שגוי))
+define case3()
+  under "Inefficiency requires warning and three months" if רשאי_לפזר(@הדרים,@מלא)
+define case4()
+  under "Inefficiency requires warning and three months (2)" if not (רשאי_לפזר(@הדרים,@קצר) or פיזור(@הדרים,@מלא))
