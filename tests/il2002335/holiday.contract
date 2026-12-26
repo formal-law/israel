@@ -1,0 +1,8 @@
+define case1()
+  under "Interior excluded dates count for priority, an excluded final day shifts it" if עיכוב(@ראשונה,@20210207)
+define case2()
+  under "Interior excluded dates count for priority, an excluded final day shifts it (2)" if not (עיכוב(@ראשונה,@20210208))
+define case3()
+  under "Interior excluded dates count for priority, an excluded final day shifts it (3)" if not (חלפה_קדימה(@ראשונה,@20210223))
+define case4()
+  under "Interior excluded dates count for priority, an excluded final day shifts it (4)" if חלפה_קדימה(@ראשונה,@20210224)

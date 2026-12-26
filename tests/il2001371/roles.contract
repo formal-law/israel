@@ -1,0 +1,8 @@
+define case1()
+  under "Weekly pay has a different status for the two offices" if נכלל_בבסיס(@משרה,@שבוע) and נכלל_בבסיס(@מינוי,@חודש) and סכום_הפחתה(@מינוי,@2331)
+define case2()
+  under "Weekly pay has a different status for the two offices (2)" if not (נכלל_בבסיס(@מינוי,@שבוע) or בסיס(@מינוי,@500000))
+define case3()
+  under "A linked employee uses the unreduced reference pay" if להתעלם_מהפחתת_שכר_הייחוס(@נגזרת,@משרה)
+define case4()
+  under "A linked employee uses the unreduced reference pay (2)" if not (להתעלם_מהפחתת_שכר_הייחוס(@מינוי,@משרה))
