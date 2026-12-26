@@ -1,0 +1,8 @@
+define case1()
+  under "Conflicting grants on the same first day, no order supplied" if across some record (זכאות_לשנה(@דנה,@רישום1,@20250310)) and across some record (not (זכאות_לשנה(@דנה,@רישום1,@20250310)))
+define case2()
+  under "Conflicting grants on the same first day, no order supplied (2)" if across some record (זכאות_לשנה(@דנה,@רישום2,@20250310)) and across some record (not (זכאות_לשנה(@דנה,@רישום2,@20250310)))
+define case3()
+  under "Conflicting grants on the same first day, no order supplied (3)" if not (אפשר_להכריע_בבחירה(@דנה,@משפטים,@20250310))
+define case4()
+  under "Conflicting grants on the same first day, no order supplied (4)" if מימוש_לשני_תארים_אסור(@משפטים,@חשבונאות,@20250310)

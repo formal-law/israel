@@ -1,0 +1,8 @@
+define case1()
+  under "Second request same registration after full annual loan" if זכאי_לסכום(@דנה,@רישום1,@20250310,@10000)
+define case2()
+  under "Second request same registration after full annual loan (2)" if not (נותר_לקבל(@דנה,@רישום1,@20250310,@10000))
+define case3()
+  under "Second request same registration after full annual loan (3)" if not (נותר_לקבל(@דנה,@רישום1,@20250310,@1))
+define case4()
+  under "Second request same registration after full annual loan (4)" if not (חריגה_שנתית(@רישום1,@20250310))

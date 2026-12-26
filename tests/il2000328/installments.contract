@@ -1,0 +1,8 @@
+define case1()
+  under "Two distinct same-day allocations for a single registration" if זכאי_לסכום(@דנה,@רישום1,@20250310,@10000)
+define case2()
+  under "Two distinct same-day allocations for a single registration (2)" if נותר_לקבל(@דנה,@רישום1,@20250310,@4000)
+define case3()
+  under "Two distinct same-day allocations for a single registration (3)" if not (נותר_לקבל(@דנה,@רישום1,@20250310,@7000))
+define case4()
+  under "Two distinct same-day allocations for a single registration (4)" if not (חריגה_שנתית(@רישום1,@20250310))

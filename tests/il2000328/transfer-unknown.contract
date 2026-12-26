@@ -1,0 +1,6 @@
+define case1()
+  under "Unidentified earlier grant in the same degree" if across some record (זכאי_לסכום(@דנה,@רישום2,@20250310,@8000)) and across some record (not (זכאי_לסכום(@דנה,@רישום2,@20250310,@8000)))
+define case2()
+  under "Unidentified earlier grant in the same degree (2)" if שיוך_שנתי_חסר(@רישום2,@20250310)
+define case3()
+  under "Unidentified earlier grant in the same degree (3)" if across some record (חריגה_שנתית(@רישום2,@20250310)) and across some record (not (חריגה_שנתית(@רישום2,@20250310)))

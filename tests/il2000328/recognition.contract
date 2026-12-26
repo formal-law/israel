@@ -1,0 +1,4 @@
+define case1()
+  under "A section 28A recognized award is an institution-level route even on a different course" if סטודנט(@עדי,@ראשון,@20250310)
+define case2()
+  under "A section 28A recognized award is an institution-level route even on a different course (2)" if not (סטודנט(@עדי,@אחר,@20250310))

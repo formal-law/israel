@@ -1,0 +1,2 @@
+define case1()
+  under "Unspecified share of aid at the second institution" if across some record (זכאי_לסכום(@דנה,@רישום2,@20250310,@1000)) and across some record (not (זכאי_לסכום(@דנה,@רישום2,@20250310,@1000)))

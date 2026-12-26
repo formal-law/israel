@@ -1,0 +1,8 @@
+define case1()
+  under "A transfer with exactly enough remaining after the first allocation" if זכאי_לסכום(@דנה,@רישום2,@20250310,@8000)
+define case2()
+  under "A transfer with exactly enough remaining after the first allocation (2)" if not (חריגה_שנתית(@רישום2,@20250310))
+define case3()
+  under "A transfer with exactly enough remaining after the first allocation (3)" if נותר_לקבל(@דנה,@רישום2,@20250310,@8000)
+define case4()
+  under "A transfer with exactly enough remaining after the first allocation (4)" if סך_שנתי_לאחר_השתתפויות(@רישום2,@20250310,@10000)

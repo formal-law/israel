@@ -1,0 +1,8 @@
+define case1()
+  under "Semester units with suspended year" if בתקופת_הזכאות(@רישום1,@20250310)
+define case2()
+  under "Semester units with suspended year (2)" if זכאות_לשנה(@דנה,@רישום1,@20250310)
+define case3()
+  under "Semester units with suspended year (3)" if not (אין_די_בתקופה(@רישום1,@20250310,@8))
+define case4()
+  under "Semester units with suspended year (4)" if אין_די_בתקופה(@רישום1,@20250310,@9)
