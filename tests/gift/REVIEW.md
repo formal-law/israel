@@ -27,10 +27,13 @@ Use משתנה for uncertain events or exceptions. Open findings stay unresolved
   agreement. If donor assent ends before conveyance, record פסקה_כוונת_הנותן. A new
   proposal needs its own identifier. An earlier completed gift survives a change of mind.
 * **§3.** Notice of rejection to the donor within a reasonable time of first knowledge
-  defeats the presumption. A donor's notice can date knowledge unless earlier awareness
-  is apparent. Assent or rejection shows awareness by that time. If the first date is still
-  unknown, assess timeliness with זמן_סביר_בלי_תאריך_ידיעה. An objection before the stated
-  first learning date is disregarded. An identifiable rejection can count before dispatch.
+  defeats the presumption. A donor's notice, assent or rejection can establish awareness
+  by that time. An exact first date needs נודע_על_המתנה even if the donor's notice first
+  informed the recipient. ידיעה_ראשונה reports a date established on the record. Earlier
+  notice or assent rules out a later claimed first date. An objection before the stated
+  first date is disregarded. With no established date, assess the actual delay with
+  זמן_סביר_בלי_תאריך_ידיעה. Without that assessment, timeliness stays open. A rejection
+  of an identifiable gift can count before dispatch.
   A timely later rejection removes the presumption when reassessing an earlier transfer.
   Independent assent survives unless withdrawn before conveyance. A finding of dissent
   ends prior assent and defeats the presumption at that instant. Its persistence is
@@ -74,8 +77,10 @@ Use משתנה for uncertain events or exceptions. Open findings stay unresolved
 * **§§7–8.** Book VII of the Mejelle is repealed from commencement. The saving applies
   separately to earlier gifts and undertakings. Case 74 treats later performance of an
   earlier promise as a new gift. The alternative carries the old regime through performance.
-  Questions ending in לפי_הדין_החל defer to an outside source for prior law and other
-  transactions outside this Act, including sales.
+  מתנה_לשם_קיום identifies the matching gift even if the promise predates the Act.
+  קוימה_ההתחייבות reports performance only of undertakings governed by this Act.
+  קוימה_לפי_הדין_החל and the other questions ending in לפי_הדין_החל defer to an outside
+  source for prior law and other transactions outside this Act, including sales.
 
 ## Checks
 
@@ -89,6 +94,15 @@ The fourth prompted changes to special releases, intent, the default start for p
 and conditional gifts promised expressly. After supplying the new intent finding from
 the stated contexts, 19 of 23 usable probes agreed in full. Four took different readings
 of earlier dissent, renewed assent and conditional performance.
+
+The fifth reading exposed two issues. A reminder displaced an assessment of the delay
+from earlier undated knowledge. A gift on commencement also yielded an Act-specific
+finding of performance on a prior-law promise. All 23 review questions passed after repair.
+Compare the [reminder](own-reminder.facts) and [first notice](own-first-notice.facts)
+through title, demand and withdrawal, and [prior](own-regime.facts) and
+[new](own-commencement.facts) promises. Two older controls now identify the established
+first date explicitly. The alternative of dating knowledge from the first recorded
+notice would require ruling out earlier awareness through other channels.
 
 The translated records for 31–32, 34–52 and 72–74 now state the assumption that an
 undertaking “to give” the named asset with no other stated purpose expresses donative
