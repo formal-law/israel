@@ -1,0 +1,8 @@
+define case1()
+  under "Twenty-two appointments and council-member exceptions" if הרכב_מועצה(@הרכב)
+define case2()
+  under "Twenty-two appointments and council-member exceptions (2)" if not (הרכב_מועצה(@חסר))
+define case3()
+  under "Twenty-two appointments and council-member exceptions (3)" if not (דין_עובד_מדינה_לאדם(@הגבלה,@א7))
+define case4()
+  under "Twenty-two appointments and council-member exceptions (4)" if דין_עובד_מדינה_לאדם(@הגבלה,@א8)

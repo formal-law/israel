@@ -1,0 +1,6 @@
+define case1()
+  under "Two different deadlines and a late payment" if ניתן_לגבות(@בקשה,@חברה,@קרקע,@1) and ניתן_לגבות(@בקשה,@חברה,@קרקע,@4) and not ניתן_לגבות(@בקשה,@חברה,@קרקע,@5)
+define case2()
+  under "Two different deadlines and a late payment (2)" if איחור_ביתרה(@בקשה,@חברה,@קרקע,@5) and not איחור_ביתרה(@בקשה,@חברה,@קרקע,@4)
+define case3()
+  under "Two different deadlines and a late payment (3)" if איחור_בהחזר(@בקשה,@חברה,@לינה,@2) and not איחור_בהחזר(@בקשה,@חברה,@לינה,@1) and ניתן_לגבות(@בקשה,@חברה,@לינה,@5)

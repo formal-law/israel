@@ -1,0 +1,8 @@
+define case1()
+  under "Three consecutive absences compared with two" if ראש_הממשלה_רשאי_להעביר_לפי_ד(@2006010100,@דן) and not ראש_הממשלה_רשאי_להעביר_לפי_ד(@2006010100,@רון)
+define case2()
+  under "Notice about a different topic leaves the original notice pending" if הודעה_ליושב_ראש(@2006010100,@דן,@עסקה) and הודעה_ליושב_ראש(@2006010200,@דן,@עסקה) and not הודעה_ליושב_ראש(@2006010201,@דן,@עסקה)
+define case3()
+  under "A convening demand and an unpaid expense after resignation" if חובת_כינוס(@2006010200,@בקשה) and not חובת_כינוס(@2006010201,@בקשה)
+define case4()
+  under "A convening demand and an unpaid expense after resignation (2)" if החזר_שטרם_שולם(@2006010201,@דן,@נסיעה) and not חבר_פעיל(@2006010201,@דן) and not החזר_שטרם_שולם(@2006010300,@דן,@נסיעה)

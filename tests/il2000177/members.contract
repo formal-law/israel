@@ -1,0 +1,6 @@
+define case1()
+  under "Loss of residence and different conviction records" if בחירת_חבר_חוץ(@יעל,@2024010101) and חבר_מכהן(@יעל,@2025010101) and הפסקת_חברות(@גל,@2025010101)
+define case2()
+  under "Loss of residence and different conviction records (2)" if not (בחירת_חבר_חוץ(@גל,@2024010101) or חבר_מכהן(@גל,@2025010101) or הפסקת_חברות(@יעל,@2025010101))
+define case3()
+  under "Loss of residence and different conviction records (3)" if נותר_לכנס_אסיפה(@2025,@2025010101) and not נותר_לכנס_אסיפה(@2025,@2025020101)

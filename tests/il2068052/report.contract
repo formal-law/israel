@@ -1,0 +1,2 @@
+define case1()
+  under "8 written annual report and its two parts" if נותר_לדווח(@20190301,@20190301) and נותר_לדווח(@20190301,@20190302) and not נותר_לדווח(@20190301,@20190303) and מועד_דוח(@20210301) and not מועד_דוח(@20220301)
