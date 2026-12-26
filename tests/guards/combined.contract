@@ -1,0 +1,8 @@
+define case1()
+  under "Armed shift under order approving armed and banning unarmed guarding" if שמירה_חמושה(@לילה) and אישור_למשמרת(@צו,@לילה) and not איסור_חמושה(@לילה)
+define case2()
+  under "Armed shift under order approving armed and banning unarmed guarding (2)" if not (איסור_לא_חמושה(@לילה))
+define case3()
+  under "Armed shift under order approving armed and banning unarmed guarding (3)" if not (עונש_מאסר_בחודשים(@שומר,@לילה,@6))
+define case4()
+  under "without a firearm the other measure applies instead" if איסור_לא_חמושה(@בוקר) and not אישור_למשמרת(@צו,@בוקר) and עונש_מאסר_בחודשים(@שומר,@בוקר,@6)

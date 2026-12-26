@@ -1,2 +1,4 @@
 define case1()
-  under "113 Does the approval displace the separate permit requirement?" if not (not שמירת_דינים_בשירותי_שמירה(@20090301))
+  under "113 Does the approval displace the separate permit requirement?" if not (אישור_למשמרת(@צו113,@משמרת_גיל113) and נדרש_היתר_אחר(@גיל113,@משמרת_גיל113) and not דרישת_היתר_נשמרת(@גיל113,@משמרת_גיל113))
+define case2()
+  under "permit is still required and missing despite the police approval" if אישור_למשמרת(@צו113,@משמרת_גיל113) and דרישת_היתר_נשמרת(@גיל113,@משמרת_גיל113) and חסר_היתר_חיצוני(@גיל113,@משמרת_גיל113)

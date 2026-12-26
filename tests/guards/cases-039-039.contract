@@ -1,0 +1,4 @@
+define case1()
+  under "39 Must Ruth approve the guarding?" if not (סמכות_הקצין(@החלטה39,@אישור_חמושה,@חובה))
+define case2()
+  under "discretion despite a protection ground" if סמכות_הקצין(@החלטה39,@אישור_חמושה,@סמכות_שברשות)

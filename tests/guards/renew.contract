@@ -1,0 +1,6 @@
+define case1()
+  under "Granted extension of unknown duration" if across some record (החלטה_בתוקף(@צו,@3)) and across some record (not (החלטה_בתוקף(@צו,@3)))
+define case2()
+  under "Granted extension of unknown duration (2)" if across some record (עונש_מאסר_בחודשים(@שומר,@לילה,@6)) and across some record (not (עונש_מאסר_בחודשים(@שומר,@לילה,@6)))
+define case3()
+  under "before the extension was granted the initial approval alone sufficed" if החלטה_בתוקף(@צו,@1) and החלטה_בתוקף(@צו,@2)

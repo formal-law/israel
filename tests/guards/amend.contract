@@ -1,0 +1,8 @@
+define case1()
+  under "Previously ruled application subsequently amended to add a new order" if בוטלה(@צו,@3)
+define case2()
+  under "Previously ruled application subsequently amended to add a new order (2)" if not (בוטלה(@חדש,@3))
+define case3()
+  under "Previously ruled application subsequently amended to add a new order (3)" if not (בוטלה(@חדש,@5))
+define case4()
+  under "a later ruling targets just the new order" if בוטלה(@חדש,@6) and not פסיקה_בעניין(@אחר,@צו,@ביטול,@6)

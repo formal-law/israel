@@ -1,0 +1,4 @@
+define case1()
+  under "initial ninety day proposal on a qualifying service" if רשאי_לקבוע_תקופה_ראשונה(@פרק,@אישור_חמושה) and not תקופה_כדין(@פרק)
+define case2()
+  under "a granted approval with unreported compliance" if across some record (עונש_מאסר_בחודשים(@גיל,@ספק,@6)) and across some record (not (עונש_מאסר_בחודשים(@גיל,@ספק,@6)))

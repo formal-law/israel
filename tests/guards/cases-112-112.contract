@@ -1,2 +1,6 @@
 define case1()
-  under "112 Does section 3 itself prescribe the penalty for Dina merely for hiring Gil?" if not (עונש_מאסר_בחודשים(@דינה112,@משמרת_גיל112,@6))
+  under "112 Does section 3 itself prescribe the penalty for Dina merely for hiring Gil?" if not (some guard:אדם (some act:משמרת (השוכר_של_השומר(@דינה112,guard,act) and some months:חודשים (עונש_מאסר_בחודשים(@דינה112,act,months)))))
+define case2()
+  under "actual hire and the two separate acts" if השוכר_של_השומר(@דינה112,@גיל112,@משמרת_גיל112) and השוכר_של_השומר(@דינה112,@טל112,@משמרת_טל112)
+define case3()
+  under "actual hire and the two separate acts (2)" if עונש_מאסר_בחודשים(@גיל112,@משמרת_גיל112,@6) and not עונש_מאסר_בחודשים(@טל112,@משמרת_טל112,@6)

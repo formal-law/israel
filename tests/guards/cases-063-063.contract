@@ -1,0 +1,4 @@
+define case1()
+  under "63 May Ruth prohibit that armed guarding by using section 2(c)?" if not (סמכות_הקצין(@החלטה63,@איסור_חמושה,@סמכות_שברשות))
+define case2()
+  under "the contrasted measure concerns unarmed work" if שמירה_חמושה(@פעילות_גיל63) and סמכות_הקצין(@החלטה63,@איסור_לא_חמושה,@סמכות_שברשות)

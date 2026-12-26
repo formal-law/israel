@@ -1,0 +1,4 @@
+define case1()
+  under "59 Must Ruth impose a ban?" if not (סמכות_הקצין(@החלטה59,@איסור_לא_חמושה,@חובה))
+define case2()
+  under "discretion after a request" if סמכות_הקצין(@החלטה59,@איסור_לא_חמושה,@סמכות_שברשות)

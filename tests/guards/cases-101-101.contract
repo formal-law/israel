@@ -1,0 +1,4 @@
+define case1()
+  under "101 May a panel of three judges hear this appeal under section 2(e)?" if not (הרכב_המחוזי_בערעור(@ערעור_דינה101,@שלושה))
+define case2()
+  under "required panel for an actual appeal" if הרכב_המחוזי_בערעור(@ערעור_דינה101,@יחיד)

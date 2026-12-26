@@ -1,0 +1,4 @@
+define case1()
+  under "93 Does section 2(e) provide a criminal procedure in the Magistrates' Court to vary it?" if not (רשאי_לפנות_לשלום_בהליך_אזרחי(@גיל93,@צו93,@שינוי_תנאים,@2) and דרך_הגשת_בקשה(@שלום,@פלילי))
+define case2()
+  under "correct initial route" if דרך_הגשת_בקשה(@שלום,@אזרחי)

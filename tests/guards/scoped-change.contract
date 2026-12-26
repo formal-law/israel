@@ -1,0 +1,4 @@
+define case1()
+  under "Judicial change of conditions of the future extension alone" if תנאי_בתוקף(@צו,@תג,@5) and not תנאי_בתוקף(@צו,@מדים,@5)
+define case2()
+  under "Judicial change of conditions of the future extension alone (2)" if תנאי_בתוקף(@צו,@מדים,@6) and not תנאי_בתוקף(@צו,@תג,@6)

@@ -1,0 +1,4 @@
+define case1()
+  under "96 Will the court cancel the ban?" if across some record (תוצאת_הבקשה(@תיק96,@ביטול,@3)) and across some record (not (תוצאת_הבקשה(@תיק96,@ביטול,@3)))
+define case2()
+  under "pending, court may decide but has not done so" if השלום_רשאי_לפסוק(@תיק96,@ביטול,@3) and not ניתן_פסק_בבקשה(@תיק96,@ביטול,@3)

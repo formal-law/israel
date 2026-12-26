@@ -1,0 +1,4 @@
+define case1()
+  under "92 May he start the section 2(e) application in the District Court?" if not (רשאי_לפנות_לשלום_בהליך_אזרחי(@גיל92,@צו92,@שינוי_תנאים,@2) and דרך_הגשת_בקשה(@מחוזי,@אזרחי))
+define case2()
+  under "correct initial route" if דרך_הגשת_בקשה(@שלום,@אזרחי)

@@ -1,0 +1,6 @@
+define case1()
+  under "Judicial cancellation of the future extension alone" if החלטה_בתוקף(@צו,@5)
+define case2()
+  under "Judicial cancellation of the future extension alone (2)" if not (החלטה_בתוקף(@צו,@6))
+define case3()
+  under "the extension is affected, the underlying order is not cancelled" if בוטלה_הארכה(@פברואר,@5) and not בוטלה(@צו,@5) and not בוטלה_הארכה(@ינואר,@6)

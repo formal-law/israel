@@ -1,2 +1,4 @@
 define case1()
-  under "114 Does that missing permit alone trigger section 3?" if not (עונש_מאסר_בחודשים(@גיל114,@משמרת_גיל114,@6))
+  under "114 Does that missing permit alone trigger section 3?" if not (אישור_למשמרת(@צו114,@משמרת_גיל114) and חסר_היתר_חיצוני(@גיל114,@משמרת_גיל114) and some months:חודשים (עונש_מאסר_בחודשים(@גיל114,@משמרת_גיל114,months)))
+define case2()
+  under "permit is still required and missing despite the police approval" if אישור_למשמרת(@צו114,@משמרת_גיל114) and דרישת_היתר_נשמרת(@גיל114,@משמרת_גיל114) and חסר_היתר_חיצוני(@גיל114,@משמרת_גיל114)

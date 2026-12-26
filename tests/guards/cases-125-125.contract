@@ -1,0 +1,2 @@
+define case1()
+  under "125 Does section 6(b) authorize that measure?" if not (רשאי_לקבוע_סדרי_דין(@שר_המשפטים,@ערעור_למחוזי,@ביטול_הצורך_ברשות,@20090301))

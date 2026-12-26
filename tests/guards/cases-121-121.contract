@@ -1,0 +1,4 @@
+define case1()
+  under "121 Does that omission alone breach a duty in section 6(a) to issue regulations?" if not (הפרת_חובה_להתקין_תקנות(@השר_לביטחון_הפנים,@20090301))
+define case2()
+  under "implementation rulemaking is discretionary" if התקנת_תקנות_ביצוע(@השר_לביטחון_הפנים,@סמכות_שברשות,@20090301)

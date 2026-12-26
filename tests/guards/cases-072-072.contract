@@ -1,0 +1,4 @@
+define case1()
+  under "72 May Ruth issue that full term?" if not (רשאי_לקבוע_תקופה_ראשונה(@פרק72,@אישור_חמושה))
+define case2()
+  under "both protection and senior agreement present" if רשאי_לאשר_חמושה(@צו72) and הסכמה_ראשונית_של_בכיר(@פרק72)
