@@ -1,0 +1,47 @@
+## 11E(a)(6) Appointment consent under 11A does not establish continuation approval
+כן בנקאי(B)
+כן כל_המחזיקים_פטורים(B)
+כן חסר_או_הרכב_פגום_עדיין(B)
+כן משרה_מנויה_או_יושב_ראש(Dana,B)
+כן ימי_הודעה_מראש(Dana,B,15)
+כן הסכמת_מפקח(Dana,B)
+לא חיצוני_לפי_חברות(Dana,B)
+כן חודשים_מהסיום(Dana,B,2)
+? yes: מינוי_מותר_מבחינת_הודעה(@Dana,@B,@15)
+? open: הארכה_זמנית(@Dana,@B,@2)
+
+## 11E(a)(6) Absence of appointment consent does not establish refusal to continue either
+כן משרה_מנויה_או_יושב_ראש(Gil,B)
+כן ימי_הודעה_מראש(Gil,B,15)
+לא הסכמת_מפקח(Gil,B)
+לא חיצוני_לפי_חברות(Gil,B)
+כן חודשים_מהסיום(Gil,B,2)
+? no: מינוי_מותר_מבחינת_הודעה(@Gil,@B,@15)
+? open: הארכה_זמנית(@Gil,@B,@2)
+
+## 11E(a)(6) Continuation approval for a specified term despite no appointment consent
+כן סיום_כהונה_מזוהה(Gil,B,First,3)
+כן אישור_מפקח_להמשך_כהונה(Gil,B,First,3)
+? yes: הארכה_זמנית(@Gil,@B,@3)
+? yes: הארכה_לכהונה_מסוימת(@Gil,@B,@First,@3)
+? no: הארכה_לכהונה_מסוימת(@Dana,@B,@First,@3)
+
+## 11E(a)(6) Different terms of the same director at the same elapsed month
+כן סיום_כהונה_מזוהה(Dana,B,Older,3)
+כן סיום_כהונה_מזוהה(Dana,B,Newer,3)
+כן אישור_מפקח_להמשך_כהונה(Dana,B,Older,3)
+לא אישור_מפקח_להמשך_כהונה(Dana,B,Newer,3)
+? yes: הארכה_לכהונה_מסוימת(@Dana,@B,@Older,@3)
+? no: הארכה_לכהונה_מסוימת(@Dana,@B,@Newer,@3)
+? yes: הארכה_זמנית(@Dana,@B,@3)
+
+## 11E(a)(6) The current decision is missing, refused or beyond the elapsed limit
+כן סיום_כהונה_מזוהה(Dana,B,Newer,4)
+כן סיום_כהונה_מזוהה(Dana,B,Newer,5)
+לא אישור_מפקח_להמשך_כהונה(Dana,B,Newer,5)
+כן סיום_כהונה_מזוהה(Dana,B,Newer,7)
+כן אישור_מפקח_להמשך_כהונה(Dana,B,Newer,7)
+? open: הארכה_לכהונה_מסוימת(@Dana,@B,@Newer,@4)
+? open: הארכה_זמנית(@Dana,@B,@4)
+? no: הארכה_זמנית(@Dana,@B,@5)
+? no: הארכה_לכהונה_מסוימת(@Dana,@B,@Newer,@7)

@@ -1,0 +1,6 @@
+define case1()
+  under "11C(a)(3) Supervisor approval is an independent ground even with no intervening vacancy" if not (מקום_פנוי_למינוי(@P))
+define case2()
+  under "11C(a)(3) Supervisor approval is an independent ground even with no intervening vacancy (2)" if across some record (מינוי_בדירקטוריון(@Dana,@B,@P)) and across some record (not (מינוי_בדירקטוריון(@Dana,@B,@P)))
+define case3()
+  under "11C(a)(3) Supervisor approval is an independent ground even with no intervening vacancy (3)" if (אישור_מפקח_למינוי(@P,@20251020) and מינוי_בדירקטוריון(@Dana,@B,@P)) or (not אישור_מפקח_למינוי(@P,@20251020) and אסור_למנות_בדירקטוריון(@Dana,@B,@P))

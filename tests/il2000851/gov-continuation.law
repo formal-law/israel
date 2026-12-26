@@ -1,0 +1,55 @@
+# Written by tools/cases.py from gov-continuation.facts. Change that file.
+סוג אדם = Dana, Gil
+סוג אסיפה = אין
+סוג הודעה = אין
+סוג הצבעה = אין
+סוג ועדת_מינוי = אין
+סוג מושב = אין
+סוג מינוי_דירקטור = אין
+סוג מנגנון = אין
+סוג מניין = 0
+סוג מספר_יום = 45292
+סוג מספרי = 15, 2, 3, 4, 5, 7
+סוג פריט = First, Older, Newer
+סוג קולות = 0
+סוג שנה = 2024
+סוג שעה = 0
+סוג תאגיד = B
+סוג תאריך = 20240101
+
+# לוח השנה
+כן מספרו_בלוח(20240101,45292)
+
+# 11E(a)(6) Appointment consent under 11A does not establish continuation approval
+כן בנקאי(B)
+כן כל_המחזיקים_פטורים(B)
+כן חסר_או_הרכב_פגום_עדיין(B)
+כן משרה_מנויה_או_יושב_ראש(Dana,B)
+כן ימי_הודעה_מראש(Dana,B,15)
+כן הסכמת_מפקח(Dana,B)
+לא חיצוני_לפי_חברות(Dana,B)
+כן חודשים_מהסיום(Dana,B,2)
+
+# 11E(a)(6) Absence of appointment consent does not establish refusal to continue either
+כן משרה_מנויה_או_יושב_ראש(Gil,B)
+כן ימי_הודעה_מראש(Gil,B,15)
+לא הסכמת_מפקח(Gil,B)
+לא חיצוני_לפי_חברות(Gil,B)
+כן חודשים_מהסיום(Gil,B,2)
+
+# 11E(a)(6) Continuation approval for a specified term despite no appointment consent
+כן סיום_כהונה_מזוהה(Gil,B,First,3)
+כן אישור_מפקח_להמשך_כהונה(Gil,B,First,3)
+
+# 11E(a)(6) Different terms of the same director at the same elapsed month
+כן סיום_כהונה_מזוהה(Dana,B,Older,3)
+כן סיום_כהונה_מזוהה(Dana,B,Newer,3)
+כן אישור_מפקח_להמשך_כהונה(Dana,B,Older,3)
+לא אישור_מפקח_להמשך_כהונה(Dana,B,Newer,3)
+
+# 11E(a)(6) The current decision is missing, refused or beyond the elapsed limit
+כן סיום_כהונה_מזוהה(Dana,B,Newer,4)
+כן סיום_כהונה_מזוהה(Dana,B,Newer,5)
+לא אישור_מפקח_להמשך_כהונה(Dana,B,Newer,5)
+כן סיום_כהונה_מזוהה(Dana,B,Newer,7)
+כן אישור_מפקח_להמשך_כהונה(Dana,B,Newer,7)

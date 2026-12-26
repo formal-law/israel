@@ -1,0 +1,52 @@
+# Written by tools/cases.py from gov-influence.facts. Change that file.
+סוג אדם = Dana, Gil
+סוג אסיפה = אין
+סוג הודעה = אין
+סוג הצבעה = אין
+סוג ועדת_מינוי = Committee, Other, Unknown
+סוג מושב = אין
+סוג מינוי_דירקטור = אין
+סוג מנגנון = אין
+סוג מניין = 0
+סוג מספר_יום = 46047
+סוג מספרי = 0
+סוג פריט = Self, Ally, Block, Elsewhere, Unclear, Pressure, Deliberate
+סוג קולות = 0
+סוג שנה = 2026
+סוג שעה = 0
+סוג תאגיד = B
+סוג תאריך = 20260125
+
+# לוח השנה
+כן מספרו_בלוח(20260125,46047)
+
+# 11E(a)(3) A director may submit a personal candidacy to the statutory committee
+כן בנקאי(B)
+כן כל_המחזיקים_פטורים(B)
+כן נושא_משרה(Dana,B)
+לא חיצוני_בתפקיד_בוועדה(Dana,B)
+כן הצעה_עצמית_של_דירקטור(Dana,B)
+כן מונתה_לפי_36א(Committee)
+לא מונתה_לפי_36א(Other)
+כן פעולה_למינוי_או_למניעתו(Self,Dana,B,Dana)
+כן הגשת_מועמדות_בפנייה(Self,Committee)
+
+# 11E(a)(3) An act involving another person is still subject to the ban
+כן פעולה_למינוי_או_למניעתו(Ally,Dana,B,Gil)
+כן הגשת_מועמדות_בפנייה(Ally,Committee)
+כן פעולה_למינוי_או_למניעתו(Block,Dana,B,Gil)
+
+# 11E(a)(3) The same person, different recipients or another act on their own behalf
+כן פעולה_למינוי_או_למניעתו(Elsewhere,Dana,B,Dana)
+כן הגשת_מועמדות_בפנייה(Elsewhere,Other)
+כן פעולה_למינוי_או_למניעתו(Unclear,Dana,B,Dana)
+כן הגשת_מועמדות_בפנייה(Unclear,Unknown)
+כן פעולה_למינוי_או_למניעתו(Pressure,Dana,B,Dana)
+
+# 11C(a)(2) Board nomination of that same person to the same committee
+כן הצעת_הדירקטוריון(B,Dana,Committee,20260125)
+
+# 11E(a)(3) An external director acting in a committee capacity
+כן נושא_משרה(Gil,B)
+כן חיצוני_בתפקיד_בוועדה(Gil,B)
+כן פעולה_למינוי_או_למניעתו(Deliberate,Gil,B,Dana)

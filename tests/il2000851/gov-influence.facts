@@ -1,0 +1,45 @@
+## 11E(a)(3) A director may submit a personal candidacy to the statutory committee
+כן בנקאי(B)
+כן כל_המחזיקים_פטורים(B)
+כן נושא_משרה(Dana,B)
+לא חיצוני_בתפקיד_בוועדה(Dana,B)
+כן הצעה_עצמית_של_דירקטור(Dana,B)
+כן מונתה_לפי_36א(Committee)
+לא מונתה_לפי_36א(Other)
+כן פעולה_למינוי_או_למניעתו(Self,Dana,B,Dana)
+כן הגשת_מועמדות_בפנייה(Self,Committee)
+? yes: איסור_שידול(@Dana,@B)
+? yes: הצעה_עצמית_מותרת(@Self,@Dana,@B)
+? no: שידול_אסור(@Self,@Dana,@B,@Dana)
+
+## 11E(a)(3) An act involving another person is still subject to the ban
+כן פעולה_למינוי_או_למניעתו(Ally,Dana,B,Gil)
+כן הגשת_מועמדות_בפנייה(Ally,Committee)
+כן פעולה_למינוי_או_למניעתו(Block,Dana,B,Gil)
+? no: הצעה_עצמית_מותרת(@Ally,@Dana,@B)
+? yes: שידול_אסור(@Ally,@Dana,@B,@Gil)
+? yes: שידול_אסור(@Block,@Dana,@B,@Gil)
+? no: שידול_אסור(@Ally,@Dana,@B,@Dana)
+
+## 11E(a)(3) The same person, different recipients or another act on their own behalf
+כן פעולה_למינוי_או_למניעתו(Elsewhere,Dana,B,Dana)
+כן הגשת_מועמדות_בפנייה(Elsewhere,Other)
+כן פעולה_למינוי_או_למניעתו(Unclear,Dana,B,Dana)
+כן הגשת_מועמדות_בפנייה(Unclear,Unknown)
+כן פעולה_למינוי_או_למניעתו(Pressure,Dana,B,Dana)
+? no: הצעה_עצמית_מותרת(@Elsewhere,@Dana,@B)
+? yes: שידול_אסור(@Elsewhere,@Dana,@B,@Dana)
+? open: הצעה_עצמית_מותרת(@Unclear,@Dana,@B)
+? open: שידול_אסור(@Unclear,@Dana,@B,@Dana)
+? yes: שידול_אסור(@Pressure,@Dana,@B,@Dana)
+
+## 11C(a)(2) Board nomination of that same person to the same committee
+כן הצעת_הדירקטוריון(B,Dana,Committee,20260125)
+? yes: הצעה_אסורה_לוועדה(@B,@Dana,@Committee,@20260125)
+
+## 11E(a)(3) An external director acting in a committee capacity
+כן נושא_משרה(Gil,B)
+כן חיצוני_בתפקיד_בוועדה(Gil,B)
+כן פעולה_למינוי_או_למניעתו(Deliberate,Gil,B,Dana)
+? no: איסור_שידול(@Gil,@B)
+? no: שידול_אסור(@Deliberate,@Gil,@B,@Dana)
