@@ -39,8 +39,10 @@ def spreadsheet_day(day):
 
 
 def written(cases):
-    """The question and the answer of each numbered case."""
-    found = re.findall(r"^\*\*(\d+)\.\*\*(?:(?!^\*\*\d).*\n)*?\*Question:\* *(.*?) *\n\*Answer:\* *\*\*(Yes|No|Undecided|Disputed)\b", cases, re.M)
+    """Read numbered cases with either line breaks or blank lines between paragraphs."""
+    found = re.findall(r"^\*\*(\d+)\.\*\*(?:(?!^\*\*\d).*\n)*?"
+                       r"\*Question:\*[ \t]*(.*?)[ \t]*\n(?:[ \t]*\n)*"
+                       r"\*Answer:\* *\*\*(Yes|No|Undecided|Disputed)\b", cases, re.M)
     return {number: (question, {"Yes": "yes", "No": "no", "Undecided": "open", "Disputed": "disputed"}[answer]) for number, question, answer in found}
 
 
