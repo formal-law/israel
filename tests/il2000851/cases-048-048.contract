@@ -1,0 +1,2 @@
+define case1()
+  under "48 Must Cedar use the ranking procedure in §11C(a)(6)?" if לדירוג_לפי_תומכים(@ארז48,@אסיפה48)

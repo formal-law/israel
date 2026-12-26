@@ -1,0 +1,2 @@
+define case1()
+  under "55 Is Gil selected for a directorship?" if across some record (בחירה(@גיל55,@ארז55,@אסיפה55)) and across some record (not (בחירה(@גיל55,@ארז55,@אסיפה55)))

@@ -1,0 +1,4 @@
+define case1()
+  under "37 Has Dana's appointment received the required majority?" if רוב_קולות(@ארז37,@אסיפה37,@הצבעה37)
+define case2()
+  under "38 Has Dana's appointment received the required majority?" if not (רוב_קולות(@ארז38,@אסיפה38,@הצבעה38))

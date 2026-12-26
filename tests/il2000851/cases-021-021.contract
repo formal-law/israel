@@ -1,0 +1,2 @@
+define case1()
+  under "21 Does §11C(a) allow the board to make this appointment?" if across some record (מינוי_בדירקטוריון(@דנה21,@ארז21,@מינוי_דנה21)) and across some record (not (מינוי_בדירקטוריון(@דנה21,@ארז21,@מינוי_דנה21)))

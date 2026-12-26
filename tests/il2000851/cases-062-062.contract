@@ -1,0 +1,2 @@
+define case1()
+  under "62 Is Dana selected for the seat?" if not (בחירה(@דנה62,@ארז62,@אסיפה62))

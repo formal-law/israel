@@ -1,0 +1,4 @@
+define case1()
+  under "29 Does §11C(a)(4) allow Cedar to issue the summons on 4 May?" if not (זימון(@ארז29,@אסיפה29,@20280504))
+define case2()
+  under "30 Does §11C(a)(4) allow Cedar to issue the summons on 4 May?" if זימון(@ארז30,@אסיפה30,@20280504)

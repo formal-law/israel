@@ -1,0 +1,2 @@
+define case1()
+  under "59 (disputed) Is Gil selected for the seat?" if בחירה(@גיל59,@ארז59,@אסיפה59)

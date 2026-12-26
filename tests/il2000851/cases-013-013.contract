@@ -1,0 +1,2 @@
+define case1()
+  under "13 Does §11C(a) allow the board to make this appointment?" if not (מינוי_בדירקטוריון(@דנה13,@ארז13,@מינוי_דנה13))

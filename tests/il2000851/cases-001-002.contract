@@ -1,0 +1,4 @@
+define case1()
+  under "1 Does §11C(a) require a separate vote for each candidate?" if חובה_להצביע_בנפרד(@ארז1)
+define case2()
+  under "2 Does §11C(a) require a separate vote for each candidate?" if not (חובה_להצביע_בנפרד(@ארז2))

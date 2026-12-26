@@ -1,0 +1,29 @@
+# Written by tools/cases.py from cases-009-009.facts. Change that file.
+סוג אדם = אין
+סוג אסיפה = אין
+סוג הודעה = אין
+סוג הצבעה = אין
+סוג מושב = אין
+סוג מינוי_דירקטור = אין
+סוג מנגנון = אין
+סוג מניין = 0
+סוג מספר_יום = 45292
+סוג מספרי = 0
+סוג פריט = אין
+סוג קולות = 0
+סוג שנה = 2024
+סוג שעה = 0
+סוג תאגיד = ארז9
+סוג תאריך = 20240101
+
+# לוח השנה
+כן מספרו_בלוח(20240101,45292)
+
+# 9
+כן בנקאי(ארז9)
+כן ציבורית(ארז9)
+# The following three rows encode the stipulated control status using the §11B(c) proxy convention.
+לא כל_המחזיקים_פטורים(ארז9)
+לא חוק_הסדר(ארז9)
+לא ועדת_מניות(ארז9)
+# On 2 March 2028 the board would propose Dana to the §36A committee.

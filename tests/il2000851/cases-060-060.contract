@@ -1,0 +1,2 @@
+define case1()
+  under "60 Is Gil selected for the seat?" if not (בחירה(@גיל60,@ארז60,@אסיפה60))

@@ -1,0 +1,2 @@
+define case1()
+  under "56 Is Gil selected for a directorship?" if בחירה(@גיל56,@ארז56,@אסיפה56)

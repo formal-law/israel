@@ -1,0 +1,4 @@
+define case1()
+  under "5 Does this ballot satisfy the separate voting requirement?" if not הפרת_חובת_ההפרדה(@ארז5,@אסיפה5,@הצבעת_דנה5) and not הפרת_חובת_ההפרדה(@ארז5,@אסיפה5,@הצבעת_גיל5)
+define case2()
+  under "6 Does this ballot satisfy the separate voting requirement?" if not (not הפרת_חובת_ההפרדה(@ארז6,@אסיפה6,@הצבעה6))

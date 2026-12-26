@@ -1,0 +1,2 @@
+define case1()
+  under "9 Does §11C(a) prohibit the board from making this proposal?" if אסור_לדירקטוריון_להציע_לוועדה(@ארז9)

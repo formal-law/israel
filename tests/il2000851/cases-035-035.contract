@@ -1,0 +1,2 @@
+define case1()
+  under "35 Does §11C(a)(4) allow Cedar to issue the summons for 15 June on 4 May?" if not (זימון(@ארז35,@אסיפה35,@20280504))

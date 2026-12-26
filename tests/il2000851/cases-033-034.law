@@ -1,0 +1,42 @@
+# Written by tools/cases.py from cases-033-034.facts. Change that file.
+סוג אדם = אין
+סוג אסיפה = אסיפה33, אסיפה34
+סוג הודעה = אין
+סוג הצבעה = אין
+סוג מושב = אין
+סוג מינוי_דירקטור = אין
+סוג מנגנון = אין
+סוג מניין = 0
+סוג מספר_יום = 46877, 46919
+סוג מספרי = 0
+סוג פריט = אין
+סוג קולות = 0
+סוג שנה = 2028
+סוג שעה = 0
+סוג תאגיד = ארז33, ארז34
+סוג תאריך = 20280504, 20280615
+
+# לוח השנה
+כן מספרו_בלוח(20280504,46877)
+כן מספרו_בלוח(20280615,46919)
+
+# 33
+כן בנקאי(ארז33)
+כן ציבורית(ארז33)
+# The following three rows encode the stipulated control status using the §11B(c) proxy convention.
+לא כל_המחזיקים_פטורים(ארז33)
+לא חוק_הסדר(ארז33)
+לא ועדת_מניות(ארז33)
+# The dividend is outside the two director motions listed for the agenda.
+כן אסיפה_כללית(ארז33,אסיפה33,20280615)
+כן בסדר_היום(אסיפה33,הפסקה)
+
+# 34
+כן בנקאי(ארז34)
+כן ציבורית(ארז34)
+# The following three rows encode the stipulated control status using the §11B(c) proxy convention.
+לא כל_המחזיקים_פטורים(ארז34)
+לא חוק_הסדר(ארז34)
+לא ועדת_מניות(ארז34)
+# The dividend is outside the two director motions listed for the agenda.
+כן אסיפה_כללית(ארז34,אסיפה34,20280615)

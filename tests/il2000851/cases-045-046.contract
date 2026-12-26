@@ -1,0 +1,4 @@
+define case1()
+  under "45 Has Dana's appointment received the required majority?" if across some record (רוב_קולות(@ארז45,@אסיפה45,@הצבעה45)) and across some record (not (רוב_קולות(@ארז45,@אסיפה45,@הצבעה45)))
+define case2()
+  under "46 Has Dana's appointment received the required majority?" if רוב_קולות(@ארז46,@אסיפה46,@הצבעה46)

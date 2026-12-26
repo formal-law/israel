@@ -1,0 +1,22 @@
+# 33
+כן בנקאי(ארז33)
+כן ציבורית(ארז33)
+# The following three rows encode the stipulated control status using the §11B(c) proxy convention.
+לא כל_המחזיקים_פטורים(ארז33)
+לא חוק_הסדר(ארז33)
+לא ועדת_מניות(ארז33)
+# The dividend is outside the two director motions listed for the agenda.
+כן אסיפה_כללית(ארז33,אסיפה33,20280615)
+כן בסדר_היום(אסיפה33,הפסקה)
+? זימון_אסור(@ארז33,@אסיפה33,@20280504)
+
+# 34
+כן בנקאי(ארז34)
+כן ציבורית(ארז34)
+# The following three rows encode the stipulated control status using the §11B(c) proxy convention.
+לא כל_המחזיקים_פטורים(ארז34)
+לא חוק_הסדר(ארז34)
+לא ועדת_מניות(ארז34)
+# The dividend is outside the two director motions listed for the agenda.
+כן אסיפה_כללית(ארז34,אסיפה34,20280615)
+? זימון_אסור(@ארז34,@אסיפה34,@20280504)

@@ -1,0 +1,4 @@
+define case1()
+  under "33 Does §11C(a)(4) bar this summons?" if זימון_אסור(@ארז33,@אסיפה33,@20280504)
+define case2()
+  under "34 Does §11C(a)(4) bar this summons?" if not (זימון_אסור(@ארז34,@אסיפה34,@20280504))
