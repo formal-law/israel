@@ -1,0 +1,8 @@
+define case1()
+  under "Conference orders issued the day before and on amendment share the same procedure" if צו_פעיל(@ישן,@2006112000) and צו_פעיל(@חדש,@2006112000)
+define case2()
+  under "Conference orders issued the day before and on amendment share the same procedure (2)" if חסינות_מכוח_הצו(@ישן,@זיו,@חניה,@2006112000) and חסינות_מכוח_הצו(@חדש,@זיו,@חניה,@2006112000)
+define case3()
+  under "Conference orders issued the day before and on amendment share the same procedure (3)" if not (צו_פעיל(@ישן,@2006111800) or צו_פעיל(@חדש,@2006112100))
+define case4()
+  under "A new statutory class cannot rely on a pre-amendment order" if not (חסינות_מכוח_הצו(@פגום,@זיו,@חניה,@2006112000) or תאגיד_בישראל(@בנק,@קנייה,@2006112000))

@@ -1,6 +1,6 @@
 # International organizations and special missions
 
-First approximation. Author checks only. No lawyer reviewed this model. [Consolidation, CC BY-SA 4.0](https://he.wikisource.org/w/index.php?oldid=3105523). [Amendment §§1–8](https://fs.knesset.gov.il/17/law/17_lsr_300036.pdf). Apply this version from publication on 19 November 2006. Earlier versions and the precise original repeal date are outside scope.
+First approximation. Author checks only. No lawyer reviewed this model. [Consolidation, CC BY-SA 4.0](https://he.wikisource.org/w/index.php?oldid=3105523). [Amendment §§1–8](https://fs.knesset.gov.il/17/law/17_lsr_300036.pdf). Use 21 July 1983 from the register as presumed original publication commencement. The amendment is applied from publication on 19 November 2006. Earlier intergovernmental conferences, procedures, representation and foreign-state missions continue. New coverage of the scheduled bank, expanded organization beneficiaries and organization missions requires the amended authority. [Continuity](continuity.facts) tests grants before and after amendment. Historical coverage is inferred from the amendment wording. The replaced former §2 is unavailable in full.
 
 At `1a55bdb5` refrigerator safety informed separating entitlement from the grant, military rescue the matching of participants to their own event. Both had two clean model readings without legal review.
 
