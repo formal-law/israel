@@ -183,6 +183,21 @@ and regression checks across 29 records. They retain disputed readings. Consult 
 - **Earlier events under later wording.** Preserve earlier service when assessing a demand after amendment.
   Asking about [the earlier demand itself](../tests/il2025411/history.facts) can require an earlier version.
 
+## Checking the wider sample
+
+At `8e1f52d7` the [19 titles](first-pass-questions.md) and [12 related laws](related-provisions.md)
+account for 31 first approximations covering 7,166 words. They have 1,567
+author questions across 107 records. The question reviewers saw the source texts. They did not check the draft
+answers. These short laws were chosen for coverage and recurring structures, so their size and check counts
+do not predict the cost of a long code.
+
+Compared with `739b1177`, the survey found zero inputs tied to an anonymous case in these 31 titles, down
+from 274. Its count of titles without a date fell from twelve to two. Review those two by asking what can
+change over time. [School weeks](../tests/il2001147/weeks.facts) distinguish admission and later withdrawal.
+[Bank fees](../tests/bankfees/release.facts) distinguish release and blocking again on the same day.
+Neither uses the field names that the survey looks for. Passing the survey still says nothing about which
+party or occurrence a draft selects.
+
 ## What transfers
 
 Keep actors, objects and dates linked, preserve unresolved external facts, and distinguish powers, duties, bars and
