@@ -1,0 +1,6 @@
+define case1()
+  under "First absence caps subsequent absences and notice must precede departure" if יעד_מוגן(@נוכחי) and בתקופת_היעדרות_לטיפולים(@נוכחי,@דן,@20240530)
+define case2()
+  under "First absence caps subsequent absences and notice must precede departure (2)" if not (בתקופת_היעדרות_לטיפולים(@נוכחי,@דן,@20240531) or בתקופת_היעדרות_לטיפולים(@חדש,@יעל,@20240101))
+define case3()
+  under "First absence caps subsequent absences and notice must precede departure (3)" if not (היעדרות_מוכרת(@שני,@דן,@2024010102,@20240101) or יעד_מוגן(@שני))

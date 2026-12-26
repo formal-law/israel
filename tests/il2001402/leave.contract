@@ -1,0 +1,8 @@
+define case1()
+  under "Pending leave protection for women and the new scope for men" if נדרש_היתר_שחרור(@א,@לידה) and נדרש_היתר_שחרור(@ב,@לידה) and נדרש_היתר_שחרור(@ד,@לידה)
+define case2()
+  under "Pending leave protection for women and the new scope for men (2)" if not (נדרש_היתר_שחרור(@ג,@לידה) or נדרש_היתר_שחרור(@ה,@לידה))
+define case3()
+  under "A ministerial decision linked to leave and a second release without permission" if בפרט_שלושים_ושש_לתוספת_הראשונה(@ב,@שר,@2018012401) and שחרור_בניגוד_לאיסור(@ד,@קצין,@דן,@2018012402)
+define case4()
+  under "A ministerial decision linked to leave and a second release without permission (2)" if not (היתר_תקף_למועד(@ב,@לידה) or מוסמך_להיתר(@קצין,@2018012401) or שחרור_בניגוד_לאיסור(@ב,@קצין,@יעל,@2018012402))

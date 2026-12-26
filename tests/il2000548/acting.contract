@@ -1,0 +1,8 @@
+define case1()
+  under "An actual extension postpones intervention" if השר_רשאי_להאריך(@עיר,@דן,@גל,@20240201,@3) and דין_חל_על_ממלא(@עיר,@דן,@גל,@20240501,@הזמנה)
+define case2()
+  under "An actual extension postpones intervention (2)" if not (השר_רשאי_להאריך(@עיר,@דן,@גל,@20240201,@4) or דין_חל_על_ממלא(@עיר,@דן,@גל,@20240501,@פיטורים))
+define case3()
+  under "An actual extension postpones intervention (3)" if not (השר_רשאי_לצוות(@עיר,@דן,@קצר,@20240501))
+define case4()
+  under "An actual extension postpones intervention (4)" if השר_רשאי_לצוות(@עיר,@דן,@קצר,@20240701)

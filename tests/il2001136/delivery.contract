@@ -1,0 +1,6 @@
+define case1()
+  under "Which registration replaced this address and which letter was proved delivered" if not (חזקת_אי_הגעה(@מוקדם,@יפו))
+define case2()
+  under "Which registration replaced this address and which letter was proved delivered (2)" if חזקת_אי_הגעה(@מאוחר,@יפו)
+define case3()
+  under "Which registration replaced this address and which letter was proved delivered (3)" if not (חזקת_אי_הגעה(@נמסר,@יפו))

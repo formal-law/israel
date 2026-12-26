@@ -1,0 +1,8 @@
+define case1()
+  under "Previously available evidence offered by two interested people" if רשאי_לבקש_שינוי(@רות,@תחילה,@שלום,@19850102)
+define case2()
+  under "Previously available evidence offered by two interested people (2)" if רשאי_לבקש_שינוי(@דן,@תחילה,@שלום,@19850102)
+define case3()
+  under "Previously available evidence offered by two interested people (3)" if רשאי_להתעלם_מהראיה(@של_רות,@פנקס,@19850103)
+define case4()
+  under "Previously available evidence offered by two interested people (4)" if not (רשאי_להתעלם_מהראיה(@של_דן,@פנקס,@19850103))

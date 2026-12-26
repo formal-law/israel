@@ -1,0 +1,8 @@
+define case1()
+  under "Earlier vacancy, temporary inability and the 21 day deadline" if השר_רשאי_לצוות(@כפר,@טל,@קצר,@20140801) and חובת_המועצה_למנות_ממלא(@עיר,@דן,@20140801)
+define case2()
+  under "Earlier vacancy, temporary inability and the 21 day deadline (2)" if not (השר_רשאי_לצוות(@כפר,@טל,@ארוך,@20140801) or השר_רשאי_לצוות(@עיר,@דן,@קצר,@20140801) or חובת_המועצה_למנות_ממלא(@כפר,@טל,@20140731))
+define case3()
+  under "Earlier vacancy, temporary inability and the 21 day deadline (3)" if מינוי_בידי_השר(@כפר,@טל,@קצר,@גל,@20140823)
+define case4()
+  under "Earlier vacancy, temporary inability and the 21 day deadline (4)" if not (מינוי_בידי_השר(@כפר,@טל,@קצר,@גל,@20140822) or מינוי_בידי_השר(@כפר,@טל,@קצר,@גל,@20140824))

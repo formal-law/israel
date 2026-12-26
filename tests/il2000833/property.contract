@@ -1,0 +1,8 @@
+define case1()
+  under "Two receivers and the correct owner under the same writ" if קנס_מאסר_או_כתב(@חיפה,@תיקון,@דן) and חובת_צו_הוצאות(@חיפה,@תיקון,@דן)
+define case2()
+  under "Two receivers and the correct owner under the same writ (2)" if החזקה_בעיקול(@חיפה,@תיקון,@דן,@חן,@רן,@בית) and תשלום_מהכנסות(@חיפה,@תיקון,@שכירות)
+define case3()
+  under "Two receivers and the correct owner under the same writ (3)" if not (החזקה_בעיקול(@חיפה,@תיקון,@דן,@רן,@רן,@בית) or שעבוד_אזרחי(@חיפה,@תיקון,@רן,@בית))
+define case4()
+  under "Appearance and discharge together end retention" if not (החזקה_בעיקול(@חיפה,@אחר,@דן,@חן,@רן,@בית))

@@ -1,0 +1,8 @@
+define case1()
+  under "A youth decision and an earlier live entry" if אין_לבצע(@שני,@דן,@2) and יופסק_ביצוע(@ראשון,@דן,@3)
+define case2()
+  under "A youth decision and an earlier live entry (2)" if not (אין_לבצע(@ראשון,@דן,@2) or יופסק_ביצוע(@ראשון,@דן,@2) or יופסק_ביצוע(@ראשון,@דן,@4))
+define case3()
+  under "A youth decision and an earlier live entry (3)" if not (זכאי_למחיקה(@דן,@פרט,@2))
+define case4()
+  under "A youth decision and an earlier live entry (4)" if זכאי_למחיקה(@דן,@פרט,@3)

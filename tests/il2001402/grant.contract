@@ -1,0 +1,4 @@
+define case1()
+  under "Pregnancy and a delegated official hearing both sides before granting permission" if not (רשאי_להתיר(@בקשה,@לידה,@נציג,@2017120102) or אסור_לשחרר(@בקשה,@קצין,@רות,@2017120104))
+define case2()
+  under "Pregnancy and a delegated official hearing both sides before granting permission (2)" if נדרש_היתר_שחרור(@בקשה,@לידה) and היתר_תקף_למועד(@בקשה,@לידה)
