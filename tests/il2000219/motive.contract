@@ -1,0 +1,4 @@
+define case1()
+  under "The later dismissal is proved, while its motive remains unresolved" if נטל_על_הנתבע(@הליך,@גן)
+define case2()
+  under "The later dismissal is proved, while its motive remains unresolved (2)" if across some record (רשאי_לפסוק_פיצוי_גם_ללא_נזק_ממון(@הליך,@דן,@גן)) and across some record (not (רשאי_לפסוק_פיצוי_גם_ללא_נזק_ממון(@הליך,@דן,@גן)))
