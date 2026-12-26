@@ -1,0 +1,6 @@
+define case1()
+  under "Filing after delivery outside the initial period, when earlier filing was possible" if חייב_לפנות_בהקדם(@חברה1,@השעיה1,@20200310)
+define case2()
+  under "Filing after delivery outside the initial period, when earlier filing was possible (2)" if not (הגשה_תוך_השעיה(@בקשה1,@השעיה1,@20200720))
+define case3()
+  under "Filing after delivery outside the initial period, when earlier filing was possible (3)" if חריגה_ממשך_ההשעיה(@השעיה1,@20200725)

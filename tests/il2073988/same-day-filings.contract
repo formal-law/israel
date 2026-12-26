@@ -1,0 +1,4 @@
+define case1()
+  under "Order in the record need not be the order of same-day filing" if קדמה_הגשה(@מקבילה,@ראשונית)
+define case2()
+  under "Order in the record need not be the order of same-day filing (2)" if not (קדמה_הגשה(@ראשונית,@מקבילה))

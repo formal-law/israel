@@ -1,0 +1,6 @@
+define case1()
+  under "A short approval ends the default without requiring a second direction" if בתקופה_מאושרת(@השעיה1,@20200309)
+define case2()
+  under "A short approval ends the default without requiring a second direction (2)" if not (בתקופת_התוספת(@בקשה1,@השעיה1,@20200309))
+define case3()
+  under "A short approval ends the default without requiring a second direction (3)" if חריגה_ממשך_ההשעיה(@השעיה1,@20200310)

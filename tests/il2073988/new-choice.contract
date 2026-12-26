@@ -1,0 +1,8 @@
+define case1()
+  under "A new preference and delivery of an earlier reversal coincide. Chronology is unresolved" if across some record (הארכה_ללא_פנייה(@השעיה1,@20200401)) and across some record (not (הארכה_ללא_פנייה(@השעיה1,@20200401)))
+define case2()
+  under "A new preference and delivery of an earlier reversal coincide. Chronology is unresolved (2)" if across some record (חייב_לפנות_בהקדם(@חברה1,@השעיה1,@20200401)) and across some record (not (חייב_לפנות_בהקדם(@חברה1,@השעיה1,@20200401)))
+define case3()
+  under "A new preference and delivery of an earlier reversal coincide. Chronology is unresolved (3)" if הארכה_ללא_פנייה(@השעיה1,@20200401) or חייב_לפנות_בהקדם(@חברה1,@השעיה1,@20200401)
+define case4()
+  under "A new preference and delivery of an earlier reversal coincide. Chronology is unresolved (4)" if not (הארכה_ללא_פנייה(@השעיה1,@20200401) and חייב_לפנות_בהקדם(@חברה1,@השעיה1,@20200401))

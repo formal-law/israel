@@ -1,0 +1,6 @@
+define case1()
+  under "The ruling itself displaces the unlisted-offence default" if בתקופת_התוספת(@בקשה1,@השעיה1,@20200224)
+define case2()
+  under "The ruling itself displaces the unlisted-offence default (2)" if not (בתקופת_התוספת(@בקשה1,@השעיה1,@20200225))
+define case3()
+  under "The ruling itself displaces the unlisted-offence default (3)" if חריגה_ממשך_ההשעיה(@השעיה1,@20200301) and ערעור_בזכות(@החלטה1,@20200301)

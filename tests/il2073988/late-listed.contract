@@ -1,0 +1,6 @@
+define case1()
+  under "The same lapse prevents continuation even when a listed offence is involved" if חריגה_ממשך_ההשעיה(@השעיה1,@20200601) and חייב_לפנות_בהקדם(@חברה1,@השעיה1,@20200601)
+define case2()
+  under "The same lapse prevents continuation even when a listed offence is involved (2)" if not (הגשה_תוך_השעיה(@בקשה1,@השעיה1,@20200720))
+define case3()
+  under "The same lapse prevents continuation even when a listed offence is involved (3)" if חריגה_ממשך_ההשעיה(@השעיה1,@20200725)

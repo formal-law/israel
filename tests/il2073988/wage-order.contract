@@ -1,0 +1,8 @@
+define case1()
+  under "Pay power during a current ordered extension stays with the court that heard that request" if רשאי_לקבוע_שכר_לתקופת_ההשעיה(@ביתדין1,@בקשה1,@20200220)
+define case2()
+  under "Pay power during a current ordered extension stays with the court that heard that request (2)" if רשאי_לקבוע_שכר_לתקופת_ההשעיה(@ביתדין1,@בקשה1,@20200301)
+define case3()
+  under "Pay power during a current ordered extension stays with the court that heard that request (3)" if not (רשאי_לאשר_הארכה(@ביתדין1,@בקשה1,@תקופה1,@20200301))
+define case4()
+  under "Pay power during a current ordered extension stays with the court that heard that request (4)" if not (רשאי_לקבוע_שכר_לתקופת_ההשעיה(@ביתדין1,@בקשה1,@20200815))

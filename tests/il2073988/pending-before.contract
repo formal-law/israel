@@ -1,0 +1,4 @@
+define case1()
+  under "A pending application already seeks approval of this suspension" if בקשה_בטיפול(@בקשה1,@ביתדין1,@20200321) and השעיה_עד_החלטה(@בקשה1,@השעיה1,@20200321)
+define case2()
+  under "A pending application already seeks approval of this suspension (2)" if not (חייב_לפנות_בהקדם(@חברה1,@השעיה1,@20200321) or הארכה_ללא_פנייה(@השעיה1,@20200321))

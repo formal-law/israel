@@ -1,0 +1,6 @@
+define case1()
+  under "Filing during a voluntary continuation, followed by the worker asking for review" if not (חייב_לפנות_בהקדם(@חברה1,@השעיה1,@20200330))
+define case2()
+  under "Filing during a voluntary continuation, followed by the worker asking for review (2)" if בתקופת_התוספת(@בקשה1,@השעיה1,@20200330) and בתקופת_התוספת(@בקשה1,@השעיה1,@20200503)
+define case3()
+  under "Filing during a voluntary continuation, followed by the worker asking for review (3)" if חריגה_ממשך_ההשעיה(@השעיה1,@20200504)

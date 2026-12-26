@@ -1,0 +1,6 @@
+define case1()
+  under "A demand delivered during the initial term does not revive a lapsed suspension on a late filing" if חריגה_ממשך_ההשעיה(@השעיה1,@20200601) and חייב_לפנות_בהקדם(@חברה1,@השעיה1,@20200601)
+define case2()
+  under "A demand delivered during the initial term does not revive a lapsed suspension on a late filing (2)" if not (הגשה_תוך_השעיה(@בקשה1,@השעיה1,@20200720))
+define case3()
+  under "A demand delivered during the initial term does not revive a lapsed suspension on a late filing (3)" if חריגה_ממשך_ההשעיה(@השעיה1,@20200725)

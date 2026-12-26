@@ -1,2 +1,4 @@
 define case1()
-  under "Unresolved chronology of the same day's application" if across some record (חייב_לפנות_בהקדם(@חברה,@הרחקה,@20260101)) and across some record (not (חייב_לפנות_בהקדם(@חברה,@הרחקה,@20260101)))
+  under "Unresolved chronology of the same day's application" if across some record (פנה_לאחר_מסירה(@שנית,@הרחקה,@20260101)) and across some record (not (פנה_לאחר_מסירה(@שנית,@הרחקה,@20260101)))
+define case2()
+  under "Unresolved chronology of the same day's application (2)" if not (חייב_לפנות_בהקדם(@חברה,@הרחקה,@20260101))
