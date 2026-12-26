@@ -81,6 +81,8 @@ including where they differ from a provisional recommendation. These are languag
 | Household priority, notice and calendar changes | [Support and health](questions/assistance.md) |
 | An earlier transaction, an amended threshold or a later remedy | [Rentals, transport and transactions](questions/transport.md) |
 | Printing corrections, commencement and postponed repeals | [Corrected texts and later amendments](questions/printing.md) |
+| Who remains eligible, when a permission operates and when time stops | [Relief and taxation](questions/relief.md) |
+| Collective notice, representation and continuing vacancies | [Public and local bodies](questions/towns.md) |
 
 ## Three comparisons with the preceding rules
 
