@@ -65,6 +65,26 @@ The third sample used the same method and seed. The three samples together cover
 
 Discrimination 134 omitted proof that the business also refused outsiders. Question 160 used a hypothetical sale to stand for an established tort. Notice 187 grouped two regulatory powers, so reversing the requested combinations did not change the question. The targeted checks included rescue by a single safe method, a separate permit under another statute, the scope of an organization's participation in court and the length of an extended job. Look for details that appear only in a comment or an identifier.
 
+The fourth and fifth readers each restarted `random.Random(42)` and drew eight translated questions per folder in table order. The five samples cover 164 randomly drawn questions. After removing overlaps with their samples, the fourth reader checked 15 additional questions and the fifth checked 17. These targeted checks count separately.
+
+| Test folder | Random sample | Additional targets |
+| --- | --- | --- |
+| fridges | 2, 7, 8, 9, 15, 16, 18, 43 | 38 |
+| il2000094 | 4, 5, 12, 29, 31, 56, 71, 74 | 38–47 |
+| il2000328 | 2, 13, 35, 39, 42, 45, 49, 50 | 40 |
+| il2073988 | 1, 21, 31, 38, 57, 58, 61, 73 | 46, 47, 71 |
+
+In the fourth group, three pairs had identical facts and queries after removing comments and case numbers and sorting the rows. In il2000094 45 the record omitted proof of personal nonreceipt, leaving it identical to 43. The other two pairs lost the order of consultation and consent in il2000328 39–40 and the order of filings in il2073988 46–47. Fridges 38 checked the penalties listed in the text without testing whether the court must impose a particular sentence. In il2073988 71 the query covered a general power to regulate pay. The proposed reduction to half pay appeared only in a comment.
+
+| Test folder | Random sample | Additional targets |
+| --- | --- | --- |
+| rescue | 2, 6, 7, 8, 9, 15, 16, 18 | 21, 22, 23, 37 |
+| accessible | 2, 3, 6, 14, 15, 29, 34, 39 | 38, 40, 41, 49 |
+| il2001175 | 2, 13, 35, 36, 39, 42, 45, 46 | 1, 23, 24, 48 |
+| il2001057 | 1, 15, 18, 27, 29, 38, 52, 57 | 36, 58, 63, 64, 65 |
+
+In the fifth group, rescue 21–23 left a second activity in comments, so the records could not test whether the rules attributed the disability to the wrong act. In accessible 49 the record varied proximity without giving the distance. The records in il2001175 23–24 omitted the second health fund's provision of the same treatment. In il2001057 63–65 a single input said whether payment came after a vote. That left an earlier payment indistinguishable from a simultaneous one. These checks concern what the translations can test. They establish no legal outcome.
+
 ## Regression examples
 
 * Pregnancy leave matched every scorable case. A reader still constructed a record in which an absence could be debited twice because payroll posted it a day early. Retain a case for each ordering of the debit, absence and inquiry.
