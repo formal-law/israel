@@ -1,0 +1,6 @@
+define mcCoverCap()
+  under "mcCoverCap" if ימיחד_נזק_לפי_התקרה(@גד,@דנה,@ימי,@חלק,@נוגה,@מזרח,@יין,@מקור,@סערה,@6)
+define mcCoverNoExcess()
+  under "mcCoverNoExcess" if not ימיחד_נזק_לפי_התקרה(@גד,@דנה,@ימי,@חלק,@נוגה,@מזרח,@יין,@מקור,@סערה,@8)
+define mcCoverOtherVoyage()
+  under "mcCoverOtherVoyage" if not ימיחד_נזק_לפי_התקרה(@גד,@דנה,@ימי,@חלק,@נוגה,@מערב,@יין,@מקור,@סערה,@6)

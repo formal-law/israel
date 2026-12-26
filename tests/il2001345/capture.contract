@@ -1,0 +1,8 @@
+define case1()
+  under "Perishable cargo in the Mediterranean, two and three half months from service" if ימ11_במועד(@ימי,@פרי,@תפיסה,@דנה,@מוקדם)
+define case2()
+  under "Perishable cargo in the Mediterranean, two and three half months from service (2)" if not (ימיחד_נטישה_בתפיסת_מדינה(@דנה,@גד,@ימי,@פרי,@תפיסה,@מוקדם))
+define case3()
+  under "Perishable cargo in the Mediterranean, two and three half months from service (3)" if ימיחד_נטישה_בתפיסת_מדינה(@דנה,@גד,@ימי,@פרי,@תפיסה,@בזמן)
+define case4()
+  under "Perishable cargo in the Mediterranean, two and three half months from service (4)" if not (ימיחד_נטישה_בתפיסת_מדינה(@דנה,@רות,@ימי,@פרי,@תפיסה,@בזמן))

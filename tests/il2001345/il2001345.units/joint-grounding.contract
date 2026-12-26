@@ -1,0 +1,8 @@
+define mcGroundThreeQuarters()
+  under "mcGroundThreeQuarters" if not ימיחד_אי_כשירות_לאחר_שרטון(@ימית,@גוף,@נוגה,@סערה,@3,@4)
+define mcGroundOver()
+  under "mcGroundOver" if ימיחד_אי_כשירות_לאחר_שרטון(@ימית,@גוף,@נוגה,@סערה,@4,@4)
+define mcGroundActualDamage()
+  under "mcGroundActualDamage" if ימיחד_נזק_עצמאי_לגוף(@ימית,@גוף,@נוגה,@סערה)
+define mcGroundOtherHull()
+  under "mcGroundOtherHull" if not ימיחד_נזק_עצמאי_לגוף(@ימית,@גוף,@שחר,@סערה)

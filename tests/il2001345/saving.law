@@ -1,0 +1,21 @@
+# Written by tools/cases.py from saving.facts. Change that file.
+סוג ימ03_מסמך = ותיק, חדש
+סוג ימ03_משפט = 2, 1
+סוג ימ03_סעיף = 30
+סוג ימ03_פרק = 3
+סוג ימ03_תאריך = 19680530, 19680531, 19740823, 19740824, 19740902, 19740901, 19740930, 19730824, 19730825
+
+# Partial repeal remains in place when the rest of the chapter falls
+
+# Earlier crew contract preserved through the last day of its own term
+כן ימ03_חוזהצוות(ותיק)
+כן ימ03_תקףערבתחילה(ותיק)
+לא ימ03_סותרחוק(ותיק)
+כן ימ03_פקיעת_המסמך(ותיק,19740902)
+
+# A different register needs its own evidence of compatibility
+כן ימ03_פנקסימאי(חדש)
+כן ימ03_תקףערבתחילה(חדש)
+כן ימ03_פקיעת_המסמך(חדש,19740930)
+
+# Gazette publication duty and commencement run on different clocks

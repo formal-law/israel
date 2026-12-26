@@ -22,7 +22,11 @@
     "local",
     "local-bill",
     "local-port",
-    "local-expiry"
+    "local-expiry",
+    "joint-repeal",
+    "joint-capture",
+    "joint-cover",
+    "joint-grounding"
   ],
   "assemblies": {
     "mc01": {
@@ -104,6 +108,7 @@
     },
     "mc12": {
       "books": [
+        "mc12-deps.law",
         "mc12.law"
       ],
       "record": "mc12.cases.law",
@@ -192,6 +197,38 @@
       ],
       "record": "local-expiry.cases.law",
       "contract": "local-expiry.contract"
+    },
+    "joint-repeal": {
+      "books": [
+        "joint-repeal-deps.law",
+        "joint-repeal.law"
+      ],
+      "record": "joint-repeal.cases.law",
+      "contract": "joint-repeal.contract"
+    },
+    "joint-capture": {
+      "books": [
+        "joint-capture-deps.law",
+        "joint-capture.law"
+      ],
+      "record": "joint-capture.cases.law",
+      "contract": "joint-capture.contract"
+    },
+    "joint-cover": {
+      "books": [
+        "joint-cover-deps.law",
+        "joint-cover.law"
+      ],
+      "record": "joint-cover.cases.law",
+      "contract": "joint-cover.contract"
+    },
+    "joint-grounding": {
+      "books": [
+        "joint-grounding-deps.law",
+        "joint-grounding.law"
+      ],
+      "record": "joint-grounding.cases.law",
+      "contract": "joint-grounding.contract"
     }
   }
 }
