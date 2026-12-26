@@ -1,6 +1,7 @@
 # Written by tools/cases.py from cases-027-027.facts. Change that file.
 סוג אדם = צוות27, ראש27
 סוג בנין = אין
+סוג דרגה = 0
 סוג היתר = היתר27
 סוג חלק = אין
 סוג כמות = 0
@@ -11,12 +12,15 @@
 סוג מקום = אתר27
 סוג מתקן = מחסום27
 סוג נושא = אין
+סוג סבב = אין
 סוג עבודה = אין
 סוג פעולה = פעולה27
 סוג צומת = אין
 סוג רשות = עיר27
 
 # 27
+# All cases in this file use the stated 1 October commencement convention.
+כן תחילה_לפי_פירוש_מפורש(1988100100)
 # Use 4 May in 1990, with the decision first and erection later. Record sidewalk presence the day before.
 כן מדרכה_בתחום(דרך27,עיר27,1990050301)
 כן פעולת_מתקן(פעולה27,הקמה,מחסום27,אתר27)

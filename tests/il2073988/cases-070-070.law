@@ -1,5 +1,6 @@
 # Written by tools/cases.py from cases-070-070.facts. Change that file.
 סוג אדם = דנה70
+סוג אחוזי_שכר = 0
 סוג ארגון = אין
 סוג בקשה = אין
 סוג גוף = מעסיק70

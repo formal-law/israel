@@ -1,0 +1,8 @@
+define case1()
+  under "Section 3(2) - One sidewalk of five upgraded by slab replacement" if הנמכה_תקינה_במקום(@פינה,@1989010100)
+define case2()
+  under "Section 3(2) - One sidewalk of five upgraded by slab replacement (2)" if נמנית_בשנה(@דרך,@1)
+define case3()
+  under "Section 3(2) - One sidewalk of five upgraded by slab replacement (3)" if הושג_היעד_השנתי(@עיר,@1)
+define case4()
+  under "Section 3(2) - One sidewalk of five upgraded by slab replacement (4)" if not (חסר_ליעד_השנתי(@עיר,@1))

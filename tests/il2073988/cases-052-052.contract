@@ -1,0 +1,2 @@
+define case1()
+  under "52 Must the court issue wage directions?" if not (not רשאי_להימנע_מהוראות_שכר_לבקשת_העובד(@ערכאה52,@בקשה52,@דנה52,@20260209))

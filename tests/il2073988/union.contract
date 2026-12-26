@@ -1,0 +1,6 @@
+define case1()
+  under "Unknown representation, missing writing and an oral notice" if across some record (הודעת_העדפה(@אישי,@א,@20260103)) and across some record (not (הודעת_העדפה(@אישי,@א,@20260103)))
+define case2()
+  under "Unknown representation, missing writing and an oral notice (2)" if not (הודעת_העדפה(@דיבור,@א,@20260104) or הודעת_העדפה(@עמית,@א,@20260104))
+define case3()
+  under "Unknown representation, missing writing and an oral notice (3)" if across some record (הודעת_העדפה(@ספק,@א,@20260104)) and across some record (not (הודעת_העדפה(@ספק,@א,@20260104)))

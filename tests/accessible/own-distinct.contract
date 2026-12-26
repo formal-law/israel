@@ -1,0 +1,8 @@
+define case1()
+  under "Two installations on one sidewalk do not reach a fifth of six" if התקנה_במדרכה(@א,@1989093098)
+define case2()
+  under "Two installations on one sidewalk do not reach a fifth of six (2)" if התקנה_במדרכה(@א,@1989093099)
+define case3()
+  under "Two installations on one sidewalk do not reach a fifth of six (3)" if not (הושג_היעד_השנתי(@עיר,@1))
+define case4()
+  under "Two installations on one sidewalk do not reach a fifth of six (4)" if חסר_ליעד_השנתי(@עיר,@1)

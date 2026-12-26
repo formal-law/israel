@@ -1,0 +1,2 @@
+define case1()
+  under "76 Does the amendment direct replacement there too?" if not (משך_מתוקן_בסעיף_מט_א(@מחוץ_לסעיף_קטן_א,@3,@20250403))

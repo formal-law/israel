@@ -1,0 +1,2 @@
+define case1()
+  under "25 Will the court approve the requested period?" if across some record (תוצאת_הבקשה_אישור(@בקשה25,@תקופה25,@20260209)) and across some record (not (תוצאת_הבקשה_אישור(@בקשה25,@תקופה25,@20260209)))

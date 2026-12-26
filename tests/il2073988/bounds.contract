@@ -1,0 +1,8 @@
+define case1()
+  under "Calendar months and zero lengths" if תקופה_בגבול(@חצי) and תקופה_בגבול(@קצר)
+define case2()
+  under "Calendar months and zero lengths (2)" if not (תקופה_בגבול(@ארוך) or תקופה_בגבול(@ריק) or תקופה_בגבול(@אפס))
+define case3()
+  under "Calendar months and zero lengths (3)" if not (עד_שישה_חודשים(@20251110,@20260511) or עד_שישה_חודשים(@20250831,@20250830))
+define case4()
+  under "Calendar months and zero lengths (4)" if עד_שישה_חודשים(@20251110,@20260510)

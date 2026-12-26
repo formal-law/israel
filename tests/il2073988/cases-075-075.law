@@ -1,5 +1,6 @@
 # Written by tools/cases.py from cases-075-075.facts. Change that file.
 סוג אדם = אין
+סוג אחוזי_שכר = 0
 סוג ארגון = אין
 סוג בקשה = אין
 סוג גוף = אין

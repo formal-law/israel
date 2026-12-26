@@ -1,6 +1,7 @@
 # Written by tools/cases.py from cases-033-033.facts. Change that file.
 סוג אדם = אין
 סוג בנין = אין
+סוג דרגה = 0
 סוג היתר = אין
 סוג חלק = ריצוף33, אבןא33, אבןב33, אי33
 סוג כמות = 0
@@ -11,12 +12,15 @@
 סוג מקום = אתר33
 סוג מתקן = אין
 סוג נושא = אין
+סוג סבב = אין
 סוג עבודה = אין
 סוג פעולה = אין
 סוג צומת = אין
 סוג רשות = עיר33
 
 # 33
+# All cases in this file use the stated 1 October commencement convention.
+כן תחילה_לפי_פירוש_מפורש(1988100100)
 # Use a pair of curbstones. Existing components at commencement are recorded the preceding day.
 כן מדרכה_בתחום(דרך33,עיר33,1988093001)
 כן במעבר_חציה(אתר33,מעבר33)

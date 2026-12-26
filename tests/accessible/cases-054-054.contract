@@ -1,0 +1,2 @@
+define case1()
+  under "54 Does the absence of regulations alone establish that the minister breached a duty to issue them?" if not (הפרה_מעצם_אי_התקנת_תקנות(@פנים,@1990050401))

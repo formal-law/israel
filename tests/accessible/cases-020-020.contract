@@ -1,0 +1,2 @@
+define case1()
+  under "20 Was the head required to grant the request?" if not (אופי_ההחלטה_להתיר(@ראש20,@פעולה20,@דרך20,@1990050401,@חובה))

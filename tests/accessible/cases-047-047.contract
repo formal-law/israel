@@ -1,0 +1,2 @@
+define case1()
+  under "47 Did the town observe the priority requirement?" if נשמרה_העדיפות(@סבב47)

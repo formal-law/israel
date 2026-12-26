@@ -1,6 +1,7 @@
 # Written by tools/cases.py from cases-025-025.facts. Change that file.
 סוג אדם = ראש25, צוותצפון25, צוותדרום25
 סוג בנין = אין
+סוג דרגה = 0
 סוג היתר = היתר25
 סוג חלק = אין
 סוג כמות = 0
@@ -11,12 +12,15 @@
 סוג מקום = אתרצפון25, אתרדרום25
 סוג מתקן = משאבהצפון25, משאבהדרום25
 סוג נושא = אין
+סוג סבב = אין
 סוג עבודה = אין
 סוג פעולה = פעולהצפון25, פעולהדרום25
 סוג צומת = אין
 סוג רשות = עיר25
 
 # 25
+# All cases in this file use the stated 1 October commencement convention.
+כן תחילה_לפי_פירוש_מפורש(1988100100)
 # Use 4 May in 1990, with a decision followed by the two placements that morning. Record both sidewalks the day before.
 כן ראש_הרשות(ראש25,עיר25,1990050401)
 כן מדרכה_בתחום(דרךצפון25,עיר25,1990050301)

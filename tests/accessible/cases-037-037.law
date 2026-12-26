@@ -1,6 +1,7 @@
 # Written by tools/cases.py from cases-037-037.facts. Change that file.
 סוג אדם = אין
 סוג בנין = אין
+סוג דרגה = 0
 סוג היתר = אין
 סוג חלק = ריצוף37, אי37, אבןא37, אבןב37
 סוג כמות = 0
@@ -11,12 +12,15 @@
 סוג מקום = אתר37
 סוג מתקן = אין
 סוג נושא = אין
+סוג סבב = אין
 סוג עבודה = עבודהא37, עבודהב37
 סוג פעולה = אין
 סוג צומת = אין
 סוג רשות = עיר37
 
 # 37
+# All cases in this file use the stated 1 October commencement convention.
+כן תחילה_לפי_פירוש_מפורש(1988100100)
 # Use a pair of curbstones and record features the day before commencement. The first day represents an otherwise unspecified day of the month.
 כן מדרכה_בתחום(דרך37,עיר37,1988093001)
 כן במעבר_חציה(אתר37,מעבר37)

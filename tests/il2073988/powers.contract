@@ -1,0 +1,8 @@
+define case1()
+  under "A power includes the discretion to decline. Neither the court's action nor its eventual outcome is inferred" if רשאי_לאשר_הארכה(@אזורי,@ראשונה,@המשך,@20260201) and רשאי_לסרב_להארכה(@אזורי,@ראשונה,@המשך,@20260201)
+define case2()
+  under "A power includes the discretion to decline. Neither the court's action nor its eventual outcome is inferred (2)" if not (תוצאת_הבקשה_אישור(@ראשונה,@המשך,@20260101))
+define case3()
+  under "A power includes the discretion to decline. Neither the court's action nor its eventual outcome is inferred (3)" if across some record (תוצאת_הבקשה_אישור(@ראשונה,@המשך,@20260201)) and across some record (not (תוצאת_הבקשה_אישור(@ראשונה,@המשך,@20260201)))
+define case4()
+  under "A power includes the discretion to decline. Neither the court's action nor its eventual outcome is inferred (4)" if תוצאת_הבקשה_אישור(@ראשונה,@המשך,@20260202)

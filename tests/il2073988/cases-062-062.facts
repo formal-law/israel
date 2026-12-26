@@ -22,4 +22,5 @@
 לא בכתב(חזרה62)
 כן נמסרה_למעסיק(חזרה62,מעסיק62,20260430)
 # Immediate filing is possible. A discretionary 45-day delay would therefore be incompatible with a duty to file as soon as possible.
-? not חייב_לפנות_בהקדם(@מעסיק62,@השעיה62,@20260430)
+כן יכול_לפנות_כעת(מעסיק62,השעיה62,20260430)
+? not דחייה_סותרת_את_חובת_הפנייה(@מעסיק62,@השעיה62,@20260430,@20260614)

@@ -1,4 +1,4 @@
 define case1()
-  under "49 May that court nevertheless direct payment of wages during suspension?" if רשאי_לקבוע_שכר_לתקופת_ההשעיה(@ערכאה49,@בקשה49,@20260209)
+  under "49 May that court nevertheless direct payment of wages during suspension?" if רשאי_להורות_על_תשלום_חרף_איסור(@ערכאה49,@בקשה49,@משרה49,@20260209)
 define case2()
-  under "50 May that court nevertheless direct payment of wages during suspension?" if רשאי_לקבוע_שכר_לתקופת_ההשעיה(@ערכאה50,@בקשה50,@20260209)
+  under "50 May that court nevertheless direct payment of wages during suspension?" if רשאי_להורות_על_תשלום_חרף_איסור(@ערכאה50,@בקשה50,@משרה50,@20260209)

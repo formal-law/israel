@@ -1,5 +1,0 @@
-20: The interface expresses discretion to permit a departure but gives no predicate for an obligation to grant a request.
-40: The original record required 36 Boolean parameters. The engine limit is 16. No answer was returned.
-47: The interface expresses eligibility for priority but cannot record the town's allocation of slots or determine whether the town honored that priority.
-48: The interface expresses eligibility for priority but cannot record the town's ranking of the crossings or determine whether the town honored that priority.
-54: The interface covers responsibility for implementation and power to issue regulations but has no duty to issue them, issuance history or breach predicate.

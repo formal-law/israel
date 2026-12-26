@@ -1,0 +1,4 @@
+define case1()
+  under "The first two sections of a decision overlap, the last is separate" if סוף_תקופה_בצו(@צו,@20260101,@20260401)
+define case2()
+  under "The first two sections of a decision overlap, the last is separate (2)" if not (סוף_תקופה_בצו(@צו,@20260101,@20260301) or סוף_תקופה_בצו(@צו,@20260101,@20260601))

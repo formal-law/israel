@@ -1,0 +1,8 @@
+define case1()
+  under "Alternative dates for the same investigation and an independent missing discipline finding" if across some record (חקירה_ביסוד_ההשעיה(@א,@רות,@פ)) and across some record (not (חקירה_ביסוד_ההשעיה(@א,@רות,@פ)))
+define case2()
+  under "Alternative dates for the same investigation and an independent missing discipline finding (2)" if across some record (עובד_בתחולה(@משרה,@רות,@חברה,@20260103)) and across some record (not (עובד_בתחולה(@משרה,@רות,@חברה,@20260103)))
+define case3()
+  under "Alternative dates for the same investigation and an independent missing discipline finding (3)" if across some record (תקרת_ארבעים_וחמישה_ימים(@א,@20260103)) and across some record (not (תקרת_ארבעים_וחמישה_ימים(@א,@20260103)))
+define case4()
+  under "Alternative dates for the same investigation and an independent missing discipline finding (4)" if not תקרת_ארבעים_וחמישה_ימים(@א,@20260103) or נפתחה_חקירה_פלילית(@פ,@רות,@20260101)
