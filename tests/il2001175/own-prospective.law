@@ -1,0 +1,43 @@
+# Written by tools/cases.py from own-prospective.facts. Change that file.
+סוג אדם = A
+סוג אירוע = blow
+סוג הוראה = rule, charge
+סוג הצהרה = אין
+סוג נזק = wound, illness
+סוג ערך_יחסי = 0
+סוג פעולה = refusal, pay
+סוג רגע = 1993072100, 1993072101, 1993072300, 1993072200, 1993072201
+סוג שירות = אין
+סוג תנאי = extra
+סוג תקופה = period
+
+# The member has already suffered a qualifying injury when the bylaw prescribes a later refusal
+כן התקבל_כחבר(period,A,מאוחדת,1993072100)
+כן אירע(blow,1993072101)
+כן אופי_המעשה(blow,תקיפה_אחרת)
+כן הופיע(wound,A,פגיעה,1993072101)
+כן גורם_אפשרי(wound,blow)
+כן קשר_סיבתי(wound,blow)
+כן הונהגה(rule,מאוחדת,תקנון,1993072101)
+לא סתירה_נוספת_לחוק_המקורי(rule)
+לא סתירה_נוספת_לתיקון(rule)
+כן קובעת_את_הפעולה(rule,refusal)
+כן פעולה_של(refusal,מאוחדת,A,1993072300)
+כן עזרה_בגין(refusal,wound)
+כן עזרה_רפואית(refusal)
+כן בהיקף_הנהוג_בקופה(refusal)
+כן סירוב(refusal)
+
+# A particular later injury is no earlier evidence of harm
+כן הונהגה(charge,מאוחדת,תקנון,1993072200)
+לא סתירה_נוספת_לחוק_המקורי(charge)
+לא סתירה_נוספת_לתיקון(charge)
+כן קובעת_את_הפעולה(charge,pay)
+כן פעולה_של(pay,מאוחדת,A,1993072300)
+כן הופיע(illness,A,מחלה,1993072201)
+כן גורם_אפשרי(illness,blow)
+כן קשר_סיבתי(illness,blow)
+כן עזרה_בגין(pay,illness)
+כן עזרה_רפואית(pay)
+כן בהיקף_הנהוג_בקופה(pay)
+כן התניה(pay,extra,תשלום_נוסף)

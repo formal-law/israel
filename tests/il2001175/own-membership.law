@@ -1,0 +1,42 @@
+# Written by tools/cases.py from own-membership.facts. Change that file.
+סוג אדם = A, B
+סוג אירוע = אין
+סוג הוראה = אין
+סוג הצהרה = firstForm
+סוג נזק = אין
+סוג ערך_יחסי = 0
+סוג פעולה = firstEnd, secondEnd, wrongPerson, wrongFund, debt, uncertain
+סוג רגע = 1994030101, 1994030102, 1994030104, 1994030105, 1994030103, 1994030106
+סוג שירות = אין
+סוג תנאי = אין
+סוג תקופה = first, second, parallel
+
+# Last instant of membership, readmission to the same fund and concurrent membership elsewhere
+כן התקבל_כחבר(first,A,כללית,1994030101)
+כן מסר_הצהרה(firstForm,A,first,1994030101)
+כן על_בריאותו_של_המוסר(firstForm)
+כן שלא_בתום_לב(firstForm)
+כן סוף_החברות(first,1994030102)
+כן התקבל_כחבר(second,A,כללית,1994030104)
+כן התקבל_כחבר(parallel,A,מאוחדת,1994030101)
+כן פעולה_של(firstEnd,כללית,A,1994030102)
+כן הפסקת_חברות(firstEnd,first)
+כן מחמת_בריאות_הנמען(firstEnd)
+כן פעולה_של(secondEnd,כללית,A,1994030105)
+כן הפסקת_חברות(secondEnd,second)
+כן מחמת_בריאות_הנמען(secondEnd)
+כן בוצעה(secondEnd)
+כן סוף_החברות(second,1994030105)
+
+# A different person, fund or ground
+כן פעולה_של(wrongPerson,כללית,B,1994030105)
+כן הפסקת_חברות(wrongPerson,second)
+כן מחמת_בריאות_הנמען(wrongPerson)
+כן פעולה_של(wrongFund,מאוחדת,A,1994030105)
+כן הפסקת_חברות(wrongFund,second)
+כן מחמת_בריאות_הנמען(wrongFund)
+כן פעולה_של(debt,כללית,A,1994030105)
+כן הפסקת_חברות(debt,second)
+לא מחמת_בריאות_הנמען(debt)
+כן פעולה_של(uncertain,כללית,A,1994030105)
+כן הפסקת_חברות(uncertain,second)

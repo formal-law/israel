@@ -1,0 +1,56 @@
+# Written by tools/cases.py from own-comparison.facts. Change that file.
+סוג אדם = man, woman
+סוג אירוע = אין
+סוג הוראה = אין
+סוג הצהרה = אין
+סוג נזק = אין
+סוג ערך_יחסי = 1, 2
+סוג פעולה = limit, age, sex, equal, dues, lower
+סוג רגע = 1994060100
+סוג שירות = אין
+סוג תנאי = אין
+סוג תקופה = אין
+
+# Medical cover, known half limit, nonmembers. Only the sex ground is unsettled.
+כן פעולה_של(limit,מכבי,man,1994060100)
+כן נושא_הפעולה(limit,תנאי_ביטוח_רפואי)
+כן מול_אדם_ממין_אחר(limit,woman)
+כן תקרת_כיסוי(limit,man,1)
+כן תקרת_כיסוי(limit,woman,2)
+כן הבחנה_מפלה(limit)
+כן בוצעה(limit)
+
+# An identical gap with a negative ground finding, then a positive one
+כן פעולה_של(age,מכבי,man,1994060100)
+כן נושא_הפעולה(age,תנאי_ביטוח_רפואי)
+כן מול_אדם_ממין_אחר(age,woman)
+כן תקרת_כיסוי(age,man,1)
+כן תקרת_כיסוי(age,woman,2)
+כן הבחנה_מפלה(age)
+לא מטעמי_מין(age)
+כן בוצעה(age)
+כן פעולה_של(sex,מכבי,man,1994060100)
+כן נושא_הפעולה(sex,תנאי_ביטוח_רפואי)
+כן מול_אדם_ממין_אחר(sex,woman)
+כן תקרת_כיסוי(sex,man,1)
+כן תקרת_כיסוי(sex,woman,2)
+כן הבחנה_מפלה(sex)
+כן מטעמי_מין(sex)
+כן בוצעה(sex)
+
+# Amounts for the same people cannot cross from one measure or step to another
+כן פעולה_של(equal,מכבי,man,1994060100)
+כן נושא_הפעולה(equal,תנאי_ביטוח_רפואי)
+כן מול_אדם_ממין_אחר(equal,woman)
+כן תקרת_כיסוי(equal,man,2)
+כן תקרת_כיסוי(equal,woman,2)
+כן פעולה_של(dues,מכבי,woman,1994060100)
+כן נושא_הפעולה(dues,תנאי_חברות)
+כן מול_אדם_ממין_אחר(dues,man)
+כן דמי_חברות(dues,woman,2)
+כן דמי_חברות(dues,man,1)
+כן פעולה_של(lower,מכבי,woman,1994060100)
+כן נושא_הפעולה(lower,תנאי_חברות)
+כן מול_אדם_ממין_אחר(lower,man)
+כן דמי_חברות(lower,woman,1)
+כן דמי_חברות(lower,man,2)

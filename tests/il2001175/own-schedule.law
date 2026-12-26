@@ -1,0 +1,19 @@
+# Written by tools/cases.py from own-schedule.facts. Change that file.
+סוג אדם = A
+סוג אירוע = אין
+סוג הוראה = אין
+סוג הצהרה = אין
+סוג נזק = אין
+סוג ערך_יחסי = 0
+סוג פעולה = אין
+סוג רגע = 1993072199, 1993072200, 1993111499, 1993111500
+סוג שירות = אין
+סוג תנאי = אין
+סוג תקופה = first
+
+# Corporate identities
+
+# Original publication
+כן התקבל_כחבר(first,A,אסף,1993072199)
+
+# November amendment

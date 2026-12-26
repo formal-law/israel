@@ -1,0 +1,37 @@
+# Written by tools/cases.py from own-future.facts. Change that file.
+סוג אדם = applicants
+סוג אירוע = אין
+סוג הוראה = premium, neutral, other, repealed
+סוג הצהרה = אין
+סוג נזק = אין
+סוג ערך_יחסי = 0
+סוג פעולה = renew
+סוג רגע = 1993111400, 1994010100, 1993111500, 1993120100, 1993121500
+סוג שירות = אין
+סוג תנאי = אין
+סוג תקופה = אין
+
+# Discrimination required at a later renewal, before any application
+כן הונהגה(premium,כללית,תקנון,1993111400)
+כן קובעת_את_הפעולה(premium,renew)
+כן פעולה_של(renew,כללית,applicants,1994010100)
+כן נושא_הפעולה(renew,תנאי_ביטוח_רפואי)
+כן הבחנה_מפלה(renew)
+כן מטעמי_מין(renew)
+לא סתירה_נוספת_לחוק_המקורי(premium)
+לא סתירה_נוספת_לתיקון(premium)
+
+# A neutral provision invoked in that decision, a different fund and a later repeal
+כן הונהגה(neutral,כללית,תקנון,1993111500)
+כן נשענה_על(renew,neutral)
+לא סתירה_נוספת_לחוק_המקורי(neutral)
+לא סתירה_נוספת_לתיקון(neutral)
+כן הונהגה(other,מאוחדת,תקנון,1993111500)
+כן קובעת_את_הפעולה(other,renew)
+לא סתירה_נוספת_לחוק_המקורי(other)
+לא סתירה_נוספת_לתיקון(other)
+כן הונהגה(repealed,כללית,תקנון,1993120100)
+כן קובעת_את_הפעולה(repealed,renew)
+כן הוסרה(repealed,1993121500)
+לא סתירה_נוספת_לחוק_המקורי(repealed)
+לא סתירה_נוספת_לתיקון(repealed)

@@ -1,0 +1,49 @@
+# Written by tools/cases.py from own-practice.facts. Change that file.
+סוג אדם = Dan
+סוג אירוע = attack
+סוג הוראה = אין
+סוג הצהרה = אין
+סוג נזק = arm
+סוג ערך_יחסי = 0
+סוג פעולה = first, second, again, repeat
+סוג רגע = 1994050100, 1994060100, 1994060101, 1994060200
+סוג שירות = therapy, checkup
+סוג תנאי = אין
+סוג תקופה = one, two
+
+# The same member asks two funds for the same service on the same day
+כן התקבל_כחבר(one,Dan,מכבי,1994050100)
+כן התקבל_כחבר(two,Dan,מאוחדת,1994050100)
+כן אירע(attack,1994060100)
+כן אופי_המעשה(attack,תקיפה_אחרת)
+כן הופיע(arm,Dan,פגיעה,1994060100)
+כן גורם_אפשרי(arm,attack)
+כן קשר_סיבתי(arm,attack)
+כן פעולה_של(first,מכבי,Dan,1994060101)
+כן רכיב_העזרה(first,therapy)
+כן עזרה_בגין(first,arm)
+כן עזרה_רפואית(first)
+כן סירוב(first)
+כן בוצעה(first)
+כן פעולה_של(second,מאוחדת,Dan,1994060101)
+כן רכיב_העזרה(second,therapy)
+כן עזרה_בגין(second,arm)
+כן עזרה_רפואית(second)
+כן סירוב(second)
+כן בוצעה(second)
+כן נהוג_לתת(מאוחדת,therapy,1994060101)
+לא נהוג_לתת(מכבי,therapy,1994060101)
+כן נהוג_לתת(מכבי,checkup,1994060101)
+
+# A change in practice at the first fund. The other fund's scope is now unknown.
+כן פעולה_של(again,מכבי,Dan,1994060200)
+כן רכיב_העזרה(again,therapy)
+כן עזרה_בגין(again,arm)
+כן עזרה_רפואית(again)
+כן סירוב(again)
+כן נהוג_לתת(מכבי,therapy,1994060200)
+כן פעולה_של(repeat,מאוחדת,Dan,1994060200)
+כן רכיב_העזרה(repeat,therapy)
+כן עזרה_בגין(repeat,arm)
+כן עזרה_רפואית(repeat)
+כן סירוב(repeat)

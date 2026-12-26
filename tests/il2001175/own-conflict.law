@@ -1,0 +1,36 @@
+# Written by tools/cases.py from own-conflict.facts. Change that file.
+סוג אדם = applicants
+סוג אירוע = אין
+סוג הוראה = first, revised, neutral, otherFund
+סוג הצהרה = אין
+סוג נזק = אין
+סוג ערך_יחסי = 0
+סוג פעולה = policy
+סוג רגע = 1993111499, 1993111502, 1993111500, 1993111501
+סוג שירות = אין
+סוג תנאי = אין
+סוג תקופה = אין
+
+# A forbidden policy written into one provision even before a refusal to a particular applicant
+כן הונהגה(first,כללית,תקנון,1993111499)
+כן הוסרה(first,1993111502)
+לא סתירה_נוספת_לחוק_המקורי(first)
+לא סתירה_נוספת_לתיקון(first)
+כן הונהגה(revised,כללית,תקנון,1993111502)
+לא סתירה_נוספת_לחוק_המקורי(revised)
+לא סתירה_נוספת_לתיקון(revised)
+כן פעולה_של(policy,כללית,applicants,1993111500)
+כן נושא_הפעולה(policy,קבלה_כחבר)
+כן הבחנה_מפלה(policy)
+כן מטעמי_מין(policy)
+כן קובעת_את_הפעולה(first,policy)
+כן קובעת_את_הפעולה(revised,policy)
+
+# An unrelated provision and mismatched funds
+כן הונהגה(neutral,כללית,תקנון,1993111499)
+לא סתירה_נוספת_לחוק_המקורי(neutral)
+לא סתירה_נוספת_לתיקון(neutral)
+כן הונהגה(otherFund,מאוחדת,תקנון,1993111499)
+לא סתירה_נוספת_לחוק_המקורי(otherFund)
+לא סתירה_נוספת_לתיקון(otherFund)
+כן קובעת_את_הפעולה(otherFund,policy)

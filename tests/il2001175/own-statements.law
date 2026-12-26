@@ -1,0 +1,39 @@
+# Written by tools/cases.py from own-statements.facts. Change that file.
+סוג אדם = A, B
+סוג אירוע = אין
+סוג הוראה = אין
+סוג הצהרה = mistake, income, early, late, another, unsigned, hidden
+סוג נזק = אין
+סוג ערך_יחסי = 0
+סוג פעולה = אין
+סוג רגע = 1994010102, 1994010101, 1994010103
+סוג שירות = אין
+סוג תנאי = אין
+סוג תקופה = term, other, next, doubt
+
+# The health and bad faith findings must concern the same declaration at this admission
+כן התקבל_כחבר(term,A,לאומית,1994010102)
+כן מסר_הצהרה(mistake,A,term,1994010102)
+כן על_בריאותו_של_המוסר(mistake)
+לא שלא_בתום_לב(mistake)
+כן מסר_הצהרה(income,A,term,1994010102)
+לא על_בריאותו_של_המוסר(income)
+כן שלא_בתום_לב(income)
+כן מסר_הצהרה(early,A,term,1994010101)
+כן על_בריאותו_של_המוסר(early)
+כן שלא_בתום_לב(early)
+כן מסר_הצהרה(late,A,term,1994010103)
+כן על_בריאותו_של_המוסר(late)
+כן שלא_בתום_לב(late)
+כן מסר_הצהרה(another,B,term,1994010102)
+כן על_בריאותו_של_המוסר(another)
+כן שלא_בתום_לב(another)
+
+# Omitted judgments and an uncertain admission
+כן התקבל_כחבר(other,B,לאומית,1994010102)
+כן מסר_הצהרה(unsigned,B,other,1994010102)
+כן על_בריאותו_של_המוסר(unsigned)
+כן התקבל_כחבר(next,A,מכבי,1994010102)
+כן מסר_הצהרה(hidden,A,next,1994010102)
+כן שלא_בתום_לב(hidden)
+משתנה התקבל_כחבר(doubt,B,אסף,1994010102) = join

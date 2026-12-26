@@ -1,0 +1,45 @@
+# Written by tools/cases.py from own-uncertainty.facts. Change that file.
+סוג אדם = A
+סוג אירוע = attack
+סוג הוראה = אין
+סוג הצהרה = form
+סוג נזק = injury
+סוג ערך_יחסי = 0
+סוג פעולה = care, terms, scope, medical, last
+סוג רגע = 1994010101, 1994010102, 1994010103
+סוג שירות = אין
+סוג תנאי = אין
+סוג תקופה = member
+
+# A bad faith statement is no exception to aid or discrimination rules
+כן התקבל_כחבר(member,A,לאומית,1994010101)
+כן מסר_הצהרה(form,A,member,1994010101)
+כן על_בריאותו_של_המוסר(form)
+כן שלא_בתום_לב(form)
+כן אירע(attack,1994010101)
+כן אופי_המעשה(attack,תקיפה_מינית)
+כן הופיע(injury,A,פגיעה,1994010101)
+כן גורם_אפשרי(injury,attack)
+כן קשר_סיבתי(injury,attack)
+כן פעולה_של(care,לאומית,A,1994010102)
+כן עזרה_בגין(care,injury)
+כן עזרה_רפואית(care)
+כן בהיקף_הנהוג_בקופה(care)
+כן פעולה_של(terms,לאומית,A,1994010102)
+כן נושא_הפעולה(terms,תנאי_חברות)
+כן הבחנה_מפלה(terms)
+כן מטעמי_מין(terms)
+
+# Missing evidence and a disputed end
+כן פעולה_של(scope,לאומית,A,1994010102)
+כן עזרה_בגין(scope,injury)
+כן עזרה_רפואית(scope)
+כן פעולה_של(medical,לאומית,A,1994010102)
+כן עזרה_בגין(medical,injury)
+כן בהיקף_הנהוג_בקופה(medical)
+משתנה סוף_החברות(member,1994010102) = exit
+כן פעולה_של(last,לאומית,A,1994010103)
+כן עזרה_בגין(last,injury)
+כן עזרה_רפואית(last)
+כן בהיקף_הנהוג_בקופה(last)
+כן סירוב(last)

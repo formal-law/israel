@@ -1,0 +1,58 @@
+# Written by tools/cases.py from own-aid.facts. Change that file.
+סוג אדם = A
+סוג אירוע = assault
+סוג הוראה = אין
+סוג הצהרה = אין
+סוג נזק = injury
+סוג ערך_יחסי = 0
+סוג פעולה = before, care, premium, ride, later, refusal, offer
+סוג רגע = 1993072101, 1993072102, 1993072201, 1993072200, 1993072202
+סוג שירות = אין
+סוג תנאי = special, extra, waiver, deluxe
+סוג תקופה = term
+
+# Same injury before membership, during it and after it, with two components at the same instant
+כן אירע(assault,1993072101)
+כן אופי_המעשה(assault,תקיפה_אחרת)
+כן הופיע(injury,A,פגיעה,1993072101)
+כן גורם_אפשרי(injury,assault)
+כן קשר_סיבתי(injury,assault)
+כן התקבל_כחבר(term,A,מכבי,1993072102)
+כן סוף_החברות(term,1993072201)
+כן פעולה_של(before,מכבי,A,1993072102)
+כן עזרה_בגין(before,injury)
+כן עזרה_רפואית(before)
+כן בהיקף_הנהוג_בקופה(before)
+כן פעולה_של(care,מכבי,A,1993072200)
+כן עזרה_בגין(care,injury)
+כן עזרה_רפואית(care)
+כן בהיקף_הנהוג_בקופה(care)
+כן פעולה_של(premium,מכבי,A,1993072200)
+כן עזרה_בגין(premium,injury)
+כן עזרה_רפואית(premium)
+לא בהיקף_הנהוג_בקופה(premium)
+כן פעולה_של(ride,מכבי,A,1993072200)
+כן עזרה_בגין(ride,injury)
+לא עזרה_רפואית(ride)
+כן בהיקף_הנהוג_בקופה(ride)
+כן פעולה_של(later,מכבי,A,1993072202)
+כן עזרה_בגין(later,injury)
+כן עזרה_רפואית(later)
+כן בהיקף_הנהוג_בקופה(later)
+
+# A refusal and an independent conditional offer at the last instant
+כן פעולה_של(refusal,אסף,A,1993072201)
+כן עזרה_בגין(refusal,injury)
+כן עזרה_רפואית(refusal)
+כן בהיקף_הנהוג_בקופה(refusal)
+כן סירוב(refusal)
+כן בוצעה(refusal)
+כן פעולה_של(offer,מכבי,A,1993072201)
+כן עזרה_בגין(offer,injury)
+כן עזרה_רפואית(offer)
+כן בהיקף_הנהוג_בקופה(offer)
+כן התניה(offer,special,תשלום_מיוחד)
+כן התניה(offer,extra,תשלום_נוסף)
+כן התניה(offer,waiver,תנאי_אחר)
+כן בוצעה(offer)
+כן התניה(premium,deluxe,תשלום_מיוחד)

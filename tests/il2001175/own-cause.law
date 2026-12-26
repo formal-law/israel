@@ -1,0 +1,57 @@
+# Written by tools/cases.py from own-cause.facts. Change that file.
+סוג אדם = A, B
+סוג אירוע = family, sexual, road, future
+סוג הוראה = אין
+סוג הצהרה = אין
+סוג נזק = ill, broken, ache, loss
+סוג ערך_יחסי = 0
+סוג פעולה = one, two, three, four
+סוג רגע = 1993120102, 1993120101, 1993120104, 1993120103
+סוג שירות = אין
+סוג תנאי = אין
+סוג תקופה = member, relative
+
+# Four possible incidents, three different harms and one unproven link
+כן אירע(family,1993120102)
+כן אופי_המעשה(family,אלימות_במשפחה)
+כן אירע(sexual,1993120101)
+כן אופי_המעשה(sexual,תקיפה_מינית)
+כן אירע(road,1993120101)
+כן אופי_המעשה(road,אחר)
+כן אירע(future,1993120104)
+כן אופי_המעשה(future,תקיפה_אחרת)
+כן הופיע(ill,A,מחלה,1993120103)
+כן הופיע(broken,A,פגיעה,1993120102)
+כן הופיע(ache,B,מחלה,1993120102)
+כן הופיע(loss,A,אחר,1993120102)
+כן גורם_אפשרי(ill,family)
+כן קשר_סיבתי(ill,family)
+כן גורם_אפשרי(broken,sexual)
+לא קשר_סיבתי(broken,sexual)
+כן גורם_אפשרי(broken,road)
+כן קשר_סיבתי(broken,road)
+כן גורם_אפשרי(broken,future)
+כן קשר_סיבתי(broken,future)
+כן גורם_אפשרי(ache,sexual)
+כן גורם_אפשרי(loss,sexual)
+כן קשר_סיבתי(loss,sexual)
+
+# Personal protection, fund, time and diagnosis remain separate
+כן התקבל_כחבר(member,A,כללית,1993120101)
+כן התקבל_כחבר(relative,B,כללית,1993120101)
+כן פעולה_של(one,כללית,A,1993120103)
+כן עזרה_בגין(one,ill)
+כן עזרה_רפואית(one)
+כן בהיקף_הנהוג_בקופה(one)
+כן פעולה_של(two,כללית,B,1993120103)
+כן עזרה_בגין(two,ill)
+כן עזרה_רפואית(two)
+כן בהיקף_הנהוג_בקופה(two)
+כן פעולה_של(three,מאוחדת,A,1993120103)
+כן עזרה_בגין(three,ill)
+כן עזרה_רפואית(three)
+כן בהיקף_הנהוג_בקופה(three)
+כן פעולה_של(four,כללית,A,1993120103)
+כן עזרה_בגין(four,broken)
+כן עזרה_רפואית(four)
+כן בהיקף_הנהוג_בקופה(four)
