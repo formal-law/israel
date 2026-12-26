@@ -1,0 +1,8 @@
+define case1()
+  under "A March termination purporting to end membership in January" if הפסקה_למפרע(@march,@period) and הפסקה_אסורה(@march,@period)
+define case2()
+  under "A March termination purporting to end membership in January (2)" if חבר(@A,@כללית,@1995020100) and הפרה(@march,@כללית,@A,@1995030100)
+define case3()
+  under "A March termination purporting to end membership in January (3)" if not (הפרה(@march,@כללית,@A,@1995010100) or חבר(@A,@כללית,@1995030101))
+define case4()
+  under "An independent January departure is different" if not (הפסקה_למפרע(@later,@ordinary) or הפסקה_אסורה(@later,@ordinary) or חבר(@B,@כללית,@1995020100))

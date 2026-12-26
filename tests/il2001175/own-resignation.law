@@ -1,0 +1,46 @@
+# Written by tools/cases.py from own-resignation.facts. Change that file.
+סוג אדם = A
+סוג אירוע = attack
+סוג הוראה = terminate, deny, demand
+סוג הצהרה = אין
+סוג נזק = harm
+סוג ערך_יחסי = 0
+סוג פעולה = end, refusal, condition
+סוג רגע = 1994030100, 1994030200, 1994040100, 1994040101
+סוג שירות = אין
+סוג תנאי = waiver
+סוג תקופה = period
+
+# An earlier resignation defeats all three person-specific conflicts before the scheduled acts
+כן התקבל_כחבר(period,A,מאוחדת,1994030100)
+כן סוף_החברות(period,1994030200)
+כן אירע(attack,1994030100)
+כן אופי_המעשה(attack,תקיפה_אחרת)
+כן הופיע(harm,A,פגיעה,1994030100)
+כן גורם_אפשרי(harm,attack)
+כן קשר_סיבתי(harm,attack)
+כן הונהגה(terminate,מאוחדת,תקנון,1994030100)
+כן הונהגה(deny,מאוחדת,תקנון,1994030100)
+כן הונהגה(demand,מאוחדת,תקנון,1994030100)
+לא סתירה_נוספת_לחוק_המקורי(terminate)
+לא סתירה_נוספת_לחוק_המקורי(deny)
+לא סתירה_נוספת_לחוק_המקורי(demand)
+לא סתירה_נוספת_לתיקון(terminate)
+לא סתירה_נוספת_לתיקון(deny)
+לא סתירה_נוספת_לתיקון(demand)
+כן קובעת_את_הפעולה(terminate,end)
+כן קובעת_את_הפעולה(deny,refusal)
+כן קובעת_את_הפעולה(demand,condition)
+כן פעולה_של(end,מאוחדת,A,1994040100)
+כן הפסקת_חברות(end,period)
+כן מחמת_בריאות_הנמען(end)
+כן פעולה_של(refusal,מאוחדת,A,1994040100)
+כן עזרה_בגין(refusal,harm)
+כן עזרה_רפואית(refusal)
+כן בהיקף_הנהוג_בקופה(refusal)
+כן סירוב(refusal)
+כן פעולה_של(condition,מאוחדת,A,1994040100)
+כן עזרה_בגין(condition,harm)
+כן עזרה_רפואית(condition)
+כן בהיקף_הנהוג_בקופה(condition)
+כן התניה(condition,waiver,תנאי_אחר)

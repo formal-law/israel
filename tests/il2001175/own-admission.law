@@ -1,0 +1,42 @@
+# Written by tools/cases.py from own-admission.facts. Change that file.
+סוג אדם = A, B, C
+סוג אירוע = אין
+סוג הוראה = אין
+סוג הצהרה = form, attached, separate
+סוג נזק = אין
+סוג ערך_יחסי = 0
+סוג פעולה = end, endB, endC
+סוג רגע = 1994050102, 1994050101, 1994060100
+סוג שירות = אין
+סוג תנאי = אין
+סוג תקופה = first, second, third
+
+# A declaration one step before acceptance may belong to the same admission transaction
+כן התקבל_כחבר(first,A,מכבי,1994050102)
+כן מסר_הצהרה(form,A,first,1994050101)
+כן על_בריאותו_של_המוסר(form)
+כן שלא_בתום_לב(form)
+כן פעולה_של(end,מכבי,A,1994060100)
+כן הפסקת_חברות(end,first)
+כן מחמת_בריאות_הנמען(end)
+כן בוצעה(end)
+
+# Same ordering and health ground, different findings about the two applications
+כן התקבל_כחבר(second,B,מכבי,1994050102)
+כן מסר_הצהרה(attached,B,second,1994050101)
+כן על_בריאותו_של_המוסר(attached)
+כן שלא_בתום_לב(attached)
+כן מסירה_מוקדמת_כחלק_ממעמד_הקבלה(attached)
+כן פעולה_של(endB,מכבי,B,1994060100)
+כן הפסקת_חברות(endB,second)
+כן מחמת_בריאות_הנמען(endB)
+כן בוצעה(endB)
+כן התקבל_כחבר(third,C,מכבי,1994050102)
+כן מסר_הצהרה(separate,C,third,1994050101)
+כן על_בריאותו_של_המוסר(separate)
+כן שלא_בתום_לב(separate)
+לא מסירה_מוקדמת_כחלק_ממעמד_הקבלה(separate)
+כן פעולה_של(endC,מכבי,C,1994060100)
+כן הפסקת_חברות(endC,third)
+כן מחמת_בריאות_הנמען(endC)
+כן בוצעה(endC)

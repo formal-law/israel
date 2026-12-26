@@ -1,0 +1,26 @@
+# Written by tools/cases.py from own-chronology.facts. Change that file.
+סוג אדם = A, B
+סוג אירוע = אין
+סוג הוראה = text, note
+סוג הצהרה = אין
+סוג נזק = אין
+סוג ערך_יחסי = 0
+סוג פעולה = אין
+סוג רגע = 1994040200, 1994040100, 1994040201, 1994040202
+סוג שירות = אין
+סוג תנאי = אין
+סוג תקופה = member, brief
+
+# Impossible dates do not remain admissible alternatives
+כן התקבל_כחבר(member,A,כללית,1994040200)
+משתנה סוף_החברות(member,1994040100) = wrongEnd
+כן הונהגה(text,כללית,תקנון,1994040200)
+משתנה הוסרה(text,1994040100) = wrongRemoval
+
+# One last instant per enrollment and one removal per source version
+כן התקבל_כחבר(brief,B,מאוחדת,1994040200)
+כן סוף_החברות(brief,1994040200)
+משתנה סוף_החברות(brief,1994040201) = again
+כן הונהגה(note,מאוחדת,תקנון,1994040200)
+כן הוסרה(note,1994040201)
+משתנה הוסרה(note,1994040202) = duplicate

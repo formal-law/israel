@@ -1,0 +1,37 @@
+# Written by tools/cases.py from own-alias.facts. Change that file.
+סוג אדם = A
+סוג אירוע = attack
+סוג הוראה = אין
+סוג הצהרה = אין
+סוג נזק = harm
+סוג ערך_יחסי = 0
+סוג פעולה = refusal, charge, another
+סוג רגע = 1994010100, 1994010101, 1994010102, 1994010103
+סוג שירות = physio
+סוג תנאי = fee
+סוג תקופה = period
+
+# A named service has one scope finding for Assaf and Maccabi in both directions
+כן התקבל_כחבר(period,A,אסף,1994010100)
+כן אירע(attack,1994010100)
+כן אופי_המעשה(attack,תקיפה_אחרת)
+כן הופיע(harm,A,פגיעה,1994010100)
+כן גורם_אפשרי(harm,attack)
+כן קשר_סיבתי(harm,attack)
+כן פעולה_של(refusal,מכבי,A,1994010101)
+כן עזרה_בגין(refusal,harm)
+כן עזרה_רפואית(refusal)
+כן רכיב_העזרה(refusal,physio)
+כן סירוב(refusal)
+כן ממצא_היקף(אסף,physio,1994010101,נהוג)
+כן פעולה_של(charge,אסף,A,1994010102)
+כן עזרה_בגין(charge,harm)
+כן עזרה_רפואית(charge)
+כן רכיב_העזרה(charge,physio)
+כן התניה(charge,fee,תשלום_נוסף)
+כן ממצא_היקף(מכבי,physio,1994010102,חריג)
+כן פעולה_של(another,אסף,A,1994010103)
+כן עזרה_בגין(another,harm)
+כן עזרה_רפואית(another)
+כן רכיב_העזרה(another,physio)
+כן סירוב(another)

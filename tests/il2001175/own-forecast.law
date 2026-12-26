@@ -1,0 +1,51 @@
+# Written by tools/cases.py from own-forecast.facts. Change that file.
+סוג אדם = A
+סוג אירוע = attack
+סוג הוראה = provision, fee
+סוג הצהרה = אין
+סוג נזק = harm
+סוג ערך_יחסי = 0
+סוג פעולה = refuse, charge, previous
+סוג רגע = 1994010100, 1994020100, 1994010200, 1994020101
+סוג שירות = physio
+סוג תנאי = extra
+סוג תקופה = period
+
+# Loss of customary coverage before a future charge or refusal takes effect
+כן התקבל_כחבר(period,A,כללית,1994010100)
+כן אירע(attack,1994010100)
+כן אופי_המעשה(attack,תקיפה_מינית)
+כן הופיע(harm,A,מחלה,1994010100)
+כן גורם_אפשרי(harm,attack)
+כן קשר_סיבתי(harm,attack)
+כן הונהגה(provision,כללית,תקנון,1994010100)
+לא סתירה_נוספת_לחוק_המקורי(provision)
+לא סתירה_נוספת_לתיקון(provision)
+כן קובעת_את_הפעולה(provision,refuse)
+כן פעולה_של(refuse,כללית,A,1994020100)
+כן עזרה_בגין(refuse,harm)
+כן רכיב_העזרה(refuse,physio)
+כן עזרה_רפואית(refuse)
+כן סירוב(refuse)
+כן בוצעה(refuse)
+כן ממצא_היקף(כללית,physio,1994010100,נהוג)
+כן ממצא_היקף(כללית,physio,1994010200,חריג)
+כן ממצא_היקף(כללית,physio,1994020100,חריג)
+
+# The same change after the prescribed act cannot erase the conflict already established
+כן הונהגה(fee,כללית,תקנון,1994010100)
+לא סתירה_נוספת_לחוק_המקורי(fee)
+לא סתירה_נוספת_לתיקון(fee)
+כן קובעת_את_הפעולה(fee,charge)
+כן פעולה_של(charge,כללית,A,1994010100)
+כן עזרה_בגין(charge,harm)
+כן רכיב_העזרה(charge,physio)
+כן עזרה_רפואית(charge)
+כן התניה(charge,extra,תשלום_נוסף)
+
+# A different, lawful step prescribed for the earlier date cannot preserve a forecast
+כן פעולה_של(previous,כללית,A,1994010100)
+כן נושא_הפעולה(previous,תנאי_חברות)
+כן הבחנה_מפלה(previous)
+לא מטעמי_מין(previous)
+כן קובעת_את_הפעולה(provision,previous)

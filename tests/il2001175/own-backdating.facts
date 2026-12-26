@@ -1,0 +1,21 @@
+## A March termination purporting to end membership in January
+כן התקבל_כחבר(period,A,כללית,1994010100)
+כן פעולה_של(march,כללית,A,1995030100)
+כן הפסקת_חברות(march,period)
+כן מחמת_בריאות_הנמען(march)
+כן בוצעה(march)
+כן מועד_הפסקה_מבוקש(march,period,1995010100)
+כן סוף_החברות(period,1995030100)
+? yes: הפסקה_למפרע(@march,@period) and הפסקה_אסורה(@march,@period)
+? yes: חבר(@A,@כללית,@1995020100) and הפרה(@march,@כללית,@A,@1995030100)
+? no: הפרה(@march,@כללית,@A,@1995010100) or חבר(@A,@כללית,@1995030101)
+
+## An independent January departure is different
+כן התקבל_כחבר(ordinary,B,כללית,1994010100)
+כן סוף_החברות(ordinary,1995010100)
+כן פעולה_של(later,כללית,B,1995030100)
+כן הפסקת_חברות(later,ordinary)
+כן מחמת_בריאות_הנמען(later)
+כן בוצעה(later)
+כן מועד_הפסקה_מבוקש(later,ordinary,1995030100)
+? no: הפסקה_למפרע(@later,@ordinary) or הפסקה_אסורה(@later,@ordinary) or חבר(@B,@כללית,@1995020100)
