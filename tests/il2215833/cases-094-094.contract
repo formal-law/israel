@@ -1,0 +1,2 @@
+define case1()
+  under "94 (disputed) Does §2(e) require the omitted rules to be posted too?" if חובה_לפרסם_סדרה(@כללי_האישור,@3)

@@ -1,0 +1,2 @@
+define case1()
+  under "Same public apartment at departure and filing. No decision-day evidence." if across some record (רשאי_המשרד_לאשר_שכירות(@שנייה,@בקשהא,@רות,@גפן)) and across some record (not (רשאי_המשרד_לאשר_שכירות(@שנייה,@בקשהא,@רות,@גפן)))

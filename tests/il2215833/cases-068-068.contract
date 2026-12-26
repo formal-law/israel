@@ -1,0 +1,2 @@
+define case1()
+  under "68 Is the Ministry obliged to approve Dana's tenancy of A merely because she qualifies and filed on time?" if not (סמכות_לאשר_שכירות(@הצעה68,@פנייה68,@דנה68,@א68,@חובה))

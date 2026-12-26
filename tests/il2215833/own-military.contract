@@ -1,0 +1,4 @@
+define case1()
+  under "Both military operations were formally notified on 8 October. Only one had the required decision." if פגיעה_בבן_משפחה(@גילה,@יואב,@1)
+define case2()
+  under "Both military operations were formally notified on 8 October. Only one had the required decision. (2)" if not (פגיעה_בבן_משפחה(@גילה,@רוני,@1))

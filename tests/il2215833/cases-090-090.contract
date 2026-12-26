@@ -1,0 +1,2 @@
+define case1()
+  under "90 Does §2(d) itself exclude Dana from eligible status for every purpose of the 1998 Act?" if not (every purpose:תכלית (סייג_למעמד_זכאי(@דנה90,@א90,@5,purpose)))

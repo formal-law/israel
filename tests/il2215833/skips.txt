@@ -1,3 +1,0 @@
-68: The interface gives power to approve but no predicate for a duty to approve.
-90: The exclusion predicate covers section 3 alone. No predicate covers exclusion for every purpose of the 1998 Act.
-94: The publication predicates treat the covered rules as a single set. They cannot test whether the separate section 2(b) rules belong to it.

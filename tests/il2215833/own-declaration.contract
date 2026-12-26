@@ -1,0 +1,6 @@
+define case1()
+  under "Evidence of force on a later day and lapse on an earlier day settle opposite ends of the interval" if פגיעה_בבן_משפחה(@רות,@דן,@1)
+define case2()
+  under "Evidence of force on a later day and lapse on an earlier day settle opposite ends of the interval (2)" if across some record (עזיבת_הזכאי(@אלון,@גפן,@2)) and across some record (not (עזיבת_הזכאי(@אלון,@גפן,@2)))
+define case3()
+  under "Evidence of force on a later day and lapse on an earlier day settle opposite ends of the interval (3)" if not (עזיבת_הזכאי(@אלון,@גפן,@3))
