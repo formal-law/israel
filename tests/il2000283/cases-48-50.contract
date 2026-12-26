@@ -1,0 +1,6 @@
+define case48()
+  under "48 (disputed) Does section 6(a) allow this waiver?" if not (רשאי_לוותר(@המפעל,@מכתב_48,@20240612))
+define case49()
+  under "49 Does section 6(b) allow this waiver?" if רשאי_לוותר(@המפעל,@מכתב_49,@20240612)
+define case50()
+  under "50 Does the employer owe the regular wage for 2024-06-13 to 2024-07-02?" if חייב_על_ויתור(@המפעל,@אפרת_50,@ויתור_50,@20240702)

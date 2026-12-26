@@ -1,0 +1,4 @@
+define case46()
+  under "46 Did the employer act as the law allows?" if רשאי_לוותר(@המפעל,@מכתב_46,@20240602) and not חייב_על_ויתור(@המפעל,@אפרת_46,@ויתור_46,@20240703)
+define case47()
+  under "47 Did the employer act as the law allows?" if not (רשאי_לוותר(@המפעל,@מכתב_47,@20240602) and not חייב_על_ויתור(@המפעל,@אפרת_47,@ויתור_47,@20240703))

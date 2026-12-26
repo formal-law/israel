@@ -1,0 +1,4 @@
+define courts1()
+  under "9 A regional labour court, another court, and a claim under another law" if not אינו_מוסמך_לדון(@בית_הדין,@תביעה) and מוסמך_לדון(@בית_הדין,@תביעה) and אינו_מוסמך_לדון(@בית_משפט,@תביעה) and not אינו_מוסמך_לדון(@בית_משפט,@אחרת) and not מוסמך_לדון(@בית_הדין,@אחרת)
+define courts2()
+  under "12 A right from elsewhere is the right of that employee" if הזכות_נשמרת(@נועה,@הודעה_ארוכה) and not הזכות_נשמרת(@דנה,@הודעה_ארוכה)

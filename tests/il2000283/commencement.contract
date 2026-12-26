@@ -1,0 +1,6 @@
+define commencement1()
+  under "15 A short notice before commencement and the end after it" if חייב_פיצוי(@המפעל,@דנה,@ע1,@20010610) and not חסר_חודש_הודעה(@ע1,@פיטורים)
+define commencement2()
+  under "8(a) The last day of work before commencement and the end after it" if חייב_לתת_אישור(@המפעל,@נועה,@ע2,@20010630)
+define commencement3()
+  under "8(a) An employment that ended before commencement" if not חייב_לתת_אישור(@המפעל,@רון,@ע3,@20010630)

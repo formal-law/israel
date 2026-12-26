@@ -1,0 +1,6 @@
+define case3()
+  under "3 Is the notice long enough?" if not (ארוכה_דיה(@מכתב_3,@עבודת_נעם_3,@פיטורים))
+define case4()
+  under "4 Is Noam entitled to 22.5 days?" if not (תקופת_הודעה(@עבודת_נעם_4,@פיטורים,@20241001,@45))
+define case5()
+  under "5 Does the employer owe a full month's wage in place of notice?" if not (חייב_פיצוי(@המפעל,@תמר_5,@עבודת_תמר_5,@20241231) and סכום_הפיצוי(@עבודת_תמר_5,@פיטורים,@9000))

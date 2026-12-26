@@ -1,0 +1,4 @@
+define case23()
+  under "23 Is a full month's wage due in place of notice?" if חייב_פיצוי(@המפעל,@ענבל_23,@עבודת_ענבל_23,@20240701) and חסר_חודש_הודעה(@עבודת_ענבל_23,@פיטורים)
+define case24()
+  under "24 Is a full month's wage due in place of notice?" if not (חייב_פיצוי(@המפעל,@ענבל_24,@עבודת_ענבל_24,@20240701) and חסר_חודש_הודעה(@עבודת_ענבל_24,@פיטורים))

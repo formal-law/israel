@@ -1,0 +1,4 @@
+define exemptions1()
+  under "10(2) No severance pay under section 16" if not חייב_פיצוי(@המפעל,@דנה,@ע1,@20140601) and not פטור_מהודעה(@ע1,@התפטרות,@20140601)
+define exemptions2()
+  under "10(1),10(2) Special circumstances and a dismissal, and no right to severance pay and a resignation" if חייב_פיצוי(@המפעל,@נועה,@ע2,@20140601) and חייב_פיצוי(@רון,@המפעל,@ע3,@20140601)

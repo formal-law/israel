@@ -1,0 +1,6 @@
+define case20()
+  under "20 Is Ronen owed a full month's wage in place of notice?" if not (חייב_פיצוי(@המפעל,@רונן_20,@עבודת_רונן_20,@20241231) and חסר_חודש_הודעה(@עבודת_רונן_20,@פיטורים))
+define case21()
+  under "21 Is Ronen owed a full month's wage in place of notice?" if חייב_פיצוי(@המפעל,@רונן_21,@עבודת_רונן_21,@20250101) and חסר_חודש_הודעה(@עבודת_רונן_21,@פיטורים)
+define case22()
+  under "22 (disputed) Does the employer owe 17 × 400 = 6,800?" if not (חייב_פיצוי(@המפעל,@מאיה_22,@עבודת_מאיה_22,@20240701) and סכום_הפיצוי(@עבודת_מאיה_22,@פיטורים,@680000))

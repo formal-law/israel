@@ -1,0 +1,2 @@
+define case73()
+  under "73 (disputed) Has the employer committed the offence of section 8(b)?" if עבירה_על_אי_מתן_אישור(@המפעל,@עבודת_זיו_73,@20240731)

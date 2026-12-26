@@ -1,0 +1,4 @@
+define unknown_wage1()
+  under "7(a) Paid, and the wage is unknown" if חייב_פיצוי(@המפעל,@רון,@ע3,@20130801) and across some record (חייב_פיצוי(@המפעל,@רון,@ע3,@20130802)) and across some record (not חייב_פיצוי(@המפעל,@רון,@ע3,@20130802))
+define unknown_wage2()
+  under "2(c) A letter of which nobody says whether it is dated" if across some record (חייב_פיצוי(@המפעל,@גיל,@ע4,@20130801)) and across some record (not חייב_פיצוי(@המפעל,@גיל,@ע4,@20130801))

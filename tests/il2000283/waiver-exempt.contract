@@ -1,0 +1,2 @@
+define waiver_exempt1()
+  under "6(a),10(2) An employer who is released, and a waiver by somebody else" if not רשאי_לוותר(@המפעל,@מ1,@20140601) and not חייב_על_ויתור(@המפעל,@דנה,@ו1,@20140701) and רשאי_לוותר(@המפעל,@מ2,@20140601) and not חייב_על_ויתור(@המפעל,@נועה,@ו2,@20140701)

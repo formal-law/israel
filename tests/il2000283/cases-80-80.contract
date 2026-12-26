@@ -1,0 +1,2 @@
+define case80()
+  under "80 (disputed) Is Ruth liable under section 8(c)?" if מחצית_הקנס_לפי_סעיף_61א1_לחוק_העונשין(@רות_80,@החברה_80,@20240630)

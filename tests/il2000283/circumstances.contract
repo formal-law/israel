@@ -1,0 +1,4 @@
+define circumstances1()
+  under "10(1) A regulation made after the wish to resign" if חייב_להודיע(@דנה,@המפעל,@ע1,@התפטרות,@20140601) and פטור_מהודעה(@ע1,@התפטרות,@20140620)
+define circumstances2()
+  under "10(1),6(b) A regulation made after the employer released the employee" if חייב_על_ויתור(@המפעל,@נועה,@ו2,@20140701) and סכום_על_ויתור(@ו2,@9000)

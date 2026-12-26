@@ -1,0 +1,4 @@
+define payments1()
+  under "7(a) A debt with half an agora paid in full" if חייב_פיצוי(@המפעל,@דנה,@ע1,@20130801) and not חייב_פיצוי(@המפעל,@דנה,@ע1,@20130802) and חסר_סכום_הפיצוי(@ע1)
+define payments2()
+  under "7(a) Part of the debt paid" if חייב_פיצוי(@המפעל,@נועה,@ע2,@20130802) and סכום_הפיצוי(@ע2,@פיטורים,@9000)

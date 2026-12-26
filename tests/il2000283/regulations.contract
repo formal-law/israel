@@ -1,0 +1,4 @@
+define regulations1()
+  under "13(b) A regulation that was replaced by another" if not חייב_פיצוי(@המפעל,@דנה,@עבודת_דנה,@20140615) and ארוכה_דיה(@מכתב,@עבודת_דנה,@פיטורים) and not תקופת_הודעה(@עבודת_דנה,@פיטורים,@20140601,@14)
+define regulations2()
+  under "13(b) A regulation that was repealed" if תקופת_הודעה(@עבודת_יונה,@פיטורים,@20140601,@14) and נדרש_חודש_הודעה(@עבודת_יונה,@פיטורים,@20140615)

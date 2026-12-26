@@ -1,0 +1,4 @@
+define case27()
+  under "27 (undecided) Is the notice long enough?" if across some record (ארוכה_דיה(@מכתב_27,@עבודת_הילה_27,@פיטורים)) and across some record (not (ארוכה_דיה(@מכתב_27,@עבודת_הילה_27,@פיטורים)))
+define case28()
+  under "28 Is a full month's wage due in place of notice?" if חייב_פיצוי(@המפעל,@הילה_28,@עבודת_הילה_28,@20240701) and חסר_חודש_הודעה(@עבודת_הילה_28,@פיטורים)

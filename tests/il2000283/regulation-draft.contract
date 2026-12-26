@@ -1,0 +1,2 @@
+define regulation_draft1()
+  under "13(b) A later regulation without the consultation replaces nothing" if תקופת_הודעה(@ע1,@פיטורים,@20140601,@14) and not תקופת_הודעה(@ע1,@פיטורים,@20140601,@28) and נדרש_חודש_הודעה(@ע1,@התפטרות,@20140601)

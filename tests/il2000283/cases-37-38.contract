@@ -1,0 +1,4 @@
+define case37()
+  under "37 Does the employer owe Yosef a month's wage in place of notice?" if חייב_פיצוי(@המפעל,@יוסף_37,@עבודת_יוסף_37,@20240702) and חסר_חודש_הודעה(@עבודת_יוסף_37,@פיטורים)
+define case38()
+  under "38 (disputed) Does the employer owe wages in place of notice?" if not (חייב_פיצוי(@המפעל,@קרן_38,@עבודת_קרן_38,@20240630))

@@ -1,0 +1,4 @@
+define case76()
+  under "76 Is Ruth liable to the same fine as the company?" if not (קנס_לפי_סעיף_61א1_לחוק_העונשין(@החברה_76,@עבודת_זיו_76,@20240630) and קנס_לפי_סעיף_61א1_לחוק_העונשין(@רות_76,@עבודת_זיו_76,@20240630))
+define case77()
+  under "77 If the court finds that this was all that could be done, did Ruth breach the duty?" if not (חזקה_שהפר_חובת_פיקוח(@רות_77,@החברה_77,@עבודת_זיו_77,@20240630))

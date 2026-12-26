@@ -1,0 +1,4 @@
+define case7()
+  under "7 Is the notice long enough for both?" if ארוכה_דיה(@מכתב_לאבנר_7,@עבודת_אבנר_7,@פיטורים) and ארוכה_דיה(@מכתב_לרבקה_7,@עבודת_רבקה_7,@פיטורים)
+define case8()
+  under "8 (disputed) Does the employer owe wages in place of notice?" if not (חייב_פיצוי(@המפעל,@גיל_8,@עבודת_גיל_8,@20240317))
