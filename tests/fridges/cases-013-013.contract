@@ -1,0 +1,2 @@
+define case1()
+  under "13 Does Ada violate the Act by giving the refrigerator to Ben?" if העברה_אסורה(@עדה13,@בן13,@יחידה13,@1302)

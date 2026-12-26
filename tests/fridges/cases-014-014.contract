@@ -1,0 +1,2 @@
+define case1()
+  under "14 Does Ben violate the Act by receiving and keeping the refrigerator?" if not (הפר_את_החוק(@בן14,@ייצור,@יחידה14,@1402) or הפר_את_החוק(@בן14,@העברה,@יחידה14,@1402) or הפר_את_החוק(@בן14,@הפקרה,@יחידה14,@1402) or הפר_את_החוק(@בן14,@הזנחה,@יחידה14,@1402))

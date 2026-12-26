@@ -1,0 +1,4 @@
+define case1()
+  under "7 Does Ada violate the Act by manufacturing it?" if not (הפר_את_החוק(@עדה7,@ייצור,@יחידה7,@701))
+define case2()
+  under "8 Does Ada violate the Act by manufacturing it?" if הפר_את_החוק(@עדה8,@ייצור,@יחידה8,@801)

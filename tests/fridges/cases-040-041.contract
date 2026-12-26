@@ -1,0 +1,4 @@
+define case1()
+  under "40 Does the Act put this minister in charge of its implementation?" if ממונה_על_ביצוע(@שר_המסחר_והתעשיה,@4001)
+define case2()
+  under "41 Does the Act empower this minister to make those regulations?" if רשאי_להתקין_תקנות(@שר_המסחר_והתעשיה,@פתיחהמבפנים41,@4101)

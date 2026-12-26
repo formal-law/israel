@@ -1,0 +1,2 @@
+define case1()
+  under "25 Does Ben violate the Act by abandoning it?" if הפר_את_החוק(@בן25,@הפקרה,@יחידה25,@2501)

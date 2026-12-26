@@ -1,0 +1,4 @@
+define case1()
+  under "37 Is a fine of 500 liras an available penalty for Ben's neglect?" if חלופת_עונש(@בן37,@הזנחה,@יחידה37,@3701,@0,@500)
+define case2()
+  under "38 Does the Act require Ben to receive both six months' imprisonment and a fine of 500 liras for this act?" if not (חלופת_עונש(@בן38,@הזנחה,@יחידה38,@3801,@6,@500) and not חלופת_עונש(@בן38,@הזנחה,@יחידה38,@3801,@6,@0) and not חלופת_עונש(@בן38,@הזנחה,@יחידה38,@3801,@0,@500) and not חלופת_עונש(@בן38,@הזנחה,@יחידה38,@3801,@0,@0))

@@ -1,0 +1,2 @@
+define case1()
+  under "10 Does Ada violate the Act by manufacturing the refrigerator?" if not (הפר_את_החוק(@עדה10,@ייצור,@יחידה10,@1002))

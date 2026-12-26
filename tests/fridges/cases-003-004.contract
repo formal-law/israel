@@ -1,0 +1,4 @@
+define case1()
+  under "3 Is the cabinet a refrigerator under the Act?" if not (מקרר(@ארון3,@301))
+define case2()
+  under "4 Is the machine a refrigerator under the Act?" if not (מקרר(@מכונה4,@401))

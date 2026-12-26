@@ -1,0 +1,4 @@
+define case1()
+  under "15 Does Ada violate the Act by moving it?" if not (הפר_את_החוק(@עדה15,@ייצור,@יחידה15,@1501) or הפר_את_החוק(@עדה15,@העברה,@יחידה15,@1501) or הפר_את_החוק(@עדה15,@הפקרה,@יחידה15,@1501) or הפר_את_החוק(@עדה15,@הזנחה,@יחידה15,@1501))
+define case2()
+  under "16 (disputed) Does Ada violate the Act by lending it to Ben?" if העברה_אסורה(@עדה16,@בן16,@יחידה16,@1601)

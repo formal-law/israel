@@ -1,0 +1,4 @@
+define case1()
+  under "35 Is six months' imprisonment an available penalty for Ada's manufacture?" if חלופת_עונש(@עדה35,@ייצור,@יחידה35,@3501,@6,@0)
+define case2()
+  under "36 Is six months' imprisonment an available penalty for Ada's manufacture?" if not (חלופת_עונש(@עדה36,@ייצור,@יחידה36,@3601,@6,@0))

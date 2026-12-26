@@ -1,0 +1,4 @@
+define case1()
+  under "17 Does Ada violate the Act by transferring it?" if העברה_אסורה(@עדה17,@בן17,@יחידה17,@1701)
+define case2()
+  under "18 Does Ada violate the Act by transferring it?" if across some record (העברה_אסורה(@עדה18,@בן18,@יחידה18,@1801)) and across some record (not (העברה_אסורה(@עדה18,@בן18,@יחידה18,@1801)))

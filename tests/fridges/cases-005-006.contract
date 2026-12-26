@@ -1,0 +1,4 @@
+define case1()
+  under "5 Is the cabinet a refrigerator under the Act while the worker loads it?" if מקרר(@ארון5,@501)
+define case2()
+  under "6 Is the cabinet a refrigerator under the Act?" if across some record (מקרר(@ארון6,@601)) and across some record (not (מקרר(@ארון6,@601)))

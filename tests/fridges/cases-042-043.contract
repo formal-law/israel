@@ -1,0 +1,4 @@
+define case1()
+  under "42 Does the Act empower this minister to make those regulations?" if not (רשאי_להתקין_תקנות(@שר_אחר,@פתיחהמבפנים42,@4201))
+define case2()
+  under "43 Does the Act empower this minister to make those regulations?" if not (רשאי_להתקין_תקנות(@שר_המסחר_והתעשיה,@מחיריכרטיסים43,@4301))

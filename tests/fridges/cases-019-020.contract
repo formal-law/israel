@@ -1,0 +1,4 @@
+define case1()
+  under "19 Does Ada violate the Act by transferring it?" if העברה_אסורה(@עדה19,@בן19,@יחידה19,@1901)
+define case2()
+  under "20 Does Ada violate the Act by transferring it?" if העברה_אסורה(@עדה20,@בן20,@יחידה20,@2001)

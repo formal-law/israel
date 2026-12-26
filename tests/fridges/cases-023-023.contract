@@ -1,0 +1,2 @@
+define case1()
+  under "23 Does Ada violate the Act by transferring the blue unit?" if העברה_אסורה(@עדה23,@בן23,@כחולה23,@2301)

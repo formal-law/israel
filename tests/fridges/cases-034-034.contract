@@ -1,0 +1,2 @@
+define case1()
+  under "34 Does Ben violate the Act by leaving it there?" if across some record (הפר_את_החוק(@בן34,@הזנחה,@יחידה34,@3401)) and across some record (not (הפר_את_החוק(@בן34,@הזנחה,@יחידה34,@3401)))

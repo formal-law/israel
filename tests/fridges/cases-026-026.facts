@@ -1,0 +1,10 @@
+# 26
+# The refrigerator retains the stated default enclosure classification. Door changes are separate.
+# Both events occur at the same instant.
+כן יום_המועד(2601,19650801)
+כן מיתקן_סגור(יחידה26,2601)
+כן משמש_להחסנה(יחידה26,2601)
+כן ההחסנה_לשם_קירור(יחידה26,2601)
+כן הוריד_דלת(בן26,יחידה26,דלת26,2601)
+כן הפקיר(בן26,יחידה26,2601)
+? הפר_את_החוק(@בן26,@הפקרה,@יחידה26,@2601)
