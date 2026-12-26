@@ -1,0 +1,8 @@
+define case1()
+  under "Leave suspension and distinct sixty-day clock" if השעיית_מניין(@א,@חופשה,@מקורית,@2026040100) and not השעיית_מניין(@ב,@חופשה,@מקורית,@2026040100)
+define case2()
+  under "Leave suspension and distinct sixty-day clock (2)" if השר_רשאי_להתיר_פיטורים(@בקשה,@א,@חופשה,@מקורית,@20260402,@2026040200)
+define case3()
+  under "Leave suspension and distinct sixty-day clock (3)" if not (השר_רשאי_להתיר_פיטורים(@בקשה,@א,@חופשה,@מקורית,@20260401,@2026040100))
+define case4()
+  under "Absence classification does not cancel an external protection" if אין_פגיעה_בהיקף_או_בהכנסה_לפי_9א(@לי,@נמל,@מקורית,@20260301,@2026040100) and נשמר_האיסור_מפני_גריעה_בסעיף_3(@לי,@נמל,@משפחות_שכולות,@20260301)

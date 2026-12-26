@@ -1,0 +1,8 @@
+define case1()
+  under "Reopening the original period requires a valid order" if רשאי_להאריך(@האוצר,@תקין,@2026041301) and not רשאי_להאריך(@האוצר,@ארוך,@2026041301)
+define case2()
+  under "Reopening the original period requires a valid order (2)" if בתקופה_הקובעת(@מקורית,@20260514,@2026041301) and not בתקופה_הקובעת(@מקורית,@20260514,@2026041300)
+define case3()
+  under "Distinct exhaustion grounds" if הארכת_תשלום(@לי,@מקורית,@20260514,@2026051500) and הארכת_תשלום(@דן,@מקורית,@20260514,@2026051500)
+define case4()
+  under "Distinct exhaustion grounds (2)" if not (הארכת_תשלום(@דן,@מקורית,@20260515,@2026051500) or מיצוי_מתאים(@לי,@ב,@מקורית,@20260514,@2026051500))

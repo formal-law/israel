@@ -1,0 +1,8 @@
+define case1()
+  under "Simultaneous transmissions of the same programme on each side of the switch" if not (נדרשת_רשות_משדר(@רון,@מוקדם,@כבל) or הפרת_הסכמה(@רון,@מאוחר,@רשת))
+define case2()
+  under "Simultaneous transmissions of the same programme on each side of the switch (2)" if נדרשת_רשות_משדר(@רון,@מאוחר,@רשת) and שידור_מוגן(@רון,@מוקדם,@2028072702) and שידור_מוגן(@רון,@מוקדם,@2028072802)
+define case3()
+  under "New duty and delayed paragraph" if not (העברת_חובה(@א,@מוקדם) or העברת_חובה(@ג,@מוקדם))
+define case4()
+  under "New duty and delayed paragraph (2)" if העברת_חובה(@ב,@מוקדם) and העברת_חובה(@ד,@מוקדם)

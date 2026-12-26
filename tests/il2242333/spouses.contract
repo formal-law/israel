@@ -1,0 +1,4 @@
+define case1()
+  under "The ninety-day threshold and a later recognition for the same injury" if אכשרה_מקוצרת(@לי,@א,@מקורית,@2026033101) and not אכשרה_מקוצרת(@דן,@ב,@מקורית,@2026033101)
+define case2()
+  under "The ninety-day threshold and a later recognition for the same injury (2)" if פצוע(@אור,@2026033102) and אכשרה_מקוצרת(@דן,@ב,@מקורית,@2026033102)

@@ -1,19 +1,26 @@
-First reading of פקודת המדידות
+# Surveys Ordinance
 
-https://fs.knesset.gov.il/5/law/5_lsr_210391.PDF
-https://olaw.org.il/laws/law-0423.pdf
-Gazette pages checked: issue 423 pp. 80–81 §§1, 2, 5, 6 rendered archive scan, compared with text extraction.
-Consolidation from https://he.wikisource.org/w/index.php?oldid=2934807 (CC BY-SA 4.0). Schedule entry 5. Printed district functions pass to ministerial appointees after thirty days, subject to the Interior consent exception and §5 savings. Institutional labels in the historical text are read through that transfer.
+First approximation by a language model. Author checks only, no lawyer has reviewed it. At `1a55bdb5` refrigerator safety informed placement, later acts and changes of ownership. Military rescue informed matching actors, versions and decisions over time. Both examples had two clean model readings and no legal review.
 
-Earlier publication links not separately reconstructed. Their operative wording follows the pinned consolidation, not a fresh edition of each earlier text.
+## Sources and limits
 
-- 6002/2001785 1933-12-31 ב' - קלו p. 1368 החוק המקורי https://fs.knesset.gov.il/0/law/0_lsr_563611.PDF
-- 6002/2068754 1934-09-27 תוס' 1 - 468 p. 224 מתקן 
-- 6002/2068756 1934-09-27 תוס' 1 - 468 p. 198 מתקן https://fs.knesset.gov.il/0/law/0_lsr_560895.PDF
-- 6002/2069458 1946-02-05 תוס' 1 - 1472 p. 4 מתקן https://fs.knesset.gov.il/0/law/0_lsr_562221.PDF
+[Gazette 423 pp. 80–81](https://fs.knesset.gov.il/5/law/5_lsr_210391.PDF), [rendered scan](https://olaw.org.il/laws/law-0423.pdf). The earlier comparison used §§1, 2, 5, 6 and schedule entry 5. The [pinned consolidation](https://he.wikisource.org/w/index.php?oldid=2934807) is CC BY-SA 4.0. Historical offices and fines in pounds remain. The survey director's title changed in KT 5758 p. 653.
 
-### Model
+Earlier sources remain outside separate reconstruction. They include [6002/2001785](https://fs.knesset.gov.il/0/law/0_lsr_563611.PDF), 31 December 1933, part B chapter 136 p. 1368, amendments 6002/2068754 p. 224 and [6002/2068756](https://fs.knesset.gov.il/0/law/0_lsr_560895.PDF) p. 198 of supplement 1 issue 468 on 27 September 1934 and [6002/2069458](https://fs.knesset.gov.il/0/law/0_lsr_562221.PDF), supplement 1 issue 1472 p. 4 on 5 February 1946. Use 12 June 1953 (register 148382) as a provisional anchor for the consolidated substantive rules. Earlier applicability requires evidence of matching wording. Earlier grants and survey work can still be recorded.
 
-A survey has a parcel and purpose. A plan has a preparer, signer and possible certifier. A complaint and opportunity to respond relate to the same licence. A mark remains tied to its parcel. Transfer days run from 2 April 1964. Test refusal of a borrowed signature, open signature evidence, judicial exception and 24-hour notice. Historical fine amounts and institutional titles are retained. Survey director title change noted in KT 5758 p.653. Fee schedule repealed per KT 5727.
+## Reading and record
 
-Mutation check in a temporary copy changed `חתם(א,ת)` to `קיים ב:אדם (חתם(ב,ת))`. Contract `wrongSigner` failed as expected.
+Record YYYYMMDDhhmm moments and list their calendar dates. Use fresh identifiers per licence, disciplinary ground, transaction, receipt, notice of entry, written demand and damage. Closed lists are complete, with variable rows for contested events. Supply current roles, appointments, powers and delegated scope for the relevant place. Open evidence includes notice adequacy, fault in restoring marks and sufficient cause in court.
+
+- §§1–4 identify the ordinance, surveyor and land including attached structures. Evaluate practice, grant and discipline separately from effective grants and orders. Read culpability across defective work and permit regulation breaches and convictions involving moral turpitude independently. Publication, return and ordered refunds have separate completion events. Receipt identifies the payment for the defective survey, plan or diagram. Amounts and partial refunds are outside scope.
+- §§5–7 require one qualified preparer and signer, or a certified copy traceable to that source. A court may admit a non-surveyor's map on sufficient cause. Registration remains barred. The per-transaction fine and wage claim bar are separate. The immediate return duty precedes the fine after day 14. The professional rulemaking power covers each listed subject.
+- §§8–10 cover public surveys including earlier departmental work. Enter the department's undertaking and any effective declaration, the intended visits and each assignment. The safe harbour counts 24 hours by local clock without clock changes. Other adequate notice can suffice. The general passage power within Part C carries a least-inconvenience duty.
+- §11 distinguishes recipient classes, authority, service and compliance. Assume 30 full days after 2 April 1964, transferring powers on 3 May. A ministerial employee appointment and the alternative Interior-consented designation are separate. The old officer's prior valid order survives. The amendment's §5 protection is also tested for otherwise qualifying earlier orders of the substitute. Other saved acts, disputed authority, assessed compensation and labour amounts need external evidence. Government tree compensation, assessment, final judicial determination and labour recovery have separate conditions.
+- §§12–15 distinguish wilful damage, custody of marks, protection on exposure, noncompliance and obstruction. Supply current responsible parties, actual failures, restoration evidence and any residual breaches without a special penalty. The district notice recipient is independently queryable. Costs are categories and stated penalty alternatives are exposure only. The model does not select sentences, compute damages or adjudicate overlapping charges.
+- §§16–18 cover fee and deposit rulemaking and tax recovery of outstanding charges for requested work. Supply assessments under applicable rules. §18 and the 1946 fee schedule are repealed, the latter per KT 5727. Earlier schedule amounts and replacement dates remain outside scope.
+
+## Questions for review
+
+- §§2–3, 6. A holder of a predecessor licence meets the surveyor definition. The draft requires a current-ordinance licence for §3 practice but reads §6's general licence language as including predecessor grants. A uniform continuity reading would also permit practice. Check the transitional source for old licence holders.
+- §§8, 10. A private surveyor is assigned a purely private survey. The draft confines passage to Part C's public surveys. “Any surveyor” and “any land” might support independent passage authority. [maps.facts](maps.facts) gives the public control.
+- §11(4)–(6). An owner loses an uprooted pine. The draft applies the specific exclusion to a landowner or holder while preserving compensation for a fruit tree. A broader reading would compensate any tree loss. Compare [land.facts](land.facts). Other compensation schemes need their own exclusion language.

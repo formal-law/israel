@@ -1,0 +1,8 @@
+define case1()
+  under "Employee-initiated ten-day leave, three complete preceding months" if זכאי_למענק_מיוחד(@גל,@מקורית,@2026040100) and הפסקת_העסקה(@חופשה,@מקורית,@2026040100)
+define case2()
+  under "Employee-initiated ten-day leave, three complete preceding months (2)" if תעריף_יומי_באגורות(@120000,@1000) and תעריף_יומי_באגורות(@2000000,@13700) and not תעריף_יומי_באגורות(@2000000,@1000)
+define case3()
+  under "Employee-initiated ten-day leave, three complete preceding months (3)" if ימי_מענק(@גל,@מקורית,@2026040100,@3) and סכום_המענק_באגורות(@גל,@מקורית,@2026040100,@41100)
+define case4()
+  under "Employee-initiated ten-day leave, three complete preceding months (4)" if not (סכום_המענק_באגורות(@גל,@מקורית,@2026040100,@13700))
