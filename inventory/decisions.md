@@ -190,6 +190,16 @@ A language model checked four earlier drafts with five records and 27 questions.
 
 All 45 questions in six records passed after revision. The replay added late decisions, a late payment notice, action on the vacancy, a meeting and notice to the wrong office. These checks cover only the selected examples.
 
+### A wider screen for missing duties
+
+A language model screened the latest drafts of 209 earlier titles. No lawyer reviewed these readings. The screen traced a date in a duty question to the same date on an event, directly or through up to two intermediate rules. It flagged 68 candidates in 45 titles after setting aside ambiguous dates, weak wording and possible separate tracking.
+
+Excluding prior targets left 64 candidates. Six titles received a closer reading. The [Interpretation Law](../tests/interpretation/changes.facts) already has a separate 30-day publication window. Five records gave nine unexpected answers among 26 questions about eight rules. Duties disappeared without performance after [municipal adoption](../tests/il2000822/adoption.facts), [cabinet decisions](../tests/il2073356/notices.facts), [a roster change](../tests/il2000785/notices.facts), [discovery of a conflict](../tests/il2228204/notice.facts) and [appointments](../tests/trusts/appointments.facts). The screen left 55 candidates for separate review.
+
+All 43 replay questions matched the revised drafts’ stated readings. The replay separated publication channels, decisions, offices and delivery dates. Whether a new chair changes the recipient remains a distinct question.
+
+Keep the original event date for deadlines. Ask again one instant later without performance. Complete only one duty for one recipient and check what remains outstanding.
+
 ### Earlier events and later decisions
 
 A language model varied the linked controls and ran 119 engine questions across 20 records in
@@ -237,6 +247,11 @@ These targeted examples cannot estimate accuracy across the lawbook.
 | [Beverage deposits, §§6, 7 and 22 only](../tests/il2000493/REVIEW.md) | 13 | 1 | 32 | 12 | 1 |
 | [Daily meal for pupils](../tests/il2000105/REVIEW.md) | 15 | 1 | 48 | 14 | 7 |
 | [Family courts](../tests/il2000119/REVIEW.md) | 31 | 11 | 36 | 13 | 4 |
+| [Condominium earthquake strengthening](../tests/il2000415/REVIEW.md) | 22 | 7 | 52 | 20 | 3 |
+
+The condominium replay cleared 17 differences. Two remaining questions concerned a report
+about one owner. Naming the beneficiary gives no list of recipients. The [delivery controls](../tests/il2000415/REVIEW.md#focused-blind-replay)
+check who actually received the report. The third difference concerns disclosure before signing.
 
 In the family courts sample, ten differences cleared, three persisted and one new answer
 remained open. Supplying evidence of attendance at the relevant referral and of the absence
