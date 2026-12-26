@@ -1,0 +1,8 @@
+define case1()
+  under "Relative moments on one illustrative vote day, then receipts either side of it" if not (לאחר_קבלת_החוק(@לפני) or לאחר_קבלת_החוק(@יחד))
+define case2()
+  under "Relative moments on one illustrative vote day, then receipts either side of it (2)" if לאחר_קבלת_החוק(@אחרי) and בתקופת_תחולה(@אחרי,@19900601)
+define case3()
+  under "Relative moments on one illustrative vote day, then receipts either side of it (3)" if לאחר_קבלת_החוק(@מחר) and not לאחר_קבלת_החוק(@אתמול)
+define case4()
+  under "Relative moments on one illustrative vote day, then receipts either side of it (4)" if across some record (לאחר_קבלת_החוק(@בלי)) and across some record (not (לאחר_קבלת_החוק(@בלי)))

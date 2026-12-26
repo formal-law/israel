@@ -1,0 +1,2 @@
+define case1()
+  under "59 Does section 5 bar application of those regulations to Dana on the other flat?" if סייג_לבקשת_פחת(@בקשה59,@דנה59,@אחרת59,@2007,@20071231)

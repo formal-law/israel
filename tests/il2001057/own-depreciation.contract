@@ -1,0 +1,8 @@
+define case1()
+  under "Benefit predates only the second request, and belongs to one of two landlords" if פטור_חיובי(@רות,@200701,@20070131) and not סייג_לבקשת_פחת(@ראשונה,@רות,@דירה,@2007,@20070131)
+define case2()
+  under "Benefit predates only the second request, and belongs to one of two landlords (2)" if תקנות_הפחת_אינן_חלות(@רות,@20070201) and not סייג_לבקשת_פחת(@שניה,@רות,@אחרת,@2007,@20070201)
+define case3()
+  under "Benefit predates only the second request, and belongs to one of two landlords (3)" if סייג_לבקשת_פחת(@שניה,@רות,@אחרת,@2007,@20070202)
+define case4()
+  under "Benefit predates only the second request, and belongs to one of two landlords (4)" if not (סייג_לבקשת_פחת(@שלישית,@דן,@אחרת,@2007,@20070202) or סייג_לבקשת_פחת(@שניה,@רות,@דירה,@2007,@20070202))

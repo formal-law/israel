@@ -1,4 +1,4 @@
 define case1()
-  under "57 Does section 5 bar application of those regulations to Dana?" if תקנות_הפחת_אינן_חלות(@דנה57,@20071231)
+  under "57 Does section 5 bar application of those regulations to Dana?" if סייג_לבקשת_פחת(@בקשה57,@דנה57,@דירה57,@2007,@20071231)
 define case2()
-  under "58 Does section 5 bar application of those regulations to Dana?" if not (תקנות_הפחת_אינן_חלות(@דנה58,@20071231))
+  under "58 Does section 5 bar application of those regulations to Dana?" if not (סייג_לבקשת_פחת(@בקשה58,@דנה58,@דירה58,@2007,@20071231))

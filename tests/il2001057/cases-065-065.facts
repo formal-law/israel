@@ -1,6 +1,8 @@
 # 65
 # Assess at the end of 2007. Use the start of each lease as the signature date if unspecified.
 כן תיאום_לפי_120ב(2007,4200)
+# Moments on the vote day use an ordinal scale shared by these situations.
+כן הצבעה_בכנסת(19900601,2)
 כן יחיד(דנה65)
 # Use 1 June 1990 as a placeholder for the unspecified vote day. The order within the day is given separately.
 כן יחיד(דייר65)
@@ -19,5 +21,6 @@
 כן מאשר_בלעדיות_השימוש_למגורים(כתב65,שכירות65)
 כן התקבל(תקבול65,שכירות65,19900601)
 כן סכום_התקבול(תקבול65,3000)
-משתנה התקבל_אחרי_ההצבעה_בכנסת(תקבול65) = after65
+משתנה רגע_התקבול(תקבול65,1) = earlier65
+משתנה רגע_התקבול(תקבול65,3) = אינו earlier65
 ? בתקופת_תחולה(@תקבול65,@20071231)

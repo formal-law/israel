@@ -1,0 +1,6 @@
+define case1()
+  under "Body landlord with certified defined rent" if דמי_שכירות(@א) and מסמך_בידי_המשכיר(@א,@20070131)
+define case2()
+  under "Body landlord with certified defined rent (2)" if not (השכרה_בחשבון(@ועד,@א) or חלק_בהכנסה(@ועד,@א,@20070131))
+define case3()
+  under "Body landlord with certified defined rent (3)" if not (פטור_חיובי(@ועד,@200701,@20070131) or סכום_מכוסה(@ועד,@200701,@20070131,@4000))

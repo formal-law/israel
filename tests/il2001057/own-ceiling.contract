@@ -1,0 +1,8 @@
+define case1()
+  under "A documented 4200, then family receipts crossing the limit" if סכום_מכוסה(@רות,@200701,@20070101,@4200)
+define case2()
+  under "A documented 4200, then family receipts crossing the limit (2)" if סכום_מכוסה(@רות,@200701,@20070102,@4100) and not סכום_מכוסה(@רות,@200701,@20070102,@4200)
+define case3()
+  under "A documented 4200, then family receipts crossing the limit (3)" if not (סכום_מכוסה(@רות,@200701,@20070131,@4100))
+define case4()
+  under "A documented 4200, then family receipts crossing the limit (4)" if סכום_הפטור_השנתי(@רות,@2007,@20070131,@4000)

@@ -1,0 +1,2 @@
+define case1()
+  under "56 Is all 4,300 exempt under section 2(a)?" if across some record (מלוא_הפטור_השנתי(@דנה56,@2007,@20071231)) and across some record (not (מלוא_הפטור_השנתי(@דנה56,@2007,@20071231)))

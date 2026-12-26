@@ -1,0 +1,8 @@
+define case1()
+  under "Two possible yearly caps supplied" if not (תקרה_מתואמת(@A,@200801,@20081231,@5000))
+define case2()
+  under "Two possible yearly caps supplied (2)" if not (חריגה_בחודש(@A,@200801,@20081231) and בגבול_הפטור(@A,@200801,@20081231,@4000))
+define case3()
+  under "Two possible yearly caps supplied (3)" if across some record (חריגה_בחודש(@A,@200801,@20081231)) and across some record (not (חריגה_בחודש(@A,@200801,@20081231)))
+define case4()
+  under "Two possible yearly caps supplied (4)" if תקרה_מתואמת(@A,@200801,@20081231,@3800) or תקרה_לחודש(@200801,@4100)

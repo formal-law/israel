@@ -1,0 +1,2 @@
+define case1()
+  under "36 (disputed) Is exactly 6,400 of the year's 8,000 exempt under section 2?" if סכום_הפטור_השנתי(@דנה36,@2007,@20071231,@6400)

@@ -1,0 +1,6 @@
+define case1()
+  under "A landlord receives 4200 but only 100 has a usable document" if not (סכום_מכוסה(@רות,@200701,@20070101,@100))
+define case2()
+  under "A landlord receives 4200 but only 100 has a usable document (2)" if סך_מתועד(@רות,@200701,@20070131,@100) and not סכום_מכוסה(@רות,@200701,@20070131,@200)
+define case3()
+  under "A landlord receives 4200 but only 100 has a usable document (3)" if סכום_הפטור_השנתי(@רות,@2007,@20070131,@100) and סכום_הפטור_השנתי(@רות,@2007,@20070101,@0)

@@ -1,5 +1,6 @@
 # Written by tools/cases.py from cases-065-065.facts. Change that file.
 סוג אדם = דנה65, דייר65
+סוג בקשה = אין
 סוג גיל = 0
 סוג הודעה = אין
 סוג השכרה = שכירות65
@@ -8,15 +9,18 @@
 סוג נכס = דירה65
 סוג סף = 4200
 סוג פנקסים = אין
+סוג רגע = 2, 1, 3
 סוג שנת_מס = 2007
 סוג שקלים = 3000
-סוג תאריך = 19900701, 19900601
+סוג תאריך = 19900601, 19900701
 סוג תאריך_בדיקה = 20071231
 סוג תקבול = תקבול65
 
 # 65
 # Assess at the end of 2007. Use the start of each lease as the signature date if unspecified.
 כן תיאום_לפי_120ב(2007,4200)
+# Moments on the vote day use an ordinal scale shared by these situations.
+כן הצבעה_בכנסת(19900601,2)
 כן יחיד(דנה65)
 # Use 1 June 1990 as a placeholder for the unspecified vote day. The order within the day is given separately.
 כן יחיד(דייר65)
@@ -35,4 +39,5 @@
 כן מאשר_בלעדיות_השימוש_למגורים(כתב65,שכירות65)
 כן התקבל(תקבול65,שכירות65,19900601)
 כן סכום_התקבול(תקבול65,3000)
-משתנה התקבל_אחרי_ההצבעה_בכנסת(תקבול65) = after65
+משתנה רגע_התקבול(תקבול65,1) = earlier65
+משתנה רגע_התקבול(תקבול65,3) = אינו earlier65
