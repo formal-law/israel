@@ -36,34 +36,46 @@ correction identified. Language-model work without legal review.
   its recipient and date, and the name and full business address of one
   traceable source. We measure reasonable time from the first request
   after injury. Another reading starts a fresh period per request.
-  We test source status at injury. A foreign maker can suffice. Narrower
-  readings require a local maker or a commercial supplier. In case 42
+  A foreign maker can suffice. Narrower readings require a local maker
+  or a commercial supplier. Day-level questions include the whole day.
+  For liability and tracing, test status at injury. Making or assembling
+  the particular unit that caused the harm necessarily preceded injury.
+  Presentation, import, supply and purchase from a source can follow it.
+  Give the order for actions on the same day as the injury. In case 42
   importer liability survives disclosure. A broader reading exempts both roles.
   Kinship alone gives no authority to receive for a deceased claimant.
   Estate representation remains outside scope.
 * **§4.** Give release per maker and unit, proved tests and any established
   formation date. Earlier formation or unsafe design as released defeats
-  the timing presumption. With no formation date the presumption can
-  operate. With formation on release day we await order evidence. One
-  could instead presume later formation. A design fault in an installed
-  part counts in the assembly as released. Assess scientific discoverability
-  separately at each maker’s release. A replacement part calls for a new
-  configuration. Involuntary loss requires reasonable prevention and public
-  warning measures. We require warning before injury, though no deadline
-  is express. Knowledge and exposure concern the causal risk. Use completed
-  age at injury. Gross contributory negligence gives no defence. We read
-  both halves of §4(b) together and require causal contribution for reduction.
+  the timing presumption. So does an injury caused by the same defect
+  before release, even in another claim. On the same day, a later defect
+  necessarily causes later harm. Direct evidence that harm came first
+  blocks the contrary inference. Tests can support the presumption with
+  no formation date. If formation is dated to release day, we await order
+  evidence. Another reading lets the presumption settle the hour.
+  A design fault in an installed part counts in the assembly as released.
+  Assess scientific discoverability separately at each maker’s release.
+  A replacement part calls for a new configuration. Involuntary loss
+  requires reasonable prevention and public warning measures. We require
+  warning before injury, though no deadline is express. Knowledge and
+  exposure concern the causal risk. Use completed age at injury.
+  Gross contributory negligence gives no defence. We read both halves
+  of §4(b) together and require causal contribution for reduction.
   Another reading takes gross negligence alone as sufficient. Omitted
   contribution remains open. Reduction also requires judicial choice and
   a liable maker at determination. Liability, discharge and filing limits
   are separate questions.
-* **§5.** Standalone calculations assume statutory compensation. A dated
-  injury must qualify by location and date. If products are linked to the
-  harm, at least one must survive §9(a). The assessment covers the injury
-  as a whole and does not establish liability. Use integer shekels for a common
-  period, the CBS average on the eve of assessment and tax on includible
-  income. A tax table takes precedence over a single tax figure. Taxable
-  awards have zero deduction even without wage data. Include candidate
+* **§5.** An undated injury denotes a hypothetical calculation under the
+  Act while Israeli harm remains possible. An established foreign location
+  excludes it. Give an injury date to have uncertain location carry through
+  to the result. A dated injury must qualify by location and date.
+  If products are linked to the harm, at least one must survive §9(a).
+  Calculations cover the injury as a whole and do not establish liability.
+  Use integer shekels for a common period, the CBS average on the eve
+  of assessment and tax on includible income. A tax table takes precedence
+  over a single tax figure. Taxable awards have zero deduction even without
+  wage data. A zero base means zero deduction and zero net income. Whether
+  the applicable tax exceeded a quarter can still be open. Include candidate
   amounts in the domain. Give positive CPI values on one scale at adoption,
   ministerial changes and valuation. Approval and consultation attach to
   each proposal by decision day. Assume one effective change per day. Each
@@ -76,9 +88,13 @@ correction identified. Language-model work without legal review.
   anniversary (28 February for a leap-day start) and 31 December of the
   tenth year following release year. An expired period can settle timing
   even without the other start. Filing after injury can precede counting.
-  Evidence of retained control bounds the earliest possible cutoff.
-  Missing-data flags can coexist with decisive answers. No independent
-  accrual or tolling calculation, even for minors.
+  Evidence of retained control or the earliest actual manufacture or
+  assembly of the unit bounds the earliest possible cutoff. Release can
+  occur on the day of manufacture. A later trademark alone gives no such
+  bound. Missing dates can coexist with decisive answers. The joint timing
+  test compares dates even for foreign injuries. Check §9 separately for
+  territorial scope. No independent accrual or tolling calculation, even
+  for minors.
 * **§§7–8, 10–11.** Contracting out is void from commencement or agreement,
   whichever is later. Give indemnity rights on the day examined. Private
   receipt of the whole includes its installed parts. Receipt of a part
@@ -113,9 +129,15 @@ an inline expectation for retention proved through March. The tenth year
 still runs through December. A fourth review prompted tests of nested
 parts, design knowledge, private receipt, property damage, excluded
 products in §5 and missing contribution. Seventeen of the 31 additional
-checks failed before those repairs.
+checks failed before those repairs. The fifth review led to checks of
+same-day status, causal order, foreign injury without a date, zero earnings
+and the earliest possible release. In `dispatch.facts` the pre-release injury
+now rebuts the presumption for later harm from the same defect. Separate
+flaws preserve the controls for uncertain order and later harm.
 
-Cases 30–31 and 34–42 specify prior supply on injury day. Cases 67–70
+Cases 5–6 specify prior presentation, 9–10, 38 and 42 prior import,
+and 39 prior purchase. Cases 30–31 and 34–42 specify prior supply on
+injury day. Cases 67–70
 specify release order and relevant warning order. Case 83 makes the
 assumed commercial maker explicit. The original 71 and 72 test the
 victim’s conduct. `maker-risk.facts` adds the maker, the particular
