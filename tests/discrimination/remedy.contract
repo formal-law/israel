@@ -1,5 +1,5 @@
 define case1()
-  under "A patient-rights violation, two months and a new year" if עוולה_מכוח_חוק_זכויות_החולה(@מרפאה,@טיפול) and עוולה_אזרחית(@מרפאה,@טיפול) and תחולת_פקודת_הנזיקין_בכפוף_לחוק(@מרפאה,@טיפול)
+  under "A patient-rights violation, two months and a new year" if עוולה_מכוח_חוק_זכויות_החולה(@מרפאה,@טיפול) and עוולה_אזרחית(@מרפאה,@טיפול) and תחולת_פקודת_הנזיקין_בכפוף_לחוק(@מרפאה,@טיפול,@20250116)
 define case2()
   under "A patient-rights violation, two months and a new year (2)" if not (כפל_קנס_61א3(@מרפאה,@טיפול) or כפל_קנס_61א1(@מרפאה,@טיפול))
 define case3()

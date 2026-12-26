@@ -1,0 +1,8 @@
+define case1()
+  under "2,3 The occupier takes custody directly after notice" if מצא_אצל_אחר(@משה,@שעון,@רון)
+define case2()
+  under "2,3 The occupier takes custody directly after notice (2)" if מוצא(@רון,@שעון,@19800102)
+define case3()
+  under "2,3 The occupier takes custody directly after notice (3)" if not (מוצא(@רון,@שעון,@19800101))
+define case4()
+  under "2,3 The occupier takes custody directly after notice (4)" if חייב_להשיב(@רון,@שעון,@דנה,@19800102)

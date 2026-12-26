@@ -1,0 +1,4 @@
+define case1()
+  under "2,4 The previous identification ended with a return" if המוצא_זכה(@משה,@שעון,@19800503)
+define case2()
+  under "2,4 The previous identification ended with a return (2)" if not (חייב_להחזיר_לבעלים(@משה,@שעון,@דנה,@19800103))

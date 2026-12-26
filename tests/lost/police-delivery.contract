@@ -1,0 +1,6 @@
+define case1()
+  under "6 A courier delivers a lost dog to police without a named finder" if רשאי_למכור(@המשטרה,@מכר,@19740103)
+define case2()
+  under "6 A courier delivers a lost dog to police without a named finder (2)" if not (רשאי_למכור(@גל,@מכר,@19740103))
+define case3()
+  under "6 A courier delivers a lost dog to police without a named finder (3)" if not (רשאי_למכור(@המשטרה,@מכר,@19740101))

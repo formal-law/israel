@@ -1,0 +1,8 @@
+define case1()
+  under "1,2,4 The acquirer picks up his own watch after a second loss" if המוצא_זכה(@משה,@שעון,@19800501)
+define case2()
+  under "1,2,4 The acquirer picks up his own watch after a second loss (2)" if not (חייב_להשיב(@משה,@שעון,@דנה,@19820101))
+define case3()
+  under "1,2,4 The acquirer picks up his own watch after a second loss (3)" if not (מוצא(@משה,@שעון,@19820101))
+define case4()
+  under "1,2,4 The acquirer picks up his own watch after a second loss (4)" if בעלים_במועד(@משה,@שעון,@19820101)

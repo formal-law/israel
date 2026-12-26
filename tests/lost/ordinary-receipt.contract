@@ -1,0 +1,4 @@
+define case1()
+  under "2,8 The office alone does not end a duty toward an ordinary owner" if חייב_להשיב(@גל,@שעון,@דן,@19740103)
+define case2()
+  under "2,8 The office alone does not end a duty toward an ordinary owner (2)" if not (נכס_של_נעדר(@שעון,@19740103))

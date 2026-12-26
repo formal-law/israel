@@ -1,0 +1,6 @@
+define case1()
+  under "4,5 The owner immediately before vesting may redeem" if זכאי_לפדות(@מיכל,@שעון,@גל,@19740602)
+define case2()
+  under "4,5 The owner immediately before vesting may redeem (2)" if not (זכאי_לפדות(@דן,@שעון,@גל,@19740602))
+define case3()
+  under "4,5 The owner immediately before vesting may redeem (3)" if המוצא_זכה(@גל,@שעון,@19740502)

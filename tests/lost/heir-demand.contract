@@ -1,0 +1,8 @@
+define case1()
+  under "2,4 The heir is discovered by demanding the watch" if בעלים_במועד(@רון,@שעון,@19800310)
+define case2()
+  under "2,4 The heir is discovered by demanding the watch (2)" if חייב_להחזיר_לבעלים(@משה,@שעון,@רון,@19800310)
+define case3()
+  under "2,4 The heir is discovered by demanding the watch (3)" if not (המוצא_זכה(@משה,@שעון,@19800501))
+define case4()
+  under "2,4 The heir is discovered by demanding the watch (4)" if not (חייב_להחזיר_לבעלים(@משה,@שעון,@דנה,@19800310))

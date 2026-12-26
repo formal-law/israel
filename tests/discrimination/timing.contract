@@ -1,0 +1,8 @@
+define case1()
+  under "A policy adopted on one day appears in an advertisement later" if הפליה_אסורה(@מדיניות) and מודעה_אסורה(@מוכר,@פרסום)
+define case2()
+  under "A policy adopted on one day appears in an advertisement later (2)" if not (הפרת_איסור_הפליה(@מוכר,@מדיניות) or תוכן_אסור_בפרסום(@מדיניות,@20190228))
+define case3()
+  under "Another publisher remains in business after the operator leaves" if עוסק_בתחום_החוק(@אחר,@20190311) and not מודעה_אסורה(@אחר,@שידור)
+define case4()
+  under "The hearing is under this edition although the occurrence was earlier" if רשאי_לדון_בדלתיים_סגורות(@הליך) and not במסגרת_הנוסח(@ישן)

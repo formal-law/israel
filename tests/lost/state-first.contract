@@ -1,0 +1,8 @@
+define case1()
+  under "4 Late delivery after the State acquired the watch gives the finder no title" if המדינה_זכתה(@שעון,@19740502)
+define case2()
+  under "4 Late delivery after the State acquired the watch gives the finder no title (2)" if not (המוצא_זכה(@גל,@שעון,@19740505))
+define case3()
+  under "4 Late delivery after the State acquired the watch gives the finder no title (3)" if בעלים_במועד(@המדינה,@שעון,@19740505)
+define case4()
+  under "4 Late delivery after the State acquired the watch gives the finder no title (4)" if not (בעלים_לפי_4(@גל,@שעון,@19740505))

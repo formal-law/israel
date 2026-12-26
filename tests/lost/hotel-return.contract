@@ -1,0 +1,8 @@
+define case1()
+  under "2,7 The hotel returns an abandoned coat" if אבידה(@מעיל,@19740302)
+define case2()
+  under "2,7 The hotel returns an abandoned coat (2)" if not (אבידה(@מעיל,@19740306))
+define case3()
+  under "2,7 The hotel returns an abandoned coat (3)" if חייב_להשיב(@גל,@מעיל,@דן,@19740302)
+define case4()
+  under "2,7 The hotel returns an abandoned coat (4)" if not (חייב_להשיב(@גל,@מעיל,@דן,@19740306))

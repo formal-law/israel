@@ -1,0 +1,6 @@
+define case1()
+  under "2,4 The owner identified before the find remains known" if not (המוצא_זכה(@משה,@שעון,@19800503))
+define case2()
+  under "2,4 The owner identified before the find remains known (2)" if חייב_להחזיר_לבעלים(@משה,@שעון,@דנה,@19800103)
+define case3()
+  under "2,4 The owner identified before the find remains known (3)" if בעלים_במועד(@דנה,@שעון,@19800503)

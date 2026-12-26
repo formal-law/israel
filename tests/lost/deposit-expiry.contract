@@ -1,0 +1,8 @@
+define case1()
+  under "1,2,7 The depositary no longer has a right to possess the suitcase" if הוזנח(@מזוודה,@משה,@19800801)
+define case2()
+  under "1,2,7 The depositary no longer has a right to possess the suitcase (2)" if בעל_במועד(@משה,@מזוודה,@19800101)
+define case3()
+  under "1,2,7 The depositary no longer has a right to possess the suitcase (3)" if not (בעל_במועד(@משה,@מזוודה,@19800801))
+define case4()
+  under "1,2,7 The depositary no longer has a right to possess the suitcase (4)" if חייב_להשיב(@משה,@מזוודה,@דנה,@19800801)

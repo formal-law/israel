@@ -1,2 +1,2 @@
 define case1()
-  under "110 Does the Ordinance override this Act by that incorporation?" if not (תחולת_הוראה_מהפקודה(@הוראה110,@עושה110,@פעולה110))
+  under "110 Does the Ordinance override this Act by that incorporation?" if not (תחולת_הוראה_מהפקודה(@הוראה110,@עושה110,@פעולה110,@20180701))

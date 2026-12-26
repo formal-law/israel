@@ -1,2 +1,2 @@
 define case1()
-  under "109 Does this Act apply that provision to the tort?" if תחולת_פקודת_הנזיקין_בכפוף_לחוק(@עושה109,@פעולה109)
+  under "109 Does this Act apply that provision to the tort?" if תחולת_פקודת_הנזיקין_בכפוף_לחוק(@עושה109,@פעולה109,@20180701)
