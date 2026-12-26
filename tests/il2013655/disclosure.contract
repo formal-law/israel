@@ -1,0 +1,8 @@
+define case1()
+  under "Information about one institution and disclosure to two recipients" if מסירה(@רשות,@גיליון,@30) and not מסירה(@רשות,@גיליון,@72)
+define case2()
+  under "Information about one institution and disclosure to two recipients (2)" if יושב_ראש(@טל,@30) and not יושב_ראש(@טל,@72)
+define case3()
+  under "Information about one institution and disclosure to two recipients (3)" if עבירת_גילוי_שנת_מאסר(@טל,@אור,@גיליון) and not עבירת_גילוי_שנת_מאסר(@טל,@עדי,@גיליון)
+define case4()
+  under "Participant limit and a spare qualified nominee" if מינוי_עודף(@טל,@מפעיל,@12) and not מינוי_עודף(@טל,@מפעיל,@11) and די_מועמדים_כשירים(@מפעיל,@12,@אחר)

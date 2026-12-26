@@ -1,0 +1,8 @@
+define case1()
+  under "Unrestored building and a missing basis. Linkage starts after six months and uses only earlier index publications" if שיעור(@ב,@2,@20) and הצמדה(@ב,@4)
+define case2()
+  under "Unrestored building and a missing basis. Linkage starts after six months and uses only earlier index publications (2)" if across some record (בסיס_לתביעה(@ב,@2,@100)) and across some record (not (בסיס_לתביעה(@ב,@2,@100)))
+define case3()
+  under "Unrestored building and a missing basis. Linkage starts after six months and uses only earlier index publications (3)" if not (הצמדה(@ב,@2) or סכום_כולל_הצמדה(@ב,@4,@48))
+define case4()
+  under "Unrestored building and a missing basis. Linkage starts after six months and uses only earlier index publications (4)" if סכום_כולל_הצמדה(@ב,@4,@44)

@@ -1,0 +1,6 @@
+define case1()
+  under "One of five and one of six" if מבנה_ועדה(@מחול,@דנה) and not מבנה_ועדה(@שירה,@דנה) and not מבנה_ועדה(@מחול,@יוסי)
+define case2()
+  under "Special instructions approved for just one committee" if צירוף_חיצוני(@יוסי,@מחול,@2026010100) and not צירוף_חיצוני(@יוסי,@שירה,@2026010100)
+define case3()
+  under "A later disqualifying conviction" if סיום_חיצוני(@יוסי,@מחול,@2026010101) and not סיום_חיצוני(@יוסי,@שירה,@2026010101)
