@@ -1,0 +1,4 @@
+define case1()
+  under "1 Did this version prohibit the termination?" if not (תחולת_התיקון(@1993111400) and הפסקה_אסורה(@הפסקה1,@חברות1))
+define case2()
+  under "2 Did this version prohibit the termination?" if תחולת_התיקון(@1993111500) and הפסקה_אסורה(@הפסקה2,@חברות2)

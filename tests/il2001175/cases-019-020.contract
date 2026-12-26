@@ -1,0 +1,4 @@
+define case1()
+  under "19 Did section 3 prohibit the refusal?" if סירוב_אסור(@סיוע19)
+define case2()
+  under "20 Did section 3 prohibit the refusal?" if not (סירוב_אסור(@סיוע20))

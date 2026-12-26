@@ -1,0 +1,4 @@
+define case1()
+  under "31 Did section 3 prohibit requiring the complaint?" if התניה_אסורה(@סיוע31,@תלונה31)
+define case2()
+  under "32 Did section 3 prohibit the suggestion?" if not (התניה_אסורה(@סיוע32,@תלונה32))

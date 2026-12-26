@@ -1,0 +1,2 @@
+define case1()
+  under "51 Is this bylaw void under section 4?" if הוראת_תקנון_בטלה(@הוראה51,@מכבי,@1994060100)

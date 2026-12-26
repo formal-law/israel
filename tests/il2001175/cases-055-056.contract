@@ -1,0 +1,4 @@
+define case1()
+  under "55 Does this law assign implementation to that minister?" if ממונה_על_ביצוע(@בריאות,@1994060100)
+define case2()
+  under "56 Does this law assign implementation to that minister?" if not (ממונה_על_ביצוע(@אחר,@1994060100))

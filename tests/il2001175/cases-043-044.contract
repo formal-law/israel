@@ -1,0 +1,4 @@
+define case1()
+  under "43 Did section 3A prohibit this difference in membership dues?" if אפליה_אסורה(@הבחנה43)
+define case2()
+  under "44 Did section 3A prohibit this difference in membership dues?" if אפליה_אסורה(@הבחנה44)

@@ -1,0 +1,6 @@
+define case1()
+  under "52 Is that provision void under section 4?" if הוראת_תקנון_בטלה(@הוראה52,@מכבי,@1994060100)
+define case2()
+  under "53 Is that provision void under section 4?" if not (הוראת_תקנון_בטלה(@הוראה53,@מכבי,@1994060100))
+define case3()
+  under "54 Is that provision void under section 4?" if not (הוראת_תקנון_בטלה(@הוראה54,@מכבי,@1994060100))

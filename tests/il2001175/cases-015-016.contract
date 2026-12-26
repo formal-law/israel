@@ -1,0 +1,4 @@
+define case1()
+  under "15 Did section 2 prohibit Maccabi's termination?" if הפסקה_אסורה(@הפסקה15,@חברות15)
+define case2()
+  under "16 Did section 2 prohibit the termination?" if across some record (הפסקה_אסורה(@הפסקה16,@חברות16)) and across some record (not (הפסקה_אסורה(@הפסקה16,@חברות16)))

@@ -1,0 +1,4 @@
+define case1()
+  under "33 (disputed) Did section 3 prohibit the copayment requirement?" if התניה_אסורה(@סיוע33,@השתתפות33)
+define case2()
+  under "34 Did section 3 prohibit imposing that condition?" if not (התניה_אסורה(@סיוע34,@תשלום34))

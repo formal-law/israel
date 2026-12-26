@@ -1,0 +1,4 @@
+define case1()
+  under "35 Did section 3 prohibit imposing the extra fee for the burn?" if not (התניה_אסורה(@סיוע_לכוויה35,@תשלום35))
+define case2()
+  under "36 Did section 3 prohibit imposing the extra fee for the wound?" if התניה_אסורה(@סיוע36,@תשלום36)

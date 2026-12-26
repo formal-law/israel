@@ -1,0 +1,2 @@
+define case1()
+  under "37 Did section 3 prohibit the refusal?" if across some record (סירוב_אסור(@סיוע37)) and across some record (not (סירוב_אסור(@סיוע37)))

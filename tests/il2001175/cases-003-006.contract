@@ -1,0 +1,8 @@
+define case1()
+  under "3 Did section 2 prohibit the termination?" if הפסקה_אסורה(@הפסקה3,@חברות3)
+define case2()
+  under "4 Did section 2 prohibit the termination?" if not (הפסקה_אסורה(@הפסקה4,@חברות4))
+define case3()
+  under "5 Did section 2 prohibit the termination?" if הפסקה_אסורה(@הפסקה5,@חברות5)
+define case4()
+  under "6 Did section 2 prohibit the termination?" if הפסקה_אסורה(@הפסקה6,@חברות6)

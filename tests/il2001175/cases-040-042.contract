@@ -1,0 +1,6 @@
+define case1()
+  under "40 Did section 3A prohibit this admission practice?" if אפליה_אסורה(@הבחנה40)
+define case2()
+  under "41 Did section 3A prohibit this admission practice?" if אפליה_אסורה(@הבחנה41)
+define case3()
+  under "42 Did section 3A prohibit this hiring practice?" if not (אפליה_אסורה(@הבחנה42))

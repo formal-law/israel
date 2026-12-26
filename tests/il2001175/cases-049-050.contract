@@ -1,0 +1,4 @@
+define case1()
+  under "49 Is the diabetes bylaw void under section 4?" if הוראת_תקנון_בטלה(@הוראה49,@מכבי,@1994060100)
+define case2()
+  under "50 Is the annual meeting bylaw void under section 4?" if not (הוראת_תקנון_בטלה(@אסיפה50,@מכבי,@1994060100))

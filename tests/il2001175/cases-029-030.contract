@@ -1,0 +1,4 @@
+define case1()
+  under "29 Did section 3 prohibit imposing this fee as a condition of care?" if התניה_אסורה(@סיוע29,@תשלום29)
+define case2()
+  under "30 Did section 3 prohibit imposing the extra charge as a condition of care?" if התניה_אסורה(@סיוע30,@תשלום30)
