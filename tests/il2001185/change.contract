@@ -1,0 +1,6 @@
+define case1()
+  under "A complete response to a material change" if הגשה_במענה_לשינוי(@עדכון,@כהונת_סגן,@20240101,@20240101)
+define case2()
+  under "A complete response to a material change (2)" if חובת_הצהרה(@כהונת_סגן,@שינוי,@20231230)
+define case3()
+  under "A complete response to a material change (3)" if not (הגשה_במענה_לשינוי(@עדכון,@כהונת_סגן,@20231230,@20240101) or הגשה_במענה_לשינוי(@אחר,@כהונת_סגן,@20240101,@20240101))
