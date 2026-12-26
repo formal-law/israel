@@ -1,0 +1,8 @@
+define case1()
+  under "3(2),7(a) The last day completes the twelfth month within the first year" if הגיעו_חצאי_ימים(@עבודת_דן,@פיטורים,@42) and סכום_הפיצוי(@עבודת_דן,@פיטורים,@4200)
+define case2()
+  under "3(2),7(a) The last day completes the twelfth month within the first year (2)" if not (חסר_חודש_הודעה(@עבודת_דן,@פיטורים))
+define case3()
+  under "4(3),7(a) The final day completes the last pair of months within the third year" if הגיעו_חצאי_ימים(@עבודת_גיל,@פיטורים,@54)
+define case4()
+  under "4(3),7(a) The final day completes the last pair of months within the third year (2)" if not (חסר_חודש_הודעה(@עבודת_גיל,@פיטורים))

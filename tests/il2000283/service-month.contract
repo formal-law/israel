@@ -1,0 +1,8 @@
+define case1()
+  under "3(1),7(a) The final full day completes March unless work stopped earlier" if across some record (חייב_פיצוי(@רונית,@דן,@עבודת_דן,@20140331)) and across some record (not (חייב_פיצוי(@רונית,@דן,@עבודת_דן,@20140331)))
+define case2()
+  under "3(1),7(a) The final full day completes March unless work stopped earlier (2)" if (הסיום_לפני_תום_יום_העבודה(@עבודת_דן,@20140331) and not חסרה_הודעה(@עבודת_דן,@פיטורים)) or (not הסיום_לפני_תום_יום_העבודה(@עבודת_דן,@20140331) and סכום_הפיצוי(@עבודת_דן,@פיטורים,@200))
+define case3()
+  under "4(1),5,7(b) A whole month of work from the fifteenth to the fourteenth" if חייב_פיצוי(@גיל,@רונית,@עבודת_גיל,@20140414) and חסרים_חצאי_ימים(@עבודת_גיל,@התפטרות,@2)
+define case4()
+  under "4(1),5,7(b) A whole month of work from the fifteenth to the fourteenth (2)" if תקופת_הודעה(@עבודת_גיל,@התפטרות,@20140413,@0)

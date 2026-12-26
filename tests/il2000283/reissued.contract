@@ -1,0 +1,6 @@
+define case1()
+  under "6(a) Reissued dismissal letter with overlapping release and two payments" if סכום_על_ויתור_ביום(@ויתור_ראשון,@2800,@20150601)
+define case2()
+  under "6(a) Reissued dismissal letter with overlapping release and two payments (2)" if ויתורים_לאותו_חוב(@ויתור_ראשון,@ויתור_שני,@20150701) and סכום_על_ויתור(@ויתור_ראשון,@6000) and סכום_על_ויתור(@ויתור_שני,@6000)
+define case3()
+  under "6(a) Reissued dismissal letter with overlapping release and two payments (3)" if (סכום_התשלום(@העברה_ב,@5200) and not חייב_על_ויתור(@רונית,@דן,@ויתור_ראשון,@20150701) and not חייב_על_ויתור(@רונית,@דן,@ויתור_שני,@20150701)) or (סכום_התשלום(@העברה_ב,@5100) and חייב_על_ויתור(@רונית,@דן,@ויתור_ראשון,@20150701) and חייב_על_ויתור(@רונית,@דן,@ויתור_שני,@20150701))

@@ -1,0 +1,6 @@
+define case1()
+  under "6(b) A cancellation on the first of March leaves a full leap February" if חייב_על_ויתור(@עסק,@רון,@ויתור,@20240131) and סכום_על_ויתור_ביום(@ויתור,@18000,@20240131)
+define case2()
+  under "6(b) A cancellation on the first of March leaves a full leap February (2)" if סכום_על_ויתור(@ויתור,@9000)
+define case3()
+  under "6(b) A cancellation on the first of March leaves a full leap February (3)" if not (חייב_על_ויתור(@עסק,@רון,@ויתור,@20240301))
