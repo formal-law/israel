@@ -3,6 +3,8 @@
 
     survey.py             all laws, with a count of each sign
     survey.py --csv       the same as a table for sorting
+    survey.py --passes    titles and words in their latest texts by revision level
+    survey.py --passes --csv   all latest titles, shortest first, with signs
     survey.py LAW         one law: its files, its tests and what each sign refers to
 
 It reads the last state of each law in publications/. A sign is a reason to look, and not a fault.
@@ -93,12 +95,54 @@ def tests_by_law(folder, book, snapshots):
     return tests
 
 
+LEVELS = ("unrevised as a whole", "first approximation", "second approximation",
+          "further readings pending", "two clean readings", "unknown")
+
+
+def revision_level(name, revised):
+    if name not in revised:  # Partial reviews are recorded separately in inventory/pilot.md.
+        return "unrevised as a whole"
+    status = revised[name]
+    if status in ("first approximation", "second approximation"):
+        return status
+    match = re.fullmatch(r"every section; cases from the text; clean readings in a row: ([0-9]+)", str(status))
+    if match:
+        return "two clean readings" if int(match[1]) >= 2 else "further readings pending"
+    return "unknown"
+
+
+def passes(laws, revised, as_csv):
+    rows = [(len((folder / "text.he.txt").read_text().split()), name, folder, revision_level(name, revised))
+            for name, folder in laws.items()]
+    if as_csv:
+        from sections import TITLES
+        ids = {name: entry[0] for name, entry in TITLES.items()} | json.loads(
+            (ROOT / "inventory/mapping.json").read_text())["folders"]
+        writer = csv.writer(sys.stdout)
+        writer.writerow(["id", "edition", "words", "level", *SIGNS])
+        for size, name, folder, level in sorted(rows):
+            _, _, found = signs((folder / "rules.law").read_text())
+            writer.writerow([ids[name], folder.parts[-3], size, level, *(len(found[s]) for s in SIGNS)])
+        return
+    counts, words = Counter(), Counter()
+    for size, _, _, level in rows:
+        counts[level] += 1
+        words[level] += size
+    print(f"{'Revision level':26}{'Titles':>8}{'Words':>12}")
+    for level in LEVELS:
+        print(f"{level:26}{counts[level]:8}{words[level]:12}")
+    print(f"{'Total':26}{len(laws):8}{sum(words.values()):12}")
+    print("“Unrevised as a whole” includes partial reviews. Word counts use each title’s latest text.")
+
+
 def main():
     laws = latest()
+    revised = json.loads((ROOT / "inventory/revised.json").read_text())
+    if "--passes" in sys.argv[1:]:
+        return passes(laws, revised, "--csv" in sys.argv)
     snapshots = list(EVENTS.glob("*/files/*/rules.law"))
     tests = tests_by_law(ROOT / "tests", BOOK, snapshots)
     editions = Counter(path.parts[-2] for path in snapshots)
-    revised = json.loads((ROOT / "inventory/revised.json").read_text())
     here = {path.parent.name for path in BOOK.glob("*/rules.law")}
     if len(sys.argv) > 1 and sys.argv[1] != "--csv":
         name = sys.argv[1]

@@ -36,6 +36,37 @@ class Survey(unittest.TestCase):
             survey.main()
         return output.getvalue()
 
+    def test_revision_levels(self):
+        prefix = "every section; cases from the text; clean readings in a row: "
+        for status, level in [
+            ("first approximation", "first approximation"),
+            ("second approximation", "second approximation"),
+            (prefix + "0", "further readings pending"),
+            (prefix + "1", "further readings pending"),
+            (prefix + "2", "two clean readings"),
+            ("unrecognized", "unknown"),
+        ]:
+            self.assertEqual(survey.revision_level("rent", {"rent": status}), level)
+
+    def test_passes_include_unpublished_titles_and_only_latest_texts(self):
+        self.write("inventory/revised.json", json.dumps({"sale": "first approximation", "rent": "other"}))
+        self.write("inventory/mapping.json", json.dumps({"folders": {"rent": "lease", "draft": "new"}}))
+        self.write("publications/1990/files/sale/text.he.txt", "ignored")
+        self.write("publications/2001/files/sale/text.he.txt", "one two")
+        self.write("publications/2001/files/rent/text.he.txt", "one  two\nthree")
+        self.write("publications/2002/files/draft/text.he.txt", "one")
+        self.write("publications/2002/files/draft/rules.law", "נתון מבחן(תיק)")
+        report = self.report("--passes")
+        self.assertRegex(report, r"unrevised as a whole\s+1\s+1")
+        self.assertRegex(report, r"first approximation\s+1\s+2")
+        self.assertRegex(report, r"unknown\s+1\s+3")
+        self.assertRegex(report, r"Total\s+3\s+6")
+        with patch("sections.TITLES", {"sale": ("sales", "", "")}):
+            rows = list(csv.DictReader(StringIO(self.report("--passes", "--csv"))))
+        self.assertEqual([r["id"] for r in rows], ["new", "sales", "lease"])
+        self.assertEqual((rows[0]["edition"], rows[0]["case"]), ("2002", "1"))
+        self.assertEqual((rows[1]["words"], rows[1]["level"]), ("2", "first approximation"))
+
     def test_one_job_reads_two_editions_and_another_law(self):
         self.write("tests/civil/both.parts", """book ../../publications/1990/files/sale/rules.law as old
 book ../../../lawbook-israel/sale/rules.law as current
