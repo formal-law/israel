@@ -14,6 +14,9 @@ Put one plain question under # N in a .facts file, or put "N: reason" on a
 line in skips.txt beside cases.md. Keep the original situation in both cases.
 Tests under ## have their own answers and do not count towards coverage.
 
+A leading # slice NAME.slices.json ASSEMBLY selects one validated chapter
+for that .facts file. Coverage is counted across all chapters and editions.
+
 Checks the files written by cases.py without changing them or running the engine.
 The older dismissal records have no .facts. Only their headings, questions
 and answer forms can be compared. Disputed answers are regression tests only.
@@ -22,14 +25,13 @@ Use test.py --draft for the engine checks. Neither check establishes legal accur
 import argparse
 from collections import Counter
 from itertools import zip_longest
-import json
 import os
 import re
 import sys
 
+import case_slices
 import cases
 from history import BOOK, ROOT, require
-from sections import TITLES
 from test import LEXICON, latest
 
 
@@ -79,8 +81,7 @@ def exclusions(path, answers):
     return skips
 
 
-def generated(path, answers, rules):
-    text = path.read_text()
+def generated(path, text, answers, rules):
     records = cases.parse(text, answers, path.name)
     numbers = []
     for heading, _, asked in records:
@@ -147,11 +148,19 @@ def audit(folder, law):
             require(not record.read_text().startswith("# Written by tools/cases.py"), f"{record.name}: missing .facts")
             if folder.name == "il2000283" and record.name.startswith("cases-"):
                 old.append(record)
-    lexicon = os.path.relpath(LEXICON, folder.resolve())
-    book = os.path.relpath(BOOK.resolve() / law.name / "rules.law", folder.resolve())
+    relative = lambda file: os.path.relpath(file, folder.resolve())
+    lexicon = relative(LEXICON)
     for path in sources + sorted(old):
-        numbers = legacy(path, answers) if path.suffix == ".law" else generated(path, answers, rules)
-        manifest = f"book {book} lexicon {lexicon}\nrecord {path.stem}.law lexicon {lexicon}\n"
+        if path.suffix == ".law":
+            books = []
+            numbers = legacy(path, answers)
+        else:
+            text, books = case_slices.read(path, law)
+            selected = case_slices.declarations(books) if books else rules
+            numbers = generated(path, text, answers, selected)
+        books = books or [BOOK.resolve() / law.name / "rules.law"]
+        manifest = ("".join(f"book {relative(book)} lexicon {lexicon}\n" for book in books)
+                    + f"record {path.stem}.law lexicon {lexicon}\n")
         require(path.with_suffix(".parts").read_text() == manifest, f"{path.stem}.parts is stale")
         for n in numbers:
             require(n not in seen, f"{path.name}: duplicate case {n} (also in {seen.get(n)})")
@@ -178,7 +187,7 @@ def main(argv=None):
         parser.error("--blind needs exactly one test ID")
     sources = {path.parent.name: path for path in (ROOT / "tests").glob("*/cases.md")}
     if not (args.syntax or args.blind):
-        names = {k: v[0] for k, v in TITLES.items()} | json.loads((ROOT / "inventory/mapping.json").read_text())["folders"]
+        names = case_slices.titles()
         laws = {names[name]: folder for name, folder in latest().items() if name in names}
     failed = False
     for key in args.ids or sorted(sources):

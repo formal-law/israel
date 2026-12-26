@@ -22,6 +22,11 @@ Add extra values with סוג KIND = NAME, NAME. With calendar.law the list of ye
 from dates. To include a missing year, add a date in it, for example סוג תאריך = 20240101.
 Use # for comments. For tests of your own, use ## TITLE and ? yes: EXPR, ? no: EXPR or ? open: EXPR.
 
+To use only one chapter, start the file with # slice NAME.slices.json ASSEMBLY
+before any headings. Use the receipt filename in tests/ID/ and a key from its
+split.json assemblies. NAME is the test ID for the latest draft or a publication
+folder name for a pinned edition. This works in a scratch folder too.
+
 This writes NAME.law and NAME.parts beside the facts. In a folder without cases.md it checks
 numbered situations without showing answers. Beside cases.md it compares answers from publications/
 and writes NAME.contract. A disputed case records the current answer as a regression test.
@@ -35,6 +40,7 @@ import subprocess
 import sys
 from tempfile import TemporaryDirectory
 
+import case_slices
 from history import BOOK, require
 from test import LAW, LEXICON, latest
 
@@ -126,22 +132,26 @@ def contract(questions):
 
 def run(name, path, laws):
     """Write the three files and return the lines to print."""
-    rules, folder = laws[name] / "rules.law", path.parent
+    facts, selected = case_slices.read(path, laws[name])
+    draft = selected or [laws[name] / "rules.law"]
+    books = selected or [BOOK.resolve() / name / "rules.law"]
+    folder = path.parent
     source = folder / "cases.md"
-    situations = parse(path.read_text(), written(source.read_text()) if source.exists() else None, path.name)
+    situations = parse(facts, written(source.read_text()) if source.exists() else None, path.name)
     questions = [question for _, _, asked in situations for question in asked]
     require(questions, f"{path.name} asks nothing")
     require(len({label for label, _, _ in questions}) == len(questions), f"{path.name}: two tests have the same heading")
     record = path.with_suffix(".law")
-    record.write_text(f"# Written by tools/cases.py from {path.name}. Change that file.\n" + complete(rules.read_text(), situations))
+    record.write_text(f"# Written by tools/cases.py from {path.name}. Change that file.\n" + complete(case_slices.declarations(draft), situations))
     relative = lambda file: os.path.relpath(file, folder.resolve())
-    path.with_suffix(".parts").write_text(f"book {relative(BOOK.resolve() / name / 'rules.law')} lexicon {relative(LEXICON)}\n"
-                                          f"record {record.name} lexicon {relative(LEXICON)}\n")
+    path.with_suffix(".parts").write_text("".join(f"book {relative(book)} lexicon {relative(LEXICON)}\n" for book in books)
+                                          + f"record {record.name} lexicon {relative(LEXICON)}\n")
     lines, settled, wrong = [], [], 0
     with TemporaryDirectory() as scratch:
         scratch = Path(scratch)
         (scratch / "q.law").write_text("".join(f"define q{i}()\n  under \"q{i}\" if {text}\n" for i, (_, _, text) in enumerate(questions)))
-        (scratch / "q.parts").write_text(f"book {rules} lexicon {LEXICON}\nbook q.law\nrecord {record.resolve()} lexicon {LEXICON}\n")
+        (scratch / "q.parts").write_text("".join(f"book {book} lexicon {LEXICON}\n" for book in draft)
+                                         + f"book q.law\nrecord {record.resolve()} lexicon {LEXICON}\n")
         law = lambda *args: subprocess.run([LAW, *args], capture_output=True, encoding="utf-8", timeout=600)
         check = law("check", scratch / "q.parts")
         size = (check.stdout + check.stderr).strip().replace(f"{scratch}/", "")
