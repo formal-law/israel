@@ -16,7 +16,7 @@ The lease side of [linked](linked.parts), [loans](loans.parts) and [repairs](rep
 ## Publications
 
 The links below lead to the Knesset copies of the gazette. Each event's
-[local manifest](../../events/) records the adoption date, publication date,
+[local manifest](../../publications/) records the adoption date, publication date,
 gazette number, first page and source. The first page is the start of the
 publishing act, even when the provision of interest appears later.
 
@@ -58,8 +58,11 @@ insertions and the OCR of older scans.
 
 ## What to run
 
-From the workspace root, run `python3 -B tools/check.py`. The [historical
-checks](../../../tools/civil_study.py) read Git objects, compare adjacent
+Run `python3 -B tools/test.py --draft civil lease` from the repository root
+to check the active assemblies. This includes the [lease controls](../lease/REVIEW.md).
+
+The study scripts and command examples below refer to the earlier workspace layout.
+The historical checks in `tools/civil_study.py` read Git objects, compare adjacent
 editions on common evidence and test the temporary 2025 selection rules.
 They also require the repeal to restore both judicial files byte for byte.
 
@@ -105,7 +108,7 @@ d=israel/checks/civil
   does not create a legislative commit. The [2025 cases](selection.law)
   assume the specified Knesset and committee transitions for each question.
 
-The linked cases use the [local shared definitions](../../../library/README.md).
+The linked cases use the shared definitions described in the earlier `library/README.md`.
 Reasonableness, knowledge, discretionary decisions, competing statutes and
 external legal references generally enter as case findings. A passing example
 tests the stated reading on its finite record. It cannot certify completeness
@@ -148,7 +151,7 @@ The full register is a stipulation within the hypothetical. To model a
 gap in the earlier law, mark both searches incomplete when setting the
 date to 31 December 1971. The two §28 provisions enter the search.
 The two dates stand for both transaction and assessment in this case.
-[The replay](../../../tools/loan_study.py) compares the first published
+The earlier replay in `tools/loan_study.py` compares the first published
 pair with the current pair using the same record. The six properties and
 both library contracts run on each pair. The independent table checks all
 assignments to ten findings and six open inputs for three queries. The
@@ -229,13 +232,13 @@ book=tests/civil/repairs.parts
 תיקון_מגורים. That route bypasses the general contrary-intention test in
 דין_כללי. With a covered dwelling, a demand, the relative exception and
 a permitted promise, the statute alone returns a landlord duty. The local
-[interpretation](../../../library/civil/repairs.law) preserves this answer
+interpretation in the earlier `library/civil/repairs.law` preserves this answer
 as `default_repair` and reports the result after the contract separately.
 A relative alone never transfers a duty. A positive contractual or statutory
 ground establishes the tenant's duty. Review the scope of the residential
 rule before changing any recorded formalization.
 
-The [replay](../../../tools/repair_study.py) checks 16 assignments on the
+The earlier replay in `tools/repair_study.py` checks 16 assignments on the
 original pair of statutes and 256 per amended lease edition, using the
 Keepers Law at the same commit. It removes the promise to check for an
 open dependency, removes the incident link to test the exact-one assumption
