@@ -1,9 +1,7 @@
 # Revising the rules of a law
 
-The rules of most laws here were written quickly, by language models, and before we knew what goes wrong. Three were then
-written again and read against their text by readers who had not seen the rules before. In each, those readers found
-faults that every test had missed. A fourth, the law on notice of dismissal, was revised by an agent that had only this page, and
-it went the same way. It waits on the branch `revise-dismissal`. So expect faults in the others.
+Language models wrote the rules and tests. No lawyer has checked them. Independent readers have found errors
+even in laws that passed every test written by the author and every scorable case written from the text.
 
 The aim is a law that is **reasonably faithful as far as language models can tell**, in the sense of the
 [modelling guide](../hereby/docs/modelling.md). Most laws will not get that far soon, and a quick pass or two can already improve them.
@@ -14,9 +12,9 @@ first, then the [language manual](../hereby/docs/books.md) and [what the languag
 
 `python3 -B tools/survey.py` counts signs of the usual faults, and `survey.py LAW` shows them for one law.
 
-* 1,088 laws have 199,000 facts and 104,000 rules. **They will not all be revised.** Choose.
-* 487 laws record no day at all. In them nothing can come too late or be over.
-* 335 laws have facts about an anonymous “case” or “file”. Two people or two things of one case cannot be told apart. Some of these laws
+* The initial survey counted about 199,000 facts and 104,000 rules across 1,088 laws.
+* 487 laws recorded no day at all. In them nothing can come too late or be over.
+* 335 laws had facts about an anonymous “case” or “file”. Two people or two things of one case cannot be told apart. Some of these laws
   got a “case” with links from it to people and things. That is the same fault with more words.
 * **Tests that pass say little.** They were written with the rules by the same model. In a sample of 45 laws,
   one part of a rule at a time was taken out, and the tests noticed one time in five.
@@ -30,7 +28,7 @@ See the [independent comparisons](inventory/pilot.md) for the scope of the check
 1. **First approximation.** One agent reads the text of the law, the modelling guide, and two or three laws that were already revised, and writes
    the rules in one go. Take one example that is close to this law, in its subject or its structure, and one that is very different, so that
    the agent copies the way of modelling and not the content. Give the text of each example with its rules.
-   Until there are more, choose among the keepers, used-car and lost-property laws and, for days and months, the notice law on `revise-dismissal`.
+   Examples include the keepers, used-car and lost-property laws and, for days and months, the law on notice of dismissal.
    The agent writes a few records, so that each conclusion holds once and fails once, and lists in `REVIEW.md` what it was unsure of. No cases, no `weaken.py`.
 2. **Second approximation.** A fresh agent reads those rules against the text with the [third brief](#three-briefs), and repairs what it confirms on the engine,
    with a test for each repair. One round.
@@ -45,13 +43,15 @@ All levels keep to the same rules about branches, other editions, stale names an
 
 ## Which law
 
-1. The three in `inventory/revised.json`, and the law on `revise-dismissal`: they still need two clean readings in a row.
-2. Confirmed faults: [Civil Defence Law 22C and 24(b), Banking Ordinance 11C(a)](../hereby/experiments/planner/GAPS.md).
+1. Finish outstanding checks on the drafts in `inventory/revised.json`. A count below two means the independent readings are incomplete.
+2. Check provisions with known faults, including [Civil Defence Law 22C and 24(b), Banking Ordinance 11C(a)](../hereby/experiments/planner/GAPS.md).
+   Keep partial reviews in [the comparison table](inventory/pilot.md) until the whole law has been reviewed.
 3. Laws that ordinary people ask about: work, housing, consumers, family, damages, traffic, benefits. The rules are meant for a
    site where people read the law in plain sentences and ask about their own situation. Take short ones first.
 4. Among equals, the one with more signs.
 
-Leave the large codes, and laws that only amend, name or repeal, until somebody asks for them.
+For a large code, plan the chapters together before assigning sections. In a law that amends or repeals another,
+check the resulting change at the affected provision and its effective date.
 
 ## One law
 
@@ -75,6 +75,9 @@ This is the third level. Work on a branch. `main` holds what was released, and `
    Run `python3 -B tools/audit_cases.py ID` to check coverage and the generated files. Disputed answers count only as regression tests.
    A situation that cannot be written shows what the rules are missing. If you change the rules after you have seen the answers, say so in `REVIEW.md`:
    from then on the cases are tests and no longer evidence.
+   Have an independent reader compare a sample of the encoded questions with their descriptions, without seeing any answers.
+   Check that the query reaches the intended person and legal consequence. A second, unrelated reason for the same answer
+   can hide a mistake. Add a control that removes it.
 5. **Try to break it.** `weaken.py LAW` prints what no test notices, as it goes. A run takes an hour or more if a law has many tests. So try
    about a hundred parts with `python3 -B tools/weaken.py LAW --sample 100 --seed 42 | tee FILE`. Add a test for each miss that matters, then run
    `python3 -B tools/weaken.py LAW --again FILE` on the same rules. Record the seed and the rule version. Report invalid variants separately.
@@ -82,8 +85,9 @@ This is the third level. Work on a branch. `main` holds what was released, and `
    If the rules have several people or things of one kind, `node ../hereby/experiments/planner/identities.mjs RULES` lists participants
    that a rule lost sight of. It is slow, and most of its pairs are harmless.
 6. **Have it read blind**, with the third brief. Repeat each finding on the engine, repair it, and add a test that fails on the rules as they were. Then get
-   *another* fresh reader. The law is ready when two in a row find no clear fault. One of them should be a model of another company; ask the owner
-   to arrange that.
+   *another* fresh reader. Require two consecutive clean readings of the same text and rules, including one from another provider.
+   Give each reader only the text, rules, general instructions and an engine for testing examples. Check the file hashes before and after.
+   Reproduce findings independently. Explain disputed readings in the review. A substantive correction resets the count.
 7. **Carry it to the other editions.** 85 laws have several. Each edition has its own text, so compare the texts first and change
    only what the amendment changed.
 8. **Tidy.** `REVIEW.md` says how the text was read, what the record must supply, and what is wrong or missing, as of now. Update `inventory/revised.json`.

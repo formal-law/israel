@@ -20,6 +20,21 @@ The assignment differences concern an unstated date and the identity of the cred
 
 ## What the independent checks add
 
+An independent reader compared six first-pass translations per row with their questions and input declarations, without the answers, rules or engine results. Two of the 36 needed a closer check. Banking 15 distinguished appointments but left the approved nominee's identity in a comment. The vacancy date could also decide the result. Products 72 tested knowledge of a danger without asking whether the maker had the defence. For both, isolate the issue and check the final consequence with a positive and a negative control.
+
+To reproduce the draw, take the represented numbers in ascending order in each of the six initial comparisons. Use one Python `random.Random(42)` and call `sample(numbers, 6)` in table order. The sample covers only cases with an initial translation.
+
+| Test folder | Questions |
+| --- | --- |
+| sick | 2, 8, 16, 17, 19, 42 |
+| gift | 5, 12, 14, 18, 55, 70 |
+| assignment | 4, 12, 29, 31, 67, 80 |
+| products | 7, 51, 57, 72, 113, 121 |
+| il2000278 | 1, 11, 52, 55, 59, 64 |
+| il2000851 | 11, 15, 19, 23, 29, 46 |
+
+## Regression examples
+
 * Pregnancy leave matched every scorable case. A reader still constructed a record in which an absence could be debited twice because payroll posted it a day early. Retain a case for each ordering of the debit, absence and inquiry.
 * A lost dog could be sold a second time after the proceeds had already replaced it. Test the effect on the original object when rights or duties pass to another object or person.
 * The used-car tests detected 60 of 100 sampled deletions on the rules at 7f84c34. With eight additional records, all 40 misses were detected on the same rules at 89e70ac. A fresh reader still found cases involving information created on a different day and multiple signatures on one contract. The deletion check tests conditions the author included. It cannot reveal every omitted condition.
