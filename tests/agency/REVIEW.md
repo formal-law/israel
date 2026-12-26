@@ -241,8 +241,10 @@ linked to an unauthorized waiver, temporary custody and renewed possession of
 one deed, and the disputed self-contracting example. The existing section
 8 duty remains a separate question from attribution of the transaction.
 
-A fourth review produced 21 executable records. On the preceding draft,
-15 had at least one disagreement and six controls agreed. The revised
+A fourth review produced 21 executable records with 73 questions.
+On the preceding draft, 33 answers differed across 15 records. Six
+controls agreed. Replaying the same questions after revision left six
+differences across three records. This was a regression run. The revised
 checks cover proof and knowledge, named powers, personal proceedings,
 capacity at approval, joint action, implied acceptance, continuing duties,
 the principal's own bonus, preparations and the end of security. The
