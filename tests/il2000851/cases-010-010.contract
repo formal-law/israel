@@ -1,0 +1,2 @@
+define case1()
+  under "10 Does §11C(a) prohibit the board from making this proposal?" if not (הצעה_אסורה_לוועדה(@ארז10,@דנה10,@ועדת_גיוס10,@20280302))
