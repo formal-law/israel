@@ -1,0 +1,6 @@
+define case1()
+  under "Prior residence, the statutory commencement and later company income" if נמנה_במחזור(@דן,@20260101) and not נמנה_במחזור(@דן,@20251231) and not נמנה_במחזור(@לי,@20260101)
+define case2()
+  under "Prior residence, the statutory commencement and later company income (2)" if פטור_לחבר(@חברה,@ב) and not פטור_לחבר(@חברה,@א)
+define case3()
+  under "Attribution exception to the personal income definition" if הכנסה_מזכה(@א) and not הכנסה_מזכה(@ב)

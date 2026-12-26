@@ -1,0 +1,4 @@
+define case1()
+  under "First submission on days ninety and ninety-one" if הובאו_בזמן(@נוסח,@1)
+define case2()
+  under "First submission on days ninety and ninety-one (2)" if not (הובאו_בזמן(@נוסח,@2))

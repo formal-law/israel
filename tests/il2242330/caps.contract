@@ -1,0 +1,8 @@
+define case1()
+  under "A resident for 73 days receives a fifth of each ceiling" if פטור_ליחיד(@גל,@קרובה,@בדיוק) and פטור_ליחיד(@גל,@שכר,@בדיוק)
+define case2()
+  under "A resident for 73 days receives a fifth of each ceiling (2)" if not (פטור_ליחיד(@גל,@נוסף,@חריגה) or פטור_ליחיד(@דן,@קרובה,@בדיוק))
+define case3()
+  under "A resident for 73 days receives a fifth of each ceiling (3)" if נמנה_במחזור(@גל,@20261020) and not נמנה_במחזור(@גל,@20261019)
+define case4()
+  under "Mixed income exceeds the combined ceiling by one shekel" if מיועד_לפטור(@גל,@יתרה,@2026) and not פטור_ליחיד(@גל,@יתרה,@כולל)
