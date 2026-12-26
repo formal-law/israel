@@ -1,0 +1,22 @@
+# Written by tools/cases.py from shift.facts. Change that file.
+סוג לימוד = אין
+סוג מקום = צפון
+סוג שנה = 2025, 2024, 2023
+סוג תאריך = 20250302, 20250301, 20240303, 20240304, 20240228, 20240301
+סוג תקנות = אין
+
+# A Saturday shifts the ceremony and study but leaves the named day in place
+כן יום_מיוחד(2025,אחד_במרס,מנוחה)
+כן ראשון_בשבוע_שאחרי_אחד_במרס(2025,20250302)
+כן מחנה_צהל(צפון,20250301)
+כן מחנה_צהל(צפון,20250302)
+
+# The eve of a rest day also shifts activities. Only the sitting and the residence have latitude
+כן יום_מיוחד(2024,שניים_במרס,מנוחה)
+כן ראשון_בשבוע_שאחרי_אחד_במרס(2024,20240303)
+כן סמוך(20240303,20240304)
+לא סמוך(20240303,20240228)
+כן סמוך(20240301,20240228)
+
+# An incomplete postponement calendar
+כן יום_מיוחד(2023,אחד_במרס,זיכרון)

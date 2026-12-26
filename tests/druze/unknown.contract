@@ -1,0 +1,2 @@
+define case1()
+  under "The only unresolved classification is a state commemoration on March 1" if across some record (מועד_פעילויות(@2026,@20260301)) and across some record (not (מועד_פעילויות(@2026,@20260301)))
