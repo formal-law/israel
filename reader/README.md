@@ -16,7 +16,9 @@ node check-reader.mjs ../dist/reading
 node check-planned.mjs ../dist/reading
 ```
 
-Use a fresh destination. Serve that directory as static files with JavaScript modules and raw gzip files. Use Node 22 for the tree check. With Playwright and Chromium installed, run `node browser.cjs SITE_ROOT` with a trailing slash, on a site that was built with `python3 -B tools/publish.py --examples FOLDER`. That test looks for rules of particular laws. So `reader/examples/` keeps those rules, and their phrases, as they were before the law was revised, and only a site built with `--examples` shows them. The catalogue is small enough to load once. Each law and edition has its own compressed payload, fetched on selection.
+Use a fresh destination. Serve that directory as static files with JavaScript modules and raw gzip files. Use Node 22 for the tree check. With Playwright and Chromium installed, run `node browser.cjs SITE_ROOT` with a trailing slash, on a site that was built with `python3 -B tools/publish.py --examples FOLDER`. The catalogue is small enough to load once. Each law and edition has its own compressed payload, fetched on selection.
+
+Use the `--examples` build to follow the examples below. For each `reader/examples/ID.law`, the build substitutes those rules in the latest edition of that book. Earlier editions keep their published rules. Where `reader/examples/ID.forms` exists, the build uses that file and its optional `.context` file for the book’s case vocabulary. The ordinary build uses the published rules and the vocabulary in `terms/` throughout.
 
 The publisher verifies the journal before parsing the rules from each event. The register mapping supplies title identity. Citations come from the local clause labels and the numbered transcription. The default order follows the first cited section. The other clauses of that definition remain together. Select a condition to see its arguments, a heading to inspect the code, or a citation to see the text. The latest edition means the last publication included in the journal. It makes no claim about legal effect on any given day.
 
@@ -32,7 +34,7 @@ only when the rule actually shares it. The structural check compares
 these IDs with the independent field traces in each publication. Even an
 external predicate can have locally bound arguments.
 
-The vocabulary in `reader/terms.js` covers selected predicates, including those of the Companies, Gift, Hazardous Substances, lost-property and seating examples. The [case vocabulary](../terms/README.md) supplies statements in 17 other books. All these editorial interpretations need separate review. The renderer cannot reconstruct a test that the model omitted, type check a whole assembly or decide a case. Calendar dependencies can remain external. The earlier illustrated release and its interactive fixtures are separate publications.
+The vocabulary in `reader/terms.js` covers selected predicates, including those of the Companies, Gift, Hazardous Substances, lost-property and seating examples. The [case vocabulary](../terms/README.md) supplies complete statements for selected predicates whose only argument is a case. The reader checks the signature in the selected edition. A predicate that gains a separate person or date field can no longer use its old case statement. Language models wrote the rules and vocabulary. No lawyer has reviewed them. The renderer cannot reconstruct a test that the model omitted, type check a whole assembly or decide a case. Calendar dependencies can remain external. The earlier illustrated release and its interactive fixtures are separate publications.
 
 For mixed signatures the reader can use lexical patterns with numbered slots. Highlighting identifies an input whose name includes the word ״או״. Such a name can be appropriate for an assessment supplied as a whole. If each alternative needs separate findings, the formalization needs separate calls and a disjunction. Changing a Hebrew phrase cannot introduce that distinction.
 
@@ -102,13 +104,13 @@ The uncustomized reading keeps the original number. The register check
 compares each projected comparison operator and call in source order.
 The browser check exercises both strict and inclusive dates.
 
-In `#judiciary?rule=לפחות_שבעה_חברים`, both limits apply to a single
-membership count. Select the population to see the entire test or a
+In the Judiciary example, open `#judiciary?rule=לפחות_שבעה_חברים`.
+Both limits apply to a single membership count. Select the population to see the entire test or a
 comparison to inspect its endpoint. The noun links to the assumption
 allowing at most one count for the case. This still permits a missing
-count, which cannot satisfy the existential. In the lease book the same
-period vocabulary reads the 60 and 90 day thresholds from different
-rules.
+count, which cannot satisfy the existential. In the lease example,
+the reader uses the same wording for a notice period in two rules,
+one with a 60-day threshold and one with a 90-day threshold.
 
 In a projected sentence, click a logical cue such as למעט or a comparison
 to see its expanded condition and ground. Keyboard users can focus it and
