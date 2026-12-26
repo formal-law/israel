@@ -1,0 +1,2 @@
+define case1()
+  under "11 Is Mira's filing within the objection period?" if across some record (מועד_השגה(@מירה11,@חשבון11,@20060302)) and across some record (not (מועד_השגה(@מירה11,@חשבון11,@20060302)))

@@ -1,0 +1,2 @@
+define case1()
+  under "61 Does this extension prevent deemed acceptance at the ordinary deadline?" if not (not התקבלה_בהעדר_תשובה(@השגה61,@מירה61,@20060305))

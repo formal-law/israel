@@ -1,0 +1,2 @@
+define case1()
+  under "53 Is the objection now deemed accepted?" if התקבלה_בהעדר_תשובה(@השגה53,@מירה53,@20060305)

@@ -1,0 +1,2 @@
+define case1()
+  under "21 Can Mira object on this ground?" if רשאי_להשיג_לפני(@מירה21,@חשבון21,@טענה21,@דנה21,@20060104)

@@ -1,0 +1,2 @@
+define case1()
+  under "29 Can Mira object on this payment ground?" if not (רשאי_להשיג_לפני(@מירה29,@חשבון29,@טענה29,@דנה29,@20060104))

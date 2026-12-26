@@ -1,0 +1,2 @@
+define case1()
+  under "79 Has the required appointing body acted?" if not (ועדה_קיימת(@מועצה79,@ועדה79,@20050901))

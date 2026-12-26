@@ -1,0 +1,2 @@
+define case1()
+  under "92 Is Mira among those entitled to appeal this decision to that court?" if רשאי_לערער(@מירה92,@פסק92,@לענינים_מינהליים,@20060514)

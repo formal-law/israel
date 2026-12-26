@@ -1,0 +1,2 @@
+define case1()
+  under "64 (disputed) Is the extension effective despite the recording date?" if not (הארכה_תקפה(@ארכה64,@השגה64,@30,@20060306))

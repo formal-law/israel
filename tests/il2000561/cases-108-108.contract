@@ -1,0 +1,2 @@
+define case1()
+  under "108 Has the local council discharged its disclosure duty on this notice?" if not (not הודעה_חסרה(@רשות108,@חשבון108))

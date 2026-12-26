@@ -1,0 +1,2 @@
+define case1()
+  under "75 Does the second committee have the prescribed membership count?" if not (הרכב_שלושה_כשירים(@מועצה75,@ועדה_שניה75))

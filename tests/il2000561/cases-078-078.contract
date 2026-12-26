@@ -1,0 +1,2 @@
+define case1()
+  under "78 Has the council completed its appointment duties for this committee?" if not (הרכב_ועדה_כנדרש(@מועצה78,@ועדה78,@20050901))

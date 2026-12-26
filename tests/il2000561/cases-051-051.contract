@@ -1,0 +1,2 @@
+define case1()
+  under "51 Did Dana reply within the ordinary statutory period?" if not (השיב_במועד(@השגה51,@20060306))

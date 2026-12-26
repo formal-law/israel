@@ -1,0 +1,2 @@
+define case1()
+  under "55 Had the objection already been deemed accepted before the rejection?" if התקבלה_בהעדר_תשובה(@השגה55,@מירה55,@20060305)

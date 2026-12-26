@@ -1,0 +1,2 @@
+define case1()
+  under "73 Must the council nevertheless appoint at least one committee?" if חייבת_למנות_ועדה_ויושב_ראש(@מועצה73)

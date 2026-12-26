@@ -1,0 +1,2 @@
+define case1()
+  under "57 (disputed) Did Dana reply in time to prevent deemed acceptance?" if השיב_במועד(@השגה57,@20060306) and not התקבלה_בהעדר_תשובה(@השגה57,@מירה57,@20060305)

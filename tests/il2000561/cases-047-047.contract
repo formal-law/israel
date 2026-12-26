@@ -1,0 +1,2 @@
+define case1()
+  under "47 Does Mira meet section 3(c)'s condition of having missed a timely holder objection?" if not (החמיץ_השגה_על_החזקה(@מירה47,@חשבון47,@20060410))

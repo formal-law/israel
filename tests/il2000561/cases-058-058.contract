@@ -1,0 +1,2 @@
+define case1()
+  under "58 Was the objection deemed accepted at the end of 5 March?" if across some record (התקבלה_בהעדר_תשובה(@השגה58,@מירה58,@20060305)) and across some record (not (התקבלה_בהעדר_תשובה(@השגה58,@מירה58,@20060305)))

@@ -1,0 +1,2 @@
+define case1()
+  under "45 Can Mira invoke section 3(c) in this private civil proceeding?" if טענת_מחזיק_בהליך_משפטי(@מירה45,@חשבון45,@טענה45,@תביעה_אזרחית45,@20060410)

@@ -1,0 +1,2 @@
+define case1()
+  under "42 May Mira now raise the holder defence under section 3(c)?" if across some record (טענת_מחזיק_בהליך_משפטי(@מירה42,@חשבון42,@טענה42,@תביעת_גביה42,@20060410)) and across some record (not (טענת_מחזיק_בהליך_משפטי(@מירה42,@חשבון42,@טענה42,@תביעת_גביה42,@20060410)))

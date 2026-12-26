@@ -1,0 +1,2 @@
+define case1()
+  under "68 (disputed) Is Mira's objection deemed accepted on expiry of the extended period?" if not (התקבלה_בהעדר_תשובה(@השגה68,@מירה68,@20060404))

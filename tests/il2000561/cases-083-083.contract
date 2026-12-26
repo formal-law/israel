@@ -1,0 +1,2 @@
+define case1()
+  under "83 Is this appeal timely?" if across some record (ערר_כדין(@ערר83)) and across some record (not (ערר_כדין(@ערר83)))

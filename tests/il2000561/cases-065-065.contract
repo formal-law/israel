@@ -1,0 +1,2 @@
+define case1()
+  under "65 May the committee grant the full period through 5 April?" if not (הארכה_תקפה(@ארכה65,@השגה65,@31,@20060305))

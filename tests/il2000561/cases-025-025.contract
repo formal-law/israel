@@ -1,0 +1,2 @@
+define case1()
+  under "25 Can Mira object on that ground alone?" if across some record (רשאי_להשיג_לפני(@מירה25,@חשבון25,@טענה25,@דנה25,@20060104)) and across some record (not (רשאי_להשיג_לפני(@מירה25,@חשבון25,@טענה25,@דנה25,@20060104)))

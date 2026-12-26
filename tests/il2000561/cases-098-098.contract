@@ -1,0 +1,2 @@
+define case1()
+  under "98 Does section 7 authorize the minister to regulate these filing arrangements?" if מוסמך_להתקין(@משפטים,@דרכי_הגשת_ערר)

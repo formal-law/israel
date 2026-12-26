@@ -1,0 +1,2 @@
+define case1()
+  under "46 Can Mira invoke section 3(c) for the holder defence?" if טענת_מחזיק_בהליך_משפטי(@מירה46,@חשבון46,@טענה46,@תביעת_גביה46,@20060410)

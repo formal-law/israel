@@ -1,0 +1,2 @@
+define case1()
+  under "63 Does this extension satisfy the statutory conditions for avoiding deemed acceptance?" if not (הארכה_תקפה(@ארכה63,@השגה63,@30,@20060305))

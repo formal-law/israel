@@ -1,0 +1,2 @@
+define case1()
+  under "22 Does the denial of title alone give Mira an objection ground?" if not (עילת_השגה(@טענת_בעלות22,@מירה22,@חשבון22))

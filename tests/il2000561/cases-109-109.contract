@@ -1,0 +1,2 @@
+define case1()
+  under "109 Does this omission breach section 7A?" if not (הודעה_חסרה(@רשות109,@אגרת_מים109))

@@ -1,0 +1,2 @@
+define case1()
+  under "8 Is Mira entitled to make this objection on that day?" if רשאי_להשיג_לפני(@מירה8,@חשבון8,@טענה8,@דנה8,@20060301)

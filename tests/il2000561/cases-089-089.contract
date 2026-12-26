@@ -1,0 +1,2 @@
+define case1()
+  under "89 At filing, did Mira have a reply she could appeal under this Act?" if not (רשאי_לערור(@מירה89,@תשובה89,@20060303))

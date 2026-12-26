@@ -1,0 +1,2 @@
+define case1()
+  under "43 Does section 3(c) preserve this late area defence?" if not (טענת_מחזיק_בהליך_משפטי(@מירה43,@חשבון43,@טענה43,@תביעת_גביה43,@20060410))

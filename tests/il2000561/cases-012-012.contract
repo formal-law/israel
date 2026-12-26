@@ -1,0 +1,2 @@
+define case1()
+  under "12 Can Eli object in his own right to Mira's bill?" if not (רשאי_להשיג_לפני(@אלי12,@חשבון12,@טענה12,@דנה12,@20060104))

@@ -1,0 +1,2 @@
+define case1()
+  under "99 Does section 7 authorize the minister to regulate this procedure?" if מוסמך_להתקין(@משפטים,@סדרי_דין_בערר)

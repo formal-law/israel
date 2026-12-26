@@ -1,0 +1,2 @@
+define case1()
+  under "28 Does the depot payment give Mira a ground to object to the shop bill?" if not (עילת_השגה(@טענה28,@מירה28,@חשבון28))

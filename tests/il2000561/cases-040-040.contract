@@ -1,0 +1,2 @@
+define case1()
+  under "40 May Mira now raise the holder defence under section 3(c)?" if not (טענת_מחזיק_בהליך_משפטי(@מירה40,@חשבון40,@טענה40,@תביעת_גביה40,@20060410))

@@ -1,0 +1,2 @@
+define case1()
+  under "15 Has Mira presented her initial objection to the official specified by this Act?" if not (השיג_כדין_בטענה(@השגה15,@טענה15))

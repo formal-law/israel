@@ -1,0 +1,2 @@
+define case1()
+  under "100 Does the operative wording of section 7 expressly grant this power over judicial appeals?" if not (מוסמך_להתקין(@משפטים,@דרכי_הגשת_ערעור))

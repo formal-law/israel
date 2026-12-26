@@ -1,0 +1,2 @@
+define case1()
+  under "113 May the minister make regulations on this implementation matter?" if מוסמך_להתקין(@פנים,@ענין_ביצוע_אחר)

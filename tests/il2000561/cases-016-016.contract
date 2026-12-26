@@ -1,0 +1,2 @@
+define case1()
+  under "16 Is this location claim an available objection ground?" if עילת_השגה(@טענה16,@מירה16,@חשבון16)

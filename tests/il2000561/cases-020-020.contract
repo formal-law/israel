@@ -1,0 +1,2 @@
+define case1()
+  under "20 Can Mira present the objection even though the survey contradicts her?" if רשאי_להשיג_לפני(@מירה20,@חשבון20,@טענה20,@דנה20,@20060104)

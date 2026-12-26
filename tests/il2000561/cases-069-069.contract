@@ -1,0 +1,2 @@
+define case1()
+  under "69 Is Eli's objection deemed accepted at the end of 5 March?" if התקבלה_בהעדר_תשובה(@השגה_נוספת69,@אלי69,@20060305)

@@ -1,0 +1,2 @@
+define case1()
+  under "77 Does this committee meet the statutory eligibility requirement?" if across some record (הרכב_שלושה_כשירים(@מועצה77,@ועדה77)) and across some record (not (הרכב_שלושה_כשירים(@מועצה77,@ועדה77)))

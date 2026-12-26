@@ -1,0 +1,2 @@
+define case1()
+  under "90 Is the appeal concerning the shop reply timely?" if not (ערר_כדין(@ערר90))

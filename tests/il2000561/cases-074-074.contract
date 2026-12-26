@@ -1,0 +1,2 @@
+define case1()
+  under "74 Does this satisfy the requirements for appointing appeal committees?" if מילאה_חובת_ועדות(@מועצה74,@20050901)

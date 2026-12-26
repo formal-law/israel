@@ -1,0 +1,2 @@
+define case1()
+  under "103 Does the notice satisfy the disclosure duty in this Act?" if not הודעה_חסרה(@רשות103,@חשבון103)

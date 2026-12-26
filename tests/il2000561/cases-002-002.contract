@@ -1,0 +1,2 @@
+define case1()
+  under "2 Must this council appoint a manager from its employees?" if חייבת_למנות_מנהל(@מועצה2)

@@ -1,0 +1,2 @@
+define case1()
+  under "81 Is Mira entitled to file this appeal on 6 April?" if not (רשאי_לערור_לפני(@מירה81,@תשובה81,@ועדה81,@20060406))

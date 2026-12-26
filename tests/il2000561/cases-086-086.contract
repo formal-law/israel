@@ -1,0 +1,2 @@
+define case1()
+  under "86 Can Eli appeal this reply in his own right?" if not (רשאי_לערור_לפני(@אלי86,@תשובה86,@ועדה86,@20060312))

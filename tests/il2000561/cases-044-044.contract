@@ -1,0 +1,2 @@
+define case1()
+  under "44 Does section 3(c) enable her to raise the defence despite that independent bar?" if not (טענת_מחזיק_בהליך_משפטי(@מירה44,@חשבון44,@טענה44,@תביעת_גביה44,@20060410))

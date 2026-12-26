@@ -1,0 +1,2 @@
+define case1()
+  under "24 Can Mira object on that ground alone?" if not (רשאי_להשיג_לפני(@מירה24,@חשבון24,@טענה24,@דנה24,@20060104))

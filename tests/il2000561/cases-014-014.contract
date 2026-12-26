@@ -1,0 +1,2 @@
+define case1()
+  under "14 Does this Act give Mira an objection to that fee notice?" if not (רשאי_להשיג_לפני(@מירה14,@אגרת_אשפה14,@טענה14,@דנה14,@20060104))

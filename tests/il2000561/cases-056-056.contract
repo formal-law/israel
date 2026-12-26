@@ -1,0 +1,2 @@
+define case1()
+  under "56 Is the objection deemed accepted on expiry of the ordinary period?" if התקבלה_בהעדר_תשובה(@השגה56,@מירה56,@20060305)

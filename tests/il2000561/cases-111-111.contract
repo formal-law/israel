@@ -1,0 +1,2 @@
+define case1()
+  under "111 Is the Minister of the Interior entrusted with its implementation?" if ממונה_על_הביצוע(@פנים)

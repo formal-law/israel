@@ -1,0 +1,2 @@
+define case1()
+  under "70 Is Mira's objection deemed accepted at the end of 5 March?" if not (התקבלה_בהעדר_תשובה(@השגה70,@מירה70,@20060305))

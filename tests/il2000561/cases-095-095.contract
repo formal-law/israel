@@ -1,0 +1,2 @@
+define case1()
+  under "95 Is this the judicial forum specified for her appeal?" if not (רשאי_לערער(@מירה95,@פסק95,@אחר,@20060514))

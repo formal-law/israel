@@ -1,0 +1,2 @@
+define case1()
+  under "7 Does that arrangement match the number specified for the office?" if not (מילאה_חובת_מנהל(@מועצה7,@20050901))

@@ -1,0 +1,2 @@
+define case1()
+  under "85 Does Mira have a right to appeal the reply to the committee?" if not (רשאי_לערור_לפני(@מירה85,@תשובה85,@ועדה85,@20060312))

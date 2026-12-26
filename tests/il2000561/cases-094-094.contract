@@ -1,0 +1,2 @@
+define case1()
+  under "94 Is the mayor among those entitled under this Act to appeal this decision in his own name?" if not (רשאי_לערער(@ראש_העיר94,@פסק94,@לענינים_מינהליים,@20060514))

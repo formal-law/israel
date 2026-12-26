@@ -1,0 +1,2 @@
+define case1()
+  under "76 Does this committee meet the statutory eligibility requirement?" if not (הרכב_שלושה_כשירים(@מועצה76,@ועדה76))

@@ -1,0 +1,2 @@
+define case1()
+  under "116 Does the controlling-owner ground fall within the express exceptions allowing a ruling on illegality of the council's act?" if not (אי_חוקיות_במעשה_המועצה(@טענה116) and not אין_הסמכה_בחוק(@מנהל,@להחליט,@טענה116))

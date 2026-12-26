@@ -1,0 +1,2 @@
+define case1()
+  under "66 Is the reply within the extended period?" if השיב_במועד(@השגה66,@20060404)

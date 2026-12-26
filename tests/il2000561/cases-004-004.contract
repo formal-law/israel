@@ -1,0 +1,2 @@
+define case1()
+  under "4 Does that appointment satisfy the council's duty?" if מילאה_חובת_מנהל(@מועצה4,@20050901)

@@ -1,0 +1,2 @@
+define case1()
+  under "23 Can Mira object on that ground alone?" if רשאי_להשיג_לפני(@מירה23,@חשבון23,@טענה23,@דנה23,@20060104)

@@ -1,0 +1,2 @@
+define case1()
+  under "6 Has the council fulfilled the appointment duty?" if not (מילאה_חובת_מנהל(@מועצה6,@20050901))

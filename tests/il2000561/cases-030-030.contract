@@ -1,0 +1,2 @@
+define case1()
+  under "30 Does the absence of day-to-day management power alone establish a listed objection ground?" if not (עילת_השגה(@טענת_ניהול_יומיומי30,@מירה30,@חשבון30))

@@ -1,0 +1,2 @@
+define case1()
+  under "18 Is the alleged error in type an available objection ground?" if עילת_השגה(@טענה18,@מירה18,@חשבון18)

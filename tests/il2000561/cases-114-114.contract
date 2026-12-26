@@ -1,0 +1,2 @@
+define case1()
+  under "114 Does this Act confer that regulation power?" if not (מוסמך_להתקין(@פנים,@מחוץ_לביצוע))

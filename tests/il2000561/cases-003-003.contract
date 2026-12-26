@@ -1,0 +1,2 @@
+define case1()
+  under "3 Must this board appoint a manager under this Act?" if not (חייבת_למנות_מנהל(@מועצה3))

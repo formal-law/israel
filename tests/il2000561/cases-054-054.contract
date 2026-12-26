@@ -1,0 +1,2 @@
+define case1()
+  under "54 Is the objection deemed accepted for lack of a timely reply?" if not (התקבלה_בהעדר_תשובה(@השגה54,@מירה54,@20060305))
