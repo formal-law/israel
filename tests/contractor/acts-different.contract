@@ -1,0 +1,8 @@
+define case1()
+  under "The same parties alone cannot connect two transactions" if חוב_פתוח(@חב1,@ח1,@20200305)
+define case2()
+  under "The same parties alone cannot connect two transactions (2)" if not (עכבון_לחוב(@ט2,@חב1,@20200305))
+define case3()
+  under "The same parties alone cannot connect two transactions (3)" if יתרת_שכר(@ח1,@1000,@20200311)
+define case4()
+  under "The same parties alone cannot connect two transactions (4)" if not (תשלום(@ח2,@דנה,@יוסי,@20200311))

@@ -1,0 +1,6 @@
+define case1()
+  under "Express receipt by the customer takes precedence at a tie" if not (שומר_שכר_עיקרי(@ז1,@יוסי,@20200110))
+define case2()
+  under "Express receipt by the customer takes precedence at a tie (2)" if not (פטור(@ח1,@דנה,@יוסי,@20200110))
+define case3()
+  under "Express receipt by the customer takes precedence at a tie (3)" if תשלום(@ח1,@דנה,@יוסי,@20200110)

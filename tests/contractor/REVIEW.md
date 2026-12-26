@@ -8,10 +8,12 @@ also compared with the [consolidation](https://he.wikisource.org/w/index.php?tit
 ## What the record supplies
 
 Use one engagement per pair of parties and independently priced undertaking.
-Name each new job on an asset, custody spell, incident, defect, repair, expense,
-charge and payment separately, even on a repeat visit. One effective cure ends
-that defect. Give a recurrence its own onset. Use YYYYMMDD or, for intraday
-order, YYYYMMDDhhmm throughout the record. No fixed intervals need calendar
+A joint side can have a collective name. The draft cannot apportion rights
+or duties among its members. Record each new job on an asset, custody
+spell, incident, defect, repair, expense, charge and payment separately,
+even on a repeat visit. An effective cure ends that defect. Give a
+recurrence its own onset. Use YYYYMMDD or, for intraday order, YYYYMMDDhhmm
+throughout the record. No fixed intervals need calendar
 arithmetic. Events count through the inquiry instant. Deadlines include their
 last instant. Use integer amounts in a common unit and include any proposed
 numeric result among the candidates.
@@ -28,6 +30,13 @@ findings bound the interval, including for retrospective inquiries.
 Silence on elapsed time, missing valuations and unquantified settlements
 can leave results open. Open amounts on different queries are independent.
 For consistent alternatives supply linked varying amounts.
+
+Where someone acts for a party, record the actual task, completion on the
+asset, notice or offer and its matching dated attribution (`מטעם`). Use a
+varying row if attribution is disputed. Authority comes from outside this
+Act. Record the legal party directly for overall completion, custody and
+notice recipients. For a commissioned repair, use `תיקון_מטעם` with the
+repair identifier and the customer.
 
 ## Reading and limits
 
@@ -51,20 +60,25 @@ For consistent alternatives supply linked varying amounts.
   and notices to the right party. The earlier discovery governs. A sender
   knows the defect, as does a customer offering a chance to fix it. A notice
   alone establishes neither the first discovery date nor the recipient's
-  knowledge. Notice at the actual trigger is timely. The current bar for
-  noncompliance can still be lifted by timely performance. A missed deadline
-  is a distinct question. Contractor knowledge defeats the noncompliance bar
-  alone. The text sets no cutoff for proved knowledge. Requiring it to
-  precede a late notice would change this result.
+  knowledge. Notice at the actual trigger is timely. We read compliance as
+  a condition of present reliance, even before discovery and while there is
+  time to comply. The bar can still be lifted by timely performance. The
+  separate question of a missed deadline concerns failure to act in time.
+  Another reading would permit reliance, even deduction for an irreparable
+  defect, until that deadline. Contractor knowledge defeats only the
+  noncompliance bar. The text sets no cutoff for proved knowledge. Requiring
+  it to precede a late notice would change this result.
 * §4. For an ordinary repairable defect the waiting period runs from actual
   compliance, even if knowledge already removes the §3 bar. A competing
   reading starts it from knowledge. Urgency sufficient to excuse waiting
   suspends the notice and opportunity duties for urgent repair, subject to
   the independent responsibility bar. One might instead preserve those
   duties and excuse only the act of repair. Urgency alone gives no deduction.
-  Assess authorization just before cure, including a repair commissioned
-  from an identified agent. Split expenses into reasonable and excessive
-  portions. The sum includes outstanding reasonable lines once each.
+  Give the start of a repair lasting more than one instant with `החל_לתקן`.
+  Otherwise the recorded repair is a single act. Test authority at the
+  start and require completion before reimbursement. Urgency on a previous
+  date alone says nothing about when work began. Split reasonable from
+  excessive costs. The sum counts each outstanding reasonable line once.
   Irreparable defects still face §3. The maximum for one defect is the
   smaller of the defect-specific decline and the fee left unpaid before
   elections. Record a deduction separately against a due wage charge, with
@@ -78,11 +92,14 @@ For consistent alternatives supply linked varying amounts.
   between overlapping losses remain outside. Give nonoverlapping losses
   and a consistent schedule within the overall fee.
 * §5. A lien requires present custody from customer delivery for performance
-  and an outstanding charge from the same transaction. Link each payment to
-  its charge and identify wage lines. A separate full settlement credits a
-  quantified line once. An exercised deduction reduces the wage, the charge
-  and the lien. A later payment cannot transfer excess credit to another
-  charge. A wage lien is bounded by the total unpaid fee. After a price
+  and an outstanding charge from the same transaction. Where separately
+  priced parts belong to one transaction, record each pair once with
+  `חלקים_באותה_עסקה`. This links them for the lien while risk under §6 stays
+  with the affected part. Link payments to charges and identify wage
+  lines. A separate full settlement credits a quantified line once.
+  An exercised deduction reduces the wage, the charge and the lien.
+  A later payment cannot transfer excess credit to another charge.
+  A wage lien is bounded by the total unpaid fee. After a price
   reduction affecting multiple charges, supply the revised allocation. A
   single cap cannot apportion the reduction. Distinguish a fully paid line
   of unknown size from payment of the entire fee.
@@ -91,9 +108,11 @@ For consistent alternatives supply linked varying amounts.
   missed the agreed date, treat it as unusable and fall back to reasonable
   time after the first valid completion notice. The text does not specify
   this late-completion case. Loss ends collection but later reacquisition
-  can restore it. For risk, measure custody immediately before loss and
-  after any customer return. Damage on the deadline or when work first
-  finishes is not later than the duty. A later event also needs a cause
+  can restore it. At a tie, assess loss and damage after express customer
+  receipt and before a bare exit from custody. Collection and retention
+  still require possession after the event. Use distinct instants where
+  the order is known. Damage on the deadline or at completion precedes
+  any delay in collection. A later event also needs a cause
   outside the contractor's responsibility to defeat exemption. Each incident
   is tested separately. The paid keeper standard is supplied to the Keepers
   Law. For an indivisible price, a qualifying loss or damage exempts the
@@ -105,6 +124,9 @@ For consistent alternatives supply linked varying amounts.
   rights of a beneficiary or assignee. §8(a) displaces rules by matter,
   with separate inputs for substitute compliance or collection standards.
   Record the combined interval of overlapping overrides of one kind.
+  For a change only to the notice period, give the effective deadline in
+  `סוף_זמן_ההודעה`. A `פגם` override displaces §3 in full. The draft cannot
+  model every possible partial replacement.
   §8(b) routes supply to the Sale Law on the undertaking to furnish
   principal materials for that asset.
   Model severable supplies separately. The referral covers the unit recorded
@@ -150,4 +172,14 @@ check the repairs and the disputed effect of a dated positive fee. They
 also exercise simultaneous elections, an election that exactly fits,
 payment after a deduction, a charge due under revised terms and a fee
 reduction. The alternative readings of knowledge in §4 and the exclusions
-in §§9–10 remain as above. No independent legal assessment has been made.
+in §§9–10 remain as above.
+
+The fourth reading found different treatment of damage and loss at exit.
+It also exposed missing inputs for the start of a repair and authorized
+performance or notices. The acts records test these changes and distinguish
+independent prices in one transaction from instalments of a single fee.
+They check both notice timing and the separate responsibility bar. We
+retained the readings above on present reliance, late knowledge, recovery,
+mixed supplies and prepayment. A fee paid in full leaves nothing to deduct
+from it. A claim to recover money already paid is a different question.
+No independent legal assessment has been made.

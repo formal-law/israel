@@ -1,0 +1,6 @@
+define case1()
+  under "A disputed mandate can determine whether notice was given" if across some record (הודעה(@פ1,@20200210)) and across some record (not (הודעה(@פ1,@20200210)))
+define case2()
+  under "A disputed mandate can determine whether notice was given (2)" if across some record (ניכוי(@פ1,@דנה,@יוסי,@20200301)) and across some record (not (ניכוי(@פ1,@דנה,@יוסי,@20200301)))
+define case3()
+  under "A disputed mandate can determine whether notice was given (3)" if הודעה(@פ1,@20200210) or המועד_להודעה_הוחמץ(@פ1,@20200301)

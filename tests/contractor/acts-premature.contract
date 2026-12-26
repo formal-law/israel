@@ -1,0 +1,6 @@
+define case1()
+  under "Starting before the contractor’s time elapsed, finishing after" if not (תיקן_ברשות(@ת,@דנה,@יוסי,@20200220))
+define case2()
+  under "Starting before the contractor’s time elapsed, finishing after (2)" if not (החזר_הוצאה(@ה,@דנה,@יוסי,@300,@20200220))
+define case3()
+  under "Starting before the contractor’s time elapsed, finishing after (3)" if תוקן(@פ1,@20200220)

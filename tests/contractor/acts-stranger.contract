@@ -1,0 +1,6 @@
+define case1()
+  under "A different date cannot attribute the performance or completion" if חייב_במטלה(@ח1,@ל1,@יוסי,@דנה,@20200120)
+define case2()
+  under "A different date cannot attribute the performance or completion (2)" if not (קבלה_במועד(@ט1,@דנה,@20200120,@20200120))
+define case3()
+  under "A different date cannot attribute the performance or completion (3)" if פטור(@ח1,@דנה,@יוסי,@20200202)

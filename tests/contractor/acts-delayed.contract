@@ -1,0 +1,6 @@
+define case1()
+  under "A prior emergency cannot justify an unrelated later start" if תיקון_עצמי(@פ1,@דנה,@יוסי,@20200201)
+define case2()
+  under "A prior emergency cannot justify an unrelated later start (2)" if not (תיקן_ברשות(@ר1,@דנה,@יוסי,@20200203))
+define case3()
+  under "A prior emergency cannot justify an unrelated later start (3)" if not (החזר_הוצאה(@ה1,@דנה,@יוסי,@300,@20200210))

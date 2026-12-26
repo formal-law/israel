@@ -1,0 +1,8 @@
+define case1()
+  under "A no-fault incident upon exit after the collection deadline" if שומר_שכר_עיקרי(@ז1,@יוסי,@20200110)
+define case2()
+  under "A no-fault incident upon exit after the collection deadline (2)" if איחר_לקבל(@ט1,@20200110)
+define case3()
+  under "A no-fault incident upon exit after the collection deadline (3)" if not (פטור(@ח1,@דנה,@יוסי,@20200110))
+define case4()
+  under "A no-fault incident upon exit after the collection deadline (4)" if not (איחר_לקבל(@ט1,@20200111))
