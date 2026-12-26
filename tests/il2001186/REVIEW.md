@@ -25,10 +25,12 @@ Use YYYYMMDDnn for ordered events and include each date in the calendar. Deadlin
 
 The suffix numbers above follow the Hebrew numbering after §12. Amendment §29 starts §5(b), the new disciplinary provisions and repeal of §§13–14 on 13 May 2019. Other supplied wording is applied from publication. Earlier events can supply evidence for later questions.
 
+Two targeted author checks follow duties before performance. For §11A(b), give each [request](forwarding.facts) its own identifier and list the adviser's redactions and transmissions. The question asks what remains to be done before forwarding. Supply a finding on omission to the extent possible. Forwarding alone establishes neither compliance nor a remedy for a disclosure. The request remains a basis for advice. Under §12D(b)(1), [permanent inability](removal.facts) arising during a term carries the written removal duty until that term ends. No fixed interval is assumed. Other grounds retain their own dated tests.
+
 ## Questions for review
 
 - **§§5(a), 6(e).** Suspension on January 31 ends February 1. The draft uses holder status at the cutoff and charges no catch-up fee. A practice-during-the-year reading could charge one. Check whether restoration creates a separate payment date. See [suspension](suspension.facts). This recurs in annual licensing.
 - **Amendment §§29–30.** Conduct on May 12 is first investigated on May 13. The draft uses new procedure and flags the need for earlier substantive law. Beginning a council or appointed-member investigation the previous day preserves old §§12–14. Check the old grounds and any general transition rule before treating the earlier act as a new offence. See [transition](transition.facts). This affects other disciplinary reforms.
 - **§12, suffix 27(e)(3).** A decision to file in month eleven precedes the committee ruling in month thirteen. The draft continues a live interim order until the ruling. An absolute twelve-month cap would release the accountant sooner. Check whether the cap limits only discretionary extensions. See [interim](interim.facts). The same question can arise when temporary orders await a ruling in other laws.
 
-The 17 records contain 180 author questions. They retain the former fee, transition, prosecutorial discretion, appeal, quorum and control examples.
+The 19 records contain 192 author questions. They retain the former fee, transition, prosecutorial discretion, appeal, quorum and control examples.

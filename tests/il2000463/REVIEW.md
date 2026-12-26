@@ -30,7 +30,11 @@ notices to a particular defect and distinguishing a power from its exercise.
   Amendment §1 requires Education Committee approval for the rate order.
 - §3(c). Give a separate defect per toddler and centre. The centre owes prompt
   notice to the home authority and statutory inspector. Recording both notices
-  alone does not establish promptness. First knowledge by any route triggers
+  alone does not establish promptness. The [notice sample](notices.facts)
+  fixes the home authority at first knowledge by the centre. List all notices
+  by defect. The combined duty remains while either recipient still lacks
+  notice. Repeated information about the same defect does not restart it.
+  First knowledge by any route triggers
   action by the informed authority. Apply the edition at knowledge, with the
   toddler's status and centre licence assessed at the incident. Amendment 5
   changed committee procedures. It leaves §3(c) intact. In the [date regression](knowledge.facts)
