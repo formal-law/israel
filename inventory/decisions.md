@@ -137,6 +137,36 @@ facts the older rules could express. No lawyer has reviewed these examples.
   lifts the personal exemption from disclosure but still bars receipt of the mediator's words
   until consent. The scope of that distinction remains open.
 
+## Four comparisons with the preceding rules
+
+A model checked selected Hebrew provisions and ran `law ask` on the first approximations
+and their predecessors at `1e697ad2`. No lawyer reviewed these examples.
+
+- **Neglected buildings §§3–5.** Both versions presume delivery to Dan after 72 hours.
+  When Tal gets no letter, neither applies a general bar to pleading ignorance. A personal bar
+  against Dan remains disputed. The initial draft made display depend on prior mailing.
+  [Display](../tests/il2000784/il2000784.facts) now falls due even before the committee chooses
+  the wording. The old tax test supplied elapsed years. The [draft](../tests/il2000784/tax.facts)
+  follows ownership, giving the 1992 exemption to Yael and the last year, 1996, to Ruth.
+  Whether relief passes to the buyer remains open.
+- **Land acquisition §§1, 4, 6.** Both versions let a notified absentee claim despite finality.
+  [After appeal](../tests/il2001197/deposit.facts), Yael can claim on the first anniversary.
+  Dan appeared through an agent and cannot. In another record Yael filed on time before
+  Dan succeeded her. The old rule counted a timely claim. The first draft looked only for
+  Dan's filing and invoked judicial determination despite a complete agreement.
+  [Full succession](../tests/il2001197/transfer.facts) now preserves the claim on the same
+  interest. A stranger's filing does not count. Partial succession needs separate evidence for each share.
+- **Survivor benefits §§6–9.** Both versions block February payment to a child when the
+  deceased was paid for February. A different deceased person's March payment leaves the
+  child eligible in March. The [draft](../tests/il2000606/family.facts) also divides 10,000
+  equally between two children even though only one applied.
+- **Book deposits §2(c).** Both versions cancel payment for a return to the depositor on
+  day 14 and leave 29 due for a return on day 15. The [dated record](../tests/il2000474/il2000474.facts)
+  also shows payment due at receipt. The initial draft still permitted a second return the
+  next day. The [correction](../tests/il2000474/REVIEW.md) ends that permission for the
+  returned copy on later days. Another copy can still be returned. The same-day question
+  concerns authority immediately before the act.
+
 ## What the blind samples changed
 
 Claude received the supplied text, the draft rules, relevant amendment material and access to the engine.
