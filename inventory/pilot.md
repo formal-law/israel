@@ -19,7 +19,10 @@ Each author had the text and commencement information. A different agent wrote t
 | [Agency](../tests/agency/REVIEW.md) | 105 | 104 | 0 | 1 | 0 | 5e1998f |
 | [Equal pay](../tests/equalpay/REVIEW.md) | 111 | 104 | 1 | 0 | 6 | 2f84550 |
 | [Duty to assist](../tests/bystander/REVIEW.md) | 59 | 53 | 0 | 0 | 6 | bffb596 |
-| Total | 880 | 838 | 7 | 7 | 28 | |
+| [Residential security services](../tests/guards/REVIEW.md) | 125 | 107 | 3 | 5 | 10 | dd63551 |
+| [Discrimination in goods and services](../tests/discrimination/REVIEW.md) | 201 | 182 | 6 | 4 | 9 | e026e99 |
+| [Employment and applicant notices](../tests/notice/REVIEW.md) | 195 | 183 | 3 | 6 | 3 | 0aaf754 |
+| Total | 1,401 | 1,310 | 19 | 22 | 50 | |
 
 The assignment differences concern an unstated date and the identity of the creditor asked about. The four Civil Defence cases omit a trial. Keep the original question, show how it was translated and test both the given facts and the version with an express proceeding. The two rows for selected provisions leave the rest of those laws outside this comparison.
 
@@ -50,6 +53,17 @@ The second reader restarted the generator with the same seed and drew eight case
 | equalpay | 4, 28, 57, 73, 75, 87, 96, 98 |
 
 Separate targeted checks concerned the missing notice deadline in contractor 18, the carrier's maturity and payment in agency 72 and the link between reporting date and payroll year in equal pay 44.
+
+The third sample used the same method and seed. The three samples together cover 100 translations. They check a person or event against the given description and can uncover problems even where the engine gave the expected answer. Sampling equal numbers per assignment gives extra weight to short statutes. Do not infer a corpus-wide error rate.
+
+| Test folder | Questions |
+| --- | --- |
+| bystander | 2, 9, 10, 16, 17, 19, 43, 50 |
+| guards | 12, 14, 56, 74, 80, 91, 103, 124 |
+| discrimination | 7, 8, 9, 24, 56, 61, 134, 160 |
+| notice | 52, 58, 109, 142, 146, 170, 183, 187 |
+
+Discrimination 134 omitted proof that the business also refused outsiders. Question 160 used a hypothetical sale to stand for an established tort. Notice 187 grouped two regulatory powers, so reversing the requested combinations did not change the question. The targeted checks included rescue by a single safe method, a separate permit under another statute, the scope of an organization's participation in court and the length of an extended job. Look for details that appear only in a comment or an identifier.
 
 ## Regression examples
 
