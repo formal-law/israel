@@ -1,6 +1,8 @@
 ## 1,3(a) The garage photographs corrosion while servicing the engine
+כן יום_המועד(1,20180504)
+כן יום_המועד(2,20240201)
 כן מוסך(garage)
-כן תוקן_או_טופל(car,garage,20180504)
+כן תוקן_או_טופל(car,garage,1)
 כן מעיד_על_מצב(photo,car)
 כן נוצר(photo,garage,20180504)
 ? yes: מידע_על_רכב(@photo,@car)
@@ -9,7 +11,7 @@
 ? no: עדיין_חייב_לשמור(@garage,@photo,@20180503)
 
 ## 3(a) A later visit does not restart the period for the old photo
-כן תוקן_או_טופל(car,garage,20240201)
+כן תוקן_או_טופל(car,garage,2)
 לא חלפו(7,20180504,20250503)
 כן חלפו(7,20180504,20250504)
 ? no: חייב_לשמור(@garage,@photo,@7,@20240201,@20250504)
@@ -18,7 +20,7 @@
 
 ## 3(a) A second garage services the car that day and receives the photo later
 כן מוסך(second)
-כן תוקן_או_טופל(car,second,20180504)
+כן תוקן_או_טופל(car,second,1)
 כן הגיע(photo,second,20240201)
 ? no: עדיין_חייב_לשמור(@second,@photo,@20180504)
 ? no: חייב_לשמור(@second,@photo,@7,@20180504,@20240201)

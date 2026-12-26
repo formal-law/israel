@@ -3,38 +3,41 @@
 סוג טופס = אין
 סוג מבחן = אין
 סוג מידע = photo, claimDetails, invoice
-סוג סדר_קבלה = 0
 סוג עסקה = אין
 סוג פגיעה = אין
 סוג קילומטרים = אין
+סוג רגע = 1, 2, 3
 סוג רכב = car
 סוג שנים = 7
-סוג תאריך = 20081201, 20081205, 20081206, 20081207
+סוג תאריך = 20081201, 20081205, 20081207, 20081206
 סוג תקנות = אין
 סוג תשלום = אין
 
 # 2(a),9(a) A pre-existing purchase, repair and damage settlement
-כן נרשם_לפי_פקודת_התעבורה(car,20081201)
-כן ניתן_רישיון_רכב(car,20081201)
-כן רכש(buyer,car,20081205)
+כן יום_המועד(1,20081201)
+כן יום_המועד(2,20081205)
+כן יום_המועד(3,20081207)
+כן נרשם_לפי_פקודת_התעבורה(car,1)
+כן ניתן_רישיון_רכב(car,1)
+כן רכש(buyer,car,2)
 כן מוסך(workshop)
-כן תוקן_או_טופל(car,workshop,20081201)
+כן תוקן_או_טופל(car,workshop,1)
 כן מעיד_על_מצב(photo,car)
 כן מחזיק(workshop,photo,20081205)
 כן מחזיק(workshop,photo,20081206)
 כן מבטח_לפי_חוק_הפיקוח(insurer)
-כן ביטח(insurer,car,20081201)
+כן ביטח(insurer,car,1)
 כן פירוט_נזק_או_ירידת_ערך(claimDetails,car)
 כן מחזיק(insurer,claimDetails,20081205)
 כן מחזיק(insurer,claimDetails,20081206)
 
 # 1,2(a) The insurer also holds a general condition photo and the garage has lost its invoice
 כן מחזיק(insurer,photo,20081206)
-כן על_תיקון_או_טיפול(invoice,car,20081201)
+כן על_תיקון_או_טיפול(invoice,car,workshop,1)
 
 # 2(a),3(a) A second garage gets a photo before its first service of this vehicle
 כן מוסך(second)
 כן הגיע(photo,second,20081206)
 כן מחזיק(second,photo,20081206)
 כן מחזיק(second,photo,20081207)
-כן תוקן_או_טופל(car,second,20081207)
+כן תוקן_או_טופל(car,second,3)

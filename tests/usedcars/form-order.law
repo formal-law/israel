@@ -1,0 +1,49 @@
+# Written by tools/cases.py from form-order.facts. Change that file.
+סוג אדם = dealer, buyer
+סוג טופס = form
+סוג מבחן = אין
+סוג מידע = אין
+סוג עסקה = sale
+סוג פגיעה = אין
+סוג קילומטרים = אין
+סוג רגע = 1, 2, 3, 4, 5, 6
+סוג רכב = car
+סוג שנים = 7
+סוג תאריך = 20230430, 20250430
+סוג תקנות = אין
+סוג תשלום = אין
+
+# 4(a),4(c) Delivery could fall on either side of signature within the same day
+כן יום_המועד(1,20230430)
+כן יום_המועד(2,20250430)
+כן יום_המועד(3,20250430)
+כן יום_המועד(4,20250430)
+כן יום_המועד(5,20250430)
+כן יום_המועד(6,20250430)
+כן נרשם_לפי_פקודת_התעבורה(car,1)
+כן ניתן_רישיון_רכב(car,1)
+כן עסקה_למכירת(sale,car)
+כן מועד_העסקה(sale,5)
+כן מוכר(dealer,sale)
+כן רוכש(buyer,sale)
+כן בעל_הרכב(dealer,car,5)
+כן רשום_כבעלים(dealer,car,5)
+כן עוסק_לפי_חוק_הגנת_הצרכן(dealer,20250430)
+כן עיסוקו_מכירת_רכב_משומש(dealer,20250430)
+כן נחתם_חוזה(sale,dealer,buyer,3)
+כן חתם_על_טופס(dealer,form,2)
+משתנה מסר_טופס(dealer,form,buyer,2) = beforeSigning
+משתנה מסר_טופס(dealer,form,buyer,4) = אינו beforeSigning
+כן אישר_קבלה_בחתימה(buyer,form,4)
+כן נפרד_מהחוזה(form,sale)
+כן צוין_כעוסק(form,dealer)
+כן צוין_כבעלים(form,dealer)
+כן פירט_שם_מלא(form,dealer)
+כן פירט_מספר_זהות(form,dealer)
+כן פירט_מען_מלא(form,dealer)
+כן פירט_מספר_בעלים(form,car)
+כן פירט_סכום(form,sale)
+
+# 4(c),5 Disclosure of business status after closing is too late
+משתנה גילה_את_עיסוקו(dealer,buyer,sale,5) = atClosing
+משתנה גילה_את_עיסוקו(dealer,buyer,sale,6) = אינו atClosing

@@ -3,10 +3,10 @@
 סוג טופס = form, wrong
 סוג מבחן = אין
 סוג מידע = אין
-סוג סדר_קבלה = 0
 סוג עסקה = sale
 סוג פגיעה = dent
 סוג קילומטרים = אין
+סוג רגע = 1
 סוג רכב = car, otherCar
 סוג שנים = 7
 סוג תאריך = 20210507
@@ -14,26 +14,31 @@
 סוג תשלום = אין
 
 # 4(b) A signed form listing known damage and varying three required details
+כן יום_המועד(1,20210507)
 כן עסקה_למכירת(sale,car)
-כן מועד_העסקה(sale,20210507)
-כן בעל_הרכב(seller,car,20210507)
+כן מועד_העסקה(sale,1)
+כן בעל_הרכב(seller,car,1)
 כן מוכר(seller,sale)
 כן רוכש(buyer,sale)
-כן חתם_על_טופס(seller,form,20210507)
+כן חתם_על_טופס(seller,form,1)
+כן צוין_כעוסק(form,seller)
+כן צוין_כבעלים(form,seller)
 כן פירט_שם_מלא(form,seller)
 כן פירט_מספר_זהות(form,seller)
 משתנה פירט_מען_מלא(form,seller) = address
 כן פירט_מספר_בעלים(form,car)
-כן ידע_על_חברת_החכר(seller,lessor,car,20210507)
+כן ידע_על_חברת_החכר(seller,lessor,car,1)
 כן פירט_מספר_חברת_החכר(form,lessor)
 משתנה פירט_שם_חברת_החכר(form,lessor) = companyName
-כן ידע_על_פגיעה(seller,dent,car,20210507)
+כן ידע_על_פגיעה(seller,dent,car,1)
 כן פירט_פגיעה(form,dent)
-כן ידע_קילומטרים(seller,car,20210507)
+כן ידע_קילומטרים(seller,car,1)
 משתנה פירט_קילומטרים(form,car) = mileage
 כן פירט_סכום(form,sale)
 
 # 4(b) A different form has the price of this sale but particulars of another vehicle
+כן צוין_כעוסק(wrong,seller)
+כן צוין_כבעלים(wrong,seller)
 כן פירט_שם_מלא(wrong,seller)
 כן פירט_מספר_זהות(wrong,seller)
 כן פירט_מען_מלא(wrong,seller)

@@ -1,0 +1,50 @@
+# Written by tools/cases.py from buyout.facts. Change that file.
+סוג אדם = dealer, partner, outside
+סוג טופס = form
+סוג מבחן = אין
+סוג מידע = אין
+סוג עסקה = sale
+סוג פגיעה = אין
+סוג קילומטרים = אין
+סוג רגע = 1, 2, 3
+סוג רכב = car
+סוג שנים = 7
+סוג תאריך = 20210401, 20220404, 20220405
+סוג תקנות = אין
+סוג תשלום = אין
+
+# 4(c),5 A dealer and a partner transfer their shares to the dealer and an outside buyer
+כן יום_המועד(1,20210401)
+כן יום_המועד(2,20220404)
+כן יום_המועד(3,20220405)
+כן נרשם_לפי_פקודת_התעבורה(car,1)
+כן ניתן_רישיון_רכב(car,1)
+כן עסקה_למכירת(sale,car)
+כן מועד_העסקה(sale,3)
+כן עוסק_לפי_חוק_הגנת_הצרכן(dealer,20220405)
+כן עיסוקו_מכירת_רכב_משומש(dealer,20220405)
+כן בעל_הרכב(dealer,car,3)
+כן בעל_הרכב(partner,car,3)
+כן רשום_כבעלים(dealer,car,3)
+כן רשום_כבעלים(partner,car,3)
+כן מוכר(dealer,sale)
+כן מוכר(partner,sale)
+כן רוכש(dealer,sale)
+כן רוכש(outside,sale)
+כן נחתם_חוזה(sale,dealer,outside,3)
+כן חתם_על_טופס(dealer,form,2)
+כן מסר_טופס(dealer,form,outside,2)
+כן אישר_קבלה_בחתימה(outside,form,2)
+כן נפרד_מהחוזה(form,sale)
+כן צוין_כעוסק(form,dealer)
+כן צוין_כבעלים(form,dealer)
+כן צוין_כבעלים(form,partner)
+כן פירט_שם_מלא(form,dealer)
+כן פירט_מספר_זהות(form,dealer)
+כן פירט_מען_מלא(form,dealer)
+כן פירט_שם_מלא(form,partner)
+כן פירט_מספר_זהות(form,partner)
+כן פירט_מען_מלא(form,partner)
+כן פירט_מספר_בעלים(form,car)
+כן פירט_סכום(form,sale)
+משתנה גילה_את_עיסוקו(dealer,outside,sale,3) = toBuyer

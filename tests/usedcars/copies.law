@@ -3,34 +3,40 @@
 סוג טופס = form
 סוג מבחן = אין
 סוג מידע = אין
-סוג סדר_קבלה = 0
 סוג עסקה = sale
 סוג פגיעה = אין
 סוג קילומטרים = אין
+סוג רגע = 1, 2, 3, 4
 סוג רכב = car
 סוג שנים = 7
-סוג תאריך = 20220313, 20230313, 20230311, 20230312
+סוג תאריך = 20220313, 20230311, 20230312, 20230313
 סוג תקנות = אין
 סוג תשלום = אין
 
 # 4(a)(2),5 Form delivered between the original signature and signing another copy
-כן נרשם_לפי_פקודת_התעבורה(car,20220313)
-כן ניתן_רישיון_רכב(car,20220313)
+כן יום_המועד(1,20220313)
+כן יום_המועד(2,20230311)
+כן יום_המועד(3,20230312)
+כן יום_המועד(4,20230313)
+כן נרשם_לפי_פקודת_התעבורה(car,1)
+כן ניתן_רישיון_רכב(car,1)
 כן עסקה_למכירת(sale,car)
-כן מועד_העסקה(sale,20230313)
-כן בעל_הרכב(dealer,car,20230313)
-כן רשום_כבעלים(dealer,car,20230313)
+כן מועד_העסקה(sale,4)
+כן בעל_הרכב(dealer,car,4)
+כן רשום_כבעלים(dealer,car,4)
 כן מוכר(dealer,sale)
 כן רוכש(first,sale)
 כן עוסק_לפי_חוק_הגנת_הצרכן(dealer,20230313)
 כן עיסוקו_מכירת_רכב_משומש(dealer,20230313)
-כן גילה_את_עיסוקו(dealer,first,sale)
-כן נחתם_חוזה(sale,dealer,first,20230311)
-כן נחתם_חוזה(sale,dealer,first,20230313)
-כן חתם_על_טופס(dealer,form,20230312)
-כן מסר_טופס(dealer,form,first,20230312)
-כן אישר_קבלה_בחתימה(first,form,20230312)
+כן גילה_את_עיסוקו(dealer,first,sale,4)
+כן נחתם_חוזה(sale,dealer,first,2)
+כן נחתם_חוזה(sale,dealer,first,4)
+כן חתם_על_טופס(dealer,form,3)
+כן מסר_טופס(dealer,form,first,3)
+כן אישר_קבלה_בחתימה(first,form,3)
 כן נפרד_מהחוזה(form,sale)
+כן צוין_כעוסק(form,dealer)
+כן צוין_כבעלים(form,dealer)
 כן פירט_שם_מלא(form,dealer)
 כן פירט_מספר_זהות(form,dealer)
 כן פירט_מען_מלא(form,dealer)
@@ -39,7 +45,7 @@
 
 # 4(a)(2) The second buyer first signs at closing and got the form in time
 כן רוכש(second,sale)
-כן נחתם_חוזה(sale,dealer,second,20230313)
-כן מסר_טופס(dealer,form,second,20230312)
-כן אישר_קבלה_בחתימה(second,form,20230312)
-כן גילה_את_עיסוקו(dealer,second,sale)
+כן נחתם_חוזה(sale,dealer,second,4)
+כן מסר_טופס(dealer,form,second,3)
+כן אישר_קבלה_בחתימה(second,form,3)
+כן גילה_את_עיסוקו(dealer,second,sale,4)

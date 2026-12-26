@@ -1,0 +1,8 @@
+define case1()
+  under "4(b) A dealer who owns the car records both names but identifies the wrong owner" if across some record (פורט_במדויק(@form,@dealer,@sale,@1)) and across some record (not (פורט_במדויק(@form,@dealer,@sale,@1)))
+define case2()
+  under "4(b) A dealer who owns the car records both names but identifies the wrong owner (2)" if not (פורט_במדויק(@form,@dealer,@sale,@1) and צוין_כבעלים(@form,@other))
+define case3()
+  under "4(b) A dealer who owns the car records both names but identifies the wrong owner (3)" if not (פורט_במדויק(@form,@dealer,@sale,@1) and not צוין_כבעלים(@form,@dealer))
+define case4()
+  under "4(b) A dealer who owns the car records both names but identifies the wrong owner (4)" if not צוין_כבעלים(@form,@dealer) or צוין_כבעלים(@form,@other) or פורט_במדויק(@form,@dealer,@sale,@1)

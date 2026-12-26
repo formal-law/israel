@@ -3,10 +3,10 @@
 סוג טופס = אין
 סוג מבחן = אין
 סוג מידע = photo, payout
-סוג סדר_קבלה = 0
 סוג עסקה = אין
 סוג פגיעה = אין
 סוג קילומטרים = אין
+סוג רגע = 1, 2, 3
 סוג רכב = car
 סוג שנים = 7
 סוג תאריך = 20180504, 20180505, 20190505, 20200505
@@ -14,24 +14,27 @@
 סוג תשלום = postage, copy
 
 # 2(b) Two successive buyers are each entitled to the same photo
-כן נרשם_לפי_פקודת_התעבורה(car,20180504)
-כן ניתן_רישיון_רכב(car,20180504)
-כן רכש(first,car,20180505)
-כן רכש(second,car,20190505)
+כן יום_המועד(1,20180504)
+כן יום_המועד(2,20180505)
+כן יום_המועד(3,20190505)
+כן נרשם_לפי_פקודת_התעבורה(car,1)
+כן ניתן_רישיון_רכב(car,1)
+כן רכש(first,car,2)
+כן רכש(second,car,3)
 כן מוסך(garage)
-כן תוקן_או_טופל(car,garage,20180504)
+כן תוקן_או_טופל(car,garage,1)
 כן מעיד_על_מצב(photo,car)
 כן מחזיק(garage,photo,20200505)
 כן בעד_הוצאות_מסירה(postage,photo,garage,first)
 
 # 2(b) Another garage has a copy but did not incur this expense
 כן מוסך(other)
-כן תוקן_או_טופל(car,other,20190505)
+כן תוקן_או_טופל(car,other,3)
 כן מחזיק(other,photo,20200505)
 
 # 2(b) The insurer has costs of its own for supplying a payout record
 כן מבטח_לפי_חוק_הפיקוח(insurer)
-כן ביטח(insurer,car,20180504)
+כן ביטח(insurer,car,1)
 כן סכום_תגמולים(payout,car)
 כן מחזיק(insurer,payout,20180505)
 כן מחזיק(insurer,payout,20200505)

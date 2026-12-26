@@ -3,10 +3,10 @@
 סוג טופס = form
 סוג מבחן = אין
 סוג מידע = אין
-סוג סדר_קבלה = 0
 סוג עסקה = sale
 סוג פגיעה = אין
 סוג קילומטרים = אין
+סוג רגע = 1, 2
 סוג רכב = car
 סוג שנים = 7
 סוג תאריך = 20110601, 20140601
@@ -14,20 +14,24 @@
 סוג תשלום = אין
 
 # 4(b)(1)–(3) All particulars of the seller, corporate owner and known leasing company
-כן נרשם_לפי_פקודת_התעבורה(car,20110601)
-כן ניתן_רישיון_רכב(car,20110601)
+כן יום_המועד(1,20110601)
+כן יום_המועד(2,20140601)
+כן נרשם_לפי_פקודת_התעבורה(car,1)
+כן ניתן_רישיון_רכב(car,1)
 כן עסקה_למכירת(sale,car)
-כן מועד_העסקה(sale,20140601)
+כן מועד_העסקה(sale,2)
 כן מוכר(seller,sale)
-לא רשום_כבעלים(seller,car,20140601)
+לא רשום_כבעלים(seller,car,2)
 כן רוכש(buyer,sale)
-כן בעל_הרכב(owner,car,20140601)
+כן בעל_הרכב(owner,car,2)
 כן תאגיד(owner)
-כן נחתם_חוזה(sale,seller,buyer,20140601)
-כן חתם_על_טופס(seller,form,20140601)
-כן מסר_טופס(seller,form,buyer,20140601)
-כן אישר_קבלה_בחתימה(buyer,form,20140601)
+כן נחתם_חוזה(sale,seller,buyer,2)
+כן חתם_על_טופס(seller,form,2)
+כן מסר_טופס(seller,form,buyer,2)
+כן אישר_קבלה_בחתימה(buyer,form,2)
 כן נפרד_מהחוזה(form,sale)
+כן צוין_כעוסק(form,seller)
+כן צוין_כבעלים(form,owner)
 כן פירט_שם_מלא(form,seller)
 כן פירט_מען_מלא(form,seller)
 משתנה פירט_מספר_זהות(form,seller) = sellerID
@@ -38,7 +42,7 @@
 משתנה פירט_מספר_תאגיד(form,owner) = corporateNumber
 כן פירט_מען_תאגיד(form,owner)
 כן פירט_מספר_בעלים(form,car)
-כן ידע_על_חברת_החכר(seller,lessor,car,20140601)
+כן ידע_על_חברת_החכר(seller,lessor,car,2)
 כן פירט_שם_חברת_החכר(form,lessor)
 משתנה פירט_מספר_חברת_החכר(form,lessor) = leasingNumber
 כן פירט_סכום(form,sale)

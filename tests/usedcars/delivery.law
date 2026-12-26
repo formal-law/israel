@@ -3,10 +3,10 @@
 סוג טופס = אין
 סוג מבחן = אין
 סוג מידע = invoice, photo
-סוג סדר_קבלה = 0
 סוג עסקה = אין
 סוג פגיעה = אין
 סוג קילומטרים = אין
+סוג רגע = 1, 2, 3, 4
 סוג רכב = car
 סוג שנים = 7
 סוג תאריך = 20230101, 20230102, 20230103, 20230104
@@ -14,24 +14,28 @@
 סוג תשלום = postage, other, copy
 
 # 2,3(a) The garage sends its only copy and bills after delivery
+כן יום_המועד(1,20230101)
+כן יום_המועד(2,20230102)
+כן יום_המועד(3,20230103)
+כן יום_המועד(4,20230104)
 כן מוסך(garage)
-כן נרשם_לפי_פקודת_התעבורה(car,20230101)
-כן ניתן_רישיון_רכב(car,20230101)
-כן תוקן_או_טופל(car,garage,20230101)
-כן רכש(buyer,car,20230102)
-כן על_תיקון_או_טיפול(invoice,car,20230101)
+כן נרשם_לפי_פקודת_התעבורה(car,1)
+כן ניתן_רישיון_רכב(car,1)
+כן תוקן_או_טופל(car,garage,1)
+כן רכש(buyer,car,2)
+כן על_תיקון_או_טיפול(invoice,car,garage,1)
 כן מחזיק(garage,invoice,20230102)
-כן מסר_מידע(garage,invoice,buyer,20230103)
+כן מסר_מידע(garage,invoice,buyer,3)
 לא מחזיק(garage,invoice,20230104)
 כן בעד_הוצאות_מסירה(postage,invoice,garage,buyer)
 לא חלפו(7,20230101,20230104)
 
 # 2(b) A later purchase cannot turn earlier delivery to the second buyer into an eligible one
-כן רכש(second,car,20230104)
-כן מסר_מידע(garage,invoice,second,20230101)
+כן רכש(second,car,4)
+כן מסר_מידע(garage,invoice,second,1)
 כן בעד_הוצאות_מסירה(other,invoice,garage,second)
 
 # 2(b) A delivery still in the future cannot establish an earlier charge
 כן מעיד_על_מצב(photo,car)
-כן מסר_מידע(garage,photo,buyer,20230104)
+כן מסר_מידע(garage,photo,buyer,4)
 כן בעד_הוצאות_מסירה(copy,photo,garage,buyer)

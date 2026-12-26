@@ -1,0 +1,33 @@
+# Written by tools/cases.py from form-owner.facts. Change that file.
+סוג אדם = dealer, buyer, other
+סוג טופס = form
+סוג מבחן = אין
+סוג מידע = אין
+סוג עסקה = sale
+סוג פגיעה = אין
+סוג קילומטרים = אין
+סוג רגע = 1
+סוג רכב = car
+סוג שנים = 7
+סוג תאריך = 20240112
+סוג תקנות = אין
+סוג תשלום = אין
+
+# 4(b) A dealer who owns the car records both names but identifies the wrong owner
+כן יום_המועד(1,20240112)
+כן עסקה_למכירת(sale,car)
+כן מועד_העסקה(sale,1)
+כן בעל_הרכב(dealer,car,1)
+כן מוכר(dealer,sale)
+כן רוכש(buyer,sale)
+כן צוין_כעוסק(form,dealer)
+משתנה צוין_כבעלים(form,dealer) = ownerShown
+משתנה צוין_כבעלים(form,other) = extraOwner
+כן פירט_שם_מלא(form,dealer)
+כן פירט_מספר_זהות(form,dealer)
+כן פירט_מען_מלא(form,dealer)
+כן פירט_שם_מלא(form,other)
+כן פירט_מספר_זהות(form,other)
+כן פירט_מען_מלא(form,other)
+כן פירט_מספר_בעלים(form,car)
+כן פירט_סכום(form,sale)

@@ -1,0 +1,6 @@
+define case1()
+  under "6(a),6(b) A premature report reaches the authority on the morning of the test" if not (הודעת_תחנה(@car,@8100,@2))
+define case2()
+  under "6(a),6(b) A premature report reaches the authority on the morning of the test (2)" if הודעת_תחנה(@car,@7900,@3)
+define case3()
+  under "6(a),6(b) A premature report reaches the authority on the morning of the test (3)" if חייבת_לציין_ברישיון(@car,@7900,@20200203,@20200203)

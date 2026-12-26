@@ -1,0 +1,37 @@
+## 1,2,4,6 Registration and licensing take place between two transfers on the same day
+סוג שנים = 7
+כן יום_המועד(1,20230605)
+כן יום_המועד(2,20230605)
+כן יום_המועד(3,20230605)
+כן יום_המועד(4,20230605)
+כן נרשם_לפי_פקודת_התעבורה(car,2)
+כן ניתן_רישיון_רכב(car,3)
+כן רכש(first,car,1)
+כן רכש(second,car,4)
+כן מוסך(shop)
+כן תוקן_או_טופל(car,shop,3)
+כן מעיד_על_מצב(photo,car)
+כן מחזיק(shop,photo,20230605)
+? no: רכב_משומש_במועד(@car,@1)
+? no: רכב_משומש_במועד(@car,@2)
+? yes: רכב_משומש_במועד(@car,@3)
+? yes: רכב_משומש(@car,@20230605)
+? no: זכאי_לקבל(@first,@photo,@shop,@20230605)
+? yes: זכאי_לקבל(@second,@photo,@shop,@20230605)
+
+## 4 Sale of a new car followed by registration to the buyer
+כן עסקה_למכירת(sale,car)
+כן מועד_העסקה(sale,1)
+כן בעל_הרכב(dealer,car,1)
+כן מוכר(dealer,sale)
+כן רוכש(first,sale)
+כן עוסק_לפי_חוק_הגנת_הצרכן(dealer,20230605)
+כן עיסוקו_מכירת_רכב_משומש(dealer,20230605)
+? no: חייב_בטופס_גילוי(@dealer,@sale)
+? no: הפר_חובת_גילוי(@dealer,@sale)
+
+## 2(b) A delivery before the second purchase cannot support a later bill on its own
+כן מסר_מידע(shop,photo,second,3)
+כן בעד_הוצאות_מסירה(copy,photo,shop,second)
+לא מחזיק(shop,photo,20230606)
+? no: רשאי_לגבות(@shop,@second,@copy,@20230606)
