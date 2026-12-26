@@ -1,0 +1,8 @@
+define case1()
+  under "Two borrowers and one undertaking on an undivided loan" if חובה_לשחרר_מתשלום(@דין,@אחר,@רון,@200,@2024010102)
+define case2()
+  under "Two borrowers and one undertaking on an undivided loan (2)" if not (חובה_לשחרר_מתשלום(@דין,@אחר,@לי,@200,@2024010102))
+define case3()
+  under "The same undertaking with evidence that both owe the charge" if חובה_לשחרר_מתשלום(@יחד,@אחר,@רון,@200,@2024010102) and חובה_לשחרר_מתשלום(@יחד,@אחר,@לי,@200,@2024010102)
+define case4()
+  under "The same undertaking with evidence that both owe the charge (2)" if not (חובה_לשחרר_מתשלום(@יחד,@אחר,@לי,@1200,@2024010102))

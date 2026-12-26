@@ -2,7 +2,7 @@
 
 This first approximation uses the supplied [consolidation by Hebrew Wikisource contributors](https://he.wikisource.org/w/index.php?oldid=2935295)
 ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)).
-The five records are author checks only. No lawyer has reviewed this reading.
+The six records are author checks only. No lawyer has reviewed this reading.
 
 At revision `1a55bdb5`, refrigerator safety informed the separation of the
 prohibition, act and actor. Military rescue informed the distinction between
@@ -38,7 +38,11 @@ an approved text, commencement and later expiry. Both had two clean model readin
 - §§6–8 separate findings and payment evidence by proceeding and charge.
   Record each paid or unpaid portion once and supply its value at the cap.
   A court or arbitrator reduces the rate, orders repayment of the surplus or
-  releases the borrower, and may reopen relevant closed accounts. Oral and
+  releases the liable borrower, and may reopen relevant closed accounts.
+  [Co-borrowers](borrowers.facts) share a loan. Relief from a specific
+  unpaid charge requires that borrower's own undertaking or evidence of
+  joint liability for that undertaking in the same proceeding. Release of both
+  jointly liable borrowers concerns the same surplus once. Oral and
   single-witness evidence need no prior finding. The banking deposit exception
   affects punishment only. Amounts in tests are synthetic lira figures.
 - §§9–11 use the loan grant on 1 March 1957 as the inclusive boundary. Earlier
