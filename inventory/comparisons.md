@@ -37,3 +37,7 @@ These are model comparisons. No lawyer has checked the readings. Contracts prese
 | il2221053 | 487dd4e1b312 | bd2f3c47 | 2024-07-18-3250-1086 | 20 no → yes | 29 no, 54 no | 5, 15 | — | unknown |
 | il2000561 | ba2b03f07ee1 | bf347504 | 2005-08-08-2020-0738 | 53 yes → no, 55 yes → no, 56 yes → no, 58 open → no, 60 no → yes, 61 no → yes, 62 no → yes, 69 yes → no, 71 yes → no | 57 yes, 64 no, 68 no | 31, 32, 33, 34, 35, 36, 37, 38, 41, 96, 97, 102, 110, 115 | — | unknown |
 | schools | bd2f3c47d456 | 66e7ca7f | 2007-12-31-2124-0101 | 123 open → no | 24 yes, 25 yes, 26 yes, 27 yes, 28 yes, 29 yes, 92 no, 103 no, 105 no, 118 no, 119 yes, 120 no, 121 no | 76, 82, 109, 125, 129 | — | unknown |
+| il2215833 | 9ecc620b7da6 | d7475edb | 2024-02-28-3165-0560 | 42 yes → no | 16 no, 26 no | 68, 90, 94 | — | a5d525a57b0a566d1ef6e4e225ef142541894ff5f4743f2383a3abb6987b35be |
+| il2000605 | 9ecc620b7da6 | 53f45e77 | 2021-11-18-2933-0080 | — | 34 yes | 37, 45, 50, 61 | — | a5d525a57b0a566d1ef6e4e225ef142541894ff5f4743f2383a3abb6987b35be |
+| il2000663 | 8c3997b312d4 | 59b8dcd2 | 2017-07-19-2649-1037 | 89 yes → no | 17 no, 23 yes, 31 no, 49 no, 75 open, 103 yes | 34, 40, 41, 46, 55, 69, 82, 90, 94, 96, 97, 109, 113, 114, 117, 118 | — | a5d525a57b0a566d1ef6e4e225ef142541894ff5f4743f2383a3abb6987b35be |
+| il2001373 | d7475edb5b04 | e9d1a322 | 2013-08-06-2406-0200 | — | 77 yes, 94 yes | 37 | — | a5d525a57b0a566d1ef6e4e225ef142541894ff5f4743f2383a3abb6987b35be |
