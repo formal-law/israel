@@ -1,0 +1,6 @@
+7: The before-the-eyes assessment is an input. No predicate determines it from a live video feed.
+40: The interface expresses permission to order reimbursement, with no conclusion for an obligation to order it.
+53: There is no representation for the independent lifeguard duty or for its discharge by notice.
+54: The interface expresses extension and qualified preservation, but cannot identify the preservation clause as a ground barring an extension.
+57: The fine predicate does not specify an amount. The amount predicates concern reimbursement expenses.
+59: Only the Justice Minister's designation is expressible. No input or conclusion addresses the Health Minister or exclusive designation.

@@ -1,0 +1,2 @@
+define case1()
+  under "3 Does Lia have a duty to help at 00:01?" if חלה_חובת_עזרה(@ליה3,@דן3,@סכנה3,@2)

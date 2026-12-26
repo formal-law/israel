@@ -1,0 +1,2 @@
+define case1()
+  under "15 Does Lia have the duty to assist now?" if not (חלה_חובת_עזרה(@ליה15,@דן15,@סכנה15,@1))

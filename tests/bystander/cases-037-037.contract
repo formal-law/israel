@@ -1,0 +1,2 @@
+define case1()
+  under "37 Does §5 of the Unjust Enrichment Law, 1979 apply even though Lia acted under a duty?" if הרחבת_סעיף_5(@זריקה37,@ליה37,@דן37)

@@ -1,0 +1,2 @@
+define case1()
+  under "19 Must Lia throw the ring?" if not (חלה_חובת_עזרה(@ליה19,@דן19,@סכנה19,@1))

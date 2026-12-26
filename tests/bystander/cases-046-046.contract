@@ -1,0 +1,2 @@
+define case1()
+  under "46 May the court include the window payment in a reimbursement order for the hire fee?" if not (רשאי_לחייב_בשיפוי(@אורן46,@ליה46,@סכנה46,@שכירות46,@1) and רשאי_לחייב_בשיפוי(@אורן46,@ליה46,@סכנה46,@חלון46,@1))

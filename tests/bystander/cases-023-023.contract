@@ -1,0 +1,2 @@
+define case1()
+  under "23 Is Lia treated as having provided assistance?" if רואים_כאילו_הושיט_עזרה(@הודעה23,@ליה23,@סכנה23,@1)

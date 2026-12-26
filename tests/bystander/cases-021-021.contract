@@ -1,0 +1,2 @@
+define case1()
+  under "21 Did Lia violate the duty to assist?" if across some record (הפר_את_החובה(@ליה21,@סכנה21,@1)) and across some record (not (הפר_את_החובה(@ליה21,@סכנה21,@1)))

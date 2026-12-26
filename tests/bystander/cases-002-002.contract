@@ -1,0 +1,2 @@
+define case1()
+  under "2 Is Lia subject to the duty to assist during this incident?" if חלה_חובת_עזרה(@ליה2,@דן2,@סכנה2,@1)

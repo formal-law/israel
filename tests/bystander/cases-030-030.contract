@@ -1,0 +1,2 @@
+define case1()
+  under "30 Is Lia treated as having provided assistance by summoning Gil?" if across some record (רואים_כאילו_הושיט_עזרה(@הזעקה30,@ליה30,@סכנה30,@1)) and across some record (not (רואים_כאילו_הושיט_עזרה(@הזעקה30,@ליה30,@סכנה30,@1)))

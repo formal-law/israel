@@ -1,0 +1,2 @@
+define case1()
+  under "51 May the court charge Oren the 50 shekels for Eve's ring?" if not (סכום_לשיפוי(@אורן51,@ליה51,@סכנת_חוה51,@שכירות_חוה51,@50,@2))

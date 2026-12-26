@@ -1,0 +1,2 @@
+define case1()
+  under "38 Does this Act itself extend §5 of the Unjust Enrichment Law, 1979 to Lia through performance of a statutory rescue duty?" if not (הרחבת_סעיף_5(@זריקה38,@ליה38,@דן38))

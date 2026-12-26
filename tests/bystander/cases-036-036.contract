@@ -1,0 +1,2 @@
+define case1()
+  under "36 Does the report satisfy Lia's duty during the emergency?" if not (עזרה_בהתאם_לחובה(@הודעה36,@ליה36,@סכנה36,@3))

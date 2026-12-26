@@ -1,0 +1,2 @@
+define case1()
+  under "4 Did the duty to assist apply to Lia?" if across some record (חלה_חובת_עזרה(@ליה4,@דן4,@סכנה4,@1)) and across some record (not (חלה_חובת_עזרה(@ליה4,@דן4,@סכנה4,@1)))

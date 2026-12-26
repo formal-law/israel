@@ -1,0 +1,2 @@
+define case1()
+  under "8 Does Lia have the duty even though she missed the fall?" if חלה_חובת_עזרה(@ליה8,@דן8,@סכנה8,@2)

@@ -1,0 +1,2 @@
+define case1()
+  under "45 May the court order Oren to reimburse Lia for the window payment as well as the hire fee?" if רשאי_לחייב_בשיפוי(@אורן45,@ליה45,@סכנה45,@שכירות45,@1) and רשאי_לחייב_בשיפוי(@אורן45,@ליה45,@סכנה45,@חלון45,@1)

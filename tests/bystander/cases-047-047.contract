@@ -1,0 +1,2 @@
+define case1()
+  under "47 Does the window payment qualify for consideration under §2(b)?" if across some record (פריט_בר_שיפוי(@ליה47,@סכנה47,@חלון47,@1)) and across some record (not (פריט_בר_שיפוי(@ליה47,@סכנה47,@חלון47,@1)))

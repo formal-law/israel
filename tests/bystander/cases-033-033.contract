@@ -1,0 +1,2 @@
+define case1()
+  under "33 Has Lia fulfilled her duty to Eve?" if not (קיים_את_החובה(@ליה33,@סכנת_חוה33,@1))

@@ -1,0 +1,2 @@
+define case1()
+  under "16 Must Lia assist under the Act to save the camera?" if not (חלה_חובת_עזרה(@ליה16,@דן16,@סכנה16,@1))

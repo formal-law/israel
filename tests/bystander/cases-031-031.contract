@@ -1,0 +1,2 @@
+define case1()
+  under "31 Has Lia fulfilled her own duty by virtue of Gil's report?" if not (קיים_את_החובה(@ליה31,@סכנה31,@2))

@@ -1,0 +1,2 @@
+define case1()
+  under "41 May the court order Dan to reimburse Lia under §2(b)?" if not (רשאי_לחייב_בשיפוי(@דן41,@ליה41,@סכנה41,@שכירות41,@1))

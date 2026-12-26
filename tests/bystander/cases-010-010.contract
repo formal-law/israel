@@ -1,0 +1,2 @@
+define case1()
+  under "10 Does the sudden shot bring Dan's danger within the duty to assist?" if not (חלה_חובת_עזרה(@ליה10,@דן10,@סכנה10,@1))

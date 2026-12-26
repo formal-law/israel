@@ -1,0 +1,2 @@
+define case1()
+  under "48 May the court award Lia the 80 shekels as her expense?" if not (סכום_לשיפוי(@אורן48,@ליה48,@סכנה48,@שכירות48,@80,@1))

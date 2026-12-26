@@ -1,0 +1,2 @@
+define case1()
+  under "20 Does Lia violate the duty to assist?" if הפר_את_החובה(@ליה20,@סכנה20,@1)

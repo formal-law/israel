@@ -1,0 +1,2 @@
+define case1()
+  under "29 Is Lia treated as having provided assistance by summoning Gil?" if not (רואים_כאילו_הושיט_עזרה(@הזעקה29,@ליה29,@סכנה29,@1))

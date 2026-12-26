@@ -1,0 +1,2 @@
+define case1()
+  under "55 Is Lia liable to a fine under this Act?" if דינו_קנס(@ליה55,@סכנה55,@1)

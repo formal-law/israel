@@ -1,0 +1,2 @@
+define case1()
+  under "26 Is Lia treated as having provided assistance by this report?" if not (רואים_כאילו_הושיט_עזרה(@הודעה26,@ליה26,@סכנה26,@1))
