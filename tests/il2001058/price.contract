@@ -1,0 +1,4 @@
+define case1()
+  under "Dollar equivalent of 10, capital of 18 and extra depreciation of 5" if תוספת_חוץ(@דן,@מכונה,@1955,@19510101,@10,@18,@10,@5,@5) and מקור_קיזוז(@דן,@מכונה,@מקום,@1955,@5,@1957)
+define case2()
+  under "Dollar equivalent of 10, capital of 18 and extra depreciation of 5 (2)" if not (מקור_קיזוז(@דן,@מכונה,@מקום,@1955,@5,@1955))

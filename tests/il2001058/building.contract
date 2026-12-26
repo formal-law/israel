@@ -1,0 +1,6 @@
+define case1()
+  under "Purchase and readiness on different sides of the 1941 boundary" if תוספת_בנין(@ראובן,@בית,@1958,@19411231,@19411231,@10,@40) and תוספת_בנין(@ראובן,@מחסן,@1958,@19411231,@19420101,@10,@20)
+define case2()
+  under "Purchase and readiness on different sides of the 1941 boundary (2)" if not (תוספת_בנין(@שמעון,@בית,@1958,@19411231,@19411231,@10,@40) or תוספת_בנין(@ראובן,@בית,@1957,@19411231,@19411231,@10,@40))
+define case3()
+  under "Purchase and readiness on different sides of the 1941 boundary (3)" if across some record (תוספת_בנין(@שמעון,@מחסן,@1958,@19420101,@19420101,@10,@20)) and across some record (not (תוספת_בנין(@שמעון,@מחסן,@1958,@19420101,@19420101,@10,@20)))

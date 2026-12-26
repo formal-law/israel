@@ -1,0 +1,8 @@
+define case1()
+  under "A 1950 purchase of an older rental building and a separate agricultural asset" if תוספת_בנין(@דן,@דירה,@1958,@19500101,@19410901,@10,@10)
+define case2()
+  under "A 1950 purchase of an older rental building and a separate agricultural asset (2)" if not (בניין_בתחולת_התיקון(@דן,@דירה,@1958,@10,@19590813))
+define case3()
+  under "A 1950 purchase of an older rental building and a separate agricultural asset (3)" if בניין_בתחולת_התיקון(@דן,@דירה,@1958,@10,@19590814)
+define case4()
+  under "A 1950 purchase of an older rental building and a separate agricultural asset (4)" if פחת_עסקי_בתחולה(@דן,@פרדס,@1958,@10,@19590813) and פחת_עסקי_בתחולה(@דן,@פרדס,@1958,@10,@19590814)

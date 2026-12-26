@@ -1,0 +1,8 @@
+define case1()
+  under "Election with the 1958 return, then correction for the right building" if אפשר_לתבוע_עם_הדוח(@דן,@דירה,@1957,@1958,@1959090101)
+define case2()
+  under "Election with the 1958 return, then correction for the right building (2)" if not (אפשר_לתבוע_עם_הדוח(@דן,@דירה,@1957,@1958,@1959090103))
+define case3()
+  under "Election with the 1958 return, then correction for the right building (3)" if נותר_לתקן(@דן,@דירה,@1957,@1958,@1959090102) and נותר_לתקן(@דן,@דירה,@1957,@1958,@1959090103)
+define case4()
+  under "Election with the 1958 return, then correction for the right building (4)" if not (נותר_לתקן(@דן,@דירה,@1957,@1958,@1959100101))

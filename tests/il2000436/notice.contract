@@ -1,0 +1,6 @@
+define case1()
+  under "A representative after death, and a separate filing extension" if הודעה_במועד(@עיכוב,@עדן,@80,@1,@60) and not הודעה_במועד(@עיכוב,@עדן,@81,@1,@61)
+define case2()
+  under "A representative after death, and a separate filing extension (2)" if ארכת_הגשה_בשנים_מעל_שנתיים(@עיכוב,@3) and not ארכת_הגשה_בשנים_מעל_שנתיים(@עיכוב,@4)
+define case3()
+  under "A representative after death, and a separate filing extension (3)" if מחסום_שנתיים(@עיכוב,@6) and not מחסום_שנתיים(@עיכוב,@5)

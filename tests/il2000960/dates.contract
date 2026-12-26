@@ -1,0 +1,8 @@
+define case1()
+  under "Quoted former scope and unchanged survey restriction" if not (קריאת_האנליסט_הממשלתי_בתור_הכימאי_הממשלתי(@חיקוק_אחר,@קודם))
+define case2()
+  under "Quoted former scope and unchanged survey restriction (2)" if קריאת_האנליסט_הממשלתי_בתור_הכימאי_הממשלתי(@חיקוק_אחר,@אחרי)
+define case3()
+  under "Quoted former scope and unchanged survey restriction (3)" if קריאת_מנהל_המדידות_בתור_מנהל_סדור_עניני_הקרקעות(@פקודת_שמאי_קרקעות,@קודם)
+define case4()
+  under "Quoted former scope and unchanged survey restriction (4)" if קריאת_מנהל_המדידות_בתור_מנהל_סדור_עניני_הקרקעות(@פקודת_שמאי_קרקעות,@אחרי)
