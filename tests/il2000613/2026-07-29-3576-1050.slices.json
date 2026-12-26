@@ -1,6 +1,6 @@
 {
   "book": "../../publications/2026-07-29-3576-1050/files/חוק-התכנון-והבנייה/rules.law",
-  "rules": "e7e8d63852d48913dc0a2c98429749629cc286e783902f846853c8cbb1291166",
+  "rules": "ca34fc153b49c13e3956706046fe0ed27431238409fade36d25bcd9b9fca0d7b",
   "spec": "70281a36b1722015e4603c692ae893fdf773520accbc36bdda378aebc0deac66",
   "files": {
     "p01.law": "b392a2bf3f8c07c3df267fb16e207110875d668de99f80e5e049f844a545131f",
@@ -90,7 +90,7 @@
     "p29.law": "5fb1adef508448aabb1575afd4353f5864560fae35a173eaa4a3788db43dd948",
     "p29.cases.law": "3b3fb8c6742a0200c2142ec96feecbc871d81391e7d1a85ea3bd95d361b8e57f",
     "p29.contract": "e126ccd5f9cc4ab7469596111a2dd02ee0eb4bf7153c73ed418bdf44ac577822",
-    "p30.law": "4ac0ddfe52a0771d584cbbc5b268b133a068718d26c873a84ad0bdb26fdce4e1",
+    "p30.law": "64503d581d056cbe3ad83e53a8d477ad9db5cce3a8453ac61e78fa3123ecbbba",
     "p30.cases.law": "41d9ce921afd8b211ad7f84d3ad197b03e3dc13da8364cbb6bf349fbbb88aa74",
     "p30.contract": "371b5cc4ba3c45b42f3b5324616d390934cc242da2893df6508fd75f017c9b82",
     "p31.law": "f6b02ef5161849f30352ef16c8700151f3ffc8cc92ee7e02490d09990388b71a",
@@ -103,14 +103,14 @@
     "road.law": "3e6d129babaf4a3f8abe01a36d4b2755a23a0595f6b0ddd484663471640962e2",
     "road-merged.cases.law": "1205ac37b47c6a68bfa7761032bd923bc3ca956364fa5e1585f654ca33224f75",
     "road.contract": "dd88f4c8c103e6b8b0e86a47f1f56aae0de82735ea4b6211a05b1cd2a162f53d",
-    "levy-deps.law": "eed76c5f114bcf09cb9fa7527800c9642c269bb140ba37a0db7797f82f727c6d",
-    "levy.law": "c7d7a644ef8a0205c596755f38e4212f1a6c0d051735828a03c227bcbb7c2a85",
-    "levy-merged.cases.law": "dd598e7785ad9a9a7a4f31bec884d3a771865859c006eea4bc57eed0ce3333ee",
+    "levy-deps.law": "767e44b7482c07ec0ef0670826275c12b4e01aa35c207869c03aae9f6bd6542b",
+    "levy.law": "72ed05cf5704b6e35fbe59120c4bc209c74b163ba48b53680d87b33197fc38b9",
+    "levy-merged.cases.law": "cb78222ae80004f3a944bce226643b2a955ff8571e281e0f62e10be40bf198f2",
     "levy.contract": "5ef1edb8fbad64951490eb7275396d370c31269891ec79aa07e132ee6ecad465",
     "p30-deps.law": "93009fbd45ec6da6ceef8b7ff5863969cbd7e3f819d5d3a122e8db24358e18f4",
-    "principal-deps.law": "3e468647e1853cc9e2b6376e9c9e47b8034d81963d59511da0ace6daa88ad27c",
-    "principal.law": "e45245b9a0d112b8ff8c1f530fdc15b522fabaec3923125e37c714045daff4fd",
-    "principal.cases.law": "55c863dd0e3536dcfe6900cb5ae35202af774905ea54289fb1f4adf387a5c0db",
+    "principal-deps.law": "184d9cd1516e563abcb25052d1c9fc8cc40c596640d40a4fd6eafd63493c2d62",
+    "principal.law": "ab7317919be924b705253a721a82a6e8246995d3285e89e219bff17575feea5b",
+    "principal.cases.law": "dc0c91dde8202896693e54789aaeab552c8e920dd2e0fbff864cd3be0535bd20",
     "principal.contract": "bab13a464c10a0f360a9b332bd16dcc1fdd9a42e48c9c731a5547911fec0d33b"
   }
 }

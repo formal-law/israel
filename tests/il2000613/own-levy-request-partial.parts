@@ -1,0 +1,5 @@
+book il2000613.units/levy-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000613.units/levy.law lexicon ../../../hereby/lexicons/he.txt
+book il2000613.units/principal-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000613.units/principal.law lexicon ../../../hereby/lexicons/he.txt
+record own-levy-request-partial.law lexicon ../../../hereby/lexicons/he.txt

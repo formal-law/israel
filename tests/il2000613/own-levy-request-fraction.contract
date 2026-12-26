@@ -1,0 +1,6 @@
+define case1()
+  under "A taxable share is positive even when the exact amount includes a fraction of an agora" if תכנון_עיכוב_היתר_בניה(@שדה,@היתר,@20270406)
+define case2()
+  under "A taxable share is positive even when the exact amount includes a fraction of an agora (2)" if not (תכ_קרן_חלקו(@רות,@שדה,@תוספת,@1250006))
+define case3()
+  under "A taxable share is positive even when the exact amount includes a fraction of an agora (3)" if not (תכ_קרן_חלקו(@רות,@שדה,@תוספת,@1250007))

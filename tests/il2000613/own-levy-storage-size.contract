@@ -1,0 +1,6 @@
+define case1()
+  under "The statutory size limit and the size covered by the local choice" if תל_החלטת_אגירה(@ו1,@ק1,@ה1)
+define case2()
+  under "The statutory size limit and the size covered by the local choice (2)" if תל_רבע_אגירה(@ו1,@ק1,@ה1)
+define case3()
+  under "The statutory size limit and the size covered by the local choice (3)" if not (תל_תחולת_אגירה(@ו1,@ק1,@ה1))

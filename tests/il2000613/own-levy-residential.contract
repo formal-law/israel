@@ -1,0 +1,4 @@
+define case1()
+  under "Residential permit for chargeable rights outside the exact principal calculation" if תכנון_חיוב_לאחר_פטורים(@דנה,@חלקה,@שבח,@20240101)
+define case2()
+  under "Residential permit for chargeable rights outside the exact principal calculation (2)" if תכנון_עיכוב_היתר_בניה(@חלקה,@היתר,@20260301)

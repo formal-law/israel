@@ -1,0 +1,6 @@
+define case1()
+  under "Express charge for the additional floor of a national strengthening permit" if תל_רבע_ארצית(@ק1,@ה1)
+define case2()
+  under "Express charge for the additional floor of a national strengthening permit (2)" if not (תכט_חיוב_ראשוני(@א1,@ק1,@ה1))
+define case3()
+  under "Express charge for the additional floor of a national strengthening permit (3)" if תל_חיוב_לפני_פטורים(@א1,@ק1,@ה1)

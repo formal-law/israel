@@ -1,0 +1,6 @@
+define case1()
+  under "Permit application with one or both portions deferred" if not (תכנון_עיכוב_היתר_בניה(@שדה,@היתר,@20270405))
+define case2()
+  under "Permit application with one or both portions deferred (2)" if תכנון_עיכוב_היתר_בניה(@שדה,@היתר,@20270406)
+define case3()
+  under "Permit application with one or both portions deferred (3)" if not (תכנון_עיכוב_היתר_בניה(@שדה,@היתר,@20270407))

@@ -1,0 +1,6 @@
+define case1()
+  under "A different buyer in the second transaction" if תכ_העברה_ללא_גבייה(@קשיש,@ק1,@ה1,@מכר1)
+define case2()
+  under "A different buyer in the second transaction (2)" if not (תכ_העברה_ללא_גבייה(@קשיש,@ק1,@ה1,@מכר2))
+define case3()
+  under "A different buyer in the second transaction (3)" if תכ_מימוש_לגבייה(@קשיש,@ק1,@ה1,@מכר2)

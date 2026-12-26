@@ -1,0 +1,8 @@
+define case1()
+  under "Partial hardship relief leaves an assessed balance on a pending application" if תל_חלקי_חומרי(@צפון,@רות,@שדה,@תוספת)
+define case2()
+  under "Partial hardship relief leaves an assessed balance on a pending application (2)" if תכנון_חיוב_לאחר_פטורים(@רות,@שדה,@תוספת,@20261011)
+define case3()
+  under "Partial hardship relief leaves an assessed balance on a pending application (3)" if תכ_יתרה_חיובית(@מס,@20270406)
+define case4()
+  under "Partial hardship relief leaves an assessed balance on a pending application (4)" if תכנון_עיכוב_היתר_בניה(@שדה,@היתר,@20270406)

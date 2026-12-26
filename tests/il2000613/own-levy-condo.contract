@@ -1,0 +1,6 @@
+define case1()
+  under "A roof room attachable only to the top apartment in a condominium" if תכט_חיוב_ראשוני(@שכן,@רכוש_משותף,@שבח)
+define case2()
+  under "A roof room attachable only to the top apartment in a condominium (2)" if תכנון_חיוב_לאחר_פטורים(@עליון,@רכוש_משותף,@שבח,@20240101)
+define case3()
+  under "A roof room attachable only to the top apartment in a condominium (3)" if not (תכנון_חיוב_לאחר_פטורים(@שכן,@רכוש_משותף,@שבח,@20240101))

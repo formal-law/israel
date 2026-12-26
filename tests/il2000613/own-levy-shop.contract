@@ -1,0 +1,6 @@
+define case1()
+  under "One small dwelling and an unrelated shop enabled by the same plan" if תל_בניה_ללא_מימוש(@דנה,@חלקה,@שבח)
+define case2()
+  under "One small dwelling and an unrelated shop enabled by the same plan (2)" if not (תכנון_חובת_גבייה(@ועדה,@דנה,@חלקה,@שבח,@רכיב_בית,@20260301))
+define case3()
+  under "One small dwelling and an unrelated shop enabled by the same plan (3)" if תכנון_חובת_גבייה(@ועדה,@דנה,@חלקה,@שבח,@רכיב_חנות,@20260301)
