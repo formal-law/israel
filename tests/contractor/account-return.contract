@@ -1,0 +1,4 @@
+define case1()
+  under "C returned before finishing" if not (קבלה_בזמן_סביר(@סבב,@דנה,@19900206))
+define case2()
+  under "C returned before finishing (2)" if not (קבלה_בזמן_סביר(@סבב,@דנה,@20200101))

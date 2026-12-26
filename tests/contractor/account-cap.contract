@@ -1,0 +1,8 @@
+define case1()
+  under "A2 deduction larger than unpaid wage" if יתרת_שכר(@הסכם_א,@100,@19900401)
+define case2()
+  under "A2 deduction larger than unpaid wage (2)" if not (שיעור_הניכוי(@סדק,@300,@19900401))
+define case3()
+  under "A2 deduction larger than unpaid wage (3)" if שיעור_הניכוי(@סדק,@100,@19900401)
+define case4()
+  under "A2 deduction larger than unpaid wage (4)" if not (ניתן_לנכות_סכום(@סדק,@300,@19900401))

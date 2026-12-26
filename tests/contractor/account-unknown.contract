@@ -1,0 +1,6 @@
+define case1()
+  under "J no discovery date known" if across some record (הודעה(@סדק,@19950602)) and across some record (not (הודעה(@סדק,@19950602)))
+define case2()
+  under "J no discovery date known (2)" if across some record (רשאי_להסתמך(@סדק,@דנה,@קובי,@19950602)) and across some record (not (רשאי_להסתמך(@סדק,@דנה,@קובי,@19950602)))
+define case3()
+  under "J no discovery date known (3)" if across some record (ניכוי(@סדק,@דנה,@קובי,@19950602)) and across some record (not (ניכוי(@סדק,@דנה,@קובי,@19950602)))

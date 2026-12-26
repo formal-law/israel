@@ -1,0 +1,8 @@
+define case1()
+  under "E control finished in time and collected late" if איחר_לקבל(@סבב,@19900311)
+define case2()
+  under "E control finished in time and collected late (2)" if not (פטור(@הסכם_א,@דנה,@קובי,@19900312))
+define case3()
+  under "E control finished in time and collected late (3)" if תשלום(@הסכם_א,@דנה,@קובי,@19900312)
+define case4()
+  under "E control finished in time and collected late (4)" if שומר_שכר_עיקרי(@שריפה,@קובי,@19900312)

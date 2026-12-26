@@ -1,0 +1,4 @@
+define case1()
+  under "B2 all work done and wage due then obligations ended" if חוב_פתוח(@חשבון,@הסכם_א,@19900228)
+define case2()
+  under "B2 all work done and wage due then obligations ended (2)" if חוב_פתוח(@חשבון,@הסכם_א,@19900401)

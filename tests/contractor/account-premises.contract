@@ -1,0 +1,2 @@
+define case1()
+  under "D work at customer home" if not (קבלה_בזמן_סביר(@סבב,@דנה,@19900301))

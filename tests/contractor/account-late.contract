@@ -1,0 +1,6 @@
+define case1()
+  under "E contractor finishes after agreed date without notice" if not (איחר_לקבל(@סבב,@19900311))
+define case2()
+  under "E contractor finishes after agreed date without notice (2)" if פטור(@הסכם_א,@דנה,@קובי,@19900312)
+define case3()
+  under "E contractor finishes after agreed date without notice (3)" if not (תשלום(@הסכם_א,@דנה,@קובי,@19900312))

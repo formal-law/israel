@@ -1,0 +1,6 @@
+define case1()
+  under "2 Payment of the original wage does not pay a later increase" if not (תשלום(@job,@C,@P,@20240102))
+define case2()
+  under "2 Payment of the original wage does not pay a later increase (2)" if מועד_תשלום_השכר_הגיע(@extra,@job,@C,@P,@20240103) and יתרת_שכר(@job,@200,@20240103)
+define case3()
+  under "2 Payment of the original wage does not pay a later increase (3)" if not (תשלום(@job,@C,@P,@20240104) or חוב_פתוח(@extra,@job,@20240104))

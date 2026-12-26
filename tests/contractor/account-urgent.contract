@@ -1,0 +1,8 @@
+define case1()
+  under "L2 urgent before repair" if תיקון_עצמי(@נזילה,@דנה,@קובי,@19900202)
+define case2()
+  under "L2 urgent before repair (2)" if not (חובת_הזדמנות(@נזילה,@דנה,@קובי,@19900202))
+define case3()
+  under "L2 urgent before repair (3)" if not (חובת_הודעה(@נזילה,@דנה,@קובי,@19900202))
+define case4()
+  under "L2 urgent before repair (4)" if חובת_הזדמנות(@נזילה,@דנה,@קובי,@19900203)

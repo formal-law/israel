@@ -1,0 +1,8 @@
+define case1()
+  under "6 Late completion starts a new reasonable period after notice" if not (קבלה_במועד(@A,@C,@20240102,@20240103) or איחר_לקבל(@A,@20240104))
+define case2()
+  under "6 Late completion starts a new reasonable period after notice (2)" if קבלה_בזמן_סביר(@A,@C,@20240103)
+define case3()
+  under "6 Late completion starts a new reasonable period after notice (3)" if איחר_לקבל(@A,@20240105) and חריג_לפטור(@scratch,@A,@20240105)
+define case4()
+  under "6 Late completion starts a new reasonable period after notice (4)" if not (פטור(@job,@C,@P,@20240105))

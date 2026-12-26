@@ -32,51 +32,68 @@ For consistent alternatives supply linked varying amounts.
 * §§1, 2 and 11. Classification is separate from commencement on 17 October
   1974 and the saving for earlier contracts. Distinguish an outstanding
   promise from a payment due today. Specify work and service separately.
-  Where itemized, the dated tasks exhaust that kind of performance. Cancel
-  a replaced task and add the replacement on the amendment date. Report
-  completion on each asset separately. Effective discharge ends primary
-  duties. Any unwinding of accrued rights comes from elsewhere.
+  Where itemized, the dated tasks exhaust that kind of performance. Cancel a
+  replaced task and add the replacement on the amendment date. Report
+  completion on each asset separately. Record a wage change on its effective
+  date. A prior payment in full credits the old agreed amount. Record any
+  corresponding changes to charges separately. Ending future obligations
+  preserves wage charges already due until payment, exemption or separate
+  extinction. Supply the charge schedule to identify accrued rights.
 * §3. Record departures from what was agreed, actual or constructive discovery
   and notices to the right party. The earlier discovery governs. A sender
-  knows the defect, as does a customer offering a chance to fix it. Dispatch
-  alone does not prove the recipient's knowledge. Simultaneous notice is
-  timely. The current bar for noncompliance can still be lifted by timely
-  performance. A missed deadline is a distinct question. Contractor knowledge
-  defeats the noncompliance bar alone.
+  knows the defect, as does a customer offering a chance to fix it. A notice
+  alone establishes neither the first discovery date nor the recipient's
+  knowledge. Notice at the actual trigger is timely. The current bar for
+  noncompliance can still be lifted by timely performance. A missed deadline
+  is a distinct question. Contractor knowledge defeats the noncompliance bar
+  alone. The text sets no cutoff for proved knowledge. Requiring it to
+  precede a late notice would change this result.
 * §4. For an ordinary repairable defect the waiting period runs from actual
   compliance, even if knowledge already removes the §3 bar. A competing
   reading starts it from knowledge. Urgency sufficient to excuse waiting
-  permits repair without notice or opportunity, subject to the independent
-  responsibility bar. It gives no immediate deduction. Assess authorization
-  just before cure, including a repair commissioned from an identified agent.
-  Split expenses into reasonable and excessive portions. The sum includes
-  outstanding reasonable lines once each. Irreparable defects still face §3.
-  Deduction measures the defect-specific fall from the agreed fee while
-  unrepaired. This reading requires a fee still outstanding. Restitution
-  after payment, excess over the unpaid part, actual exercise and interactions
-  between simultaneous deductions remain outside.
+  suspends the notice and opportunity duties for urgent repair, subject to
+  the independent responsibility bar. One might instead preserve those
+  duties and excuse only the act of repair. Urgency alone gives no deduction.
+  Assess authorization just before cure, including a repair commissioned
+  from an identified agent. Split expenses into reasonable and excessive
+  portions. The sum includes outstanding reasonable lines once each.
+  Irreparable defects still face §3. The maximum for one defect is the
+  smaller of the defect-specific decline and the fee left unpaid before
+  elections. Record a deduction separately against a due wage charge, with
+  that day's valuation. A new valid election replaces the prior total for
+  this defect. Withdrawal or cure ends the credit. Restitution after
+  payment, splitting one deduction across charges, invalid excess claims and
+  allocation between overlapping losses remain outside. Supply
+  nonoverlapping amounts within the combined balance.
 * §5. A lien requires present custody from customer delivery for performance
-  and an outstanding charge from the same transaction. Link each payment
-  to its charge and identify wage lines. A separate full settlement credits
-  a quantified line once. Distinguish a fully paid line of unknown size
-  from payment of the entire fee.
-* §6. Collection requires completed work on that asset and either the latest
-  agreed date or a reasonable time after the first valid completion notice.
-  Loss ends collection but later reacquisition can restore it. For risk,
-  measure custody immediately before loss and after any customer return.
-  Damage on the deadline or when work first finishes is not later than the
-  duty. A later event also needs a cause outside the contractor's responsibility
-  to defeat exemption. Each incident is tested separately. The paid keeper
-  standard is supplied to the Keepers Law. Ultimate liability and allocation
-  of an indivisible fee among multiple damaged assets are outside this book.
+  and an outstanding charge from the same transaction. Link each payment to
+  its charge and identify wage lines. A separate full settlement credits a
+  quantified line once. An exercised deduction reduces the wage, the charge
+  and the lien. Distinguish a fully paid line of unknown size from payment
+  of the entire fee.
+* §6. We read collection as physical receipt from the contractor, so there
+  is no duty to pick up an asset already with the customer. If the contractor
+  missed the agreed date, treat it as unusable and fall back to reasonable
+  time after the first valid completion notice. The text does not specify
+  this late-completion case. Loss ends collection but later reacquisition
+  can restore it. For risk, measure custody immediately before loss and
+  after any customer return. Damage on the deadline or when work first
+  finishes is not later than the duty. A later event also needs a cause
+  outside the contractor's responsibility to defeat exemption. Each incident
+  is tested separately. The paid keeper standard is supplied to the Keepers
+  Law. For an indivisible price, a qualifying loss or damage exempts the
+  entire fee. The Act gives no express reinstatement on later recovery or
+  making good. Both scope and persistence are contestable. Ultimate keeper
+  liability remains outside this book.
 * §§7–10. §7 preserves independently established breach remedies, creating
   no tariff. §8(a) displaces rules by matter, with separate inputs for
   substituted compliance or collection standards. Record the combined
-  interval of overlapping overrides of one kind. §8(b) routes supply to
-  the Sale Law on the undertaking to furnish principal materials for that
-  asset. Model severable supplies separately. §§9–10 follow the covered
-  matter. A broader reading could exclude both historical sources even
-  where the agreement displaces this Act.
+  interval of overlapping overrides of one kind. §8(b) routes supply to the
+  Sale Law on the undertaking to furnish principal materials for that asset.
+  Model severable supplies separately. The referral covers the unit recorded
+  as a supply contract, with no main-purpose test for a mixed engagement.
+  §§9–10 follow the covered matter. A broader reading could exclude both
+  historical sources even where the agreement displaces this Act.
 
 ## Checks
 
@@ -99,3 +116,11 @@ the alternative readings on offers, agency, full payment and simultaneous loss.
 The work records also exercise repeated engagements, changes, wrong parties,
 overrides and incomplete evidence. Keep records small because the engine
 expands products of persons, dates and amounts.
+
+The second reading found gaps in the effect of a deduction, the cap on
+its amount, accrued wages after termination, collection after early return
+or late completion, and notice with missing discovery evidence. Its
+deduction record specified only payment of the remainder. The revised
+record specifies the election too. The account and work records check
+those repairs, the unused deduction, replacement and cure, and an agreed
+wage increase. No independent legal assessment has been made.

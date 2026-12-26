@@ -1,0 +1,2 @@
+define case1()
+  under "B3 non wage debt survives termination" if חוב_פתוח(@חשבון,@הסכם_א,@19900401)
