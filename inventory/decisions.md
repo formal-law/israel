@@ -275,6 +275,13 @@ These targeted examples cannot estimate accuracy across the lawbook.
 | [Family courts](../tests/il2000119/REVIEW.md) | 31 | 11 | 36 | 13 | 4 |
 | [Condominium earthquake strengthening](../tests/il2000415/REVIEW.md) | 22 | 7 | 52 | 20 | 3 |
 | [Emergency regulations on jurisdiction and legal assistance](../tests/il2157502/REVIEW.md) | 23 | 2 | 37 | 15 | 3 |
+| [Taxes (Collection) Ordinance](../tests/il2000886/REVIEW.md) | 33 | 5 | 58 | 21 | 9 |
+| **Total** | **351** | **59** | **778** | **264** | **89** |
+
+In tax collection, 14 differences cleared and seven persisted. Two new answers stayed
+open because a record did not say which category of asset was held. Supplying that fact
+alone in a separate control resolved both questions. The [review](../tests/il2000886/REVIEW.md)
+records the disputed periods and what the evidence established about the charge.
 
 In the emergency regulations, twelve differences cleared. One remaining record lacked
 the offence linked to a conviction. The [review](../tests/il2157502/REVIEW.md#focused-blind-sample)
