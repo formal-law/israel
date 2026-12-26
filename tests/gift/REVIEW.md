@@ -78,8 +78,11 @@ at the first blind checkpoint, with one disputed question and none skipped. Afte
 were visible, review led to changes for paid exchanges, promised releases, intraday order
 and notice before dispatch. A second model's 23 probes led to changes for missing knowledge
 dates, continuing assent, unspecified conditions and asset kinds, special-law coverage,
-early performance and evidence of authority. The contested interpretations above remain
-open to legal review. The original situations now serve as regressions. The `own-*.facts`
+early performance and evidence of authority. After translating one terminating-condition
+flag to the new notation, 16 of 23 probe records agreed in full. Five differed on the
+readings above concerning accomplished waiver, conditional performance, an oral promise,
+a pre-existing condition or earlier misconduct. Two assumed automatic tracking of title.
+The original situations now serve as regressions. The `own-*.facts`
 records test the earlier examples, timing, identities, missing findings and combinations
 of the grounds for withdrawal. The JSON checks distinguish prior-law referrals from an
 unresolved special-law finding.
