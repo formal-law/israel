@@ -1,0 +1,19 @@
+# Written by tools/cases.py from cases-003-004.facts. Change that file.
+סוג אדם = אין
+סוג אירוע = אין
+סוג הבטחה = אין
+סוג חיוב = אין
+סוג מסמך = אין
+סוג נכס = מגרש3, זכות_לשכר_דירה4
+סוג נתינה = אין
+סוג שינוי = אין
+סוג תאריך = 20240101
+סוג תנאי = אין
+
+# 3
+# Ruth chose the asset for Ben on 3 October. There is no actual transfer to record.
+כן מקרקעין(מגרש3)
+
+# 4
+# Ruth chose the asset for Ben on 3 October. There is no actual transfer to record.
+כן זכות(זכות_לשכר_דירה4)

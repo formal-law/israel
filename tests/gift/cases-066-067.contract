@@ -1,0 +1,4 @@
+define case1()
+  under "66 Does section 6 itself transfer ownership of the boat by this delivery?" if עברה_הבעלות_לפי_6(@נתינה66,@ליאת66,@סירה66,@19681112)
+define case2()
+  under "67 Does section 6 itself transfer ownership by this delivery?" if across some record (עברה_הבעלות_לפי_6(@נתינה67,@ליאת67,@סירה67,@19681112)) and across some record (not (עברה_הבעלות_לפי_6(@נתינה67,@ליאת67,@סירה67,@19681112)))

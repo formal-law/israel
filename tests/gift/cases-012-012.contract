@@ -1,0 +1,2 @@
+define case1()
+  under "12 On those facts was the gift complete?" if נגמרה_מתנה(@נתינה12,@19681106)

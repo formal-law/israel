@@ -1,0 +1,6 @@
+define case1()
+  under "19 Does the law permit a gift on this condition?" if מתנה_על_תנאי(@נתינה19,@קבלה_לקונסרבטוריון19,@19681012)
+define case2()
+  under "20 Can the gift impose that duty on Amir?" if חייב_לעשות(@נתינה20,@אמיר20,@תצוגה_שנתית20,@צלו20,@19681012)
+define case3()
+  under "21 Can the gift impose that duty on Amir?" if חייב_להימנע(@נתינה21,@אמיר21,@איסור_השאלה21,@צלו21,@19681012)

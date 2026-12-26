@@ -1,0 +1,6 @@
+define case1()
+  under "31 Does the promise meet the formal requirement for an undertaking to give a future gift?" if התחייבות_בכתב(@הבטחה31,@19681014)
+define case2()
+  under "32 Does the promise meet the formal requirement for an undertaking to give a future gift?" if not (התחייבות_בכתב(@הבטחה32,@19681014))
+define case3()
+  under "33 Was the gift complete on 14 October?" if נגמרה_מתנה(@נתינה33,@19681014)

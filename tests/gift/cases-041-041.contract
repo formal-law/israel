@@ -1,0 +1,2 @@
+define case1()
+  under "41 Was Boaz entitled to withdraw on 20 October?" if across some record (רשאי_לחזור(@בועז41,@הבטחה41,@19681020)) and across some record (not (רשאי_לחזור(@בועז41,@הבטחה41,@19681020)))

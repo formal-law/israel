@@ -1,0 +1,4 @@
+define case1()
+  under "1 Was the transfer a gift?" if נגמרה_מתנה(@נתינה1,@19681002)
+define case2()
+  under "2 Was the transfer a gift?" if not (נגמרה_מתנה(@נתינה2,@19681002))

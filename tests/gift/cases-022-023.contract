@@ -1,0 +1,4 @@
+define case1()
+  under "22 May Gil demand that Tamar make the piano available to Ron?" if רשאי_לדרוש(@גיל22,@תמר22,@נתינה22,@אימון_רון22,@19681013)
+define case2()
+  under "23 May Ron demand that Tamar make the piano available to him?" if רשאי_לדרוש(@רון23,@תמר23,@נתינה23,@אימון_רון23,@19681013)

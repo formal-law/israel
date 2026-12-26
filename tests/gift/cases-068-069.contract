@@ -1,0 +1,4 @@
+define case1()
+  under "68 Had the Gift Law repealed that book by that day?" if not (בטל_הספר_השביעי_של_המגלה(@19680930))
+define case2()
+  under "69 Had the Gift Law repealed that book by that day?" if בטל_הספר_השביעי_של_המגלה(@19681001)

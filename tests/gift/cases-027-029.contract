@@ -1,0 +1,6 @@
+define case1()
+  under "27 May Ruth demand that Tamar perform this duty?" if רשאי_לדרוש(@רות27,@תמר27,@נתינה27,@קונצרטים_חינם27,@19681013)
+define case2()
+  under "28 May Ruth demand that Tamar perform this duty?" if not (רשאי_לדרוש(@רות28,@תמר28,@נתינה28,@קונצרטים_חינם28,@19681013))
+define case3()
+  under "29 May Ruth demand that Tamar perform this duty?" if not (רשאי_לדרוש(@רות29,@תמר29,@נתינה29,@אימון_רון29,@19681013))

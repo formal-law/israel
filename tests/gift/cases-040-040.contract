@@ -1,0 +1,2 @@
+define case1()
+  under "40 Was Boaz entitled to withdraw from the kiln promise on 20 October?" if רשאי_לחזור(@בועז40,@הבטחה40,@19681020)

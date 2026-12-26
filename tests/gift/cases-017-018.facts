@@ -1,0 +1,25 @@
+# 17
+# The desk gift had already been made when Dan learned of it. Use that same day for the undated act.
+כן פעולת_נתינה(נתינה17,אורה17,דן17,שולחן17)
+כן יום_הפעולה(נתינה17,19681007)
+כן מטלטלין(שולחן17)
+כן כוונת_מתנה(נתינה17)
+# An ordinary handover represents the stated gift of this movable. No particular mode is at issue.
+כן נמסר_לידי(נתינה17,שולחן17,דן17,19681007)
+כן נודע_על_המתנה(דן17,נתינה17,19681007)
+כן הודיע_על_דחייה(דן17,נתינה17,אחות17,19681008)
+כן זמן_סביר(נתינה17,19681007,19681008)
+? חזקת_הסכמה(@נתינה17,@19681008)
+
+# 18
+# The desk gift had already been made when Dan learned of it. Use that same day for the undated act.
+כן פעולת_נתינה(נתינה18,אורה18,דן18,שולחן18)
+כן יום_הפעולה(נתינה18,19681007)
+כן מטלטלין(שולחן18)
+כן כוונת_מתנה(נתינה18)
+# An ordinary handover represents the stated gift of this movable. No particular mode is at issue.
+כן נמסר_לידי(נתינה18,שולחן18,דן18,19681007)
+כן נודע_על_המתנה(דן18,נתינה18,19681007)
+כן הודיע_על_דחייה(דן18,נתינה18,אורה18,19681011)
+# The reasonable time assessment is open.
+? חזקת_הסכמה(@נתינה18,@19681011)

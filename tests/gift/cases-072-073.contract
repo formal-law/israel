@@ -1,0 +1,4 @@
+define case1()
+  under "72 Does the previous law continue to govern the undertaking?" if הדין_הקודם_על_הבטחה(@הבטחה72,@19681003)
+define case2()
+  under "73 Does the previous law continue to govern the undertaking under the transitional provision?" if not (הדין_הקודם_על_הבטחה(@הבטחה73,@19681003))

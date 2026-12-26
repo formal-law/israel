@@ -1,0 +1,12 @@
+# 30
+כן פעולת_נתינה(נתינה30,יעל30,אמיר30,צלו30)
+כן יום_הפעולה(נתינה30,19681012)
+כן מטלטלין(צלו30)
+כן כוונת_מתנה(נתינה30)
+# An ordinary handover represents the stated gift of this movable. No particular mode is at issue.
+כן נמסר_לידי(נתינה30,צלו30,אמיר30,19681012)
+# The condition is admission by 1 January 1969. Its timing effect is unspecified.
+כן תנאי_בנתינה(נתינה30,קבלה_לקונסרבטוריון30)
+# The question names the putative application duty. The parties left Amir free to choose.
+סוג חיוב = הגשת_בקשה30
+? רשאי_לדרוש(@יעל30,@אמיר30,@נתינה30,@הגשת_בקשה30,@19681012)

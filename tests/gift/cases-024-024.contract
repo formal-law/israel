@@ -1,0 +1,2 @@
+define case1()
+  under "24 May Maya demand performance of Tamar's duty to make the piano available to Ron?" if not (רשאי_לדרוש(@מאיה24,@תמר24,@נתינה24,@אימון_רון24,@19681013))

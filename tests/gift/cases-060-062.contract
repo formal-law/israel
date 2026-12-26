@@ -1,0 +1,6 @@
+define case1()
+  under "60 Did ownership pass to Liat when David notified her?" if עברה_הבעלות(@נתינה60,@ליאת60,@מצלמה60,@19681111)
+define case2()
+  under "61 Did ownership pass to Liat when David notified her?" if not (עברה_הבעלות(@נתינה61,@ליאת61,@מצלמה61,@19681110))
+define case3()
+  under "62 Did ownership pass to Liat on 11 November?" if not (עברה_הבעלות(@נתינה62,@ליאת62,@מצלמה62,@19681111))

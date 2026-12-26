@@ -1,0 +1,4 @@
+define case1()
+  under "49 Could Alon withdraw on 6 November?" if not (רשאי_לחזור(@אלון49,@הבטחה49,@19681106))
+define case2()
+  under "50 Could Alon withdraw on 6 November?" if not (רשאי_לחזור(@אלון50,@הבטחה50,@19681106))

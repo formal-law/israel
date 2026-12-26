@@ -1,0 +1,4 @@
+define case1()
+  under "36 Was Boaz entitled to withdraw on 20 October?" if רשאי_לחזור(@בועז36,@הבטחה36,@19681020)
+define case2()
+  under "37 Was Boaz entitled to withdraw on 20 October?" if רשאי_לחזור(@בועז37,@הבטחה37,@19681020)

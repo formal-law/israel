@@ -1,0 +1,22 @@
+# Written by tools/cases.py from cases-030-030.facts. Change that file.
+סוג אדם = יעל30, אמיר30
+סוג אירוע = אין
+סוג הבטחה = אין
+סוג חיוב = הגשת_בקשה30
+סוג מסמך = אין
+סוג נכס = צלו30
+סוג נתינה = נתינה30
+סוג שינוי = אין
+סוג תאריך = 19681012
+סוג תנאי = קבלה_לקונסרבטוריון30
+
+# 30
+כן פעולת_נתינה(נתינה30,יעל30,אמיר30,צלו30)
+כן יום_הפעולה(נתינה30,19681012)
+כן מטלטלין(צלו30)
+כן כוונת_מתנה(נתינה30)
+# An ordinary handover represents the stated gift of this movable. No particular mode is at issue.
+כן נמסר_לידי(נתינה30,צלו30,אמיר30,19681012)
+# The condition is admission by 1 January 1969. Its timing effect is unspecified.
+כן תנאי_בנתינה(נתינה30,קבלה_לקונסרבטוריון30)
+# The question names the putative application duty. The parties left Amir free to choose.

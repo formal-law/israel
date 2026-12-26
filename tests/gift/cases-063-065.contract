@@ -1,0 +1,6 @@
+define case1()
+  under "63 Does section 6 itself transfer ownership by this delivery?" if not (עברה_הבעלות_לפי_6(@נתינה63,@ליאת63,@סירה63,@19681112))
+define case2()
+  under "64 Does section 6 itself transfer ownership by delivery of this document?" if not (עברה_הבעלות_לפי_6(@נתינה64,@ליאת64,@סירה64,@19681112))
+define case3()
+  under "65 Does section 6 itself transfer ownership by this notice?" if not (עברה_הבעלות_לפי_6(@נתינה65,@ליאת65,@סירה65,@19681112))

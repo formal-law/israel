@@ -1,0 +1,4 @@
+define case1()
+  under "13 Is Dan presumed to have agreed to the gift?" if not (חזקת_הסכמה(@נתינה13,@19681010))
+define case2()
+  under "14 Is Dan presumed to have agreed to the gift?" if חזקת_הסכמה(@נתינה14,@19681011)

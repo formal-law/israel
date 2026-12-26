@@ -1,0 +1,4 @@
+define case1()
+  under "25 May the Attorney General demand that Tamar perform this duty?" if רשאי_לדרוש(@היועץ25,@תמר25,@נתינה25,@אימון_רון25,@19681013)
+define case2()
+  under "26 May the Attorney General demand that Tamar perform this duty?" if not (רשאי_לדרוש(@היועץ26,@תמר26,@נתינה26,@אימון_רון26,@19681013))

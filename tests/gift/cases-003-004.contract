@@ -1,0 +1,4 @@
+define case1()
+  under "3 Can the plot be the subject of a gift?" if ראוי_לדבר_מתנה(@מגרש3)
+define case2()
+  under "4 Can the right be the subject of a gift?" if ראוי_לדבר_מתנה(@זכות_לשכר_דירה4)

@@ -1,0 +1,4 @@
+define case1()
+  under "47 Could Alon withdraw on 6 November?" if across some record (רשאי_לחזור(@אלון47,@הבטחה47,@19681106)) and across some record (not (רשאי_לחזור(@אלון47,@הבטחה47,@19681106)))
+define case2()
+  under "48 Could Alon withdraw on 6 November?" if רשאי_לחזור(@אלון48,@הבטחה48,@19681106)

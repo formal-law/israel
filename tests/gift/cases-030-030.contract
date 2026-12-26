@@ -1,0 +1,2 @@
+define case1()
+  under "30 May Yael demand that Amir apply as performance of a duty under the gift?" if not (רשאי_לדרוש(@יעל30,@אמיר30,@נתינה30,@הגשת_בקשה30,@19681012))

@@ -1,0 +1,4 @@
+define case1()
+  under "5 Can this waiver count as a gift from Ada to Noa?" if הקניה_ללא_תמורה(@נתינה5,@19681004)
+define case2()
+  under "6 Can this waiver count as a gift from Ada to Noa?" if not (הקניה_ללא_תמורה(@נתינה6,@19681004))

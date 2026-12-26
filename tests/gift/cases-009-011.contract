@@ -1,0 +1,6 @@
+define case1()
+  under "9 Was the gift complete on 6 October?" if נגמרה_מתנה(@נתינה9,@19681006)
+define case2()
+  under "10 Was the gift complete on 6 October?" if not (נגמרה_מתנה(@נתינה10,@19681006))
+define case3()
+  under "11 Was a gift complete on 6 October?" if not (נגמרה_מתנה(@נתינה11,@19681006))

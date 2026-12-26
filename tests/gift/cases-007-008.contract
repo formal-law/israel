@@ -1,0 +1,4 @@
+define case1()
+  under "7 Can the forgiveness count as a gift from Lia to Uri?" if הקניה_ללא_תמורה(@נתינה7,@19681005)
+define case2()
+  under "8 Can this count as Lia's gift to Uri by forgiving a debt owed to her?" if not (הקניה_ללא_תמורה(@נתינה8,@19681005))

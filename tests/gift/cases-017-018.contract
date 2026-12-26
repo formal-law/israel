@@ -1,0 +1,4 @@
+define case1()
+  under "17 Is Dan presumed to have agreed to the gift?" if חזקת_הסכמה(@נתינה17,@19681008)
+define case2()
+  under "18 Is Dan presumed to have agreed to the gift?" if across some record (חזקת_הסכמה(@נתינה18,@19681011)) and across some record (not (חזקת_הסכמה(@נתינה18,@19681011)))

@@ -1,0 +1,2 @@
+define case1()
+  under "74 (disputed) Does the previous law govern the transfer of the ring on 2 October?" if not (הדין_הקודם_על_נתינה(@נתינה74,@19681002))

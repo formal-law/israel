@@ -1,0 +1,4 @@
+define case1()
+  under "70 Does the previous law continue to govern the gift?" if הדין_הקודם_על_נתינה(@נתינה70,@19681003)
+define case2()
+  under "71 Does the previous law continue to govern the gift under the transitional provision?" if not (הדין_הקודם_על_נתינה(@נתינה71,@19681003))
