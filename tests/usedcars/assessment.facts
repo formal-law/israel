@@ -1,0 +1,20 @@
+## 3(b) A loss assessment was made before the first known possession by the insurer
+כן יום_המועד(1,20240404)
+כן מבטח_לפי_חוק_הפיקוח(company)
+כן ביטח(company,car,1)
+כן פירוט_נזק_או_ירידת_ערך(report,car)
+כן נוצר(report,assessor,20240501)
+כן מחזיק(company,report,20240601)
+? no: עדיין_חייב_לשמור(@company,@report,@20240501)
+? no: חייב_לשמור(@company,@report,@7,@20240501,@20240601)
+? yes: עדיין_חייב_לשמור(@company,@report,@20240601)
+? yes: עדיין_חייב_לשמור(@company,@report,@20310430)
+? open: עדיין_חייב_לשמור(@company,@report,@20310501)
+? no: עדיין_חייב_לשמור(@company,@report,@20310601)
+
+## 3(b) A later reproduction of an existing assessment cannot give it a more recent origin
+כן פירוט_נזק_או_ירידת_ערך(older,car)
+כן נוצר(older,assessor,20140501)
+כן נוצר(older,broker,20240501)
+כן מחזיק(company,older,20240601)
+? open: עדיין_חייב_לשמור(@company,@older,@20240601)

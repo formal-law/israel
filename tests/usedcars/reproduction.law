@@ -1,0 +1,42 @@
+# Written by tools/cases.py from reproduction.facts. Change that file.
+סוג אדם = shop, other, company
+סוג טופס = אין
+סוג מבחן = אין
+סוג מידע = invoice, report, assessment, photo
+סוג עסקה = אין
+סוג פגיעה = אין
+סוג קילומטרים = אין
+סוג רגע = 1
+סוג רכב = car
+סוג שנים = 7
+סוג תאריך = 20090105, 20140105, 20160104, 20160105, 20210105
+סוג תקנות = אין
+סוג תשלום = אין
+
+# 3(a) A duplicate of a garage's old invoice happens to describe the condition of the car
+כן יום_המועד(1,20090105)
+כן מוסך(shop)
+כן תוקן_או_טופל(car,shop,1)
+כן על_תיקון_או_טיפול(invoice,car,shop,1)
+כן מעיד_על_מצב(invoice,car)
+כן נוצר(invoice,shop,20140105)
+
+# 3(a) The garage also reproduces a report received from another garage
+כן מוסך(other)
+כן תוקן_או_טופל(car,other,1)
+כן על_תיקון_או_טיפול(report,car,other,1)
+כן הגיע(report,shop,20090105)
+כן נוצר(report,shop,20140105)
+
+# 3(b) An insurer prints a copy of the assessment it received earlier
+כן מבטח_לפי_חוק_הפיקוח(company)
+כן ביטח(company,car,1)
+כן פירוט_נזק_או_ירידת_ערך(assessment,car)
+כן הגיע(assessment,company,20090105)
+כן נוצר(assessment,company,20140105)
+
+# 3(a) A new photograph of the same repair records a fresh observation of its condition
+כן על_תיקון_או_טיפול(photo,car,shop,1)
+כן מעיד_על_מצב(photo,car)
+כן נוצר(photo,shop,20140105)
+כן ממצא_מצב_חדש(photo,shop,20140105)

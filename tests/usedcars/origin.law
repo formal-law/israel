@@ -1,0 +1,32 @@
+# Written by tools/cases.py from origin.facts. Change that file.
+סוג אדם = first, second
+סוג טופס = אין
+סוג מבחן = אין
+סוג מידע = invoice, request, photo
+סוג עסקה = אין
+סוג פגיעה = אין
+סוג קילומטרים = אין
+סוג רגע = 1, 2
+סוג רכב = car
+סוג שנים = 7
+סוג תאריך = 20240404, 20240501, 20310403, 20310404, 20310430, 20310501, 20240403
+סוג תקנות = אין
+סוג תשלום = אין
+
+# 3(a) A second garage has an invoice for recent work, with no precise receipt date
+כן יום_המועד(1,20240404)
+כן יום_המועד(2,20240501)
+כן מוסך(first)
+כן מוסך(second)
+כן תוקן_או_טופל(car,first,1)
+כן תוקן_או_טופל(car,second,2)
+כן על_תיקון_או_טיפול(invoice,car,first,1)
+כן מחזיק(second,invoice,20240501)
+
+# 3(a) A request for the same work was already held before the work took place
+כן על_תיקון_או_טיפול(request,car,first,1)
+כן מחזיק(second,request,20240403)
+
+# 3(a) The garage holds an unrelated photo with no known date of origin
+כן מעיד_על_מצב(photo,car)
+כן מחזיק(second,photo,20240501)

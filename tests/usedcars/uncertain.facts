@@ -1,0 +1,32 @@
+## 4(d),5 Kinship may excuse an unregistered seller
+סוג שנים = 7
+כן יום_המועד(1,20200105)
+כן יום_המועד(2,20210105)
+כן נרשם_לפי_פקודת_התעבורה(car,1)
+כן ניתן_רישיון_רכב(car,1)
+כן עסקה_למכירת(sale,car)
+כן מועד_העסקה(sale,2)
+כן מוכר(seller,sale)
+כן רוכש(buyer,sale)
+כן בעל_הרכב(owner,car,2)
+לא רשום_כבעלים(seller,car,2)
+משתנה קרוב_מדרגה_ראשונה(seller,owner,2) = relative
+? open: נחשב_לעוסק(@seller,@sale)
+? open: קנס_פי_שבעה_מסעיף_61_לחוק_העונשין(@seller,@sale)
+? yes: קרוב_מדרגה_ראשונה(@seller,@owner,@2) or הפר_חובת_גילוי(@seller,@sale)
+? no: קרוב_מדרגה_ראשונה(@seller,@owner,@2) and הפר_חובת_גילוי(@seller,@sale)
+
+## 1,2 A description of an insured loss may also describe the car's condition
+כן רכש(buyer,car,2)
+כן מוסך(shop)
+כן מבטח_לפי_חוק_הפיקוח(company)
+כן תוקן_או_טופל(car,shop,1)
+כן ביטח(company,car,1)
+כן פירוט_נזק_או_ירידת_ערך(report,car)
+כן מחזיק(shop,report,20210105)
+כן מחזיק(company,report,20210105)
+משתנה מעיד_על_מצב(report,car) = condition
+? yes: זכאי_לקבל(@buyer,@report,@company,@20210105)
+? open: זכאי_לקבל(@buyer,@report,@shop,@20210105)
+? no: זכאי_לקבל(@buyer,@report,@shop,@20210105) and not מעיד_על_מצב(@report,@car)
+? yes: זכאי_לקבל(@buyer,@report,@shop,@20210105) or not מעיד_על_מצב(@report,@car)

@@ -1,0 +1,28 @@
+# Written by tools/cases.py from assessment.facts. Change that file.
+סוג אדם = company, assessor, broker
+סוג טופס = אין
+סוג מבחן = אין
+סוג מידע = report, older
+סוג עסקה = אין
+סוג פגיעה = אין
+סוג קילומטרים = אין
+סוג רגע = 1
+סוג רכב = car
+סוג שנים = 7
+סוג תאריך = 20240404, 20240501, 20240601, 20310430, 20310501, 20310601, 20140501
+סוג תקנות = אין
+סוג תשלום = אין
+
+# 3(b) A loss assessment was made before the first known possession by the insurer
+כן יום_המועד(1,20240404)
+כן מבטח_לפי_חוק_הפיקוח(company)
+כן ביטח(company,car,1)
+כן פירוט_נזק_או_ירידת_ערך(report,car)
+כן נוצר(report,assessor,20240501)
+כן מחזיק(company,report,20240601)
+
+# 3(b) A later reproduction of an existing assessment cannot give it a more recent origin
+כן פירוט_נזק_או_ירידת_ערך(older,car)
+כן נוצר(older,assessor,20140501)
+כן נוצר(older,broker,20240501)
+כן מחזיק(company,older,20240601)

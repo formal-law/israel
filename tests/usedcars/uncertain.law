@@ -1,0 +1,38 @@
+# Written by tools/cases.py from uncertain.facts. Change that file.
+סוג אדם = seller, buyer, owner, shop, company
+סוג טופס = אין
+סוג מבחן = אין
+סוג מידע = report
+סוג עסקה = sale
+סוג פגיעה = אין
+סוג קילומטרים = אין
+סוג רגע = 1, 2
+סוג רכב = car
+סוג שנים = 7
+סוג תאריך = 20200105, 20210105
+סוג תקנות = אין
+סוג תשלום = אין
+
+# 4(d),5 Kinship may excuse an unregistered seller
+כן יום_המועד(1,20200105)
+כן יום_המועד(2,20210105)
+כן נרשם_לפי_פקודת_התעבורה(car,1)
+כן ניתן_רישיון_רכב(car,1)
+כן עסקה_למכירת(sale,car)
+כן מועד_העסקה(sale,2)
+כן מוכר(seller,sale)
+כן רוכש(buyer,sale)
+כן בעל_הרכב(owner,car,2)
+לא רשום_כבעלים(seller,car,2)
+משתנה קרוב_מדרגה_ראשונה(seller,owner,2) = relative
+
+# 1,2 A description of an insured loss may also describe the car's condition
+כן רכש(buyer,car,2)
+כן מוסך(shop)
+כן מבטח_לפי_חוק_הפיקוח(company)
+כן תוקן_או_טופל(car,shop,1)
+כן ביטח(company,car,1)
+כן פירוט_נזק_או_ירידת_ערך(report,car)
+כן מחזיק(shop,report,20210105)
+כן מחזיק(company,report,20210105)
+משתנה מעיד_על_מצב(report,car) = condition

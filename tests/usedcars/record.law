@@ -43,4 +43,5 @@
 כן מעיד_על_מצב(photo,car)
 כן מחזיק(shop,photo,20180401)
 משתנה נוצר(photo,shop,20180401) = recent
+משתנה ממצא_מצב_חדש(photo,shop,20180401) = recent
 משתנה נוצר(photo,shop,20100501) = אינו recent
