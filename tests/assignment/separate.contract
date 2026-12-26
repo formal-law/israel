@@ -1,0 +1,8 @@
+define case1()
+  under "Two interests and a finding of bad faith toward just one assignee" if not (הפטר(@t,@p,@2024010101))
+define case2()
+  under "Two interests and a finding of bad faith toward just one assignee (2)" if הפטר(@u,@p,@2024010101)
+define case3()
+  under "Two interests and a finding of bad faith toward just one assignee (3)" if זכות_בידי_הנמחה(@t,@2024010102)
+define case4()
+  under "Two interests and a finding of bad faith toward just one assignee (4)" if not (זכות_בידי_הנמחה(@u,@2024010102))

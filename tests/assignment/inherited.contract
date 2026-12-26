@@ -1,0 +1,8 @@
+define case1()
+  under "Change of creditor then debtor" if הגנת_החייב(@t,@early,@2024010102) and הגנת_הנמחה(@u,@early,@2024010104)
+define case2()
+  under "Change of creditor then debtor (2)" if not (הגנת_הנמחה(@u,@late,@2024010104))
+define case3()
+  under "Change of debtor then creditor" if הגנת_הנמחה(@v,@first,@2024010101) and הגנת_החייב(@w,@first,@2024010104)
+define case4()
+  under "Change of debtor then creditor (2)" if not (הגנת_החייב(@w,@second,@2024010104))

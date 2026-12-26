@@ -1,5 +1,5 @@
 # Written by tools/cases.py from debtor.facts. Change that file.
-סוג אדם = A, D, B, C
+סוג אדם = A, D, B, C, stranger
 סוג הוצאה = אין
 סוג המחאה = sub, block, t
 סוג חלק = אין
@@ -24,7 +24,7 @@
 # The new debtor received notice and paid
 כן עסקת_זכות(t,loan,A,C)
 כן בוצעה_פעולת_המחאה(t,2024010102)
-כן מגבלה_בהסכם(t,D,A)
+כן מגבלה_בהסכם(t,stranger,A)
 כן הודיע(A,D,t,2024010103)
 כן הודיע(A,B,t,2024010105)
 כן שילם(early,B,C,2024010104)

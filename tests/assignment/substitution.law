@@ -1,0 +1,33 @@
+# Written by tools/cases.py from substitution.facts. Change that file.
+סוג אדם = A, D, B, G, C
+סוג הוצאה = אין
+סוג המחאה = t, u, v
+סוג חלק = אין
+סוג טענה = אין
+סוג כסף = 0
+סוג מועד = 2024010100, 2024010101, 2024010102, 2024010103
+סוג מושא = d
+סוג נלווית = g, pledge, other
+סוג פעולה = אין
+סוג תשלום = אין
+
+# Pledgor and guarantor agree to the substitution by becoming the new debtor
+כן נושה_של(d,A)
+כן חייב_של(d,D)
+כן ערבות(g,d,B,2024010100)
+כן שעבוד(pledge,d,B,2024010100)
+כן בעל_הנכס(pledge,B)
+כן ערבות(other,d,G,2024010100)
+כן עסקת_חבות(t,d,D,B)
+כן הסכימו_להעברת_חבות(D,B,t,2024010101)
+כן אישור_הנושה(A,t,2024010101)
+
+# Former debtor purports to transfer the same liability a second time
+כן עסקת_חבות(u,d,D,C)
+כן הסכימו_להעברת_חבות(D,C,u,2024010102)
+כן אישור_הנושה(A,u,2024010102)
+
+# The terms agreed with the original debtor survive
+כן עסקת_זכות(v,d,A,C)
+כן בוצעה_פעולת_המחאה(v,2024010103)
+כן מגבלה_בהסכם(v,D,A)

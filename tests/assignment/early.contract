@@ -1,0 +1,6 @@
+define case1()
+  under "Prior law unresolved for an earlier act" if across some record (בעל_זכות_מכוח_ההמחאה(@u,@C,@1970010101)) and across some record (not (בעל_זכות_מכוח_ההמחאה(@u,@C,@1970010101)))
+define case2()
+  under "Prior law unresolved for an earlier act (2)" if not (עדיפות_ראשון(@t,@u,@1970010101))
+define case3()
+  under "Earlier transaction is known to be ineffective" if בעל_זכות_מכוח_ההמחאה(@w,@C,@1970010101)

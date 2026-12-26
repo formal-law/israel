@@ -1,0 +1,8 @@
+define case1()
+  under "Partial deductions use the outstanding amount only" if סכום_הניכוי(@t,@500,@2024010101)
+define case2()
+  under "Partial deductions use the outstanding amount only (2)" if מותר_לנכות(@t,@cost,@300,@2024010102)
+define case3()
+  under "Partial deductions use the outstanding amount only (3)" if סכום_הניכוי(@t,@100,@2024010103)
+define case4()
+  under "Partial deductions use the outstanding amount only (4)" if not (ניכוי(@t,@cost,@2024010104))

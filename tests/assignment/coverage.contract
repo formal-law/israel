@@ -1,0 +1,8 @@
+define case1()
+  under "A guarantee for two installments after a partial takeover of just one" if פקע_כיסוי_המנה(@g,@x,@2024010102)
+define case2()
+  under "A guarantee for two installments after a partial takeover of just one (2)" if not (פקע_כיסוי_המנה(@g,@y,@2024010102))
+define case3()
+  under "A guarantee for two installments after a partial takeover of just one (3)" if הכללת_נלווית(@u,@g,@2024010102)
+define case4()
+  under "A guarantee for two installments after a partial takeover of just one (4)" if not (הכללת_נלווית(@v,@g,@2024010102))
