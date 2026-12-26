@@ -1,0 +1,8 @@
+define case1()
+  under "One taxi for two beneficiaries. One reimbursement settles the whole fare." if סכום_לשיפוי(@הסעה,@רון,@רות,@מונית,@70,@20250701)
+define case2()
+  under "One taxi for two beneficiaries. One reimbursement settles the whole fare. (2)" if not (סכום_לשיפוי(@הסעה,@רון,@רות,@מונית,@70,@20250702) or חייב_לשפות(@הסעה,@דן,@רות,@מונית,@20250702))
+define case3()
+  under "The same property loss is paid by one beneficiary" if חייב_לפצות(@הסעה,@רון,@רות,@כתם,@20250701)
+define case4()
+  under "The same property loss is paid by one beneficiary (2)" if not (חייב_לפצות(@הסעה,@רון,@רות,@כתם,@20250702) or חייב_לפצות(@הסעה,@דן,@רות,@כתם,@20250702))

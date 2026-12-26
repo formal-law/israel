@@ -1,0 +1,8 @@
+define case1()
+  under "Equipment hire reimbursed before use" if not (חייב_לשפות(@שאיבה,@דן,@רות,@שכירות,@20250803))
+define case2()
+  under "Equipment hire reimbursed before use (2)" if יסוד_לשיפוי(@שאיבה,@דן,@רות,@שכירות,@20250803) and ההוצאה_שופתה(@רות,@שכירות,@20250802)
+define case3()
+  under "Unpaid second expense" if חייב_לשפות(@שאיבה,@דן,@רות,@דלק,@20250803)
+define case4()
+  under "Unpaid second expense (2)" if not (ההוצאה_שופתה(@רות,@דלק,@20250803))

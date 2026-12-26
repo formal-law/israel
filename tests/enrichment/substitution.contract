@@ -1,0 +1,8 @@
+define case1()
+  under "Sending cash does not on its own displace a feasible return" if חייב_להשיב_בעין(@א,@דן,@רות,@20250202)
+define case2()
+  under "Sending cash does not on its own displace a feasible return (2)" if not (חייב_לשלם_שווי(@א,@דן,@רות,@20250202))
+define case3()
+  under "Return later becomes feasible after payment of the value when substitution was required" if not (חובת_השבה(@ב,@דן,@רות,@20250202) or חייב_להשיב_בעין(@ב,@דן,@רות,@20250203))
+define case4()
+  under "Return later becomes feasible after payment of the value when substitution was required (2)" if סולקה_חובת_השווי(@ב,@20250203)

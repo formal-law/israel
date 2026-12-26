@@ -1,0 +1,8 @@
+define case1()
+  under "Delivery fee used against first receipt cannot be used again against second" if יתרת_שווי(@א,@רות,@דן,@60,@20250703) and רשאי_לנכות(@ב,@רות,@רון,@משלוח,@20250702)
+define case2()
+  under "Delivery fee used against first receipt cannot be used again against second (2)" if not (רשאי_לנכות(@ב,@רות,@רון,@משלוח,@20250703))
+define case3()
+  under "Delivery fee used against first receipt cannot be used again against second (3)" if not (ניכוי_שנעשה(@ב,@משלוח,@20250704))
+define case4()
+  under "Delivery fee used against first receipt cannot be used again against second (4)" if יתרת_שווי(@ב,@רות,@רון,@90,@20250704)

@@ -1,0 +1,8 @@
+define case1()
+  under "Partial exemption and the ceiling on a deduction follow the unpaid balance" if רשאי_לפטור_מתשלום(@א,@דן,@רות,@30,@20251001) and רשאי_לפטור_מתשלום(@א,@דן,@רות,@80,@20251001)
+define case2()
+  under "Partial exemption and the ceiling on a deduction follow the unpaid balance (2)" if not (רשאי_לפטור_מתשלום(@א,@דן,@רות,@81,@20251001) or רשאי_לפטור_מתשלום(@א,@דן,@רות,@30,@20251002))
+define case3()
+  under "Partial exemption and the ceiling on a deduction follow the unpaid balance (3)" if רשאי_לנכות_סכום(@א,@דן,@רות,@חניה,@30,@20251001) and רשאי_לנכות_סכום(@א,@דן,@רות,@חניה,@20,@20251002)
+define case4()
+  under "Partial exemption and the ceiling on a deduction follow the unpaid balance (4)" if not (רשאי_לנכות_סכום(@א,@דן,@רות,@חניה,@31,@20251001) or רשאי_לנכות_סכום(@א,@דן,@רות,@חניה,@30,@20251002))
