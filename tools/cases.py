@@ -91,7 +91,10 @@ def parse(text, cases, name="facts"):
 
 def complete(rules, situations):
     """The whole record: every list of names that the rules use, the calendar, and the facts."""
-    fields = {name: [field.split(":")[-1].strip() for field in roles.split(",")]
+    def arguments_of(text):
+        return [word.strip() for word in text.split(",")] if text.strip() else []
+
+    fields = {name: [field.split(":")[-1].strip() for field in arguments_of(roles)]
               for name, roles in re.findall(r"^(?:נתון|הגדרה) ([^\s(]+)\(([^)]*)\)", rules, re.M)}
     declared, numeric = (set(re.findall(rf"^{word} (\S+) =", rules, re.M)) for word in ("סוג", "יחידה"))
     names = {kind: {} for roles in fields.values() for kind in roles}
@@ -102,7 +105,7 @@ def complete(rules, situations):
             names[kind.strip()].update(dict.fromkeys(word.strip() for word in members.split(",")))
         for text in [fact for fact in facts if not fact.startswith(("#", "סוג "))] + [question[2] for question in questions]:
             for relation, arguments in re.findall(r"([^\s(),@]+)\(([^()]*)\)", text):
-                arguments = [word.strip() for word in arguments.split(",")]
+                arguments = arguments_of(arguments)
                 require(relation in fields, f"{heading}: the rules have no {relation}")
                 require(len(arguments) == len(fields[relation]), f"{heading}: {relation} takes {', '.join(fields[relation])}")
                 asked = text in [question[2] for question in questions]

@@ -47,6 +47,14 @@ class Tools(unittest.TestCase):
         with self.assertRaises(ValueError):
             parse("# 5\n? ראשון(@דן)\n", cases)
 
+    def test_zero_argument_relations_need_no_type(self):
+        rules = 'נתון א() פתוח\nהנחה א()\nהגדרה ב( )\n  לפי "1" אם א()\nנתון ג(אדם) פתוח\n'
+        found = parse("## mixed\nכן א( )\nכן ג(דן)\n? yes: ב() and ג(@דן)\n", None)
+        self.assertEqual(complete(rules, found), "סוג אדם = דן\n\n# mixed\nכן א( )\nכן ג(דן)\n")
+        for question in ("ב(@דן)", "ג()"):
+            with self.assertRaises(ValueError):
+                complete(rules, parse(f"## arity\n? yes: {question}\n", None))
+
     def test_the_calendar_block(self):
         """Months and days between dates, against Python's calendar."""
         block = "סוג ימים = 7, 14\n" + (Path(__file__).parent / "calendar.law").read_text()
