@@ -46,6 +46,11 @@ Keep the next pass through the drafts separate from this review of questions.
    where two readings give different answers, the current treatment and the test or missing input. Keep working on
    independent sections. Store the questions with the draft in `tests/ID/REVIEW.md`. Where relevant, try changing
    who holds an ongoing role, reversing two acts on one day, or asking about a right before it is exercised.
+   For a continuing duty, ask once when it begins, again before anyone performs it and again after
+   performance. Omit one required act entirely. Check whether another duty still exists. Distinguish
+   permission to act from the effect of a completed act, and evidence available when deciding from
+   later evidence about that decision. When a holder changes, ask which earlier acts still count
+   for this particular interest. Try the same act for an unrelated interest.
    Keep the distinguishing case even when the answer is disputed.
 3. **Review common questions.** Group reports by the decision they require. Check each provision before generalising.
    In the [decision notes](inventory/decisions.md) record the working answer, reason, limits, affected IDs and a test
