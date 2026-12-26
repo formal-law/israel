@@ -1,0 +1,8 @@
+define case1()
+  under "Combining two companies on one line beats the largest individual investment" if קו_ייצור_אחד(@קו,@2020) and השקעה_בקבוצה(@אם,@קו,@2020,@50)
+define case2()
+  under "Combining two companies on one line beats the largest individual investment (2)" if not (ספק_עיקרי(@יצרן,@מקור,@2020))
+define case3()
+  under "Combining two companies on one line beats the largest individual investment (3)" if זוג_לאיחוד(@אם,@אחת,@2020) and זוג_לאיחוד(@אם,@שתיים,@2020)
+define case4()
+  under "Combining two companies on one line beats the largest individual investment (4)" if not (זוג_לאיחוד(@אם,@שלוש,@2020))

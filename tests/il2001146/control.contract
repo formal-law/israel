@@ -1,0 +1,8 @@
+define case1()
+  under "Two rights and the third subsequent tax year" if שליטה(@הורה,@בת,@2020) and פעילות_שאינה_ייצורית(@ארוז,@2020)
+define case2()
+  under "Two rights and the third subsequent tax year (2)" if not (שליטה(@בת,@הורה,@2020) or פעילות_שאינה_ייצורית(@ייצור,@2020) or בתוספת(@אריזה,@הוצאות_בית_אריזה))
+define case3()
+  under "Two rights and the third subsequent tax year (3)" if אם_ובת(@הורה,@בת,@2020) and רשאיות_להגיש_במאוחד(@הורה,@בת,@2020,@20200801)
+define case4()
+  under "Two rights and the third subsequent tax year (4)" if not (חלפה_המתנה(@הורה,@בת,@2019) or רשאיות_להגיש_במאוחד(@הורה,@בת,@2020,@20200731))

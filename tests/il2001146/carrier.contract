@@ -1,0 +1,4 @@
+define case1()
+  under "A registered vessel also obliged to register counts once in a fleet of two" if not (כדין_חברה_תעשייתית(@מוביל,@2020))
+define case2()
+  under "A registered vessel also obliged to register counts once in a fleet of two (2)" if כדין_חברה_תעשייתית(@מוביל,@2021)

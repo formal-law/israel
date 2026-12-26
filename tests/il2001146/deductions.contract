@@ -1,0 +1,8 @@
+define case1()
+  under "Separate agricultural accounts and a patent in years eight and nine" if הפחתה_שנתית(@אגודה,@נכס,@2020,@100)
+define case2()
+  under "Separate agricultural accounts and a patent in years eight and nine (2)" if not (הפחתה_שנתית(@אגודה,@נכס,@2021,@100) or חברה_תעשייתית(@אגודה,@2020))
+define case3()
+  under "Separate agricultural accounts and a patent in years eight and nine (3)" if ניכוי_הנפקה(@אגודה,@הנפקה,@2022,@100)
+define case4()
+  under "Separate agricultural accounts and a patent in years eight and nine (4)" if not (ניכוי_הנפקה(@אגודה,@הנפקה,@2023,@100))
