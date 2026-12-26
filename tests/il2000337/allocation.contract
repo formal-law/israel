@@ -1,0 +1,8 @@
+define case1()
+  under "One receipt attributed to the first of two investments" if ניכוי_השקעה(@דן,@השקעה2,@אלפא,@2017,@1000000)
+define case2()
+  under "One receipt attributed to the first of two investments (2)" if not (ניכוי_השקעה(@דן,@השקעה1,@אלפא,@2017,@200000))
+define case3()
+  under "One receipt attributed to the first of two investments (3)" if הפחתה(@השקעה1,@תקבול1,@200000)
+define case4()
+  under "One receipt attributed to the first of two investments (4)" if not (הפחתה(@השקעה2,@תקבול1,@200000))

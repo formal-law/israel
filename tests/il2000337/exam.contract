@@ -1,0 +1,8 @@
+define case1()
+  under "A missing year-end ratio leaves liability open and findings still require notice" if across some record (ליקוי_בבחינה(@אלפא,@השקעה1,@שנתית,@20171231)) and across some record (not (ליקוי_בבחינה(@אלפא,@השקעה1,@שנתית,@20171231)))
+define case2()
+  under "A missing year-end ratio leaves liability open and findings still require notice (2)" if across some record (בסיס_מס_בשיעור_המרבי(@אלפא,@השקעה1,@שנתית,@20171231,@1000000)) and across some record (not (בסיס_מס_בשיעור_המרבי(@אלפא,@השקעה1,@שנתית,@20171231,@1000000)))
+define case3()
+  under "A missing year-end ratio leaves liability open and findings still require notice (3)" if חובת_הרשות_להודיע_למנהל(@אלפא,@השקעה1,@הוצאה_ישירה,@20211231)
+define case4()
+  under "A missing year-end ratio leaves liability open and findings still require notice (4)" if not (חובת_הרשות_להודיע_למנהל(@אלפא,@השקעה1,@נוספת,@20211231))
