@@ -1,0 +1,4 @@
+define case1()
+  under "56 Does this Act apply to Mira's claim against the State over the parking space?" if תחולה_על_המדינה(@20280510) and תחולה_בהשבה(@קבלה56,@המדינה56,@מירה56,@20280510)
+define case2()
+  under "57 Does this Act take away Mira's other remedy?" if not (not שמירת_תרופות_אחרות(@20280510))

@@ -1,0 +1,2 @@
+define case1()
+  under "46 May the court order Mira to compensate Dana for the broken trolley under §5?" if not (רשאי_לחייב_בפיצויים(@שמירה46,@מירה46,@דנה46,@שבר_בעגלה46,@20280511))

@@ -1,0 +1,4 @@
+define case1()
+  under "33 Must Mira indemnify Dana for the 300 owed to the supplier?" if סכום_לשיפוי(@שמירה33,@מירה33,@דנה33,@משאבה33,@300,@20280510)
+define case2()
+  under "34 Must Mira indemnify Dana for the quoted 300?" if not (סכום_לשיפוי(@שמירה34,@מירה34,@דנה34,@הצעת_מחיר34,@300,@20280510))

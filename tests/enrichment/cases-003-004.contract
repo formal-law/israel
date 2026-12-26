@@ -1,0 +1,4 @@
+define case1()
+  under "3 Must Gil return the projector itself to Mira?" if חייב_להשיב_בעין(@קבלה3,@גיל3,@מירה3,@20280510)
+define case2()
+  under "4 Must Gil pay Mira its value of 900?" if יתרת_שווי(@קבלה4,@גיל4,@מירה4,@900,@20280510)

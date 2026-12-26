@@ -1,0 +1,4 @@
+define case1()
+  under "11 Must Gil pay Dana 80 for the use?" if not (יתרת_שווי(@קבלה11,@גיל11,@דנה11,@80,@20280510))
+define case2()
+  under "12 May the court excuse the entire 80?" if רשאי_לפטור(@קבלה12,@גיל12,@מירה12,@20280510)

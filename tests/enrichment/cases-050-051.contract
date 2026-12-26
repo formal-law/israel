@@ -1,0 +1,4 @@
+define case1()
+  under "50 May the court order Mira to compensate Gil for his trolley under §5?" if רשאי_לחייב_בפיצויים(@שמירה50,@מירה50,@גיל50,@שבר_בעגלה50,@20280510)
+define case2()
+  under "51 Does §5(b) entitle Gil to reimbursement of the 300 Dana paid for the pump?" if not (סכום_לשיפוי(@שמירה51,@מירה51,@גיל51,@משאבה51,@300,@20280510))

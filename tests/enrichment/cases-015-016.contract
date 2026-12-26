@@ -1,0 +1,4 @@
+define case1()
+  under "15 Has Gil already been released from his duty to pay the 80?" if not (פטור_שניתן(@קבלה15,@גיל15,@מירה15,@20280510))
+define case2()
+  under "16 Has Gil already been released from his duty to pay the 80?" if פטור_שניתן(@קבלה16,@גיל16,@מירה16,@20280510)

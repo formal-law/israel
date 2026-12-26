@@ -1,0 +1,4 @@
+define case1()
+  under "9 Must Gil pay Mira 300 under §1?" if across some record (יתרת_שווי(@קבלה9,@גיל9,@מירה9,@300,@20280510)) and across some record (not (יתרת_שווי(@קבלה9,@גיל9,@מירה9,@300,@20280510)))
+define case2()
+  under "10 Must Gil pay Mira 80 for the use?" if יתרת_שווי(@קבלה10,@גיל10,@מירה10,@80,@20280510)

@@ -1,0 +1,4 @@
+define case1()
+  under "21 May Gil deduct that 100 from the payment owed to Mira?" if not (רשאי_לנכות(@קבלה21,@גיל21,@מירה21,@הובלה21,@20280510))
+define case2()
+  under "22 Is Gil entitled to recover 700 from Mira?" if זכאי_להשבת_סכום(@קבלה22,@מירה22,@גיל22,@700,@20280510)

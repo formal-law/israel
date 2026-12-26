@@ -1,0 +1,4 @@
+define case1()
+  under "1 Has this Act already repealed that section?" if not (ביטול_סעיף_3_לחוק_הטבת_נזקי_גוף(@19790131))
+define case2()
+  under "2 Has this Act already repealed that section?" if ביטול_סעיף_3_לחוק_הטבת_נזקי_גוף(@19790201)

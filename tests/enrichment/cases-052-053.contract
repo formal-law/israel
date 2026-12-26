@@ -1,0 +1,4 @@
+define case1()
+  under "52 Does this Act apply to the claim over the parking space?" if תחולה_בהשבה(@קבלה52,@גיל52,@מירה52,@20280510)
+define case2()
+  under "53 Does this Act apply to the claim over the parking space?" if not (תחולה_בהשבה(@קבלה53,@גיל53,@מירה53,@20280510))

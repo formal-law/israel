@@ -1,0 +1,4 @@
+define case1()
+  under "17 May Gil deduct 100 from his restitution payment?" if רשאי_לנכות(@קבלה17,@גיל17,@מירה17,@הובלה17,@20280510)
+define case2()
+  under "18 May Gil deduct 100 from his restitution payment?" if רשאי_לנכות(@קבלה18,@גיל18,@מירה18,@הובלה18,@20280510)

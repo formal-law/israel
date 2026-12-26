@@ -1,0 +1,4 @@
+define case1()
+  under "27 Does §4 itself restrict Gil's recovery from Mira?" if not (מניעת_השבה_לפורע(@קבלה27,@גיל27,@מירה27,@חוב_לספק27,@20280510))
+define case2()
+  under "28 Does §4 itself restrict Gil's recovery from Mira?" if מניעת_השבה_לפורע(@קבלה28,@גיל28,@מירה28,@חוב_לספק28,@20280510)

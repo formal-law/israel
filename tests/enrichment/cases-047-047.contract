@@ -1,0 +1,2 @@
+define case1()
+  under "47 May the court order Mira to compensate Dana for the wrist injury itself under §5?" if not (רשאי_לחייב_בפיצויים(@שמירה47,@מירה47,@דנה47,@פציעת_יד47,@20280510))

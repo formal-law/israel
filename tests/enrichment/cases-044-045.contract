@@ -1,0 +1,4 @@
+define case1()
+  under "44 May the court order Mira to compensate Dana for the broken trolley in addition to reimbursing the pump expense?" if רשאי_לחייב_בפיצויים(@שמירה44,@מירה44,@דנה44,@שבר_בעגלה44,@20280510) and סכום_לשיפוי(@שמירה44,@מירה44,@דנה44,@משאבה44,@300,@20280510)
+define case2()
+  under "45 May the court order Mira to compensate Dana for the broken trolley under §5?" if not (רשאי_לחייב_בפיצויים(@שמירה45,@מירה45,@דנה45,@שבר_בעגלה45,@20280510))

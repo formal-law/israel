@@ -1,0 +1,4 @@
+define case1()
+  under "5 Must Gil pay Mira 900 in place of returning the tiles?" if יתרת_שווי(@קבלה5,@גיל5,@מירה5,@900,@20280510)
+define case2()
+  under "6 Must Gil pay Mira 900 in place of returning the tiles?" if not (יתרת_שווי(@קבלה6,@גיל6,@מירה6,@900,@20280510))
