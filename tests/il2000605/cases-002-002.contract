@@ -1,0 +1,2 @@
+define case1()
+  under "2 Is Dan entitled to a monthly benefit?" if זכאי_לתגמול_חודשי(@דן2,@תמר2,@20220601,@2022063001)

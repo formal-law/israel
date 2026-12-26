@@ -1,0 +1,2 @@
+define case1()
+  under "44 Is Dan's monthly benefit 6,000 shekels?" if across some record (תגמול_חודשי_בסכום(@דן44,@תמר44,@20220601,@2022063001,@6000)) and across some record (not (תגמול_חודשי_בסכום(@דן44,@תמר44,@20220601,@2022063001,@6000)))

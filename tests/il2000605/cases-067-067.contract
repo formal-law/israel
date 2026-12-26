@@ -1,0 +1,2 @@
+define case1()
+  under "67 Is that death within the law's temporal coverage for September?" if תקופה_בתחולה(@תמר67,@19950901,@1995093001)

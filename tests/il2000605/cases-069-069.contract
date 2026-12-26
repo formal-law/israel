@@ -1,0 +1,2 @@
+define case1()
+  under "69 Is that death within the law's temporal coverage?" if across some record (פטירה_בתחולה(@תמר69,@1995093001)) and across some record (not (פטירה_בתחולה(@תמר69,@1995093001)))

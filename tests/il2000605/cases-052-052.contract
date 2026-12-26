@@ -1,0 +1,2 @@
+define case1()
+  under "52 Is this the prescribed funding and payment arrangement?" if מקור_ואמצעי_לתשלום(@אוצר_המדינה,@המוסד,@2022063001)

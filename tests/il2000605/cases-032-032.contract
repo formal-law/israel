@@ -1,0 +1,2 @@
+define case1()
+  under "32 Was the prerequisite for that filing satisfied?" if הוגשה_לאחר_קביעה_חיובית(@תביעה32,@דן32,@תמר32,@2022051601)

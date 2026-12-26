@@ -1,0 +1,2 @@
+define case1()
+  under "62 Does section 9 give that minister the power to make those regulations?" if not (רשאי_להתקין(@שר_אחר,@תקנה62,@2022063001))

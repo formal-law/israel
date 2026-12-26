@@ -1,0 +1,2 @@
+define case1()
+  under "60 Does the minister have power to make such implementing regulations?" if רשאי_להתקין(@שר_העבודה_והרווחה,@תקנה60,@2022063001)

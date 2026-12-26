@@ -1,0 +1,2 @@
+define case1()
+  under "58 Must the Treasury reimburse the projected expense now?" if not (קמה_חובת_שיפוי(@ישירה58,@2022063001))

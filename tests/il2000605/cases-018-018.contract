@@ -1,0 +1,2 @@
+define case1()
+  under "18 Did the State Attorney comply with the extension requirements?" if not (ארכה_כדין(@ארכה18,@בקשה18,@2023031601))

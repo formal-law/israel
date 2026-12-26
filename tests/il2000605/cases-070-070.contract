@@ -1,0 +1,2 @@
+define case1()
+  under "70 Does amended section 3(a) yield 6,000 shekels for this instalment?" if תגמול_חודשי_בסכום(@דן70,@תמר70,@20220101,@2022021501,@6000)

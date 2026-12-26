@@ -1,0 +1,2 @@
+define case1()
+  under "46 Is Dan entitled to the entire 8,000 shekels because he alone filed?" if not (זכאי_לתגמול_חודשי(@דן46,@תמר46,@20220601,@2022063001) and not חלק_יחסי_אחד_מתוך(@דן46,@תמר46,@20220601,@2022063001,@2))

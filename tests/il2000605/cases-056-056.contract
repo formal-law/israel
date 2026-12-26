@@ -1,0 +1,2 @@
+define case1()
+  under "56 Has the Treasury's duty to reimburse 62,000 shekels on demand been triggered?" if not (יתרת_שיפוי(@ישירה56,@2022063001,@60000) and יתרת_שיפוי(@מנהלית56,@2022063001,@2000))

@@ -1,0 +1,2 @@
+define case1()
+  under "17 Was the decision in time?" if החלטה_במועד(@בקשה17,@קביעה17,@2023031601)

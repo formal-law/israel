@@ -1,0 +1,2 @@
+define case1()
+  under "55 Must the Treasury reimburse the whole sum demanded?" if not (יתרת_שיפוי(@ישירה55,@2022063001,@60000) and יתרת_שיפוי(@מנהלית55,@2022063001,@10000))

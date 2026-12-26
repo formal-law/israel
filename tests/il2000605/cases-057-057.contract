@@ -1,0 +1,2 @@
+define case1()
+  under "57 Must the Treasury reimburse the whole sum demanded?" if across some record (יתרת_שיפוי(@ישירה57,@2022063001,@60000) and יתרת_שיפוי(@מנהלית57,@2022063001,@2000)) and across some record (not (יתרת_שיפוי(@ישירה57,@2022063001,@60000) and יתרת_שיפוי(@מנהלית57,@2022063001,@2000)))

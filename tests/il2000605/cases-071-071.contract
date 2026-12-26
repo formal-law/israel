@@ -1,0 +1,2 @@
+define case1()
+  under "71 May the Institute use amended section 3(a) to fix the amount solely because it calculates the benefit in February?" if not (בסיס_שכר_ממוצע_מלא(@תמר71,@20211231,@2022021501))

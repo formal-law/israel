@@ -1,0 +1,2 @@
+define case1()
+  under "14 Must the State Attorney decide whether the required reasonable grounds exist?" if חובת_הפרקליט_להחליט(@בקשה14,@תמר14,@2022050802)

@@ -1,0 +1,2 @@
+define case1()
+  under "26 Was this the prescribed appeal forum?" if not (קביעה_ניתנת_לערעור(@קביעה26,@אזרחי26,@2023061301))

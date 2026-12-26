@@ -1,0 +1,2 @@
+define case1()
+  under "38 Does a regional labour court have exclusive jurisdiction over the recovery suit?" if סמכות_ייחודית(@ערכאה38,@הליך38,@2022063001)

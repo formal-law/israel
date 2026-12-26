@@ -1,0 +1,2 @@
+define case1()
+  under "34 (disputed) Does the court's finding itself establish the substantive entitlement under section 2?" if זכאי_לתגמול_חודשי(@דן34,@תמר34,@20220601,@2022063001)

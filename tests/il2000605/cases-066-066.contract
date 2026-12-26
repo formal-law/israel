@@ -1,0 +1,2 @@
+define case1()
+  under "66 Can any benefit be paid for that August?" if not (זכאי_לתגמול_חודשי(@דן66,@תמר66,@19950831,@1995093001))

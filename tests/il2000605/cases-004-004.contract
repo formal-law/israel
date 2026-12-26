@@ -1,0 +1,2 @@
+define case1()
+  under "4 Is Dan entitled to a monthly benefit on this finding?" if across some record (זכאי_לתגמול_חודשי(@דן4,@תמר4,@20220601,@2022063001)) and across some record (not (זכאי_לתגמול_חודשי(@דן4,@תמר4,@20220601,@2022063001)))

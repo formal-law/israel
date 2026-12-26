@@ -1,0 +1,2 @@
+define case1()
+  under "28 Was the appeal filed within the statutory period?" if across some record (ערעור_במועד(@ערעור28,@אפוטרופוס28,@קביעה28,@2023061301)) and across some record (not (ערעור_במועד(@ערעור28,@אפוטרופוס28,@קביעה28,@2023061301)))

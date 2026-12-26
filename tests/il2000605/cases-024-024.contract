@@ -1,0 +1,2 @@
+define case1()
+  under "24 Was the appeal in the prescribed form?" if not (not חובה_להגיש_בכתב_בצירוף_נימוקים(@קביעה24,@ערכאה24,@2023061301) or (בכתב(@ערעור24) and צורפו_נימוקים(@ערעור24)))

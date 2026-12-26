@@ -1,0 +1,2 @@
+define case1()
+  under "31 Did the second filing have the required prior finding?" if הוגשה_לאחר_קביעה_חיובית(@שנייה31,@אפוטרופוס31,@תמר31,@2022050803)

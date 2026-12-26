@@ -1,0 +1,2 @@
+define case1()
+  under "64 Does the law cover Dan's loss for that period?" if תקופה_בתחולה(@תמר64,@19950901,@1995093001)

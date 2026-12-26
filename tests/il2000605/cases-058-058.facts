@@ -1,0 +1,6 @@
+# 58
+סוג תאריך = 20220630
+# Use 30 June for the request and assessment. The projected July cost of 60000 shekels has yet to be incurred.
+כן למתן_התגמול(ישירה58)
+כן דרש_שיפוי(דרישה58,המוסד,אוצר_המדינה,ישירה58,2022063001)
+? קמה_חובת_שיפוי(@ישירה58,@2022063001)

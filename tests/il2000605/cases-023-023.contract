@@ -1,0 +1,2 @@
+define case1()
+  under "23 Was the appeal filed within the statutory period?" if not (ערעור_במועד(@ערעור23,@אפוטרופוס23,@קביעה23,@2023061401))

@@ -1,0 +1,2 @@
+define case1()
+  under "27 Can this court hear an appeal from the appointee's decision?" if קביעה_ניתנת_לערעור(@קביעה27,@ערכאה27,@2023061301)

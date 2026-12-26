@@ -1,0 +1,2 @@
+define case1()
+  under "21 Had the lapse of the month satisfied the prerequisite for Dan's application?" if not (הוגשה_לאחר_קביעה_חיובית(@תביעה21,@דן21,@תמר21,@2023031601))

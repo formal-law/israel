@@ -1,0 +1,2 @@
+define case1()
+  under "41 Is Dan's monthly benefit 6,000 shekels?" if תגמול_חודשי_בסכום(@דן41,@תמר41,@20220601,@2022063001,@6000)

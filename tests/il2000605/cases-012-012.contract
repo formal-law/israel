@@ -1,0 +1,2 @@
+define case1()
+  under "12 Does that finding entitle Dan to a monthly benefit?" if not (זכאי_לתגמול_חודשי(@דן12,@תמר12,@20220601,@2022063001))

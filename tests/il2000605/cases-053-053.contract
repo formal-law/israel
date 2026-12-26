@@ -1,0 +1,2 @@
+define case1()
+  under "53 Is this the prescribed payment arrangement?" if not (מקור_ואמצעי_לתשלום(@אוצר_המדינה,@אוצר_המדינה,@2022063001))
