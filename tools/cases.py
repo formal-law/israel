@@ -1,22 +1,30 @@
 #!/usr/bin/env python3
 """Turn short facts into complete test records, and compare the engine's answers with the expected ones.
 
-    cases.py LAW tests/ID/NAME.facts ...
+    python3 -B tools/cases.py LAW FOLDER/NAME.facts ...
 
-LAW is a folder name in publications/. For each file this writes NAME.law, NAME.parts and NAME.contract beside it.
-The lists of names, the calendar and the types that nobody uses are filled in. A facts file looks like this:
+LAW is the law's folder name in publications/. Give each numbered situation one question.
+Write an expression that holds if the answer is yes. In this example exactly one of two people paid.
 
-    # 12                            a number of tests/ID/cases.md, which gives the question and the answer
-    כן FACT                         it holds; לא and משתנה as in any record
-    ? EXPRESSION                    true if the answer to the question is yes; constants with @
-    סוג KIND = NAME, NAME           more names of a kind, for example an amount that no fact mentions
-    # any other remark              is copied to the record
-    ## 7(a) A debt paid in full     a test of your own
-    ? yes: EXPRESSION               with its answer: yes, no or open
+    # 12
+    כן קיבל(דן)
+    לא קיבל(רות)
+    משתנה שילם(דן) = payer12
+    משתנה שילם(רות) = אינו payer12
+    ? זכאי(@דן) and not זכאי(@רות)
 
-The answers come from the rules in publications/, so this also works before a release. A disputed case is written down with the answer
-that the rules give now. In a folder without cases.md the numbered situations are only written and loaded, and no answer is shown.
-All situations of a file are in one world: use different names, and make another file when one gets too large.
+Facts use bare values. After ? keep the Hebrew predicates, use English operators (and, or, not)
+and prefix every constant with @, including dates and amounts. Every משתנה needs = KEY.
+Here = אינו payer12 gives the opposite of the same finding. Use fresh keys for independent unknowns.
+All situations in a file share one world. Give people and things distinct names across situations.
+
+Add extra values with סוג KIND = NAME, NAME. With calendar.law the list of years is rebuilt
+from dates. To include a missing year, add a date in it, for example סוג תאריך = 20240101.
+Use # for comments. For tests of your own, use ## TITLE and ? yes: EXPR, ? no: EXPR or ? open: EXPR.
+
+This writes NAME.law and NAME.parts beside the facts. In a folder without cases.md it checks
+numbered situations without showing answers. Beside cases.md it compares answers from publications/
+and writes NAME.contract. A disputed case records the current answer as a regression test.
 """
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date

@@ -58,15 +58,17 @@ This is the third level. Work on a branch. `main` holds what was released, and `
 1. **Look.** `survey.py LAW` lists the files of each edition and every test that reads the law, also in folders of other laws.
    Read the whole text and `tests/ID/REVIEW.md` (`inventory/mapping.json` has the ID). Do not start from the old rules.
    Find the day on which the law took effect. The first brief needs it.
-2. **Have cases written from the text alone**, by an agent that has not seen the rules, with the first brief below. Commit them as
-   `tests/ID/cases.md` and **do not read them yet**. Nobody edits them to fit a rule. A case that turns out wrong gets a note with the reason.
+2. **Have cases written from the text alone**, by an agent that has not seen the rules, with the first brief below. Save them as
+   `tests/ID/cases.md`. Run `python3 -B tools/audit_cases.py --syntax ID` to check the numbering and format without showing the answers.
+   Commit the cases and **do not read them yet**. Nobody edits them to fit a rule. A case that turns out wrong gets a note with the reason.
 3. **Write the rules** by the guide, for every section, and commit them. Say in `REVIEW.md` what is left out and why. You may take facts
    and phrases from the old rules where they fit. The keepers, used-car and lost-property laws are examples. If the law counts days or
    months, copy `tools/calendar.law` unchanged. Keep such arithmetic out of the rules of the sections, since people will read those as sentences.
    A label of a clause may occur only once in all files that are loaded together, tests included.
 4. **Put the cases to the engine.** Have somebody who does not know the expected answers write the facts, with the second brief.
-   They work in a scratch folder. Then put the files in `tests/ID/`, where `python3 -B tools/cases.py LAW tests/ID/*.facts` makes the records and
-   compares the answers with `cases.md`.
+   Move their `.facts` files from the scratch folder to `tests/ID/`. Run `python3 -B tools/cases.py LAW tests/ID/*.facts` to make the records
+   and compare the answers with `cases.md`. For each case left out, put one line `12: reason` in `tests/ID/skips.txt`, using its number.
+   Run `python3 -B tools/audit_cases.py ID` to check coverage and the generated files. Disputed answers count only as regression tests.
    A situation that cannot be written shows what the rules are missing. If you change the rules after you have seen the answers, say so in `REVIEW.md`:
    from then on the cases are tests and no longer evidence.
 5. **Try to break it.** `weaken.py LAW` prints what no test notices, as it goes. A run takes an hour or more if a law has many tests. So try
@@ -114,15 +116,22 @@ and should be answered differently, or that look different and should be answere
 or two events in one situation, the same events in another order, the last day and the day after, and a fact that nobody knows.
 The law took effect on DAY.
 For each situation give the facts, one question, the answer (yes, no, undecided, or disputed with both readings) and the section it rests on.
-Facts that you do not list are known not to hold. Say so where the text leaves something to a judge. Number the situations through, and
-write each in three paragraphs: `**12.** the facts`, `*Question:* one question`, `*Answer:* **Yes.** reasons`, where the bold word is Yes, No, Undecided or Disputed.
-The second and third paragraph begin on a new line of their own.”
+Facts that you do not list are known not to hold. Say so where the text leaves something to a judge. Number the situations from 1 without gaps.
+Use three paragraphs per situation in the form `**12.** the facts`, `*Question:* one question?` and `*Answer:* **Yes.** reasons`.
+The bold word is Yes, No, Undecided or Disputed. Write the facts and the question on separate lines in plain text. End the question with a question mark.”
 
-**For the facts.** Give this agent only the numbered situations and questions, without the answers, and the lines of the rules that declare
-types, facts and assumptions, with their comments. Add a table that says in English what each conclusion means, since the questions are put in those terms.
-“Write these situations as facts for the engine, in the format that `python3 -B tools/cases.py` explains when it is run without arguments. You are not told the expected answers. Do not guess them,
-and do not fit the facts to an answer. Work in FOLDER, where the tool checks that a record loads and shows no answers. Do not open the rules, `cases.md` or the tests. If a situation or its question cannot be written with these facts, say so. That is a result.
+**For the facts.** The coordinator makes a scratch folder without `cases.md` and runs
+`python3 -B tools/audit_cases.py --blind ID > FOLDER/questions.md`. This gives the translator only the numbered facts and questions.
+It omits the preamble. The coordinator must pass along any common facts and conventions separately, with answers and reasons removed.
+Also give the translator the declarations of types, facts and assumptions with their comments, and a table explaining each conclusion in English.
+
+“Write these situations as `.facts` files in FOLDER. Run `python3 -B tools/cases.py` for the format and
+`python3 -B tools/cases.py LAW FOLDER/*.facts` to check that the records load without showing answers.
+Do not guess the expected answers or fit the facts to an answer. Do not open the rules, `cases.md` or the tests.
+If a situation or its question cannot be written with these facts, give its number and the reason.
 All situations of a file are one world, so give people and things of different situations different names. Four to six short situations fit in a file.
+Include `= KEY` on every varying input. Use a fresh key for each independent unknown. For a question, keep the Hebrew predicates,
+use English operators and prefix constants with `@`. With the calendar, the dates determine which years are available.
 If you have to add something that the situation does not say, such as an earlier day on which the work began, choose something harmless and say so in a comment.”
 
 **For a reading.** “Compare these rules, FILE, with the enacted text, FILE, clause by clause. Do not open tests, reviews, other notes or the git history of this law.
