@@ -23,6 +23,8 @@ first, then the [language manual](../hereby/docs/books.md) and [what the languag
   `python3 -B tools/weaken.py LAW` tries this on a law.
 * **The rules grow.** The law on notice of dismissal has 15 sections. It went from 18 rules to 77, and from one test to 69.
 
+See the [independent comparisons](inventory/pilot.md) for the scope of the checks and examples of faults they miss.
+
 ## Three levels
 
 1. **First approximation.** One agent reads the text of the law, the modelling guide, and two or three laws that were already revised, and writes
@@ -56,6 +58,8 @@ Leave the large codes, and laws that only amend, name or repeal, until somebody 
 This is the third level. Work on a branch. `main` holds what was released, and `rebuild.py` without arguments fails when `publications/` differs from it.
 
 1. **Look.** `survey.py LAW` lists the files of each edition and every test that reads the law, also in folders of other laws.
+   For a larger law, `python3 -B tools/chapter_plan.py --estimate ID` maps each edition to its test assemblies and shows which parts supply lines to others.
+   Keep one owner for shared definitions, test both sides of a cross-chapter dependency and check the assembled law against each amendment.
    Read the whole text and `tests/ID/REVIEW.md` (`inventory/mapping.json` has the ID). Do not start from the old rules.
    Find the day on which the law took effect. The first brief needs it.
 2. **Have cases written from the text alone**, by an agent that has not seen the rules, with the first brief below. Save them as
@@ -72,7 +76,8 @@ This is the third level. Work on a branch. `main` holds what was released, and `
    A situation that cannot be written shows what the rules are missing. If you change the rules after you have seen the answers, say so in `REVIEW.md`:
    from then on the cases are tests and no longer evidence.
 5. **Try to break it.** `weaken.py LAW` prints what no test notices, as it goes. A run takes an hour or more if a law has many tests. So try
-   about a hundred parts, `weaken.py LAW 0/5 | tee FILE`, add a test for each one that matters, and then `weaken.py LAW 0/5 --again FILE`.
+   about a hundred parts with `python3 -B tools/weaken.py LAW --sample 100 --seed 42 | tee FILE`. Add a test for each miss that matters, then run
+   `python3 -B tools/weaken.py LAW --again FILE` on the same rules. Record the seed and the rule version. Report invalid variants separately.
    Such tests are situations of your own in a facts file. Take facts out of a full record one at a time too.
    If the rules have several people or things of one kind, `node ../hereby/experiments/planner/identities.mjs RULES` lists participants
    that a rule lost sight of. It is slow, and most of its pairs are harmless.
@@ -86,7 +91,8 @@ This is the third level. Work on a branch. `main` holds what was released, and `
    If `terms/ID.forms` or `terms/ID.context` names facts that are gone, remove those rows. They work only for facts about a single case.
    If `browser.cjs` or `reader/README.md` speaks of this law, copy its old rules to `reader/examples/ID.law`, unless there is such a file,
    and its old phrases to `reader/examples/ID.forms`. The browser test uses them, and the real site does not. `inventory/mapping.json` tells the short names, such as `lost`.
-9. `python3 -B tools/test.py --draft` for all tests. Commit and push the branch. Without `--draft` the tests read the released rules, so
+9. Run `python3 -B tools/check_draft_reader.py ID` for every affected title, including any with shared vocabulary. Read its citation changes and planner warnings.
+   Run `python3 -B tools/test.py --draft` for all tests. Commit and push the branch. Without `--draft` the tests read the released rules, so
    those of this law fail until the release.
 
 Stop and report if a law takes much more than its neighbours. A fault that you cannot repair is written down, with a situation in which it shows.
