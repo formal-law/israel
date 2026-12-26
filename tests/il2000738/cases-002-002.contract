@@ -1,0 +1,2 @@
+define case1()
+  under "2 Must the judge stay the start of the hearing?" if not (דין_עיכוב(@משפט2,@כינור2,@עיכוב2,@4,@חובה))

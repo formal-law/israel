@@ -1,0 +1,2 @@
+define case1()
+  under "48 Must the judge cancel on 14 June because both spouses ask?" if not (דין_ביטול(@משפט48,@עיכוב48,@6,@חובה))

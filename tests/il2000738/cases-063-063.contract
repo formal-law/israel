@@ -1,0 +1,2 @@
+define case1()
+  under "63 Does section 2 itself confer that preservation power?" if not (דין_הסמכות(@משפט63,@שימור_הכינור63,@5,@הקניה))

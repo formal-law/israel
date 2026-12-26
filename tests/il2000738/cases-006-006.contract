@@ -1,2 +1,2 @@
 define case1()
-  under "6 May the judge stay this action on 1 March?" if רשאי_לעכב(@משפט6,@כינור6,@עיכוב6,@4)
+  under "6 May the judge stay this action on 1 March?" if רשאי_לעכב(@משפט6,@כינור6,@עיכוב6,@5)

@@ -1,2 +1,2 @@
 define case1()
-  under "62 Does this Act take away that independent power?" if not (not סמכות_שמורה(@משפט62,@שימור_הכינור62,@5))
+  under "62 Does this Act take away that independent power?" if not (דין_הסמכות(@משפט62,@שימור_הכינור62,@5,@גריעה))
