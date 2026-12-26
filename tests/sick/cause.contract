@@ -1,0 +1,2 @@
+define case1()
+  under "Missing causal link. Proving that the partner gave birth does not establish the reason for absence" if across some record (זכאי_לזקוף(@דניאל,@קופה,@2025,@20250506,@1)) and across some record (not (זכאי_לזקוף(@דניאל,@קופה,@2025,@20250506,@1)))

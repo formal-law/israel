@@ -13,6 +13,8 @@
 כן מספרו_בלוח(20140903,41885)
 
 # 32
+# The situation lists all instruments. Omitted acts are known not to have occurred.
+כן מרשם_כללים_מלא(20140903)
 # Discussion ended without committee approval.
 כן קבעה(שר_העבודה_והרווחה,כללים32,20140903)
 כן מסדיר(כללים32,הוכחת_הריון)

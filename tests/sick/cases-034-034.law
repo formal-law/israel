@@ -13,6 +13,8 @@
 כן מספרו_בלוח(20140903,41885)
 
 # 34
+# The situation lists all instruments. Omitted acts are known not to have occurred.
+כן מרשם_כללים_מלא(20140903)
 # The Minister had approval by the making date. Use that date for the approval.
 כן אישרה(ועדת_העבודה_הרווחה_והבריאות_של_הכנסת,כללים34,20140903)
 כן קבעה(שר_העבודה_והרווחה,כללים34,20140903)

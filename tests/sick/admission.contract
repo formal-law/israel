@@ -1,0 +1,6 @@
+define case1()
+  under "The admission caused absence for a pregnancy treatment and a later delivery" if זכאי_לזקוף(@דני,@בנק,@2025,@20250402,@1)
+define case2()
+  under "The admission caused absence for a pregnancy treatment and a later delivery (2)" if טיפול_או_בדיקה(@אשפוז,@20250402)
+define case3()
+  under "The admission caused absence for a pregnancy treatment and a later delivery (3)" if עילה_מוכחת(@ליווי,@אשפוז,@רות,@20250402)
