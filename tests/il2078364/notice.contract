@@ -1,0 +1,8 @@
+define case1()
+  under "Approval must concern the same instrument" if רשאי_לקבוע_חלופה_למלוא_הקנס_או_לחלקו(@משפטים,@הסדר,@20241226) and not רשאי_לקבוע_חלופה_למלוא_הקנס_או_לחלקו(@משפטים,@הסדר,@20241225)
+define case2()
+  under "Six months from service and three more from the actual postponement" if דחייה_מהמצאה(@דן,@אירוע,@20250210,@20250710) and not דחייה_מהמצאה(@דן,@אירוע,@20250210,@20250810)
+define case3()
+  under "Six months from service and three more from the actual postponement (2)" if הארכה_נוספת(@דן,@אירוע,@20250701,@20251010) and not הארכה_נוספת(@דן,@אירוע,@20250701,@20251110)
+define case4()
+  under "Six months from service and three more from the actual postponement (3)" if not (הארכה_נוספת(@לי,@אירוע,@20250701,@20251010) or הארכה_נוספת(@דן,@אירוע,@20250701,@20251011))

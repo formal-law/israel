@@ -1,0 +1,8 @@
+define case1()
+  under "Vehicle capacity and a controlled loan" if רכב_מועדף(@אחר,@רכב,@2001) and מילווה_השקעה(@60,@60,@100)
+define case2()
+  under "Vehicle capacity and a controlled loan (2)" if not (רכב_מועדף(@אחר,@רכב,@2000) or מילווה_השקעה(@60,@59,@100))
+define case3()
+  under "Child at the start of the year and proof for only one loan" if not (ייחוס(@דן,@ילד,@ראשון,@1982) or ייחוס(@דן,@ילד,@שני,@1983))
+define case4()
+  under "Child at the start of the year and proof for only one loan (2)" if ייחוס(@דן,@ילד,@שני,@1982)

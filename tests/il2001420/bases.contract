@@ -1,0 +1,8 @@
+define case1()
+  under "Industrial and ordinary corporate ceilings and a cash source" if ניכוי(@יצרן,@מסחר,@25) and ניכוי(@אחר,@מסחר,@15)
+define case2()
+  under "Industrial and ordinary corporate ceilings and a cash source (2)" if not (ניכוי(@אחר,@מסחר,@25) or ניכוי(@יצרן,@זר,@25) or ניכוי(@אחר,@זר,@15))
+define case3()
+  under "Industrial and ordinary corporate ceilings and a cash source (3)" if סכום_לפי_מסלול(@יחיד,@100,@0,@100,@כן_חצי,@5) and סכום_לפי_מסלול(@יחיד,@100,@0,@100,@מלא,@15)
+define case4()
+  under "Industrial and ordinary corporate ceilings and a cash source (4)" if not (סכום_לפי_מסלול(@יחיד,@100,@0,@100,@כן_חצי,@15))

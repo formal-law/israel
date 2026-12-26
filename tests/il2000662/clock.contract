@@ -1,0 +1,4 @@
+define case1()
+  under "Publication and receipt after the commencement day. The later release anniversary and a separate filing clock" if not (רווח_בתחולה(@ישן,@5) or רווח_בתחולה(@אחר,@5) or בקשה_התיישנה(@תקבול,@5))
+define case2()
+  under "Publication and receipt after the commencement day. The later release anniversary and a separate filing clock (2)" if רווח_בתחולה(@תקבול,@5) and בקשה_התיישנה(@אחר,@5) and בקשה_התיישנה(@תקבול,@6)

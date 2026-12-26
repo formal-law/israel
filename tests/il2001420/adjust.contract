@@ -1,0 +1,8 @@
+define case1()
+  under "One annual report with unknown adjustment" if across some record (ניכוי(@יצרן,@מסחר,@25)) and across some record (not (ניכוי(@יצרן,@מסחר,@25)))
+define case2()
+  under "One annual report with unknown adjustment (2)" if ניכוי(@יצרן,@מסחר,@25) or שומה_עצמית_בשל_אי_תיאום(@יצרן)
+define case3()
+  under "One annual report with unknown adjustment (3)" if שומה_עצמית_בשל_אי_תיאום(@יצרן) or חלוקה_יחסית(@יצרן,@מסחר,@שולי,@5)
+define case4()
+  under "One annual report with unknown adjustment (4)" if not (חלוקה_יחסית(@יצרן,@מסחר,@שולי,@20))

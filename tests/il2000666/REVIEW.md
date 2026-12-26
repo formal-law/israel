@@ -1,7 +1,15 @@
-Verified against the original gazette and Wikisource revision 2961370.
+# Disabled parking (il2000666)
 
-https://fs.knesset.gov.il/20/law/20_lsr_456428.pdf
+First approximation with author checks only. No lawyer reviewed it. Both examples at `1a55bdb5` had two clean model readings. Refrigerator safety informed the distinction between a tag, each listed car and each use. Military rescue informed the separation of eligible person, driver and responsible public authority.
 
-Amendment §§1–3, effective 30 days after 28 December 2017. Distances are nonnegative metres, elapsed time is days. A tagged vehicle may be driven by the accompanying driver. Under §4b the Equality Law governs the definitions as it does in il2000080. Medical evidence, traffic signs, discretionary findings and technical standards depend on case records.
+The previous comparison used the [gazette](https://fs.knesset.gov.il/20/law/20_lsr_456428.pdf) and [Wikisource revision 2961370](https://he.wikisource.org/w/index.php?oldid=2961370), CC BY-SA 4.0. The register starts on 2 December 1993 and lists changes from 2000 through 2017. Amendment 8 §§1–3 starts 30 days after 28 December 2017, on 27 January 2018. It removes an incompletely quoted companion restriction from §2(b) and adds §3(9). The earlier restriction needs evidence. Other provisions are assumed continuous around the amendment. The snapshot does not reconstruct earlier amendments.
 
-Consolidated source (CC BY-SA 4.0): https://he.wikisource.org/w/index.php?oldid=2961370
+- Sections 1–1B use disability and certification records, including the alternative licensing doctor route. Section 1B is repealed. Each tag names one person and up to two cars. Supply complete medical classifications, tags, car lists, drivers, accompanying relationships and location details per event. Traffic Ordinance terms require external classification.
+- Sections 2–3 use the parking time, nearby alternatives, clear passage, actual traffic risks and all nine location restrictions. Enter nonnegative metres, zero inside a junction or crossing, and absolute distance on either side of an unmarked stop. Sign records include posted time restrictions. Compare the same tagged car before and after amendment in `il2000666.facts`.
+- Sections 3A–4A distinguish actual parking from permission, the notice from the related photograph, moving from necessary towing, tag misuse from transfer, and conviction from the court's additional discretion. Supply actual acts and official status. Fines reference the Penal Law amount externally.
+- Sections 4B–4C distinguish the operator or holder's payment or reimbursement duty from local signing duties. The Equality Law controls public place and disability here, as in il2000080. Supply the capacity of half the loading area outside loading hours.
+- Sections 4D–4E test a single candidate car per request, residence, the stricter 90% route, alternative disability grounds, suitable exclusive parking and a separate municipal justification. The distance and 60-day test assumes the nearest practicable suitable space and dimensions informed by the Israeli standard. A second listed car gains no right to the signed spot. The sign costs fall on the traffic authority. No additional property rights are inferred. Section 5 assigns implementation to Transport.
+
+## Questions for review
+
+Does a police officer's service of a ticket without a photograph also displace the §237 service rule? Section 3A(c) refers expressly to (a). The draft preserves (b), so a police ticket passes the photo test while service can remain open. A contrary reading treats (b) as wholly dependent on (a). See `enforce.facts`. The interaction depends on these particular cross-references.

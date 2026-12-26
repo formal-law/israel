@@ -1,0 +1,6 @@
+define case1()
+  under "Farmer owns two orchards but made only one election" if חלופת_פחת(@טל,@בוגר,@400) and תמורה_נוספת(@טל,@בוגר,@300,@100)
+define case2()
+  under "Farmer owns two orchards but made only one election (2)" if זכאי_לבחירה(@טל,@צעיר,@15)
+define case3()
+  under "Farmer owns two orchards but made only one election (3)" if not (הפחתה_מהמחיר_המקורי(@טל,@צעיר,@15) or חלופת_פחת(@דן,@בוגר,@400))
