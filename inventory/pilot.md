@@ -51,6 +51,14 @@ The engine allowed 16 Boolean parameters per query. The first record for municip
 
 Each Planning and Building question specified one edition, SH 3576 or SH 3577. Of the 32 gaps, 19 concerned levy amounts the rules could not calculate from the facts given. A correction to the citation label for the third schedule left the results of all 27 checks unchanged. The generated contracts matched byte for byte. The replay adds no independent evidence.
 
+## Coverage at `f64f24c5`
+
+The table covers 28 whole laws and selected provisions of three others. The [revision inventory](revised.json) includes four earlier whole drafts outside the table (keepers, used cars, lost property and dismissal notice). Of those 32 whole drafts, only refrigerator safety and military rescuers had two consecutive clean readings by independent models. The other 30 still need fresh readers. No lawyer has reviewed the drafts.
+
+After repairs, 2,711 of the 2,718 questions had records, including 82 disputed questions kept for regression only. Seven remained outside the numbered tests. Four Civil Defence situations omitted a trial. Separate controls test the facts with and without a hearing. Two Planning and Building questions ask whether farming counts as concurrent use, a finding the record must supply. Equal pay 14 asks for an award the court has yet to decide. These counts describe coverage and leave the first scores unchanged.
+
+The 95 older dismissal notice cases (`il2000283`) are separate. Of these, 94 had records and one concerned an amendment to another law.
+
 ## What the independent checks add
 
 Independent readers compared samples of first-pass translations with their questions and input declarations, without the answers, rules or engine results. Two of the first 36 needed a closer check. Banking 15 distinguished appointments but left the approved nominee's identity in a comment. The vacancy date could also decide the result. Products 72 tested knowledge of a danger without asking whether the maker had the defence. For both, isolate the issue and check the final consequence with a positive and a negative control.
@@ -139,6 +147,7 @@ In public housing 42–44 the records gave the dates of decisions and notices bu
 * The lost-property tests at 8bcc8fd detected 47 of 100 sampled deletions. They missed 48 and five variants could not run. New controls at 9360d2c cover recurring finds, deposits and deadlines. The rules changed too, so the old deletion counts cannot be compared directly with a run on this draft.
 * Unjust enrichment matched all 57 questions. An independent reader still found that two people rescued together could each owe the entire cost of a single taxi ride, even after one had reimbursed it. Check obligations again after a payment by someone else.
 * The [refrigerator safety tests](../tests/fridges/REVIEW.md) detected 95 of 100 deletions sampled from 126 at `0f082640`. With added controls, all five misses were detected on the same rules. All variants ran. The other 26 were outside the sample.
+* The [military rescue tests](../tests/rescue/REVIEW.md) detected 87 of 100 sampled deletions at `6704557a`. Three more records caught 11 of the 13 misses on unchanged rules. All variants ran. The two remaining conditions appear redundant because other rules already constrain the timing of the rescue and death.
 * The [gift tests](../tests/gift/REVIEW.md) detected 82 of 100 sampled deletions at `8be9d420`. Replaying the 18 misses on unchanged rules at `195f7a4f` detected 17. All variants ran. The last deletion removed a duplicate intent check. The sample predates later changes to §§5 and 8.
 * The used-car tests detected 60 of 100 sampled deletions on the rules at 7f84c34. With eight additional records, all 40 misses were detected on the same rules at 89e70ac. A fresh reader still found cases involving information created on a different day and multiple signatures on one contract. The deletion check tests conditions the author included. It cannot reveal every omitted condition.
 
