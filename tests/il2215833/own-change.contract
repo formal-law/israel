@@ -1,0 +1,8 @@
+define case1()
+  under "Applicant acquires a dwelling after filing. Both approval routes are tested on each side of the change." if רשאי_המשרד_לאשר_שכירות(@שכירות,@בקשהא,@רות,@א)
+define case2()
+  under "Applicant acquires a dwelling after filing. Both approval routes are tested on each side of the change. (2)" if not (רשאי_המשרד_לאשר_שכירות(@שכירותב,@בקשהא,@רות,@א))
+define case3()
+  under "Applicant acquires a dwelling after filing. Both approval routes are tested on each side of the change. (3)" if רשאי_לאשר_דירה_אחרת_בשטח_שונה(@חלופה,@בקשהא,@רות,@א,@ב)
+define case4()
+  under "Applicant acquires a dwelling after filing. Both approval routes are tested on each side of the change. (4)" if not (רשאי_לאשר_דירה_אחרת_בשטח_שונה(@חלופהב,@בקשהא,@רות,@א,@ב))

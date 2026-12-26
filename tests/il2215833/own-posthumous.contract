@@ -1,0 +1,4 @@
+define case1()
+  under "Two grandchildren at the original flat. Only one is the posthumous child of the casualty." if דייר_ממשיך_מיוחד(@בקשהא,@רות,@א)
+define case2()
+  under "Two grandchildren at the original flat. Only one is the posthumous child of the casualty. (2)" if not (דייר_ממשיך_מיוחד(@בקשהב,@לי,@א))
