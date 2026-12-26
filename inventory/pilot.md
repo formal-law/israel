@@ -31,7 +31,11 @@ Each author had the text and commencement information. A different agent wrote t
 | [Health fund restrictions](../tests/il2001175/REVIEW.md) | 56 | 54 | 0 | 2 | 0 | 88e2eac1 |
 | [Residential rental income exemption](../tests/il2001057/REVIEW.md) | 65 | 60 | 0 | 2 | 3 | 5e9f9484 |
 | [Planning and Building §196A and third schedule §19(b)(15), both 29 July 2026 editions](../tests/il2000613/REVIEW.md) | 59 | 22 | 1 | 4 | 32 | 85655a6e |
-| Total | 1,934 | 1,759 | 29 | 43 | 103 | |
+| [Stays of proceedings between spouses](../tests/il2000738/REVIEW.md) | 66 | 59 | 1 | 2 | 4 | 8eb9d596 |
+| [Protection of the family home](../tests/il2221053/REVIEW.md) | 67 | 62 | 1 | 2 | 2 | bd2f3c47 |
+| [Municipal tax objections and appeals](../tests/il2000561/REVIEW.md) | 117 | 91 | 9 | 3 | 14 | bf347504 |
+| [Commercial activity in schools](../tests/schools/REVIEW.md) | 129 | 110 | 1 | 13 | 5 | 66e7ca7f |
+| Total | 2,313 | 2,081 | 41 | 63 | 128 | |
 
 The assignment differences concern an unstated date and the identity of the creditor asked about. The four Civil Defence cases omit a trial. Keep the original question, show how it was translated and test both the given facts and the version with an express proceeding. Three rows cover selected provisions only. The rest of the Civil Defence Law, the Banking Ordinance and the Planning and Building Law fall outside this comparison.
 
@@ -97,6 +101,19 @@ In the fourth group, three pairs had identical facts and queries after removing 
 | il2001057 | 1, 15, 18, 27, 29, 38, 52, 57 | 36, 58, 63, 64, 65 |
 
 In the fifth group, rescue 21–23 left a second activity in comments, so the records could not test whether the rules attributed the disability to the wrong act. In accessible 49 the record varied proximity without giving the distance. The records in il2001175 23–24 omitted the second health fund's provision of the same treatment. In il2001057 63–65 a single input said whether payment came after a vote. That left an earlier payment indistinguishable from a simultaneous one. These checks concern what the translations can test. They establish no legal outcome.
+
+The sixth reader checked all 59 Planning and Building questions in the selected provisions, including the 27 records and the reasons for all 32 gaps. Each record selected the intended edition. Questions 4 and 5 tested the committee's responsibility in principle. They could not establish a present duty to collect a particular sum. Question 37 asked about responsibility in September alone. To test whether delay made a difference, ask about June on the same facts too.
+
+The seventh reader restarted `random.Random(42)` and drew eight translated questions per folder in table order. This brings the random samples to 196 questions. The reader checked 12 further translations. Ten other targets had no translation. Municipal tax 31–38 asked about jurisdiction. Schools 76 and 109 concerned family consent and a separate permit.
+
+| Test folder | Random sample | Additional targets |
+| --- | --- | --- |
+| il2000738 | 3, 9, 10, 16, 17, 19, 42, 50 | 18, 27, 33, 34, 52 |
+| il2221053 | 2, 3, 7, 13, 16, 30, 40, 67 | 58, 59, 60 |
+| il2000561 | 4, 26, 30, 74, 81, 87, 93, 104 | 117 |
+| schools | 29, 36, 54, 58, 70, 77, 92, 106 | 108, 121, 122 |
+
+In the spouses' cases 33 and 34, a counsellor's assessment and a prediction about a later month both became the same negative finding by the judge. In family home 30 the query tested whether a safeguard was absent. That alone could not show whether a decision could override another person's right.
 
 ## Regression examples
 
