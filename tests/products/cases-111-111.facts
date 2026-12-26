@@ -1,0 +1,8 @@
+# 111
+# Choose the first day in each specified year. Discovery in 1986 does not stipulate a counting start.
+כן מוצר_רגיל(תנור)
+כן יצא_משליטה(יצרן,תנור,19810101)
+כן ניזוק(א,נזק,19820101)
+כן נגרם_בישראל(נזק)
+כן מחלה(נזק)
+? התיישנה(@יצרן,@תנור,@נזק,@19870101)

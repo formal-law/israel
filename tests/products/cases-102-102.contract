@@ -1,0 +1,2 @@
+define case1()
+  under "102 Does section 5(b) confer the power to lower it?" if not (רשאי_לקבוע_סכום_מוצע(@הצעה,@19820508))

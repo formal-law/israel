@@ -1,0 +1,6 @@
+define case1()
+  under "2(a) and 3(a)(1) Flaw proved to have caused the very bodily harm in question" if פגם(@כשל)
+define case2()
+  under "2(a) and 3(a)(1) Flaw proved to have caused the very bodily harm in question (2)" if חייב_לפצות(@דן,@טל,@תנור,@כוויה,@20240101)
+define case3()
+  under "3 Property harm does not settle the danger to people" if across some record (פגם(@חשמל)) and across some record (not (פגם(@חשמל)))

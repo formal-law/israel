@@ -1,0 +1,8 @@
+define case1()
+  under "5(b) Known valid increase, missing CPI for the later assessment only" if הגדלה_תקפה(@הגדלה,@19810101)
+define case2()
+  under "5(b) Known valid increase, missing CPI for the later assessment only (2)" if חסר_מדד(@19810201)
+define case3()
+  under "5(b) Known valid increase, missing CPI for the later assessment only (3)" if יום_בסיס_ההצמדה(@19810201,@19810101)
+define case4()
+  under "5(b) Known valid increase, missing CPI for the later assessment only (4)" if across some record (חריגה_מתקרת_נזק_לא_ממוני(@פסק,@90000)) and across some record (not (חריגה_מתקרת_נזק_לא_ממוני(@פסק,@90000)))

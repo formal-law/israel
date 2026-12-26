@@ -1,0 +1,2 @@
+define case1()
+  under "111 Had the three-year period expired by filing?" if across some record (התיישנה(@יצרן,@תנור,@נזק,@19870101)) and across some record (not (התיישנה(@יצרן,@תנור,@נזק,@19870101)))

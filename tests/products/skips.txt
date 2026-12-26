@@ -1,7 +1,0 @@
-83: The interface addresses discretion to reduce damages, but has no finding of actual exercise or future award.
-86: No input for government approval of a model or question about approval as a defence. Omitting the approval would drop the only argument.
-95: Only one tax on includible income can be entered. Choosing between 900 on 3,000 and 1,200 on 4,000 would decide which income is includible.
-102: The authority predicate addresses increasing the limit. No proposal or power to lower the ceiling can be represented.
-111: The limitation start is unresolved. The closed start-date input would require specific candidate dates unsupported by the facts. Missing a date is distinct from deciding whether time expired.
-119: Applying the Ordinance requires an external finding on whether this Act specially addresses ordinary contributory negligence. The facts leave that legal point for decision.
-142: The regulation-making power can be queried only for the Minister of Justice. The proposed actor here is the Minister of Finance.

@@ -1,0 +1,2 @@
+define case1()
+  under "83 Will the award actually be reduced for negligence?" if across some record (הפחתה_לפי_בחירת_בית_המשפט(@פסק,@חתך)) and across some record (not (הפחתה_לפי_בחירת_בית_המשפט(@פסק,@חתך)))

@@ -1,0 +1,2 @@
+define case1()
+  under "95 Is the resulting monthly income basis 2,250 shekels?" if הכנסה_לחישוב_ההפסד(@שומה,@2250)

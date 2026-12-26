@@ -1,0 +1,2 @@
+define case1()
+  under "86 Is that approval itself a defence to liability under this law?" if not (הגנה_מטעם(@אישור_ממשלתי_לדגם,@אלון,@מסור,@סדק,@חתך))

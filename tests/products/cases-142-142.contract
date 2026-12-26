@@ -1,0 +1,2 @@
+define case1()
+  under "142 Does section 11 empower the Minister of Finance to make these regulations?" if not (רשאי_להתקין_תקנות(@שר_האוצר,@תקנות,@19820508))
