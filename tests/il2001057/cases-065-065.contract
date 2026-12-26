@@ -1,0 +1,2 @@
+define case1()
+  under "65 Is the timing condition written in section 7 satisfied?" if across some record (בתקופת_תחולה(@תקבול65,@20071231)) and across some record (not (בתקופת_תחולה(@תקבול65,@20071231)))

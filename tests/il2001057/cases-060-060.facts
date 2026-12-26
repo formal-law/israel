@@ -1,0 +1,3 @@
+# 60
+# Use the end of the 2007 tax year as the assessment day.
+? ממונה(@אוצר,@20071231)

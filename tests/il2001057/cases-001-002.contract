@@ -1,0 +1,4 @@
+define case1()
+  under "1 Is the whole 3,000 exempt for Dana?" if סכום_מכוסה(@דנה1,@200701,@20071231,@3000)
+define case2()
+  under "2 Is the whole 3,000 exempt for the company?" if not (סכום_מכוסה(@חברה2,@200701,@20071231,@3000))

@@ -1,0 +1,4 @@
+define case1()
+  under "17 Does this main activity fall within section 1(3)?" if not (מטרה_מנויה(@אחרת))
+define case2()
+  under "18 Does the association's payment qualify as rent under section 1(3)?" if דמי_שכירות(@תקבול18)

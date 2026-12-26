@@ -1,0 +1,4 @@
+define case1()
+  under "9 Is the flat a residential dwelling for this Act?" if not (דירת_מגורים(@שכירות9))
+define case2()
+  under "10 Is the flat a residential dwelling for this Act?" if across some record (דירת_מגורים(@שכירות10)) and across some record (not (דירת_מגורים(@שכירות10)))

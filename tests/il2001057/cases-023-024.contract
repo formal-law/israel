@@ -1,0 +1,4 @@
+define case1()
+  under "23 Does the association's payment qualify as rent under section 1(3)?" if not (דמי_שכירות(@תקבול23))
+define case2()
+  under "24 Does the association's payment qualify as rent under section 1(3)?" if across some record (דמי_שכירות(@תקבול24)) and across some record (not (דמי_שכירות(@תקבול24)))

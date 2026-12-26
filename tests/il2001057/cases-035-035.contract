@@ -1,0 +1,2 @@
+define case1()
+  under "35 Does Dana qualify for the full exemption for the year's 8,000 under section 2(a)?" if not (מלוא_הפטור_השנתי(@דנה35,@2007,@20071231))

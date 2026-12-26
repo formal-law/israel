@@ -1,0 +1,2 @@
+define case1()
+  under "32 Is any positive amount exempt under section 2?" if not (פטור_חיובי(@דנה32,@200701,@20071231))

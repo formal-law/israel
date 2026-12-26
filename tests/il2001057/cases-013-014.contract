@@ -1,0 +1,4 @@
+define case1()
+  under "13 Does the association's payment qualify as rent under section 1(3)?" if not (דמי_שכירות(@תקבול13))
+define case2()
+  under "14 Was the designation made in the sequence specified by section 1(3)?" if קביעה_אחרי_ממצא(@הודעה14,@עמותה14,@20070102)

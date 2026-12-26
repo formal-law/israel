@@ -1,0 +1,2 @@
+define case1()
+  under "37 Does the second payment count toward the ceiling for Dana's home letting?" if חלק_בהכנסה(@דנה37,@תקבול37ב,@20071231)

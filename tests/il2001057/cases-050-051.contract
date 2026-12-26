@@ -1,0 +1,4 @@
+define case1()
+  under "50 Is Dana's January rent exempt?" if not (סכום_מכוסה(@דנה50,@200701,@20071231,@3000))
+define case2()
+  under "51 Is the reduced amount of 3,400 exempt?" if not (סכום_מכוסה(@דנה51,@200701,@20071231,@3400))

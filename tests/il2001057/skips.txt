@@ -1,0 +1,3 @@
+36: The original disputed record required 264 Boolean parameters. The engine limit is 16. No answer was returned.
+56: The 2007 §120B amount is expressly unknown. The input is a closed list of specific amounts, with no value for an unknown amount. Choosing a restricted list of possible ceilings would add facts.
+59: Section 5 can only be queried for a person. There is no way to distinguish the dwelling on which the benefit was received from a different dwelling on which depreciation is sought.

@@ -1,0 +1,4 @@
+define case1()
+  under "63 Is the timing condition written in section 7 satisfied?" if not (בתקופת_תחולה(@תקבול63,@20071231))
+define case2()
+  under "64 Is the timing condition written in section 7 satisfied?" if בתקופת_תחולה(@תקבול64,@20071231)

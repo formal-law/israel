@@ -1,0 +1,2 @@
+define case1()
+  under "45 Is the adjusted ceiling for Dana exactly 3,400?" if תקרה_מתואמת(@דנה45,@200701,@20071231,@3400)

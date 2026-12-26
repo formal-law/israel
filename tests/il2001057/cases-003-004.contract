@@ -1,0 +1,4 @@
+define case1()
+  under "3 Is the room a residential dwelling for this Act?" if דירת_מגורים(@שכירות3)
+define case2()
+  under "4 Is the room a residential dwelling for this Act?" if דירת_מגורים(@שכירות4)

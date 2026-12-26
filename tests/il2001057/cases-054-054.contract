@@ -1,0 +1,2 @@
+define case1()
+  under "54 (disputed) Does this document satisfy section 3 for Dana's lease to the association?" if not (מסמך_בידי_המשכיר(@שכירות54,@20071231))

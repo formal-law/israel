@@ -1,0 +1,2 @@
+define case1()
+  under "25 Does either payment qualify as rent under section 1(3)?" if not (דמי_שכירות(@תקבול25) or דמי_שכירות(@תקבול25ב))

@@ -1,0 +1,2 @@
+define case1()
+  under "33 Is the full 6,000 exempt under section 2(a)?" if מלוא_הפטור_השנתי(@דנה33,@2007,@20071231)

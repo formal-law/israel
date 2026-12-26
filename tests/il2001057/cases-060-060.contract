@@ -1,0 +1,2 @@
+define case1()
+  under "60 Does the Act assign responsibility for its implementation to the Finance Minister?" if ממונה(@אוצר,@20071231)

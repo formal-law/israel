@@ -1,0 +1,2 @@
+define case1()
+  under "53 Does the second letting satisfy section 3?" if not (מסמך_בידי_המשכיר(@שכירות53ב,@20071231))

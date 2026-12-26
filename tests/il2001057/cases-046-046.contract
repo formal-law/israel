@@ -1,0 +1,2 @@
+define case1()
+  under "46 Is the 3,000 treated as Dana's income for section 2?" if חלק_בהכנסה(@דנה46,@תקבול46,@20071231)

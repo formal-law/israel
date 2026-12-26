@@ -1,0 +1,2 @@
+define case1()
+  under "41 Is Dana within the ceiling for section 2(a)?" if not חריגה_בשנת_המס(@דנה41,@2007,@20071231)

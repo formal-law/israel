@@ -1,0 +1,2 @@
+define case1()
+  under "27 Is the entire 4,201 exempt under section 2(a)?" if not (מלוא_הפטור_השנתי(@דנה27,@2007,@20071231))

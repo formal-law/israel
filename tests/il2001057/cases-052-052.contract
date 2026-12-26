@@ -1,0 +1,2 @@
+define case1()
+  under "52 Is Dana's January rent exempt?" if across some record (סכום_מכוסה(@דנה52,@200701,@20071231,@3000)) and across some record (not (סכום_מכוסה(@דנה52,@200701,@20071231,@3000)))
