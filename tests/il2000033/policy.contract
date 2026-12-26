@@ -1,0 +1,8 @@
+define case1()
+  under "Transitional insurance equals, then falls short of, a pension and finally stops" if מניעת_כפל(@דן,@פגיעה,@מבטח,@20030101) and not זכאי_לקצבה_מלאה(@דן,@פגיעה,@20030101)
+define case2()
+  under "Transitional insurance equals, then falls short of, a pension and finally stops (2)" if השלמה_מכוח_מעבר(@דן,@פגיעה,@מבטח,@20030201,@100) and not זכאי_לקצבה_מלאה(@דן,@פגיעה,@20030201)
+define case3()
+  under "Transitional insurance equals, then falls short of, a pension and finally stops (3)" if זכאי_לקצבה_מלאה(@דן,@פגיעה,@20030301) and not זכאי_פוליסה(@דן,@פגיעה,@מבטח,@20030301)
+define case4()
+  under "A self-employed member's tax deduction affects the insurance classification" if קופת_גמל(@גל,@אחרת) and not קופת_גמל(@דן,@אחרת)

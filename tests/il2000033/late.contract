@@ -1,0 +1,8 @@
+define case1()
+  under "A qualifying injury followed by a later death allows a single indexed payment" if תקופה_מזכה(@דן,@פגיעה) and חלק_במענק(@פגיעה,@יחיד) and not חלק_במענק(@פגיעה,@ראשון)
+define case2()
+  under "A qualifying injury followed by a later death allows a single indexed payment (2)" if בקשה_כנדרש(@שיר,@פגיעה,@20170101) and not מועד_בקשת_מענק(@שיר,@פגיעה,@20170102)
+define case3()
+  under "A qualifying injury followed by a later death allows a single indexed payment (3)" if חלק_שווה_לתשלום(@שיר,@פגיעה,@יחיד,@20170102,@105000)
+define case4()
+  under "A payment under the aircrew arrangement blocks the historical grant" if not (זכאות_לחלק_אישי(@שיר,@פגיעה,@יחיד,@20170103))
