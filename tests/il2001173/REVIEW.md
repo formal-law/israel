@@ -21,7 +21,11 @@ military rescue informed distinguishing participants and the person affected.
   and range also bind. Check one factual dispute at a time.
 - §§7–9. Supply applicable regulations and actual party status. A copy and a summons are
   separate. Absence of a summons allows the officer's special application. Questioning follows
-  filing and covers the subject and prior witnesses. Record the proper medical committee or
+  filing and covers the subject and witnesses in any earlier age proceeding for the same
+  person. [Witness history](history.facts) keeps witnesses to a superseded decision and
+  excludes other subjects and later proceedings. If an earlier application remained
+  unresolved, supply the order of testimony and the officer's filing. The direct subject of
+  the change must already have been decided. Record the proper medical committee or
   other ordered examination and subsequent findings. The midpoint rule identifies the period,
   leaving rounding open. §8(2),(4) change forum wording and repeal other schedule provisions.
   Their full historical host text is unavailable here.
