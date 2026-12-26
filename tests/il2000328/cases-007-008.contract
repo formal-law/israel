@@ -1,0 +1,4 @@
+define case1()
+  under "7 Is Amir entitled to a loan for these studies?" if זכאות_לשנה(@אמיר7,@רישום7,@20031101)
+define case2()
+  under "8 Is Amir entitled to a loan for these studies?" if not (זכאות_לשנה(@אמיר8,@רישום8,@20031101))

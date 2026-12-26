@@ -1,0 +1,4 @@
+define case1()
+  under "48 Has the Finance Minister fulfilled the duty concerning the amount criteria?" if not (הסדרה_בתוקף(@מחיר48,@אמות_מידה_לשיעור,@20031101))
+define case2()
+  under "49 Do both ministers have a duty to make regulations implementing those deductions?" if חייב_להסדיר(@שר_האוצר,@ניכוי_השתתפות,@20031101) and חייב_להסדיר(@שר_החינוך,@ניכוי_השתתפות,@20031101)

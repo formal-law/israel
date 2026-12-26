@@ -1,0 +1,4 @@
+define case1()
+  under "28 Must the 3,000 be deducted from Dana's loan?" if not (השתתפות_לניכוי(@רישום28,@סיוע28,@20031101))
+define case2()
+  under "29 Can Dana still claim a positive loan for that tuition?" if not (רשאי_לקבל_הלוואה_חיובית(@דנה29,@רישום29,@20031101))

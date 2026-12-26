@@ -1,0 +1,4 @@
+define case1()
+  under "17 Is the requested sum within the annual ceiling?" if not (עומד_בתקרות_לאחר_ניכוי(@רישום17,@20031101,@10000))
+define case2()
+  under "18 Is the requested sum within the annual ceiling?" if עומד_בתקרות_לאחר_ניכוי(@רישום18,@20031101,@10000)

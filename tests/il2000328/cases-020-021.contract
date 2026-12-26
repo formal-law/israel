@@ -1,0 +1,4 @@
+define case1()
+  under "20 Is Dana entitled to a loan of 7,000 after the deduction?" if זכאי_לסכום(@דנה20,@רישום20,@20031101,@7000)
+define case2()
+  under "21 Is Dana entitled to a loan of 7,000 after the deduction?" if זכאי_לסכום(@דנה21,@רישום21,@20031101,@7000)

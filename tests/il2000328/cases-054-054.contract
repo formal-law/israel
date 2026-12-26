@@ -1,0 +1,2 @@
+define case1()
+  under "54 Has the Finance Minister met the approval requirements for setting the rate?" if not (רשאי_לקבוע_תנאי_הלוואה(@שר_האוצר,@ריבית54,@20031101))

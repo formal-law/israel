@@ -1,0 +1,4 @@
+define case1()
+  under "1 Can Dana claim a loan under this Law on 30 September 2003?" if not (זכאות_לשנה(@דנה1,@רישום1,@20030930))
+define case2()
+  under "2 Can Dana claim a loan under this Law for the year beginning on 1 October 2003?" if זכאות_לשנה(@דנה2,@רישום2,@20031001)

@@ -1,0 +1,4 @@
+define case1()
+  under "50 Does the Finance Minister have a duty to determine the transfer method?" if חייב_להסדיר(@שר_האוצר,@אופן_העברה,@20031101)
+define case2()
+  under "51 Must the Finance Minister determine terms covering all five matters?" if חייב_להסדיר(@שר_האוצר,@בטוחות,@20031101) and חייב_להסדיר(@שר_האוצר,@מועדי_קבלת_ההלוואה,@20031101) and חייב_להסדיר(@שר_האוצר,@גובה_הריבית,@20031101) and חייב_להסדיר(@שר_האוצר,@תנאי_החזר,@20031101) and חייב_להסדיר(@שר_האוצר,@מועדי_החזר,@20031101)

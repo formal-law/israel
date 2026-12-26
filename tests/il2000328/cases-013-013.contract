@@ -1,0 +1,2 @@
+define case1()
+  under "13 Is Dana entitled to a loan this year?" if not (זכאות_לשנה(@דנה13,@רישום13,@20031101))

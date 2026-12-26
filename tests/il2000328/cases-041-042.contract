@@ -1,0 +1,4 @@
+define case1()
+  under "41 Had the Finance Minister met the statutory requirements when setting the period?" if not (רשאי_לקבוע_תקופה_אחרת(@שר_האוצר,@תקופה41,@20031101))
+define case2()
+  under "42 Had the Finance Minister met the statutory requirements when setting the period?" if not (רשאי_לקבוע_תקופה_אחרת(@שר_האוצר,@תקופה42,@20031101))

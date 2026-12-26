@@ -1,0 +1,4 @@
+define case1()
+  under "32 Must 3,000 be deducted from Dana's loan?" if across some record (השתתפות_לניכוי(@רישום32,@סיוע32,@20031101)) and across some record (not (השתתפות_לניכוי(@רישום32,@סיוע32,@20031101)))
+define case2()
+  under "33 Is Dana still within the eligibility period on 30 September 2006 for a third annual loan?" if בתקופת_הזכאות(@רישום33,@20060930)

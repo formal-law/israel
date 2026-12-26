@@ -1,0 +1,2 @@
+define case1()
+  under "55 May the Finance Minister differentiate the repayment dates this way?" if רשאי_להבחין_בתנאי_הלוואה(@שר_האוצר,@מועדים55,@20031101)

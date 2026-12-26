@@ -1,0 +1,23 @@
+# Written by tools/cases.py from cases-060-061.facts. Change that file.
+סוג אדם = אין
+סוג הלוואה = אין
+סוג השתתפות = אין
+סוג כסף = 0
+סוג לימודים = אין
+סוג מוסד = אין
+סוג משך = 0
+סוג נוסח = טופס60
+סוג שנת_לימודים = אין
+סוג תאריך = 20031101
+סוג תואר = אין
+
+# 60
+# The proposed application form is an administrative implementation measure.
+כן עוסק_בנושא(טופס60,ביצוע_אחר)
+כן בתקנות(טופס60)
+כן הסכמת_שר_החינוך(טופס60,20031101)
+לא התייעצות_עם_המועצה_להשכלה_גבוהה(טופס60,20031101)
+לא אישור_ועדת_החינוך_והתרבות_של_הכנסת(טופס60,20031101)
+
+# 61
+# The application form falls within other administrative implementation measures.

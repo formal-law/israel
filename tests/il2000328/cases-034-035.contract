@@ -1,0 +1,4 @@
+define case1()
+  under "34 Is Dana still within the eligibility period on 1 October 2006 for a loan for the year then beginning?" if not (בתקופת_הזכאות(@רישום34,@20061001))
+define case2()
+  under "35 Is Dana within the ordinary eligibility period on that date?" if not (בתקופת_הזכאות(@רישום35,@20061001))

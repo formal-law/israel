@@ -1,0 +1,4 @@
+define case1()
+  under "39 Does the longer period cover Dana on that date?" if קביעה_מיוחדת_חלה(@תקופה39,@רישום39,@20061001) and בתקופת_הזכאות(@רישום39,@20061001)
+define case2()
+  under "40 Does the longer period cover Dana on that date?" if קביעה_מיוחדת_חלה(@תקופה40,@רישום40,@20061001) and בתקופת_הזכאות(@רישום40,@20061001)

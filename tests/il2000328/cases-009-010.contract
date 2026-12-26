@@ -1,0 +1,4 @@
+define case1()
+  under "9 Is Amir entitled to a loan for these studies?" if across some record (זכאות_לשנה(@אמיר9,@רישום9,@20031101)) and across some record (not (זכאות_לשנה(@אמיר9,@רישום9,@20031101)))
+define case2()
+  under "10 Is Dana entitled to a loan for the master's degree?" if not (זכאות_לשנה(@דנה10,@רישום10,@20031101))

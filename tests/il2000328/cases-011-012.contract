@@ -1,0 +1,4 @@
+define case1()
+  under "11 Is Dana entitled to a loan for the deferred year?" if not (זכאות_לשנה(@דנה11,@רישום11,@20031101))
+define case2()
+  under "12 Is Dana entitled to a loan this year?" if זכאות_לשנה(@דנה12,@רישום12,@20031101)

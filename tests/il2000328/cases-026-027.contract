@@ -1,0 +1,4 @@
+define case1()
+  under "26 Must the 3,000 be deducted from Dana's loan?" if השתתפות_לניכוי(@רישום26,@סיוע26,@20031101)
+define case2()
+  under "27 Must the 3,000 be deducted from Dana's loan?" if not (השתתפות_לניכוי(@רישום27,@סיוע27,@20031101))

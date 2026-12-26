@@ -1,0 +1,2 @@
+define case1()
+  under "57 Have the procedure requirements for differentiating the repayment dates been met?" if not (רשאי_להבחין_בתנאי_הלוואה(@שר_האוצר,@מועדים57,@20031101))

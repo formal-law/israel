@@ -1,0 +1,4 @@
+define case1()
+  under "58 Does the existence of different social and economic groups oblige the Finance Minister to set different loan terms?" if not (חייב_להסדיר(@שר_האוצר,@הבחנה_בין_סוגי_סטודנטים,@20031101))
+define case2()
+  under "59 Are both the Finance Minister and the Education Minister responsible for implementing the Law?" if ממונה_על_ביצוע(@שר_האוצר,@20031101) and ממונה_על_ביצוע(@שר_החינוך,@20031101)

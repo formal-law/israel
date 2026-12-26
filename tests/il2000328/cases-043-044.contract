@@ -1,0 +1,4 @@
+define case1()
+  under "43 Is Dana still within the eligibility period on that date?" if not (בתקופת_הזכאות(@רישום43,@20051001))
+define case2()
+  under "44 Is Dana entitled to an additional loan for the other degree?" if not (זכאות_לשנה(@דנה44,@רישוםב44,@20031101))

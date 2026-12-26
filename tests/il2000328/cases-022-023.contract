@@ -1,0 +1,4 @@
+define case1()
+  under "22 Is Dana entitled to a loan of 5,000 after the deduction?" if זכאי_לסכום(@דנה22,@רישום22,@20031101,@5000)
+define case2()
+  under "23 Does the award reduce the loan to 5,000 under the contribution rule?" if not (תואם_לאמות_מידה_בניכוי_השתתפות(@רישום23,@20031101,@5000))
