@@ -1,0 +1,16 @@
+## 9C A documented later endpoint prevents an unsupported earlier expiry
+כן תחילת_תוקף_לפי_9ג(Active,Port,1)
+כן תום_תוקף_לפי_9ג(Active,Port,7)
+כן מסלול_במועד(Active,Port,6,הממשלה_שינתה_או_האריכה)
+כן ימים_מתחילת_התקופה(Active,Port,6,5)
+? yes: מצב_מיוחד_במועד(@Port,@6)
+? no: הסתיימה_תקופת_הכרזה(@Active,@Port,@6)
+? no: מצב_מיוחד_במועד(@Port,@7)
+
+## 9C Independent proof of cancellation overrides a conflicting general assertion of continuity
+כן תחילת_תוקף_לפי_9ג(Other,City,1)
+כן מסלול_במועד(Other,City,4,הממשלה_הכריזה)
+כן בוטלה_עד_המועד(Other,City,4)
+כן אומת_רצף_התוקף_עד_וכולל(Other,City,4)
+? no: מצב_מיוחד_במועד(@City,@4)
+? yes: הסתיימה_תקופת_הכרזה(@Other,@City,@4)

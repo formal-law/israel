@@ -1,0 +1,44 @@
+# Written by tools/cases.py from excluded-order.facts. Change that file.
+סוג אדם = Dana
+סוג ארגון = אין
+סוג הכרזה = אין
+סוג חודשי_מאסר = 3
+סוג חפץ = Gas, Oil
+סוג מועד = 1, 2, 3
+סוג מספר = 0
+סוג מעשה = Trip, All, Wore
+סוג מקום = אין
+סוג סגירה = אין
+סוג פעולה = אין
+סוג פריט_לבוש = Coat
+סוג צו = First, Second
+סוג רשות = אין
+סוג שטח = City
+סוג תאריך = 20240101
+
+# 9B The first order is excluded so the rescue excuse must cover the second
+כן ניתן_צו(First,Dana,Gas,1)
+כן לפי_תקנות_22ב_א_2(First)
+כן מועד_אחרון_בצו(First,2)
+כן ניתן_צו(Second,Dana,Oil,1)
+כן לפי_תקנות_22ב_א_2(Second)
+כן מועד_אחרון_בצו(Second,2)
+כן מעשה_בשטח(Dana,Trip,City,3)
+כן המעשה_נוגע_לקיום_צו(Trip,First)
+כן המעשה_נוגע_לקיום_צו(Trip,Second)
+כן נבצר_עקב_שירות_הסעה(Dana,Trip,צו_לפי_הדינים)
+לא המניעה_הכללית_נוגעת_לצו(Dana,Trip,First)
+
+# 9B Rescue prevented all duties in this act including a separate regulatory duty
+כן מעשה_בשטח(Dana,All,City,3)
+כן המעשה_נוגע_לקיום_צו(All,First)
+כן המעשה_נוגע_לקיום_צו(All,Second)
+כן התרשל_במילוי_דין(Dana,All,תקנה_לפי_החוק)
+כן נבצר_לקיים_את_כל_החובות_עקב_שירות_הסעה(Dana,All)
+
+# 9B A whole duty excuse does not authorize wearing a uniform
+כן מעשה_בשטח(Dana,Wore,City,3)
+כן התרשל_במילוי_דין(Dana,Wore,תקנה_לפי_החוק)
+כן נבצר_לקיים_את_כל_החובות_עקב_שירות_הסעה(Dana,Wore)
+כן לבש_מדי_הגא(Dana,Wore,Coat)
+לא הוסמך_ללבוש(Dana,Wore,Coat)

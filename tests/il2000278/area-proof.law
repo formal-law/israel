@@ -1,0 +1,34 @@
+# Written by tools/cases.py from area-proof.facts. Change that file.
+סוג אדם = אין
+סוג ארגון = אין
+סוג הכרזה = Active, Other
+סוג חודשי_מאסר = 0
+סוג חפץ = אין
+סוג מועד = 1, 4
+סוג מספר = 72, 3
+סוג מעשה = אין
+סוג מקום = אין
+סוג סגירה = אין
+סוג פעולה = אין
+סוג פריט_לבוש = אין
+סוג צו = אין
+סוג רשות = אין
+סוג שטח = Port, City
+סוג תאריך = 20240101
+
+# 9C The single-area record also respects verified continuity through the assessment
+כן תחילת_תוקף_לפי_9ג(Active,Port,1)
+כן נתוני_הפקיעה_לפי_9ג_נכונים_למועד(Active,Port,4)
+כן הכרזת_ממשלה(Port)
+לא הכרזת_שר(Port)
+כן שעות_חול_מממשלה(Port,72)
+כן ימים_מהכרזה_ראשונית(Port,3)
+לא פעולת_ועדה(Port)
+כן אומת_רצף_התוקף_עד_וכולל(Active,Port,4)
+
+# 9C An established rejection gives a definite expiry in another area
+כן תחילת_תוקף_לפי_9ג(Other,City,1)
+כן נתוני_הפקיעה_לפי_9ג_נכונים_למועד(Other,City,4)
+כן הכרזת_ממשלה(City)
+כן שעות_חול_מממשלה(City,72)
+כן נדחתה_בוועדה(City)

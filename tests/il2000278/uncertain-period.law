@@ -1,0 +1,29 @@
+# Written by tools/cases.py from uncertain-period.facts. Change that file.
+סוג אדם = Dana
+סוג ארגון = אין
+סוג הכרזה = Active
+סוג חודשי_מאסר = 12, 3
+סוג חפץ = אין
+סוג מועד = 1, 4
+סוג מספר = 72, 3
+סוג מעשה = Wear
+סוג מקום = אין
+סוג סגירה = אין
+סוג פעולה = אין
+סוג פריט_לבוש = Coat
+סוג צו = אין
+סוג רשות = אין
+סוג שטח = Port
+סוג תאריך = 20240101
+
+# 9C Unverified continuity after hour 72 still leaves the expiry question open
+כן תחילת_תוקף_לפי_9ג(Active,Port,1)
+כן מסלול_במועד(Active,Port,4,הממשלה_הכריזה)
+לא בוטלה_עד_המועד(Active,Port,4)
+כן שעות_חול_בתקופה(Active,Port,4,72)
+כן ימים_מתחילת_התקופה(Active,Port,4,3)
+לא הוועדה_פעלה_עד_המועד(Active,Port,4)
+לא פקיעה_שלא_תועדה(Active,Port,4)
+כן מעשה_בשטח(Dana,Wear,Port,4)
+כן לבש_מדי_הגא(Dana,Wear,Coat)
+לא הוסמך_ללבוש(Dana,Wear,Coat)

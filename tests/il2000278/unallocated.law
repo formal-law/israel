@@ -1,0 +1,34 @@
+# Written by tools/cases.py from unallocated.facts. Change that file.
+סוג אדם = Dana
+סוג ארגון = אין
+סוג הכרזה = אין
+סוג חודשי_מאסר = 0
+סוג חפץ = Gas, Oil
+סוג מועד = 1, 2, 3, 4
+סוג מספר = 0
+סוג מעשה = Trip, Later
+סוג מקום = אין
+סוג סגירה = אין
+סוג פעולה = אין
+סוג פריט_לבוש = אין
+סוג צו = First, Second
+סוג רשות = אין
+סוג שטח = City
+סוג תאריך = 20240101
+
+# 9B One rescue trip certainly prevented at least one of two orders
+כן ניתן_צו(First,Dana,Gas,1)
+כן לפי_תקנות_22ב_א_2(First)
+כן מועד_אחרון_בצו(First,2)
+כן ניתן_צו(Second,Dana,Oil,1)
+כן לפי_תקנות_22ב_א_2(Second)
+כן מועד_אחרון_בצו(Second,2)
+כן מעשה_בשטח(Dana,Trip,City,3)
+כן המעשה_נוגע_לקיום_צו(Trip,First)
+כן המעשה_נוגע_לקיום_צו(Trip,Second)
+כן נבצר_עקב_שירות_הסעה(Dana,Trip,צו_לפי_הדינים)
+
+# 9B No rescue at another act permits both charges
+כן מעשה_בשטח(Dana,Later,City,4)
+כן המעשה_נוגע_לקיום_צו(Later,First)
+כן המעשה_נוגע_לקיום_צו(Later,Second)

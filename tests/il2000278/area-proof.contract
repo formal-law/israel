@@ -1,0 +1,8 @@
+define case1()
+  under "9C The single-area record also respects verified continuity through the assessment" if מצב_מיוחד_במועד(@Port,@4)
+define case2()
+  under "9C The single-area record also respects verified continuity through the assessment (2)" if not (הסתיימה_תקופת_הכרזה(@Active,@Port,@4))
+define case3()
+  under "9C An established rejection gives a definite expiry in another area" if not (מצב_מיוחד_במועד(@City,@4))
+define case4()
+  under "9C An established rejection gives a definite expiry in another area (2)" if הסתיימה_תקופת_הכרזה(@Other,@City,@4)

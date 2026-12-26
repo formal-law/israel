@@ -1,0 +1,22 @@
+## 9B One rescue trip certainly prevented at least one of two orders
+כן ניתן_צו(First,Dana,Gas,1)
+כן לפי_תקנות_22ב_א_2(First)
+כן מועד_אחרון_בצו(First,2)
+כן ניתן_צו(Second,Dana,Oil,1)
+כן לפי_תקנות_22ב_א_2(Second)
+כן מועד_אחרון_בצו(Second,2)
+כן מעשה_בשטח(Dana,Trip,City,3)
+כן המעשה_נוגע_לקיום_צו(Trip,First)
+כן המעשה_נוגע_לקיום_צו(Trip,Second)
+כן נבצר_עקב_שירות_הסעה(Dana,Trip,צו_לפי_הדינים)
+? no: עבירה_בשל_אי_קיום_צו(@Dana,@Trip,@First,@3) and עבירה_בשל_אי_קיום_צו(@Dana,@Trip,@Second,@3)
+? yes: מניעה_עקב_הסעה_לצו(@Dana,@Trip,@First) or מניעה_עקב_הסעה_לצו(@Dana,@Trip,@Second)
+? open: עבירה_בשל_אי_קיום_צו(@Dana,@Trip,@First,@3)
+? open: עבירה_בשל_אי_קיום_צו(@Dana,@Trip,@Second,@3)
+? open: עבירה_לפי_24ב1(@Dana,@Trip,@City,@3)
+
+## 9B No rescue at another act permits both charges
+כן מעשה_בשטח(Dana,Later,City,4)
+כן המעשה_נוגע_לקיום_צו(Later,First)
+כן המעשה_נוגע_לקיום_צו(Later,Second)
+? yes: עבירה_בשל_אי_קיום_צו(@Dana,@Later,@First,@4) and עבירה_בשל_אי_קיום_צו(@Dana,@Later,@Second,@4)

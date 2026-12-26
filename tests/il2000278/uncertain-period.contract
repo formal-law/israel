@@ -1,0 +1,6 @@
+define case1()
+  under "9C Unverified continuity after hour 72 still leaves the expiry question open" if across some record (הסתיימה_תקופת_הכרזה(@Active,@Port,@4)) and across some record (not (הסתיימה_תקופת_הכרזה(@Active,@Port,@4)))
+define case2()
+  under "9C Unverified continuity after hour 72 still leaves the expiry question open (2)" if across some record (חודשי_מאסר_או_קנס(@Dana,@Wear,@Port,@4,@12)) and across some record (not (חודשי_מאסר_או_קנס(@Dana,@Wear,@Port,@4,@12)))
+define case3()
+  under "9C Unverified continuity after hour 72 still leaves the expiry question open (3)" if across some record (חודשי_מאסר_או_קנס(@Dana,@Wear,@Port,@4,@3)) and across some record (not (חודשי_מאסר_או_קנס(@Dana,@Wear,@Port,@4,@3)))

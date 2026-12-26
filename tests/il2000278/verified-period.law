@@ -1,0 +1,42 @@
+# Written by tools/cases.py from verified-period.facts. Change that file.
+סוג אדם = Dana, Tom
+סוג ארגון = אין
+סוג הכרזה = Active
+סוג חודשי_מאסר = 12, 3
+סוג חפץ = Acid
+סוג מועד = 1, 4, 6
+סוג מספר = 72, 3, 5
+סוג מעשה = Wear
+סוג מקום = אין
+סוג סגירה = אין
+סוג פעולה = אין
+סוג פריט_לבוש = Coat
+סוג צו = Move
+סוג רשות = City
+סוג שטח = Port
+סוג תאריך = 20240101
+
+# 9C Verified continuity through hour 72 excludes a speculative failure to appear or rejection
+כן תחילת_תוקף_לפי_9ג(Active,Port,1)
+כן מסלול_במועד(Active,Port,4,הממשלה_הכריזה)
+לא בוטלה_עד_המועד(Active,Port,4)
+כן שעות_חול_בתקופה(Active,Port,4,72)
+כן ימים_מתחילת_התקופה(Active,Port,4,3)
+לא הוועדה_פעלה_עד_המועד(Active,Port,4)
+כן אומת_רצף_התוקף_עד_וכולל(Active,Port,4)
+כן מעשה_בשטח(Dana,Wear,Port,4)
+כן לבש_מדי_הגא(Dana,Wear,Coat)
+לא הוסמך_ללבוש(Dana,Wear,Coat)
+כן ניתן_צו(Move,Tom,Acid,1)
+כן לפי_תקנות_22ב_א_2(Move)
+כן מקום_ביצוע_הצו(Move,Port,4)
+כן תקנות_מסמיכות_לביצוע(City,Move,Port,4)
+כן מתקיימים_תנאי_התקנות_לביצוע(City,Move,Port,4)
+
+# 9C The same period can lapse when the five days actually pass
+כן מסלול_במועד(Active,Port,6,הממשלה_הכריזה)
+כן ימים_מתחילת_התקופה(Active,Port,6,5)
+לא הוועדה_פעלה_עד_המועד(Active,Port,6)
+כן מקום_ביצוע_הצו(Move,Port,6)
+כן תקנות_מסמיכות_לביצוע(City,Move,Port,6)
+כן מתקיימים_תנאי_התקנות_לביצוע(City,Move,Port,6)
