@@ -64,6 +64,17 @@ including where they differ from a provisional recommendation. These are languag
 | Partial compliance, recovery, residence and expiry | [Orders, trade and temporary measures](questions/orders.md) |
 | Component exceptions, consultation and overlapping prohibitions | [Land use, approvals and prohibitions](questions/land.md) |
 | Old approvals, special commencement and extensions | [Housing, prior agreements and transport](questions/housing.md) |
+| Conflicting references, notice dates and chapter repeals | [Maritime deadlines and savings](questions/maritime.md) |
+| Which event starts the new rule | [Applications, disclosure and correction](questions/dates.md) |
+| Surviving claims, earlier conduct and new powers | [Traffic, prior acts and housing](questions/changes.md) |
+| Overlapping credits, personal limits and reporting years | [Deposits, taxes and payments](questions/funds.md) |
+| Roster changes, vacancies, power and participation | [Employment and public bodies](questions/bodies.md) |
+| Prior entitlements, changed duties and reporting periods | [Benefits, rights and public service](questions/status.md) |
+| Who may decide, when and for whom | [Agreements, registration and permits](questions/authorities.md) |
+| Corrected printings and changed procedure | [Elections and corrected editions](questions/selection.md) |
+| Minimum seats, early appointments and continuing authority | [Institutions, compensation and licences](questions/appointments.md) |
+| Sale proceeds, recovery, dates and temporary terms | [Permissions and temporary arrangements](questions/powers.md) |
+| Competing priorities, conduct dates and new exceptions | [Allocation, exclusions and enforcement](questions/limits.md) |
 
 ## Three comparisons with the preceding rules
 
@@ -95,6 +106,37 @@ reviewed them.
   Dan's response without imposing a deadline. In the [new control](../tests/il2001185/change.facts),
   Ron's filing answers the change on 1 January and leaves the one on 30 December unanswered.
 
+## Comparisons on returns, pay and disclosure
+
+A model checked selected Hebrew provisions and ran `law ask` on the rules at `0fb850e8` and
+the first approximations, including small variations of the records. The declarations show which
+facts the older rules could express. No lawyer has reviewed these examples.
+
+- **Agricultural supervision §§20, 22 and the 2018 repeal.** Both versions require return at the
+  close of day 60 without a charge. The old record supplied elapsed days. In the
+  [draft](../tests/il2000578/il2000578.facts), authority over goat damage ends on 13 May 2018.
+  The cart seized from Dan on 12 May must still be returned to him on 11 July. Plant export
+  supervision continues. A day 60 charge allows retention of the export document alone. Filing
+  on day 61 leaves both returns due.
+  The old rule had no recipient. Initially, handing the cart to the inspector ended the duty
+  to Dan. Paying [sale proceeds](../tests/il2000578/sale.facts) to the former holder also cleared
+  the debt to the acquitted defendant. After correction both duties survive delivery to the
+  wrong person, and the indexed payment of 240 to the defendant clears the second duty.
+- **Public service pay §§2–4, 10.** Both versions apply Ruth's approved agreement to her alone.
+  The [draft](../tests/il2001371/il2001371.facts)
+  also follows two remittances across year end. In a separate check Dan receives a one-off
+  December bonus based on his July salary. With 250,000 reported as dependent pay the old
+  rule deducted 2,331. The initial draft required both components on one payment and deducted
+  zero. The [correction](../tests/il2001371/bonus.facts) restores 2,331. Another employee's
+  salary cannot supply the link. For paid roles under §2 the dependency must still be
+  within the same payment.
+- **Religious tribunal assistance §§2(c), 3(c)–(d).** Both accept Dan's written refusal on day
+  15 and reject day 16 as late. The [draft](../tests/il2000131/notice.facts) keeps his duty
+  outstanding after Yael writes and clears it when he writes later that day. With all written
+  waivers in hand, the old privilege answer turned on the mediator's consent. The [draft](../tests/il2000131/waiver.facts)
+  lifts the personal exemption from disclosure but still bars receipt of the mediator's words
+  until consent. The scope of that distinction remains open.
+
 ## What the blind samples changed
 
 Claude received the supplied text, the draft rules, relevant amendment material and access to the engine.
@@ -115,6 +157,7 @@ These targeted examples cannot estimate accuracy across the lawbook.
 | [Tax set-off](../tests/il2001176/REVIEW.md) | 21 | 1 | 46 | 14 | 7 |
 | [Cross-Israel Highway](../tests/il2000700/REVIEW.md) | 25 | 1 | 62 | 22 | 4 |
 | [Mandatory tenders](../tests/il2000652/REVIEW.md) | 26 | 6 | 59 | 20 | 11 |
+| [Financial corporation remuneration](../tests/il2002364/REVIEW.md) | 30 | 4 | 97 | 33 | 12 |
 
 In economic policy, 16 earlier differences cleared and nine persisted. Three other answers began to
 differ when the model stopped assuming an allocation. The [allocation checks](../tests/il2000337/allocation.facts)
@@ -130,6 +173,11 @@ The tenders replay resolved 14 differences. Six others became open and five more
 became open. All eleven lacked a fact about the [effect of the regulation](../tests/il2000652/classification.facts).
 A separate run specifying a full exemption produced the eleven expected answers. The table keeps
 the original records for this comparison.
+
+The remuneration replay cleared 24 differences. Nine persisted and three new answers stayed open.
+Evidence about affiliation only at year end need not establish it on the day of payment. Seven answers
+matched separately with added evidence and a specified tax assumption. See the [expense examples](../tests/il2002364/expenses.facts)
+and the [exact fractional amounts](../tests/il2002364/thirds.facts).
 
 For later drafts, carry forward the following questions.
 
@@ -171,6 +219,20 @@ No lawyer has checked these readings.
 Further author checks cover [earlier protections and later authority](../tests/il2000046/dignity.facts)
 and [the continuing protection of an earlier report](../tests/il2212281/continuity.facts).
 Follow the [assignment instructions](../REVISING.md#work-across-laws-in-passes) for each new title.
+
+In the next group the same check caught a missing [priority period after an earlier stay](../tests/il2002335/earlier.facts)
+and a continuing [annual publication duty](../tests/il2000758/dates.facts). Keep the earlier rule as
+an explicit finding where the text of the old rule is missing.
+
+## Who still has the claim?
+
+This provisional screen compared six first approximations with their supplied texts using small records on the draft engine. No lawyer reviewed the readings. In the Interest Law (il2000524 §6), two people borrowed together but only one undertook to pay a particular fee. The engine ordered release of both from the excess even when the undertaking switched borrowers. Removing the second borrower restored the expected distinction. This test assumes separate liability for the fee.
+
+Fourteen checks in the other five titles retained the expected answers. They varied who requested payment (rounding), who received a refund and which instalment it covered (il2001101), which charges had proof of payment (il2001195), which tax benefit was repaid (il2000773) and whose container return the shop refused (il2000493). The screen covered only those distinctions.
+
+The [co-borrower controls](../tests/il2000524/borrowers.facts) now distinguish liability for the
+specific obligation from participation in the same loan. For later drafts, change just the recipient
+or the liable person, while keeping the item, underlying transaction, payment amount and day fixed.
 
 ## Students
 
