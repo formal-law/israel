@@ -1,0 +1,8 @@
+define case1()
+  under "5(c) An earlier act against the donor. Whether it justifies withdrawal can change with discovery" if not (עילה_מיוחדת_לחזרה(@מענק,@מקודם,@20250901))
+define case2()
+  under "5(c) An earlier act against the donor. Whether it justifies withdrawal can change with discovery (2)" if not (רשאי_לחזור(@אמיר,@מענק,@20250902))
+define case3()
+  under "5(c) An earlier act against the donor. Whether it justifies withdrawal can change with discovery (3)" if across some record (רשאי_לחזור(@אמיר,@מענק,@20250903)) and across some record (not (רשאי_לחזור(@אמיר,@מענק,@20250903)))
+define case4()
+  under "5(c) An earlier act against the donor. Whether it justifies withdrawal can change with discovery (4)" if עילה_מיוחדת_לחזרה(@מענק,@מקודם,@20250904) and רשאי_לחזור(@אמיר,@מענק,@20250904)
