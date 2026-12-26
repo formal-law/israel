@@ -167,6 +167,39 @@ and their predecessors at `1e697ad2`. No lawyer reviewed these examples.
   returned copy on later days. Another copy can still be returned. The same-day question
   concerns authority immediately before the act.
 
+### Duties before performance
+
+A language model checked seven drafts against the supplied texts. Six had facts indexed by a generic case or file. No lawyer reviewed these readings. Eight of 48 questions in ten records gave unexpected answers across four titles.
+
+* The [strategy filing duty](../tests/il2233052/filing.facts) disappeared the day after approval, even with thirteen days left and no filing. The summary publication duty vanished the next instant after filing. The replay added staggered publication through the two required channels.
+* The [court’s notice duty](../tests/il2000833/notice.facts) disappeared the day after imprisonment was ordered. The replay added notice by another court, then by the court that made the order.
+* Omitting the [Consumer Council allocation](../tests/il2000343/budget.facts) entirely hid the missing budget line. The replay identified the annual budget independently.
+* The [Negev Authority draft](../tests/il2000580/report.facts) recognized an information demand only once made. The replay also asked about the annual reporting duty before any filing.
+
+All 57 questions passed after revision, including controls for changing officeholders, separate vacancies, offered gold (il2000096), objections (il2000239) and restoration orders (il2001234). These results cover the selected examples only.
+
+### Earlier events and later decisions
+
+A language model varied the linked controls and ran 119 engine questions across 20 records in
+11 first approximations. No lawyer reviewed this sample. Two drafts changed. All 34 checks on
+these two passed on replay, including two answers revised to reflect prospective authorization.
+
+- **Age determination §8(3).** The first draft allowed questioning a witness from the latest
+  change but lost the original witness. [After revision](../tests/il2001173/history.facts)
+  both qualify. Testimony about another person or in a later proceeding stays outside the rule.
+- **Military release §2A(d)–(f).** Moving medical proof from [before](../tests/il2001402/prior.facts)
+  to [after release](../tests/il2001402/later.facts) initially changed what the minister could authorize earlier.
+  The revision keeps advance authority stable and checks the need for permission at release.
+  Whether proof within fourteen days can protect someone already released remains open.
+
+The other checks varied [payment dates](../tests/il2002318/il2002318.facts), [address transfers](../tests/il2001136/request.facts),
+[filing after receipt](../tests/il2000662/il2000662.facts), [warnings](../tests/il2000755/warning.facts),
+[appointment orders](../tests/il2000548/order.facts) and [catering options](../tests/il2075529/agreement.facts).
+A [sale between two possible demand times](../tests/il2001078/assessment.facts) changed liability
+when the temporary extension applied. With [two municipal relief rates](../tests/il2000562/grant.facts)
+the draft counts each month once at its highest rate, an assumption for review. Earlier jurisdiction
+under the deleted [disciplinary schedule item](../tests/il2001234/change.facts) remains open.
+
 ## What the blind samples changed
 
 Claude received the supplied text, the draft rules, relevant amendment material and access to the engine.
@@ -190,6 +223,12 @@ These targeted examples cannot estimate accuracy across the lawbook.
 | [Financial corporation remuneration](../tests/il2002364/REVIEW.md) | 30 | 4 | 97 | 33 | 12 |
 | [Basic Law on the President](../tests/il2000050/REVIEW.md) | 26 | 5 | 54 | 20 | 3 |
 | [Beverage deposits, §§6, 7 and 22 only](../tests/il2000493/REVIEW.md) | 13 | 1 | 32 | 12 | 1 |
+| [Daily meal for pupils](../tests/il2000105/REVIEW.md) | 15 | 1 | 48 | 14 | 7 |
+
+The school meal sample cleared eight differences. Six persisted and one new difference appeared.
+Two competing rate orders had no dates, so either could be the later one. The draft leaves
+the choice open. The [review](../tests/il2000105/REVIEW.md) distinguishes funding for a pupil
+already covered in the school year from funding based only on a future day.
 
 For the President, 18 differences cleared, two persisted and one new difference appeared.
 Two [ballot](../tests/il2000050/ballot.facts) answers now stay open when no one can tell
