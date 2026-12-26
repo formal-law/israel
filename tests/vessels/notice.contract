@@ -1,0 +1,8 @@
+define case1()
+  under "Each controller reports in their own name" if חובת_רישום(@גל,@2) and נדרש_רישום(@גל,@2) and חובת_הודעה_בתוך_שלושים_יום(@דנה,@גל,@קבלת_שליטה,@1)
+define case2()
+  under "Each controller reports in their own name (2)" if not (קנס_לפי_61א3_על_הודעה(@דנה,@גל,@1,@2) or קנס_לפי_61א3_על_הודעה(@גיל,@גל,@1,@3))
+define case3()
+  under "Late delivery stops the continuing omission but preserves the missed deadline" if קנס_לפי_61א3_על_הודעה(@דנה,@גל,@1,@3) and קנס_נוסף_ליום_לפי_61ג_על_הודעה(@דנה,@גל,@1,@3)
+define case4()
+  under "Late delivery stops the continuing omission but preserves the missed deadline (2)" if קנס_לפי_61א3_על_הודעה(@דנה,@גל,@1,@4) and not קנס_נוסף_ליום_לפי_61ג_על_הודעה(@דנה,@גל,@1,@4)

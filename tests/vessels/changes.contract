@@ -1,0 +1,8 @@
+define case1()
+  under "Material supplied after notice and before the change" if חייב_למסור_חומר(@בקשה,@גיל,@גל,@כתובת,@2) and not רשאי_לדרוש_הסבר(@יעל,@גיל,@גל,@2)
+define case2()
+  under "Material supplied after notice and before the change (2)" if not (חייב_למסור_חומר(@בקשה,@גיל,@גל,@כתובת,@3) or קנס_לפי_61א3_על_חומר(@בקשה,@גיל,@גל,@כתובת,@4))
+define case3()
+  under "Only subsequent material changes and related attachments" if חובה_לעדכן(@גיל,@גל,@העתקה,@4) and חובה_לצרף(@גיל,@גל,@העתקה,@חוזה,@4)
+define case4()
+  under "Only subsequent material changes and related attachments (2)" if not (חובה_לעדכן(@גיל,@גל,@קודם,@4) or חובה_לצרף(@גיל,@גל,@העתקה,@כתובת,@4))

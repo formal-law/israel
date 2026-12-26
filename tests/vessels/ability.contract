@@ -1,0 +1,6 @@
+define case1()
+  under "Officer only and excluded vetoes" if not (חזקת_יכולת(@רות,@ים,@1) or חובת_רישום(@ים,@1))
+define case2()
+  under "Ordinary veto and counterevidence" if חזקת_יכולת(@דן,@גל,@1) and not שליטה(@דן,@גל,@1) and שליטה(@רות,@גל,@1)
+define case3()
+  under "Combined influence, no corporate rights" if שליטה(@דן,@חול,@1) and שליטה(@רות,@חול,@1) and not חזקת_יכולת(@רות,@חול,@1)

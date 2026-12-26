@@ -1,13 +1,17 @@
-# חוק שריון שלילת זכות השיבה, התשס״א–2001
+# Entrenchment of the denial of a right of return · first approximation
 
-[Gazette](https://fs.knesset.gov.il/15/law/15_lsr_300315.pdf). Assumed commencement on publication.
+[Sefer HaHukkim 1772, p. 116](https://fs.knesset.gov.il/15/law/15_lsr_300315.pdf). The earlier comparison used [Wikisource](https://he.wikisource.org/wiki/חוק_שריון_שלילת_זכות_השיבה). Commencement is assumed on publication, 10 January 2001. Moments use YYYYMMDDnn with increasing numbers within the day. Record all events, including historical departures. Use distinct identifiers for returns, versions of rules, permits and agreements.
 
-The Gazette scan on p. 116 was compared with [Wikisource](https://he.wikisource.org/wiki/חוק_שריון_שלילת_זכות_השיבה). One record fixes one person, proposed return, destination and relevant instruments. Closed findings are stipulated. The §1 named groups and family relation are independent inclusion grounds in this reading. Review whether the citizenship test extends to those groups and which family links qualify.
+- §1 tests sovereign control and citizenship at the time in question. List the two historical groups and family links completely. A family member must link directly to a principal refugee. Relevant family relationships and the war connection require external evidence.
+- §2 binds each proposed return to one person and destination. The [majority test](return.facts) requires over half of all 120 members on a single vote covering that return. Record each covered return separately on a collective approval and any lapse of approval. A breach requires an actual prohibited return. Removing this bar creates no right to enter.
+- §3 tests the Interior Minister's power against the proposed text, including all stated destinations. Defence consent and committee approval must stand at adoption. Record adoption, effective date and expiry separately. At issuance check applicable rules, destination and personal coverage. At proposed return check personal coverage again, residence and exclusively humanitarian grounds. Additional regulatory conditions, expiry and remaining scope of a permit need external evidence.
+- §4 treats an unconditional term requiring an immediate barred return as a conflict. Supply findings for other conflicts, including contingent future commitments. The two government prohibitions concern undertaking a commitment and entering a conflicting agreement. No invalidation of executed agreements is inferred.
+- §5 excludes each person to whom the Law of Return applies. Missing evidence leaves that question open. Exclusion does not change another person's family link.
 
-The §2 majority means a majority of all members. The §3 authority to make rules does not itself supply a permit. The model treats a valid humanitarian residence permit under those rules as an exception. The rules and permits need separate verification. The §4 conflict finding concerns an agreement as a whole. The §5 exclusion is personal. No positive right of admission follows from absence of a bar. The בירור case leaves the effect of the Law of Return open.
+At `1a55bdb5`, refrigerator safety informed the distinction between a prohibition and a completed act. Military rescue informed consent to particular wording, adoption and later effect. Both examples had two clean model readings. Author checks only. No lawyer has reviewed the models.
 
-## Second reading
+## Questions for review
 
-§§2–5. Sixty votes fail, 61 suffice on a 120-member house. Authority to issue rules supplies no permit for this return. An approval for a different person or territory cannot displace the prohibition.
-
-One return per context. Person, family reference and destination are explicit. Tallies are complete. Validity under ministerial rules remains external and specific to the return. Earlier inclusion and family ambiguities remain. 11 checks passed. Borrowing votes failed check5, votes. Accepting a tie failed check5, votes.
+- §1. A member of the 1948 group now holds Israeli citizenship. [Family](family.facts) applies the noncitizenship condition to both named groups, departing from the earlier inclusive reading. A citizen relative of a noncitizen principal qualifies independently under the last alternative. Extending the condition through that alternative would exclude the relative too. Review how far the qualification reaches in inclusive lists.
+- §3. A refugee has an effective humanitarian residence permit and no majority approval. [Permits](permits.facts) treats the introductory exception as reaching a compliant entry. A power confined to rulemaking alone leaves §2 in the way. The implementing rules and interpretation of the exception could distinguish these readings.
+- §§3 and 5. A person excluded at issuance comes within this Act before entry. [The change in status](permits.facts) leaves that permit outside this particular exception. Testing coverage only at entry could change the answer. The effect of the earlier instrument after a status change needs review here and in other permit regimes.
