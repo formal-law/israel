@@ -1,0 +1,31 @@
+# Written by tools/cases.py from limits.facts. Change that file.
+סוג אדם = dan, tal
+סוג בית_משפט = אין
+סוג בקשה = אין
+סוג חוק_עזר = local, other
+סוג חזיר = pig, other
+סוג לירות = 10000, 5000
+סוג מספר_יום = 23214, 23215
+סוג מקום = farm, zoo
+סוג שנה = 1963
+סוג תאריך = 19630722, 19630723
+סוג תפיסה = אין
+
+# לוח השנה
+כן מספרו_בלוח(19630722,23214)
+כן מספרו_בלוח(19630723,23215)
+
+# Commencement is one year after adoption. The zoo exception is confined to section 1
+כן גידל(dan,pig,farm,19630722)
+כן גידל(dan,pig,farm,19630723)
+כן גן_חיות_ציבורי(zoo,19630723)
+כן החזיק(dan,pig,zoo,19630723)
+כן המית(dan,other,farm,19630723)
+לא לשם_אכילה(dan,other,19630723)
+כן בעל_המקום(tal,zoo,19630723)
+כן נתן_שימוש(tal,zoo,חידוש_שכירות,19630723)
+כן ידע_על_שימוש_בהווה_או_בעתיד(tal,zoo,החזקה,19630723)
+
+# Two authorities and the different subjects of the bylaw changes
+כן חוק_עזר_מכוח_חוק_ההסמכה(local)
+לא חוק_עזר_מכוח_חוק_ההסמכה(other)

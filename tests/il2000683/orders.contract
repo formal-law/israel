@@ -1,0 +1,8 @@
+define case1()
+  under "A four month lead time tests submission rather than approval" if הוגש_צו_במועד(@א,@5786)
+define case2()
+  under "A four month lead time tests submission rather than approval (2)" if not (הוגש_צו_במועד(@ב,@5786))
+define case3()
+  under "A four month lead time tests submission rather than approval (3)" if חסר_תאריך_ייחוס(@5765)
+define case4()
+  under "A four month lead time tests submission rather than approval (4)" if not (חסר_תאריך_ייחוס(@5786))

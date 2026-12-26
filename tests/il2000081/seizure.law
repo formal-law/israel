@@ -1,0 +1,38 @@
+# Written by tools/cases.py from seizure.facts. Change that file.
+סוג אדם = officer, keeper, owner
+סוג בית_משפט = local, othercourt
+סוג בקשה = request
+סוג חוק_עזר = אין
+סוג חזיר = other, pig
+סוג לירות = 100
+סוג מספר_יום = 44927, 44941, 44942
+סוג מקום = farm
+סוג שנה = 2023
+סוג תאריך = 20230101, 20230115, 20230116
+סוג תפיסה = seizure
+
+# לוח השנה
+כן מספרו_בלוח(20230101,44927)
+כן מספרו_בלוח(20230115,44941)
+כן מספרו_בלוח(20230116,44942)
+
+# Place grounds do not prove grounds for a particular animal. A conviction has a separate effect
+כן שוטר(officer,20230101)
+כן יסוד_סביר_להפרה_במקום(officer,farm,20230101)
+לא יסוד_סביר_להפרה_בחזיר(officer,other,20230101)
+כן הורשע_לפי_החוק_ביחס_לחזיר(keeper,pig,20230101)
+כן תפס_מכוח_החוק(seizure,officer,pig,farm,20230101)
+כן החזיק(keeper,pig,farm,20230101)
+כן בעל_החזיר(owner,pig,20230101)
+
+# The holder files on day fourteen. A pending application does not stay destruction
+כן בית_משפט_שלום_באזור(local,farm,20230115)
+כן בית_משפט_שלום_באזור(local,farm,20230116)
+כן פנה(request,keeper,seizure,local,20230115)
+לא הוכח_יסוד_סביר_לתפיסה(request,20230115)
+כן הוכח_יסוד_סביר_לתפיסה(request,20230116)
+כן הוכח_שלא_נעברה_עבירה(request,20230116)
+כן זכאי_אחר(owner,seizure,20230116)
+כן שווי_החזיר(seizure,100)
+כן הושמד(seizure,20230116)
+כן ניתן_צו_בבקשה(request,20230116)

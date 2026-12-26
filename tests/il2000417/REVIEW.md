@@ -1,11 +1,21 @@
-https://fs.knesset.gov.il/3/law/3_lsr_209755.PDF
+# Israeli Centre for the Advancement of Human Culture
 
-Gazette compared with https://he.wikisource.org/w/index.php?oldid=2935206. The appointment inputs concern the proposed first cohort. Eligibility for tax treatment depends on the beneficiary, transaction and payee. Government approval and the scope of the statutes are external facts.
+This first approximation has author checks only. No lawyer has reviewed it. The earlier source note records comparison of the [gazette](https://fs.knesset.gov.il/3/law/3_lsr_209755.PDF) with [Wikisource revision 2935206](https://he.wikisource.org/w/index.php?oldid=2935206). Publication on 31 December 1958 is the assumed start.
 
-## Independent checks §§1–9
+At revision `1a55bdb5`, refrigerator safety illustrated tracking the precise subject and party, and military rescue illustrated keeping approval tied to a version. Both examples had two clean model readings and no legal review.
 
-Expected. Exactly ten first members pass, eleven fail. Gazetting follows appointment. The first cohort prepares its own charter and can govern pending approval. Only the relevant discussion attracts publication. Van Leer exemptions need the very asset or transaction linked to the buildings and a public payee.
+## Coverage
 
-One statutory Centre, Van Leer institution and set of public offices. Proposals may compete. Numbers supplied are complete proposed cohort sizes. Appointment is factual and independent of procedural compliance. Each charter assessment uses a specific cohort and version. Work rules continue until governmental approval of the Centre charter, even if submitted. The first anniversary concerns preparation, not government action. The tax subject denotes one property or transaction. Charge and payee are separate. Exemption covers compulsory public charges only and the construction or maintenance link attaches to Van Leer subjects only. Public income-tax status, general purpose, Jerusalem seat and the minister's powers retain their single-institution readings. No inference about later tax law.
+- §§1–3 establish one Centre in Jerusalem. Its humanistic purpose covers the five named fields. Meeting and cooperation functions cover national and international activity. [Discussions](centre.facts) that can advance the purposes call for domestic and overseas publication separately. No deadline is specified.
+- §4. The President appoints the first members. Supply each full proposed [list](cohort.facts), fields of work and current findings on the Van Leer trustees' recommendation and government concurrence per candidate. Count distinct candidates. Record actual appointments separately, including any procedural defects. They trigger gazette notice.
+- §5. One actual first cohort prepares the [charter](charter.facts). Check five subjects for each version, then submission for government approval. Interim arrangements end on actual approval. Deadlines for submission and approval are unspecified.
+- §§6–7 distinguish the Centre's corporate capacities from independence for a particular act. Supply authority under the Act and the applicable charter externally. An unclear charter basis can leave the result open.
+- §8. The 1947 income-tax classification attaches to the Centre. For [charges](tax.facts), identify the asset or transaction, beneficiary, public payee and compulsory character. Only Van Leer needs a link to construction or maintenance of the Centre's buildings. No later tax law is assessed.
+- §9 assigns implementation to the Education and Culture Minister and permits implementing regulations.
 
-Verified 12 checks. Scratch mutations caught by g23Tax (הקמת_בניני_המרכז(ע) → קיים ב:מושא (הקמת_בניני_המרכז(ב))), g23Size (נ <= 10 → נ < 10), g23Candidate (הסכמת_הממשלה(א,ק) → קיים ב:אדם (הסכמת_הממשלה(ב,ק))). Original one-case questions remain as historical snapshot checks. Direct questions below the original rules take separate open evidence.
+Use YYYYMMDD for appointment days and deadlines and YYYYMMDDnn for ordered moments. Give a new identifier to each proposal, discussion, charge or charter version. Lists of events and links are complete. Use varying rows for uncertainty.
+
+## Questions for review
+
+- §5(a). Appointment on 15 January and notice on 21 January lead to different results for preparation on 16 January next year. [Charter](charter.facts) counts from the first appointment through the anniversary. The Act gives no express anchor. Check when the first group is constituted, especially for staggered appointments. A leap-day start needs a separate anniversary convention.
+- §6. An act falls within statutory powers and the charter is silent. [Centre](centre.facts) leaves the outcome open until charter scope is supplied. An independent statutory grant might suffice. Check whether both instruments must support the act before applying this approach to another statutory body.
