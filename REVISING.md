@@ -23,12 +23,46 @@ first, then the [language manual](../hereby/docs/books.md) and [what the languag
 
 See the [independent comparisons](inventory/pilot.md) for the scope of the checks and examples of faults they miss.
 
+## Work across laws in passes
+
+Use the most thoroughly checked laws to teach the first pass. Cover the catalogue in batches.
+After each batch, review the difficult points together and give new authors the answers that carry over.
+Keep the next pass through the drafts separate from this review of questions.
+
+1. **Assign a batch.** Give each author the enacted text, the guide, two [worked examples](inventory/decisions.md)
+   and the relevant decisions. Give one editor responsibility for the editions and shared definitions of a large law.
+   Check the publication's `update.he.txt` when present. A commencement, transition or application clause can appear
+   only in the amendment. Give the question reviewer the same source passages and publication dates as the author.
+   Record the examples used and their revision in the law's review so that a correction can be traced to users of the example.
+2. **Make a first approximation.** Check the whole text, write a few small contrasting records and preserve useful
+   old tests. Send difficult points back as they arise. For each one give the section, the smallest ordinary situation
+   where two readings give different answers, the current treatment and the test or missing input. Keep working on
+   independent sections. Store the questions with the draft in `tests/ID/REVIEW.md`.
+3. **Review common questions.** Group reports by the decision they require. Check each provision before generalising.
+   In the [decision notes](inventory/decisions.md) record the working answer, reason, limits, affected IDs and a test
+   that could reveal a mistake. Keep genuine differences of interpretation visible. Send the answer to all affected
+   authors. Check a sample of new drafts against their predecessors, including an ordinary case spanning two people or dates.
+   If the sample exposes a repeated error, correct the example or instructions and check the other drafts that used them.
+4. **Start the next pass with the findings.** A fresh reader first compares the text and rules without seeing
+   reports or expected answers. After that reading, give the editor both the new findings and the earlier decisions.
+   Reproduce problems on the engine, repair them with controls and record what remains open. Collect new questions
+   in the same way. A decision is ready to close for a law when its distinguishing example has been checked there.
+
+Run `python3 -B tools/survey.py --passes` to count titles and words at each level.
+Add `--csv` for a list of candidate IDs, editions, lengths and survey signs. Partial reviews count as awaiting a
+whole-law revision. At the end of a batch check the reader for every changed title and run the combined draft suite.
+
+Use deep reviews to develop examples for unfamiliar structures and to investigate recurring or consequential errors.
+A partial chapter review stays partial. Report laws and text length by level, questions still open and sample findings.
+Keep first-pass author checks separate from the independent comparisons.
+
 ## Three levels
 
 1. **First approximation.** One agent reads the text of the law, the modelling guide, and two or three laws that were already revised, and writes
    the rules in one go. Take one example that is close to this law, in its subject or its structure, and one that is very different, so that
    the agent copies the way of modelling and not the content. Give the text of each example with its rules.
-   Examples include the keepers, used-car and lost-property laws and, for days and months, the law on notice of dismissal.
+   Start with the two examples in the decision notes. For a specialised point, add a relevant passage from another
+   draft and label the limits of its review.
    The agent writes a few records, so that each conclusion holds once and fails once, and lists in `REVIEW.md` what it was unsure of. No cases, no `weaken.py`.
 2. **Second approximation.** A fresh agent reads those rules against the text with the [third brief](#three-briefs), and repairs what it confirms on the engine,
    with a test for each repair. One round.
@@ -43,12 +77,13 @@ All levels keep to the same rules about branches, other editions, stale names an
 
 ## Which law
 
-1. Finish outstanding checks on the drafts in `inventory/revised.json`. A count below two means the independent readings are incomplete.
-2. Check provisions with known faults, including [Civil Defence Law 22C and 24(b), Banking Ordinance 11C(a)](../hereby/experiments/planner/GAPS.md).
+1. In the first pass, take laws still missing a whole-law revision. Mix subjects that ordinary people ask about,
+   including work, housing, consumers, family, damages, traffic and benefits. Start with short laws and include
+   representative chapters of longer ones so the examples cover both. Among equals, take the one with more survey signs.
+2. Track known faults, including [Civil Defence Law 22C and 24(b), Banking Ordinance 11C(a)](../hereby/experiments/planner/GAPS.md).
    Keep partial reviews in [the comparison table](inventory/pilot.md) until the whole law has been reviewed.
-3. Laws that ordinary people ask about: work, housing, consumers, family, damages, traffic, benefits. The rules are meant for a
-   site where people read the law in plain sentences and ask about their own situation. Take short ones first.
-4. Among equals, the one with more signs.
+3. During later passes prioritise questions shared by several laws, then single-law issues. A count below two
+   in a detailed review means independent readings are incomplete. These checks can continue alongside first-pass work.
 
 For a large code, plan the chapters together before assigning sections. In a law that amends or repeals another,
 check the resulting change at the affected provision and its effective date.

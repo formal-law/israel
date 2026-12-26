@@ -1,0 +1,109 @@
+# Examples and decisions for revision passes
+
+These are working readings by language models. No lawyer has checked them. Use the [pass
+instructions](../REVISING.md#work-across-laws-in-passes) when assigning work.
+
+## Worked examples
+
+Both titles had two consecutive clean model readings at `1a55bdb5`. Give the first-pass author the text and rules
+together. The linked records illustrate the distinctions to test. If a later revision changes a relevant definition,
+check its review before reusing it.
+
+| Example | What to study | Records |
+| --- | --- | --- |
+| Refrigerator safety · [text](../publications/1965-07-16-0459-0190/files/חוק-למניעת-מפגעים-בטיחות-מקררים/text.he.txt) · [rules](../publications/1965-07-16-0459-0190/files/חוק-למניעת-מפגעים-בטיחות-מקררים/rules.law) · [review](../tests/fridges/REVIEW.md) | Separate the physical state of a door from the act of removing it. Check who did what and what was installed at transfer. | [delivery](../tests/fridges/delivery.facts) · [coowners](../tests/fridges/coowners.facts) |
+| Military rescue · [text](../publications/1965-08-01-0466-0288/files/חוק-תגמול-לחייל-הנפגע-בהצלת-חיי-הזולת/text.he.txt) · [rules](../publications/1965-08-01-0466-0288/files/חוק-תגמול-לחייל-הנפגע-בהצלת-חיי-הזולת/rules.law) · [review](../tests/rescue/REVIEW.md) | Trace a joint action through a change of participants. Distinguish an injury ending participation from a later consequence. | [own-terminal](../tests/rescue/own-terminal.facts) · [own-partner-regulations](../tests/rescue/own-partner-regulations.facts) |
+
+## How to use the answers
+
+A reviewer considered the questions below against the enacted texts without reading the draft rules.
+Give new authors the relevant modelling choices. Keep the alternative readings and the examples that distinguish them.
+During a second pass, let the fresh reader report independently before the editor compares findings with these notes.
+The linked reviews give the actual choices and outstanding questions for each draft.
+
+| When the next law contains… | Check across these examples | What to vary |
+| --- | --- | --- |
+| A deadline close to commencement | [Students](#students) and [school first aid](#school-first-aid) | Move submission across its deadline while holding approval fixed. Check whether an amendment changes an existing duty or introduces a separate one. |
+| Several conditions on the same person or institution | [Shops](#shops), [bereaved parents](#bereaved-parents) and [school first aid](#school-first-aid) | Change one role or threshold. Check which clauses actually refer to it. |
+| A civil claim or remedy | [Bereaved parents](#bereaved-parents), [shops](#shops) and the [benefits review](../tests/il2000605/REVIEW.md) | Keep the allegation and change the proof. Ask separately about the forum, the violation and each remedy. |
+
+## Students
+
+[Draft review](../tests/students/REVIEW.md) · [Test records](../tests/students/)
+
+- **§§2–3.** Keep commencement on 15 November 2005 and assess first-plan submission for committee approval through 1
+  November inclusive. Preserve that historical deadline even when queried after commencement. Whether §3 itself imposed
+  an enforceable earlier duty is unresolved. Avoid inventing an earlier commencement or a penalty. A first plan
+  submitted on 1 November and approved on 16 November meets the submission deadline. Submission on 2 November misses it
+  even if approved before commencement. Neither submission alone establishes the §1(a) plan.
+
+## Shops
+
+[Draft review](../tests/shops/REVIEW.md) · [Test records](../tests/shops/)
+
+- **§§1–3.** Require the owner's rest day in §2. Use the §1 statutory rest day in §3, which omits the owner qualifier
+  and requires no §2 term. Reading the definite article as carrying forward the owner qualifier is plausible. On a
+  statutory rest day outside the owner's own rest days, §2 does not bar enforcement of a matching opening term, but §3
+  bars the other party from relying on closure as a ground for either remedy under the recommended reading.
+- **§3.** Apply the trailing non-business-party restriction to both coordinated remedies. Attachment only to a demand
+  for agreed damages is grammatically possible. If the business itself cites its closure as grounds to cancel, the
+  recommended reading gives no §3 bar, while the narrower attachment bars that ground. Neither answer grants a
+  cancellation right. Keep §2's separate restriction on any party.
+- **§4.** Apply the inclusive formation cutoff and service exclusion to both sections. Evaluate each contract as a
+  whole. A single qualifying operating agreement also contracting for a service required to run the complex falls
+  outside both sections. A separate service contract between the same parties leaves the operating agreement covered.
+  The text gives no dominant-purpose or severability test. If a mixed contract genuinely promises required security
+  services alongside shop operation, a principal-purpose reading could protect the shop where the recommended reading
+  excludes the contract. Leave disputed purpose and necessity as facts.
+
+## School first aid
+
+[Draft review](../tests/il2000753/REVIEW.md) · [Test records](../tests/il2000753/)
+
+- **Original §§5–7.** The register confirms publication on 7 August 2001. Preserve first-plan preparation within six
+  months and commencement at the end of six months as separate questions. Apply §3 teaching after commencement and
+  school designation during the rollout from school year 5762 to the start of 5765. Designation before commencement
+  alone does not activate teaching.
+- **2018 amendment §5.** Apply the amended provisions, including the expanded school definition and §§3A–C, by school
+  from year 5779 through full coverage by the start of 5781. Keep §3 teaching continuous because the amendment leaves
+  it unchanged. Reading the new rollout as restarting the whole Act would suspend teaching at an undesignated
+  recognized school. Test two recognized schools with 501 pupils in 5779, only one selected for the amendment. Both
+  have teaching, only the selected school has equipment duties and possible §3C exposure. At the start of 5781 both
+  have equipment duties. For both rollouts model full coverage at the cutoff. Whether an omitted designation could
+  delay coverage despite the minister's deadline is unresolved.
+- **§§2, 3A–B.** Read the power to designate schools requiring more than one device independently of the baseline
+  threshold. At 500 pupils a valid applicable designation requires more than one. Without it no baseline device duty
+  arises. At 501 the baseline is at least one. Restricting designations to schools above 500 is plausible but the power
+  does not repeat that limit. Kits have their own baseline. The expanded school definition applies only to §§3A–C.
+- **§3C.** Require a placement or upkeep failure contrary to §3A provisions. For upkeep, check the scope of the
+  applicable instruction. Neither mere presence nor a malfunction establishes neglect. At a school with one required
+  functioning device and a neglected spare, an instruction covering all installed devices supports fine exposure, one
+  limited to the required minimum does not. Likewise for a voluntary device at a school below threshold. Whether
+  instructions reach those devices cannot be determined from the Act alone. Kit or signage failures alone do not
+  trigger this fine.
+
+## Bereaved parents
+
+[Draft review](../tests/il2025411/REVIEW.md) · [Test records](../tests/il2025411/)
+
+- **§3.** Treat a civil claim alleging a §2 breach as within exclusive labour court jurisdiction. Reserve remedial
+  powers for a breach on the merits. A claimant who loses because the employer has 25 employees still chose the
+  specified forum on this reading. Requiring an actual breach for jurisdiction is a possible literal reading.
+  Compensation remains discretionary even without financial loss. Orders have their own additional judicial assessment
+  and considerations.
+- **§§1–2.** Measure at least five years immediately before mandatory retirement age at the workplace. Count more than
+  25 employees of the employer seeking to compel retirement, as of that act. The headcount date is implicit. Three
+  years with A then two with B at the same workplace without a gap meet the service test. If B has 26 staff across
+  sites, only ten there, the size test passes. If B falls to 25 before compulsion, it fails under this reading.
+- **§2.** Test bereavement by the date of age-based compulsion within the four years anchored to mandatory retirement
+  age. No express requirement fixes parental loss at that birthday. A death in year two leaves an earlier act
+  unaffected, protects against a later act in year three and does not extend protection into year five. An eligibility
+  snapshot at the birthday would deny protection in year three.
+
+## What transfers
+
+Keep actors, objects and dates linked, preserve unresolved external facts, and distinguish powers, duties, bars and
+sanctions. Carry exceptions only as far as their wording reaches. Shops §4 and retirement §5 govern their respective
+Acts, while the school expansion is local. Never impose one global commencement filter on preparation deadlines,
+transfer one title's numerical threshold to another duty, or treat failure of a particular protection as permission to
+act.
