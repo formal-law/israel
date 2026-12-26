@@ -1,0 +1,4 @@
+define case1()
+  under "Condominium guarding is unaffected by the change of official title" if הטרדה_מאיימת(@מוקדם,@גל)
+define case2()
+  under "Condominium guarding is unaffected by the change of official title (2)" if הטרדה_מאיימת(@מאוחר,@גל)

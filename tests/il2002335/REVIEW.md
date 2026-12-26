@@ -12,7 +12,7 @@ rescue informed following each party from their own meeting to a later filing. B
 had two clean model readings.
 
 Use YYYYMMDD and end-of-day status. Include the dates of all intervening §6A holidays and
-the exact last day of the ordinary stay in the calendar for §4 questions, even when no
+the exact last day of the amended ordinary stay in the calendar for §4 questions, even when no
 event falls there. A missing endpoint may lose priority. Record all parties, special
 proceedings, foreign domiciles and events. Use varying rows for doubtful entries. Give
 each issue a distinct identifier across disputes. Each proceeding covers one issue and each
@@ -31,7 +31,9 @@ request one filing, first applicant and court. Separate matters in a partial fil
   choice of meetings, child participation, method of representation and quality of counselling
   outside the calculation. Apply five days for the response instead of ten only to new requests.
 - §3(e)–(h1). One notified extension extends both clocks. Enter valid judicial end dates and
-  contiguous written extensions. Give the latest decision per day. Prior stay results and older
+  contiguous written extensions. Give the latest decision per day. A date check found that the old priority route was missing after an ordinary stay.
+  [Earlier priority](earlier.facts) uses evidence that the stay has ended and priority has
+  not elapsed, without requiring a court order. Compare [later priority](priority.facts). Older
   orders require their earlier law. §3(f) is repealed. Separate requesting relief, form, duplicate
   orders and continuing effect. Assign a new order identifier for each grant. For a prior grant on
   the same day give its order relative to the new application. Use the fifth monthly anniversary

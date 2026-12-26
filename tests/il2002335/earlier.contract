@@ -1,0 +1,8 @@
+define case1()
+  under "Same first applicant after the old stay ends by operation of law" if עיכוב(@ראשונה,@20210206)
+define case2()
+  under "Same first applicant after the old stay ends by operation of law (2)" if not (עיכוב(@ראשונה,@20210207))
+define case3()
+  under "Same first applicant after the old stay ends by operation of law (3)" if זכות_קדימה_למבקש(@דנה,@מזונות,@ראשונה,@בית,@20210207)
+define case4()
+  under "Same first applicant after the old stay ends by operation of law (4)" if not (הצד_האחר_רשאי_לתבוע(@יעל,@מזונות,@ראשונה,@בית,@20210207))
