@@ -1,0 +1,2 @@
+define case1()
+  under "101 Has the Ministry met its notice duty?" if not (חובת_ההודעה_קוימה(@פנייה101,@דנה101,@5))

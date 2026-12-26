@@ -1,0 +1,2 @@
+define case1()
+  under "27 Does Dana satisfy the residence condition?" if across some record (עילת_מגורים(@פנייה27,@2)) and across some record (not (עילת_מגורים(@פנייה27,@2)))

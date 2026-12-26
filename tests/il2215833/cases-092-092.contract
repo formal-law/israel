@@ -1,0 +1,2 @@
+define case1()
+  under "92 Has the Ministry met the publication deadline?" if not (חובת_הפרסום_קוימה(@3))

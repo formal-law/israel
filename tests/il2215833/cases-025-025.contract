@@ -1,0 +1,2 @@
+define case1()
+  under "25 Did Dana satisfy the residence condition when she filed?" if עילת_מגורים(@פנייה25,@2)

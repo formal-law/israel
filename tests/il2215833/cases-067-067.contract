@@ -1,0 +1,2 @@
+define case1()
+  under "67 Can the Ministry approve Dana for A under §2(a)?" if רשאי_המשרד_לאשר_שכירות(@הצעה67,@פנייה67,@דנה67,@א67)

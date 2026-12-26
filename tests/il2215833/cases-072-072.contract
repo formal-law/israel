@@ -1,0 +1,2 @@
+define case1()
+  under "72 May it grant this approval?" if רשאי_המשרד_לאשר_שכירות(@הצעה72,@פנייה72,@דנה72,@א72)

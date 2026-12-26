@@ -1,0 +1,2 @@
+define case1()
+  under "42 Does Noa's death meet the family condition?" if עילת_משפחה(@פנייה42,@1)

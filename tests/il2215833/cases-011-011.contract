@@ -1,0 +1,2 @@
+define case1()
+  under "11 Can living with Eli in A satisfy the residence condition?" if not (עילת_מגורים(@פנייה11,@2))

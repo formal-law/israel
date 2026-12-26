@@ -1,0 +1,2 @@
+define case1()
+  under "64 Has Dana made the filing required by §3(a)?" if not (הגשה_למשרד(@פנייה64,@דנה64,@3))

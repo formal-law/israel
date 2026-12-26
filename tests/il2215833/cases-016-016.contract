@@ -1,0 +1,2 @@
+define case1()
+  under "16 (disputed) Does the move meet the time condition in the special continuing tenant definition?" if not (עזיבת_הזכאי(@אלי16,@א16,@1))

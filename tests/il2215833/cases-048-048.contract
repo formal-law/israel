@@ -1,0 +1,2 @@
+define case1()
+  under "48 Does Dana meet the family condition?" if not (עילת_משפחה(@פנייה48,@3))

@@ -1,0 +1,2 @@
+define case1()
+  under "29 Is Dana a special continuing tenant?" if across some record (דייר_ממשיך_מיוחד(@פנייה29,@דנה29,@א29)) and across some record (not (דייר_ממשיך_מיוחד(@פנייה29,@דנה29,@א29)))

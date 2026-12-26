@@ -1,0 +1,2 @@
+define case1()
+  under "76 May it grant approval for A on that basis alone?" if not (רשאי_המשרד_לאשר_שכירות(@הצעה76,@פנייה76,@דנה76,@א76))

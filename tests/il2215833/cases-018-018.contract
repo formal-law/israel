@@ -1,0 +1,2 @@
+define case1()
+  under "18 Is Dana a special continuing tenant?" if not (דייר_ממשיך_מיוחד(@פנייה18,@דנה18,@א18))

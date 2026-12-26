@@ -1,0 +1,2 @@
+define case1()
+  under "14 Does Eli's death meet the statutory time condition for death?" if עזיבת_הזכאי(@אלי14,@א14,@1)

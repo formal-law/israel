@@ -1,0 +1,2 @@
+define case1()
+  under "65 Is Dana's application timely?" if across some record (בקשה_במועד(@פנייה65,@דנה65,@א65)) and across some record (not (בקשה_במועד(@פנייה65,@דנה65,@א65)))

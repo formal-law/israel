@@ -1,0 +1,2 @@
+define case1()
+  under "79 May the Ministry approve B under §2(c)?" if not (רשאי_לאשר_דירה_אחרת_בשטח_שונה(@הצעה79,@פנייה79,@דנה79,@א79,@ב79))

@@ -1,0 +1,2 @@
+define case1()
+  under "84 Is the statutory consent requirement for approving B that day satisfied?" if across some record (not דרושה_הסכמת_הדייר(@הצעה84,@פנייה84,@דנה84,@א84,@ב84) or הסכמה_בעת_ההחלטה(@דנה84,@הצעה84,@5)) and across some record (not (not דרושה_הסכמת_הדייר(@הצעה84,@פנייה84,@דנה84,@א84,@ב84) or הסכמה_בעת_ההחלטה(@דנה84,@הצעה84,@5)))

@@ -1,0 +1,2 @@
+define case1()
+  under "70 Does §2(a) allow the Ministry to disregard that provision?" if not (רשאי_המשרד_לאשר_שכירות(@הצעה70,@פנייה70,@דנה70,@א70))

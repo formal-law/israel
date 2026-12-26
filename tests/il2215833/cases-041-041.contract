@@ -1,0 +1,2 @@
+define case1()
+  under "41 Does Noa's death meet the family condition?" if across some record (עילת_משפחה(@פנייה41,@1)) and across some record (not (עילת_משפחה(@פנייה41,@1)))

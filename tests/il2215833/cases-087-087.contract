@@ -1,0 +1,2 @@
+define case1()
+  under "87 Is Dana to be treated as an eligible person for §3 of the 1998 Act?" if not (זכאי_לעניין_סעיף_שלוש(@דנה87,@א87,@5))

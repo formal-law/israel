@@ -1,0 +1,2 @@
+define case1()
+  under "26 (disputed) Does Dana satisfy the residence condition?" if not (עילת_מגורים(@פנייה26,@2))

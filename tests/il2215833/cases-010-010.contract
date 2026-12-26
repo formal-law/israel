@@ -1,0 +1,2 @@
+define case1()
+  under "10 Can Dana qualify through Eli?" if not (דייר_ממשיך_מיוחד(@פנייה10,@דנה10,@א10))

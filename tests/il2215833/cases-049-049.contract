@@ -1,0 +1,2 @@
+define case1()
+  under "49 Does Dana meet the family condition at filing?" if across some record (עילת_משפחה(@פנייה49,@3)) and across some record (not (עילת_משפחה(@פנייה49,@3)))

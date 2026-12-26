@@ -1,0 +1,2 @@
+define case1()
+  under "82 Does §2(c) authorize that approval?" if not (רשאי_לאשר_דירה_אחרת_בשטח_שונה(@הצעה82,@פנייה82,@דנה82,@א82,@ב82))

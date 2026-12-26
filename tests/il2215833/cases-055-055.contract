@@ -1,0 +1,2 @@
+define case1()
+  under "55 Is Dana's application timely?" if not (בקשה_במועד(@פנייה55,@דנה55,@א55))

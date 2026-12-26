@@ -1,0 +1,2 @@
+define case1()
+  under "102 Has the Ministry communicated both required elements in time?" if חובת_ההודעה_קוימה(@פנייה102,@דנה102,@5)

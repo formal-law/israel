@@ -1,0 +1,2 @@
+define case1()
+  under "86 Has Dana complied with the application deadline for the alternative flat?" if not (בקשה_במועד(@פנייה86,@דנה86,@א86))

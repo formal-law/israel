@@ -1,0 +1,2 @@
+define case1()
+  under "66 Can the Ministry approve Dan for A under §2(a) on the strength of Noa's death?" if not (רשאי_המשרד_לאשר_שכירות(@הצעה66,@פנייתדן66,@דן66,@א66))
