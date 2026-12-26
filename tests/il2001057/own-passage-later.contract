@@ -1,0 +1,6 @@
+define case1()
+  under "July room paid in two instalments before publication, earlier receipt known to follow passage" if תחולת_החוק_על_דמי_השכירות(@יתרה,@19900801)
+define case2()
+  under "July room paid in two instalments before publication, earlier receipt known to follow passage (2)" if לאחר_קבלת_החוק(@יתרה) and בתקופת_תחולה(@יתרה,@19900612)
+define case3()
+  under "July room paid in two instalments before publication, earlier receipt known to follow passage (3)" if not (בתקופת_תחולה(@יתרה,@19900611))
