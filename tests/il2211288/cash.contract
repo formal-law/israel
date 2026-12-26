@@ -1,0 +1,8 @@
+define case1()
+  under "Early emergency end and later ordinary payment" if כסף_מוגן(@דן,@ראשון,@20240209)
+define case2()
+  under "Early emergency end and later ordinary payment (2)" if not (כסף_מוגן(@דן,@ראשון,@20240210))
+define case3()
+  under "Early emergency end and later ordinary payment (3)" if כסף_מוגן(@דן,@שני,@20240210)
+define case4()
+  under "Early emergency end and later ordinary payment (4)" if not (כסף_מוגן(@דן,@שני,@20240211))

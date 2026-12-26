@@ -1,0 +1,8 @@
+define case1()
+  under "A relative's spouse has an interest in the affected organisation" if איסור_דיון_הצבעה_וטיפול(@גל,@מכרז,@20100101) and חייב_הודעה(@גל,@מכרז,@20100102)
+define case2()
+  under "A relative's spouse has an interest in the affected organisation (2)" if not (איסור_דיון_הצבעה_וטיפול(@גל,@חוזה,@20100101) or חייב_הודעה(@גל,@מכרז,@20100101))
+define case3()
+  under "A relative's spouse has an interest in the affected organisation (3)" if ללא_שכר_או_גמול(@שי,@20100101) and זכאי_להחזר(@שי,@נסיעה,@20100102)
+define case4()
+  under "A relative's spouse has an interest in the affected organisation (4)" if not (זכאי_להחזר(@שי,@לינה,@20100102) or זכאי_להחזר(@גל,@נסיעה,@20100102))

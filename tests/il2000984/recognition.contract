@@ -1,0 +1,6 @@
+define case1()
+  under "Five affiliated settlements bar refusal. Actual recognition still requires the gazette" if not (אין_לסרב(@תנועה,@19550101))
+define case2()
+  under "Five affiliated settlements bar refusal. Actual recognition still requires the gazette (2)" if אין_לסרב(@תנועה,@19550102)
+define case3()
+  under "Five affiliated settlements bar refusal. Actual recognition still requires the gazette (3)" if not (ארצי(@תנועה,@19550102))

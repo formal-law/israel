@@ -1,0 +1,8 @@
+define case1()
+  under "Six members with three and then four votes, then one defect" if חובת_כינוס_מדרישה(@20100101) and חסרות_ישיבות(@20100101)
+define case2()
+  under "Six members with three and then four votes, then one defect (2)" if not (חובת_כינוס_מדרישה(@20100102) or חסרות_ישיבות(@20100102))
+define case3()
+  under "Six members with three and then four votes, then one defect (3)" if מוגנת_מפני_חסר_או_פגם(@20100101) and המועצה_רשאית_להעביר(@שי,@20100102)
+define case4()
+  under "Six members with three and then four votes, then one defect (4)" if not (מוגנת_מפני_חסר_או_פגם(@20100103) or המועצה_רשאית_להעביר(@שי,@20100101))
