@@ -1,0 +1,8 @@
+define case1()
+  under "An heir in Israel needs approved rules and the Fund must also consent" if סוג_עסקה_מוחרג(@פיצוי,@2024010100)
+define case2()
+  under "An heir in Israel needs approved rules and the Fund must also consent (2)" if not (פטור_מסעיף_1_לחוק_היסוד(@פיצוי,@2024010100))
+define case3()
+  under "An heir in Israel needs approved rules and the Fund must also consent (3)" if פטור_מסעיף_1_לחוק_היסוד(@פיצוי,@2024010101)
+define case4()
+  under "An heir in Israel needs approved rules and the Fund must also consent (4)" if across some record (נפקד_או_יורשו_בישראל(@רות,@2024010102)) and across some record (not (נפקד_או_יורשו_בישראל(@רות,@2024010102)))
