@@ -105,6 +105,14 @@ The engine orders numbers and does not validate dates. Omitted closed facts are 
 * **§§7–8.** Book VII of the Mejelle is repealed from commencement. The saving applies
   separately to earlier gifts and undertakings. Case 74 treats later performance of an
   earlier promise as a new gift. The alternative carries the old regime through performance.
+  The converse arises when dispatch precedes commencement, a new undertaking follows
+  and the gift then arrives. This reading dates the gift by the act that initiated it.
+  Dating by completion could change the regime. For performance of the new promise,
+  check prior law at initiation, delivery, release, notice, assent and any other possible
+  vesting dates supplied in הוראות_מיוחדות_להעברה. Use the first date recognized by
+  prior law if completion is still recognized at assessment. These events identify
+  dates to check and leave their legal effect to prior law. A gift already completed
+  before the promise cannot satisfy it.
   מתנה_לשם_קיום identifies the matching gift even if the promise predates the Act.
   קוימה_ההתחייבות reports performance only of undertakings governed by this Act.
   Questions ending in לפי_הדין_החל defer to an outside source for prior law and other
@@ -155,6 +163,25 @@ queries for title and demand. Six differences concern closed lists or event date
 The remaining seven concern date-specific non-consent, assent after failed delivery,
 an omitted duty, [withdrawal before delivery](own-withdrawn.facts) and
 [withdrawal before rejection](own-intervening.facts).
+
+The ninth reading found that an unresolved older gift was being treated as unperformed
+when applying §5 to a later promise. [Earlier dispatch](own-transit.facts) and
+[dispatch at commencement](own-transit-current.facts) differ by one day. The
+[limits](own-transit-limits.facts) cover a waiver, a different recipient and a later
+candidate date. A [paid transaction](own-prior-sale.facts) tests the limits of the
+saving provision. The two checks that use the completion date each name לשם_קיום
+directly. This keeps unrelated prior-law findings out of the engine's replay of
+unsettled answers. All 26 review questions passed after repair.
+
+Before the ninth repair, 81 contracts detected 82 of 100 sampled deletions at
+`8be9d420`. Adding controls for [proof and timing](own-proof.facts), [separate gifts](own-distinct.facts)
+and [the saving provision](own-savings.facts) brought the count to 84 contracts.
+Replaying the 18 missed deletions on identical rules at `195f7a4f` detected 17.
+Every variant ran in both rounds. The sole remaining deletion removed a duplicate
+intent check from §3 at the former line 187. Both routes to נתינה_ללא_תמורה require
+חוק_המתנה_על_נתינה, which requires נתינה_בגדר_החוק, which in turn requires
+כוונת_מתנה. The current draft omits that duplicate. This sample predates the
+§§5 and 8 changes above.
 
 The translated records for 31–32, 34–52 and 72–74 now state the assumption that an
 undertaking “to give” the named asset with no other stated purpose expresses donative
