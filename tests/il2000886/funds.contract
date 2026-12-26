@@ -1,0 +1,4 @@
+define case1()
+  under "Two service attempts through an authorized operator" if not (נתפס_בצו(@חדש,@טל,@מנהלת,@קופה))
+define case2()
+  under "Two service attempts through an authorized operator (2)" if נתפס_בצו(@קודם,@טל,@מנהלת,@קופה)

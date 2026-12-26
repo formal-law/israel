@@ -1,0 +1,8 @@
+define case1()
+  under "Seizure in the debtor's possession and proof of another owner" if not (מכירה_מותרת(@יוסף,@דן,@מס,@אופניים))
+define case2()
+  under "Seizure in the debtor's possession and proof of another owner (2)" if מכירה_מותרת(@יוסף,@דן,@מס,@שעון)
+define case3()
+  under "Two debts, only one still outstanding" if מינוי_כונס(@יוסף,@דן,@מס,@מגרש) and עיקול_זכות_ברישום(@יוסף,@דן,@מס,@מגרש)
+define case4()
+  under "Two debts, only one still outstanding (2)" if not (מינוי_כונס(@יוסף,@דן,@שולם,@מגרש) or עיקול_זכות_ברישום(@יוסף,@דן,@שולם,@מגרש))

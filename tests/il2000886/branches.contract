@@ -1,0 +1,8 @@
+define case1()
+  under "The centre has notified one branch. Only its deposit is caught so far." if נתפס_בצו(@היום,@טל,@בנק,@קצר)
+define case2()
+  under "The centre has notified one branch. Only its deposit is caught so far. (2)" if not (נתפס_בצו(@היום,@טל,@בנק,@ארוך) or צו_מסירה_נפרד(@היום,@טל,@בנק,@ארוך))
+define case3()
+  under "The centre has notified one branch. Only its deposit is caught so far. (3)" if across some record (נתפס_בצו(@היום,@טל,@בנק,@אחר)) and across some record (not (נתפס_בצו(@היום,@טל,@בנק,@אחר)))
+define case4()
+  under "An earlier order served at the centre reaches the second branch as three whole business days finish" if נתפס_בצו(@קודם,@טל,@בנק,@ארוך)

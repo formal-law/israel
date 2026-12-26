@@ -56,3 +56,7 @@
 כן גיל(גל,16)
 לא הורה_או_בגיר_אחראי(דן,בית)
 לא קביעת_אין_חלופה(בית)
+
+# Omitting the age leaves the under-sixteen protection unresolved
+כן נוכח(רון,בית)
+לא הורה_או_בגיר_אחראי(רון,בית)

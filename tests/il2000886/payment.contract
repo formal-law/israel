@@ -1,0 +1,8 @@
+define case1()
+  under "Two orders served on the same holder. The second debt has been paid." if צו_מסירה_נפרד(@ראשון,@דן,@מעסיק,@שכר) and מסירה_בצו_העיקול(@ראשון,@דן,@מעסיק,@שכר) and חייב_למסור_לפקיד(@ראשון,@דן,@מעסיק,@שכר)
+define case2()
+  under "Two orders served on the same holder. The second debt has been paid. (2)" if not (צו_מסירה_נפרד(@שני,@דן,@מעסיק,@שכר) or מסירה_בצו_העיקול(@שני,@דן,@מעסיק,@שכר) or חייב_למסור_לפקיד(@שני,@דן,@מעסיק,@שכר))
+define case3()
+  under "Two orders served on the same holder. The second debt has been paid. (3)" if נתפס_בצו(@שני,@דן,@מעסיק,@שכר)
+define case4()
+  under "A beneficiary without a claim needs the supervisor's direction even after thirty days" if not (צו_מסירה_נפרד(@ראשון,@דן,@מעסיק,@פסנתר))

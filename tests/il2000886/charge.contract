@@ -1,0 +1,6 @@
+define case1()
+  under "A different third party's own charge is due on service of that decision" if ניתן_לעקל_אצל_שלישי(@פקיד,@מעסיק,@חיוב)
+define case2()
+  under "A different third party's own charge is due on service of that decision (2)" if not (ניתן_לעקל_אצל_שלישי(@פקיד,@מעסיק,@מס))
+define case3()
+  under "A future service date supplies no current power against the holder" if not (ניתן_לעקל_אצל_שלישי(@פקיד,@מעסיק,@עתידי))
