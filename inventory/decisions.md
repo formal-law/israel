@@ -83,6 +83,10 @@ including where they differ from a provisional recommendation. These are languag
 | Printing corrections, commencement and postponed repeals | [Corrected texts and later amendments](questions/printing.md) |
 | Who remains eligible, when a permission operates and when time stops | [Relief and taxation](questions/relief.md) |
 | Collective notice, representation and continuing vacancies | [Public and local bodies](questions/towns.md) |
+| Who qualifies for a service and who must pay | [Families and education](questions/pupils.md) |
+| Orders, deadlines and extensions of existing duties | [Justice and public service](questions/remedies.md) |
+| Application to earlier acts and cross-border effects | [Heritage and international relations](questions/relations.md) |
+| Earlier acts, territory and transitional restrictions | [Land use and conduct](questions/jurisdiction.md) |
 
 ## Three comparisons with the preceding rules
 
@@ -248,6 +252,12 @@ These targeted examples cannot estimate accuracy across the lawbook.
 | [Daily meal for pupils](../tests/il2000105/REVIEW.md) | 15 | 1 | 48 | 14 | 7 |
 | [Family courts](../tests/il2000119/REVIEW.md) | 31 | 11 | 36 | 13 | 4 |
 | [Condominium earthquake strengthening](../tests/il2000415/REVIEW.md) | 22 | 7 | 52 | 20 | 3 |
+| [Emergency regulations on jurisdiction and legal assistance](../tests/il2157502/REVIEW.md) | 23 | 2 | 37 | 15 | 3 |
+
+In the emergency regulations, twelve differences cleared. One remaining record lacked
+the offence linked to a conviction. The [review](../tests/il2157502/REVIEW.md#focused-blind-sample)
+explains the two other differences concerning probation and the application of procedural rules
+where another trial is barred.
 
 The condominium replay cleared 17 differences. Two remaining questions concerned a report
 about one owner. Naming the beneficiary gives no list of recipients. The [delivery controls](../tests/il2000415/REVIEW.md#focused-blind-replay)
