@@ -1,0 +1,4 @@
+define case1()
+  under "Both tribunals heard this application on the same day. The final recipient is unknown" if across some record (בקשה_בטיפול(@בק,@ראשון,@20250525)) and across some record (not (בקשה_בטיפול(@בק,@ראשון,@20250525)))
+define case2()
+  under "Both tribunals heard this application on the same day. The final recipient is unknown (2)" if across some record (בקשה_בטיפול(@בק,@שני,@20250525)) and across some record (not (בקשה_בטיפול(@בק,@שני,@20250525)))

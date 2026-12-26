@@ -1,0 +1,8 @@
+define case1()
+  under "Control where tribunal hears then transfers this request away next day" if בקשה_בטיפול(@בק,@ראשון,@20250525) and רשאי_לקבוע_שכר_לתקופת_ההשעיה(@ראשון,@בק,@20250525)
+define case2()
+  under "Control where tribunal hears then transfers this request away next day (2)" if not (בקשה_בטיפול(@בק,@ראשון,@20250526) or רשאי_לאשר_הארכה(@ראשון,@בק,@חודש,@20250528))
+define case3()
+  under "Control where tribunal hears then transfers this request away next day (3)" if רשאי_לאשר_הארכה(@שני,@בק,@חודש,@20250528)
+define case4()
+  under "Control where tribunal hears then transfers this request away next day (4)" if not (רשאי_לקבוע_שכר_לתקופת_ההשעיה(@ראשון,@בק,@20250528))

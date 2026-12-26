@@ -1,0 +1,6 @@
+define case1()
+  under "A replacement keeps the original remaining days after an approved period" if בתקופת_התוספת(@ראשונה,@פ,@20250701) and בתקופת_התוספת(@שנייה,@פ,@20250716)
+define case2()
+  under "A replacement keeps the original remaining days after an approved period (2)" if not (בתקופת_התוספת(@ראשונה,@פ,@20250716))
+define case3()
+  under "A replacement keeps the original remaining days after an approved period (3)" if בתקופת_התוספת(@שנייה,@פ,@20250814) and חריגה_ממשך_ההשעיה(@פ,@20250815)

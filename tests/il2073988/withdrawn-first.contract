@@ -1,0 +1,4 @@
+define case1()
+  under "The original is withdrawn before the replacement is filed" if not (הגשה_תוך_השעיה(@שנייה,@פ,@20250620) or בתקופת_התוספת(@שנייה,@פ,@20250623))
+define case2()
+  under "The original is withdrawn before the replacement is filed (2)" if חריגה_ממשך_ההשעיה(@פ,@20250623)

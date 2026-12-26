@@ -1,0 +1,6 @@
+define case1()
+  under "Replacement pending when employer withdraws original" if not (בתקופת_התוספת(@שנייה,@פ,@20250627))
+define case2()
+  under "Replacement pending when employer withdraws original (2)" if בתקופת_התוספת(@שלישית,@פ,@20250729)
+define case3()
+  under "Replacement pending when employer withdraws original (3)" if חריגה_ממשך_ההשעיה(@פ,@20250730)

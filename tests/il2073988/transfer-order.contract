@@ -1,0 +1,6 @@
+define case1()
+  under "A transfer during the term of a pay-related power changes the current tribunal" if בתקופה_מאושרת(@פ,@20250615)
+define case2()
+  under "A transfer during the term of a pay-related power changes the current tribunal (2)" if not (רשאי_לקבוע_שכר_לתקופת_ההשעיה(@ראשון,@בק,@20250615))
+define case3()
+  under "A transfer during the term of a pay-related power changes the current tribunal (3)" if רשאי_לקבוע_שכר_לתקופת_ההשעיה(@שני,@בק,@20250615)
