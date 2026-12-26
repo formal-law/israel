@@ -1,0 +1,23 @@
+# Written by tools/cases.py from keepers-same-day.facts. Change that file.
+סוג אדם = keeper, owner
+סוג הוצאה = אין
+סוג חוב = אין
+סוג מלון = אין
+סוג נזק = dent, theft
+סוג נכס = bike
+סוג עניין = שמירה, אחריות, תביעה, השבה, פעולה, שיפוי, עכבון, קיזוז
+סוג פיצוי = אין
+סוג פעולה = אין
+סוג תאריך = 20240101, 20240110
+
+# 1,2(c) Damage before return and a theft later on the day of return
+כן מחזיק_כדין(keeper,bike)
+כן מחזיק_בשביל(keeper,bike,owner)
+כן תחילת_השמירה(keeper,bike,20240101)
+כן שימוש_בלי_תמורה(keeper,bike)
+כן מסר(keeper,bike,owner,20240110)
+כן אבדן_או_נזק(dent,bike)
+כן אירע(dent,20240110)
+כן אבדן_או_נזק(theft,bike)
+כן אירע(theft,20240110)
+כן אחרי_ההחזרה(keeper,theft)

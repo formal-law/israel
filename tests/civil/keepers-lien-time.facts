@@ -1,0 +1,20 @@
+## 8,9 A veterinary expense supports a lien only once incurred and still due
+סוג עניין = שמירה, אחריות, תביעה, השבה, פעולה, שיפוי, עכבון, קיזוז
+כן מחזיק_כדין(keeper,horse)
+כן מחזיק_בשביל(keeper,horse,owner)
+כן תחילת_השמירה(keeper,horse,20240101)
+כן הוצאה_סבירה_עקב_שמירה(vet,keeper,horse)
+כן הוצאה_ביום(vet,20240201)
+כן חייב_עקב_שמירה(owner,keeper,bill,horse)
+כן חוב_בשל_הוצאה(bill,vet)
+כן נפרע_חוב(bill,20240202)
+? yes: חייב_לשפות(@owner,@keeper,@vet)
+? no: עכבון(@keeper,@horse,@bill,@20240101)
+? yes: עכבון(@keeper,@horse,@bill,@20240201)
+? no: עכבון(@keeper,@horse,@bill,@20240202)
+
+## 9 A distinct debt begins later
+כן חייב_עקב_שמירה(owner,keeper,fee,horse)
+כן נוצר_חוב(fee,20240202)
+? no: עכבון(@keeper,@horse,@fee,@20240201)
+? yes: עכבון(@keeper,@horse,@fee,@20240202)

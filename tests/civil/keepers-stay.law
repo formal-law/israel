@@ -1,0 +1,41 @@
+# Written by tools/cases.py from keepers-stay.facts. Change that file.
+סוג אדם = host, guest
+סוג הוצאה = אין
+סוג חוב = room
+סוג מלון = inn
+סוג נזק = theft
+סוג נכס = bag, coat, book
+סוג עניין = שמירה, אחריות, תביעה, השבה, פעולה, שיפוי, עכבון, קיזוז
+סוג פיצוי = אין
+סוג פעולה = אין
+סוג תאריך = 20240301, 20240306, 20240305, 20240501, 20240307, 20240601
+
+# 12(a),12(b) Suitcase returned to the guest and taken away
+כן בעלים_של_מלון(host,inn)
+כן ניתן_מקום_לינה(guest,inn,20240301)
+כן תום_האירוח(guest,inn,20240306)
+כן נכס_של(bag,guest)
+כן נמצא_במלון(bag,inn)
+כן תחילת_השמירה(host,bag,20240301)
+כן מחזיק_כדין(host,bag)
+כן מחזיק_בשביל(host,bag,guest)
+כן מסר(host,bag,guest,20240305)
+כן אבדן_או_נזק(theft,bag)
+כן אירע(theft,20240306)
+כן הודיע_בזמן_על_אבדן(guest,host,theft)
+כן חייב_עקב_אירוח(guest,host,room,inn)
+
+# 12(a),12(b) A former guest comes for dinner without lodging
+כן נכס_של(coat,guest)
+כן נמצא_במלון(coat,inn)
+כן תחילת_השמירה(host,coat,20240501)
+
+# 12(b) Another item stays in the guest's room after return
+כן נכס_של(book,guest)
+כן נמצא_במלון(book,inn)
+כן תחילת_השמירה(host,book,20240301)
+כן מסר(host,book,guest,20240305)
+כן נשאר_במלון_אחרי_החזרה(book,inn,20240305)
+
+# 12(b) New lodging does not bring the former stay's property back
+כן ניתן_מקום_לינה(guest,inn,20240601)

@@ -1,0 +1,31 @@
+## 2(d) The cause precedes knowledge but a warning would still prevent the damage
+סוג עניין = שמירה, אחריות, תביעה, השבה, פעולה, שיפוי, עכבון, קיזוז
+כן מחזיק_כדין(keeper,carpet)
+כן מחזיק_בשביל(keeper,carpet,owner)
+כן תחילת_השמירה(keeper,carpet,20240101)
+כן אבדן_או_נזק(mould,carpet)
+כן אירע(mould,20240105)
+כן התממש(mould,20240110)
+כן נודע(keeper,mould,20240107)
+כן יכול_למנוע_אילו_ידע(owner,mould)
+? yes: אחראי(@keeper,@owner,@mould)
+
+## 2(d) Knowledge after the damage
+כן אבדן_או_נזק(stain,carpet)
+כן אירע(stain,20240105)
+כן התממש(stain,20240110)
+כן נודע(keeper,stain,20240111)
+כן יכול_למנוע_אילו_ידע(owner,stain)
+? no: אחראי(@keeper,@owner,@stain)
+
+## 2(d) A timely warning after the cause and before the damage
+כן אבדן_או_נזק(rot,carpet)
+כן אירע(rot,20240105)
+כן התממש(rot,20240110)
+כן נודע(keeper,rot,20240107)
+כן יכול_למנוע_אילו_ידע(owner,rot)
+כן הודיע_בזמן(keeper,owner,rot)
+כן יום_אזהרה(keeper,owner,rot,20240107)
+כן נקט_אמצעים(keeper,owner,rot)
+? yes: הודעה_כדין(@keeper,@owner,@rot)
+? no: אחראי(@keeper,@owner,@rot)

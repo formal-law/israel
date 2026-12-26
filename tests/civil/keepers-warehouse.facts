@@ -1,0 +1,35 @@
+## 3,11 A personal keeper delivers to the court-directed warehouse after refusal
+סוג עניין = שמירה, אחריות, תביעה, השבה, פעולה, שיפוי, עכבון, קיזוז
+כן מחזיק_כדין(keeper,piano)
+כן מחזיק_בשביל(keeper,piano,owner)
+כן תחילת_השמירה(keeper,piano,20240101)
+כן לשמירה_אישית(keeper,piano)
+כן תמורה(keeper,piano)
+כן זכאי_להחזיר(keeper,piano,20240201)
+כן עשה_להחזרה(keeper,piano,owner,20240201)
+כן לא_קיבל(owner,piano,keeper,20240201)
+כן פעל_בתום_לב_לפי_הוראות_בית_המשפט(keeper,piano,20240301)
+כן מסר(keeper,piano,warehouse,20240301)
+כן תחילת_השמירה(warehouse,piano,20240301)
+כן מחזיק_בשביל(warehouse,piano,keeper)
+כן אבדן_או_נזק(scratch,piano)
+כן אירע(scratch,20240302)
+? no: החמרה(@keeper,@piano,@20240301)
+? no: אחראי_כשואל(@keeper,@owner,@piano,@20240302)
+? no: אחראי(@keeper,@owner,@scratch)
+
+## 7,11 Subsequent warehouse negligence during the ordered storage
+כן אבדן_או_נזק(dent,piano)
+כן אירע(dent,20240302)
+כן ברשלנות(dent,warehouse)
+? yes: שומר_משנה(@warehouse,@keeper,@piano,@20240302)
+? yes: אחראי(@warehouse,@owner,@dent)
+? no: אחראי(@keeper,@owner,@dent)
+
+## 11 The keeper's own negligence after the warehouse returns the piano
+כן מסר(warehouse,piano,keeper,20240303)
+כן אבדן_או_נזק(chip,piano)
+כן אירע(chip,20240304)
+כן ברשלנות(chip,keeper)
+? no: פטור_לפי_הוראות(@keeper,@owner,@piano,@20240304)
+? yes: אחראי(@keeper,@owner,@chip)

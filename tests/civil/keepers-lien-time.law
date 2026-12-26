@@ -1,0 +1,25 @@
+# Written by tools/cases.py from keepers-lien-time.facts. Change that file.
+סוג אדם = keeper, owner
+סוג הוצאה = vet
+סוג חוב = bill, fee
+סוג מלון = אין
+סוג נזק = אין
+סוג נכס = horse
+סוג עניין = שמירה, אחריות, תביעה, השבה, פעולה, שיפוי, עכבון, קיזוז
+סוג פיצוי = אין
+סוג פעולה = אין
+סוג תאריך = 20240101, 20240201, 20240202
+
+# 8,9 A veterinary expense supports a lien only once incurred and still due
+כן מחזיק_כדין(keeper,horse)
+כן מחזיק_בשביל(keeper,horse,owner)
+כן תחילת_השמירה(keeper,horse,20240101)
+כן הוצאה_סבירה_עקב_שמירה(vet,keeper,horse)
+כן הוצאה_ביום(vet,20240201)
+כן חייב_עקב_שמירה(owner,keeper,bill,horse)
+כן חוב_בשל_הוצאה(bill,vet)
+כן נפרע_חוב(bill,20240202)
+
+# 9 A distinct debt begins later
+כן חייב_עקב_שמירה(owner,keeper,fee,horse)
+כן נוצר_חוב(fee,20240202)

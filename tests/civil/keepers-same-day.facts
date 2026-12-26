@@ -1,0 +1,14 @@
+## 1,2(c) Damage before return and a theft later on the day of return
+סוג עניין = שמירה, אחריות, תביעה, השבה, פעולה, שיפוי, עכבון, קיזוז
+כן מחזיק_כדין(keeper,bike)
+כן מחזיק_בשביל(keeper,bike,owner)
+כן תחילת_השמירה(keeper,bike,20240101)
+כן שימוש_בלי_תמורה(keeper,bike)
+כן מסר(keeper,bike,owner,20240110)
+כן אבדן_או_נזק(dent,bike)
+כן אירע(dent,20240110)
+כן אבדן_או_נזק(theft,bike)
+כן אירע(theft,20240110)
+כן אחרי_ההחזרה(keeper,theft)
+? yes: אחראי(@keeper,@owner,@dent)
+? no: אחראי(@keeper,@owner,@theft)

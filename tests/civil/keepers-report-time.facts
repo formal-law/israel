@@ -1,0 +1,35 @@
+## 12(d) The guest neither knew nor should have known of the loss
+סוג עניין = שמירה, אחריות, תביעה, השבה, פעולה, שיפוי, עכבון, קיזוז
+כן בעלים_של_מלון(host,inn)
+כן ניתן_מקום_לינה(guest,inn,20240301)
+כן נכס_של(coat,guest)
+כן נמצא_במלון(coat,inn)
+כן תחילת_השמירה(host,coat,20240301)
+כן אבדן_או_נזק(burn,coat)
+כן אירע(burn,20240302)
+כן ברשלנות(burn,host)
+? no: פטור_מלון(@host,@guest,@burn)
+? yes: אחראי(@host,@guest,@burn)
+
+## 12(d) The guest already knows of a second loss, with time left to report
+כן אבדן_או_נזק(tear,coat)
+כן אירע(tear,20240303)
+כן נודע_לאורח(guest,tear,20240303)
+? no: פטור_מלון(@host,@guest,@tear)
+? yes: אחראי(@host,@guest,@tear)
+
+## 12(d) Constructive knowledge came first and the time has elapsed
+כן אבדן_או_נזק(snag,coat)
+כן אירע(snag,20240302)
+כן היה_על_האורח_לדעת(guest,snag,20240302)
+כן נודע_לאורח(guest,snag,20240303)
+כן חלף_זמן_סביר_לדיווח(guest,snag,20240302)
+? yes: פטור_מלון(@host,@guest,@snag)
+? no: אחראי(@host,@guest,@snag)
+
+## 12(d) Whether the reporting interval elapsed remains disputed
+כן אבדן_או_נזק(fade,coat)
+כן אירע(fade,20240302)
+כן נודע_לאורח(guest,fade,20240303)
+משתנה חלף_זמן_סביר_לדיווח(guest,fade,20240303) = elapsed
+? open: אחראי(@host,@guest,@fade)

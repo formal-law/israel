@@ -1,0 +1,4 @@
+define case1()
+  under "1,2(c) Damage before return and a theft later on the day of return" if אחראי(@keeper,@owner,@dent)
+define case2()
+  under "1,2(c) Damage before return and a theft later on the day of return (2)" if not (אחראי(@keeper,@owner,@theft))

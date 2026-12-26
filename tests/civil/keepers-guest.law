@@ -18,6 +18,8 @@
 כן תחילת_השמירה(host,bag,20240101)
 כן אבדן_או_נזק(loss,bag)
 כן אירע(loss,20240102)
+כן נודע_לאורח(guest,loss,20240102)
+כן חלף_זמן_סביר_לדיווח(guest,loss,20240102)
 כן הודיע_בזמן_על_אבדן(witness,host,loss)
 
 # 1,2,12(d) A separate paid storage agreement with the same guest, no report of this loss
@@ -29,6 +31,8 @@
 כן תמורה(host,box)
 כן אבדן_או_נזק(crack,box)
 כן אירע(crack,20240102)
+כן נודע_לאורח(guest,crack,20240102)
+כן חלף_זמן_סביר_לדיווח(guest,crack,20240102)
 כן ברשלנות(crack,host)
 
 # 1,2,12(d) A separate free custody with no negligence and no timely report
@@ -39,6 +43,8 @@
 כן מחזיק_בשביל(host,coat,guest)
 כן אבדן_או_נזק(stain,coat)
 כן אירע(stain,20240102)
+כן נודע_לאורח(guest,stain,20240102)
+כן חלף_זמן_סביר_לדיווח(guest,stain,20240102)
 
 # 1,2,12(d) A separate loan for use and an unforeseeable, unpreventable loss
 כן נמצא_במלון(bike,inn)
@@ -49,5 +55,7 @@
 כן שימוש_בלי_תמורה(host,bike)
 כן אבדן_או_נזק(theft,bike)
 כן אירע(theft,20240102)
+כן נודע_לאורח(guest,theft,20240102)
+כן חלף_זמן_סביר_לדיווח(guest,theft,20240102)
 כן לא_היה_עליו_לחזות(host,theft)
 כן לא_יכול_היה_למנוע(host,theft)

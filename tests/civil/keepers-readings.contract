@@ -1,0 +1,8 @@
+define case1()
+  under "2(b) Incidental custody with an unresolved finding of negligence" if across some record (אחראי(@keeper,@owner,@dent)) and across some record (not (אחראי(@keeper,@owner,@dent)))
+define case2()
+  under "2(d),4 The keeper knew about the defect but a separate finding of negligence is disputed" if across some record (אחראי(@keeper,@owner,@burst)) and across some record (not (אחראי(@keeper,@owner,@burst)))
+define case3()
+  under "2(d) Reasonable efforts did not deliver a warning" if אחראי(@keeper,@owner,@scorch)
+define case4()
+  under "3 A return to the personal keeper does not erase the unauthorized delivery" if אחראי(@keeper,@owner,@illness)

@@ -45,6 +45,8 @@
 כן תחילת_השמירה(host,bag,20240101)
 כן אבדן_או_נזק(loss,bag)
 כן אירע(loss,20240102)
+כן היה_על_האורח_לדעת(guest,loss,20240102)
+כן חלף_זמן_סביר_לדיווח(guest,loss,20240102)
 כן הודיע_בזמן_על_אבדן(guest,manager,loss)
 
 # 12(e) Accommodation at the proprietor's other hotel does not secure a lien here

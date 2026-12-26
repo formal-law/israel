@@ -1,0 +1,8 @@
+define case1()
+  under "2(d) The cause precedes knowledge but a warning would still prevent the damage" if אחראי(@keeper,@owner,@mould)
+define case2()
+  under "2(d) Knowledge after the damage" if not (אחראי(@keeper,@owner,@stain))
+define case3()
+  under "2(d) A timely warning after the cause and before the damage" if הודעה_כדין(@keeper,@owner,@rot)
+define case4()
+  under "2(d) A timely warning after the cause and before the damage (2)" if not (אחראי(@keeper,@owner,@rot))

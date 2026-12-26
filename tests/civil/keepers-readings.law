@@ -1,0 +1,49 @@
+# Written by tools/cases.py from keepers-readings.facts. Change that file.
+סוג אדם = keeper, owner, friend
+סוג הוצאה = אין
+סוג חוב = אין
+סוג מלון = אין
+סוג נזק = dent, burst, scorch, illness
+סוג נכס = car, heater, dog
+סוג עניין = שמירה, אחריות, תביעה, השבה, פעולה, שיפוי, עכבון, קיזוז
+סוג פיצוי = אין
+סוג פעולה = אין
+סוג תאריך = 20240101, 20240105, 20240102, 20240103
+
+# 2(b) Incidental custody with an unresolved finding of negligence
+כן מחזיק_כדין(keeper,car)
+כן מחזיק_בשביל(keeper,car,owner)
+כן תחילת_השמירה(keeper,car,20240101)
+כן תמורה(keeper,car)
+כן שמירה_טפלה(keeper,car)
+כן אבדן_או_נזק(dent,car)
+כן אירע(dent,20240105)
+משתנה ברשלנות(dent,keeper) = fault
+
+# 2(d),4 The keeper knew about the defect but a separate finding of negligence is disputed
+כן מחזיק_כדין(keeper,heater)
+כן מחזיק_בשביל(keeper,heater,owner)
+כן תחילת_השמירה(keeper,heater,20240101)
+כן אבדן_או_נזק(burst,heater)
+כן אירע(burst,20240105)
+כן ממום_קודם(burst,heater,keeper)
+כן נודע(keeper,burst,20240102)
+כן יכול_למנוע_אילו_ידע(owner,burst)
+משתנה ברשלנות(burst,keeper) = negligent
+
+# 2(d) Reasonable efforts did not deliver a warning
+כן אבדן_או_נזק(scorch,heater)
+כן אירע(scorch,20240105)
+כן נודע(keeper,scorch,20240102)
+כן נקט_אמצעים(keeper,owner,scorch)
+כן יכול_למנוע_אילו_ידע(owner,scorch)
+
+# 3 A return to the personal keeper does not erase the unauthorized delivery
+כן מחזיק_כדין(keeper,dog)
+כן מחזיק_בשביל(keeper,dog,owner)
+כן תחילת_השמירה(keeper,dog,20240101)
+כן לשמירה_אישית(keeper,dog)
+כן מסר(keeper,dog,friend,20240102)
+כן מסר(friend,dog,keeper,20240103)
+כן אבדן_או_נזק(illness,dog)
+כן אירע(illness,20240105)

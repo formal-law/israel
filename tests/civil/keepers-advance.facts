@@ -1,0 +1,43 @@
+## 12(c) A guest gives advance notice of a watch and receives no demand
+סוג עניין = שמירה, אחריות, תביעה, השבה, פעולה, שיפוי, עכבון, קיזוז
+כן בעלים_של_מלון(host,inn)
+כן ניתן_מקום_לינה(guest,inn,20240301)
+כן נכס_של(watch,guest)
+כן חפץ_ערך(watch)
+כן נמצא_במלון(watch,inn)
+כן תחילת_השמירה(host,watch,20240301)
+כן הודיע_על_חפץ(guest,watch,host,20240228)
+כן אבדן_או_נזק(theft,watch)
+כן אירע(theft,20240302)
+כן הודיע_בזמן_על_אבדן(guest,host,theft)
+? no: שומר_שכר(@host,@watch,@20240228)
+? yes: שומר_שכר(@host,@watch,@20240301)
+? yes: אחראי(@host,@guest,@theft)
+
+## 12(c) The hotel demands a deposit in advance and receives only disclosure on arrival
+כן נכס_של(ring,guest)
+כן חפץ_ערך(ring)
+כן נמצא_במלון(ring,inn)
+כן תחילת_השמירה(host,ring,20240301)
+כן דרש_למסור(host,ring,guest,20240228)
+כן הודיע_על_חפץ(guest,ring,host,20240301)
+כן מסר(guest,ring,host,20240302)
+? no: שומר_שכר(@host,@ring,@20240301)
+? yes: שומר_שכר(@host,@ring,@20240302)
+
+## 12(c) The hotel already took the necklace into custody before arrival
+כן נכס_של(necklace,guest)
+כן חפץ_ערך(necklace)
+כן נמצא_במלון(necklace,inn)
+כן תחילת_השמירה(host,necklace,20240228)
+כן דרש_למסור(host,necklace,guest,20240228)
+כן הודיע_על_חפץ(guest,necklace,host,20240228)
+כן מסר(guest,necklace,host,20240228)
+? no: דין_מלון(@host,@necklace,@guest,@20240228)
+? yes: דין_מלון(@host,@necklace,@guest,@20240301)
+
+## 12(c) A disclosure from the prior stay cannot cover the guest's later visit
+כן תום_האירוח(guest,inn,20240303)
+כן ניתן_מקום_לינה(guest,inn,20240401)
+? no: דין_מלון(@host,@watch,@guest,@20240401)
+? yes: אורח_במלון(@guest,@inn,@20240401)
