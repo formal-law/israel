@@ -1,0 +1,8 @@
+define case1()
+  under "A movable given before the manpower placement. Coverage differs with the existence of a pledge" if מימוש_אסור(@מימושא,@א,@מפעל) and not קבלה_אסורה(@קבלהא,@א,@מפעל)
+define case2()
+  under "A movable given before the manpower placement. Coverage differs with the existence of a pledge (2)" if not (אסור_לממש(@שתיים,@א,@מפעל,@2))
+define case3()
+  under "A movable given before the manpower placement. Coverage differs with the existence of a pledge (3)" if across some record (אסור_לממש(@שלוש,@א,@מפעל,@2)) and across some record (not (אסור_לממש(@שלוש,@א,@מפעל,@2)))
+define case4()
+  under "A movable given before the manpower placement. Coverage differs with the existence of a pledge (4)" if not (אסור_לממש(@אחת,@א,@מפעל,@1) or אסור_לממש(@אחת,@א,@זר,@3))
