@@ -1,0 +1,4 @@
+define case1()
+  under "Both names must be explicit and clear on a dual display" if הצגה_תקינה(@גל,@כפול,@1985123100) and חובת_הצגת_מחיר(@גל,@יחיד,@1985123100)
+define case2()
+  under "Both names must be explicit and clear on a dual display (2)" if not (הצגה_תקינה(@גל,@יחיד,@1985123100) or הצגה_תקינה(@גל,@לבד,@1985123100))

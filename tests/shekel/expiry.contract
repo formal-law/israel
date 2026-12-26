@@ -1,0 +1,8 @@
+define case1()
+  under "Partial expiry with approval, then approval too late on another order" if רשאי_לקבוע_פקיעה_בצו(@שר_האוצר,@אחד,@1985123101)
+define case2()
+  under "Partial expiry with approval, then approval too late on another order (2)" if not (רשאי_לקבוע_פקיעה_בצו(@שר_האוצר,@שניים,@1985123100))
+define case3()
+  under "Partial expiry with approval, then approval too late on another order (3)" if אין_חובה_לכבד(@בנק,@חדש,@1986010100) and אין_חובה_לכבד(@בנק,@ישן,@1986010101)
+define case4()
+  under "Partial expiry with approval, then approval too late on another order (4)" if not (אין_חובה_לכבד(@בנק,@חדש,@1986010101))
