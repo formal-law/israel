@@ -26,8 +26,8 @@ DAY = re.compile(r"(תאריך|יום|מועד)")
 CASE = re.compile(r"(מקרה|תיק)$")
 PASSED = re.compile(r"(^|_)(חלפו?|עברו?|תוך|בתוך|תום|בתום|טרם|לפני|אחרי|לאחר|במועד|בזמן|מועד|איחר|שנים|חודשים|ימים)(_|$)")
 SIGNS = {
-    "case": "facts about an anonymous case. The rules cannot tell two people, things or events of one case apart",
-    "undated": "no fact has a day, so nothing can be too early, too late or over",
+    "case": "a fact uses a case or file type. Check whether it distinguishes people, objects and events within the same case",
+    "undated": "no input type name matched the survey date pattern. Check for timestamps, numeric dates, tax years and elapsed periods",
     "passed": "a fact without a day whose name speaks of time: a period has passed, a notice was in time",
     "or": "a fact with “or” in its name. The law may use the two sides apart",
     "always": "a conclusion without a day rests on a dated fact. It may hold before the fact and never end",

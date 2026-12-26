@@ -204,6 +204,28 @@ All 43 replay questions matched the revised drafts’ stated readings. The repla
 
 Keep the original event date for deadlines. Ask again one instant later without performance. Complete only one duty for one recipient and check what remains outstanding.
 
+### Who receives a conflict notice after a change of chair?
+
+[Commemoration §9(d)](../publications/2025-01-29-3362-0256/files/חוק-להנצחת-זכרו-של-מרן-הרב-עובדיה-יוסף/text.he.txt#L129) and [Public Libraries §12(d)](../publications/2024-07-29-3269-1162/files/חוק-הספריות-הציבוריות/text.he.txt#L175) require a member who learns of a possible conflict to notify the chair as soon as possible. The chair must notify the minister. Neither provision expressly fixes the relevant role at discovery or delivery. Commemoration §6(e) also gives the deputy all the chair’s functions during an absence.
+
+A member learns of a risk, becomes chair without a break in service and informs the minister. In the [commemoration draft](../tests/il2228204/notice.facts) this discharges the duty. The [libraries draft](../tests/il2221520/disclosure.facts) initially fixed the recipient at discovery, leaving notice to the chair outstanding. The revised draft recognizes delivery to the minister.
+
+Both drafts now provisionally start the duty at discovery and use the role at delivery during uninterrupted service. This avoids directing notice to oneself. A promotion cannot restart the clock or undo a completed notice. No lawyer has reviewed this choice.
+
+[Women’s employment incentives §6(b)](../publications/2020-12-24-2886-0236/files/חוק-לעידוד-של-שילוב-וקידום-של-נשים-בעבודה-ושל-התאמת-מקומות-עבודה-לנשים/text.he.txt#L117) concerns a matter under discussion or handled by the member. It names only the chairwoman. Leave her own case open pending authority for another recipient.
+
+### Six survey flags for missing dates
+
+The survey checks input type names for three date terms and misses timing in all six drafts.
+This was a model review of rules, notes and controls, without an engine run or legal review.
+
+- **il2000634 · Patients' rights.** The rules use timestamps for [commencement](../tests/il2000634/dates.facts), while [proxy suspension and expiry](../tests/il2000634/proxy.facts) depend on supplied hours since notice and completed months since issue.
+- **il2000097 · Child return.** The draft timestamps [appointments](../tests/il2000097/appointment.facts) and compares removal and filing dates, but the [day 42 request for reasons](../tests/il2000097/return.facts) uses supplied elapsed days.
+- **il2000483 · Optometry.** The draft orders receipt and action by timestamp, while [cancellation for unpaid fees](../tests/il2000483/fees.facts) distinguishes days 15 and 16 using a separate elapsed count.
+- **il2001236 · Community rehabilitation.** A generic numeric value records [commencement and the 2024 terminology change](../tests/il2001236/il2001236.facts), while [appeal filing and hearing deadlines](../tests/il2001236/appeal.facts) use separate supplied intervals of 45 and 60 days.
+- **il2001420 · Tax adjustments.** Tax years and a query date distinguish [accruals before and from 1 October 1982](../tests/il2001420/transition.facts), but the receipt fact itself has no date.
+- **il2000784 · Neglected buildings.** The rules track [ownership by tax year](../tests/il2000784/tax.facts) and check [72 hours for delivery and display](../tests/il2000784/il2000784.facts) independently using supplied durations without reconstructing the event dates.
+
 ### Earlier events and later decisions
 
 A language model varied the linked controls and ran 119 engine questions across 20 records in

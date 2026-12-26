@@ -13,9 +13,10 @@ first, then the [language manual](../hereby/docs/books.md) and [what the languag
 `python3 -B tools/survey.py` counts signs of the usual faults, and `survey.py LAW` shows them for one law.
 
 * The initial survey counted about 199,000 facts and 104,000 rules across 1,088 laws.
-* 487 laws recorded no day at all. In them nothing can come too late or be over.
-* 335 laws had facts about an anonymous “case” or “file”. Two people or two things of one case cannot be told apart. Some of these laws
-  got a “case” with links from it to people and things. That is the same fault with more words.
+* In 487 laws no input type matched the date pattern. Check how the draft handles dates and durations.
+  The survey can miss [numeric dates, timestamps and tax years](inventory/decisions.md#six-survey-flags-for-missing-dates).
+* In 335 laws a fact referred to a “case” or “file”. Test whether two people, objects or events in one file can have
+  different outcomes. A link to a person cannot help if the decisive fact still applies to everyone in the file.
 * **Tests that pass say little.** They were written with the rules by the same model. In a sample of 45 laws,
   one part of a rule at a time was taken out, and the tests noticed one time in five.
   `python3 -B tools/weaken.py LAW` tries this on a law.
