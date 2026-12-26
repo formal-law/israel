@@ -1,0 +1,2 @@
+define case1()
+  under "21 (disputed) May Ron charge 1 January to his sick leave under this Act?" if זכאי_לזקוף_בגין(@העדר21,@2015,@20150101,@1)

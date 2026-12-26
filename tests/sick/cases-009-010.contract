@@ -1,0 +1,4 @@
+define case1()
+  under "9 May Tal charge 22 July to his sick leave under this Act?" if not (זכאי_לזקוף(@טל9,@מעסיק9,@2014,@20140722,@1))
+define case2()
+  under "10 May Tal charge 22 July to his sick leave under this Act?" if across some record (זכאי_לזקוף_בגין(@העדר10,@2014,@20140722,@1)) and across some record (not (זכאי_לזקוף_בגין(@העדר10,@2014,@20140722,@1)))

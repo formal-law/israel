@@ -1,0 +1,4 @@
+define case1()
+  under "1 Does this version entitle Eli to charge 14 July to his sick leave?" if not (זכאי_לזקוף_בגין(@העדר1,@2014,@20140714,@1))
+define case2()
+  under "2 Does this version entitle Eli to charge 15 July to his sick leave?" if זכאי_לזקוף_בגין(@העדר2,@2014,@20140715,@1)

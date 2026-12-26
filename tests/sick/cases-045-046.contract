@@ -1,0 +1,4 @@
+define case1()
+  under "45 Does this Act place responsibility for implementation on the Minister of Labour and Welfare?" if ממונה_על_הביצוע(@שר_העבודה_והרווחה,@20141006)
+define case2()
+  under "46 Does this Act place responsibility for implementation on the approving committee?" if not (ממונה_על_הביצוע(@ועדת_העבודה_הרווחה_והבריאות_של_הכנסת,@20141006))

@@ -1,0 +1,2 @@
+define case1()
+  under "44 May Sami charge 5 October to his sick leave under this Act?" if not (זכאי_לזקוף_בגין(@העדר44,@2014,@20141005,@1))

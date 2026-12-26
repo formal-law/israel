@@ -1,0 +1,2 @@
+define case1()
+  under "31 Did the Minister fulfil the rulemaking duty under this Act?" if not some n:נושא (נותר_להסדיר(@שר_העבודה_והרווחה,n,@20140903))

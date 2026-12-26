@@ -1,0 +1,4 @@
+define case1()
+  under "38 Does Yossi retain his contractual right to 25 September off despite the statutory limit?" if זכות_נשמרת(@יוסי38,@יום_שמיני38,@20140925)
+define case2()
+  under "39 Does Yossi retain his right under the other law to 25 September off despite the limit in this Act?" if זכות_נשמרת(@יוסי39,@יום_שמיני39,@20140925)

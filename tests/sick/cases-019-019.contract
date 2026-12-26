@@ -1,0 +1,2 @@
+define case1()
+  under "19 May Gil also charge the examination day under this Act?" if not (זכאי_לזקוף_בגין(@העדר19ב,@2014,@20140804,@1))

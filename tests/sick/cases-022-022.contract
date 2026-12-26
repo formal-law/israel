@@ -1,0 +1,2 @@
+define case1()
+  under "22 May Oren charge 28 August to his sick leave under this Act?" if זכאי_לזקוף_בגין(@העדר22,@2014,@20140828,@1)

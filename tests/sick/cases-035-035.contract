@@ -1,0 +1,2 @@
+define case1()
+  under "35 Did the Minister cover all the subjects required by this Act?" if not (not some n:נושא (נותר_להסדיר(@שר_העבודה_והרווחה,n,@20140903)))

@@ -1,0 +1,4 @@
+define case1()
+  under "3 May Yoav charge 20 July to his sick leave under this Act?" if זכאי_לזקוף_בגין(@העדר3,@2014,@20140720,@1)
+define case2()
+  under "4 May Yoav charge 20 July to his sick leave under this Act?" if not (זכאי_לזקוף_בגין(@העדר4,@2014,@20140720,@1))

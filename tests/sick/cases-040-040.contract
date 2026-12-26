@@ -1,0 +1,2 @@
+define case1()
+  under "40 Does section 1 itself entitle Yossi to charge that eighth day to his sick leave?" if not (זכאי_לזקוף_בגין(@העדר40,@2014,@20140925,@1))
