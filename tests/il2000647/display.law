@@ -1,0 +1,36 @@
+# Written by tools/cases.py from display.facts. Change that file.
+סוג אדם = dan, tal, ari
+סוג דקות = 1140, 719, 720, 1159, 1160
+סוג הודעה = אין
+סוג הצגה = shop, next
+סוג חלק = a, b
+סוג חקירה = אין
+סוג ישוב = town
+סוג עסק = first, other
+סוג תאריך = 20240422, 20240429
+סוג תקנות = אין
+
+# Local clock in minutes. Opening at noon and ending twenty minutes after sunset
+כן מועדי_החג(town,20240422,20240429,1140)
+
+# A public display in one part and an exempt display next door
+כן בתחום(a,town,20240429)
+כן בתחום(b,town,20240429)
+לא רוב_התושבים_אינם_יהודים(town,20240429)
+לא רוב_חברי_המועצה_אינם_יהודים(town,20240429)
+לא רוב_תושבי_החלק_אינם_יהודים(a,20240429)
+לא רוב_עסקי_החלק_אינם_של_יהודים(a,20240429)
+כן רוב_עסקי_החלק_אינם_של_יהודים(b,20240429)
+לא ישוב_שיתופי(town,20240429)
+כן פרטי_התצוגה(shop,first,לחם,a,20240429,1159)
+כן פרטי_התצוגה(next,other,לחם,b,20240429,1159)
+כן בעל_עסק(dan,first,20240429)
+כן בעל_עסק(dan,other,20240429)
+לא בעל_עסק(tal,first,20240429)
+כן בפומבי(shop)
+כן בפומבי(next)
+כן לשם(shop,מכירה)
+כן לשם(next,צריכה)
+כן הציג(dan,shop)
+כן הציג(dan,next)
+כן הציג(tal,shop)

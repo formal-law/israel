@@ -1,0 +1,6 @@
+define case1()
+  under "A statute whose fourth anniversary preceded publication of amendment 2" if בתוקף_מכוח_התגברות(@מכסה,@מוקדם,@1998031100)
+define case2()
+  under "A statute whose fourth anniversary preceded publication of amendment 2 (2)" if not (בתוקף_מכוח_התגברות(@מכסה,@מוקדם,@1998031200))
+define case3()
+  under "A statute whose fourth anniversary preceded publication of amendment 2 (3)" if across some record (בתוקף_מכוח_התגברות(@מכסה,@מוקדם,@1998031900)) and across some record (not (בתוקף_מכוח_התגברות(@מכסה,@מוקדם,@1998031900)))
