@@ -1,0 +1,6 @@
+define case1()
+  under "A second danger becomes immediate after an earlier alert" if רואים_כאילו_הושיט_עזרה(@שיחה,@יעל,@עשן,@1)
+define case2()
+  under "A second danger becomes immediate after an earlier alert (2)" if חלה_חובת_עזרה(@יעל,@דן,@מחנק,@2)
+define case3()
+  under "A second danger becomes immediate after an earlier alert (3)" if דינו_קנס(@יעל,@מחנק,@2)
