@@ -28,6 +28,8 @@
 כן הורכבה_דלת(תא,א,5)
 כן הותקן_מנגנון(ידית,תא,5)
 כן פורק_מנגנון(ידית,תא,6)
+# No warning for a broken handle on day 3 or for an absent door on day 4, even with capability then unknown.
+לא מאפשר_פתיחה_מבפנים(ידית,תא,א,3)
 
 # A fitting between transfer and dismantling blocks the inference of earlier installation
 כן מיתקן_סגור(תיבה,1)

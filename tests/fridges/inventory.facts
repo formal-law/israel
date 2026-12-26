@@ -11,6 +11,12 @@
 ? yes: חסר_תיעוד_דלת(@תא,@1)
 ? no: דלת_מורכבת(@תא,@ימין,@1)
 
+## An open cooling rack needs no refrigerator door inventory
+לא מיתקן_סגור(מדף,1)
+כן משמש_להחסנה(מדף,1)
+כן ההחסנה_לשם_קירור(מדף,1)
+? no: חסר_תיעוד_דלת(@מדף,@1)
+
 ## Varying the initial fitting distinguishes uncertainty from an empty inventory
 כן מיתקן_סגור(ארון,1)
 כן משמש_להחסנה(ארון,1)

@@ -19,6 +19,10 @@ Both readers checked the same text and rules. The first replay matched all 56 ex
 
 SHA-256 before and after both readings matched the text `5245d5587fb03763bf6889d2e3db0c8aa0836a1b9993029ca7ebc07721e2c651` and rules `8b9dca590c58197880ed17773475354430dfcc4956d7ce62d52a6c1690c5c290`.
 
+## Deletion checks
+
+At `0f082640`, seed 42 selected 100 of 126 possible single deletions. The 57 records detected 95 and missed five. We added controls for a rack outside §1, the installation warning with an incapable release or an absent door, whether an installed release qualifies while the door is off, and a fine selected without imprisonment. Replaying only the five misses on the same rules and 57 expanded records detected all five. Both runs had zero invalid variants. The remaining 26 deletions were outside the sample.
+
 ## Reading and limits
 
 * **§1.** Test enclosure by construction. Briefly opening a door does not change it. Actual storage for cooling or an assigned function of storage for cooling suffices. A newly manufactured or unplugged unit can retain that function. If it has been converted, assess the new function. Whether a stripped cabinet still qualifies as enclosed needs a finding.
