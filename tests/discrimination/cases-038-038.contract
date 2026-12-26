@@ -1,0 +1,2 @@
+define case1()
+  under "38 Is the denial at the open garden prohibited?" if הפרת_איסור_הפליה(@מפעיל38,@סירוב_ציבורי38)

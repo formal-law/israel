@@ -1,0 +1,4 @@
+define case1()
+  under "128 Is a section 3 violation presumed?" if חזקת_הפליה(@שלב128,@עושה128,@פעולה128)
+define case2()
+  under "129 Is a section 3 violation presumed?" if חזקת_הפליה(@שלב129,@עושה129,@פעולה129)

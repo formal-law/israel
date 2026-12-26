@@ -1,0 +1,2 @@
+define case1()
+  under "37 Is the denial at the private garden prohibited as denial of entry to a public place?" if not (הפרת_איסור_הפליה(@מפעיל37,@סירוב_פרטי37))

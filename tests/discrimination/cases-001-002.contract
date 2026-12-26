@@ -1,0 +1,4 @@
+define case1()
+  under "1 Does this consolidation govern that refusal?" if not (במסגרת_הנוסח(@סירוב1))
+define case2()
+  under "2 Does this consolidation prohibit that refusal?" if הפרת_איסור_הפליה(@מוכר2,@סירוב2)

@@ -1,0 +1,4 @@
+define case1()
+  under "39 Is this prohibited discrimination in supplying a public service?" if הפרת_איסור_הפליה(@חברה39,@סירוב39)
+define case2()
+  under "40 Is this prohibited discrimination in supplying a public service?" if not (הפרת_איסור_הפליה(@חברה40,@סירוב40))

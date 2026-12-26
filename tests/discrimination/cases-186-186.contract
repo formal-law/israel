@@ -1,0 +1,2 @@
+define case1()
+  under "186 May it hear the matter behind closed doors?" if רשאי_לדון_בדלתיים_סגורות(@דיון186)

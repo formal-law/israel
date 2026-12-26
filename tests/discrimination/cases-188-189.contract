@@ -1,0 +1,4 @@
+define case1()
+  under "188 Does that satisfy section 10(a)?" if not (רשאי_לדון_בדלתיים_סגורות(@דיון188) and not חסרים_נימוקים_להחלטה(@דיון188))
+define case2()
+  under "189 Does section 10(a) authorize closure on this ground?" if not (רשאי_לדון_בדלתיים_סגורות(@דיון189))

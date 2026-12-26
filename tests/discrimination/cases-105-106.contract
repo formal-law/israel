@@ -1,0 +1,4 @@
+define case1()
+  under "105 Does publishing the notice violate the Act?" if מודעה_אסורה(@עושה105,@מודעה105)
+define case2()
+  under "106 Is the publication alone a civil tort here?" if עוולה_אזרחית(@עושה106,@מודעה106)

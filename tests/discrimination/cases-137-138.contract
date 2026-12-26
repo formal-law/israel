@@ -1,0 +1,4 @@
+define case1()
+  under "137 Is a section 3 violation presumed?" if not (חזקת_הפליה(@תיק137,@מפעיל137,@פעולה137))
+define case2()
+  under "138 (disputed) Does the difference in credit terms alone defeat the selective condition presumption?" if not (not חזקת_הפליה(@תיק138,@מוכר138,@פעולה138))

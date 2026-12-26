@@ -1,0 +1,4 @@
+define case1()
+  under "43 Is insurance covered as a public service?" if שירות_ציבורי(@פוליסה43)
+define case2()
+  under "44 Is the commentary itself within the financial services definition?" if not (שירותים_פיננסיים(@פרשנות_בורסה44))

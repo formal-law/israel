@@ -1,0 +1,6 @@
+define case1()
+  under "94 Is that separation excepted?" if סייג_הפרדה(@פעולה94)
+define case2()
+  under "95 Is that separation excepted?" if not (סייג_הפרדה(@פעולה95))
+define case3()
+  under "96 Is that separation excepted?" if not (סייג_הפרדה(@פעולה96))

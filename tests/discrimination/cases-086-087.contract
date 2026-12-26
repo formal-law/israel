@@ -1,0 +1,4 @@
+define case1()
+  under "86 Is the distinction prohibited?" if not (הפליה_אסורה(@פעולה86))
+define case2()
+  under "87 Is the distinction prohibited?" if not (הפליה_אסורה(@פעולה87))

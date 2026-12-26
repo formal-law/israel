@@ -1,0 +1,4 @@
+define case1()
+  under "76 Is the volunteer within the occupation requirement?" if עוסק_בהיצע(@עושה76,@היצע76,@20180701)
+define case2()
+  under "77 Is the volunteer within the occupation requirement?" if עוסק_בהיצע(@עושה77,@היצע77,@20180701)

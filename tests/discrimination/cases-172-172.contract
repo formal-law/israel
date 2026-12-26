@@ -1,0 +1,2 @@
+define case1()
+  under "172 Is the statutory fine for the morning violation NIS 4,000?" if סכום_כפל_הקנס(@מוכרספרים172,@מודעה172,@4000)

@@ -1,0 +1,4 @@
+define case1()
+  under "152 May the court allow that corporation to be heard in writing only?" if רשאי_לאפשר_לתאגיד_להשמיע_דברו(@ארגון152,@תיקנור152)
+define case2()
+  under "154 (disputed) May the court nevertheless hear that corporation under section 7(b)?" if רשאי_לאפשר_לתאגיד_להשמיע_דברו(@ארגון154,@תיקנור154)

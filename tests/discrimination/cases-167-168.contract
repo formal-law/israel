@@ -1,0 +1,4 @@
+define case1()
+  under "167 Will she also be liable under section 8?" if across some record (אחריות_נוספת(@מנהלת167,@חברה167,@סירוב167,@20180701)) and across some record (not (אחריות_נוספת(@מנהלת167,@חברה167,@סירוב167,@20180701)))
+define case2()
+  under "168 Is she also liable under section 8?" if אחריות_נוספת(@מנהלת168,@חברה168,@סירוב168,@20180701)

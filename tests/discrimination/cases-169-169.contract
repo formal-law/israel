@@ -1,0 +1,2 @@
+define case1()
+  under "169 Does Rina's proof protect Avi from liability for Tuesday?" if not (הגנת_נושא_משרה(@אבי169,@חברה169,@סירובשלישי169,@20180703))

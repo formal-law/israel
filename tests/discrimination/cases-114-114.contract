@@ -1,0 +1,2 @@
+define case1()
+  under "114 May the court award NIS 60,001 under the no-proof provision?" if not (רשאי_לפסוק_ללא_הוכחת_נזק(@עושה114,@פעולה114,@20180716,@60001))

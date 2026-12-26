@@ -1,0 +1,4 @@
+define case1()
+  under "190 Do sections 68(d), 70(a) and 70(f) of the Courts Law apply by this Act?" if תחולת_הוראות_חוק_בתי_המשפט(@דיון190)
+define case2()
+  under "191 Do sections 68(d), 70(a) and 70(f) of the Courts Law apply by section 10(b) yet?" if not (תחולת_הוראות_חוק_בתי_המשפט(@דיון191))

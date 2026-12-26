@@ -1,0 +1,6 @@
+define case1()
+  under "34 Does the prohibition reach that service after admission?" if הפרת_איסור_הפליה(@מפעיל34,@סירוב34)
+define case2()
+  under "35 Is that supply itself covered as a public service?" if not (שירות_ציבורי(@אחסון_מטען35))
+define case3()
+  under "36 Is the workshop covered even if it is outside every example of a public place?" if מקום_ציבורי(@סדנת_אופניים36)

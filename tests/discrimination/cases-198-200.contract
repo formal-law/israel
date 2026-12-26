@@ -1,0 +1,6 @@
+define case1()
+  under "198 Is the breach also treated as a tort under this Act?" if עוולה_אזרחית(@מטפל198,@הפרה198)
+define case2()
+  under "199 Is the breach also treated as a tort here by the amendment?" if not (עוולה_מכוח_חוק_זכויות_החולה(@מטפל199,@הפרה199))
+define case3()
+  under "200 Does this alone trigger the advertising fine?" if not (כפל_קנס_61א1(@מטפל200,@הפרה200))

@@ -1,0 +1,2 @@
+define case1()
+  under "143 Does the presumption still stand after the records are evaluated?" if across some record (חזקת_הפליה(@תיק143,@מוכר143,@פעולה143)) and across some record (not (חזקת_הפליה(@תיק143,@מוכר143,@פעולה143)))

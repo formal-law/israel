@@ -1,0 +1,2 @@
+define case1()
+  under "148 May it bring Noor's claim under section 7?" if תאגיד_רשאי_לתבוע(@ארגון148,@תיקנור148)

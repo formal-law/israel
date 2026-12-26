@@ -1,0 +1,4 @@
+define case1()
+  under "30 Does this Act direct the issue to Chapter E1 of the Equal Rights for Persons with Disabilities Law, 1998?" if הפניה_לחוק_שוויון_זכויות(@סירוב30)
+define case2()
+  under "31 Does disability alone appear among the grounds listed in section 3(a)?" if not (עילה_כללית(@טעם31))

@@ -1,0 +1,4 @@
+define case1()
+  under "165 Is she also liable under section 8?" if אחריות_נוספת(@מנהלת165,@חברה165,@סירוב165,@20180701)
+define case2()
+  under "166 Is she also liable under section 8?" if אחריות_נוספת(@מנהלת166,@חברה166,@סירוב166,@20180701)

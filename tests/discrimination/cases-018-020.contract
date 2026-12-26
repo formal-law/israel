@@ -1,0 +1,6 @@
+define case1()
+  under "18 Is the refusal prohibited as marital status discrimination?" if מעמד_אישי(@טעם18) and הפליה_אסורה_מחמת(@סירוב18,@טעם18)
+define case2()
+  under "19 Is the refusal prohibited as marital status discrimination?" if מעמד_אישי(@טעם19) and הפליה_אסורה_מחמת(@סירוב19,@טעם19)
+define case3()
+  under "20 Is engagement itself a protected marital status?" if not (מעמד_אישי(@אירוסין20))

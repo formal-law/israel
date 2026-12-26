@@ -1,0 +1,4 @@
+define case1()
+  under "175 Does the same-day prior conviction meet the timing condition?" if הרשעה_קודמת_לביצוע(@נאשם175,@קודם175,@מעשה175)
+define case2()
+  under "176 Does the same-day prior conviction meet the timing condition?" if not (הרשעה_קודמת_לביצוע(@נאשם176,@קודם176,@מעשה176))

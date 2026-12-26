@@ -1,0 +1,4 @@
+define case1()
+  under "32 Is this a public place under the Act?" if not (מקום_ציבורי(@פנסיון32))
+define case2()
+  under "33 Is this a public place under the Act?" if מקום_ציבורי(@פנסיון33)

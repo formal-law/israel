@@ -1,0 +1,4 @@
+define case1()
+  under "68 Does the absence of an admission charge remove the prohibition?" if not (not הפרת_איסור_הפליה(@עושה68,@פעולה68))
+define case2()
+  under "69 Is the refusal prohibited?" if הפרת_איסור_הפליה(@עושה69,@פעולה69)

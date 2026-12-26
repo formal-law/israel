@@ -1,0 +1,4 @@
+define case1()
+  under "97 Is that separation excepted?" if across some record (סייג_הפרדה(@פעולה97)) and across some record (not (סייג_הפרדה(@פעולה97)))
+define case2()
+  under "98 Is that separation excepted?" if סייג_הפרדה(@פעולה98)

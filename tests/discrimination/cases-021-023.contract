@@ -1,0 +1,6 @@
+define case1()
+  under "21 Is the refusal prohibited?" if הפרת_איסור_הפליה(@מפעיל21,@סירוב21)
+define case2()
+  under "22 Is the refusal prohibited?" if הפרת_איסור_הפליה(@מפעיל22,@סירוב22)
+define case3()
+  under "23 Does the uniform or emblem ground apply?" if not (עילה_כללית(@שוטר_בחופשה23))

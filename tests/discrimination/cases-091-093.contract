@@ -1,0 +1,6 @@
+define case1()
+  under "91 Does the organization exception apply?" if not (סייג_קבוצה(@פעולה91))
+define case2()
+  under "92 Does the club exception apply?" if not (סייג_קבוצה(@פעולה92))
+define case3()
+  under "93 Does the organization exception apply?" if across some record (סייג_קבוצה(@פעולה93)) and across some record (not (סייג_קבוצה(@פעולה93)))

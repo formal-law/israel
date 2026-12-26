@@ -1,0 +1,4 @@
+define case1()
+  under "107 Is the refusal alone a civil tort here?" if עוולה_אזרחית(@עושה107,@פעולה107)
+define case2()
+  under "108 Is the omission a civil tort here?" if עוולה_אזרחית(@עושה108,@פעולה108)

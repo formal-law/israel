@@ -1,0 +1,6 @@
+define case1()
+  under "194 Does this Act diminish that enactment's force?" if not (not נשמר_תוקף_חיקוק_אחר_האוסר_הפליה(@20180701))
+define case2()
+  under "195 Does this Act diminish that enactment's force?" if not (not נשמר_תוקף_חיקוק_אחר_האוסר_הפליה(@20180701))
+define case3()
+  under "196 Is the Minister of Justice charged with implementation?" if שר_המשפטים_ממונה_על_הביצוע(@20180701)

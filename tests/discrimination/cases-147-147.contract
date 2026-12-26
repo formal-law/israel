@@ -1,0 +1,2 @@
+define case1()
+  under "147 May it bring Lin's claim under section 7?" if not (תאגיד_רשאי_לתבוע(@ארגון147,@תיקלין147))

@@ -1,0 +1,2 @@
+define case1()
+  under "149 May the corporation bring this action?" if תאגיד_רשאי_לתבוע(@ארגון149,@תיק149)

@@ -1,0 +1,28 @@
+# Written by tools/cases.py from cases-194-196.facts. Change that file.
+סוג אדם = אין
+סוג גוף = אין
+סוג דיון = אין
+סוג היצע = אין
+סוג מדד = 0
+סוג מספר_יום = 43282
+סוג עילה = אין
+סוג עסק = אין
+סוג פעולה = אין
+סוג קבוצה = אין
+סוג שנה = 2018
+סוג שקלים = 0
+סוג תאריך = 20180701
+סוג תנאי = אין
+
+# לוח השנה
+כן מספרו_בלוח(20180701,43282)
+
+# 194
+# The other enactment covers settings outside the public service and place definitions.
+# The preservation question takes only the date.
+
+# 195
+# The other enactment overlaps the prohibition in public services.
+# The preservation question takes only the date.
+
+# 196

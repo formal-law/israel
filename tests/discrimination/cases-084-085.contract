@@ -1,0 +1,4 @@
+define case1()
+  under "84 Is this discrimination under section 3?" if not (הפליה_אסורה(@פעולה84))
+define case2()
+  under "85 Is this discrimination under section 3?" if הפליה_אסורה(@פעולה85)

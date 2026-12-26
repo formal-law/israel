@@ -1,0 +1,2 @@
+define case1()
+  under "67 Does the local authority exception excuse the religious discrimination?" if not (סייג_מקומי(@סירוב67) and not הפליה_אסורה_מחמת(@סירוב67,@טעם67))

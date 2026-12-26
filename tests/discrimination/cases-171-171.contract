@@ -1,0 +1,2 @@
+define case1()
+  under "171 Is the statutory fine for that violation NIS 16,000?" if not (סכום_כפל_הקנס(@מוכרספרים171,@מודעה171,@16000))

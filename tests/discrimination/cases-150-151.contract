@@ -1,0 +1,4 @@
+define case1()
+  under "150 Does section 7 authorize the filing?" if not (תאגיד_רשאי_לתבוע(@ארגון150,@תיקנור150))
+define case2()
+  under "151 Does section 7 authorize the filing?" if not (תאגיד_רשאי_לתבוע(@ארגון151,@תיקנור151))

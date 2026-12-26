@@ -1,0 +1,4 @@
+define case1()
+  under "5 Is the refusal prohibited on residence grounds?" if not (הפליה_אסורה_מחמת(@סירוב5,@טעם5))
+define case2()
+  under "6 Is the refusal prohibited on residence grounds?" if הפליה_אסורה_מחמת(@סירוב6,@טעם6)

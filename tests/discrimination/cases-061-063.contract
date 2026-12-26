@@ -1,0 +1,6 @@
+define case1()
+  under "61 Does the local authority exception apply?" if סייג_מקומי(@סירוב61)
+define case2()
+  under "62 Does the local authority exception apply?" if סייג_מקומי(@סירוב62)
+define case3()
+  under "63 Does the exception cover the excess exclusion?" if not (סייג_מקומי(@סירוב63))

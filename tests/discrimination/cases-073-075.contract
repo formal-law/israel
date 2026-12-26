@@ -1,0 +1,6 @@
+define case1()
+  under "73 Is the owner within the occupation requirement?" if עוסק_בהיצע(@עושה73,@היצע73,@20180701)
+define case2()
+  under "74 Is she within the occupation requirement?" if עוסק_בהיצע(@עושה74,@היצע74,@20180701)
+define case3()
+  under "75 Is the manager within the occupation requirement?" if עוסק_בהיצע(@עושה75,@היצע75,@20180701)

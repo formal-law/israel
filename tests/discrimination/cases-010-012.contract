@@ -1,0 +1,6 @@
+define case1()
+  under "10 Is the refusal prohibited?" if הפרת_איסור_הפליה(@מפעיל10,@סירוב10)
+define case2()
+  under "11 Is the refusal prohibited?" if הפרת_איסור_הפליה(@מפעיל11,@סירוב11)
+define case3()
+  under "12 Is the refusal prohibited?" if הפרת_איסור_הפליה(@מפעיל12,@סירוב12)

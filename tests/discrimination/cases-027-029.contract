@@ -1,0 +1,6 @@
+define case1()
+  under "27 Is the refusal prohibited?" if הפרת_איסור_הפליה(@מפעיל27,@סירוב27)
+define case2()
+  under "28 Does the insignia ground apply?" if not (עילה_כללית(@טעם28))
+define case3()
+  under "29 Does the insignia ground apply?" if across some record (עילה_כללית(@טעם29)) and across some record (not (עילה_כללית(@טעם29)))

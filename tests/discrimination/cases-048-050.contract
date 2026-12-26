@@ -1,0 +1,6 @@
+define case1()
+  under "48 Is the refusal covered by the public service prohibition?" if הפרת_איסור_הפליה(@ספק48,@סירוב48)
+define case2()
+  under "49 Is the refusal covered by the public service prohibition?" if הפרת_איסור_הפליה(@ספק49,@סירוב49)
+define case3()
+  under "50 Is the refusal covered by the public service prohibition?" if הפרת_איסור_הפליה(@ספק50,@סירוב50)

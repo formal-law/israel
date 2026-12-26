@@ -1,0 +1,4 @@
+define case1()
+  under "101 Does publishing the notice itself violate the Act?" if מודעה_אסורה(@עושה101,@מודעה101)
+define case2()
+  under "102 Does the draft violate the publication prohibition?" if not (מודעה_אסורה(@עושה102,@טיוטה102))

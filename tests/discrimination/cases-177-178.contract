@@ -1,0 +1,4 @@
+define case1()
+  under "177 May it order him to cease business under section 9(b)?" if not (רשאי_לצוות_הפסקת_עיסוק(@נאשם177,@מעשה177,@חנות177,@20180801))
+define case2()
+  under "178 May it order him to cease business under section 9(b)?" if not (רשאי_לצוות_הפסקת_עיסוק(@נאשם178,@פרסום178,@חנות178,@20180801))

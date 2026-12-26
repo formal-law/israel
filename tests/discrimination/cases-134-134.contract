@@ -1,0 +1,2 @@
+define case1()
+  under "134 Is a section 3 violation presumed?" if not (חזקת_הפליה(@שלב134,@עושה134,@פעולה134))

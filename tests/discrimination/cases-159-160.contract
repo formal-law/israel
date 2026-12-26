@@ -1,0 +1,4 @@
+define case1()
+  under "159 Is Gil also liable for the tort?" if אחריות_נוספת(@גיל159,@שותפות159,@סירוב159,@20180701)
+define case2()
+  under "160 Is Bo also liable by virtue of the partnership?" if not (אחריות_נוספת(@בו160,@שותפות160,@סירוב160,@20180701))

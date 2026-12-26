@@ -1,0 +1,4 @@
+define case1()
+  under "144 May it bring the action under section 7?" if תאגיד_רשאי_לתבוע(@ארגון144,@תיקנור144)
+define case2()
+  under "145 May it bring the action under section 7?" if not (תאגיד_רשאי_לתבוע(@ארגון145,@תיקנור145))

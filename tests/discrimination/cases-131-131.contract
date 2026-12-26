@@ -1,0 +1,2 @@
+define case1()
+  under "131 Is a violation presumed against the second seller?" if not (חזקת_הפליה(@שלב131,@עושה131,@פעולה131))

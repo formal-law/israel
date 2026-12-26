@@ -1,0 +1,2 @@
+define case1()
+  under "146 May it bring the action under section 7?" if across some record (תאגיד_רשאי_לתבוע(@ארגון146,@תיקנור146)) and across some record (not (תאגיד_רשאי_לתבוע(@ארגון146,@תיקנור146)))

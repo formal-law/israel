@@ -1,0 +1,4 @@
+define case1()
+  under "103 Does the bystander violate the publication prohibition?" if not (מודעה_אסורה(@עובר103,@מודעה103))
+define case2()
+  under "104 Does publishing the notice violate the Act?" if not (מודעה_אסורה(@עושה104,@מודעה104))

@@ -1,0 +1,4 @@
+define case1()
+  under "184 May it order her to cease business at the second shop under section 9(b)?" if not (רשאי_לצוות_הפסקת_עיסוק(@נאשם184,@מעשה184,@חנותאחרת184,@20180701))
+define case2()
+  under "185 (disputed) May the court order cessation at the cafe for a specified period?" if not (רשאי_לצוות_הפסקת_עיסוק(@נאשם185,@מעשה185,@ביתקפה185,@20180701))

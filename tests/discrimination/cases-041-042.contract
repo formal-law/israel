@@ -1,0 +1,4 @@
+define case1()
+  under "41 Is banking covered as a public service?" if שירות_ציבורי(@חשבון41)
+define case2()
+  under "42 Is granting credit covered as a public service?" if שירות_ציבורי(@הלוואה42)

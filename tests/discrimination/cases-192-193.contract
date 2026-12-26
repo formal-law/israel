@@ -1,0 +1,4 @@
+define case1()
+  under "192 Is the State subject to the admission prohibition?" if הפליה_אסורה(@סירוב192) and דין_המדינה_כדין_כל_אדם(@20180701)
+define case2()
+  under "193 Is the company subject to the admission prohibition?" if הפליה_אסורה(@סירוב193)

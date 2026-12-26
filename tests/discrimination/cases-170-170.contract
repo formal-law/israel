@@ -1,0 +1,2 @@
+define case1()
+  under "170 Is the statutory fine for that violation NIS 16,000?" if סכום_כפל_הקנס(@מוכרספרים170,@סירוב170,@16000)

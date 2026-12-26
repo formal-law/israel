@@ -1,0 +1,2 @@
+define case1()
+  under "201 May the court award that compensation without proof of damage?" if רשאי_לפסוק_ללא_הוכחת_נזק(@מטפל201,@הפרה201,@20180701,@1)

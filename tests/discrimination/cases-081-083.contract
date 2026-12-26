@@ -1,0 +1,6 @@
+define case1()
+  under "81 Does imposing this condition count as discrimination even before a refusal?" if יחס_מפלה(@פעולה81)
+define case2()
+  under "82 (disputed) Is this uniform condition itself prohibited discrimination?" if not (הפליה_אסורה(@פעולה82))
+define case3()
+  under "83 Does the condition count as discrimination under the irrelevant conditions provision?" if not (תנאי_זר(@פעולה83))
