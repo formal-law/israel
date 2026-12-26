@@ -54,6 +54,18 @@ Keep the next pass through the drafts separate from this review of questions.
    disagreements before counting repairs. A decision is ready to close for a law when its distinguishing example
    has been checked there.
 
+Run `python3 -B tools/pass_queue.py` for the remaining whole-law work. Add `--csv` for the assignments or pass
+reader IDs to inspect selected pending titles. The queue is rebuilt from the revision inventory and the tests.
+Rerun it after integrating a batch. A title with a partial pilot remains in the queue.
+
+- Use `test_folders` and `other_ids` to assign shared tests together. Another title can depend on a changing
+  definition even if that title already has a revision.
+- For multiple editions and sliced tests, check the publication differences and
+  `python3 -B tools/chapter_plan.py ID` before deciding who owns each part. Give each edition in
+  `missing_editions` a check that reads that version. An untested title has no existing draft job.
+- Match the before and after examples by their facts and effects. A new first-pass test need not use the
+  old vocabulary. Keep the source and any earlier comparison records.
+
 Run `python3 -B tools/survey.py --passes` to count titles and words at each level.
 Add `--csv` for a list of candidate IDs, editions, lengths and survey signs. Partial reviews count as awaiting a
 whole-law revision. At the end of a batch check the reader for every changed title and run the combined draft suite.
