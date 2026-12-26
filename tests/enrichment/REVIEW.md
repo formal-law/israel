@@ -20,7 +20,10 @@ lawyer has reviewed it.
   Each payment ID identifies one amount, receipt, payer, payee and day.
   Split allocations across receipts. An expressly allocated advance
   counts when its receipt or expense exists. Earlier unrelated transfers
-  do not count.
+  do not count. Include every change in the feasibility or reasonableness
+  of return in the date list. Full credit discharges the duty on the
+  first recorded day when monetary substitution applies, even if the
+  payment was earlier. Recovery of the item does not revive the duty.
 * **§§2–3.** A finding of no loss or other injustice gives discretion.
   Only a grant releases the affected component. Separate components for
   partial grants. A reasonable expense, undertaking or investment must
@@ -29,7 +32,10 @@ lawyer has reviewed it.
   the balance unchanged until exercised. The amount questions limit
   relief to the outstanding sum and deduction to the expense as well.
   The in-kind credit shows the deduction exercised on a returnable
-  item. How to implement it on an indivisible object remains open.
+  item. Exhausting its value leaves no further deduction. We count
+  contingent cash against the ceiling only when substitution applies.
+  The Act leaves open whether such an advance should reduce an in-kind
+  credit and how to implement the credit on an indivisible object.
   Record a released commitment or third-party liability separately.
   The release does not undo an actual outlay or reopen a past deduction.
 * **§4.** Record the receipt, debt, payer, debtor, payment day and amount
@@ -66,7 +72,9 @@ lawyer has reviewed it.
   including an order or deduction day. Record a displacing agreement
   at its effective start, then any end by that start date and the first
   day outside coverage. Overlapping periods count independently. Combine
-  periods with identical matter, parties and start date. The matters
+  periods with identical matter, parties and start date. We test current
+  coverage after the agreement ends. The Act does not specify the fate
+  of rights arising during the agreement. The matters
   are restitution by receipt and each §5 remedy by act and pair. We
   treat an existing judgment as surviving a later agreement absent
   actual satisfaction. Its modification or release needs separate law.
@@ -96,11 +104,12 @@ cannot be claimed again, including from a different beneficiary or against
 a different receipt. Reimbursement can precede the rescue if the expense
 already exists, or be an advance tied to a specific future cost. Split
 separately settled or allocated parts and record only the amount credited
-to each. The rules do not apportion a joint cost,
-choose among conflicting allocations on one day, recover excess payments,
-or decide the effect of appeals. Reimbursement takes precedence over a
-same-day deduction of the same item. A separately adjudicated loss or
-part of an award also needs its own ID.
+to each. The rules do not apportion a joint cost, choose among conflicting
+allocations on one day, recover excess payments, or decide the effect of
+appeals. Reimbursement takes precedence over a same-day deduction of the
+same item. On a cash obligation we count payments before deductions made
+that day. A separately adjudicated loss or part of an award also needs
+its own ID.
 
 ## Checks
 
@@ -123,3 +132,7 @@ A second reading exposed late objections, duplicated payments, omitted
 advances and a missing amount for deductions in kind. The new checks
 also cover inconsistent payment dates, settlement of separate parts,
 overlapping agreements, releases and a claim exhausted by deduction.
+The third reading found a duty that revived when an item reappeared
+and inconsistent ceilings for permission and exercise of deductions.
+The checks include discharge between transfers and an ineffective
+deduction on one receipt followed by a valid deduction on another.
