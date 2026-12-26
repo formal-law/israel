@@ -27,6 +27,9 @@ The linked reviews give the actual choices and outstanding questions for each dr
 | Several conditions on the same person or institution | [Shops](#shops), [bereaved parents](#bereaved-parents) and [school first aid](#school-first-aid) | Change one role or threshold. Check which clauses actually refer to it. |
 | A civil claim or remedy | [Bereaved parents](#bereaved-parents), [shops](#shops) and the [benefits review](../tests/il2000605/REVIEW.md) | Keep the allegation and change the proof. Ask separately about the forum, the violation and each remedy. |
 
+See [questions from 19 more titles](first-pass-questions.md) for timing, changes of wording or contracting
+party, separate duties and the scope of exceptions. Each entry links to the current review and author checks.
+
 ## Students
 
 [Draft review](../tests/students/REVIEW.md) · [Test records](../tests/students/)
