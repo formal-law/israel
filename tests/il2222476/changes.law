@@ -1,0 +1,19 @@
+# Written by tools/cases.py from changes.facts. Change that file.
+סוג חצאים = 0
+סוג יום = 20231231, 20240101, 20241223, 20241225, 20250324, 20250325, 20241224
+סוג סך_מפעלים = 0
+סוג סך_משרות = 0
+סוג סך_פיתוח = 0
+סוג סך_רגיל = 0
+סוג סכום = 0
+סוג שורה = 153703, 151916, 151909
+סוג שינוי = תיקון, תיקון_אחר
+סוג שנה = 2024
+
+# The amendment is retrospective but has its own publication window
+
+# Change of amount and redistribution require separate findings for the same proposal
+כן שינוי_לפי_יסודות_התקציב(תיקון,153703,סכום_נקוב,20241224)
+לא שינוי_לפי_יסודות_התקציב(תיקון,153703,אופן_חלוקה,20241224)
+
+# The Speaker submits to the House Committee while Finance fixes the Comptroller budget

@@ -1,0 +1,39 @@
+# slice 2024-09-30-3292-1516.slices.json body
+## A shekel above the original §2 total and regular component
+? no: תקרה(@2024,@727405079001)
+? no: חלוקת_הוצאה(@2024,@524522771001,@0)
+
+## The development ceiling falls despite the increase in total authority
+? yes: חלוקת_הוצאה(@2024,@0,@202872308001)
+? yes: חלוקת_הוצאה(@2024,@524522771000,@202872308000)
+
+## Detailed section totals after amendment exceed both new component limits
+? no: חלוקת_הוצאה(@2024,@558235771000,@0)
+? yes: חלוקת_הוצאה(@2024,@0,@202882308000)
+? no: תקרה(@2024,@761118079000)
+
+## Neither staffing cap follows the rounded summary or the extra defence post
+? yes: שיא(@2024,@192459) and שיא_עסקי(@2024,@72780)
+? no: שיא(@2024,@192460)
+? no: שיא(@2024,@192461)
+? no: שיא_עסקי(@2024,@72781)
+
+## Conditional spending remains additional and has two separate limits
+? yes: חלוקת_מותנית(@2024,@96068137000,@12206684000)
+? no: חלוקת_מותנית(@2024,@96068137001,@0)
+? no: חלוקת_מותנית(@2024,@0,@12206684001)
+
+## Section 68 belongs to the regular part while section 60 belongs to development
+? yes: סכום_הסעיף_נכלל_בחלקו(@157701,@1,@1,@0)
+? no: סכום_הסעיף_נכלל_בחלקו(@157501,@1,@1,@0)
+? yes: סכום_הסעיף_נכלל_בחלקו(@157501,@1,@0,@1)
+? no: סכום_הסעיף_נכלל_בחלקו(@157701,@1,@0,@1)
+
+## Commencement precedes enactment and the replacement is specific
+? no: בא_במקום(@נוסף_שני,@נוסף_ראשון,@20231231)
+? yes: בא_במקום(@נוסף_שני,@נוסף_ראשון,@20240101)
+? no: בא_במקום(@נוסף_ראשון,@נוסף_שני,@20240101)
+? no: חלון_הפרסום_ברשומות(@נוסף_שני,@20240928)
+? yes: חלון_הפרסום_ברשומות(@נוסף_שני,@20240929)
+? yes: חובה_לפרסם_ברשומות_עד(@נוסף_שני,@20241229)
+? no: חלון_הפרסום_ברשומות(@נוסף_שני,@20241230)

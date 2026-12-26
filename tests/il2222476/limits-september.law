@@ -1,0 +1,25 @@
+# Written by tools/cases.py from limits-september.facts. Change that file.
+סוג חצאים = 0
+סוג יום = 20231231, 20240101, 20240928, 20240929, 20241229, 20241230
+סוג סך_מפעלים = 0
+סוג סך_משרות = 192459, 72780, 192460, 192461, 72781
+סוג סך_פיתוח = 0, 202872308001, 202872308000, 202882308000, 12206684000, 12206684001, 1
+סוג סך_רגיל = 524522771001, 0, 524522771000, 558235771000, 96068137000, 96068137001, 1
+סוג סכום = 727405079001, 761118079000, 1
+סוג שורה = 157701, 157501
+סוג שינוי = אין
+סוג שנה = 2024
+
+# A shekel above the original §2 total and regular component
+
+# The development ceiling falls despite the increase in total authority
+
+# Detailed section totals after amendment exceed both new component limits
+
+# Neither staffing cap follows the rounded summary or the extra defence post
+
+# Conditional spending remains additional and has two separate limits
+
+# Section 68 belongs to the regular part while section 60 belongs to development
+
+# Commencement precedes enactment and the replacement is specific

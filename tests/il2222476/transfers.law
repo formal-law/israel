@@ -1,0 +1,12 @@
+# Written by tools/cases.py from transfers.facts. Change that file.
+סוג יום = 20241231, 20241230, 20250101
+סוג סכום = 4871000
+סוג שורה = 159901, 159902, 152303, 152503, 152305
+סוג שנה = 2024
+
+# One §13 permission applies only to the matching surplus and destination
+כן שימוש_עודף_הותר_בסעיף_שלוש_עשרה(159901,20241231)
+לא שימוש_עודף_הותר_בסעיף_שלוש_עשרה(159902,20241231)
+
+# A permission cannot extend the fiscal year
+כן שימוש_עודף_הותר_בסעיף_שלוש_עשרה(159901,20250101)
