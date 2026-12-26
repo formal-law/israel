@@ -1,0 +1,34 @@
+# Written by tools/cases.py from calls.facts. Change that file.
+סוג גורם = school, other, dan, tal
+סוג הימנעות = plan, wrong
+סוג חוזה = deal
+סוג מכרז = bid
+סוג נוסח = rule
+סוג קריאה = one, two
+סוג תאריך = 20110713, 20110715, 20110712
+
+# The proposed conduct can harm the same target. Nobody need have acted on the call
+כן הימנעות_מכוונת_מקשר(plan,school,אקדמי)
+כן רק_מחמת_זיקתו(plan,school,למדינה)
+כן מסוגלת_לפגוע(plan,school,כלכלי)
+כן הימנעות_מכוונת_מקשר(wrong,school,אקדמי)
+כן רק_מחמת_זיקתו(wrong,other,למדינה)
+כן מסוגלת_לפגוע(wrong,school,אקדמי)
+כן פרסם_קריאה(dan,one,plan,20110713)
+כן פומבית(one)
+כן פרסם_ביודעין(dan,one)
+כן אפשרות_סבירה_לפי_תוכן_ונסיבות(one,plan)
+כן מודע_לאפשרות(dan,one,plan)
+כן בית_המשפט_מצא_זדון(dan,one,20110715)
+
+# A private call caused a breach of a binding contract
+כן פרסם_קריאה(tal,two,plan,20110713)
+לא פומבית(two)
+כן גרם_להפרה_בקריאה(tal,two,deal,20110715)
+כן מחייב_כדין(deal,20110715)
+
+# A restriction needs approvals for that text and a mandatory tender
+כן הוראות_להגבלת_השתתפות(rule,bid)
+כן חובה_לערוך_לפי_חוק_חובת_המכרזים(bid)
+כן הסכים(המשפטים,rule,20110713)
+כן אישרה_ועדת_החוקה_חוק_ומשפט(rule,20110715)
