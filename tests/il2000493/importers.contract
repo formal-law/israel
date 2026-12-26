@@ -1,0 +1,6 @@
+define case1()
+  under "Common foreign maker, different importers" if not (מקור_משותף(@ריק,@זר) or רשאי_להחזיר_כצרכן(@בוקר,@גל,@חנות) or פיצוי_ליום_עסקים(@גל,@חנות,@ראשון,@180000))
+define case2()
+  under "New stock from the same importer, with no tender yet" if מקור_משותף(@ריק,@קרוב) and רשאי_להחזיר_כצרכן(@ערב,@גל,@חנות)
+define case3()
+  under "New stock from the same importer, with no tender yet (2)" if not (חייב_לקבל_ולהחזיר(@ערב,@גל,@חנות))

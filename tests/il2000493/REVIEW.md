@@ -3,7 +3,8 @@
 This first approximation uses the supplied
 [consolidation by Hebrew Wikisource contributors](https://he.wikisource.org/w/index.php?oldid=2970222)
 ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)).
-Author checks only. No lawyer has reviewed this reading.
+The author checks and focused independent model sample below cover different
+questions. No lawyer has reviewed this reading.
 
 The refrigerator safety example at `1a55bdb5` informed the separation of
 prohibited conduct, completed sales and personal responsibility. The military
@@ -50,8 +51,9 @@ exercise and the official decision. Both had two clean model readings.
   must carry a full product from a common source. The business route uses
   a prior purchase from that supplier. The consumer may offer a return
   before the shop owes money. Supply the ordinal for that customer, outlet
-  and day, the floor area and any purchase evidence. A small outlet with
-  missing evidence stays open. The discretionary award groups refusals by
+  and day. Record whole square metres rounded down, so 27.5 is entered
+  as 27. Missing area or purchase evidence leaves the exception open
+  when decisive. The discretionary award groups refusals by
   customer, outlet and business day. The court's factors are checked separately.
 - §§7A–7F use annual counts including permitted collection of others' items.
   Use separate series for small and large containers and consecutive pairs
@@ -102,6 +104,51 @@ exercise and the official decision. Both had two clean model readings.
   first-regulations deadline, the identical commencement and deferral limit
   of 1 October 2001 and the 45-day publication test. The original adoption
   date is an input. The example dates for that test are hypothetical.
+
+## Focused independent sample and replay
+
+The sample covered §§6, 7 and 22 only. One of 14 submissions failed the
+question syntax check. The other 13 had 32 questions. Replaying the
+unchanged inputs before editing reproduced 12 differences in seven
+records. After editing, one difference remains in one record, with no
+new differences. The counts compare model readings. They do not establish
+the correct legal outcome.
+
+- **Shop and supplier identity.** [Venues](venues.facts) tests the
+  §6(c)(1) on-site exception against the receiving outlet's own sale.
+  Consumption elsewhere cannot excuse that outlet. [Returns](returns.facts)
+  tests §7 against a private seller, an outlet and a producer. A prior
+  purchase proves the transaction. The recipient must also be a business
+  at return or the producer or importer of the purchased stock.
+- **Missing evidence.** Two questions lacked the receiving outlet's area.
+  The closed list of measurements now feeds a test that stays open if no
+  measurement is available. A missing purchase location can also matter
+  at a large cafe when on-site consumption is recorded. If another
+  exception already applies, neither fact is necessarily decisive.
+- **Tender.** Under §§6(b) and 22(a) a refusal to take a particular
+  presented item establishes tender even before physical handover.
+  Requiring completed transfer would exclude a refusal at the counter.
+  A policy statement or a consumer merely holding an empty is insufficient.
+  Record a refusal only for an actual offer. Section 7 keeps its separate
+  business delivery step.
+- **Imports.** [Importers](importers.facts) reads the words “as appropriate”
+  in §§6(a) and 7(a) with the importer’s marketing responsibility in §3.
+  Use the commercial importer where one exists and otherwise the producer.
+  A shared foreign maker alone could suffice under a broader reading of
+  the producer definition in §1. The alternatives differ for two importers
+  of the same maker’s products.
+- **Remaining difference.** In [returns](returns.facts) a business returns
+  a large empty after 1 December 2021. Its earlier purchase of large stock
+  on 30 November does not qualify under §7(a) because the purchased item
+  must have met the §2 full-container definition when bought. A purchase
+  on 1 December qualifies. The other reading tests coverage at return
+  and accepts both earlier supply links. Check transitional directions
+  on existing stock. The 2025 interest amendment changes none of these
+  return rules.
+- **Limits.** The draft records the §7(c) power to issue instructions.
+  Their particular intervals, sizes and application need separate evidence.
+  The §22(b) mandatory considerations remain a combined finding, with
+  reliance on the amount of harm checked separately.
 
 ## Questions for review
 
