@@ -1,0 +1,4 @@
+define case1()
+  under "Missing anniversaries leave expiry open when a known suspension requires day counting" if חסר_בלוח(@חוב,@2,@2)
+define case2()
+  under "Missing anniversaries leave expiry open when a known suspension requires day counting (2)" if across some record (התיישנה_התביעה(@חוב,@2,@2)) and across some record (not (התיישנה_התביעה(@חוב,@2,@2)))

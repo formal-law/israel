@@ -1,0 +1,17 @@
+## An earlier dissolution with no pending application needs the old coverage finding
+כן נישאים(old,ron,yael,19740101)
+כן הותרו_בדרך(old,גירושין,20071113)
+? open: פרק_שני(@old,@20081112)
+? no: תחולה_על_בקשה_תלויה(@petition,@old,@20081112)
+
+## A pending petition under the same edition for another couple with no minors
+כן נישאים(pair,dana,dan,19740101)
+כן נפתח(petition,pair,ביצוע_איזון,20071113)
+כן הגיש(petition,dana)
+כן משפחה(court,20081112)
+כן ראה_צורך_במכירה_לאיזון(court,pair,flat,20081112)
+כן גר(dana,flat,20081112)
+כן גר(dan,flat,20081112)
+? yes: תחולה_על_בקשה_תלויה(@petition,@pair,@20081112)
+? yes: דירת_מגורים(@pair,@flat,@20081112)
+? no: עיכוב_מכירת_דירה(@court,@pair,@flat,@20081112)

@@ -1,0 +1,6 @@
+define case1()
+  under "Same circumstances, but now a plea on the expired main claim" if אין_לשמוע_טענת_התיישנות(@דיון,@נגדי,@3)
+define case2()
+  under "Same circumstances, but now a plea on the expired main claim (2)" if not (אין_לשמוע_טענת_התיישנות(@דיון,@נגדי,@4))
+define case3()
+  under "Same circumstances, but now a plea on the expired main claim (3)" if אין_להיזקק_לתובענה(@דיון,@נגדי,@4)

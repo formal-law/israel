@@ -1,13 +1,59 @@
-# חוק בתי יד לבנים, התשס״ז–2007
+# Yad Labanim memorial houses (2007)
 
-[Gazette](https://fs.knesset.gov.il/17/law/17_lsr_299924.pdf). Assumed commencement on publication.
+A first approximation by a language model. Author checks only. No lawyer has checked the draft.
+[Gazette 2109, p. 462](https://fs.knesset.gov.il/17/law/17_lsr_299924.pdf).
+The earlier transcription check used the scan to resolve duplicate text on p. 463.
 
-One local house and one seat, appointment or issue. §3 composition findings specify exact groups and chair. Assume distinct members and no additional seats. §4 kinship, entity links and conflict risk are findings, including indirect risks. Check the exclusion for represented interests when a separate private interest exists. §9 tests only incumbents in their old capacities, with expiry supplied. The scan was used to resolve duplicated text on p. 463.
+At `1a55bdb5` the refrigerator example separated acts from resulting states, applied here to
+establishment and holding office. Military rescue traced distinct participants in a joint action,
+used for conflicts, family links and delivery to a changing chair. Both had two clean model readings.
 
-## Independent checks §§2–9
+Use YYYYMMDDnn with nn ordering acts within each day. Assume commencement on publication,
+8 August 2007. List all events, current roles, represented interests, relationships and relevant
+risks, including potential conflicts before appointment. For doubtful rows in these lists use
+varying findings. Open questions include territorial authority, suitability and ability to assist.
 
-Expected. A representation interest alone does not trigger recusal, a family interest on the same matter can. Notice requires knowledge and the correct chair. The outgoing office expires three months from commencement, not before. A department must consider its own house proposal for the same year.
+- §§1–2, 8. Education and remembrance inform the listed activities. Formation is optional and
+  constrained by powers and territory. A local authority establishing a house inside its territory
+  suffices for coverage even if its powers are disputed. Record an existing house's actual beginning.
+  Use one authority and board per house and a fresh identifier for a new house after closure.
+  Transfer between authorities is outside the draft.
+- §3. The new board requires seven distinct members in the three specified groups and an employee
+  chair. Enter each appointment and the selection supporting it at the effective moment. Current
+  employment, residence and suitability can change. The draft checks proper composition separately
+  from actual service and leaves defective appointments open to outside remedies. It tests a full
+  new board, without certifying mixed transitional boards. Terms run to the fifth anniversary at
+  the corresponding instant, treating a missing leap date as expiring on 1 March. Record early
+  departures and fresh appointments. The pay prohibition and lack of entitlement to meeting fees
+  and expenses are separate.
+- §4. Record each source of risk separately within a matter, including another office, own or family
+  interest and corporate links. List descendants explicitly, including remote ones. Kinship extends
+  to the spouses of the stated relatives. Distinguish standing frequent risk from a matter-specific
+  risk. Recusal concerns that matter in and outside meetings. Notice requires awareness and a matter
+  at a meeting or entrusted to that member. A pending notice follows the current chair while the
+  member serves. Use a new matter for a later occurrence.
+- §5. Supply planning periods and one identifier per house proposal version. Presentation to either
+  competent director triggers consideration by that department for the same year. A change of
+  director leaves that obligation in place. No deadline, adoption or priority among versions is
+  inferred.
+- §§6–7. Ability limits the ongoing assistance duty for each statutory expense category. The statute
+  gives no amount. Interior administers the Act and may issue implementing regulations after Defence
+  consultation on that text.
+- §9. Existing local houses are covered from commencement. Prior board members remain subject to
+  member rules during transition. A similar office alone does not establish board membership.
 
-Preserved all original expectations. The earlier מעבר record asserted three elapsed months on publication day. Corrected its date to 20071108 and derived elapsed time. Assumed publication commencement as above, using the third monthly anniversary as cutoff. Appointment options are tested separately from incumbency. The direct record separates former capacity from current membership. A house has one local authority, board and incumbent chair per assessment. Each issue denotes one occurrence. Each matter-specific risk needs an actual interest or other role. The represented body's law-related interest alone is protected. A separate adverse interest defeats that exception. Direct and indirect conflict risk, frequent conflicts, official status and underlying interests require evidence. Plans identify proposal versions, house, year and the appropriate education or culture director. Distinct seat totals and original closed snapshot inputs remain complete only for their legacy scenarios. Staffing totals, regulatory consultation, management tasks and general activities retain earlier scope.
+## Questions for review
 
-Verified 12 checks. Scratch mutations caught by g23Notice (מכהן_כראש(י,מ) → קיים ז:בית (מכהן_כראש(י,ז))), g23Transition (ת >= 20071108 → ת > 20071108), g23Representation (אינו ייצוג_מוגן(א,מ,נ) → חשש_בנושא(א,מ,נ)). Original one-case questions remain as historical snapshot checks. Direct questions below the original rules take separate open evidence.
+- §3(a)–(b). A representative moves away during the term. [Terms](terms.facts) treats residence
+  as continuing for composition but retains actual service and its restrictions. Testing only at
+  appointment would preserve a valid seat. Automatic vacation would end service. Check whether a
+  later loss of qualifications has an express effect, including in other board statutes.
+- §4(b)–(d). A representative's child has a financial stake in an item also important to the
+  represented body. [Conflicts](conflict.facts) requires recusal on that additional ground while
+  protecting representation alone. A broader exception could permit participation. Check whether
+  separate risk attaches to the private interest and whether recusal extends to unrelated agenda
+  items in the same meeting. The draft limits it to the matter.
+- §9. Does a prior officer still serve on 8 November 2007? [Transition](memorial.facts) uses the
+  third monthly anniversary as the first day out of the old office. Counting through that day would
+  postpone expiry by one day. Verify the time-counting convention before reusing it. A new appointment
+  is independent under either reading.

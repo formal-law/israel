@@ -1,0 +1,60 @@
+# Written by tools/cases.py from protection.facts. Change that file.
+סוג אדם = dana, dan
+סוג אימות = אין
+סוג החלטה = אין
+סוג הליך = petition
+סוג הסדר = אין
+סוג זכות_רכושית = home
+סוג חוב = אין
+סוג כסף = 0
+סוג מדינה = first, second
+סוג מסמך = terms
+סוג מספר_יום = 27029, 34700, 39764, 39765
+סוג נישואין = pair
+סוג נכס = plot, other
+סוג ערכאה = court, other
+סוג פנקס = roll
+סוג פעולה = sale, charge, gift
+סוג צו = אין
+סוג שנה = 1973, 1995, 2008
+סוג תאריך = 19731231, 19950101, 20081112, 20081113
+
+# לוח השנה
+כן מספרו_בלוח(19731231,27029)
+כן מספרו_בלוח(19950101,34700)
+כן מספרו_בלוח(20081112,39764)
+כן מספרו_בלוח(20081113,39765)
+
+# The 1973 couple cannot use Chapter Two. An agreement can still be protected
+כן נישאים(pair,dana,dan,19731231)
+כן נכרת(pair,terms,19950101)
+כן מסדיר_יחסי_ממון(terms)
+כן תקף_לפי_הדין_הקודם(terms)
+כן זכות_בהסכם(terms,dana,home)
+כן נפתח(petition,pair,שמירה_לפי_סעיף_11,20081112)
+כן הגיש(petition,dana)
+כן מבקש_שמירה_על(petition,home)
+כן חשש_סביר_לביצוע_קרוב(dan,sale,20081112)
+כן עלולה_לסכל(sale,home)
+כן רשום_על_שם(roll,plot,dan,20081112)
+כן פנקס_לפי_חוק(roll)
+כן נפטר(dan,20081113)
+
+# An inability to express a view also needs a family benefit. The order is specific to one act
+כן דרושה_הסכמה_בנוסח(terms,dan,sale,20081112)
+כן אינו_יכול_להביע_דעה(dana,sale,20081112)
+לא נמצאה_לטובת_המשפחה(pair,sale,20081112)
+כן צו_הסכמה_בתוקף_לפי_סעיף_11(pair,dan,charge,20081112)
+כן מסרב(dana,charge,20081112)
+כן נמצא_שהסירוב_שרירותי(dana,charge,20081112)
+כן מסרב(dana,gift,20081112)
+כן נמצא_שהסירוב_שרירותי(dana,gift,20081112)
+
+# The tribunal and time of domicile matter
+כן דתי(court,20081112)
+כן נדון_עניין_שבחוק(petition,court,20081112)
+כן הסכימו_בעלי_הדין_לפניו_לדין_דתי(petition,other,20081112)
+כן דתי(other,20081112)
+כן נדון_עניין_שבחוק(petition,other,20081112)
+כן מושב_בני_הזוג(pair,first,19731231)
+כן מושב_בני_הזוג(pair,second,20081112)

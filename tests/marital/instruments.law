@@ -1,0 +1,81 @@
+# Written by tools/cases.py from instruments.facts. Change that file.
+סוג אדם = dana, dan, tal
+סוג אימות = first, second, third, new, judge
+סוג החלטה = אין
+סוג הליך = אין
+סוג הסדר = אין
+סוג זכות_רכושית = אין
+סוג חוב = אין
+סוג כסף = 0
+סוג מדינה = אין
+סוג מסמך = term, draft, next, valid, change
+סוג מספר_יום = 40177, 40178, 40179
+סוג נישואין = pair
+סוג נכס = אין
+סוג ערכאה = court
+סוג פנקס = אין
+סוג פעולה = אין
+סוג צו = אין
+סוג שנה = 2009, 2010
+סוג תאריך = 20091230, 20091231, 20100101
+
+# לוח השנה
+כן מספרו_בלוח(20091230,40177)
+כן מספרו_בלוח(20091231,40178)
+כן מספרו_בלוח(20100101,40179)
+
+# Both must appear and understand this instrument before the same notary
+כן נישאים(pair,dana,dan,20100101)
+כן נכרת(pair,term,20091230)
+כן מסדיר_יחסי_ממון(term)
+כן בכתב(term)
+כן אימות_נוטריון_לפי_חוק_הנוטריונים(first,term,20091230)
+כן התייצב(first,dana)
+כן התייצב(first,dan)
+כן נוכח_בהסכמה_חופשית(first,term,dana)
+כן נוכח_בהסכמה_חופשית(first,term,dan)
+כן נוכח_בהבנת_המשמעות(first,term,dana)
+כן נוכח_בהבנת_המשמעות(first,term,dan)
+כן נוכח_בהבנת_התוצאות(first,term,dana)
+כן נוכח_בהבנת_התוצאות(first,draft,dan)
+כן נוכח_בהבנת_התוצאות(first,term,tal)
+לא נוכח_בהבנת_התוצאות(first,term,dan)
+כן קובע_אחרת(term,עצם_האיזון,20100101)
+
+# A registrar can authenticate a text made at the ceremony
+כן נכרת(pair,next,20100101)
+כן מסדיר_יחסי_ממון(next)
+כן בכתב(next)
+כן שלב_החתימה_ביום_הטקס(next,בעת_הטקס)
+כן אימות_רושם(next,20100101)
+כן קובע_אחרת(next,שיעור_החלוקה,20100101)
+
+# The later notarization has its own findings and both spouses present
+כן נכרת(pair,valid,20091231)
+כן מסדיר_יחסי_ממון(valid)
+כן בכתב(valid)
+כן אימות_נוטריון_לפי_חוק_הנוטריונים(second,valid,20091231)
+כן התייצב(second,dana)
+כן התייצב(second,dan)
+כן נוכח_בהסכמה_חופשית(second,valid,dana)
+כן נוכח_בהסכמה_חופשית(second,valid,dan)
+כן נוכח_בהבנת_המשמעות(second,valid,dana)
+כן נוכח_בהבנת_המשמעות(second,valid,dan)
+כן נוכח_בהבנת_התוצאות(second,valid,dana)
+כן נוכח_בהבנת_התוצאות(second,valid,dan)
+כן נכרת(pair,change,20100101)
+כן משנה(change,valid)
+
+# A judge needs findings about the actual amendment
+כן משפחה(court,20100101)
+כן בירור_בפני(third,change,court,20100101)
+כן בירור_בפני(new,change,court,20100101)
+לא נוכח_בהסכמה_חופשית(third,change,dana)
+כן אישור_שיפוטי(judge,change,court,20100101)
+כן בכתב(change)
+כן נוכח_בהסכמה_חופשית(judge,change,dana)
+כן נוכח_בהסכמה_חופשית(judge,change,dan)
+כן נוכח_בהבנת_המשמעות(judge,change,dana)
+כן נוכח_בהבנת_המשמעות(judge,change,dan)
+כן נוכח_בהבנת_התוצאות(judge,change,dana)
+כן נוכח_בהבנת_התוצאות(judge,change,dan)

@@ -1,0 +1,38 @@
+# Written by tools/cases.py from history.facts. Change that file.
+סוג אדם = ron, yael, dana, dan
+סוג אימות = אין
+סוג החלטה = אין
+סוג הליך = petition
+סוג הסדר = אין
+סוג זכות_רכושית = אין
+סוג חוב = אין
+סוג כסף = 0
+סוג מדינה = אין
+סוג מסמך = אין
+סוג מספר_יום = 27030, 39399, 39764
+סוג נישואין = old, pair
+סוג נכס = flat
+סוג ערכאה = court
+סוג פנקס = אין
+סוג פעולה = אין
+סוג צו = אין
+סוג שנה = 1974, 2007, 2008
+סוג תאריך = 19740101, 20071113, 20081112
+
+# לוח השנה
+כן מספרו_בלוח(19740101,27030)
+כן מספרו_בלוח(20071113,39399)
+כן מספרו_בלוח(20081112,39764)
+
+# An earlier dissolution with no pending application needs the old coverage finding
+כן נישאים(old,ron,yael,19740101)
+כן הותרו_בדרך(old,גירושין,20071113)
+
+# A pending petition under the same edition for another couple with no minors
+כן נישאים(pair,dana,dan,19740101)
+כן נפתח(petition,pair,ביצוע_איזון,20071113)
+כן הגיש(petition,dana)
+כן משפחה(court,20081112)
+כן ראה_צורך_במכירה_לאיזון(court,pair,flat,20081112)
+כן גר(dana,flat,20081112)
+כן גר(dan,flat,20081112)

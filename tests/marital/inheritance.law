@@ -1,0 +1,48 @@
+# Written by tools/cases.py from inheritance.facts. Change that file.
+סוג אדם = dana, dan, noa, tal
+סוג אימות = אין
+סוג החלטה = אין
+סוג הליך = אין
+סוג הסדר = אין
+סוג זכות_רכושית = אין
+סוג חוב = אין
+סוג כסף = 0
+סוג מדינה = אין
+סוג מסמך = אין
+סוג מספר_יום = 27030, 43466, 43467
+סוג נישואין = pair
+סוג נכס = ring, share, pension, car, award
+סוג ערכאה = אין
+סוג פנקס = אין
+סוג פעולה = t1, t2
+סוג צו = אין
+סוג שנה = 1974, 2019
+סוג תאריך = 19740101, 20190101, 20190102
+
+# לוח השנה
+כן מספרו_בלוח(19740101,27030)
+כן מספרו_בלוח(20190101,43466)
+כן מספרו_בלוח(20190102,43467)
+
+# A customary gift is different from a gratuitous disposal. Special powers can precede dissolution
+כן נישאים(pair,dana,dan,19740101)
+כן עשה_עסקה(t1,dana,ring,מתנה,20190101)
+כן עשה_עסקה(t2,dana,share,התחייבות_לתת,20190101)
+כן מתנה_או_תרומה_נהוגה(t1)
+לא מתנה_או_תרומה_נהוגה(t2)
+כן ביקש_התאמה(pair,dan,יחס_שונה,20190101)
+כן נסיבות_מיוחדות_מצדיקות(pair,יחס_שונה,20190101)
+כן נסיבות_מיוחדות_מצדיקות(pair,החרגה,20190101)
+
+# The spouse dies. Only his own heir replaces him. The court included the share
+כן נפטר(dan,20190102)
+כן יורש(noa,dan)
+כן יורש(tal,dana)
+כן בבעלות(dana,pension,פנסיה_עתידית,20190102)
+כן בבעלות(dana,car,נכס_רגיל,20190102)
+כן קיבל(dana,car,ירושה,20190101)
+כן בבעלות(dan,award,פיצוי,20190102)
+כן מגיע_לפי_חיקוק(dan,award,נזק_גוף,20190102)
+כן ראו_כאילו_נותר(pair,dana,share,20190102)
+
+# Preserved law and the implementation office

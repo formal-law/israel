@@ -1,0 +1,8 @@
+define case1()
+  under "A timely main claim, a related counterclaim and an unrelated setoff" if הוגשה_לאחר_התיישנות(@דיון,@נגדי,@5)
+define case2()
+  under "A timely main claim, a related counterclaim and an unrelated setoff (2)" if not (אין_להיזקק_לתובענה(@דיון,@נגדי,@5))
+define case3()
+  under "A timely main claim, a related counterclaim and an unrelated setoff (3)" if אין_להיזקק_לתובענה(@דיון,@רחוק,@5)
+define case4()
+  under "A timely main claim, a related counterclaim and an unrelated setoff (4)" if אין_לשמוע_טענת_התיישנות(@דיון,@קיזוזזר,@5)
