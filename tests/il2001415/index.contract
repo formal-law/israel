@@ -1,0 +1,8 @@
+define case1()
+  under "First January update uses January 2024 then the preceding December publication" if מדד_חדש(@2025,@110) and מדד_בסיס(@2025,@100) and מדד_בסיס(@2026,@120)
+define case2()
+  under "First January update uses January 2024 then the preceding December publication (2)" if not (מדד_חדש(@2025,@106) or מדד_בסיס(@2026,@110))
+define case3()
+  under "First January update uses January 2024 then the preceding December publication (3)" if צבירת_עדכונים(@2025,@11000,@12100) and צבירת_עדכונים(@2026,@11000,@13310)
+define case4()
+  under "First January update uses January 2024 then the preceding December publication (4)" if not (צבירת_עדכונים(@2026,@11000,@12100))

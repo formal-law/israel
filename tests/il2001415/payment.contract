@@ -1,0 +1,8 @@
+define case1()
+  under "Timely and late instalments apply to the same grant" if תשלום_כנדרש(@א,@בקשה,@2024033100) and סכום_מגיע_בבקשה(@בקשה,@11000,@2024033100)
+define case2()
+  under "Timely and late instalments apply to the same grant (2)" if not (מלוא_המענק_שולם(@בקשה,@2024033100) or תשלום_כנדרש(@ב,@בקשה,@2024040100))
+define case3()
+  under "Timely and late instalments apply to the same grant (3)" if מלוא_המענק_שולם(@בקשה,@2024040100) and העברה_מוגנת(@א,@2024043000) and העברה_מוגנת(@ב,@2024050100)
+define case4()
+  under "Timely and late instalments apply to the same grant (4)" if not (העברה_מוגנת(@א,@2024050100))

@@ -1,0 +1,8 @@
+define case1()
+  under "The stay ends before commencement although both requests arrive later" if תחולת_התיקון(@חדש,@2024022300) and בתוך_מועד_התשלום(@א,@קודם,@2024032500)
+define case2()
+  under "The stay ends before commencement although both requests arrive later (2)" if not (תחולת_התיקון(@קודם,@2024022300) or בתוך_מועד_התשלום(@ב,@חדש,@2024032500))
+define case3()
+  under "Each regulation needs its own consent and approval" if שר_העבודה_הרווחה_והשירותים_החברתיים_רשאי_להתקין(@ראשון,@2024022300)
+define case4()
+  under "Each regulation needs its own consent and approval (2)" if not (שר_העבודה_הרווחה_והשירותים_החברתיים_רשאי_להתקין(@שני,@2024022300) or שר_העבודה_הרווחה_והשירותים_החברתיים_רשאי_להתקין(@ראשון,@2024022200))

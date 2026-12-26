@@ -1,0 +1,6 @@
+define case1()
+  under "A late denial extends the claim window until six months after decision" if רשאית_לתבוע_בבית_הדין_האזורי_לעבודה(@שרה,@בקשה,@2025040100)
+define case2()
+  under "A late denial extends the claim window until six months after decision (2)" if not (רשאית_לתבוע_בבית_הדין_האזורי_לעבודה(@שרה,@בקשה,@2025040200) or רשאית_לתבוע_בבית_הדין_האזורי_לעבודה(@דינה,@בקשה,@2025030100))
+define case3()
+  under "A late denial extends the claim window until six months after decision (3)" if across some record (רשאית_לתבוע_בבית_הדין_האזורי_לעבודה(@שרה,@בקשה,@2024030100)) and across some record (not (רשאית_לתבוע_בבית_הדין_האזורי_לעבודה(@שרה,@בקשה,@2024030100)))
