@@ -1,6 +1,6 @@
 # Incentives for integrating and advancing women at work and adapting workplaces
 
-This is a first approximation by a language model. The five records provide 57 author checks. There has been no independent review of this draft and no lawyer has checked it.
+This is a first approximation by a language model. The seven records provide 75 author checks. A focused check of two continuing duties is described below. No lawyer has reviewed this draft.
 
 The [consolidation](https://he.wikisource.org/w/index.php?oldid=2933935) is from Hebrew Wikisource, CC BY-SA 4.0. [Women's Employment Law amendment 62](https://fs.knesset.gov.il/23/law/23_lsr_593575.pdf), published on 24 December 2020 in Sefer HaHukkim 2886, p. 236, supplies §§4–5 in the accompanying update. The [register](../../inventory/register.json) dates the original law to 10 April 2008, issue 2149, p. 482. Only the consolidated edition is supplied. The model uses the original schedule for unchanged provisions and the amendment's own dates for §4A. It does not reconstruct an earlier edition.
 
@@ -16,6 +16,11 @@ Two examples at `1a55bdb5` informed the draft. Refrigerator safety separates end
 - **§§9–12.** Confidentiality follows the item, recipient and purpose or court authorization. Use a public audience for publication. Budget compliance requires one separate program in the ministry heading. Check both committees, §3 recipient details to date and publication against the same annual report. Inclusion of §4A payments and final completeness before year end remain unresolved. Regulation approval is draft-specific.
 
 Map ordered moments to dates, separating same-day events. Period ends are exclusive except the employment end. Closed registers must be complete, with varying rows for uncertainty. Use unique identifiers per appointment, absence, employment spell, award and document version. Some are conventions. External judgments and risk assessments require evidence. No holiday adjustments.
+
+## Continuing duties
+
+- **§5(c).** The original rule dropped both publication duties the day after a roster change. Treat establishment as appointment of the council with its initial roster. Enter each subsequent change at a distinct moment. Record the event, channel and publication moment for each notice. An outstanding duty continues until publication covering that event in that channel. A single publication covering several changes needs a row for each. [Notices](notices.facts) separates the Gazette and ministry website and tests a second change before the first notice is complete.
+- **§6(b).** The original rule dropped the notice duty when the meeting ended. [Conflict](conflict.facts) keeps the duty from discovery during discussion or handling until notice to the chair serving at delivery. Identify each new concern by the member, topic and moment of discovery. Record a continuing concern only once. The draft assumes a duty already incurred survives departure from office. The text gives no express deadline or rule for that case.
 
 ## Questions for review
 
