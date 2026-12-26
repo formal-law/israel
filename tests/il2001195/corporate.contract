@@ -1,0 +1,8 @@
+define case1()
+  under "A simultaneous corporate request must belong to this claimant and this bundle" if היעדר_הוכחת_תשלום_אינו_מונע(@ראשית,@2015010101) and היעדר_הוכחת_תשלום_אינו_מונע(@יחד,@2015010101)
+define case2()
+  under "A simultaneous corporate request must belong to this claimant and this bundle (2)" if not (היעדר_הוכחת_תשלום_אינו_מונע(@לחוד,@2015010101) or היעדר_הוכחת_תשלום_אינו_מונע(@שגוי,@2015010101))
+define case3()
+  under "A simultaneous corporate request must belong to this claimant and this bundle (3)" if פעולת_רישום(@שגוי,@2015010101) and not ראיה_חותכת(@אישור,@דירה,@התחלה_בתוך_שנתיים,@2015010101)
+define case4()
+  under "A simultaneous corporate request must belong to this claimant and this bundle (4)" if not (משתכן(@לי,@דירה,@2015010101))

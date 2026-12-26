@@ -1,0 +1,6 @@
+define case1()
+  under "The index clock begins at day sixty, and an unchanged index produces zero" if יום_קובע(@מענק,@עיר,@20231231)
+define case2()
+  under "The index clock begins at day sixty, and an unchanged index produces zero (2)" if not (פירעון_יתרה_במועד_זה_טעון_הצמדה(@מענק,@עיר,@20231231,@20240229))
+define case3()
+  under "The index clock begins at day sixty, and an unchanged index produces zero (3)" if טעונה_הצמדה(@שירות,@20231231,@20240301) and הפרש_הצמדה(@שירות,@0)
