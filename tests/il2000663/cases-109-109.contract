@@ -1,0 +1,2 @@
+define case1()
+  under "109 Does the replacement date alone violate the printed deadline?" if not (not קביעה_ראשונה_בזמן(@תכנית_חינוך))

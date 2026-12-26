@@ -1,0 +1,2 @@
+define case1()
+  under "113 Does this schedule satisfy the timetable in section 7?" if עמידה_בלוח_הזמנים(@לוח113)

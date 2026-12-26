@@ -1,0 +1,2 @@
+define case1()
+  under "69 Has the minister fulfilled the whole duty under section 3(a)?" if not (קביעה_כדין(@הקמה,@הקמה_והפעלה,@20190101))

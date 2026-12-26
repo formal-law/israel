@@ -1,11 +1,9 @@
 # 115
-# Use consecutive dates for the opening of school year 5768 and its following day.
-כן החלה_השנה_כשמועד_פתיחתה_חסר(תשסח,20070901)
-כן החלה_השנה_כשמועד_פתיחתה_חסר(תשסח,20070902)
-# The last pupil in each group represents the completion of that group. Both groups are complete the following day.
-לא כלול_בקביעת_השר_להחלה(lastHome115,חולים,20070901)
-כן כלול_בקביעת_השר_להחלה(lastHome115,חולים,20070902)
-כן כלול_בקביעת_השר_להחלה(lastInHospital115,מאושפזים,20070901)
-כן כלול_בקביעת_השר_להחלה(lastInHospital115,מאושפזים,20070902)
-# Check whether the incomplete opening-day schedule meets the completion limit on that day.
-? not חובה_להשלים_החלה(@20070901) or (כלול_בקביעת_השר_להחלה(@lastHome115,@חולים,@20070901) and כלול_בקביעת_השר_להחלה(@lastInHospital115,@מאושפזים,@20070901))
+# The exact dates stand for the school-year milestones in the question.
+כן תחילת_הלימודים(תשסח,20070901)
+כן קבע_שלבים(שר_החינוך,לוח115)
+כן שנת_תחילת_השלבים(לוח115,חולים,תשסו)
+כן תאריך_כיסוי_מלא(לוח115,חולים,20070902)
+כן שנת_תחילת_השלבים(לוח115,מאושפזים,תשסו)
+כן תאריך_כיסוי_מלא(לוח115,מאושפזים,20070901)
+? עמידה_בלוח_הזמנים(@לוח115)

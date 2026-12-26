@@ -1,0 +1,6 @@
+define case1()
+  under "Missing invoice total cannot be two amounts at once" if across some record (עלות(@שכר,@100)) and across some record (not (עלות(@שכר,@100)))
+define case2()
+  under "Missing invoice total cannot be two amounts at once (2)" if across some record (עלות(@שכר,@120)) and across some record (not (עלות(@שכר,@120)))
+define case3()
+  under "Missing invoice total cannot be two amounts at once (3)" if not (עלות(@שכר,@100) and עלות(@שכר,@120))

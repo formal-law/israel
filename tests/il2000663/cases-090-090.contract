@@ -1,0 +1,2 @@
+define case1()
+  under "90 (disputed) Must the local education authority fund 30% of those hospital lessons?" if not (השתתפות_רשות_בפעילות(@עיר,@ילדה,@שיעור,@20190130,@3000))

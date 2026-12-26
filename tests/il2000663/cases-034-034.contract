@@ -1,0 +1,2 @@
+define case1()
+  under "34 Can Eli count his sister's days toward his continuing illness?" if not (some m:מחלה_או_ליקוי (תקופה_למניין(@אלי,@שני,m,@20190115)))

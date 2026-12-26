@@ -1,0 +1,2 @@
+define case1()
+  under "97 Does Cedar owe 2,000 shekels under the provision?" if סכום_השתתפות_בית_חולים(@ארז,@כיתה,@תחזוקה,@20190101,@2000)

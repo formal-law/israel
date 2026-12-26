@@ -1,0 +1,6 @@
+define case1()
+  under "Missing ordinary share cannot allow two shares at once" if across some record (שיעור_המימון_לחולה(@מדינה,@עיר,@דן,@20250122,@5000)) and across some record (not (שיעור_המימון_לחולה(@מדינה,@עיר,@דן,@20250122,@5000)))
+define case2()
+  under "Missing ordinary share cannot allow two shares at once (2)" if across some record (שיעור_המימון_לחולה(@מדינה,@עיר,@דן,@20250122,@6000)) and across some record (not (שיעור_המימון_לחולה(@מדינה,@עיר,@דן,@20250122,@6000)))
+define case3()
+  under "Missing ordinary share cannot allow two shares at once (3)" if not (שיעור_המימון_לחולה(@מדינה,@עיר,@דן,@20250122,@5000) and שיעור_המימון_לחולה(@מדינה,@עיר,@דן,@20250122,@6000))

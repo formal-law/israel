@@ -1,0 +1,6 @@
+define case1()
+  under "The deadline cannot be reached and then unreached" if across some record (חובה_להשלים_החלה(@20070902)) and across some record (not (חובה_להשלים_החלה(@20070902)))
+define case2()
+  under "The deadline cannot be reached and then unreached (2)" if across some record (חובה_להשלים_החלה(@20070903)) and across some record (not (חובה_להשלים_החלה(@20070903)))
+define case3()
+  under "The deadline cannot be reached and then unreached (3)" if not (חובה_להשלים_החלה(@20070902) and not חובה_להשלים_החלה(@20070903))

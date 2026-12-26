@@ -1,0 +1,2 @@
+define case1()
+  under "82 Are all approvals required by section 3(c) in place?" if תנאי_קביעת_נוהל(@procedure82,@cedar82,@20190101)

@@ -1,0 +1,8 @@
+define case1()
+  under "Hospital lesson, both parents agree, cost pending" if חובה_לחנך_במסגרת_באשפוז(@דן,@תכנית,@צפון,@20250122)
+define case2()
+  under "Hospital lesson, both parents agree, cost pending (2)" if not (ניתן_לחנך_במסגרת(@דן,@תכנית,@צפון,@אחרת,@20250122))
+define case3()
+  under "Hospital lesson, both parents agree, cost pending (3)" if across some record (סכום_למימון_המדינה_באשפוז(@דן,@צפון,@שכר,@20250122,@100)) and across some record (not (סכום_למימון_המדינה_באשפוז(@דן,@צפון,@שכר,@20250122,@100)))
+define case4()
+  under "Hospital lesson, both parents agree, cost pending (4)" if not (סכום_למימון_המדינה_באשפוז(@דן,@צפון,@שכר,@20250122,@100) and סכום_למימון_המדינה_באשפוז(@דן,@צפון,@שכר,@20250122,@120))

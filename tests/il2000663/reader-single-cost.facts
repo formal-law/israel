@@ -1,0 +1,5 @@
+## Missing invoice total cannot be two amounts at once
+כן הוצאה_על(שכר,שיעור)
+? open: עלות(@שכר,@100)
+? open: עלות(@שכר,@120)
+? no: עלות(@שכר,@100) and עלות(@שכר,@120)

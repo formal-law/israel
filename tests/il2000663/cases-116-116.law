@@ -11,12 +11,13 @@
 סוג מסגרת = אין
 סוג מסמך = אין
 סוג מספר_יום = 39326, 39327
+סוג מתווה = לוח116
 סוג פעילות = אין
 סוג רשות = אין
 סוג שיעור = 0
 סוג שנה = 2007
 סוג תאריך = 20070901, 20070902
-סוג תלמיד = lastHome116, lastInHospital116
+סוג תלמיד = אין
 סוג תקופה = אין
 
 # לוח השנה
@@ -24,12 +25,10 @@
 כן מספרו_בלוח(20070902,39327)
 
 # 116
-# Use consecutive dates for the opening of school year 5768 and its following day.
-כן החלה_השנה_כשמועד_פתיחתה_חסר(תשסח,20070901)
-כן החלה_השנה_כשמועד_פתיחתה_חסר(תשסח,20070902)
-# The last pupil in each group represents the completion of that group. Both groups are complete the following day.
-כן כלול_בקביעת_השר_להחלה(lastHome116,חולים,20070901)
-כן כלול_בקביעת_השר_להחלה(lastHome116,חולים,20070902)
-לא כלול_בקביעת_השר_להחלה(lastInHospital116,מאושפזים,20070901)
-כן כלול_בקביעת_השר_להחלה(lastInHospital116,מאושפזים,20070902)
-# Check whether the incomplete opening-day schedule meets the completion limit on that day.
+# The exact dates stand for the school-year milestones in the question.
+כן תחילת_הלימודים(תשסח,20070901)
+כן קבע_שלבים(שר_החינוך,לוח116)
+כן שנת_תחילת_השלבים(לוח116,חולים,תשסו)
+כן תאריך_כיסוי_מלא(לוח116,חולים,20070901)
+כן שנת_תחילת_השלבים(לוח116,מאושפזים,תשסו)
+כן תאריך_כיסוי_מלא(לוח116,מאושפזים,20070902)

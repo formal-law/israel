@@ -1,0 +1,2 @@
+define case1()
+  under "41 Does the plan cover everyone required by section 2(a)?" if not (תכנית_חינוך_לשתי_הקבוצות(@plan41))

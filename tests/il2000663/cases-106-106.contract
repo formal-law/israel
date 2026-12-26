@@ -1,2 +1,2 @@
 define case1()
-  under "106 Do both acts meet the deadline printed in section 5(b)?" if not איחר_בקביעה_הראשונה(@תכנית_חינוך,@20050430) and not איחר_בקביעה_הראשונה(@הקמה_והפעלה,@20050430)
+  under "106 Do both acts meet the deadline printed in section 5(b)?" if קביעה_ראשונה_בזמן(@תכנית_חינוך) and קביעה_ראשונה_בזמן(@הקמה_והפעלה)

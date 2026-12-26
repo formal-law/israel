@@ -11,6 +11,7 @@
 סוג מסגרת = class91, class92, class93
 סוג מסמך = contribution91, contribution92, contribution93
 סוג מספר_יום = 43466
+סוג מתווה = אין
 סוג פעילות = אין
 סוג רשות = אין
 סוג שיעור = 0
@@ -25,6 +26,7 @@
 # 91
 # An arbitrary snapshot in 2019.
 כן נושא_המסמך(contribution91,השתתפות_בהוצאות)
+כן עוסק_בעלויות_הפעלת_המסגרת(contribution91)
 כן שר_החינוך_קבע(contribution91,20190101)
 כן אישור_שר_הבריאות(contribution91,20190101)
 כן התייעץ_עם_שר_האוצר(contribution91,20190101)
@@ -37,6 +39,7 @@
 # 92
 # An arbitrary snapshot in 2019.
 כן נושא_המסמך(contribution92,השתתפות_בהוצאות)
+כן עוסק_בעלויות_הפעלת_המסגרת(contribution92)
 כן שר_החינוך_קבע(contribution92,20190101)
 כן אישור_שר_הבריאות(contribution92,20190101)
 לא התייעץ_עם_שר_האוצר(contribution92,20190101)
@@ -48,6 +51,7 @@
 # 93
 # An arbitrary snapshot in 2019.
 כן נושא_המסמך(contribution93,השתתפות_בהוצאות)
+כן עוסק_בעלויות_הפעלת_המסגרת(contribution93)
 כן שר_החינוך_קבע(contribution93,20190101)
 לא אישור_שר_הבריאות(contribution93,20190101)
 כן התייעץ_עם_שר_האוצר(contribution93,20190101)

@@ -11,6 +11,7 @@
 סוג מסגרת = אין
 סוג מסמך = plan88
 סוג מספר_יום = 43466, 43487
+סוג מתווה = אין
 סוג פעילות = lesson_pupil88
 סוג רשות = authority88
 סוג שיעור = 0, 3000, 7000, 10000
@@ -50,3 +51,8 @@
 כן סכום_הוצאה(cost_pupil88,1000)
 כן רשות_חינוך_מקומית_לתלמיד(authority88,pupil88,20190122)
 # No split is known. Include the tested split and alternatives in the rate domain.
+# Both school years had begun before the modern record dates. Fix those unrelated inputs for the engine.
+כן החלה_השנה_כשמועד_פתיחתה_חסר(תשסו,20190101)
+כן החלה_השנה_כשמועד_פתיחתה_חסר(תשסח,20190101)
+כן החלה_השנה_כשמועד_פתיחתה_חסר(תשסו,20190122)
+כן החלה_השנה_כשמועד_פתיחתה_חסר(תשסח,20190122)

@@ -1,0 +1,6 @@
+define case1()
+  under "School year had begun by September 3, exact first date missing" if חובה_להשלים_החלה(@20070903)
+define case2()
+  under "School year had begun by September 3, exact first date missing (2)" if חובה_להשלים_החלה(@20070904)
+define case3()
+  under "School year had begun by September 3, exact first date missing (3)" if חובת_המדינה_לממן_אשפוז(@דן,@צפון,@20070904)

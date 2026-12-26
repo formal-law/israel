@@ -1,0 +1,4 @@
+## The deadline cannot be reached and then unreached
+? open: חובה_להשלים_החלה(@20070902)
+? open: חובה_להשלים_החלה(@20070903)
+? no: חובה_להשלים_החלה(@20070902) and not חובה_להשלים_החלה(@20070903)

@@ -1,2 +1,2 @@
 define case1()
-  under "42 Does the plan provide education within the meaning of this Law?" if not (חינוך(@recreation42))
+  under "42 Does the plan provide education within the meaning of this Law?" if not (תכנית_חינוך_לשתי_הקבוצות(@plan42))

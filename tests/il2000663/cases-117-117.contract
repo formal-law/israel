@@ -1,0 +1,2 @@
+define case1()
+  under "117 Is that early completion permitted by the timetable?" if עמידה_בלוח_הזמנים(@לוח117)

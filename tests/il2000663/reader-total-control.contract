@@ -1,0 +1,6 @@
+define case1()
+  under "Missing cost, 100 included as a candidate" if חינוך_בבית_לפי_התכנית(@שיעור,@דן,@20250122)
+define case2()
+  under "Missing cost, 100 included as a candidate (2)" if across some record (עלות(@שכר,@100)) and across some record (not (עלות(@שכר,@100)))
+define case3()
+  under "Missing cost, 100 included as a candidate (3)" if across some record (סכום_למימון_בבית(@מדינה,@עיר,@דן,@שכר,@20250122,@50)) and across some record (not (סכום_למימון_בבית(@מדינה,@עיר,@דן,@שכר,@20250122,@50)))

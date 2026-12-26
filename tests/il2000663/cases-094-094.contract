@@ -1,0 +1,2 @@
+define case1()
+  under "94 Does section 4(b) itself require Cedar to pay a fixed share of operating expenses?" if not (some r:שיעור (השתתפות_בית_חולים(@ארז,@כיתה,@20190101,r)))

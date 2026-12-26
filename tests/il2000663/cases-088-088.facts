@@ -27,3 +27,8 @@
 # No split is known. Include the tested split and alternatives in the rate domain.
 סוג שיעור = 0, 3000, 7000, 10000
 ? סכום_למימון_בבית(@מדינה,@authority88,@pupil88,@cost_pupil88,@20190122,@700)
+# Both school years had begun before the modern record dates. Fix those unrelated inputs for the engine.
+כן החלה_השנה_כשמועד_פתיחתה_חסר(תשסו,20190101)
+כן החלה_השנה_כשמועד_פתיחתה_חסר(תשסח,20190101)
+כן החלה_השנה_כשמועד_פתיחתה_חסר(תשסו,20190122)
+כן החלה_השנה_כשמועד_פתיחתה_חסר(תשסח,20190122)

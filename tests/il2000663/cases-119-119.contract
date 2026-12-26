@@ -1,2 +1,2 @@
 define case1()
-  under "119 Does the schedule include Cedar in 5766?" if across some record (כלול_בקביעת_השר_להחלה(@pupil_cedar119,@מאושפזים,@20060115)) and across some record (not (כלול_בקביעת_השר_להחלה(@pupil_cedar119,@מאושפזים,@20060115)))
+  under "119 Does the schedule include Cedar in 5766?" if across some record (המוסד_בשנת_הפתיחה(@לוח,@ארז)) and across some record (not (המוסד_בשנת_הפתיחה(@לוח,@ארז)))

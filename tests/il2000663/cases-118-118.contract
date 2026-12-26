@@ -1,0 +1,2 @@
+define case1()
+  under "118 Was this staging determined by the official specified in section 7?" if not (קביעת_שלבים_בידי_המוסמך(@לוח118))

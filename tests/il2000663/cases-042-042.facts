@@ -12,4 +12,6 @@
 # The same supervised recreation is the only activity offered to either group.
 לא הוראה(recreation42)
 לא לימוד(recreation42)
-? חינוך(@recreation42)
+כן פעילות_מוצעת(plan42,חולים,recreation42)
+כן פעילות_מוצעת(plan42,מאושפזים,recreation42)
+? תכנית_חינוך_לשתי_הקבוצות(@plan42)

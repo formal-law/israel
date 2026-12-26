@@ -1,0 +1,2 @@
+define case1()
+  under "96 Does the contribution power in section 4(b) extend to this expense?" if not (רשאי_לקבוע_השתתפות_בית_חולים(@צו,@20190101))

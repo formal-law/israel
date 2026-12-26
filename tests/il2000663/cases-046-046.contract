@@ -1,0 +1,2 @@
+define case1()
+  under "46 Does section 2(a) permit adaptation after that consideration?" if רשאי_להתאים_שיעורים(@plan46,@20190101)

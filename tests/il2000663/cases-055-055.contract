@@ -1,0 +1,2 @@
+define case1()
+  under "55 Does the hospital consent clause exclude the objecting parent solely because of residence?" if not (not דרושה_הסכמת_הורה(@ב,@לאה,@מאושפזים,@20190101))
