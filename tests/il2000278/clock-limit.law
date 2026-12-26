@@ -1,0 +1,35 @@
+# Written by tools/cases.py from clock-limit.facts. Change that file.
+סוג אדם = אין
+סוג ארגון = אין
+סוג הכרזה = Minister, Other
+סוג חודשי_מאסר = 0
+סוג חפץ = אין
+סוג מועד = 1, 2
+סוג מספר = 47, 48
+סוג מעשה = אין
+סוג מקום = אין
+סוג סגירה = אין
+סוג פעולה = אין
+סוג פריט_לבוש = אין
+סוג צו = אין
+סוג רשות = אין
+סוג שטח = City, Port
+סוג תאריך = 20240101
+
+# 9C(b) Two alternative findings leave expiry at the 48 hour boundary open
+כן תחילת_תוקף_לפי_9ג(Minister,City,1)
+כן נתוני_הפקיעה_לפי_9ג_נכונים_למועד(Minister,City,2)
+לא פקיעה_שלא_תועדה(Minister,City,2)
+כן הכרזת_שר(City)
+לא הכרזת_ממשלה(City)
+לא שינוי_או_הארכת_ממשלה(City)
+לא בוטלה(City)
+משתנה שעות_חול_מהכרזה(City,47) = early
+משתנה שעות_חול_מהכרזה(City,48) = אינו early
+
+# 9C(b) Another area at the limit has a definite expiry
+כן תחילת_תוקף_לפי_9ג(Other,Port,1)
+כן נתוני_הפקיעה_לפי_9ג_נכונים_למועד(Other,Port,2)
+כן הכרזת_שר(Port)
+לא שינוי_או_הארכת_ממשלה(Port)
+כן שעות_חול_מהכרזה(Port,48)

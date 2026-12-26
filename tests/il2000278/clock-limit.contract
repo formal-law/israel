@@ -1,0 +1,6 @@
+define case1()
+  under "9C(b) Two alternative findings leave expiry at the 48 hour boundary open" if across some record (מצב_מיוחד_במועד(@City,@2)) and across some record (not (מצב_מיוחד_במועד(@City,@2)))
+define case2()
+  under "9C(b) Two alternative findings leave expiry at the 48 hour boundary open (2)" if מצב_מיוחד_במועד(@City,@2) or תום_הכרזת_שר(@City,@48)
+define case3()
+  under "9C(b) Another area at the limit has a definite expiry" if not (מצב_מיוחד_במועד(@Port,@2))

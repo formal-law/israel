@@ -1,0 +1,8 @@
+define case1()
+  under "9C(a)(4) A rejected declaration is still within the 48 countable hours" if מצב_מיוחד_במועד(@Port,@2)
+define case2()
+  under "9C(a)(4) A rejected declaration is still within the 48 countable hours (2)" if חודשי_מאסר_או_קנס(@Dan,@First,@Port,@2,@12)
+define case3()
+  under "9C(a)(3) Without committee action four elapsed days cannot also be five" if מצב_מיוחד_במועד(@City,@2)
+define case4()
+  under "9C(a)(3) Without committee action four elapsed days cannot also be five (2)" if חודשי_מאסר_או_קנס(@Dan,@Second,@City,@2,@12)

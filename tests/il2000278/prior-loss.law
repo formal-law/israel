@@ -1,0 +1,41 @@
+# Written by tools/cases.py from prior-loss.facts. Change that file.
+סוג אדם = Dan
+סוג ארגון = אין
+סוג הכרזה = אין
+סוג חודשי_מאסר = 0
+סוג חפץ = Old, New
+סוג מועד = 1, 2, 3, 4
+סוג מספר = 0
+סוג מעשה = First, Second
+סוג מקום = אין
+סוג סגירה = אין
+סוג פעולה = אין
+סוג פריט_לבוש = אין
+סוג צו = Move, Replace
+סוג רשות = Council
+סוג שטח = City
+סוג תאריך = 20240101
+
+# 22B and 22C Destruction before first service leaves no lot to move, sell or enforce against
+כן הושמד_כל_החומר(Old,1)
+כן ניתן_צו(Move,Dan,Old,2)
+כן לפי_תקנות_22ב_א_2(Move)
+כן מועד_אחרון_בצו(Move,3)
+כן נשפט_על_אי_קיום(Dan,Move,4)
+כן מקום_ביצוע_הצו(Move,City,4)
+כן תקנות_מסמיכות_לביצוע(Council,Move,City,4)
+כן מתקיימים_תנאי_התקנות_לביצוע(Council,Move,City,4)
+כן שעת_התקפה_במועד(City,4)
+כן מעשה_בשטח(Dan,First,City,4)
+כן המעשה_נוגע_לקיום_צו(First,Move)
+
+# 22B, 22C and 24(b)(1) A different lot in the same warehouse still needs moving
+כן ניתן_צו(Replace,Dan,New,2)
+כן לפי_תקנות_22ב_א_2(Replace)
+כן מועד_אחרון_בצו(Replace,3)
+כן נשפט_על_אי_קיום(Dan,Replace,4)
+כן מקום_ביצוע_הצו(Replace,City,4)
+כן תקנות_מסמיכות_לביצוע(Council,Replace,City,4)
+כן מתקיימים_תנאי_התקנות_לביצוע(Council,Replace,City,4)
+כן מעשה_בשטח(Dan,Second,City,4)
+כן המעשה_נוגע_לקיום_צו(Second,Replace)

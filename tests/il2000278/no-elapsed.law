@@ -1,0 +1,39 @@
+# Written by tools/cases.py from no-elapsed.facts. Change that file.
+סוג אדם = Dan, Ada
+סוג ארגון = אין
+סוג הכרזה = Initial, Other
+סוג חודשי_מאסר = 12, 3
+סוג חפץ = אין
+סוג מועד = 1, 2
+סוג מספר = 49
+סוג מעשה = First, Next
+סוג מקום = אין
+סוג סגירה = אין
+סוג פעולה = אין
+סוג פריט_לבוש = אין
+סוג צו = אין
+סוג רשות = אין
+סוג שטח = Port, City
+סוג תאריך = 20240101
+
+# 9C(b) A linked assessment has no measured duration and the period is verified through the act
+כן גיל(Dan,49)
+כן תחילת_תוקף_לפי_9ג(Initial,Port,1)
+כן אומת_רצף_התוקף_עד_וכולל(Initial,Port,2)
+כן נתוני_הפקיעה_לפי_9ג_נכונים_למועד(Initial,Port,2)
+כן הכרזת_שר(Port)
+לא הכרזת_ממשלה(Port)
+לא שינוי_או_הארכת_ממשלה(Port)
+לא בוטלה(Port)
+כן מעשה_בשטח(Ada,First,Port,2)
+כן עבר_על_דין(Ada,First,יתר_החוק)
+
+# 9C(b) No measured duration or evidence of continuity for a different area
+כן תחילת_תוקף_לפי_9ג(Other,City,1)
+כן נתוני_הפקיעה_לפי_9ג_נכונים_למועד(Other,City,2)
+כן הכרזת_שר(City)
+לא הכרזת_ממשלה(City)
+לא שינוי_או_הארכת_ממשלה(City)
+לא בוטלה(City)
+כן מעשה_בשטח(Ada,Next,City,2)
+כן עבר_על_דין(Ada,Next,יתר_החוק)

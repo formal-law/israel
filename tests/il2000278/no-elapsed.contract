@@ -1,0 +1,8 @@
+define case1()
+  under "9C(b) A linked assessment has no measured duration and the period is verified through the act" if חודשי_מאסר_או_קנס(@Ada,@First,@Port,@2,@12)
+define case2()
+  under "9C(b) A linked assessment has no measured duration and the period is verified through the act (2)" if not (חודשי_מאסר_או_קנס(@Ada,@First,@Port,@2,@3))
+define case3()
+  under "9C(b) No measured duration or evidence of continuity for a different area" if across some record (חודשי_מאסר_או_קנס(@Ada,@Next,@City,@2,@12)) and across some record (not (חודשי_מאסר_או_קנס(@Ada,@Next,@City,@2,@12)))
+define case4()
+  under "9C(b) No measured duration or evidence of continuity for a different area (2)" if across some record (חודשי_מאסר_או_קנס(@Ada,@Next,@City,@2,@3)) and across some record (not (חודשי_מאסר_או_קנס(@Ada,@Next,@City,@2,@3)))

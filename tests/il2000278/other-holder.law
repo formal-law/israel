@@ -1,0 +1,43 @@
+# Written by tools/cases.py from other-holder.facts. Change that file.
+סוג אדם = Bo, Ada
+סוג ארגון = אין
+סוג הכרזה = אין
+סוג חודשי_מאסר = 0
+סוג חפץ = Oil, Gas
+סוג מועד = 1, 2, 3, 4, 5, 6, 7, 8
+סוג מספר = 0
+סוג מעשה = אין
+סוג מקום = Plant
+סוג סגירה = Closed
+סוג פעולה = אין
+סוג פריט_לבוש = אין
+סוג צו = Guard, First, Second, Later
+סוג רשות = אין
+סוג שטח = אין
+סוג תאריך = 20240101
+
+# 22C Sale in enforcement against the other joint holder of a different lot
+כן ניתן_צו(Guard,Bo,Oil,1)
+כן לפי_תקנות_22ב_א_2(Guard)
+כן מועד_אחרון_בצו(Guard,2)
+כן נשפט_על_אי_קיום(Bo,Guard,3)
+כן בעל_המפעל_בעת_הדיון(Bo,Plant,3)
+כן משתמש_לייצור(Plant,Oil,3)
+כן הורה_על_סגירה(Closed,Bo,Guard,Plant,Plant,3)
+כן ניתן_צו(First,Ada,Gas,1)
+כן לפי_תקנות_22ב_א_2(First)
+כן נמכר_החומר(Gas,4)
+כן מכירה_למימוש_הצו(First,Ada,Gas,4)
+
+# 22C Sale of this entire lot in enforcement against the other joint holder
+כן ניתן_צו(Second,Ada,Oil,1)
+כן לפי_תקנות_22ב_א_2(Second)
+כן נמכר_החומר(Oil,5)
+כן מכירה_למימוש_הצו(Second,Ada,Oil,5)
+כן נשפט_על_אי_קיום(Bo,Guard,5)
+
+# 22C The old enforcement sale predates a later order after reacquisition
+כן ניתן_צו(Later,Bo,Oil,6)
+כן לפי_תקנות_22ב_א_2(Later)
+כן מועד_אחרון_בצו(Later,7)
+כן נשפט_על_אי_קיום(Bo,Later,8)
