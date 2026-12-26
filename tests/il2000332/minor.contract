@@ -1,0 +1,6 @@
+define case1()
+  under "Private supervision under the Penal Law and a separate completed seizure" if not (מאסר_שישה_חודשים_בתיקון_המקורי(@דן,@גל,@יין,@חוף))
+define case2()
+  under "Private supervision under the Penal Law and a separate completed seizure (2)" if תפיסה_או_השמדה_לרבות_שפיכה_והשלכה(@דן,@גל,@יין,@חוף,@600)
+define case3()
+  under "Private supervision under the Penal Law and a separate completed seizure (3)" if not (תפיסה_או_השמדה_לרבות_שפיכה_והשלכה(@דן,@גל,@שיכר,@חוף,@600))

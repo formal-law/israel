@@ -1,0 +1,6 @@
+define case1()
+  under "Limits and different end dates" if אסור_לממן_הוצאה_מותנית(@אגרה) and בסיס_דואר(@1992,@35) and בסיס_דואר(@1993,@45)
+define case2()
+  under "Limits and different end dates (2)" if בהארכת_הסדרי_חירום_כד_וכו(@19930101) and מועד_נמלים(@1992,@1,@14)
+define case3()
+  under "Limits and different end dates (3)" if not (בהארכת_יציבות_מחירים(@19930101) or מועד_נמלים(@1992,@1,@15))

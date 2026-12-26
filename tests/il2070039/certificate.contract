@@ -1,0 +1,8 @@
+define case1()
+  under "A buyer requests the analyst's certificate. A later demand for testimony changes its evidentiary effect" if across some record (זכות_בדיקה_ותעודה(@דן,@מכר,@שקית,@1)) and across some record (not (זכות_בדיקה_ותעודה(@דן,@מכר,@שקית,@1)))
+define case2()
+  under "A buyer requests the analyst's certificate. A later demand for testimony changes its evidentiary effect (2)" if ממתין_לתעודה(@דן,@מכר,@מדגם,@2) and ראיה_מספקת(@תיק,@גד,@כתב,@מדגם,@3)
+define case3()
+  under "A buyer requests the analyst's certificate. A later demand for testimony changes its evidentiary effect (3)" if not (ממתין_לתעודה(@דן,@מכר,@מדגם,@3) or ראיה_מספקת(@תיק,@גד,@כתב,@מדגם,@4))
+define case4()
+  under "A buyer requests the analyst's certificate. A later demand for testimony changes its evidentiary effect (4)" if הודעה_לעד_במועד(@תיק,@גד)

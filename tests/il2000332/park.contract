@@ -1,0 +1,8 @@
+define case1()
+  under "Opened and recapped, rebutted by one holder for one officer" if לילה(@359) and not לילה(@360) and not לילה(@1259) and לילה(@1260)
+define case2()
+  under "Opened and recapped, rebutted by one holder for one officer (2)" if חזקה(@דן,@רון,@יין,@פארק,@1260) and not חזקה(@רון,@רון,@יין,@פארק,@1260)
+define case3()
+  under "Opened and recapped, rebutted by one holder for one officer (3)" if not (חזקה(@דן,@רון,@בירה,@פארק,@1260) or ציבורי(@קפה))
+define case4()
+  under "Opened and recapped, rebutted by one holder for one officer (4)" if תפיסה_או_השמדה_לרבות_שפיכה_והשלכה(@דן,@רון,@יין,@פארק,@1260) and מאסר_שישה_חודשים_בתיקון_המקורי(@רון,@דן,@יין,@קפה)

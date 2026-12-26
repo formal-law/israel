@@ -1,0 +1,8 @@
+define case1()
+  under "Separate monthly and quarterly installments" if ניכוי_והעברה_לבריאות(@1992,@1,@10) and נותר_לשלם(@נמלים,@1992,@1,@1992011400) and נותר_לשלם(@נמלים,@1992,@1,@1992011402)
+define case2()
+  under "Separate monthly and quarterly installments (2)" if not (נותר_לשלם(@בריאות,@1992,@1,@1992011402) or נותר_לשלם(@נמלים,@1992,@1,@1992011501))
+define case3()
+  under "Separate monthly and quarterly installments (3)" if הבריאות_חייב_להחזיר(@1992,@10,@1993010101)
+define case4()
+  under "Separate monthly and quarterly installments (4)" if not (הבריאות_חייב_להחזיר(@1992,@10,@1993010501))

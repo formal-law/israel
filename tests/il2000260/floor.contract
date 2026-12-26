@@ -1,0 +1,4 @@
+define case1()
+  under "Indexed floor despite no levy" if חיוב_גם_בלי_הטלה(@עיר,@בית,@1992,@11)
+define case2()
+  under "Indexed floor despite no levy (2)" if not (חיוב_גם_בלי_הטלה(@עיר,@בית,@1992,@8))

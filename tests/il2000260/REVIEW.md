@@ -1,8 +1,15 @@
-First reading. Expected before drafting: no conditional expense funding from a fee imposed by later legislation. Israeli port installments fall on the 14th. Postal base changes in 1993. A 1991 property due of 6 over one residential square metre with CPI ratio 11/10 rises to 11 even without levy. No permit to change §12(e). Notice on day 30 timely, day 31 late. Permission for a different property does not transfer. Unknown joint authorization stays open.
-
 Gazette pages checked: SH 1378 pp. 40–43, PDF pages 1–4, §§1–12 and enactment footnote, authenticated browser extraction L0–136 and official PDF via web text. https://fs.knesset.gov.il/12/law/12_lsr_211668.pdf
 Passed 31 December 1991, published 8 January 1992. Compared pinned [revision 2959417](https://he.wikisource.org/w/index.php?oldid=2959417), CC BY-SA 4.0. Restored §§2–11 from gazette with normalized OCR punctuation and reading order. Retain printed §9 Hebrew date alongside 1 January 1990 despite apparent calendar mismatch. No later amendments recorded. This reading concerns the original instruments as changed then.
-
 Use YYYYMMDD and Gregorian fiscal years, except §§3–4 Hebrew years. Statutory actors fixed by role. One annual appropriation, actual spend and report per fiscal year. Use positive CPI series with one observation per reference month and latest index before installment. Arithmetic uses exact NIS equations without rounding. For §10 assume equal monthly principals and nominal land credit. Postal quarters use 1–4 in the month slot. Reduction authorization and offset tested separately from unreduced baseline. Each decision or agreement has a distinct document. Treat property as one classified use in one jurisdiction, prior charge and area unique, permit as an instrument binding authority, property and payer, §12(a)–(d) coded 1–4. Default tax before specific variations. Day observations may include repeated notices. Synthetic finite domains support the selected questions only.
 
-Nine contracts. Changing the 30-day cutoff to strict failed deadline() in a temporary copy.
+## First approximation
+
+Author checks only. No lawyer reviewed this reading. At 1a55bdb5 the refrigerator example informs property and payer identity. The rescue example informs approval and performance.
+
+Sections 1–2 give the budget purpose and test fee funding, threshold changes, replacement financing and rent decisions. Sections 3–8 check substitutions and added periods without deciding entitlement under the receiving statutes. Section 9 takes immigration before the first day of the previous year. Annual distribution after deductions precedes the separate return of unspent funds. Sections 9–11 track full settlement per agency, year and period from the start of the period or the express port due date. Times append two sequence digits to YYYYMMDD. Deduction and remittance are recorded together. Include the relevant values, including 30 days, section number 1 and year 1992. Calculations based on an increase use a zero floor on the increase. Each postal credit is an identified earlier excess eligible at the supplied later quarter, exhausted on full use. Partial settlements and rounding require additional evidence.
+
+Section 12 tests the general assessment and separate departures. Permit.facts checks a later permit against an earlier period, outstanding publication, reporting and late performance. The 30-day rule governs reporting alone. Publication is a duty. Its effect on enforceability is unresolved.
+
+## Questions for review
+
+Section 12(f) permits variations only to (a)–(d). The property in permit.facts has a new use. An otherwise sufficient retrospective permit cannot reach (e). Compare the different express power in il2000445 §9 before transferring that conclusion.

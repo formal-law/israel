@@ -1,0 +1,8 @@
+define case1()
+  under "Approval at the time of committee action" if not (שינוי_תוספת(@גל,@צו,@20230208) or שינוי_תוספת(@גל,@תקנה,@20230209))
+define case2()
+  under "Approval at the time of committee action (2)" if שינוי_תוספת(@גל,@צו,@20230209) and שינוי_תוספת(@גל,@קודם,@20230209)
+define case3()
+  under "Approval at the time of committee action (3)" if ממונה_ביצוע(@גל,@20230208) and ממונה_ביצוע(@גל,@20230209)
+define case4()
+  under "Approval at the time of committee action (4)" if across some record (תקנות(@גל,@תקנה,@20230209)) and across some record (not (תקנות(@גל,@תקנה,@20230209)))
