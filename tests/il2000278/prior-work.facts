@@ -1,0 +1,23 @@
+## 22C An earlier move alone cannot show where the lot remained at service
+כן ניתן_צו(First,Dan,Oil,2)
+כן לפי_תקנות_22ב_א_2(First)
+כן מועד_אחרון_בצו(First,3)
+כן הושלם_ביצוע_הצו(First,Dan,1)
+משתנה הושלם_ביצוע_הצו(First,Dan,2) = stillMoved
+כן נשפט_על_אי_קיום(Dan,First,4)
+כן מעשה_בשטח(Dan,Earlier,Port,4)
+כן המעשה_נוגע_לקיום_צו(Earlier,First)
+? open: רשאי_לצוות_על_מכירת_החומר(@Dan,@First,@Oil,@4)
+? open: עבירה_לפי_24ב1(@Dan,@Earlier,@Port,@4)
+
+## 22C and 24(b) The required condition was already met at service
+כן ניתן_צו(Second,Dan,Gas,2)
+כן לפי_תקנות_22ב_א_2(Second)
+כן מועד_אחרון_בצו(Second,3)
+כן הושלם_ביצוע_הצו(Second,Dan,1)
+כן הושלם_ביצוע_הצו(Second,Dan,2)
+כן נשפט_על_אי_קיום(Dan,Second,4)
+כן מעשה_בשטח(Dan,Already,Port,4)
+כן המעשה_נוגע_לקיום_צו(Already,Second)
+? no: רשאי_לצוות_על_מכירת_החומר(@Dan,@Second,@Gas,@4)
+? no: עבירה_לפי_24ב1(@Dan,@Already,@Port,@4)

@@ -1,0 +1,41 @@
+# Written by tools/cases.py from timed-extension.facts. Change that file.
+סוג אדם = אין
+סוג ארגון = אין
+סוג הכרזה = First, Other
+סוג חודשי_מאסר = 0
+סוג חפץ = אין
+סוג מועד = 1, 2, 3, 4, 5, 6
+סוג מספר = 47, 26, 4, 5
+סוג מעשה = אין
+סוג מקום = אין
+סוג סגירה = אין
+סוג פעולה = אין
+סוג פריט_לבוש = אין
+סוג צו = אין
+סוג רשות = אין
+סוג שטח = Port
+סוג תאריך = 20240101
+
+# 9C An extension uses government hours and days counted from the original declaration
+כן תחילת_תוקף_לפי_9ג(First,Port,1)
+כן מסלול_במועד(First,Port,2,השר_בלבד)
+לא בוטלה_עד_המועד(First,Port,2)
+כן שעות_חול_בתקופה(First,Port,2,47)
+כן מסלול_במועד(First,Port,3,הממשלה_שינתה_או_האריכה)
+כן שעות_חול_בתקופה(First,Port,3,26)
+כן ימים_מתחילת_התקופה(First,Port,3,4)
+לא בוטלה_עד_המועד(First,Port,3)
+לא הוועדה_פעלה_עד_המועד(First,Port,3)
+כן אומת_רצף_התוקף_עד_וכולל(First,Port,3)
+כן מסלול_במועד(First,Port,4,הממשלה_שינתה_או_האריכה)
+כן שעות_חול_בתקופה(First,Port,4,47)
+כן ימים_מתחילת_התקופה(First,Port,4,5)
+לא הוועדה_פעלה_עד_המועד(First,Port,4)
+
+# 9C Timely committee action preserves a separately approved government declaration
+כן תחילת_תוקף_לפי_9ג(Other,Port,5)
+כן מסלול_במועד(Other,Port,6,הממשלה_הכריזה)
+כן ימים_מתחילת_התקופה(Other,Port,6,5)
+כן הוועדה_פעלה_עד_המועד(Other,Port,6)
+לא בוטלה_עד_המועד(Other,Port,6)
+כן אומת_רצף_התוקף_עד_וכולל(Other,Port,6)

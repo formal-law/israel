@@ -1,0 +1,8 @@
+define case1()
+  under "22C An earlier move alone cannot show where the lot remained at service" if across some record (רשאי_לצוות_על_מכירת_החומר(@Dan,@First,@Oil,@4)) and across some record (not (רשאי_לצוות_על_מכירת_החומר(@Dan,@First,@Oil,@4)))
+define case2()
+  under "22C An earlier move alone cannot show where the lot remained at service (2)" if across some record (עבירה_לפי_24ב1(@Dan,@Earlier,@Port,@4)) and across some record (not (עבירה_לפי_24ב1(@Dan,@Earlier,@Port,@4)))
+define case3()
+  under "22C and 24(b) The required condition was already met at service" if not (רשאי_לצוות_על_מכירת_החומר(@Dan,@Second,@Gas,@4))
+define case4()
+  under "22C and 24(b) The required condition was already met at service (2)" if not (עבירה_לפי_24ב1(@Dan,@Already,@Port,@4))

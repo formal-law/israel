@@ -1,0 +1,40 @@
+## 9B A single omission at issue under two orders with no identification of the affected duty
+כן ניתן_צו(First,Dana,Gas,2)
+כן לפי_תקנות_22ב_א_2(First)
+כן מועד_אחרון_בצו(First,3)
+כן ניתן_צו(Second,Dana,Oil,1)
+כן לפי_תקנות_22ב_א_2(Second)
+כן מועד_אחרון_בצו(Second,2)
+כן מעשה_בשטח(Dana,Unclear,City,4)
+כן המעשה_נוגע_לקיום_צו(Unclear,First)
+כן המעשה_נוגע_לקיום_צו(Unclear,Second)
+כן נבצר_עקב_שירות_הסעה(Dana,Unclear,צו_לפי_הדינים)
+? open: עבירה_לפי_24ב1(@Dana,@Unclear,@City,@4)
+
+## 9B Transport prevented compliance only with the first order
+כן מעשה_בשטח(Dana,Identified,City,4)
+כן המעשה_נוגע_לקיום_צו(Identified,First)
+כן המעשה_נוגע_לקיום_צו(Identified,Second)
+כן נבצר_עקב_שירות_הסעה(Dana,Identified,צו_לפי_הדינים)
+כן נבצר_לקיים_צו_עקב_שירות_הסעה(Dana,Identified,First)
+? no: עבירה_בשל_אי_קיום_צו(@Dana,@Identified,@First,@4)
+? yes: עבירה_בשל_אי_קיום_צו(@Dana,@Identified,@Second,@4)
+? yes: עבירה_לפי_24ב1(@Dana,@Identified,@City,@4)
+? yes: חודשי_מאסר_או_קנס(@Dana,@Identified,@City,@4,@3)
+
+## 9B Transport prevented both duties
+כן מעשה_בשטח(Dana,Both,City,4)
+כן המעשה_נוגע_לקיום_צו(Both,First)
+כן המעשה_נוגע_לקיום_צו(Both,Second)
+כן נבצר_לקיים_צו_עקב_שירות_הסעה(Dana,Both,First)
+כן נבצר_לקיים_צו_עקב_שירות_הסעה(Dana,Both,Second)
+? no: עבירה_לפי_24ב1(@Dana,@Both,@City,@4)
+? no: חלופת_קנס_לפי_24ב(@Dana,@Both,@City,@4)
+
+## 9B A finding on the same breach cannot bypass an order-specific transport excuse
+כן מעשה_בשטח(Dana,Known,City,4)
+כן המעשה_נוגע_לקיום_צו(Known,First)
+כן עבר_על_דין(Dana,Known,צו_לפי_הדינים)
+כן נבצר_לקיים_צו_עקב_שירות_הסעה(Dana,Known,First)
+? yes: הפרה_או_התרשלות(@Dana,@Known,@צו_לפי_הדינים,@4)
+? no: עבירה_לפי_24ב1(@Dana,@Known,@City,@4)

@@ -1,0 +1,8 @@
+define case1()
+  under "Appeal of joint ruling changes both extensions separately" if פסק_על_הארכה(@מחוזי,@א,@אב) and פסק_על_הארכה(@מחוזי,@ב,@בב)
+define case2()
+  under "Appeal of joint ruling changes both extensions separately (2)" if not (פסק_על_הארכה(@מחוזי,@ב,@אב))
+define case3()
+  under "Appeal of joint ruling changes both extensions separately (3)" if תנאי_בתוקף(@א,@חדש,@5) and not תנאי_בתוקף(@ב,@חדש,@5) and תנאי_בתוקף(@ב,@קודם,@5)
+define case4()
+  under "Appeal of joint ruling changes both extensions separately (4)" if תנאי_בתוקף(@ב,@חדש,@6)

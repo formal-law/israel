@@ -1,0 +1,8 @@
+define case1()
+  under "Joint ruling on extension A and the whole of B" if בקשה_לפי_הסעיף(@בקשהא,@א,@3) and בקשה_לפי_הסעיף(@בקשהא,@ב,@3)
+define case2()
+  under "Joint ruling on extension A and the whole of B (2)" if החלטה_בתוקף(@א,@4) and בוטלה_הארכה(@אב,@4) and not בוטלה(@א,@4)
+define case3()
+  under "Joint ruling on extension A and the whole of B (3)" if בוטלה(@ב,@4) and not החלטה_בתוקף(@ב,@4)
+define case4()
+  under "Joint ruling on extension A and the whole of B (4)" if not (החלטה_בתוקף(@א,@5) or החלטה_בתוקף(@ב,@6))

@@ -1,0 +1,38 @@
+# Written by tools/cases.py from minister-continuity.facts. Change that file.
+סוג אדם = Dan, Ada
+סוג ארגון = אין
+סוג הכרזה = Initial, Other
+סוג חודשי_מאסר = 12
+סוג חפץ = Oil
+סוג מועד = 1, 3, 2, 4
+סוג מספר = 30
+סוג מעשה = First
+סוג מקום = אין
+סוג סגירה = אין
+סוג פעולה = אין
+סוג פריט_לבוש = אין
+סוג צו = Move
+סוג רשות = Council
+סוג שטח = City, Port
+סוג תאריך = 20240101
+
+# 9C(b) Thirty counted hours with no cancellation or extension establish continuing force
+כן תחילת_תוקף_לפי_9ג(Initial,City,1)
+כן נתוני_הפקיעה_לפי_9ג_נכונים_למועד(Initial,City,3)
+כן הכרזת_שר(City)
+לא הכרזת_ממשלה(City)
+לא שינוי_או_הארכת_ממשלה(City)
+לא בוטלה(City)
+כן שעות_חול_מהכרזה(City,30)
+כן מעשה_בשטח(Dan,First,City,3)
+כן עבר_על_דין(Dan,First,יתר_החוק)
+כן ניתן_צו(Move,Ada,Oil,1)
+כן לפי_תקנות_22ב_א_2(Move)
+כן מקום_ביצוע_הצו(Move,City,3)
+כן תקנות_מסמיכות_לביצוע(Council,Move,City,3)
+כן מתקיימים_תנאי_התקנות_לביצוע(Council,Move,City,3)
+
+# 9C(b) Cancellation status uncertain for a different ministerial declaration
+כן תחילת_תוקף_לפי_9ג(Other,Port,1)
+כן מסלול_במועד(Other,Port,3,השר_בלבד)
+כן שעות_חול_בתקופה(Other,Port,3,30)

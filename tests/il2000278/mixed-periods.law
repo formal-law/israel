@@ -1,0 +1,51 @@
+# Written by tools/cases.py from mixed-periods.facts. Change that file.
+סוג אדם = Ada, Dan
+סוג ארגון = אין
+סוג הכרזה = Minister, Council
+סוג חודשי_מאסר = 12, 3
+סוג חפץ = Oil
+סוג מועד = 1, 2, 3, 4
+סוג מספר = 74, 26
+סוג מעשה = Wear, Again
+סוג מקום = אין
+סוג סגירה = אין
+סוג פעולה = אין
+סוג פריט_לבוש = Coat
+סוג צו = Move
+סוג רשות = City
+סוג שטח = Port
+סוג תאריך = 20240101
+
+# 9C The first ministerial period ended when an independent government period began
+כן תחילת_תוקף_לפי_9ג(Minister,Port,1)
+כן תום_תוקף_לפי_9ג(Minister,Port,2)
+כן תחילת_תוקף_לפי_9ג(Council,Port,2)
+כן אומת_רצף_התוקף_עד_וכולל(Council,Port,3)
+כן נתוני_הפקיעה_לפי_9ג_נכונים_למועד(Council,Port,3)
+כן הכרזת_שר(Port)
+כן הכרזת_ממשלה(Port)
+לא שינוי_או_הארכת_ממשלה(Port)
+לא בוטלה(Port)
+לא נדחתה_בוועדה(Port)
+לא לא_הופיע_איש_מהמוזמנים(Port)
+כן פעולת_ועדה(Port)
+כן שעות_חול_מהכרזה(Port,74)
+כן שעות_חול_מממשלה(Port,26)
+כן מעשה_בשטח(Ada,Wear,Port,3)
+כן לבש_מדי_הגא(Ada,Wear,Coat)
+לא הוסמך_ללבוש(Ada,Wear,Coat)
+כן ניתן_צו(Move,Dan,Oil,1)
+כן לפי_תקנות_22ב_א_2(Move)
+כן מקום_ביצוע_הצו(Move,Port,3)
+כן תקנות_מסמיכות_לביצוע(City,Move,Port,3)
+כן מתקיימים_תנאי_התקנות_לביצוע(City,Move,Port,3)
+
+# 9C Later evidence identifies the government period as cancelled
+כן מסלול_במועד(Council,Port,4,הממשלה_הכריזה)
+כן בוטלה_עד_המועד(Council,Port,4)
+כן מעשה_בשטח(Ada,Again,Port,4)
+כן לבש_מדי_הגא(Ada,Again,Coat)
+לא הוסמך_ללבוש(Ada,Again,Coat)
+כן מקום_ביצוע_הצו(Move,Port,4)
+כן תקנות_מסמיכות_לביצוע(City,Move,Port,4)
+כן מתקיימים_תנאי_התקנות_לביצוע(City,Move,Port,4)

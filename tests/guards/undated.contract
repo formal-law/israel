@@ -1,0 +1,6 @@
+define case1()
+  under "One undated extension cannot cover day 91 after expiry" if not (החלטה_בתוקף(@א,@3))
+define case2()
+  under "One undated extension cannot cover day 91 after expiry (2)" if החלטה_בתוקף(@א,@2)
+define case3()
+  under "One undated extension cannot cover day 91 after expiry (3)" if not (בתוך_התקופה(@אב,@3) or תקופה_בתוקף(@אב,@3))

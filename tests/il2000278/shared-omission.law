@@ -1,0 +1,49 @@
+# Written by tools/cases.py from shared-omission.facts. Change that file.
+סוג אדם = Dana
+סוג ארגון = אין
+סוג הכרזה = אין
+סוג חודשי_מאסר = 3
+סוג חפץ = Gas, Oil
+סוג מועד = 2, 3, 1, 4
+סוג מספר = 0
+סוג מעשה = Unclear, Identified, Both, Known
+סוג מקום = אין
+סוג סגירה = אין
+סוג פעולה = אין
+סוג פריט_לבוש = אין
+סוג צו = First, Second
+סוג רשות = אין
+סוג שטח = City
+סוג תאריך = 20240101
+
+# 9B A single omission at issue under two orders with no identification of the affected duty
+כן ניתן_צו(First,Dana,Gas,2)
+כן לפי_תקנות_22ב_א_2(First)
+כן מועד_אחרון_בצו(First,3)
+כן ניתן_צו(Second,Dana,Oil,1)
+כן לפי_תקנות_22ב_א_2(Second)
+כן מועד_אחרון_בצו(Second,2)
+כן מעשה_בשטח(Dana,Unclear,City,4)
+כן המעשה_נוגע_לקיום_צו(Unclear,First)
+כן המעשה_נוגע_לקיום_צו(Unclear,Second)
+כן נבצר_עקב_שירות_הסעה(Dana,Unclear,צו_לפי_הדינים)
+
+# 9B Transport prevented compliance only with the first order
+כן מעשה_בשטח(Dana,Identified,City,4)
+כן המעשה_נוגע_לקיום_צו(Identified,First)
+כן המעשה_נוגע_לקיום_צו(Identified,Second)
+כן נבצר_עקב_שירות_הסעה(Dana,Identified,צו_לפי_הדינים)
+כן נבצר_לקיים_צו_עקב_שירות_הסעה(Dana,Identified,First)
+
+# 9B Transport prevented both duties
+כן מעשה_בשטח(Dana,Both,City,4)
+כן המעשה_נוגע_לקיום_צו(Both,First)
+כן המעשה_נוגע_לקיום_צו(Both,Second)
+כן נבצר_לקיים_צו_עקב_שירות_הסעה(Dana,Both,First)
+כן נבצר_לקיים_צו_עקב_שירות_הסעה(Dana,Both,Second)
+
+# 9B A finding on the same breach cannot bypass an order-specific transport excuse
+כן מעשה_בשטח(Dana,Known,City,4)
+כן המעשה_נוגע_לקיום_צו(Known,First)
+כן עבר_על_דין(Dana,Known,צו_לפי_הדינים)
+כן נבצר_לקיים_צו_עקב_שירות_הסעה(Dana,Known,First)

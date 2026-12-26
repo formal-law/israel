@@ -1,0 +1,4 @@
+define case1()
+  under "The last possible day of an undated extension" if across some record (החלטה_בתוקף(@א,@3)) and across some record (not (החלטה_בתוקף(@א,@3)))
+define case2()
+  under "The last possible day of an undated extension (2)" if not (מעבר_לגבול_האפשרי(@אב,@20240409) or תקופה_בתוקף(@אב,@2))

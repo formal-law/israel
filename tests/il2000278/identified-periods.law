@@ -1,0 +1,36 @@
+# Written by tools/cases.py from identified-periods.facts. Change that file.
+סוג אדם = אין
+סוג ארגון = אין
+סוג הכרזה = First, Second
+סוג חודשי_מאסר = 0
+סוג חפץ = אין
+סוג מועד = 1, 2, 3, 4, 5
+סוג מספר = 47, 48
+סוג מעשה = אין
+סוג מקום = אין
+סוג סגירה = אין
+סוג פעולה = אין
+סוג פריט_לבוש = אין
+סוג צו = אין
+סוג רשות = אין
+סוג שטח = Port
+סוג תאריך = 20240101
+
+# 9C An expiry of the old period leaves a new period in the same area unaffected
+כן תחילת_תוקף_לפי_9ג(First,Port,1)
+כן מסלול_במועד(First,Port,2,השר_בלבד)
+לא בוטלה_עד_המועד(First,Port,2)
+כן שעות_חול_בתקופה(First,Port,2,47)
+כן מסלול_במועד(First,Port,3,השר_בלבד)
+כן שעות_חול_בתקופה(First,Port,3,48)
+כן תחילת_תוקף_לפי_9ג(Second,Port,3)
+כן אומת_רצף_התוקף_עד_וכולל(Second,Port,4)
+כן מסלול_במועד(Second,Port,4,הממשלה_הכריזה)
+לא בוטלה_עד_המועד(Second,Port,4)
+כן שעות_חול_בתקופה(Second,Port,4,47)
+כן הוועדה_דחתה_עד_המועד(Second,Port,4)
+
+# 9C Government lapse at the first instant outside 48 countable hours
+כן מסלול_במועד(Second,Port,5,הממשלה_הכריזה)
+כן שעות_חול_בתקופה(Second,Port,5,48)
+כן הוועדה_דחתה_עד_המועד(Second,Port,5)

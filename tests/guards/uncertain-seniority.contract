@@ -1,0 +1,4 @@
+define case1()
+  under "An undated third period after 180 days requires senior approval" if צורך_באישור_בכיר(@אג) and החלטה_בתוקף(@א,@3)
+define case2()
+  under "An undated third period after 180 days requires senior approval (2)" if not (החלטה_בתוקף(@א,@4) or תקופה_כדין(@אג))

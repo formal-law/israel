@@ -1,0 +1,4 @@
+define case1()
+  under "Two undated renewals cannot supply more than 180 extra days" if מעבר_לגבול_האפשרי(@אג,@20240709)
+define case2()
+  under "Two undated renewals cannot supply more than 180 extra days (2)" if not (החלטה_בתוקף(@א,@4))

@@ -1,0 +1,6 @@
+define case1()
+  under "An undated extension signed by a low-ranking officer cannot cover the next day" if not (החלטה_בתוקף(@א,@3))
+define case2()
+  under "An undated extension signed by a low-ranking officer cannot cover the next day (2)" if החלטה_בתוקף(@א,@2)
+define case3()
+  under "An undated extension signed by a low-ranking officer cannot cover the next day (3)" if not (רשאי_להאריך(@אב) or תקופה_כדין(@אב))
