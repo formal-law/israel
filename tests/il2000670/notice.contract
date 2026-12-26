@@ -1,0 +1,8 @@
+define case1()
+  under "Committee removal takes effect on notification, just before a deadline" if נטילה_לפני_תום_עשרה(@טל,@קודם) and not נטילה_לפני_תום_עשרה(@טל,@מאוחר)
+define case2()
+  under "Committee removal takes effect on notification, just before a deadline (2)" if not נטילה_בהסכמה_בעת_הודעה_והפסקת_דיון(@טל,@קודם,@2024011101) and נטילה_בהסכמה_בעת_הודעה_והפסקת_דיון(@טל,@קודם,@2024011102)
+define case3()
+  under "No removal of substantive immunity and no named applicant for interception" if not (בקשת_נטילה(@טל,@אורי,@הצבעה))
+define case4()
+  under "No removal of substantive immunity and no named applicant for interception (2)" if across some record (בקשת_נטילה(@טל,@אורי,@האזנה)) and across some record (not (בקשת_נטילה(@טל,@אורי,@האזנה)))

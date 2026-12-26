@@ -1,0 +1,8 @@
+define case1()
+  under "A later budget and the earlier cap" if תקציב_מאושר_בתקרה(@שנתי,@2027,@5000000) and not תקציב_מאושר_בתקרה(@שנתי,@2026,@5000000)
+define case2()
+  under "A later budget and the earlier cap (2)" if בתקרת_השתתפות(@2026,@2500000) and not בתקרת_השתתפות(@2026,@2500001) and not בתקרת_השתתפות(@2027,@5000001)
+define case3()
+  under "A later budget and the earlier cap (3)" if מקור_לפעילות(@הכנסות) and not מקור_להקמה(@הכנסות)
+define case4()
+  under "Two loans, one over the regulatory limit" if הלוואה_אסורה(@ב,@2026010100) and not הלוואה_אסורה(@א,@2026010100)

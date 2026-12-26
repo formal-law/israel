@@ -1,0 +1,8 @@
+define case1()
+  under "Use the previous year and require more than sixty percent" if not (אכסניה(@מוסד,@אתר,@2006) or אכסניה(@מוסד,@אתר,@2023))
+define case2()
+  under "Use the previous year and require more than sixty percent (2)" if אכסניה(@מוסד,@אתר,@2024) and אכסניה(@מוסד,@שדה,@2024)
+define case3()
+  under "Use the previous year and require more than sixty percent (3)" if שטח_סולרי_פטור(@גג,@200)
+define case4()
+  under "Use the previous year and require more than sixty percent (4)" if not (שטח_סולרי_פטור(@גג,@201) or מלוא_המערכת_פטורה(@גג))

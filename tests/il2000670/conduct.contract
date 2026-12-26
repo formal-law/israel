@@ -1,0 +1,8 @@
+define case1()
+  under "Passive activity still creates an issue if it poses a conflict" if עסק_אסור(@טל,@ניגוד) and not עסק_אסור(@טל,@מוקדם)
+define case2()
+  under "Passive activity still creates an issue if it poses a conflict (2)" if שיפוט_אתיקה(@טל,@תיק) and not הערה_אזהרה_נזיפה_או_חמורה(@טל,@תיק)
+define case3()
+  under "Protection is available on the premises without an outside threat notice" if הטלת_אבטחה(@טל,@חן,@מקום) and not סמכויות_זיהוי_חיפוש_ועיכוב(@טל,@חן,@מקום)
+define case4()
+  under "Qualification for a particular Knesset firearm" if הרשאת_חבר(@טל,@ראשון) and not הרשאת_חבר(@טל,@שני)

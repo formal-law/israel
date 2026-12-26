@@ -1,0 +1,8 @@
+define case1()
+  under "Ownership with use, financial profit and exemptions by area" if זכאות_מוסד(@מכללה,@ספריה) and חלקי(@ספריה,@2024) and תחולת_מועצה(@ספריה,@2024,@כפר) and אין_פטור_אוטומטי(@קרן)
+define case2()
+  under "Ownership with use, financial profit and exemptions by area (2)" if not (זכאות_מכוח_החזקה(@מכללה,@ספריה) or זכאות_מוסד(@מכללה,@בית) or חלקי(@בית,@2024))
+define case3()
+  under "Ownership with use, financial profit and exemptions by area (3)" if פטור_מלא_מארנונה_ואגרה(@כיתה,@2024) and פטור_מלא_מארנונה_ואגרה(@אתר,@2024)
+define case4()
+  under "Ownership with use, financial profit and exemptions by area (4)" if not (חינוך(@אגף) or פטור_מלא_מארנונה_ואגרה(@מחסן,@2024) or חלקי(@אתר,@2024))

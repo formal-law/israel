@@ -1,0 +1,8 @@
+define case1()
+  under "Representation alone and a family member's employer" if איסור_טיפול(@דן,@מועצה,@מכרז,@2025050100) and not איסור_טיפול(@דן,@מועצה,@דיון,@2025050100)
+define case2()
+  under "Notice by the chair and an outsider's attendance at audit" if הודעה_בהקדם(@דן,@מועצה,@מכרז,@שר,@2025050100) and not הודעה_בהקדם(@דן,@מועצה,@מכרז,@יושב,@2025050100)
+define case3()
+  under "Notice by the chair and an outsider's attendance at audit (2)" if זכאי_להודעת_כינוס_כמבקר(@חן,@דיון) and נוכחות_בביקורת(@חן,@דיון,@מכרז) and נוכחות_בביקורת(@גל,@דיון,@חוזה) and not נוכחות_בביקורת(@גל,@דיון,@מכרז)
+define case4()
+  under "Notice by the chair and an outsider's attendance at audit (3)" if כדין_עובד_מדינה(@דן,@מתנות,@2025050100) and not כדין_עובד_מדינה(@דן,@אחר,@2025050100)

@@ -13,6 +13,10 @@ The [lease first approximation](../lease/REVIEW.md) supersedes the single-issue 
 
 The lease side of [linked](linked.parts), [loans](loans.parts) and [repairs](repairs.parts) identifies the agreement, participants, property and selected defect. The original bridge books, questions and variation keys remain. The residential implication in [repairs.contract](repairs.contract) reads the same varying demand directly from the receipt by this landlord from this tenant for this defect at this moment. Its premise stays independent of the legal conclusion. Current and historical lease-only jobs separate the five date-sensitive repair checks into matching `lease-repairs` records so that all thirty original scenarios fit the engine.
 
+## Judiciary · six editions
+
+The [Judiciary first approximation](../judiciary/REVIEW.md) uses distinct ballots, judicial terms and proceedings. The six original manifests remain. Four additional 2025 records separate the ballot and three appointment scenarios so that alternative deadlock decisions have independent timelines. The current draft retains the temporary rules for earlier events. The byte comparison below describes the historical study. The 2023 and 2026 enacted texts still match.
+
 ## Publications
 
 The links below lead to the Knesset copies of the gazette. Each event's
@@ -58,7 +62,7 @@ insertions and the OCR of older scans.
 
 ## What to run
 
-Run `python3 -B tools/test.py --draft civil lease` from the repository root
+Run `python3 -B tools/test.py --draft civil lease judiciary` from the repository root
 to check the active assemblies. This includes the [lease controls](../lease/REVIEW.md).
 
 The study scripts and command examples below refer to the earlier workspace layout.

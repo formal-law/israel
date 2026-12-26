@@ -1,0 +1,8 @@
+define case1()
+  under "Three prior fees, the highest updated floor and later relief" if סיווג_רגיל_או_דומה(@גן,@2003,@6) and סיווג_רגיל_או_דומה(@גן,@2004,@15) and סיווג_רגיל_או_דומה(@גן,@2005,@24) and סיווג_רגיל_או_דומה(@גן,@2006,@33)
+define case2()
+  under "Three prior fees, the highest updated floor and later relief (2)" if ארנונה_חלקית(@גן,@2005,@39) and אין_אגרה(@גן,@2005)
+define case3()
+  under "Three prior fees, the highest updated floor and later relief (3)" if not (ארנונה_חלקית(@גן,@2005,@24) or ארנונה_חלקית(@גן,@2006,@39))
+define case4()
+  under "Three prior fees, the highest updated floor and later relief (4)" if ארנונה_חלקית(@גן,@2006,@33) and רצפת_חיוב(@גן,@2006,@0)

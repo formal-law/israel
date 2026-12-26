@@ -1,0 +1,6 @@
+define case1()
+  under "Both political groups support five votes. Only the ordinary choice needs a judicial vote" if בחירה_בהצבעה(@עליון,@גבוה)
+define case2()
+  under "Both political groups support five votes. Only the ordinary choice needs a judicial vote (2)" if across some record (בחירה_בהצבעה(@שלום,@רגיל)) and across some record (not (בחירה_בהצבעה(@שלום,@רגיל)))
+define case3()
+  under "Both political groups support five votes. Only the ordinary choice needs a judicial vote (3)" if (הצביע_בעד(@שלום,@חברג) and בחירה_בהצבעה(@שלום,@רגיל)) or (not הצביע_בעד(@שלום,@חברג) and not בחירה_בהצבעה(@שלום,@רגיל))

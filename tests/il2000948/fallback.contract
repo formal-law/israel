@@ -1,0 +1,6 @@
+define case1()
+  under "The lowest tariff table stops in 2006" if תעריף_נמוך(@בית,@2003,@12) and תעריף_נמוך(@בית,@2004,@30) and תעריף_נמוך(@בית,@2005,@48) and תעריף_נמוך(@בית,@2006,@66)
+define case2()
+  under "The lowest tariff table stops in 2006 (2)" if not (סיווג_רגיל_או_דומה(@בית,@2006,@33) or תעריף_נמוך(@בית,@2005,@66))
+define case3()
+  under "The lowest tariff table stops in 2006 (3)" if across some record (תעריף_נמוך(@בית,@2007,@66)) and across some record (not (תעריף_נמוך(@בית,@2007,@66)))

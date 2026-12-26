@@ -1,0 +1,8 @@
+define case1()
+  under "Named appropriation exactly a quarter or larger" if not הקצבה_ייחודית(@עמותה,@1,@4) and הקצבה_ייחודית(@חברה,@2,@4)
+define case2()
+  under "Named appropriation exactly a quarter or larger (2)" if אסור_לנהל_או_לקבל_טובה_פרטית(@יעל,@חברה) and not קנס(@יעל,@חברה,@2,@4) and קנס(@טל,@חברה,@2,@4)
+define case3()
+  under "Family of a nonmember deputy" if across some record (כפוף_לאיסור(@גל)) and across some record (not (כפוף_לאיסור(@גל)))
+define case4()
+  under "A former deputy is barred only for a grant through that ministry during the term" if אסור_להצטרף_להנהלה(@אורי,@עמותה) and not הנהלה_אסורה(@אורי,@עמותה) and not אסור_להצטרף_להנהלה(@אורי,@חברה)

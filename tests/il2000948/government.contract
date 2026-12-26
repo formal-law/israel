@@ -1,0 +1,8 @@
+define case1()
+  under "Government holder, Jerusalem and rent" if שיעור_מדינה(@צבא,@מרכז,@30) and שיעור_מדינה(@מדינה,@מרפאה,@45) and שיעור_מדינה(@מדינה,@משרד,@55)
+define case2()
+  under "Government holder, Jerusalem and rent (2)" if not (ממשלתי(@מדינה,@אתר) or ממשלתי(@מדינה,@בית) or ממשלתי(@זר,@מרכז) or שיעור_מדינה(@צבא,@מרכז,@45))
+define case3()
+  under "Government holder, Jerusalem and rent (3)" if ארנונת_מדינה(@צבא,@מרכז,@2024,@32)
+define case4()
+  under "Government holder, Jerusalem and rent (4)" if not (ארנונת_מדינה(@צבא,@מרכז,@2024,@30))

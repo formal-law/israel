@@ -1,0 +1,2 @@
+define together()
+  under "together" if מינוי_משותף(@מפוצל,@5) and not התחילה_כהונה(@תקןא,@7)

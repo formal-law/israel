@@ -1,0 +1,6 @@
+define case1()
+  under "Last day to seek protection and a public vote after full notice" if בקשת_חסינות(@טל,@תיק,@לפני,@30) and הכרעת_מליאה_גלויה(@טל,@תיק,@24) and איסור_קובלנה(@טל,@תיק)
+define case2()
+  under "Approval and waiver still leave one missing recipient" if מסירת_עותקים_לחבר_ולשני_היושבים_ראש(@טל,@תיק) and not הגשת_אישום(@טל,@תיק,@לפני)
+define case3()
+  under "Another charge with all recipients and no timely application" if not בקשת_חסינות(@טל,@שני,@לפני,@31) and הגשת_אישום(@טל,@שני,@לפני)
