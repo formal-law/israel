@@ -1,0 +1,30 @@
+# Written by tools/cases.py from coverage.facts. Change that file.
+סוג אדם = buyer, company
+סוג טופס = אין
+סוג מבחן = אין
+סוג מידע = details
+סוג סדר_קבלה = 0
+סוג עסקה = אין
+סוג פגיעה = אין
+סוג קילומטרים = אין
+סוג רכב = car
+סוג שנים = 7
+סוג תאריך = 20231110, 20241110, 20241111, 20241112
+סוג תקנות = אין
+סוג תשלום = אין
+
+# 2(a),3(b) A company obtains damage particulars before it begins insuring the car
+כן נרשם_לפי_פקודת_התעבורה(car,20231110)
+כן ניתן_רישיון_רכב(car,20231110)
+כן רכש(buyer,car,20241110)
+כן מבטח_לפי_חוק_הפיקוח(company)
+כן ביטח(company,car,20241111)
+כן פירוט_נזק_או_ירידת_ערך(details,car)
+כן הגיע(details,company,20241110)
+כן מחזיק(company,details,20241110)
+כן מחזיק(company,details,20241111)
+לא חלפו(7,20241110,20241111)
+
+# 2(a),3(b) Loss of possession ends access but does not shorten retention
+לא מחזיק(company,details,20241112)
+לא חלפו(7,20241110,20241112)

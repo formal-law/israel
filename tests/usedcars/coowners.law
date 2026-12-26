@@ -21,6 +21,7 @@
 כן מועד_העסקה(alone,20220610)
 כן בעל_הרכב(seller,own,20220610)
 כן מוכר(seller,alone)
+לא רשום_כבעלים(seller,own,20220610)
 כן רוכש(buyer,alone)
 
 # 4(d) The seller and a parent co-own a second vehicle registered to the parent
@@ -32,6 +33,7 @@
 כן בעל_הרכב(parent,shared,20220610)
 כן רשום_כבעלים(parent,shared,20220610)
 כן מוכר(seller,joint)
+לא רשום_כבעלים(seller,shared,20220610)
 כן רוכש(buyer,joint)
 
 # 4(d) Under the chosen reading an unrelated co-owner prevents the exception

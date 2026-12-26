@@ -1,0 +1,29 @@
+## 2,3(a) The garage sends its only copy and bills after delivery
+כן מוסך(garage)
+כן נרשם_לפי_פקודת_התעבורה(car,20230101)
+כן ניתן_רישיון_רכב(car,20230101)
+כן תוקן_או_טופל(car,garage,20230101)
+כן רכש(buyer,car,20230102)
+כן על_תיקון_או_טיפול(invoice,car,20230101)
+כן מחזיק(garage,invoice,20230102)
+כן מסר_מידע(garage,invoice,buyer,20230103)
+לא מחזיק(garage,invoice,20230104)
+כן בעד_הוצאות_מסירה(postage,invoice,garage,buyer)
+לא חלפו(7,20230101,20230104)
+? yes: זכאי_לקבל(@buyer,@invoice,@garage,@20230102)
+? no: זכאי_לקבל(@buyer,@invoice,@garage,@20230104)
+? yes: רשאי_לגבות(@garage,@buyer,@postage,@20230104)
+? yes: עדיין_חייב_לשמור(@garage,@invoice,@20230104)
+
+## 2(b) A later purchase cannot turn earlier delivery to the second buyer into an eligible one
+כן רכש(second,car,20230104)
+כן מסר_מידע(garage,invoice,second,20230101)
+כן בעד_הוצאות_מסירה(other,invoice,garage,second)
+? no: רשאי_לגבות(@garage,@second,@other,@20230104)
+
+## 2(b) A delivery still in the future cannot establish an earlier charge
+כן מעיד_על_מצב(photo,car)
+כן מסר_מידע(garage,photo,buyer,20230104)
+כן בעד_הוצאות_מסירה(copy,photo,garage,buyer)
+? no: רשאי_לגבות(@garage,@buyer,@copy,@20230103)
+? yes: רשאי_לגבות(@garage,@buyer,@copy,@20230104)

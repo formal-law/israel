@@ -1,0 +1,23 @@
+# Written by tools/cases.py from registration.facts. Change that file.
+סוג אדם = owner, buyer
+סוג טופס = אין
+סוג מבחן = אין
+סוג מידע = אין
+סוג סדר_קבלה = 0
+סוג עסקה = sale
+סוג פגיעה = אין
+סוג קילומטרים = אין
+סוג רכב = car
+סוג שנים = 7
+סוג תאריך = 20210401, 20220401
+סוג תקנות = אין
+סוג תשלום = אין
+
+# 4(d),5 A private owner sells without a form and the name on the licence is unknown
+כן נרשם_לפי_פקודת_התעבורה(car,20210401)
+כן ניתן_רישיון_רכב(car,20210401)
+כן עסקה_למכירת(sale,car)
+כן מועד_העסקה(sale,20220401)
+כן בעל_הרכב(owner,car,20220401)
+כן מוכר(owner,sale)
+כן רוכש(buyer,sale)

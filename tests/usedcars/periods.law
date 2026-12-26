@@ -33,7 +33,7 @@
 
 # 3(b) A payout amount made by the insurer, damage details it receives, and a general photo
 כן מבטח_לפי_חוק_הפיקוח(insurer)
-כן ביטח(insurer,car)
+כן ביטח(insurer,car,20081205)
 כן סכום_תגמולים(payout,car)
 כן נוצר(payout,insurer,20081206)
 כן פירוט_נזק_או_ירידת_ערך(details,car)

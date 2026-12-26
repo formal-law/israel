@@ -20,6 +20,7 @@
 כן מועד_העסקה(early,20081205)
 כן בעל_הרכב(owner,car,20081205)
 כן מוכר(agent,early)
+לא רשום_כבעלים(agent,car,20081205)
 כן רוכש(buyer,early)
 
 # 4(d),9(a) The first day of the presumption
@@ -27,6 +28,7 @@
 כן מועד_העסקה(first,20081206)
 כן בעל_הרכב(owner,car,20081206)
 כן מוכר(agent,first)
+לא רשום_כבעלים(agent,car,20081206)
 כן רוכש(buyer,first)
 
 # 1,4(d) The licence only arrives after the sale
@@ -36,4 +38,5 @@
 כן מועד_העסקה(unlicensed,20081206)
 כן בעל_הרכב(owner,new,20081206)
 כן מוכר(agent,unlicensed)
+לא רשום_כבעלים(agent,new,20081206)
 כן רוכש(buyer,unlicensed)
