@@ -1,0 +1,25 @@
+# Written by tools/cases.py from history.facts. Change that file.
+סוג אדם = dan
+סוג דרישה = אין
+סוג הנחיה = אין
+סוג חומר = item
+סוג מאסר = 36
+סוג מספר_יום = 32350
+סוג מקום = city
+סוג סנטימטרים = 0
+סוג פעולה = earlier
+סוג צו = אין
+סוג רשיון = אין
+סוג שנה = 1988
+סוג שריפה = אין
+סוג תאריך = 19880726
+סוג תחנה = אין
+
+# לוח השנה
+כן מספרו_בלוח(19880726,32350)
+
+# The vehicle rule continues. The supplied amendment gives the new penalty only
+כן מהות(item,סיגריה_לוחשת)
+כן פרטי_מעשה(earlier,השלכה,item,city,19880726)
+כן השליך_מתוך(earlier,רכבת)
+כן עשה(dan,earlier)

@@ -1,0 +1,7 @@
+## The vehicle rule continues. The supplied amendment gives the new penalty only
+כן מהות(item,סיגריה_לוחשת)
+כן פרטי_מעשה(earlier,השלכה,item,city,19880726)
+כן השליך_מתוך(earlier,רכבת)
+כן עשה(dan,earlier)
+? yes: הפר_את_סעיף_4(@dan,@earlier,@19880726)
+? open: מאסר_בשל_פעולה(@dan,@earlier,@19880726,@36)

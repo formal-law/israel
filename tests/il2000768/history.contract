@@ -1,0 +1,4 @@
+define case1()
+  under "The vehicle rule continues. The supplied amendment gives the new penalty only" if הפר_את_סעיף_4(@dan,@earlier,@19880726)
+define case2()
+  under "The vehicle rule continues. The supplied amendment gives the new penalty only (2)" if across some record (מאסר_בשל_פעולה(@dan,@earlier,@19880726,@36)) and across some record (not (מאסר_בשל_פעולה(@dan,@earlier,@19880726,@36)))

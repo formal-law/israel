@@ -1,0 +1,50 @@
+# Written by tools/cases.py from limits.facts. Change that file.
+סוג אדם = dan, tal
+סוג דרישה = אין
+סוג הנחיה = אין
+סוג חומר = leaf, item
+סוג מאסר = 36, 6
+סוג מספר_יום = 32350, 32351
+סוג מקום = park, city
+סוג סנטימטרים = 299, 300, 1000, 1001
+סוג פעולה = near, edge, limit, far, earlier, now, slope
+סוג צו = אין
+סוג רשיון = אין
+סוג שנה = 1988
+סוג שריפה = אין
+סוג תאריך = 19880726, 19880727
+סוג תחנה = אין
+
+# לוח השנה
+כן מספרו_בלוח(19880726,32350)
+כן מספרו_בלוח(19880727,32351)
+
+# At three metres the narrower rule stops. The ten metre rule can still apply
+כן אופי_השטח(park,גן,19880727)
+כן מהות(leaf,חלק_מצמח)
+כן מהות(item,סיגריה_לוחשת)
+כן פרטי_מעשה(near,השלכה,item,park,19880727)
+כן פרטי_מעשה(edge,השלכה,item,park,19880727)
+כן פרטי_מעשה(limit,השלכה,item,park,19880727)
+כן פרטי_מעשה(far,השלכה,item,park,19880727)
+כן מרחק_ממקום_המעשה(near,leaf,park,299)
+כן מרחק_ממקום_המעשה(edge,leaf,park,300)
+כן מרחק_ממקום_המעשה(limit,leaf,park,1000)
+כן מרחק_ממקום_המעשה(far,leaf,park,1001)
+כן עשה(dan,near)
+כן עשה(dan,edge)
+כן גרם(tal,limit)
+
+# The built residential exception leaves the vehicle rule. Only the penalty changed at publication
+כן שטח_מגורים_בנוי_בישוב(city,19880726)
+כן שטח_מגורים_בנוי_בישוב(city,19880727)
+כן פרטי_מעשה(earlier,השלכה,item,city,19880726)
+כן פרטי_מעשה(now,השלכה,item,city,19880727)
+כן פרטי_מעשה(slope,השלכה,item,city,19880727)
+כן השליך_מתוך(earlier,רכבת)
+כן השליך_מתוך(now,רכב_בכביש_או_בדרך)
+כן במדרון(slope)
+כן מרחק_ממקום_המעשה(slope,leaf,park,299)
+כן עשה(dan,earlier)
+כן עשה(dan,now)
+כן גרם(tal,now)

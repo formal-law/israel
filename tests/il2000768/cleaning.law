@@ -1,0 +1,36 @@
+# Written by tools/cases.py from cleaning.facts. Change that file.
+סוג אדם = tal, boss, dan, worker
+סוג דרישה = אין
+סוג הנחיה = אין
+סוג חומר = branch
+סוג מאסר = 6
+סוג מספר_יום = 44927
+סוג מקום = rail, near, far
+סוג סנטימטרים = 300, 301
+סוג פעולה = אין
+סוג צו = אין
+סוג רשיון = אין
+סוג שנה = 2023
+סוג שריפה = אין
+סוג תאריך = 20230101
+סוג תחנה = אין
+
+# לוח השנה
+כן מספרו_בלוח(20230101,44927)
+
+# The supervisor has a duty and a limited entry right along three metres of railway
+כן אופי_השטח(rail,מסילה,20230101)
+כן ממונה_על_הטיפול(tal,rail,20230101)
+כן רצועה_לאורך_הגבול(near,rail,300)
+כן רצועה_לאורך_הגבול(far,rail,301)
+כן מהות(branch,צמח_תלוש)
+כן נותר_בקרקע(branch,near,20230101)
+כן הגיעה_שעת_הניקוי(tal,near,20230101)
+
+# Substitute performance reaches land held by that defaulter. General entry has its own conditions
+כן תפקיד_במשרד_החקלאות(boss,מנהל_מדור_השמירה_על_הקרקע,20230101)
+כן מינה_למפקח(boss,dan,20230101)
+כן מחזיק(tal,rail,20230101)
+כן מחזיק(boss,far,20230101)
+כן הרשאה_לכניסה_במקום_המפר(dan,worker,near,20230101)
+כן שוטר(boss,20230101)
