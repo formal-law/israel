@@ -1,0 +1,2 @@
+define case1()
+  under "10(2) A disciplinary tribunal orders dismissal without severance with or without statutory authority" if (שיפוט_משמעתי_מכוח_חיקוק(@עבודה) and not חייב_להודיע(@חברה,@דן,@עבודה,@פיטורים,@20240401)) or (not שיפוט_משמעתי_מכוח_חיקוק(@עבודה) and חייב_להודיע(@חברה,@דן,@עבודה,@פיטורים,@20240401))

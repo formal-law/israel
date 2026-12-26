@@ -1,0 +1,6 @@
+define case1()
+  under "8(b) to (d),15 An officer leaves on commencement and returns the next day" if not (חייב_לפקח(@רות,@חברה,@20011130) or חייב_לפקח(@רות,@חברה,@20011201))
+define case2()
+  under "8(b) to (d),15 An officer leaves on commencement and returns the next day (2)" if עבירה_על_אי_מתן_אישור(@חברה,@עבודה,@20011201) and חייב_לפקח(@רות,@חברה,@20011202)
+define case3()
+  under "8(b) to (d),15 An officer leaves on commencement and returns the next day (3)" if not (מחצית_הקנס_לפי_סעיף_61א1_לחוק_העונשין(@רות,@חברה,@20011201) or מחצית_הקנס_לפי_סעיף_61א1_לחוק_העונשין(@רות,@חברה,@20011202))

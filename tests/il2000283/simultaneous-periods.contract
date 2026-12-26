@@ -1,0 +1,4 @@
+define case1()
+  under "7(a),13(b) Ten days given under same-day requirements of seven days and either ten or eleven" if not (תקופת_הודעה(@עבודה,@פיטורים,@20240401,@14) or חסרים_חצאי_ימים(@עבודה,@פיטורים,@14))
+define case2()
+  under "7(a),13(b) Ten days given under same-day requirements of seven days and either ten or eleven (2)" if (תקנה_על_תקופה(@לילה,@עבודה,@פיטורים,@20) and ארוכה_דיה(@מכתב,@עבודה,@פיטורים) and not חייב_פיצוי(@חברה,@דן,@עבודה,@20240411)) or (תקנה_על_תקופה(@לילה,@עבודה,@פיטורים,@22) and not ארוכה_דיה(@מכתב,@עבודה,@פיטורים) and חסרים_חצאי_ימים(@עבודה,@פיטורים,@2) and חייב_פיצוי(@חברה,@דן,@עבודה,@20240411))

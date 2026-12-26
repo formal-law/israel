@@ -1,0 +1,6 @@
+define case1()
+  under "8(b) to (d),15 A written demand sets the deadline the day before commencement or on the day" if חייב_לפקח(@רות,@חברה,@20011201) and עבירה_על_אי_מתן_אישור(@חברה,@עבודה,@20011202)
+define case2()
+  under "8(b) to (d),15 A written demand sets the deadline the day before commencement or on the day (2)" if not (חזקה_שהפר_חובת_פיקוח(@רות,@חברה,@עבודה,@20011201))
+define case3()
+  under "8(b) to (d),15 A written demand sets the deadline the day before commencement or on the day (3)" if (מסר(@דן,@דרישה,@חברה,@20011123) and not חזקה_שהפר_חובת_פיקוח(@רות,@חברה,@עבודה,@20011202)) or (מסר(@דן,@דרישה,@חברה,@20011124) and חזקה_שהפר_חובת_פיקוח(@רות,@חברה,@עבודה,@20011202))

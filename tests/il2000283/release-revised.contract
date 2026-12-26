@@ -1,0 +1,6 @@
+define case1()
+  under "6(b) A confirmation for the first extension does not cover a later postponement" if סכום_על_ויתור_ביום(@נוסף,@400,@20240404) and סכום_על_ויתור_ביום(@נוסף,@600,@20240405)
+define case2()
+  under "6(b) A confirmation for the first extension does not cover a later postponement (2)" if not (חייב_על_ויתור(@חברה,@דן,@נוסף,@20240403) or חייב_על_ויתור(@חברה,@דן,@ראשון,@20240404))
+define case3()
+  under "6(b) A confirmation for the first extension does not cover a later postponement (3)" if חייב_על_ויתור(@חברה,@דן,@ראשון,@20240405) and חייב_על_ויתור(@חברה,@דן,@נוסף,@20240408)

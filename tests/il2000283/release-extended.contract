@@ -1,0 +1,8 @@
+define case1()
+  under "6(b) An extension increases the debt and a second payment leaves a balance" if not (חייב_על_ויתור(@חברה,@דן,@ראשון,@20240402))
+define case2()
+  under "6(b) An extension increases the debt and a second payment leaves a balance (2)" if סכום_על_ויתור_ביום(@ראשון,@300,@20240402) and סכום_על_ויתור_ביום(@נוסף,@600,@20240403)
+define case3()
+  under "6(b) An extension increases the debt and a second payment leaves a balance (3)" if across some record (חייב_על_ויתור(@חברה,@דן,@נוסף,@20240403)) and across some record (not (חייב_על_ויתור(@חברה,@דן,@נוסף,@20240403)))
+define case4()
+  under "6(b) An extension increases the debt and a second payment leaves a balance (4)" if חייב_על_ויתור(@חברה,@דן,@נוסף,@20240404) and חייב_על_ויתור(@חברה,@דן,@ראשון,@20240404)
