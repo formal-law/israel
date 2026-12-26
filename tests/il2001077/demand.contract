@@ -1,0 +1,8 @@
+define case1()
+  under "A day-seven demand delays the committee cancellation until day fourteen" if חובה_לדון_בדרישת_ביטול(@החלטה,@19840708)
+define case2()
+  under "A day-seven demand delays the committee cancellation until day fourteen (2)" if not (פקיעת_הוראה_מגדילת_מס(@צו,@19840701) or החלטה_תקפה(@החלטה,@19840721))
+define case3()
+  under "A day-seven demand delays the committee cancellation until day fourteen (3)" if החלטה_תקפה(@החלטה,@19840722) and חובה_לפרסם_החלטה_ברשומות(@החלטה,@19840722) and דין_קודם_חוזר(@צו,@פטור,@19840722)
+define case4()
+  under "A day-seven demand delays the committee cancellation until day fourteen (4)" if not (דין_קודם_חוזר(@צו,@פטור,@19840721))

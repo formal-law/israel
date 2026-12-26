@@ -1,0 +1,8 @@
+define case1()
+  under "Five list appointments out of eleven and expertise on the search committee" if מינוי_הרכב_כדין(@דירקטוריון)
+define case2()
+  under "Five list appointments out of eleven and expertise on the search committee (2)" if not (מינוי_הרכב_כדין(@איתור))
+define case3()
+  under "Five list appointments out of eleven and expertise on the search committee (3)" if הרכב_ועדת_האיתור(@איתור)
+define case4()
+  under "Five list appointments out of eleven and expertise on the search committee (4)" if not (הרכב_ועדת_האיתור(@דירקטוריון))

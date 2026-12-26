@@ -1,0 +1,8 @@
+define case1()
+  under "Earlier start of tenancy and pre-repair details" if not (תיקון_ראשוני_במועד(@דירה,@חלון,@2024030201) or חובת_השלמה(@דירה,@חברה,@דן,@דוד,@2024030102))
+define case2()
+  under "Earlier start of tenancy and pre-repair details (2)" if התחלת_תיקון_בתנאים(@דירה,@דן,@דוד,@2024030102) and חובת_השלמה(@דירה,@חברה,@דן,@דוד,@2024030201)
+define case3()
+  under "Earlier start of tenancy and pre-repair details (3)" if מימון_אוצר_המדינה(@דירה,@חברה,@דוד,@100) and השתתפות_מותרת_בתיקון_דוד(@100,@10) and דוד_במפרט(@דירה,@דן,@ראשוני)
+define case4()
+  under "Earlier start of tenancy and pre-repair details (4)" if not (השתתפות_מותרת_בתיקון_דוד(@100,@11) or דוד_במפרט(@דירה,@דן,@שוטף))

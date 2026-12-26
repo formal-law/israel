@@ -1,0 +1,4 @@
+define case1()
+  under "A day-eight demand is too late" if not (החלטה_תקפה(@החלטה,@19840707) or חובה_לדון_בדרישת_ביטול(@החלטה,@19840709))
+define case2()
+  under "A day-eight demand is too late (2)" if החלטה_תקפה(@החלטה,@19840708) and החלטה_תקפה(@החלטה,@19840709)

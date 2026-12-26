@@ -1,0 +1,8 @@
+define case1()
+  under "Judicial findings and violence protection after curing a breach" if not (פירוד(@דירה,@דן,@יעל,@2024010101) or עזיבה_מוגנת(@דירה,@דן,@2024010101,@2024010101))
+define case2()
+  under "Judicial findings and violence protection after curing a breach (2)" if פירוד(@דירה,@דן,@יעל,@2024030101)
+define case3()
+  under "Judicial findings and violence protection after curing a breach (3)" if not (זכויות_השוכר_נשמרות(@דירה,@2024030101) or עזיבה_מוגנת(@דירה,@דן,@2024010101,@2024030101))
+define case4()
+  under "Judicial findings and violence protection after curing a breach (4)" if עזיבה_מוגנת(@דירה,@דן,@2024010101,@2024030102)

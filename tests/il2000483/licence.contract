@@ -1,0 +1,6 @@
+define case1()
+  under "The director delivers to the applicant only" if קיום_רישוי(@דנה,@יעל,@אופטומטריה,@בקשה,@2023020900) and not חובת_רישוי(@דנה,@דנה,@אופטומטריה,@בקשה,@2023020900)
+define case2()
+  under "The director delivers to the applicant only (2)" if not (בעל_הכשרה_מקצועית(@יעל,@2023020800))
+define case3()
+  under "Eligibility while the school is absent" if זכאי_בתקופת_הביניים(@רון,@1993010100) and not זכאי_בתקופת_הביניים(@רון,@1993010200)

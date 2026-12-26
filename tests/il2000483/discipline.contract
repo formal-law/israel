@@ -1,0 +1,6 @@
+define case1()
+  under "The opportunity comes before the decision on this licence" if רשאי_להתלות(@דנה,@יעל,@רשיון,@שמיעה,@תלונה,@2025011601,@5) and not רשאי_להתלות(@דנה,@יעל,@רשיון,@שמיעה,@תלונה,@2025011601,@6)
+define case2()
+  under "The opportunity comes before the decision on this licence (2)" if not (רשאי_להתלות(@דנה,@יעל,@מומחה,@שמיעה,@תלונה,@2025011601,@5))
+define case3()
+  under "The opportunity comes before the decision on this licence (3)" if not (רשאי_להתלות(@דנה,@יעל,@רשיון,@אחרת,@תלונה,@2025011601,@5))

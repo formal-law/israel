@@ -1,0 +1,8 @@
+define case1()
+  under "Exactly three weeks requires an affirmative vote" if not (החלטה_תקפה(@החלטה,@19840708) or חובה_לדון_בדרישת_ביטול(@החלטה,@19840708) or חובה_לפרסם_החלטה_ברשומות(@החלטה,@19840708))
+define case2()
+  under "Exactly three weeks requires an affirmative vote (2)" if החלטה_תקפה(@החלטה,@19840709)
+define case3()
+  under "A second provision never got a decision" if פקיעת_הוראה_מגדילת_מס(@נוסף,@19840701)
+define case4()
+  under "A second provision never got a decision (2)" if not (פקיעת_הוראה_מגדילת_מס(@צו,@19840701))

@@ -1,0 +1,8 @@
+define case1()
+  under "Arrears must be disclosed to the right tenant for each period" if תקופת_דיווח(@20240115,@20230701,@20231231) and מילאה_חובת_מידע(@דירה,@חברה,@דן,@ינואר,@2024011501)
+define case2()
+  under "Arrears must be disclosed to the right tenant for each period (2)" if איסור_תוספות(@דירה,@חברה,@דן,@יולי,@2024071601) and not איסור_תוספות(@דירה,@חברה,@דן,@ינואר,@2024071601)
+define case3()
+  under "Decision sent on business days fourteen and fifteen" if מילאה_חובת_מידע(@דירה,@חברה,@דן,@צו,@2024071501)
+define case4()
+  under "Decision sent on business days fourteen and fifteen (2)" if not (מילאה_חובת_מידע(@דירה,@חברה,@דן,@צו,@2024071601))

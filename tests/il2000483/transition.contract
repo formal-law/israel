@@ -1,0 +1,4 @@
+define case1()
+  under "Two filing windows from publication" if זכאות_מעבר(@רות,@אורטופטיקה,@א,@1992071300) and not זכאות_מעבר(@רות,@אורטופטיקה,@ב,@1992071300)
+define case2()
+  under "Two filing windows from publication (2)" if זכאות_מעבר(@רות,@אופטומטריה,@ג,@1992071300) and not זכאות_מעבר(@רות,@אופטומטריה,@ד,@1992071300)

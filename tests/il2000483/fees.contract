@@ -1,0 +1,6 @@
+define case1()
+  under "A new director may act when the receipt period has expired" if ביטול_בשל_אי_תשלום(@דנה,@יעל,@רשיון,@חוב,@2025011700) and not ביטול_בשל_אי_תשלום(@דנה,@יעל,@רשיון,@חוב,@2025011601)
+define case2()
+  under "A new director may act when the receipt period has expired (2)" if not (ביטול_בשל_אי_תשלום(@דנה,@יעל,@מומחה,@חוב,@2025011700))
+define case3()
+  under "A new director may act when the receipt period has expired (3)" if not (ביטול_בשל_אי_תשלום(@דנה,@אור,@אחר,@שולם,@2025011700))
