@@ -7,6 +7,12 @@ different issues in the same dispute. The examples assume complete findings
 for their issues. An omitted closed fact is false. Mark genuinely contested
 findings with `vary` as in [the loan example](links.law).
 
+## Lease and Loan · shared records
+
+The [lease first approximation](../lease/REVIEW.md) supersedes the single-issue description and dated lease schedule notes below for current drafts. Those earlier checks and source credits remain as historical context. All current checks are by the authors. No lawyer has reviewed them.
+
+The lease side of [linked](linked.parts), [loans](loans.parts) and [repairs](repairs.parts) identifies the agreement, participants, property and selected defect. The original bridge books, questions and variation keys remain. The residential implication in [repairs.contract](repairs.contract) reads the same varying demand directly from the receipt by this landlord from this tenant for this defect at this moment. Its premise stays independent of the legal conclusion. Current and historical lease-only jobs separate the five date-sensitive repair checks into matching `lease-repairs` records so that all thirty original scenarios fit the engine.
+
 ## Publications
 
 The links below lead to the Knesset copies of the gazette. Each event's
@@ -63,7 +69,7 @@ d=israel/checks/civil
 "$law" why "$d/linked.parts" 'שכירות.חייב_משכיר_לתקן(חנות)'
 "$law" why "$d/linked.parts" 'שכירות.חייב_משכיר_לתקן(מחסן)'
 "$law" ask "$d/negotiations.parts" 'תרופות.נזק_בר_פיצוי(נזק)'
-"$law" why "$d/lease.parts" 'חריגה_מתקרת_ערובה(שליש)'
+"$law" why "$d/lease.parts" 'חריגה_מתקרת_ערובה(שליש,1)'
 "$law" why "$d/contracts.parts" 'פירוש_לפי_לשון(חידוש)'
 ```
 
@@ -76,8 +82,9 @@ d=israel/checks/civil
   Supply the indexed threshold for the relevant year as a finding. The cap
   takes the rent due for one third of the actual term and the monthly rent
   separately. The three and thirty day outer limits are checked alongside
-  reasonableness. The guarantee example assumes commencement of chapter VI
-  under §§36–37. Review the effect of contractual deviations issue by issue.
+  reasonableness. The guarantee example uses the request date and the
+  provisional chapter VI commencement under §§36–37. Assess contractual
+  departures issue by issue.
 * [General Part](contracts.law) separates formation from enforceability.
   For §25 the case supplies drafting advantage, representation, classification
   and absurdity or inconsistency. Renewals count for the 2026 transition.
