@@ -1,8 +1,0 @@
-# One learning event per transaction. Ticks distinguish events on the same day.
-# These are notices from the recipient to this transaction's donor.
-input learned(עסקה,מועד) closed
-input rejection_to_donor(עסקה,מועד) closed
-input reasonable(עסקה,מועד,מועד) closed
-assume every g:עסקה (count t:מועד (learned(g,t)) <= 1)
-define הודיע_לנותן_על_דחייה_בזמן_סביר_משנודע(g:עסקה)
-  under "Rejection to this donor after learning" for a:מועד,b:מועד if learned(g,a) and rejection_to_donor(g,b) and clock.before(a,b) and reasonable(g,a,b)

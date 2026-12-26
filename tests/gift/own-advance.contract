@@ -1,0 +1,6 @@
+define case1()
+  under "3 A recipient promptly refuses a known gift before its dispatch" if דחייה_בזמן_סביר(@מתנה,@20240102)
+define case2()
+  under "3 A recipient promptly refuses a known gift before its dispatch (2)" if not (חזקת_הסכמה(@מתנה,@20240103))
+define case3()
+  under "3 A recipient promptly refuses a known gift before its dispatch (3)" if not (נגמרה_מתנה(@מתנה,@20240103))
