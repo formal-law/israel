@@ -12,6 +12,8 @@
 כן מועד_העסקה(sale,5)
 כן מוכר(dealer,sale)
 כן רוכש(buyer,sale)
+כן בעל_הרכב(dealer,car,2)
+כן בעל_הרכב(dealer,car,4)
 כן בעל_הרכב(dealer,car,5)
 כן רשום_כבעלים(dealer,car,5)
 כן עוסק_לפי_חוק_הגנת_הצרכן(dealer,20250430)

@@ -5,15 +5,13 @@
 כן תוקן_או_טופל(car,garage,1)
 כן מעיד_על_מצב(photo,car)
 כן נוצר(photo,garage,20180504)
-? yes: מידע_על_רכב(@photo,@car)
+? yes: מידע_על_רכב(@photo,@car,@20180504)
 ? yes: חייב_לשמור(@garage,@photo,@7,@20180504,@20180504)
 ? yes: עדיין_חייב_לשמור(@garage,@photo,@20180504)
 ? no: עדיין_חייב_לשמור(@garage,@photo,@20180503)
 
 ## 3(a) A later visit does not restart the period for the old photo
 כן תוקן_או_טופל(car,garage,2)
-לא חלפו(7,20180504,20250503)
-כן חלפו(7,20180504,20250504)
 ? no: חייב_לשמור(@garage,@photo,@7,@20240201,@20250504)
 ? yes: עדיין_חייב_לשמור(@garage,@photo,@20250503)
 ? no: עדיין_חייב_לשמור(@garage,@photo,@20250504)

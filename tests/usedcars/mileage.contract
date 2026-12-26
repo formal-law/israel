@@ -1,0 +1,8 @@
+define case1()
+  under "4(b)(5) The dealer knows the earlier and later mileage but may lack the distance at delivery" if across some record (פורט_במדויק(@form,@dealer,@sale,@2)) and across some record (not (פורט_במדויק(@form,@dealer,@sale,@2)))
+define case2()
+  under "4(b)(5) The dealer knows the earlier and later mileage but may lack the distance at delivery (2)" if ידע_קילומטרים(@dealer,@car,@2) or פורט_במדויק(@form,@dealer,@sale,@2)
+define case3()
+  under "4(b)(5) The dealer knows the earlier and later mileage but may lack the distance at delivery (3)" if not (ידע_קילומטרים(@dealer,@car,@2) and פורט_במדויק(@form,@dealer,@sale,@2))
+define case4()
+  under "4(b)(5) The dealer knows the earlier and later mileage but may lack the distance at delivery (4)" if not (פורט_במדויק(@form,@dealer,@sale,@3))

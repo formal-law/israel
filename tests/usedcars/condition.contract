@@ -1,5 +1,5 @@
 define case1()
-  under "1,3(a) The garage photographs corrosion while servicing the engine" if מידע_על_רכב(@photo,@car)
+  under "1,3(a) The garage photographs corrosion while servicing the engine" if מידע_על_רכב(@photo,@car,@20180504)
 define case2()
   under "1,3(a) The garage photographs corrosion while servicing the engine (2)" if חייב_לשמור(@garage,@photo,@7,@20180504,@20180504)
 define case3()

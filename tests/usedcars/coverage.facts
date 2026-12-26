@@ -1,4 +1,5 @@
 ## 2(a),3(b) A company obtains damage particulars before it begins insuring the car
+סוג שנים = 7
 כן יום_המועד(1,20231110)
 כן יום_המועד(2,20241110)
 כן יום_המועד(3,20241111)
@@ -11,7 +12,6 @@
 כן הגיע(details,company,20241110)
 כן מחזיק(company,details,20241110)
 כן מחזיק(company,details,20241111)
-לא חלפו(7,20241110,20241111)
 ? no: זכאי_לקבל(@buyer,@details,@company,@20241110)
 ? yes: זכאי_לקבל(@buyer,@details,@company,@20241111)
 ? no: עדיין_חייב_לשמור(@company,@details,@20241110)
@@ -19,6 +19,5 @@
 
 ## 2(a),3(b) Loss of possession ends access but does not shorten retention
 לא מחזיק(company,details,20241112)
-לא חלפו(7,20241110,20241112)
 ? no: זכאי_לקבל(@buyer,@details,@company,@20241112)
 ? yes: עדיין_חייב_לשמור(@company,@details,@20241112)

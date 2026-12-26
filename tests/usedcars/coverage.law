@@ -26,8 +26,6 @@
 כן הגיע(details,company,20241110)
 כן מחזיק(company,details,20241110)
 כן מחזיק(company,details,20241111)
-לא חלפו(7,20241110,20241111)
 
 # 2(a),3(b) Loss of possession ends access but does not shorten retention
 לא מחזיק(company,details,20241112)
-לא חלפו(7,20241110,20241112)

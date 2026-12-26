@@ -9,7 +9,7 @@
 סוג רגע = 1, 2
 סוג רכב = car, otherCar
 סוג שנים = 7
-סוג תאריך = 20180504, 20240201, 20180503, 20250503, 20250504
+סוג תאריך = 20180504, 20240201, 20180503, 20250504, 20250503
 סוג תקנות = אין
 סוג תשלום = אין
 
@@ -23,8 +23,6 @@
 
 # 3(a) A later visit does not restart the period for the old photo
 כן תוקן_או_טופל(car,garage,2)
-לא חלפו(7,20180504,20250503)
-כן חלפו(7,20180504,20250504)
 
 # 3(a) A second garage services the car that day and receives the photo later
 כן מוסך(second)

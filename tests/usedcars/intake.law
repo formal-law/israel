@@ -22,13 +22,8 @@
 כן נוצר(photo,shop,20240311)
 כן מעיד_על_מצב(report,car)
 כן נוצר(report,shop,20240313)
-לא חלפו(7,20240311,20240312)
-לא חלפו(7,20240312,20240313)
 
 # 3(a) A later unrelated visit does not restart either period
 כן תוקן_או_טופל(car,shop,2)
-כן חלפו(7,20240311,20310314)
-כן חלפו(7,20240312,20310314)
-כן חלפו(7,20240313,20310314)
 
 # 3(a) The garage first has its own condition evidence on the creation day

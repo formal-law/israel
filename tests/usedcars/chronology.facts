@@ -32,6 +32,6 @@
 
 ## 2(b) A delivery before the second purchase cannot support a later bill on its own
 כן מסר_מידע(shop,photo,second,3)
-כן בעד_הוצאות_מסירה(copy,photo,shop,second)
+כן בעד_הוצאות_מסירה(copy,photo,shop,second,3)
 לא מחזיק(shop,photo,20230606)
 ? no: רשאי_לגבות(@shop,@second,@copy,@20230606)

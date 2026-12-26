@@ -3,11 +3,11 @@
 סוג טופס = אין
 סוג מבחן = אין
 סוג מידע = אין
-סוג עסקה = alone, joint
+סוג עסקה = alone, joint, early
 סוג פגיעה = אין
 סוג קילומטרים = אין
 סוג רגע = 1, 2
-סוג רכב = own, shared, mixed
+סוג רכב = own, shared, mixed, first
 סוג שנים = 7
 סוג תאריך = 20210610, 20220610
 סוג תקנות = אין
@@ -16,7 +16,7 @@
 # 4(d) A seller owns the vehicle alone but is absent from its registration
 כן יום_המועד(1,20210610)
 כן יום_המועד(2,20220610)
-כן קרוב_מדרגה_ראשונה(seller,parent)
+כן קרוב_מדרגה_ראשונה(seller,parent,2)
 כן נרשם_לפי_פקודת_התעבורה(own,1)
 כן ניתן_רישיון_רכב(own,1)
 כן עסקה_למכירת(alone,own)
@@ -41,3 +41,13 @@
 # 4(d) Under the chosen reading an unrelated co-owner prevents the exception
 כן בעל_הרכב(stranger,mixed,2)
 כן בעל_הרכב(parent,mixed,2)
+
+# 4(d) Only a relationship existing at the sale can ground the exception
+כן נרשם_לפי_פקודת_התעבורה(first,1)
+כן ניתן_רישיון_רכב(first,1)
+כן בעל_הרכב(parent,first,1)
+כן עסקה_למכירת(early,first)
+כן מועד_העסקה(early,1)
+כן מוכר(seller,early)
+כן רוכש(buyer,early)
+לא רשום_כבעלים(seller,first,1)

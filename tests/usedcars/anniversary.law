@@ -1,0 +1,28 @@
+# Written by tools/cases.py from anniversary.facts. Change that file.
+סוג אדם = shop
+סוג טופס = אין
+סוג מבחן = אין
+סוג מידע = note, photo
+סוג עסקה = אין
+סוג פגיעה = אין
+סוג קילומטרים = אין
+סוג רגע = 1
+סוג רכב = car
+סוג שנים = 7
+סוג תאריך = 20160229, 20230228, 20230301, 20160302, 20230302, 20230303
+סוג תקנות = אין
+סוג תשלום = אין
+
+# 3(a) The seventh anniversary falls outside the period
+כן יום_המועד(1,20160229)
+כן מוסך(shop)
+כן תוקן_או_טופל(car,shop,1)
+כן על_תיקון_או_טיפול(note,car,shop,1)
+כן נוצר(note,shop,20160229)
+
+# 3(a) An old sighting bounds the latest possible start even without a dated receipt
+כן מעיד_על_מצב(photo,car)
+כן מחזיק(shop,photo,20160302)
+
+# 3(a) A new receipt after seven years gives a new period
+כן הגיע(photo,shop,20230303)

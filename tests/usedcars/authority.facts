@@ -2,10 +2,17 @@
 כן יום_המועד(1,20081205)
 סוג שנים = 7
 כן תקנות_לביצוע(delivery)
-כן אישור_ועדת_הכלכלה(delivery)
+כן אישור_ועדת_הכלכלה(delivery,20081205)
+כן אישור_ועדת_הכלכלה(delivery,20081206)
 ? no: רשאי_להתקין_תקנות(@delivery,@20081205)
 ? yes: רשאי_להתקין_תקנות(@delivery,@20081206)
 
 ## 7 The committee also approves a proposal unrelated to implementing the statute
-כן אישור_ועדת_הכלכלה(other)
+כן אישור_ועדת_הכלכלה(other,20081206)
 ? no: רשאי_להתקין_תקנות(@other,@20081206)
+
+## 7 A proposal only gains approval after commencement
+כן תקנות_לביצוע(dates)
+כן אישור_ועדת_הכלכלה(dates,20081208)
+? no: רשאי_להתקין_תקנות(@dates,@20081207)
+? yes: רשאי_להתקין_תקנות(@dates,@20081208)

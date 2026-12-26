@@ -9,14 +9,19 @@
 סוג רגע = 1
 סוג רכב = אין
 סוג שנים = 7
-סוג תאריך = 20081205, 20081206
-סוג תקנות = delivery, other
+סוג תאריך = 20081205, 20081206, 20081208, 20081207
+סוג תקנות = delivery, other, dates
 סוג תשלום = אין
 
 # 7,9(a) Committee approval and the start of the power
 כן יום_המועד(1,20081205)
 כן תקנות_לביצוע(delivery)
-כן אישור_ועדת_הכלכלה(delivery)
+כן אישור_ועדת_הכלכלה(delivery,20081205)
+כן אישור_ועדת_הכלכלה(delivery,20081206)
 
 # 7 The committee also approves a proposal unrelated to implementing the statute
-כן אישור_ועדת_הכלכלה(other)
+כן אישור_ועדת_הכלכלה(other,20081206)
+
+# 7 A proposal only gains approval after commencement
+כן תקנות_לביצוע(dates)
+כן אישור_ועדת_הכלכלה(dates,20081208)

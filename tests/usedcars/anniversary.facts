@@ -1,0 +1,20 @@
+## 3(a) The seventh anniversary falls outside the period
+כן יום_המועד(1,20160229)
+כן מוסך(shop)
+כן תוקן_או_טופל(car,shop,1)
+כן על_תיקון_או_טיפול(note,car,shop,1)
+כן נוצר(note,shop,20160229)
+? yes: חייב_לשמור(@shop,@note,@7,@20160229,@20230228)
+? yes: עדיין_חייב_לשמור(@shop,@note,@20230228)
+? no: עדיין_חייב_לשמור(@shop,@note,@20230301)
+
+## 3(a) An old sighting bounds the latest possible start even without a dated receipt
+כן מעיד_על_מצב(photo,car)
+כן מחזיק(shop,photo,20160302)
+? open: עדיין_חייב_לשמור(@shop,@photo,@20230301)
+? no: עדיין_חייב_לשמור(@shop,@photo,@20230302)
+
+## 3(a) A new receipt after seven years gives a new period
+כן הגיע(photo,shop,20230303)
+? yes: חייב_לשמור(@shop,@photo,@7,@20230303,@20230303)
+? yes: עדיין_חייב_לשמור(@shop,@photo,@20230303)

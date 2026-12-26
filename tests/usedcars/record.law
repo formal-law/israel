@@ -1,0 +1,46 @@
+# Written by tools/cases.py from record.facts. Change that file.
+סוג אדם = seller, buyer, shop
+סוג טופס = אין
+סוג מבחן = אין
+סוג מידע = invoice, report, photo
+סוג עסקה = deal
+סוג פגיעה = אין
+סוג קילומטרים = אין
+סוג רגע = 1, 2, 3
+סוג רכב = car
+סוג שנים = 7
+סוג תאריך = 20100501, 20180401, 20180501
+סוג תקנות = אין
+סוג תשלום = אין
+
+# 2(a) A contract signed in April is completed in May
+כן יום_המועד(1,20100501)
+כן יום_המועד(2,20180401)
+כן יום_המועד(3,20180501)
+כן נרשם_לפי_פקודת_התעבורה(car,1)
+כן ניתן_רישיון_רכב(car,1)
+כן עסקה_למכירת(deal,car)
+כן מועד_העסקה(deal,2)
+כן בעל_הרכב(seller,car,2)
+כן מוכר(seller,deal)
+כן רוכש(buyer,deal)
+כן נחתם_חוזה(deal,seller,buyer,2)
+כן רכש(buyer,car,3)
+כן מוסך(shop)
+כן תוקן_או_טופל(car,shop,1)
+כן על_תיקון_או_טיפול(invoice,car,shop,1)
+כן נוצר(invoice,shop,20100501)
+כן מחזיק(shop,invoice,20180401)
+כן מחזיק(shop,invoice,20180501)
+
+# 2(a) The garage made a report but may have lost its copy
+כן מעיד_על_מצב(report,car)
+כן נוצר(report,shop,20180401)
+משתנה מחזיק(shop,report,20180501) = kept
+
+# 3(a) A condition photo of an old repair may have been taken last month
+כן על_תיקון_או_טיפול(photo,car,shop,1)
+כן מעיד_על_מצב(photo,car)
+כן מחזיק(shop,photo,20180401)
+משתנה נוצר(photo,shop,20180401) = recent
+משתנה נוצר(photo,shop,20100501) = אינו recent

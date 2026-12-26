@@ -27,15 +27,14 @@
 כן מחזיק(garage,invoice,20230102)
 כן מסר_מידע(garage,invoice,buyer,3)
 לא מחזיק(garage,invoice,20230104)
-כן בעד_הוצאות_מסירה(postage,invoice,garage,buyer)
-לא חלפו(7,20230101,20230104)
+כן בעד_הוצאות_מסירה(postage,invoice,garage,buyer,3)
 
 # 2(b) A later purchase cannot turn earlier delivery to the second buyer into an eligible one
 כן רכש(second,car,4)
 כן מסר_מידע(garage,invoice,second,1)
-כן בעד_הוצאות_מסירה(other,invoice,garage,second)
+כן בעד_הוצאות_מסירה(other,invoice,garage,second,1)
 
 # 2(b) A delivery still in the future cannot establish an earlier charge
 כן מעיד_על_מצב(photo,car)
 כן מסר_מידע(garage,photo,buyer,4)
-כן בעד_הוצאות_מסירה(copy,photo,garage,buyer)
+כן בעד_הוצאות_מסירה(copy,photo,garage,buyer,4)

@@ -1,5 +1,5 @@
 define case1()
-  under "1,3(a) A garage makes a note of work by a different garage" if מידע_על_רכב(@note,@car)
+  under "1,3(a) A garage makes a note of work by a different garage" if מידע_על_רכב(@note,@car,@20150405)
 define case2()
   under "1,3(a) A garage makes a note of work by a different garage (2)" if חייב_לשמור(@shop,@note,@7,@20150405,@20150405)
 define case3()

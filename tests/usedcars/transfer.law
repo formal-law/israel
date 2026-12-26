@@ -1,0 +1,33 @@
+# Written by tools/cases.py from transfer.facts. Change that file.
+סוג אדם = source, shop, company, other
+סוג טופס = אין
+סוג מבחן = אין
+סוג מידע = invoice, assessment
+סוג עסקה = אין
+סוג פגיעה = אין
+סוג קילומטרים = אין
+סוג רגע = 1, 2
+סוג רכב = car
+סוג שנים = 7
+סוג תאריך = 20160404, 20170303, 20160405, 20230404, 20240303
+סוג תקנות = אין
+סוג תשלום = אין
+
+# 3(a) An invoice delivered to a second garage starts the recipient's period
+כן יום_המועד(1,20160404)
+כן יום_המועד(2,20170303)
+כן מוסך(source)
+כן מוסך(shop)
+כן תוקן_או_טופל(car,source,1)
+כן תוקן_או_טופל(car,shop,1)
+כן על_תיקון_או_טיפול(invoice,car,source,1)
+כן נוצר(invoice,source,20160405)
+כן מסר_מידע(source,invoice,shop,2)
+
+# 3(b) Only the insurer that received the assessment must keep it
+כן מבטח_לפי_חוק_הפיקוח(company)
+כן מבטח_לפי_חוק_הפיקוח(other)
+כן ביטח(company,car,1)
+כן ביטח(other,car,1)
+כן פירוט_נזק_או_ירידת_ערך(assessment,car)
+כן מסר_מידע(source,assessment,company,2)
