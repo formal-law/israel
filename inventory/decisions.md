@@ -75,6 +75,7 @@ including where they differ from a provisional recommendation. These are languag
 | Minimum seats, early appointments and continuing authority | [Institutions, compensation and licences](questions/appointments.md) |
 | Sale proceeds, recovery, dates and temporary terms | [Permissions and temporary arrangements](questions/powers.md) |
 | Competing priorities, conduct dates and new exceptions | [Allocation, exclusions and enforcement](questions/limits.md) |
+| The effect of a new restriction on an existing act or role | [Basic laws, identity and tenders](questions/named.md) |
 
 ## Three comparisons with the preceding rules
 
