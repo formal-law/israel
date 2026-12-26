@@ -1,0 +1,8 @@
+define case1()
+  under "Two agencies and the three-principal schedule alternative" if טעון_רישום(@ראשונה) and טעון_רישום(@שנייה)
+define case2()
+  under "Two agencies and the three-principal schedule alternative (2)" if תוספת_סוכנות(@ראשונה,@טופס) and not תוספת_סוכנות(@שנייה,@אחר)
+define case3()
+  under "Knowing participation and a materially false signature" if אותה_עבירה(@דן,@חברה,@מסמך) and not אותה_עבירה(@לי,@חברה,@מסמך)
+define case4()
+  under "Knowing participation and a materially false signature (2)" if כזב_עשרים_או_שלושה_חודשים(@דן,@טופס) and not כזב_עשרים_או_שלושה_חודשים(@לי,@טופס)

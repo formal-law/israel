@@ -1,0 +1,8 @@
+define case1()
+  under "Excluded contractual component and an independently payable temporary difference" if רצפה_יחסית(@אחד,@5300) and נכלל_בחישוב(@אחד,@רכיב)
+define case2()
+  under "Excluded contractual component and an independently payable temporary difference (2)" if הפרשי_הוראת_השעה(@אחד,@200) and not הפרשי_הוראת_השעה(@אחד,@800)
+define case3()
+  under "Excluded contractual component and an independently payable temporary difference (3)" if סך_הרכיבים_מגיע_לרצפה(@אחד) and אי_תשלום_במועד(@אחד) and not אי_תשלום_במועד(@שני)
+define case4()
+  under "Excluded contractual component and an independently payable temporary difference (4)" if across some record (הוראת_השעה_בתוקף(@20240101)) and across some record (not (הוראת_השעה_בתוקף(@20240101)))

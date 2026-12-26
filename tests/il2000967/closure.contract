@@ -1,0 +1,8 @@
+define case1()
+  under "Last-day reply blocks only the warning it answers" if מחיקה_רשות(@חנות,@שני,@20250301) and not מחיקה_רשות(@חנות,@מסחר,@20250301)
+define case2()
+  under "The filing duty follows the partners at cessation" if חובת_הודעת_הפסקה(@חנות,@לי,@20250403) and not חובת_הודעת_הפסקה(@חנות,@גד,@20250403)
+define case3()
+  under "The filing duty follows the partners at cessation (2)" if עשרים_על_איחור(@חנות,@לי,@20250403) and not עשרים_על_איחור(@חנות,@דן,@20250403)
+define case4()
+  under "The filing duty follows the partners at cessation (3)" if מחיקה_רשות(@חנות,@מסחר,@20250403) and חייב_באינדקס(@חנות,@20250403)
