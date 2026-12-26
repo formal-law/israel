@@ -1,0 +1,28 @@
+## 12(b),12(e) A suitcase stored continuously at the hotel between the guest's stays
+סוג עניין = שמירה, אחריות, תביעה, השבה, פעולה, שיפוי, עכבון, קיזוז
+כן בעלים_של_מלון(host,inn)
+כן ניתן_מקום_לינה(guest,inn,20240101)
+כן תום_האירוח(guest,inn,20240105)
+כן ניתן_מקום_לינה(guest,inn,20240110)
+כן נכס_של(case,guest)
+כן נמצא_במלון(case,inn)
+כן תחילת_השמירה(host,case,20240101)
+כן מחזיק_כדין(host,case)
+כן מחזיק_בשביל(host,case,guest)
+כן אבדן_או_נזק(theft,case)
+כן אירע(theft,20240112)
+כן חייב_עקב_אירוח(guest,host,room,inn)
+כן נוצר_חוב(room,20240111)
+? no: דין_מלון(@host,@case,@guest,@20240108)
+? yes: דין_מלון_לנזק(@host,@guest,@theft) and אחראי(@host,@guest,@theft)
+? yes: עכבון(@host,@case,@room,@20240112)
+? no: עכבון(@host,@case,@room,@20240110)
+
+## 12(b),12(e) Another bag left the hotel while still held elsewhere by the same keeper
+כן נכס_של(bag,guest)
+כן נמצא_במלון(bag,inn)
+כן תחילת_השמירה(host,bag,20240101)
+כן מחזיק_כדין(host,bag)
+כן מחזיק_בשביל(host,bag,guest)
+כן הוצא_מהמלון(bag,inn,20240105)
+? no: דין_מלון(@host,@bag,@guest,@20240112) or עכבון(@host,@bag,@room,@20240112)

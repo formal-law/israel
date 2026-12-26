@@ -1,0 +1,27 @@
+# Written by tools/cases.py from keepers-beneficiary.facts. Change that file.
+סוג אדם = keeper, first, second
+סוג הוצאה = אין
+סוג חוב = fee
+סוג מלון = אין
+סוג נזק = scratch, dent
+סוג נכס = car
+סוג עניין = שמירה, אחריות, תביעה, השבה, פעולה, שיפוי, עכבון, קיזוז
+סוג פיצוי = אין
+סוג פעולה = אין
+סוג תאריך = 20240101, 20240109, 20240110, 20240105, 20240115
+
+# 13 The keeper starts holding the car for a different person after the first loss
+כן מחזיק_כדין(keeper,car)
+כן תמורה(keeper,car)
+כן תחילת_השמירה(keeper,car,20240101)
+כן מחזיק_בשביל(keeper,car,first)
+כן תום_החזקה_בשביל(keeper,car,first,20240109)
+כן מחזיק_בשביל(keeper,car,second)
+כן תחילת_החזקה_בשביל(keeper,car,second,20240110)
+כן אבדן_או_נזק(scratch,car)
+כן אירע(scratch,20240105)
+כן אבדן_או_נזק(dent,car)
+כן אירע(dent,20240115)
+
+# 9,13 A fee owed by the original beneficiary after the change
+כן חייב_עקב_שמירה(first,keeper,fee,car)

@@ -1,0 +1,8 @@
+define case1()
+  under "A rival wins only one of the shares sold twice by the first buyer" if נותרה_מנה(@t,@y,@2024010103)
+define case2()
+  under "A rival wins only one of the shares sold twice by the first buyer (2)" if נותרה_מנה(@u,@y,@2024010104) and נותרה_מנה(@rival,@x,@2024010104)
+define case3()
+  under "A rival wins only one of the shares sold twice by the first buyer (3)" if not (נותרה_מנה(@u,@x,@2024010104) or נותרה_מנה(@rival,@y,@2024010104))
+define case4()
+  under "A rival wins only one of the shares sold twice by the first buyer (4)" if not (זכות_בידי_הנמחה(@t,@2024010104) or זכות_בידי_הנמחה(@source,@2024010104))

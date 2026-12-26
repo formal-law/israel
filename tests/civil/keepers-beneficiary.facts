@@ -1,0 +1,22 @@
+## 13 The keeper starts holding the car for a different person after the first loss
+סוג עניין = שמירה, אחריות, תביעה, השבה, פעולה, שיפוי, עכבון, קיזוז
+כן מחזיק_כדין(keeper,car)
+כן תמורה(keeper,car)
+כן תחילת_השמירה(keeper,car,20240101)
+כן מחזיק_בשביל(keeper,car,first)
+כן תום_החזקה_בשביל(keeper,car,first,20240109)
+כן מחזיק_בשביל(keeper,car,second)
+כן תחילת_החזקה_בשביל(keeper,car,second,20240110)
+כן אבדן_או_נזק(scratch,car)
+כן אירע(scratch,20240105)
+כן אבדן_או_נזק(dent,car)
+כן אירע(dent,20240115)
+? yes: אחראי(@keeper,@first,@scratch) and אחראי(@keeper,@second,@dent)
+? no: אחראי(@keeper,@second,@scratch) or אחראי(@keeper,@first,@dent)
+? no: בעל_הנכס(@first,@keeper,@car,@20240115)
+? yes: בעל_הנכס(@first,@keeper,@car,@20240109) and בעל_הנכס(@second,@keeper,@car,@20240110)
+
+## 9,13 A fee owed by the original beneficiary after the change
+כן חייב_עקב_שמירה(first,keeper,fee,car)
+? yes: עכבון(@keeper,@car,@fee,@20240109)
+? no: עכבון(@keeper,@car,@fee,@20240110)

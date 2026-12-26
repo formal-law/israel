@@ -1,0 +1,8 @@
+define case1()
+  under "Only the transferred guarantee and the preserved defense reach the winning onward buyer" if הכללת_נלווית(@t,@h,@2024010102) and הגנת_החייב(@t,@def,@2024010102)
+define case2()
+  under "Only the transferred guarantee and the preserved defense reach the winning onward buyer (2)" if not (הכללת_נלווית(@t,@g,@2024010102))
+define case3()
+  under "Only the transferred guarantee and the preserved defense reach the winning onward buyer (3)" if הכללת_נלווית(@u,@h,@2024010103) and הגנת_החייב(@u,@def,@2024010103)
+define case4()
+  under "Only the transferred guarantee and the preserved defense reach the winning onward buyer (4)" if not (הכללת_נלווית(@u,@g,@2024010103) or הכללת_נלווית(@t,@h,@2024010103))

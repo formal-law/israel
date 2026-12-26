@@ -1,0 +1,8 @@
+define case1()
+  under "Personal defense against the creditor of the unassigned part alone" if הגנת_הנמחה_כלפי(@first,@late,@A,@2024010103)
+define case2()
+  under "Personal defense against the creditor of the unassigned part alone (2)" if not (הגנת_הנמחה_כלפי(@first,@late,@B,@2024010103))
+define case3()
+  under "Personal defense against the creditor of the unassigned part alone (3)" if not (הגנת_הנמחה_כלפי(@second,@late,@B,@2024010105))
+define case4()
+  under "Personal defense against the creditor of the unassigned part alone (4)" if הגנת_הנמחה_כלפי(@second,@old,@B,@2024010105)

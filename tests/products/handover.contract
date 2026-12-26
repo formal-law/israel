@@ -1,0 +1,8 @@
+define case1()
+  under "1 and 2 A retailer and a neighbour both lack manufacturing businesses" if not (יצרן(@שכן,@תנור,@20000102))
+define case2()
+  under "1 and 2 A retailer and a neighbour both lack manufacturing businesses (2)" if not (חייב_לפצות(@שכן,@טל,@תנור,@כוויה,@20000102))
+define case3()
+  under "1 and 2 A retailer and a neighbour both lack manufacturing businesses (3)" if חייב_לפצות(@חנות,@טל,@תנור,@כוויה,@20000102)
+define case4()
+  under "1 and 2 A retailer and a neighbour both lack manufacturing businesses (4)" if across some record (חייב_לפצות(@מוסר,@טל,@תנור,@כוויה,@20000102)) and across some record (not (חייב_לפצות(@מוסר,@טל,@תנור,@כוויה,@20000102)))

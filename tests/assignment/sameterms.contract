@@ -1,0 +1,6 @@
+define case1()
+  under "A restriction on the second onward sale binds despite the first onward sale" if not (מניעה_בהסכם(@t,@2024010101))
+define case2()
+  under "A restriction on the second onward sale binds despite the first onward sale (2)" if מניעה_בהסכם(@u,@2024010102) and זכות_בידי_הנמחה(@t,@2024010103)
+define case3()
+  under "A restriction on the second onward sale binds despite the first onward sale (3)" if not (זכות_עבירה(@u,@2024010102) or זכות_בידי_הנמחה(@u,@2024010103))

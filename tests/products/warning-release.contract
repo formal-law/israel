@@ -1,0 +1,8 @@
+define case1()
+  under "4 Evidence of a missing warning at release defeats the presumption without a precise onset date" if not (חזקת_האיחור(@מפעל,@תנור,@חסר))
+define case2()
+  under "4 Evidence of a missing warning at release defeats the presumption without a precise onset date (2)" if חייב_לפצות(@מפעל,@טל,@תנור,@כוויה,@20000103)
+define case3()
+  under "4 There is no evidence of when a separate instruction defect arose" if חזקת_האיחור(@מפעל,@תנור,@הוראות)
+define case4()
+  under "4 There is no evidence of when a separate instruction defect arose (2)" if not (חייב_לפצות(@מפעל,@טל,@תנור,@פצע,@20000103))

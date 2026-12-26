@@ -1,0 +1,44 @@
+## 5,7,14 A replacement regime settles the subkeeper's debt only to the keeper
+סוג עניין = שמירה, אחריות, תביעה, השבה, פעולה, שיפוי, עכבון, קיזוז
+כן מחזיק_כדין(keeper,car)
+כן מחזיק_בשביל(keeper,car,owner)
+כן תחילת_השמירה(keeper,car,20240101)
+כן מסר(keeper,car,sub,20240105)
+כן מחזיק_בשביל(sub,car,keeper)
+כן תחילת_השמירה(sub,car,20240105)
+כן כוונה_אחרת(sub,car,אחריות)
+כן אבדן_או_נזק(dent,car)
+כן אירע(dent,20240110)
+כן חבות_לפי_הסדר_אחר(sub,keeper,dent)
+? yes: אחראי(@sub,@keeper,@dent)
+? no: אחראי(@sub,@owner,@dent)
+? yes: חסרה_הכרעה_בהסדר_אחר(@sub,@owner,@dent)
+
+## 5,7,14 The regime also awards the original owner compensation for a separate loss
+כן אבדן_או_נזק(chip,car)
+כן אירע(chip,20240110)
+כן חבות_לפי_הסדר_אחר(sub,keeper,chip)
+כן חבות_לפי_הסדר_אחר(sub,owner,chip)
+? yes: אחראי(@sub,@owner,@chip) and זכאי_לפיצויים(@owner,@sub,@chip)
+? no: חסרה_הכרעה_בהסדר_אחר(@sub,@owner,@chip)
+
+## 7 An agreement limited to the immediate parties leaves statutory extension in force
+כן מחזיק_כדין(keeper,coat)
+כן מחזיק_בשביל(keeper,coat,owner)
+כן תחילת_השמירה(keeper,coat,20240101)
+כן מסר(keeper,coat,sub,20240105)
+כן מחזיק_בשביל(sub,coat,keeper)
+כן תחילת_השמירה(sub,coat,20240105)
+כן אבדן_או_נזק(tear,coat)
+כן אירע(tear,20240110)
+כן חבות_לפי_הסדר_אחר(sub,keeper,tear)
+? yes: אחראי(@sub,@owner,@tear)
+? no: אחראי(@keeper,@owner,@tear)
+
+## 7,14 The accident predates receipt but the loss covered by the agreement occurs in custody
+כן אבדן_או_נזק(stain,coat)
+כן אירע(stain,20240101)
+כן התממש(stain,20240110)
+כן חבות_לפי_הסדר_אחר(sub,keeper,stain)
+? yes: אחראי(@sub,@owner,@stain)
+? no: אחראי(@keeper,@owner,@stain)

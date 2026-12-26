@@ -1,0 +1,6 @@
+define case1()
+  under "Earlier accessory transfer is governed by a special provision" if not (תחולה(@t,@נלוות,@2024010101))
+define case2()
+  under "Earlier accessory transfer is governed by a special provision (2)" if זכות_בידי_הנמחה(@u,@2024010102)
+define case3()
+  under "Earlier accessory transfer is governed by a special provision (3)" if across some record (הכללת_נלווית(@u,@g,@2024010102)) and across some record (not (הכללת_נלווית(@u,@g,@2024010102)))
