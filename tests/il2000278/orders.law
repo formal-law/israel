@@ -1,0 +1,32 @@
+# Written by tools/cases.py from orders.facts. Change that file.
+סוג אדם = Ada, Bo
+סוג ארגון = אין
+סוג הכרזה = Emergency
+סוג חודשי_מאסר = 3, 12
+סוג חפץ = Acid
+סוג מועד = 1, 2, 3, 4
+סוג מספר = 0
+סוג מעשה = OnTime, Default, Stranger, Different
+סוג מקום = אין
+סוג סגירה = אין
+סוג פעולה = אין
+סוג פריט_לבוש = אין
+סוג צו = Order, Other
+סוג רשות = אין
+סוג שטח = North
+סוג תאריך = 20240101
+
+# 22C and 24(b)(1) Default does not require a hearing and is assessed at the alleged event
+כן ניתן_צו(Order,Ada,Acid,1)
+כן לפי_תקנות_22ב_א_2(Order)
+כן מועד_אחרון_בצו(Order,2)
+כן מעשה_בשטח(Ada,OnTime,North,2)
+כן המעשה_נוגע_לקיום_צו(OnTime,Order)
+כן מעשה_בשטח(Ada,Default,North,3)
+כן המעשה_נוגע_לקיום_צו(Default,Order)
+כן מעשה_בשטח(Bo,Stranger,North,3)
+כן המעשה_נוגע_לקיום_צו(Stranger,Order)
+כן מעשה_בשטח(Ada,Different,North,3)
+כן המעשה_נוגע_לקיום_צו(Different,Other)
+כן תחילת_תוקף_לפי_9ג(Emergency,North,4)
+כן נשפט_על_אי_קיום(Ada,Order,4)

@@ -1,9 +1,9 @@
 # Written by tools/cases.py from cases-001-002.facts. Change that file.
-סוג אדם = רינה1, רינה2
+סוג אדם = רינה1, רינה2, רינה2ב
 סוג ארגון = אין
 סוג הכרזה = אין
 סוג חודשי_מאסר = 0
-סוג חפץ = ממס1, ממס2
+סוג חפץ = ממס1, ממס2, ממס2ב
 סוג מועד = 202506021200, 202506102359, 202506101200, 202506111200
 סוג מספר = 0
 סוג מעשה = אין
@@ -11,7 +11,7 @@
 סוג סגירה = אין
 סוג פעולה = אין
 סוג פריט_לבוש = אין
-סוג צו = צו1, צו2
+סוג צו = צו1, צו2, צו2ב
 סוג רשות = אין
 סוג שטח = אין
 סוג תאריך = 20240101
@@ -24,10 +24,18 @@
 כן לפי_תקנות_22ב_א_2(צו1)
 כן מועד_אחרון_בצו(צו1,202506102359)
 
-# 2
+# 22C Case 2 with full default as given
 # The two drums form one lot. Completion requires both to move.
 # Unspecified times use noon. The day ends at 23:59.
 # No court proceeding for noncompliance is stated.
 כן ניתן_צו(צו2,רינה2,ממס2,202506021200)
 כן לפי_תקנות_22ב_א_2(צו2)
 כן מועד_אחרון_בצו(צו2,202506102359)
+
+# 22C Case 2 with full default and a hearing added
+# The two drums form one lot. Completion requires both to move.
+# Unspecified times use noon. The day ends at 23:59.
+כן ניתן_צו(צו2ב,רינה2ב,ממס2ב,202506021200)
+כן לפי_תקנות_22ב_א_2(צו2ב)
+כן מועד_אחרון_בצו(צו2ב,202506102359)
+כן נשפט_על_אי_קיום(רינה2ב,צו2ב,202506111200)

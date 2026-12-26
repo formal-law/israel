@@ -1,4 +1,6 @@
 define case1()
   under "1 May the court already order someone else to move the drums at Rina's expense under §22C?" if not (רשאי_לצוות_על_ביצוע_במקום_הנשפט_ועל_חשבונו(@רינה1,@צו1,@ממס1,@202506101200))
 define case2()
-  under "2 May the court now order someone else to move the drums at Rina's expense under §22C?" if רשאי_לצוות_על_ביצוע_במקום_הנשפט_ועל_חשבונו(@רינה2,@צו2,@ממס2,@202506111200)
+  under "22C Case 2 with full default as given" if not (רשאי_לצוות_על_ביצוע_במקום_הנשפט_ועל_חשבונו(@רינה2,@צו2,@ממס2,@202506111200))
+define case3()
+  under "22C Case 2 with full default and a hearing added" if רשאי_לצוות_על_ביצוע_במקום_הנשפט_ועל_חשבונו(@רינה2ב,@צו2ב,@ממס2ב,@202506111200)

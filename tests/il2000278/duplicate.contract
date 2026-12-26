@@ -1,0 +1,6 @@
+define case1()
+  under "22C The same order given again after compliance" if בתוך_תקופת_הסגירה(@decision,@3)
+define case2()
+  under "22C The same order given again after compliance (2)" if not (בתוך_תקופת_הסגירה(@decision,@4))
+define case3()
+  under "22C The same order given again after compliance (3)" if not (בתוך_תקופת_הסגירה(@decision,@5))

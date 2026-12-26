@@ -1,0 +1,28 @@
+# Written by tools/cases.py from duplicate.facts. Change that file.
+סוג אדם = owner
+סוג ארגון = אין
+סוג הכרזה = אין
+סוג חודשי_מאסר = 0
+סוג חפץ = stock
+סוג מועד = 1, 2, 3, 4, 5
+סוג מספר = 0
+סוג מעשה = אין
+סוג מקום = plant
+סוג סגירה = decision
+סוג פעולה = אין
+סוג פריט_לבוש = אין
+סוג צו = order
+סוג רשות = אין
+סוג שטח = אין
+סוג תאריך = 20240101
+
+# 22C The same order given again after compliance
+כן ניתן_צו(order,owner,stock,1)
+כן לפי_תקנות_22ב_א_2(order)
+כן מועד_אחרון_בצו(order,2)
+כן נשפט_על_אי_קיום(owner,order,3)
+כן בעל_המפעל_בעת_הדיון(owner,plant,3)
+כן משתמש_לייצור(plant,stock,3)
+כן הורה_על_סגירה(decision,owner,order,plant,plant,3)
+כן הושלם_ביצוע_הצו(order,owner,4)
+כן ניתן_צו(order,owner,stock,5)

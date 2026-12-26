@@ -1,0 +1,45 @@
+# Written by tools/cases.py from authority.facts. Change that file.
+סוג אדם = Dana
+סוג ארגון = אין
+סוג הכרזה = First
+סוג חודשי_מאסר = 0
+סוג חפץ = Oil
+סוג מועד = 2, 3, 1, 4, 5
+סוג מספר = 0
+סוג מעשה = אין
+סוג מקום = אין
+סוג סגירה = אין
+סוג פעולה = אין
+סוג פריט_לבוש = אין
+סוג צו = Notice
+סוג רשות = City, Town, County
+סוג שטח = East, West
+סוג תאריך = 20240101
+
+# 22B(a)(3) A special situation alone gives no authority to another agency
+כן ניתן_צו(Notice,Dana,Oil,2)
+כן לפי_תקנות_22ב_א_2(Notice)
+כן מועד_אחרון_בצו(Notice,3)
+כן תחילת_תוקף_לפי_9ג(First,East,1)
+כן תום_תוקף_לפי_9ג(First,East,4)
+כן מקום_ביצוע_הצו(Notice,East,3)
+כן תקנות_מסמיכות_לביצוע(City,Notice,East,3)
+כן מתקיימים_תנאי_התקנות_לביצוע(City,Notice,East,3)
+כן מתקיימים_תנאי_התקנות_לביצוע(Town,Notice,East,3)
+
+# 22B(a)(3) No emergency after expiry, then an attack with no declaration
+כן מקום_ביצוע_הצו(Notice,East,4)
+כן תקנות_מסמיכות_לביצוע(City,Notice,East,4)
+כן מתקיימים_תנאי_התקנות_לביצוע(City,Notice,East,4)
+כן מקום_ביצוע_הצו(Notice,East,5)
+כן תקנות_מסמיכות_לביצוע(City,Notice,East,5)
+כן מתקיימים_תנאי_התקנות_לביצוע(City,Notice,East,5)
+כן שעת_התקפה_במועד(East,5)
+
+# 22B(a)(3) Missing or failed conditions and jurisdiction
+כן תקנות_מסמיכות_לביצוע(Town,Notice,East,5)
+לא מתקיימים_תנאי_התקנות_לביצוע(Town,Notice,East,5)
+כן תקנות_מסמיכות_לביצוע(County,Notice,East,5)
+כן שעת_התקפה_במועד(West,5)
+כן תקנות_מסמיכות_לביצוע(City,Notice,West,5)
+כן מתקיימים_תנאי_התקנות_לביצוע(City,Notice,West,5)

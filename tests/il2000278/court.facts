@@ -1,0 +1,39 @@
+## 22C The last permissible instant still belongs to the recipient
+כן ניתן_צו(Order,Ada,Acid,10)
+כן לפי_תקנות_22ב_א_2(Order)
+כן מועד_אחרון_בצו(Order,20)
+כן נשפט_על_אי_קיום(Ada,Order,20)
+? no: אי_ביצוע_במועד(@Ada,@Order,@Acid,@20)
+? no: אכיפה_שיפוטית(@Ada,@Order,@Acid,@20)
+
+## 22C Default alone does not put this person before the court
+כן נשפט_על_אי_קיום(Bo,Order,21)
+כן נשפט_על_אי_קיום(Ada,Other,21)
+? yes: אי_ביצוע_במועד(@Ada,@Order,@Acid,@21)
+? no: אכיפה_שיפוטית(@Ada,@Order,@Acid,@21)
+? no: אכיפה_שיפוטית(@Bo,@Order,@Acid,@21)
+? no: אכיפה_שיפוטית(@Ada,@Other,@Acid,@21)
+
+## 22C A hearing for this default permits either primary remedy and court-set terms
+כן נשפט_על_אי_קיום(Ada,Order,22)
+? yes: תנאי_הדיון_באכיפה(@Ada,@Order,@Acid,@22)
+? yes: אכיפה_שיפוטית(@Ada,@Order,@Acid,@22)
+? yes: רשאי_לצוות_על_ביצוע_במקום_הנשפט_ועל_חשבונו(@Ada,@Order,@Acid,@22)
+? yes: רשאי_לצוות_על_מכירת_החומר(@Ada,@Order,@Acid,@22)
+? yes: רשאי_לקבוע_תנאי_אכיפה(@Ada,@Order,@Acid,@22)
+? yes: אין_גריעה_מסמכות_לפי_22ב_א_3(@Ada,@Order,@Acid,@22)
+? no: רשאי_לצוות_על_מכירת_החומר(@Ada,@Order,@Oil,@22)
+? no: רשאי_לצוות_על_ביצוע_במקום_הנשפט_ועל_חשבונו(@Ada,@Order,@Acid,@21)
+? no: רשאי_לקבוע_תנאי_אכיפה(@Ada,@Order,@Acid,@21)
+? no: אין_גריעה_מסמכות_לפי_22ב_א_3(@Ada,@Order,@Acid,@21)
+
+## 22C The trial does not itself close a plant
+? no: רשאי_לסגור_מפעל(@Ada,@Order,@Acid,@Works,@22)
+? no: בתוך_תקופת_הסגירה(@Closing,@22)
+
+## 22C An instrument under another power is insufficient
+כן ניתן_צו(Other,Ada,Oil,10)
+לא לפי_תקנות_22ב_א_2(Other)
+כן מועד_אחרון_בצו(Other,20)
+? no: אי_ביצוע_במועד(@Ada,@Other,@Oil,@21)
+? no: אכיפה_שיפוטית(@Ada,@Other,@Oil,@21)

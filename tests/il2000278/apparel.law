@@ -1,0 +1,43 @@
+# Written by tools/cases.py from apparel.facts. Change that file.
+סוג אדם = Ada, Bo
+סוג ארגון = אין
+סוג הכרזה = אין
+סוג חודשי_מאסר = 0
+סוג חפץ = אין
+סוג מועד = 1, 2
+סוג מספר = 0
+סוג מעשה = Wear, Allowed, Worn, Unproved, Unsure
+סוג מקום = אין
+סוג סגירה = אין
+סוג פעולה = אין
+סוג פריט_לבוש = Coat, Shirt, Badge
+סוג צו = אין
+סוג רשות = אין
+סוג שטח = South, North
+סוג תאריך = 20240101
+
+# 24(b)(2) Authorization for one garment does not excuse another
+כן מעשה_בשטח(Ada,Wear,South,1)
+כן לבש_מדי_הגא(Ada,Wear,Coat)
+כן הוסמך_ללבוש(Ada,Wear,Coat)
+כן לבש_מדי_הגא(Ada,Wear,Shirt)
+לא הוסמך_ללבוש(Ada,Wear,Shirt)
+כן הוסמך_לענוד(Ada,Wear,Shirt)
+
+# 24(b)(2) Authorization is specific to the wearer, act and sign
+כן מעשה_בשטח(Ada,Allowed,South,2)
+כן לבש_מדי_הגא(Ada,Allowed,Shirt)
+כן הוסמך_ללבוש(Ada,Allowed,Shirt)
+כן ענד_סימן_היכר_של_הגא(Ada,Allowed,Badge)
+כן הוסמך_לענוד(Ada,Allowed,Badge)
+כן מעשה_בשטח(Bo,Worn,South,2)
+כן ענד_סימן_היכר_של_הגא(Bo,Worn,Badge)
+לא הוסמך_לענוד(Bo,Worn,Badge)
+כן הוסמך_לענוד(Ada,Worn,Badge)
+כן עבר_על_דין(Bo,Worn,סעיף_24ג)
+
+# 24(b)(2) With authorization unknown, neither allegation is resolved
+כן מעשה_בשטח(Ada,Unproved,South,2)
+כן ענד_סימן_היכר_של_הגא(Ada,Unproved,Badge)
+כן מעשה_בשטח(Ada,Unsure,South,2)
+כן לבש_מדי_הגא(Ada,Unsure,Shirt)

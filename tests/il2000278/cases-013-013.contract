@@ -1,2 +1,4 @@
 define case1()
   under "13 (disputed) Does §22C still allow the court to order sale of the solvent on 2 June?" if not (רשאי_לצוות_על_מכירת_החומר(@ליאור13,@צו_ממס13,@ממס13,@20250602))
+define case2()
+  under "22C Case 13 with late completion and a hearing added" if not (רשאי_לצוות_על_מכירת_החומר(@ליאור13ב,@צו_ממס13ב,@ממס13ב,@20250602))

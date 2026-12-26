@@ -1,0 +1,41 @@
+# Written by tools/cases.py from closure.facts. Change that file.
+סוג אדם = Ada, Bo
+סוג ארגון = אין
+סוג הכרזה = אין
+סוג חודשי_מאסר = 0
+סוג חפץ = Acid, Oil
+סוג מועד = 10, 20, 21, 23, 22
+סוג מספר = 0
+סוג מעשה = אין
+סוג מקום = Works, Shed, Mill
+סוג סגירה = Part, Wrong
+סוג פעולה = אין
+סוג פריט_לבוש = אין
+סוג צו = Order
+סוג רשות = אין
+סוג שטח = אין
+סוג תאריך = 20240101
+
+# 22C Production qualifies for closing this plant or any part of it
+כן ניתן_צו(Order,Ada,Acid,10)
+כן לפי_תקנות_22ב_א_2(Order)
+כן מועד_אחרון_בצו(Order,20)
+כן נשפט_על_אי_קיום(Ada,Order,21)
+כן בעל_המפעל_בעת_הדיון(Ada,Works,21)
+כן משתמש_לייצור(Works,Acid,21)
+כן חלק_מהמפעל(Shed,Works,21)
+
+# 22C Other owners, other materials and unrelated applications
+כן בעל_המפעל_בעת_הדיון(Bo,Mill,21)
+כן משתמש_לשיווק(Mill,Acid,21)
+כן בעל_המפעל_בעת_הדיון(Ada,Shed,21)
+כן משתמש_לייצור(Shed,Oil,21)
+כן שימוש_נוסף(Shed,Acid,21)
+לא המטרה_כיוצא_באלה(Shed,Acid,21)
+
+# 22C An actual partial closure can outlast the hearing but ends on late completion
+כן הורה_על_סגירה(Part,Ada,Order,Works,Shed,21)
+כן הורה_על_סגירה(Wrong,Ada,Order,Works,Mill,21)
+כן הושלם_ביצוע_הצו(Order,Ada,23)
+כן נשפט_על_אי_קיום(Ada,Order,23)
+כן נמכר_החומר(Oil,22)

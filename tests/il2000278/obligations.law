@@ -1,0 +1,45 @@
+# Written by tools/cases.py from obligations.facts. Change that file.
+סוג אדם = Ada
+סוג ארגון = אין
+סוג הכרזה = אין
+סוג חודשי_מאסר = 0
+סוג חפץ = אין
+סוג מועד = 1
+סוג מספר = 0
+סוג מעשה = Statute, Rule, Order, Direction, Shelter, Words, Outside, Transport, Unresolved
+סוג מקום = אין
+סוג סגירה = אין
+סוג פעולה = אין
+סוג פריט_לבוש = אין
+סוג צו = אין
+סוג רשות = אין
+סוג שטח = North
+סוג תאריך = 20240101
+
+# 24(b)(1) Breach of the Act or of a regulation, order or direction
+כן מעשה_בשטח(Ada,Statute,North,1)
+כן עבר_על_דין(Ada,Statute,יתר_החוק)
+כן מעשה_בשטח(Ada,Rule,North,1)
+כן עבר_על_דין(Ada,Rule,תקנה_לפי_החוק)
+כן מעשה_בשטח(Ada,Order,North,1)
+כן עבר_על_דין(Ada,Order,צו_לפי_הדינים)
+כן מעשה_בשטח(Ada,Direction,North,1)
+כן התרשל_במילוי_דין(Ada,Direction,הוראה_לפי_הדינים)
+
+# 24(b)(1) Both specially punished acts excluded, as is an external enactment
+כן מעשה_בשטח(Ada,Shelter,North,1)
+כן עבר_על_דין(Ada,Shelter,סעיף_15ב)
+כן מעשה_בשטח(Ada,Words,North,1)
+כן עבר_על_דין(Ada,Words,סעיף_24ג)
+כן מעשה_בשטח(Ada,Outside,North,1)
+כן התרשל_במילוי_דין(Ada,Outside,דין_חיצוני)
+
+# 9B Transport prevented compliance with this duty only
+כן מעשה_בשטח(Ada,Transport,North,1)
+כן עבר_על_דין(Ada,Transport,יתר_החוק)
+כן נבצר_עקב_שירות_הסעה(Ada,Transport,יתר_החוק)
+כן נבצר_עקב_שירות_הסעה(Ada,Order,תקנה_לפי_החוק)
+
+# 24(b)(1) An unknown breach remains unknown
+כן מעשה_בשטח(Ada,Unresolved,North,1)
+משתנה עבר_על_דין(Ada,Unresolved,יתר_החוק) = breach

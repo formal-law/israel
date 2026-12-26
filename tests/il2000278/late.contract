@@ -1,0 +1,6 @@
+define case1()
+  under "24(b)(1) The same order cannot support a fresh omission after completion" if חודשי_מאסר_או_קנס(@Dana,@Default,@East,@3,@3)
+define case2()
+  under "24(b)(1) The same order cannot support a fresh omission after completion (2)" if אי_ביצוע_במועד(@Dana,@Notice,@Oil,@5)
+define case3()
+  under "24(b)(1) The same order cannot support a fresh omission after completion (3)" if not (חודשי_מאסר_או_קנס(@Dana,@Alleged,@East,@5,@12))

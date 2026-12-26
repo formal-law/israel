@@ -1,3 +1,4 @@
-14: The interface has no predicate for a power to order destruction of the solvent.
-22: There is no query about an obligation to close all or part of a plant. The closure predicates ask only about permission.
-28: The interface cannot determine whether the authority has its own power under §22B(a)(3). It addresses only preservation of an existing power.
+2: Total default is stated but no §22C proceeding. Unlisted facts are false. cases-001-002.facts tests the given facts and the effect of adding a hearing.
+3: Partial default is stated but no §22C proceeding. Unlisted facts are false. cases-003-004.facts tests the given facts and the effect of adding a hearing.
+5: Completion is uncertain but no §22C proceeding is stated. Unlisted facts are false. cases-005-006.facts tests the given facts and the effect of adding a hearing.
+11: The solvent order is in default but no §22C proceeding is stated. Unlisted facts are false. cases-011-012.facts tests the given facts and the effect of adding a hearing.

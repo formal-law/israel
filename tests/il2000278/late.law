@@ -1,0 +1,28 @@
+# Written by tools/cases.py from late.facts. Change that file.
+סוג אדם = Dana
+סוג ארגון = אין
+סוג הכרזה = New
+סוג חודשי_מאסר = 3, 12
+סוג חפץ = Oil
+סוג מועד = 1, 2, 4, 3, 5
+סוג מספר = 0
+סוג מעשה = Default, Alleged
+סוג מקום = אין
+סוג סגירה = אין
+סוג פעולה = אין
+סוג פריט_לבוש = אין
+סוג צו = Notice
+סוג רשות = אין
+סוג שטח = East
+סוג תאריך = 20240101
+
+# 24(b)(1) The same order cannot support a fresh omission after completion
+כן ניתן_צו(Notice,Dana,Oil,1)
+כן לפי_תקנות_22ב_א_2(Notice)
+כן מועד_אחרון_בצו(Notice,2)
+כן הושלם_ביצוע_הצו(Notice,Dana,4)
+כן מעשה_בשטח(Dana,Default,East,3)
+כן המעשה_נוגע_לקיום_צו(Default,Notice)
+כן תחילת_תוקף_לפי_9ג(New,East,5)
+כן מעשה_בשטח(Dana,Alleged,East,5)
+כן המעשה_נוגע_לקיום_צו(Alleged,Notice)

@@ -1,0 +1,44 @@
+## 22C Full completion exactly on the deadline
+כן ניתן_צו(A,Ada,Acid,2)
+כן לפי_תקנות_22ב_א_2(A)
+כן מועד_אחרון_בצו(A,3)
+כן הושלם_ביצוע_הצו(A,Ada,3)
+כן נשפט_על_אי_קיום(Ada,A,4)
+? no: אי_ביצוע_במועד(@Ada,@A,@Acid,@4)
+? no: טרם_בוצע_וטרם_נמכר(@Ada,@A,@Acid,@3)
+? no: תנאי_הדיון_באכיפה(@Ada,@A,@Acid,@4)
+
+## 22C Earlier work and a stranger's performance do not complete the later duty
+כן ניתן_צו(B,Ada,Acid,2)
+כן לפי_תקנות_22ב_א_2(B)
+כן מועד_אחרון_בצו(B,3)
+כן הושלם_ביצוע_הצו(B,Ada,1)
+כן הושלם_ביצוע_הצו(B,Bo,3)
+כן נשפט_על_אי_קיום(Ada,B,4)
+? yes: אי_ביצוע_במועד(@Ada,@B,@Acid,@4)
+? yes: טרם_בוצע_וטרם_נמכר(@Ada,@B,@Acid,@4)
+? yes: אכיפה_שיפוטית(@Ada,@B,@Acid,@4)
+? no: טרם_בוצע_וטרם_נמכר(@Ada,@B,@Acid,@1)
+
+## 22C No specified deadline or one predating the order
+כן ניתן_צו(C,Ada,Acid,2)
+כן לפי_תקנות_22ב_א_2(C)
+כן נשפט_על_אי_קיום(Ada,C,4)
+כן ניתן_צו(D,Ada,Acid,2)
+כן לפי_תקנות_22ב_א_2(D)
+כן מועד_אחרון_בצו(D,1)
+כן נשפט_על_אי_קיום(Ada,D,4)
+? no: אכיפה_שיפוטית(@Ada,@C,@Acid,@4)
+? no: אכיפה_שיפוטית(@Ada,@D,@Acid,@4)
+
+## 22C The source of the order or its timely completion remains unresolved
+כן ניתן_צו(E,Ada,Acid,2)
+כן מועד_אחרון_בצו(E,3)
+כן נשפט_על_אי_קיום(Ada,E,4)
+כן ניתן_צו(F,Ada,Acid,2)
+כן לפי_תקנות_22ב_א_2(F)
+כן מועד_אחרון_בצו(F,3)
+כן נשפט_על_אי_קיום(Ada,F,4)
+משתנה הושלם_ביצוע_הצו(F,Ada,3) = completed
+? open: אכיפה_שיפוטית(@Ada,@E,@Acid,@4)
+? open: אכיפה_שיפוטית(@Ada,@F,@Acid,@4)

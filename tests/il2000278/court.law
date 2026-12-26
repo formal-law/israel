@@ -1,0 +1,37 @@
+# Written by tools/cases.py from court.facts. Change that file.
+סוג אדם = Ada, Bo
+סוג ארגון = אין
+סוג הכרזה = אין
+סוג חודשי_מאסר = 0
+סוג חפץ = Acid, Oil
+סוג מועד = 10, 20, 21, 22
+סוג מספר = 0
+סוג מעשה = אין
+סוג מקום = Works
+סוג סגירה = Closing
+סוג פעולה = אין
+סוג פריט_לבוש = אין
+סוג צו = Order, Other
+סוג רשות = אין
+סוג שטח = אין
+סוג תאריך = 20240101
+
+# 22C The last permissible instant still belongs to the recipient
+כן ניתן_צו(Order,Ada,Acid,10)
+כן לפי_תקנות_22ב_א_2(Order)
+כן מועד_אחרון_בצו(Order,20)
+כן נשפט_על_אי_קיום(Ada,Order,20)
+
+# 22C Default alone does not put this person before the court
+כן נשפט_על_אי_קיום(Bo,Order,21)
+כן נשפט_על_אי_קיום(Ada,Other,21)
+
+# 22C A hearing for this default permits either primary remedy and court-set terms
+כן נשפט_על_אי_קיום(Ada,Order,22)
+
+# 22C The trial does not itself close a plant
+
+# 22C An instrument under another power is insufficient
+כן ניתן_צו(Other,Ada,Oil,10)
+לא לפי_תקנות_22ב_א_2(Other)
+כן מועד_אחרון_בצו(Other,20)

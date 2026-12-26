@@ -1,0 +1,39 @@
+# Written by tools/cases.py from periods.facts. Change that file.
+סוג אדם = Ada
+סוג ארגון = אין
+סוג הכרזה = First, Next
+סוג חודשי_מאסר = 3, 12, 6
+סוג חפץ = אין
+סוג מועד = 202501011200, 202501011205, 202501011159, 202501011210, 202501011215
+סוג מספר = 0
+סוג מעשה = Before, Start, End, Other, Uncertain
+סוג מקום = אין
+סוג סגירה = אין
+סוג פעולה = אין
+סוג פריט_לבוש = אין
+סוג צו = אין
+סוג רשות = אין
+סוג שטח = North, South
+סוג תאריך = 20240101
+
+# 24(b) Offence before, at the start and at the end of a declaration
+כן תחילת_תוקף_לפי_9ג(First,North,202501011200)
+כן תום_תוקף_לפי_9ג(First,North,202501011205)
+כן מעשה_בשטח(Ada,Before,North,202501011159)
+כן עבר_על_דין(Ada,Before,יתר_החוק)
+כן מעשה_בשטח(Ada,Start,North,202501011200)
+כן עבר_על_דין(Ada,Start,יתר_החוק)
+כן מעשה_בשטח(Ada,End,North,202501011205)
+כן עבר_על_דין(Ada,End,יתר_החוק)
+
+# 24(b) A later snapshot or attack in the other area does not increase the ordinary term
+כן הכרזה_תקפה(South)
+כן החלה_התקפה(South)
+כן מעשה_בשטח(Ada,Other,South,202501011200)
+כן עבר_על_דין(Ada,Other,יתר_החוק)
+
+# 24(b) Distinct declaration intervals and uncertain termination
+כן תחילת_תוקף_לפי_9ג(Next,North,202501011210)
+משתנה תום_תוקף_לפי_9ג(Next,North,202501011215) = ended
+כן מעשה_בשטח(Ada,Uncertain,North,202501011215)
+כן עבר_על_דין(Ada,Uncertain,יתר_החוק)

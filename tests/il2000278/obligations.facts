@@ -1,0 +1,45 @@
+## 24(b)(1) Breach of the Act or of a regulation, order or direction
+כן מעשה_בשטח(Ada,Statute,North,1)
+כן עבר_על_דין(Ada,Statute,יתר_החוק)
+כן מעשה_בשטח(Ada,Rule,North,1)
+כן עבר_על_דין(Ada,Rule,תקנה_לפי_החוק)
+כן מעשה_בשטח(Ada,Order,North,1)
+כן עבר_על_דין(Ada,Order,צו_לפי_הדינים)
+כן מעשה_בשטח(Ada,Direction,North,1)
+כן התרשל_במילוי_דין(Ada,Direction,הוראה_לפי_הדינים)
+? yes: עבירה_לפי_24ב1(@Ada,@Statute,@North,@1)
+? yes: עבירה_לפי_24ב1(@Ada,@Rule,@North,@1)
+? yes: עבירה_לפי_24ב1(@Ada,@Order,@North,@1)
+? yes: עבירה_לפי_24ב1(@Ada,@Direction,@North,@1)
+? yes: עוון_לפי_24ב(@Ada,@Direction,@North,@1)
+
+## 24(b)(1) Both specially punished acts excluded, as is an external enactment
+כן מעשה_בשטח(Ada,Shelter,North,1)
+כן עבר_על_דין(Ada,Shelter,סעיף_15ב)
+כן מעשה_בשטח(Ada,Words,North,1)
+כן עבר_על_דין(Ada,Words,סעיף_24ג)
+כן מעשה_בשטח(Ada,Outside,North,1)
+כן התרשל_במילוי_דין(Ada,Outside,דין_חיצוני)
+? no: עבירה_כללית(@Ada,@Shelter,@North,@1)
+? no: עבירה_כללית(@Ada,@Words,@North,@1)
+? no: עבירה_כללית(@Ada,@Outside,@North,@1)
+? no: חלופת_קנס_לפי_24ב(@Ada,@Words,@North,@1)
+? no: עוון_לפי_24ב(@Ada,@Shelter,@North,@1)
+? yes: עונש_אחר_בחוק(@סעיף_15ב)
+? yes: עונש_אחר_בחוק(@סעיף_24ג)
+? yes: דיני_ההתגוננות_האזרחית(@סעיף_15ב)
+? yes: דיני_ההתגוננות_האזרחית(@סעיף_24ג)
+? no: דיני_ההתגוננות_האזרחית(@דין_חיצוני)
+
+## 9B Transport prevented compliance with this duty only
+כן מעשה_בשטח(Ada,Transport,North,1)
+כן עבר_על_דין(Ada,Transport,יתר_החוק)
+כן נבצר_עקב_שירות_הסעה(Ada,Transport,יתר_החוק)
+כן נבצר_עקב_שירות_הסעה(Ada,Order,תקנה_לפי_החוק)
+? no: עבירה_לפי_24ב1(@Ada,@Transport,@North,@1)
+? yes: הפרה_או_התרשלות(@Ada,@Transport,@יתר_החוק,@1)
+
+## 24(b)(1) An unknown breach remains unknown
+כן מעשה_בשטח(Ada,Unresolved,North,1)
+משתנה עבר_על_דין(Ada,Unresolved,יתר_החוק) = breach
+? open: עבירה_כללית(@Ada,@Unresolved,@North,@1)

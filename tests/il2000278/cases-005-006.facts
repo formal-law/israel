@@ -1,4 +1,4 @@
-# 5
+## 22C Case 5 with uncertain completion as given
 # The two drums form one lot. Completion requires both to move.
 # Unspecified times use noon. The day ends at 23:59.
 # No court proceeding for noncompliance is stated.
@@ -6,7 +6,17 @@
 כן לפי_תקנות_22ב_א_2(צו5)
 כן מועד_אחרון_בצו(צו5,202506102359)
 משתנה הושלם_ביצוע_הצו(צו5,רינה5,202506101200) = הושלם5
-? רשאי_לצוות_על_ביצוע_במקום_הנשפט_ועל_חשבונו(@רינה5,@צו5,@ממס5,@202506111200)
+? no: רשאי_לצוות_על_ביצוע_במקום_הנשפט_ועל_חשבונו(@רינה5,@צו5,@ממס5,@202506111200)
+
+## 22C Case 5 with uncertain completion and a hearing added
+# The two drums form one lot. Completion requires both to move.
+# Unspecified times use noon. The day ends at 23:59.
+כן ניתן_צו(צו5ב,רינה5ב,ממס5ב,202506021200)
+כן לפי_תקנות_22ב_א_2(צו5ב)
+כן מועד_אחרון_בצו(צו5ב,202506102359)
+משתנה הושלם_ביצוע_הצו(צו5ב,רינה5ב,202506101200) = הושלם5ב
+כן נשפט_על_אי_קיום(רינה5ב,צו5ב,202506111200)
+? open: רשאי_לצוות_על_ביצוע_במקום_הנשפט_ועל_חשבונו(@רינה5ב,@צו5ב,@ממס5ב,@202506111200)
 
 # 6
 # The two drums form one lot. Completion requires both to move.

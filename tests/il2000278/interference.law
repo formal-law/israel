@@ -1,0 +1,49 @@
+# Written by tools/cases.py from interference.facts. Change that file.
+סוג אדם = Bo, Cy, Ada
+סוג ארגון = אין
+סוג הכרזה = אין
+סוג חודשי_מאסר = 0
+סוג חפץ = אין
+סוג מועד = 1, 2
+סוג מספר = 0
+סוג מעשה = Duty, Power, Private, Later, Accident, Uncertain
+סוג מקום = אין
+סוג סגירה = אין
+סוג פעולה = אין
+סוג פריט_לבוש = אין
+סוג צו = אין
+סוג רשות = אין
+סוג שטח = North
+סוג תאריך = 20240101
+
+# 24(b)(3) Knowing interference with a soldier on duty or a volunteer using a statutory power
+כן חייל_שנשלח_להגא_באותה_עת(Bo,1)
+כן מתנדב_שהתקבל_להגא_באותה_עת(Cy,1)
+כן מעשה_בשטח(Ada,Duty,North,1)
+כן הפריע(Ada,Duty,Bo)
+כן ההפרעה_ביודעין(Ada,Duty,Bo)
+כן מילא_תפקיד_בהגא(Bo,Duty)
+כן מעשה_בשטח(Ada,Power,North,1)
+כן הפריע(Ada,Power,Cy)
+כן ההפרעה_ביודעין(Ada,Power,Cy)
+כן השתמש_בסמכות_מכוח_דיני_ההתגוננות(Cy,Power)
+
+# 24(b)(3) Another person's performance or power cannot qualify the interference
+כן מעשה_בשטח(Ada,Private,North,1)
+כן הפריע(Ada,Private,Bo)
+כן ההפרעה_ביודעין(Ada,Private,Bo)
+כן מילא_תפקיד_בהגא(Cy,Private)
+כן השתמש_בסמכות_מכוח_דיני_ההתגוננות(Cy,Private)
+
+# 24(b)(3) Membership must hold at the act and the obstruction must be knowing
+כן מעשה_בשטח(Ada,Later,North,2)
+כן הפריע(Ada,Later,Bo)
+כן ההפרעה_ביודעין(Ada,Later,Bo)
+כן מילא_תפקיד_בהגא(Bo,Later)
+כן מעשה_בשטח(Ada,Accident,North,1)
+כן הפריע(Ada,Accident,Cy)
+לא ההפרעה_ביודעין(Ada,Accident,Cy)
+כן מילא_תפקיד_בהגא(Cy,Accident)
+כן מעשה_בשטח(Ada,Uncertain,North,1)
+כן הפריע(Ada,Uncertain,Bo)
+כן מילא_תפקיד_בהגא(Bo,Uncertain)

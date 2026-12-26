@@ -1,0 +1,13 @@
+## 24(b)(1) The same order cannot support a fresh omission after completion
+כן ניתן_צו(Notice,Dana,Oil,1)
+כן לפי_תקנות_22ב_א_2(Notice)
+כן מועד_אחרון_בצו(Notice,2)
+כן הושלם_ביצוע_הצו(Notice,Dana,4)
+כן מעשה_בשטח(Dana,Default,East,3)
+כן המעשה_נוגע_לקיום_צו(Default,Notice)
+כן תחילת_תוקף_לפי_9ג(New,East,5)
+כן מעשה_בשטח(Dana,Alleged,East,5)
+כן המעשה_נוגע_לקיום_צו(Alleged,Notice)
+? yes: חודשי_מאסר_או_קנס(@Dana,@Default,@East,@3,@3)
+? yes: אי_ביצוע_במועד(@Dana,@Notice,@Oil,@5)
+? no: חודשי_מאסר_או_קנס(@Dana,@Alleged,@East,@5,@12)
