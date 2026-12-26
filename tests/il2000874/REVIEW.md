@@ -19,6 +19,8 @@ Record YYYYMMDDhhmm moments and list their calendar dates. Use fresh identifiers
 - §§12–15 distinguish wilful damage, custody of marks, protection on exposure, noncompliance and obstruction. Supply current responsible parties, actual failures, restoration evidence and any residual breaches without a special penalty. The district notice recipient is independently queryable. Costs are categories and stated penalty alternatives are exposure only. The model does not select sentences, compute damages or adjudicate overlapping charges.
 - §§16–18 cover fee and deposit rulemaking and tax recovery of outstanding charges for requested work. Supply assessments under applicable rules. §18 and the 1946 fee schedule are repealed, the latter per KT 5727. Earlier schedule amounts and replacement dates remain outside scope.
 
+The [§11(4) author check](pending.facts) keeps the date compensation arises separate from the outstanding duty to pay. Record full payment by the government to the tree owner for that damage. Assessment or a ruling on amount alone leaves the duty outstanding. This check leaves amounts, partial balances and payment deadlines open.
+
 ## Questions for review
 
 - §§2–3, 6. A holder of a predecessor licence meets the surveyor definition. The draft requires a current-ordinance licence for §3 practice but reads §6's general licence language as including predecessor grants. A uniform continuity reading would also permit practice. Check the transitional source for old licence holders.

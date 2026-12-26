@@ -14,6 +14,8 @@ The supplied [consolidation](https://he.wikisource.org/w/index.php?oldid=2934444
 * §§19–22. Appointment, qualifications, cessation and inspection powers depend on role and date. Supply identification, credentials, site, hour, purpose and residential entry order separately. Dates use YYYYMMDD, with two additional sequence digits for payments, charges and refunds. Other same-day events require evidence in procedural order.
 * §§23–25. Education administers the law from the assumed opening of school year 5776 on September 1, 2015. The initial regulations milestone uses six unadjusted months after August 7, 2014. Section 24 substitutes the Minister consulting Health in the daily meal statute. Later host provisions are outside scope.
 
+The [§19(b) author check](pending.facts) treats Gazette publication as outstanding for each appointment until notice identifies that official and appointment date. Supply all publication dates. A later appointment does not discharge an earlier one in this reading. The text gives no fixed publication deadline.
+
 ## Questions for review
 
 * Under §8(d), a debtor requests a hearing within 30 days but submits no written argument. The request blocks deemed service in hearing.facts. Requiring written reasons to perfect a request would instead start the payment period. The treatment of a bare request under comparable notice provisions could clarify this across sanctions laws.
