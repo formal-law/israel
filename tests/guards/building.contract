@@ -1,0 +1,6 @@
+define case1()
+  under "Initial service ban, extension to the entire building uncertain" if החלטה_בתוקף(@צו1,@2)
+define case2()
+  under "Initial service ban, extension to the entire building uncertain (2)" if across some record (עיסוק_בניגוד_לסעיף_2(@גיל,@משמרת1)) and across some record (not (עיסוק_בניגוד_לסעיף_2(@גיל,@משמרת1)))
+define case3()
+  under "Initial service ban, extension to the entire building uncertain (3)" if (כלל_השמירה_ברכוש_המשותף(@צו1,@הבניין) and איסור_לא_חמושה(@משמרת1)) or (not כלל_השמירה_ברכוש_המשותף(@צו1,@הבניין) and not איסור_לא_חמושה(@משמרת1))

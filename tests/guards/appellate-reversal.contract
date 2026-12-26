@@ -1,0 +1,6 @@
+define case1()
+  under "Ban cancelled below then restored on appeal" if בוטלה(@צו1,@3) and בוטלה(@צו1,@5) and not החלטה_בתוקף(@צו1,@5)
+define case2()
+  under "Ban cancelled below then restored on appeal (2)" if הוחלף_במחוזי(@פסק1,@צו1,@6) and not בוטלה(@צו1,@6) and החלטה_בתוקף(@צו1,@6)
+define case3()
+  under "Ban cancelled below then restored on appeal (3)" if עיסוק_בניגוד_לסעיף_2(@גיל,@משמרת1) and not החלטה_בתוקף(@צו1,@7)

@@ -1,0 +1,6 @@
+define case1()
+  under "Resident challenges ban aimed at private garden" if רשאי_לפנות_לשלום_בהליך_אזרחי(@רון,@צו1,@ביטול,@2)
+define case2()
+  under "Resident challenges ban aimed at private garden (2)" if not (רשאי_לאסור_לא_חמושה(@צו1) or החלטה_בתוקף(@צו1,@2))
+define case3()
+  under "Resident challenges ban aimed at private garden (3)" if not (רשאי_לפנות_לשלום_בהליך_אזרחי(@רון,@צו2,@ביטול,@2))

@@ -1,0 +1,6 @@
+define case1()
+  under "Compliant armed guard on pavement with conditions" if not (רשאי_להתנות_חמושה(@צו1) or תנאי_בתוקף(@צו1,@מדים,@2))
+define case2()
+  under "Compliant armed guard on pavement with conditions (2)" if across some record (עיסוק_בניגוד_לסעיף_2(@גיל,@משמרת1)) and across some record (not (עיסוק_בניגוד_לסעיף_2(@גיל,@משמרת1)))
+define case3()
+  under "Compliant armed guard on pavement with conditions (3)" if (ניתן_להפריד_את_האישור_מהתנאי(@צו1) and אישור_למשמרת(@צו1,@משמרת1)) or (not ניתן_להפריד_את_האישור_מהתנאי(@צו1) and איסור_חמושה(@משמרת1))

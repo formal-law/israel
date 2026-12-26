@@ -1,0 +1,6 @@
+define case1()
+  under "Ban upheld below then District Court cancellation" if אין_עיכוב_מכוח_ערעור(@ערעור1,@צו1) and החלטה_בתוקף(@צו1,@5)
+define case2()
+  under "Ban upheld below then District Court cancellation (2)" if בוטלה(@צו1,@6) and not החלטה_בתוקף(@צו1,@7) and not עיסוק_בניגוד_לסעיף_2(@גיל,@משמרת1)
+define case3()
+  under "Ban upheld below then District Court cancellation (3)" if not (בוטלה(@צו1,@5))

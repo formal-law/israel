@@ -1,0 +1,6 @@
+define case1()
+  under "Later armed ban does not itself withdraw an approval" if החלטה_בתוקף(@צו1,@3) and not החלטה_בתוקף(@צו2,@3)
+define case2()
+  under "Later armed ban does not itself withdraw an approval (2)" if not (עיסוק_בניגוד_לסעיף_2(@גיל,@משמרת1))
+define case3()
+  under "separately established withdrawal" if בוטלה(@צו1,@4) and עיסוק_בניגוד_לסעיף_2(@גיל,@משמרת2)

@@ -1,0 +1,6 @@
+define case1()
+  under "Armed bodyguard in another condominium" if שמירה_חמושה(@משמרת1)
+define case2()
+  under "Armed bodyguard in another condominium (2)" if עיסוק_בניגוד_לסעיף_2(@גיל,@משמרת1)
+define case3()
+  under "a different venue outside the statutory building class" if שמירה_חמושה(@משרדים) and not איסור_חמושה(@משרדים)

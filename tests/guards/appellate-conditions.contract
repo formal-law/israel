@@ -1,0 +1,6 @@
+define case1()
+  under "Terms changed below and again on appeal" if תנאי_בתוקף(@צו1,@תג,@2) and תנאי_בתוקף(@צו1,@מדים,@5) and not תנאי_בתוקף(@צו1,@פנס,@5)
+define case2()
+  under "Terms changed below and again on appeal (2)" if תנאי_בתוקף(@צו1,@פנס,@6) and not תנאי_בתוקף(@צו1,@מדים,@6)
+define case3()
+  under "Terms changed below and again on appeal (3)" if not (עיסוק_בניגוד_לסעיף_2(@גיל,@משמרת1))

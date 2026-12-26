@@ -1,0 +1,6 @@
+define case1()
+  under "Ban with no record of who initiated" if across some record (רשאי_לאסור_לא_חמושה(@צו1)) and across some record (not (רשאי_לאסור_לא_חמושה(@צו1)))
+define case2()
+  under "Ban with no record of who initiated (2)" if across some record (עיסוק_בניגוד_לסעיף_2(@גיל,@משמרת1)) and across some record (not (עיסוק_בניגוד_לסעיף_2(@גיל,@משמרת1)))
+define case3()
+  under "a proven non-initiative and no request" if not (רשאי_לאסור_לא_חמושה(@צו2))
