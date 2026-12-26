@@ -1,0 +1,8 @@
+define case1()
+  under "Ordinary bonds use accrual, listed bonds and short loans use issue" if חל_ביטול_סעיף_חמש(@נסחר,@2003010100) and חל_ביטול_סעיף_חמש(@מאוחר,@2003010100)
+define case2()
+  under "Ordinary bonds use accrual, listed bonds and short loans use issue (2)" if not (חל_ביטול_סעיף_חמש(@מוקדם,@2003010100) or חל_ביטול_סעיף_חמש(@רגיל,@2003010100))
+define case3()
+  under "Ordinary bonds use accrual, listed bonds and short loans use issue (3)" if חל_ביטול_סעיף_חמש(@רגיל,@2003010200)
+define case4()
+  under "Ordinary bonds use accrual, listed bonds and short loans use issue (4)" if not (חל_ביטול_סעיף_חמש(@נסחר,@2002123100))

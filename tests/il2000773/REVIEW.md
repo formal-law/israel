@@ -1,7 +1,17 @@
-Verified against the original gazette and Wikisource revision 2968817.
+# Encouragement of savings, tax relief and state guarantees
 
-https://fs.knesset.gov.il/15/law/15_lsr_300605.pdf
+[Gazette 1863](https://fs.knesset.gov.il/15/law/15_lsr_300605.pdf), amending §§80, 89(a) and 90(12)(1)–(4). The earlier review checked the original gazette and [Wikisource consolidation 2968817](https://he.wikisource.org/w/index.php?oldid=2968817), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-Scope: §80, §89(a), §90(יב)(1)–(4). General commencement 1 January 2003. Repeal distinguishes deposit, issue or approval dates, interest accrual and the first withdrawal date without adverse terms. Rule parameters are instrument date (later of approval and opening for deposits), accrual date and unrestricted withdrawal date. External orders, entitlement and tax ordinance meanings remain open.
+This is a first approximation with author checks only. No lawyer has reviewed it. At `1a55bdb5` the refrigerator example informed separate treatment of an instrument and its issue. Military rescue informed the link between an authorized guarantee and subsequent changes in its amount.
 
-Consolidated source (CC BY-SA 4.0): https://he.wikisource.org/w/index.php?oldid=2968817
+## Scope and inputs
+
+* §§1–4, 8–9. Use YYYYMMDDnn instants. The former model's 22 March 1956 is retained as the assumed Knesset adoption date. A historical order could reach earlier instruments, with a 1955 floor for relief. The consolidated provisions are used for continuing issues. Earlier versions of individual powers are unavailable. Supply Ordinance meanings, the Minister's two distinct public-interest findings where necessary and committee approval in force when guaranteeing a specific bond loan. The amount combines current indexed principal and interest, including an explicit zero where appropriate. The cross-reference to the State Guarantees Law imports its §§3 and 4 without computing their consequences. The Finance Minister administers and may regulate.
+* §5. Repeal from 1 January 2003 follows the specific transition rules. Record separate deposits even in one account. Provident funds and policy savings use the contribution date. Ordinary bond, deposit and plan interest uses production, accrual or accumulation, even for advance payment between 12 June and 31 December 2002. Use 8 May 2000 for issue, opening or approval. Older plans require production or accrual strictly after lossless withdrawal became possible. Listed bonds and short-term loans use the separate issue tests. Record all relevant dates and use a single category per instrument. The parallel amendment of the Income Tax Ordinance and the Israel Corporation provision are outside this title.
+* §§6–7. Record the recipient, individual relief, tax year, unpaid tax caused by the relief and subsequent payments. Supply surviving entitlement under an external order or approved plan. The repealed text cannot establish this by itself. The remaining amount is payable to the Treasury and subject to the withholding regime. No actual deduction is inferred. Incorporation of §§5 and 6 does not revive repealed relief. The §31(7)–(8) rule follows municipal issue and the current interest payer.
+* §7A. Record each demand item and its associated deposit or bond. Authority to seek information is separate from the name protection. The draft checks roles at delivery, assuming a contemporaneous request. Information received under that power remains restricted to implementation of the Act. Closed event lists are complete. Missing external approvals, opinions, entitlement and purpose are open.
+
+## Questions for review
+
+* Amendment §90(12)(3)–(4). On 1 January 2003 interest concerns a listed bond issued on 8 May 2000. Does the special issue test suffice or is ordinary accrual evidence also required? The draft uses issue alone for those two categories. Compare `bonds.facts`. This is specific to the transition wording.
+* §7A(a). Does the protection against compulsory identification bar even requesting the person's name? The draft allows a relevant request and denies any obligation under this section to name the person. See `information.facts`. The distinction may recur in disclosure powers.
