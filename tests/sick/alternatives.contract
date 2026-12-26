@@ -1,0 +1,8 @@
+define case1()
+  under "An undated examination or the partner's delivery, with proof on either alternative" if across some record (יולדת_בלי_יום_מדויק(@אשפוז,@גל)) and across some record (not (יולדת_בלי_יום_מדויק(@אשפוז,@גל)))
+define case2()
+  under "An undated examination or the partner's delivery, with proof on either alternative (2)" if across some record (טיפול_או_בדיקה(@אשפוז,@20250505)) and across some record (not (טיפול_או_בדיקה(@אשפוז,@20250505)))
+define case3()
+  under "An undated examination or the partner's delivery, with proof on either alternative (3)" if זכאי_לזקוף(@אור,@קופה,@2025,@20250505,@1)
+define case4()
+  under "An undated examination or the partner's delivery, with proof on either alternative (4)" if not (יולדת_בלי_יום_מדויק(@אשפוז,@אור))

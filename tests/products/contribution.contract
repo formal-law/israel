@@ -1,0 +1,6 @@
+define case1()
+  under "4 Gross negligence with an unresolved causal contribution" if across some record (רשאי_להפחית_לפי_מידת_ההתרשלות(@נפילה)) and across some record (not (רשאי_להפחית_לפי_מידת_ההתרשלות(@נפילה)))
+define case2()
+  under "4 Gross negligence with an unresolved causal contribution (2)" if אחריות(@חברה,@סולם,@נפילה,@20000201)
+define case3()
+  under "4 Gross negligence unrelated to the harm" if not (רשאי_להפחית_לפי_מידת_ההתרשלות(@שבר))
