@@ -1,0 +1,8 @@
+define case1()
+  under "11C(a)(6), 11E(a) If the contests are legally separate, one ordinary vacancy for Dan or Ron" if עודף_מועמדים(@B,@M)
+define case2()
+  under "11C(a)(6), 11E(a) If the contests are legally separate, one ordinary vacancy for Dan or Ron (2)" if מועמד_ברוב(@Ron,@B,@M)
+define case3()
+  under "11C(a)(6), 11E(a) If the contests are legally separate, one ordinary vacancy for Dan or Ron (3)" if בחירה(@Dan,@B,@M)
+define case4()
+  under "11C(a)(6), 11E(a) If the contests are legally separate, one ordinary vacancy for Dan or Ron (4)" if not (בחירה(@Ron,@B,@M))

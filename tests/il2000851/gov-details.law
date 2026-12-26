@@ -1,0 +1,56 @@
+# Written by tools/cases.py from gov-details.facts. Change that file.
+סוג אדם = Dan
+סוג אסיפה = Annual
+סוג הודעה = אין
+סוג הצבעה = אין
+סוג ועדת_מינוי = אין
+סוג מושב = Vacant, Other
+סוג מינוי_דירקטור = A, C, D, E, F
+סוג מנגנון = אין
+סוג מניין = 0
+סוג מספר_יום = 45717, 45748, 45756, 45757
+סוג מספרי = 0
+סוג פריט = אין
+סוג קולות = 0
+סוג שנה = 2025
+סוג שעה = 0
+סוג תאגיד = B
+סוג תאריך = 20250301, 20250401, 20250409, 20250410
+
+# לוח השנה
+כן מספרו_בלוח(20250301,45717)
+כן מספרו_בלוח(20250401,45748)
+כן מספרו_בלוח(20250409,45756)
+כן מספרו_בלוח(20250410,45757)
+
+# 11C(a)(3) The complete list names a qualifying vacancy but no link from proposal A to it
+כן בנקאי(B)
+כן ציבורית(B)
+לא כל_המחזיקים_פטורים(B)
+לא חוק_הסדר(B)
+כן אסיפה_כללית(B,Annual,20250301)
+כן שנתית(Annual)
+כן התפנה_מושב(B,Vacant,20250401)
+כן מינוי_מוצע(A,B,Dan,20250410)
+כן כהונה_עד_האסיפה_השנתית_הקרובה(A)
+
+# 11C(a)(3) The proposed seat could be the vacancy or a different place
+כן מינוי_מוצע(C,B,Dan,20250410)
+משתנה למושב(C,Vacant) = target
+משתנה למושב(C,Other) = אינו target
+כן כהונה_עד_האסיפה_השנתית_הקרובה(C)
+
+# 11C(a)(3) An unlimited term for the known vacancy
+כן מינוי_מוצע(D,B,Dan,20250410)
+כן למושב(D,Vacant)
+
+# 11C(a)(3) Evidence of the limit is inconclusive
+כן מינוי_מוצע(E,B,Dan,20250410)
+כן למושב(E,Vacant)
+משתנה כהונה_עד_האסיפה_השנתית_הקרובה(E) = limit
+
+# 11C(a)(3) Specific approval makes uncertainty over the seat immaterial
+כן מינוי_מוצע(F,B,Dan,20250410)
+משתנה למושב(F,Vacant) = unknown
+כן אישור_מפקח_למינוי(F,20250409)
+כן כהונה_עד_האסיפה_השנתית_הקרובה(F)

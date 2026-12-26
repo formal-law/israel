@@ -1,0 +1,45 @@
+## 11C(a)(3) The complete list names a qualifying vacancy but no link from proposal A to it
+כן בנקאי(B)
+כן ציבורית(B)
+לא כל_המחזיקים_פטורים(B)
+לא חוק_הסדר(B)
+כן אסיפה_כללית(B,Annual,20250301)
+כן שנתית(Annual)
+כן התפנה_מושב(B,Vacant,20250401)
+כן מינוי_מוצע(A,B,Dan,20250410)
+כן כהונה_עד_האסיפה_השנתית_הקרובה(A)
+? no: מינוי_בדירקטוריון(@Dan,@B,@A)
+? yes: אסור_למנות_בדירקטוריון(@Dan,@B,@A)
+
+## 11C(a)(3) The proposed seat could be the vacancy or a different place
+כן מינוי_מוצע(C,B,Dan,20250410)
+משתנה למושב(C,Vacant) = target
+משתנה למושב(C,Other) = אינו target
+כן כהונה_עד_האסיפה_השנתית_הקרובה(C)
+? open: מינוי_בדירקטוריון(@Dan,@B,@C)
+? open: אסור_למנות_בדירקטוריון(@Dan,@B,@C)
+? yes: (למושב(@C,@Vacant) and מינוי_בדירקטוריון(@Dan,@B,@C)) or (למושב(@C,@Other) and אסור_למנות_בדירקטוריון(@Dan,@B,@C))
+
+## 11C(a)(3) An unlimited term for the known vacancy
+כן מינוי_מוצע(D,B,Dan,20250410)
+כן למושב(D,Vacant)
+? yes: מקום_פנוי_למינוי(@D)
+? no: כהונה_קצובה(@D)
+? yes: אסור_למנות_בדירקטוריון(@Dan,@B,@D)
+
+## 11C(a)(3) Evidence of the limit is inconclusive
+כן מינוי_מוצע(E,B,Dan,20250410)
+כן למושב(E,Vacant)
+משתנה כהונה_עד_האסיפה_השנתית_הקרובה(E) = limit
+? open: כהונה_קצובה(@E)
+? open: מינוי_בדירקטוריון(@Dan,@B,@E)
+? open: אסור_למנות_בדירקטוריון(@Dan,@B,@E)
+? yes: (כהונה_עד_האסיפה_השנתית_הקרובה(@E) and מינוי_בדירקטוריון(@Dan,@B,@E)) or (not כהונה_עד_האסיפה_השנתית_הקרובה(@E) and אסור_למנות_בדירקטוריון(@Dan,@B,@E))
+
+## 11C(a)(3) Specific approval makes uncertainty over the seat immaterial
+כן מינוי_מוצע(F,B,Dan,20250410)
+משתנה למושב(F,Vacant) = unknown
+כן אישור_מפקח_למינוי(F,20250409)
+כן כהונה_עד_האסיפה_השנתית_הקרובה(F)
+? yes: מינוי_בדירקטוריון(@Dan,@B,@F)
+? no: אסור_למנות_בדירקטוריון(@Dan,@B,@F)

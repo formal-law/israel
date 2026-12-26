@@ -1,0 +1,8 @@
+define case1()
+  under "11C(a)(4) Delivery a minute after publication but on the next calendar day" if not (זימון(@B,@M,@20250201))
+define case2()
+  under "11C(a)(4) Delivery a minute after publication but on the next calendar day (2)" if זימון_אסור(@B,@M,@20250201)
+define case3()
+  under "11C(a)(4) The same interval within a day needs a finding on the publication event" if across some record (זימון(@B,@N,@20250201)) and across some record (not (זימון(@B,@N,@20250201)))
+define case4()
+  under "11C(a)(4) The same interval within a day needs a finding on the publication event (2)" if across some record (זימון_אסור(@B,@N,@20250201)) and across some record (not (זימון_אסור(@B,@N,@20250201)))

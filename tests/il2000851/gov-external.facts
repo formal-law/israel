@@ -1,0 +1,20 @@
+## 11C(a)(6), 11E(a) If the contests are legally separate, Gil contests only the external vacancy
+# The ordinary contest is recorded independently in gov-ordinary.facts.
+כן בנקאי(B)
+כן כל_המחזיקים_פטורים(B)
+כן אסיפה_כללית(B,M,20250401)
+כן שנתית(M)
+כן מספר_המשרות(M,1)
+כן הצבעה_באסיפה(M,Z,מינוי)
+כן הצבעה_על(Z,Gil)
+כן חיצוני_לפי_חברות(Gil,B)
+משתנה מניין_קולות(Z,בעד,70) = high
+משתנה מניין_קולות(Z,נגד,30) = high
+משתנה מניין_קולות(Z,בעד,40) = אינו high
+משתנה מניין_קולות(Z,נגד,60) = אינו high
+כן מניין_קולות(Z,נמנע,0)
+משתנה מספר_התומכים(Z,70) = high
+משתנה מספר_התומכים(Z,40) = אינו high
+? no: עודף_מועמדים(@B,@M)
+? open: בחירה(@Gil,@B,@M)
+? yes: (מספר_התומכים(@Z,@70) and בחירה(@Gil,@B,@M)) or (מספר_התומכים(@Z,@40) and not בחירה(@Gil,@B,@M))

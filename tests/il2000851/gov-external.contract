@@ -1,0 +1,6 @@
+define case1()
+  under "11C(a)(6), 11E(a) If the contests are legally separate, Gil contests only the external vacancy" if not (עודף_מועמדים(@B,@M))
+define case2()
+  under "11C(a)(6), 11E(a) If the contests are legally separate, Gil contests only the external vacancy (2)" if across some record (בחירה(@Gil,@B,@M)) and across some record (not (בחירה(@Gil,@B,@M)))
+define case3()
+  under "11C(a)(6), 11E(a) If the contests are legally separate, Gil contests only the external vacancy (3)" if (מספר_התומכים(@Z,@70) and בחירה(@Gil,@B,@M)) or (מספר_התומכים(@Z,@40) and not בחירה(@Gil,@B,@M))
