@@ -1,0 +1,4 @@
+define case1()
+  under "Irreparable defect with full fee already discharged" if not (ניכוי(@כתם,@דן,@רות,@20250103))
+define case2()
+  under "Irreparable defect with full fee already discharged (2)" if not (שיעור_הניכוי(@כתם,@100,@20250103))

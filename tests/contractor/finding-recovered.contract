@@ -1,0 +1,4 @@
+define case1()
+  under "Lost in transit then recovered for the same job" if קבלה_במועד(@בדיקה,@דן,@20250107,@20250104)
+define case2()
+  under "Lost in transit then recovered for the same job (2)" if בידי_הקבלן(@ביקור,@בדיקה,@20250104)

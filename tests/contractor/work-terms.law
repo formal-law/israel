@@ -1,0 +1,36 @@
+# Written by tools/cases.py from work-terms.facts. Change that file.
+סוג אדם = C, P
+סוג הוצאה = אין
+סוג החזקה = אין
+סוג הפרה = אין
+סוג חוב = אין
+סוג חוזה = staff, volunteer, maybe, unknown, none
+סוג טיפול = אין
+סוג כסף = 0
+סוג ליקוי = אין
+סוג מטלה = אין
+סוג נכס = אין
+סוג סעד = אין
+סוג פגיעה = אין
+סוג תאריך = 20200101
+סוג תיקון = אין
+סוג תשלום = אין
+
+# 1 Missing remuneration and employment are separate
+כן כרתו(staff,C,P,20200101)
+כן שירות(staff)
+כן בשכר(staff)
+כן עובד(staff)
+כן כרתו(volunteer,C,P,20200101)
+כן מלאכה(volunteer)
+לא בשכר(volunteer)
+לא עובד(volunteer)
+כן כרתו(maybe,C,P,20200101)
+כן שירות(maybe)
+כן בשכר(maybe)
+כן כרתו(unknown,C,P,20200101)
+כן מלאכה(unknown)
+לא עובד(unknown)
+כן כרתו(none,C,P,20200101)
+כן בשכר(none)
+לא עובד(none)

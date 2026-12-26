@@ -1,4 +1,4 @@
 define case1()
-  under "9 Is Mira obliged to pay the 100 pounds today?" if תשלום(@חוזה9,@מירה9,@גיל9,@19741030) and חוב_פתוח(@חוב9,@חוזה9,@19741030)
+  under "9 Is Mira obliged to pay the 100 pounds today?" if מועד_תשלום_השכר_הגיע(@חוב9,@חוזה9,@מירה9,@גיל9,@19741030) and יתרת_שכר(@חוזה9,@100,@19741030)
 define case2()
   under "10 Is the choice of handles a defect under this Act?" if not (פגם(@בחירת_הידיות10,@19741027))

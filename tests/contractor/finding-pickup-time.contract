@@ -1,0 +1,6 @@
+define case1()
+  under "Reasonable time for collection already elapsed before blameless damage" if איחר_לקבל(@בדיקה,@20250120)
+define case2()
+  under "Reasonable time for collection already elapsed before blameless damage (2)" if איחר_לקבל(@בדיקה,@20250121)
+define case3()
+  under "Reasonable time for collection already elapsed before blameless damage (3)" if not (פטור(@חשמל,@דן,@רות,@20250121))

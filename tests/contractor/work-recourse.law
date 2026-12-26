@@ -1,0 +1,28 @@
+# Written by tools/cases.py from work-recourse.facts. Change that file.
+סוג אדם = C, P
+סוג הוצאה = אין
+סוג החזקה = אין
+סוג הפרה = late, defect
+סוג חוב = אין
+סוג חוזה = job
+סוג טיפול = אין
+סוג כסף = 500, 450
+סוג ליקוי = אין
+סוג מטלה = אין
+סוג נכס = אין
+סוג סעד = damages
+סוג פגיעה = אין
+סוג תאריך = 20240101, 20240102, 20240103, 20240104
+סוג תיקון = אין
+סוג תשלום = אין
+
+# 7 Other damages require their own source and the same breach
+כן כרתו(job,C,P,20240101)
+כן שירות(job)
+כן בשכר(job)
+לא עובד(job)
+כן הפרת_חוזה(late,job,P,C,20240102)
+כן הפרת_חוזה(defect,job,P,C,20240102)
+כן זכות_ממקור_אחר(damages,late,C,P,20240103)
+כן סכום_הסעד(damages,500)
+כן פקעה_הזכות(damages,20240104)

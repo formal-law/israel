@@ -1,0 +1,4 @@
+define case1()
+  under "Finished days late and immediately damaged" if not (איחר_לקבל(@בדיקה,@202501071200))
+define case2()
+  under "Finished days late and immediately damaged (2)" if פטור(@חשמל,@דן,@רות,@202501071200)

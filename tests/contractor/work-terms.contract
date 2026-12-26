@@ -1,0 +1,6 @@
+define case1()
+  under "1 Missing remuneration and employment are separate" if not (חוזה_קבלנות(@staff) or חוזה_קבלנות(@volunteer) or חוזה_קבלנות(@none))
+define case2()
+  under "1 Missing remuneration and employment are separate (2)" if across some record (תשלום(@maybe,@C,@P,@20200101)) and across some record (not (תשלום(@maybe,@C,@P,@20200101)))
+define case3()
+  under "1 Missing remuneration and employment are separate (3)" if across some record (חובת_מלאכה(@unknown,@P,@C,@20200101)) and across some record (not (חובת_מלאכה(@unknown,@P,@C,@20200101)))

@@ -11,6 +11,9 @@
 # Place installation on 27 October and inquire after the stated 31 October notice period. No notice or opportunity was given.
 כן אי_התאמה(ליקוי19,חוזה19,19741027)
 כן בר_תיקון(ליקוי19)
+# The stated expiry entails an earlier trigger. Use constructive discovery on the installation date.
+כן היה_עליו_לגלות(ליקוי19,מירה19,19741027)
+כן סוף_זמן_ההודעה(ליקוי19,19741027,19741031)
 כן ידע(ליקוי19,גיל19,19741027)
 ? רשאי_להסתמך(@ליקוי19,@מירה19,@גיל19,@19741101)
 
@@ -27,6 +30,9 @@
 # Place installation on 27 October and inquire after the stated 31 October notice period. No notice or opportunity was given.
 כן אי_התאמה(ליקוי20,חוזה20,19741027)
 כן בר_תיקון(ליקוי20)
+# The stated expiry entails an earlier trigger. Use constructive discovery on the installation date.
+כן היה_עליו_לגלות(ליקוי20,מירה20,19741027)
+כן סוף_זמן_ההודעה(ליקוי20,19741027,19741031)
 # Vary whether Gil had actual knowledge by the inquiry date.
 משתנה ידע(ליקוי20,גיל20,19741101) = knowledge20
 ? רשאי_להסתמך(@ליקוי20,@מירה20,@גיל20,@19741101)

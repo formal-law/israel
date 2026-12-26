@@ -1,0 +1,8 @@
+define case1()
+  under "4 A repair with two identical reasonable charges and an excessive portion" if מלוא_ההחזר(@mend,@C,@P,@50,@20240104)
+define case2()
+  under "4 A repair with two identical reasonable charges and an excessive portion (2)" if not (מלוא_ההחזר(@mend,@C,@P,@65,@20240104) or מלוא_ההחזר(@mend,@C,@P,@50,@20240105))
+define case3()
+  under "4 A repair with two identical reasonable charges and an excessive portion (3)" if מלוא_ההחזר(@mend,@C,@P,@25,@20240105)
+define case4()
+  under "4 A repair with two identical reasonable charges and an excessive portion (4)" if not (החזר_הוצאה(@materials,@C,@P,@25,@20240105))

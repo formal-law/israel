@@ -1,2 +1,2 @@
 define case1()
-  under "52 Does Mira retain that right to damages despite this Act?" if שמירת_תרופות_אחרות(@חוזה52,@19741110)
+  under "52 Does Mira retain that right to damages despite this Act?" if נשמר_סעד(@פיצויים52,@איחור52,@מירה52,@גיל52,@19741110)

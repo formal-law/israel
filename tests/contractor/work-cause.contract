@@ -1,0 +1,8 @@
+define case1()
+  under "3(b) Knowledge does not overcome customer responsibility" if קיום(@torn,@20240102) and ידיעת_הקבלן(@torn,@20240102) and מניעה(@torn,@20240102)
+define case2()
+  under "3(b) Knowledge does not overcome customer responsibility (2)" if not (תיקון_עצמי(@torn,@C,@P,@20240102) or ניכוי(@torn,@C,@P,@20240103))
+define case3()
+  under "3(b) Knowledge does not overcome customer responsibility (3)" if מניעה(@bent,@20240101) and רשאי_להסתמך(@bent,@C,@P,@20240102)
+define case4()
+  under "3(b) Knowledge does not overcome customer responsibility (4)" if not (קיום(@bent,@20240103) or תיקון_עצמי(@bent,@C,@P,@20240103) or ניכוי(@bent,@C,@P,@20240103))

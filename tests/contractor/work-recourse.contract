@@ -1,0 +1,8 @@
+define case1()
+  under "7 Other damages require their own source and the same breach" if not (נשמר_סעד(@damages,@late,@C,@P,@20240102) or נשמר_סעד(@damages,@defect,@C,@P,@20240103))
+define case2()
+  under "7 Other damages require their own source and the same breach (2)" if זכות_כספית_לפי_סעיף_7(@late,@C,@P,@500,@20240103)
+define case3()
+  under "7 Other damages require their own source and the same breach (3)" if not (זכות_כספית_לפי_סעיף_7(@late,@P,@C,@500,@20240103) or זכות_כספית_לפי_סעיף_7(@late,@C,@P,@450,@20240103))
+define case4()
+  under "7 Other damages require their own source and the same breach (4)" if not (נשמר_סעד(@damages,@late,@C,@P,@20240104))

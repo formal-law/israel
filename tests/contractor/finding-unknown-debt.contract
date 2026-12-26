@@ -1,0 +1,8 @@
+define case1()
+  under "Fee debt settled for an unrecorded sum" if across some record (תשלום(@סדנה,@דן,@רות,@20250104)) and across some record (not (תשלום(@סדנה,@דן,@רות,@20250104)))
+define case2()
+  under "Fee debt settled for an unrecorded sum (2)" if across some record (יתרת_שכר(@סדנה,@300,@20250104)) and across some record (not (יתרת_שכר(@סדנה,@300,@20250104)))
+define case3()
+  under "Fee debt settled for an unrecorded sum (3)" if not (יתרת_שכר(@סדנה,@500,@20250104))
+define case4()
+  under "Fee debt settled for an unrecorded sum (4)" if not (חוב_פתוח(@חשבון,@סדנה,@20250104))

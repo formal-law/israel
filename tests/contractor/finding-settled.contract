@@ -1,0 +1,6 @@
+define case1()
+  under "Sole debt for the agreed fee paid in full" if not (תשלום(@סדנה,@דן,@רות,@20250104))
+define case2()
+  under "Sole debt for the agreed fee paid in full (2)" if not (יתרת_שכר(@סדנה,@500,@20250104))
+define case3()
+  under "Sole debt for the agreed fee paid in full (3)" if not (חוב_פתוח(@חשבון,@סדנה,@20250104))

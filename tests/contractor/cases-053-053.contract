@@ -1,0 +1,2 @@
+define case1()
+  under "53 Does section 7 itself create a right to that fixed payment?" if not (זכות_כספית_לפי_סעיף_7(@איחור53,@מירה53,@גיל53,@500,@19741110))

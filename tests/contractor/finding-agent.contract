@@ -1,0 +1,2 @@
+define case1()
+  under "Client pays a plumber to perform urgent repair" if החזר_הוצאה(@קבלה,@דן,@רות,@200,@20250103)

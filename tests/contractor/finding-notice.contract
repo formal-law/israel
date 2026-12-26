@@ -1,0 +1,4 @@
+define case1()
+  under "Contractor informs the customer of an irreparable defect" if רשאי_להסתמך(@קרע,@דן,@רות,@20250103)
+define case2()
+  under "Contractor informs the customer of an irreparable defect (2)" if ניכוי(@קרע,@דן,@רות,@20250103)

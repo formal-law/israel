@@ -1,2 +1,2 @@
 define case1()
-  under "5 Must Gil replace both handles by 27 October?" if חובת_מלאכה(@החלפת_שתי_ידיות5,@גיל5,@מירה5,@19741027)
+  under "5 Must Gil replace both handles by 27 October?" if מטלה_במועד(@החלפת_שתי_ידיות5,@שתי_ידיות5,@גיל5,@מירה5,@19741027,@19741027)

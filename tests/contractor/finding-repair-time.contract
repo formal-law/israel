@@ -1,0 +1,6 @@
+define case1()
+  under "Reasonable time to repair already elapsed and the defect persists" if תיקון_עצמי(@קרע,@דן,@רות,@20250120)
+define case2()
+  under "Reasonable time to repair already elapsed and the defect persists (2)" if תיקון_עצמי(@קרע,@דן,@רות,@20250121)
+define case3()
+  under "Reasonable time to repair already elapsed and the defect persists (3)" if ניכוי(@קרע,@דן,@רות,@20250121)

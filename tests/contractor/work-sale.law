@@ -1,0 +1,42 @@
+# Written by tools/cases.py from work-sale.facts. Change that file.
+סוג אדם = C, P
+סוג הוצאה = אין
+סוג החזקה = אין
+סוג הפרה = אין
+סוג חוב = אין
+סוג חוזה = factory, split, missing, make
+סוג טיפול = אין
+סוג כסף = 0
+סוג ליקוי = אין
+סוג מטלה = אין
+סוג נכס = book, box
+סוג סעד = אין
+סוג פגיעה = אין
+סוג תאריך = 19741017, 19741016
+סוג תיקון = אין
+סוג תשלום = אין
+
+# 8(b) Supply, manufacture and promised materials must refer to one asset
+כן כרתו(factory,C,P,19741017)
+כן מלאכה(factory)
+כן בשכר(factory)
+לא עובד(factory)
+כן הספקה(factory,book)
+כן לייצור(factory,book)
+כן עיקר_החמרים(factory,book)
+כן כרתו(split,C,P,19741017)
+כן מלאכה(split)
+כן בשכר(split)
+לא עובד(split)
+כן הספקה(split,book)
+כן להפקה(split,book)
+לא עיקר_החמרים(split,book)
+כן לייצור(split,box)
+כן עיקר_החמרים(split,box)
+כן כרתו(missing,C,P,19741017)
+כן הספקה(missing,book)
+כן להפקה(missing,book)
+כן כרתו(make,C,P,19741017)
+כן הספקה(make,box)
+כן להפקה(make,box)
+כן עיקר_החמרים(make,box)

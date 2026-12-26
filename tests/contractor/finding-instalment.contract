@@ -1,0 +1,4 @@
+define case1()
+  under "The first fee instalment of 200 has been paid in full" if יתרת_שכר(@סדנה,@300,@20250104)
+define case2()
+  under "The first fee instalment of 200 has been paid in full (2)" if not (יתרת_שכר(@סדנה,@500,@20250104))

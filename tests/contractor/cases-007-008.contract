@@ -1,4 +1,4 @@
 define case1()
-  under "7 Must Gil provide the interpreting service on 27 October?" if חובת_שירות(@תרגום_בפגישה7,@גיל7,@מירה7,@19741027)
+  under "7 Must Gil provide the interpreting service on 27 October?" if מטלה_במועד(@תרגום_בפגישה7,@תרגום7,@גיל7,@מירה7,@19741027,@19741027)
 define case2()
-  under "8 Is Mira already obliged to pay the 100 pounds today?" if not (תשלום(@חוזה8,@מירה8,@גיל8,@19741029) and חוב_פתוח(@חוב8,@חוזה8,@19741029))
+  under "8 Is Mira already obliged to pay the 100 pounds today?" if not (מועד_תשלום_השכר_הגיע(@חוב8,@חוזה8,@מירה8,@גיל8,@19741029) and יתרת_שכר(@חוזה8,@100,@19741029))

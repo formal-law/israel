@@ -1,0 +1,8 @@
+define case1()
+  under "Total loss before agreed collection" if not (קבלה_במועד(@בדיקה,@דן,@202501011500,@202501011230))
+define case2()
+  under "Total loss before agreed collection (2)" if not (קבלה_במועד(@בדיקה,@דן,@202501011500,@202501011231))
+define case3()
+  under "Total loss before agreed collection (3)" if שומר_שכר_עיקרי(@גנבה,@רות,@202501011231)
+define case4()
+  under "Total loss before agreed collection (4)" if פטור(@חשמל,@דן,@רות,@202501011231)

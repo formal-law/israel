@@ -1,0 +1,4 @@
+define case1()
+  under "Client knows of the repairable defect" if חובת_הודעה(@קרע,@דן,@רות,@20250103)
+define case2()
+  under "Client knows of the repairable defect (2)" if חובת_הזדמנות(@קרע,@דן,@רות,@20250103)

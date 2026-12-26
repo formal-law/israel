@@ -1,0 +1,4 @@
+define case1()
+  under "Customer asks the contractor to fix this specific defect before formal notice" if רשאי_להסתמך(@קרע,@דן,@רות,@20250103)
+define case2()
+  under "Customer asks the contractor to fix this specific defect before formal notice (2)" if not (חובת_הזדמנות(@קרע,@דן,@רות,@20250103))

@@ -1,0 +1,8 @@
+define case1()
+  under "8(b) Supply, manufacture and promised materials must refer to one asset" if מכר(@factory,@19741017) and מכר(@make,@19741017)
+define case2()
+  under "8(b) Supply, manufacture and promised materials must refer to one asset (2)" if not (תחולה(@factory,@הכל,@19741017) or מכר(@split,@19741017) or מכר(@factory,@19741016))
+define case3()
+  under "8(b) Supply, manufacture and promised materials must refer to one asset (3)" if חובת_מלאכה(@split,@P,@C,@19741017)
+define case4()
+  under "8(b) Supply, manufacture and promised materials must refer to one asset (4)" if across some record (מכר(@missing,@19741017)) and across some record (not (מכר(@missing,@19741017)))

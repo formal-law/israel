@@ -19,7 +19,7 @@
 כן תיקן(תיקון26,ליקוי26,מירה26,19741101)
 כן הוציא(הוצאה26,תיקון26,מירה26,25,19741101)
 כן הוצאה_סבירה(הוצאה26)
-# Split the single 40-pound cost into its reasonable 25 and excess 15. The question requires both portions.
+# Split the single 40-pound cost into its reasonable 25 and excess 15. Ask for the total recoverable amount.
 כן הוציא(יתרה26,תיקון26,מירה26,15,19741101)
 לא הוצאה_סבירה(יתרה26)
-? החזר_הוצאה(@הוצאה26,@מירה26,@גיל26,@25,@19741101) and החזר_הוצאה(@יתרה26,@מירה26,@גיל26,@15,@19741101)
+? מלוא_ההחזר(@תיקון26,@מירה26,@גיל26,@40,@19741101)

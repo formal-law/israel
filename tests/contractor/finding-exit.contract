@@ -1,0 +1,6 @@
+define case1()
+  under "Theft ends custody at the instant of loss" if שומר_שכר_עיקרי(@גנבה,@רות,@202501011300)
+define case2()
+  under "Theft ends custody at the instant of loss (2)" if פטור(@חשמל,@דן,@רות,@202501011300)
+define case3()
+  under "Theft ends custody at the instant of loss (3)" if not (תשלום(@חשמל,@דן,@רות,@202501011300))

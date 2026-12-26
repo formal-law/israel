@@ -1,0 +1,2 @@
+define case1()
+  under "6 Must Gil polish the desk by 27 October?" if not (מטלה_במועד(@חוזה6,@הברקה6,@גיל6,@מירה6,@19741027,@19741027))

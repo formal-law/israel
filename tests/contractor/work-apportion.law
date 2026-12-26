@@ -1,0 +1,37 @@
+# Written by tools/cases.py from work-apportion.facts. Change that file.
+סוג אדם = C, P
+סוג הוצאה = labour, materials, excess
+סוג החזקה = אין
+סוג הפרה = אין
+סוג חוב = אין
+סוג חוזה = job
+סוג טיפול = אין
+סוג כסף = 25, 15, 50, 65
+סוג ליקוי = hole
+סוג מטלה = אין
+סוג נכס = אין
+סוג סעד = אין
+סוג פגיעה = אין
+סוג תאריך = 20240101, 20240102, 20240103, 20240104, 20240105
+סוג תיקון = mend
+סוג תשלום = אין
+
+# 4 A repair with two identical reasonable charges and an excessive portion
+כן כרתו(job,C,P,20240101)
+כן מלאכה(job)
+כן בשכר(job)
+לא עובד(job)
+כן אי_התאמה(hole,job,20240102)
+כן בר_תיקון(hole)
+כן הודיע_על_פגם(hole,C,P,20240102)
+כן הציע_לתקן(hole,C,P,20240102)
+כן הזדמנות_נאותה(hole,20240102)
+כן סוף_זמן_התיקון(hole,20240102,20240103)
+כן תיקן(mend,hole,C,20240104)
+כן הוציא(labour,mend,C,25,20240104)
+כן הוצאה_סבירה(labour)
+כן הוציא(materials,mend,C,25,20240104)
+כן הוצאה_סבירה(materials)
+כן הוציא(excess,mend,C,15,20240104)
+לא הוצאה_סבירה(excess)
+כן הוחזרה(materials,20240105)
