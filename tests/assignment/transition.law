@@ -1,0 +1,41 @@
+# Written by tools/cases.py from transition.facts. Change that file.
+סוג אדם = L, D, B
+סוג הוצאה = cost
+סוג המחאה = split, all, edge, unknown
+סוג חלק = part, x
+סוג טענה = אין
+סוג כסף = 0
+סוג מועד = 1969123199, 1970010100, 1970010101
+סוג מושא = earlier, onDay, noDate
+סוג נלווית = אין
+סוג פעולה = אין
+סוג תשלום = אין
+
+# Consent tied to a specific assignment, right and debtor
+כן נושה_של(earlier,L)
+כן חייב_של(earlier,D)
+כן נוצר_החיוב(earlier,1969123199)
+כן עסקת_זכות(split,earlier,L,B)
+כן מקצת(split,part)
+כן בוצעה_פעולת_המחאה(split,1970010100)
+כן הסכים_לפיצול(B,split,1969123199)
+כן הסכים_לפיצול(D,all,1969123199)
+כן הסכים_לפיצול(D,split,1970010101)
+כן עסקת_זכות(all,earlier,L,B)
+כן בוצעה_פעולת_המחאה(all,1970010100)
+
+# Source obligation created at commencement
+כן נושה_של(onDay,L)
+כן חייב_של(onDay,D)
+כן נוצר_החיוב(onDay,1970010100)
+כן עסקת_זכות(edge,onDay,L,B)
+כן מקצת(edge,part)
+כן בוצעה_פעולת_המחאה(edge,1970010100)
+כן הוציא(cost,B,1970010101)
+כן עקב_הפיצול(cost,edge)
+
+# No source date, no silent exemption
+כן נושה_של(noDate,L)
+כן חייב_של(noDate,D)
+כן עסקת_זכות(unknown,noDate,L,B)
+כן מקצת(unknown,x)

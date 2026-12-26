@@ -1,0 +1,45 @@
+# Written by tools/cases.py from liability.facts. Change that file.
+סוג אדם = L, D, B
+סוג הוצאה = אין
+סוג המחאה = t, wrong, blocked
+סוג חלק = left
+סוג טענה = current, late, gone, wrong
+סוג כסף = 0
+סוג מועד = 1969123199, 2024010102, 2024010101, 2024010103, 2024010105, 2024010104
+סוג מושא = loan
+סוג נלווית = אין
+סוג פעולה = אין
+סוג תשלום = אין
+
+# Assignee and creditor are both needed for a partial liability transfer
+כן נושה_של(loan,L)
+כן חייב_של(loan,D)
+כן נוצר_החיוב(loan,1969123199)
+כן עסקת_חבות(t,loan,D,B)
+כן מקצת(t,left)
+כן הסכימו_להעברת_חבות(D,B,t,2024010102)
+כן אישור_הנושה(B,t,2024010101)
+כן אישור_הנושה(L,wrong,2024010101)
+כן אישור_הנושה(L,t,2024010103)
+כן מגבלה_במהות(t)
+כן תום_ההמחאה(t,2024010105)
+
+# The cutoff is the transfer, not the initial agreement
+כן טענת(current,D,L)
+כן קמה_טענה(current,loan,2024010103)
+כן טענת(late,D,L)
+כן קמה_טענה(late,loan,2024010104)
+כן טענת(gone,D,L)
+כן קמה_טענה(gone,loan,2024010101)
+כן חדלה_הטענה(gone,2024010103)
+כן טענת(wrong,B,L)
+כן קמה_טענה(wrong,loan,2024010102)
+
+# Different agreements and a bar in law
+כן עסקת_חבות(wrong,loan,D,B)
+כן הסכימו_להעברת_חבות(D,L,wrong,2024010101)
+כן הסכימו_להעברת_חבות(L,B,wrong,2024010101)
+כן עסקת_חבות(blocked,loan,D,B)
+כן הסכימו_להעברת_חבות(D,B,blocked,2024010101)
+כן אישור_הנושה(L,blocked,2024010101)
+כן מגבלה_בדין(blocked)

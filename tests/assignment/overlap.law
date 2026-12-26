@@ -1,0 +1,30 @@
+# Written by tools/cases.py from overlap.facts. Change that file.
+סוג אדם = A, D, B, C, E
+סוג הוצאה = אין
+סוג המחאה = one, two, three
+סוג חלק = left, right
+סוג טענה = אין
+סוג כסף = 0
+סוג מועד = 1970010100, 2020010101, 2020010102, 2020010103, 2020010104, 2020010105
+סוג מושא = debt
+סוג נלווית = אין
+סוג פעולה = אין
+סוג תשלום = אין
+
+# Disjoint transfers and a later transfer spanning both
+כן נושה_של(debt,A)
+כן חייב_של(debt,D)
+כן נוצר_החיוב(debt,1970010100)
+כן עסקת_זכות(one,debt,A,B)
+כן עסקת_זכות(two,debt,A,C)
+כן עסקת_זכות(three,debt,A,E)
+כן מקצת(one,left)
+כן מקצת(two,right)
+כן מקצת(three,left)
+כן מקצת(three,right)
+כן בוצעה_פעולת_המחאה(one,2020010101)
+כן בוצעה_פעולת_המחאה(two,2020010102)
+כן בוצעה_פעולת_המחאה(three,2020010103)
+כן הודיע(A,D,one,2020010102)
+כן הודיע(E,D,three,2020010104)
+כן תום_ההמחאה(three,2020010105)

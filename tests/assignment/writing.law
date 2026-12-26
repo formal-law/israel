@@ -1,0 +1,41 @@
+# Written by tools/cases.py from writing.facts. Change that file.
+סוג אדם = S, D, B, X
+סוג הוצאה = אין
+סוג המחאה = t, other
+סוג חלק = אין
+סוג טענה = אין
+סוג כסף = 0
+סוג מועד = 2026060100, 2026060102, 2026060101, 2026060103
+סוג מושא = invoice, otherDebt
+סוג נלווית = אין
+סוג פעולה = אין
+סוג תשלום = before, together, after, dishonest, wrongRecipient, wrongDebtor, wrongObject
+
+# Statutory restriction defeated passage but not discharge by a proper writing
+כן נושה_של(invoice,S)
+כן חייב_של(invoice,D)
+כן עסקת_זכות(t,invoice,S,B)
+כן מגבלה_בדין(t)
+כן בוצעה_פעולת_המחאה(t,2026060100)
+כן הוצגה_המחאה_בכתב(S,D,t,2026060102)
+כן הוצגה_המחאה_בכתב(B,D,t,2026060100)
+כן הודיע(S,X,t,2026060100)
+כן הודיע(X,D,t,2026060100)
+כן הוצגה_המחאה_בכתב(S,D,other,2026060100)
+כן שילם(before,D,B,2026060101)
+כן לפירעון(before,invoice)
+כן שילם(together,D,B,2026060102)
+כן לפירעון(together,invoice)
+כן שילם(after,D,B,2026060103)
+כן לפירעון(after,invoice)
+כן שילם(dishonest,D,B,2026060103)
+כן לפירעון(dishonest,invoice)
+כן חוסר_תום_לב(dishonest)
+
+# Correct document, wrong payment
+כן שילם(wrongRecipient,D,X,2026060103)
+כן לפירעון(wrongRecipient,invoice)
+כן שילם(wrongDebtor,X,B,2026060103)
+כן לפירעון(wrongDebtor,invoice)
+כן שילם(wrongObject,D,B,2026060103)
+כן לפירעון(wrongObject,otherDebt)

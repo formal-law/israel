@@ -1,0 +1,36 @@
+# Written by tools/cases.py from scope.facts. Change that file.
+סוג אדם = A, D, B
+סוג הוצאה = אין
+סוג המחאה = early, note, other, specific, external
+סוג חלק = אין
+סוג טענה = אין
+סוג כסף = 0
+סוג מועד = 1969123199, 1970010100, 1970010101
+סוג מושא = right
+סוג נלווית = אין
+סוג פעולה = אין
+סוג תשלום = p
+
+# Pre-commencement act, negotiable instrument and special law taking the whole issue
+כן נושה_של(right,A)
+כן חייב_של(right,D)
+כן עסקת_זכות(early,right,A,B)
+כן בוצעה_פעולת_המחאה(early,1969123199)
+כן עסקת_זכות(note,right,A,B)
+כן בוצעה_פעולת_המחאה(note,1970010100)
+כן מסמך_סחיר(note)
+כן עסקת_זכות(other,right,A,B)
+כן בוצעה_פעולת_המחאה(other,1970010100)
+כן דין_מיוחד(other,הכל)
+
+# Issue-specific payment rule leaves preservation intact
+כן עסקת_זכות(specific,right,A,B)
+כן בוצעה_פעולת_המחאה(specific,1970010100)
+כן דין_מיוחד(specific,פירעון)
+כן שילם(p,D,A,1970010101)
+כן לפירעון(p,right)
+
+# External decision on assignability remains unsettled
+כן עסקת_זכות(external,right,A,B)
+כן בוצעה_פעולת_המחאה(external,1970010100)
+כן דין_מיוחד(external,עבירות)

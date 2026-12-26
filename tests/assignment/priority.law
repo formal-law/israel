@@ -1,0 +1,36 @@
+# Written by tools/cases.py from priority.facts. Change that file.
+סוג אדם = A, D, B, C
+סוג הוצאה = אין
+סוג המחאה = first, second, other, same, void
+סוג חלק = אין
+סוג טענה = אין
+סוג כסף = 0
+סוג מועד = 1972071901, 1972071902, 1972072001, 1972072002
+סוג מושא = z, w
+סוג נלווית = אין
+סוג פעולה = אין
+סוג תשלום = אין
+
+# Notice to someone else cannot establish priority
+כן נושה_של(z,A)
+כן חייב_של(z,D)
+כן עסקת_זכות(first,z,A,B)
+כן עסקת_זכות(second,z,A,C)
+כן בוצעה_פעולת_המחאה(first,1972071901)
+כן בוצעה_פעולת_המחאה(second,1972071902)
+כן הודיע(C,B,second,1972071902)
+כן הודיע(A,D,first,1972072001)
+כן הודיע(A,D,second,1972072001)
+כן הודיע(A,D,first,1972072002)
+
+# Later act over a different right, another to same recipient, and an ineffective one
+כן נושה_של(w,A)
+כן חייב_של(w,D)
+כן עסקת_זכות(other,w,A,C)
+כן בוצעה_פעולת_המחאה(other,1972071902)
+כן הודיע(A,D,other,1972071902)
+כן עסקת_זכות(same,z,A,B)
+כן בוצעה_פעולת_המחאה(same,1972071902)
+כן עסקת_זכות(void,z,A,C)
+כן בוצעה_פעולת_המחאה(void,1972071902)
+כן פגם_חיצוני(void)

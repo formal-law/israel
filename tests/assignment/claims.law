@@ -1,0 +1,34 @@
+# Written by tools/cases.py from claims.facts. Change that file.
+סוג אדם = A, D, B
+סוג הוצאה = אין
+סוג המחאה = t
+סוג חלק = אין
+סוג טענה = exact, later, expired, other, reversed
+סוג כסף = 0
+סוג מועד = 2026010101, 2026010100, 2026010102, 2026010104, 2026010103, 2026010105
+סוג מושא = debt, different
+סוג נלווית = אין
+סוג פעולה = אין
+סוג תשלום = אין
+
+# Debtor learned independently before formal notification
+כן נושה_של(debt,A)
+כן חייב_של(debt,D)
+כן עסקת_זכות(t,debt,A,B)
+כן בוצעה_פעולת_המחאה(t,2026010101)
+כן נודע_בדרך_אחרת(D,t,2026010100)
+כן הודיע(A,B,t,2026010101)
+כן נודע_בדרך_אחרת(D,t,2026010102)
+כן הודיע(A,D,t,2026010104)
+כן טענת(exact,D,A)
+כן קמה_טענה(exact,debt,2026010102)
+כן טענת(later,D,A)
+כן קמה_טענה(later,debt,2026010103)
+כן טענת(expired,D,A)
+כן קמה_טענה(expired,debt,2026010100)
+כן חדלה_הטענה(expired,2026010102)
+כן טענת(other,D,A)
+כן קמה_טענה(other,different,2026010100)
+כן טענת(reversed,A,D)
+כן קמה_טענה(reversed,debt,2026010100)
+כן חדלה_הטענה(exact,2026010105)

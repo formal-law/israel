@@ -1,0 +1,35 @@
+# Written by tools/cases.py from transfer.facts. Change that file.
+סוג אדם = L, D, B
+סוג הוצאה = אין
+סוג המחאה = secured, legal, personal, agreed
+סוג חלק = אין
+סוג טענה = אין
+סוג כסף = 0
+סוג מועד = 2026020100, 2026020102, 2026020103, 2026010100, 2026020101
+סוג מושא = right
+סוג נלווית = אין
+סוג פעולה = אין
+סוג תשלום = אין
+
+# Assigning a conditional future right by way of security
+כן נושה_של(right,L)
+כן חייב_של(right,D)
+כן זכות_עתידה(right)
+כן זכות_מותנית(right)
+כן עסקת_זכות(secured,right,L,B)
+כן בדרך_שעבוד(secured)
+כן על_תנאי(secured)
+כן בוצעה_פעולת_המחאה(secured,2026020100)
+כן התקיים_התנאי(secured,2026020102)
+כן תום_ההמחאה(secured,2026020103)
+
+# A restriction applies to the indicated transaction only
+כן עסקת_זכות(legal,right,L,B)
+כן מגבלה_בדין(legal)
+כן עסקת_זכות(personal,right,L,B)
+כן מגבלה_במהות(personal)
+כן עסקת_זכות(agreed,right,L,B)
+כן מגבלה_בהסכם(agreed,D,L)
+כן מגבלה_בהסכם(secured,B,L)
+כן מגבלה_בהסכם(secured,D,B)
+כן בוצעה_פעולת_המחאה(agreed,2026020100)

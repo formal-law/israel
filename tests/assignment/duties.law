@@ -1,0 +1,36 @@
+# Written by tools/cases.py from duties.facts. Change that file.
+סוג אדם = A, D, B
+סוג הוצאה = אין
+סוג המחאה = t
+סוג חלק = אין
+סוג טענה = אין
+סוג כסף = 0
+סוג מועד = 2024030101, 2024030100, 2024030102, 2024030103, 2024030104, 2024030105
+סוג מושא = debt
+סוג נלווית = bond, extra
+סוג פעולה = record, sign, extra
+סוג תשלום = אין
+
+# The creditor must perform only necessary acts and the duty ends on performance
+כן נושה_של(debt,A)
+כן חייב_של(debt,D)
+כן עסקת_זכות(t,debt,A,B)
+כן בוצעה_פעולת_המחאה(t,2024030101)
+כן ערבות(bond,debt,D,2024030100)
+כן ניתנת_להעברה(bond,t)
+כן דרש_שכלול(B,A,t,bond,2024030100)
+כן דרש_שכלול(B,A,t,bond,2024030102)
+כן דרושה_לשכלול(record,t,bond)
+כן דרושה_לשכלול(sign,t,bond)
+כן ביצע(B,sign,2024030102)
+כן ביצע(A,record,2024030103)
+כן ביצע(A,sign,2024030104)
+
+# Withdrawal, renewal and general completion
+כן זכות_נלווית_אחרת(extra,debt,2024030100)
+כן ניתנת_להעברה(extra,t)
+כן דרש_שכלול(B,A,t,extra,2024030101)
+כן חזר_מדרישתו(B,t,extra,2024030102)
+כן דרש_שכלול(B,A,t,extra,2024030103)
+כן הושלם_השכלול(t,extra,2024030104)
+כן תום_הנלווית(extra,2024030105)

@@ -1,0 +1,34 @@
+# Written by tools/cases.py from collateral.facts. Change that file.
+סוג אדם = A, D, B, G, X
+סוג הוצאה = אין
+סוג המחאה = t, otherTransfer
+סוג חלק = אין
+סוג טענה = אין
+סוג כסף = 0
+סוג מועד = 2024010100, 2024010101, 2024010102
+סוג מושא = liability, other
+סוג נלווית = g, consented, disputed, future, past, unrelated
+סוג פעולה = אין
+סוג תשלום = אין
+
+# Liability independent of an obligation and creditor consenting ahead of agreement
+כן נושה_של(liability,A)
+כן חייב_של(liability,D)
+כן מחוץ_לחיוב(liability)
+כן עסקת_חבות(t,liability,D,B)
+כן אישור_הנושה(A,t,2024010100)
+כן הסכימו_להעברת_חבות(D,B,t,2024010101)
+
+# Distinct guarantees and exact scope of consent
+כן ערבות(g,liability,G,2024010100)
+כן ערבות(consented,liability,B,2024010100)
+כן ערבות(disputed,liability,X,2024010100)
+כן ערבות(future,liability,G,2024010102)
+כן ערבות(past,liability,G,2024010100)
+כן תום_הנלווית(past,2024010101)
+כן ערבות(unrelated,other,G,2024010100)
+כן הסכמה_להמחאה(B,g,t,2024010100)
+כן הסכמה_להמחאה(G,g,otherTransfer,2024010100)
+כן הסכמה_להמחאה(G,g,t,2024010102)
+כן הסכמה_להמחאה(B,consented,t,2024010101)
+משתנה הסכמה_להמחאה(X,disputed,t,2024010101) = approval

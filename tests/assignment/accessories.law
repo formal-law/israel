@@ -1,0 +1,41 @@
+# Written by tools/cases.py from accessories.facts. Change that file.
+סוג אדם = A, B, G
+סוג הוצאה = אין
+סוג המחאה = t
+סוג חלק = sector
+סוג טענה = אין
+סוג כסף = 0
+סוג מועד = 2024010100, 2023010100, 2024010101, 2024010102
+סוג מושא = independent, another
+סוג נלווית = guarantee, lien, other, unsettled, personal, later, wrong
+סוג פעולה = אין
+סוג תשלום = אין
+
+# A right independent of any obligation
+כן נושה_של(independent,A)
+כן מחוץ_לחיוב(independent)
+כן עסקת_זכות(t,independent,A,B)
+כן מקצת(t,sector)
+כן בוצעה_פעולת_המחאה(t,2024010100)
+כן ערבות(guarantee,independent,G,2023010100)
+כן ניתנת_להעברה(guarantee,t)
+כן הוחרגה_בהסכם(guarantee,t,2024010100)
+כן שעבוד(lien,independent,G,2023010100)
+כן בעל_הנכס(lien,G)
+כן ניתנת_להעברה(lien,t)
+כן זכות_נלווית_אחרת(other,independent,2024010100)
+כן ניתנת_להעברה(other,t)
+כן זכות_נלווית_אחרת(unsettled,independent,2024010100)
+כן זכות_נלווית_אחרת(personal,independent,2024010100)
+לא ניתנת_להעברה(personal,t)
+כן זכות_נלווית_אחרת(later,independent,2024010101)
+כן ניתנת_להעברה(later,t)
+כן זכות_נלווית_אחרת(wrong,another,2023010100)
+כן ניתנת_להעברה(wrong,t)
+
+# The request must concern an included right and be made by the actual assignee
+כן דרש_שכלול(B,A,t,guarantee,2024010100)
+כן דרש_שכלול(G,A,t,lien,2024010100)
+כן דרש_שכלול(B,G,t,lien,2024010100)
+כן דרש_שכלול(B,A,t,other,2024010101)
+כן הוחרגה_בהסכם(other,t,2024010102)
