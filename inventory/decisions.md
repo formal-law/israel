@@ -49,6 +49,9 @@ including where they differ from a provisional recommendation. These are languag
 | Agreements, qualifying decisions and conversion | [Funds, currency and institutions](questions/finance.md) |
 | Voting, roles, appointment and loss of office | [Public offices and voting](questions/public.md) |
 | Shifted days, individual rights and official acts | [Observances, commemorations and documents](questions/calendar.md) |
+| Changes to clocks, earlier contracts, continuing security | [Seasonal time and leases](questions/legacy.md) |
+| Eligibility, employment, school duties, appeals and assistance | [Workers, pupils, transport and support](questions/workers.md) |
+| Expiry, claimants, restoration duties, enforcement and interest | [Housing, compensation, roads and interest](questions/claims.md) |
 
 ## Students
 
