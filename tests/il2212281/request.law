@@ -1,0 +1,55 @@
+# Written by tools/cases.py from request.facts. Change that file.
+סוג אדם = manager, officer, worker
+סוג דוח = אין
+סוג הסמכה = deed, unsigned
+סוג חומר = אין
+סוג מחשב = one
+סוג מידע = אין
+סוג מניין = 1, 0, 2
+סוג מספר_יום = 46054, 46055
+סוג מצלמה = cam
+סוג פעולה = other
+סוג רשימה = list
+סוג שנה = 2026
+סוג תאריך = 20260201, 20260202
+
+# לוח השנה
+כן מספרו_בלוח(20260201,46054)
+כן מספרו_בלוח(20260202,46055)
+
+# A request creates no appointment. The responsible officer subsequently records an appointment
+כן מנהל_בשירות_בדרגת_ראש_מחלקה(manager,20260201)
+כן ממלא_מקום_ראש_החטיבה(manager,20260201)
+כן קצין_בחטיבת_ההגנה_בסייבר(officer,20260201)
+כן אלוף_משנה(officer,20260201)
+כן מינוי_ראש_אגף_התקשוב_בתוקף(officer,20260201)
+כן ראש_חטיבת_ההגנה_בסייבר(officer,20260202)
+כן נכלל(list,one)
+כן מחשב_לפי_החוק(one)
+כן מפעיל_מצלמה(one,cam,20260201)
+כן בחיבור_קבע(cam,20260201)
+לא ניידת(cam,20260201)
+כן השתכנע_בחיוניות_למניעת_גישה_למידע_חזותי(manager,list,one,cam,20260201)
+כן השתכנע_בסיכון_ממשי(manager,list,cam,ביטחון_המדינה,20260201)
+כן השתכנע_בצורך_מיידי_ודחוף(manager,list,one,20260201)
+כן השתכנע_שאין_חלופה_סבירה_פוגענית_פחות_בזמן_הדרוש(manager,list,one,20260201)
+כן תשתית_עובדתית_פרטנית(list,one,20260201)
+כן במסגרת_ייעוד_השירות(list,one)
+כן תפקיד_לפי_חוק_השירות(list,one,סעיף_7ב6)
+כן אישר_רשימה(manager,שבכ,list,20260201)
+כן ביקש_הסמכת_חייל(manager,officer,list,20260201)
+כן משמש_בתפקיד(worker,חייל,20260201)
+כן משמש_בתפקיד(worker,חייל,20260202)
+כן מיומן(worker,20260201)
+כן מיומן(worker,20260202)
+כן נתן_הסמכה(deed,officer,worker,חייל,list,20260202)
+כן בכתב(deed)
+כן תועד_המינוי_ברשימה(officer,deed,20260202)
+
+# An unsigned appointment and a disproportionate action have their own audit consequences
+כן נתן_הסמכה(unsigned,officer,worker,חייל,list,20260202)
+לא בכתב(unsigned)
+כן ביצע(other,worker,חייל,list,20260202)
+לא למשך_הקצר_הנדרש(other)
+
+# The soldier is recorded once for each reporting body. Only the service list has the computer
