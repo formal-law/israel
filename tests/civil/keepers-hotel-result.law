@@ -1,0 +1,44 @@
+# Written by tools/cases.py from keepers-hotel-result.facts. Change that file.
+סוג אדם = host, guest, insurer
+סוג הוצאה = אין
+סוג חוב = אין
+סוג מלון = inn
+סוג נזק = rust, lens, sensor
+סוג נכס = camera
+סוג עניין = שמירה, אחריות, תביעה, השבה, פעולה, שיפוי, עכבון, קיזוז
+סוג פיצוי = insurance, payout
+סוג פעולה = אין
+סוג תאריך = 20250104, 20250105
+
+# 2(d),12(c) The demanded camera was exposed to water before deposit and could still be saved
+כן בעלים_של_מלון(host,inn)
+כן ניתן_מקום_לינה(guest,inn,20250104)
+כן תחילת_השמירה(host,camera,20250104)
+כן נכס_של(camera,guest)
+כן נמצא_במלון(camera,inn)
+כן חפץ_ערך(camera)
+כן הודיע_על_חפץ(guest,camera,host,20250104)
+כן דרש_למסור(host,camera,guest,20250104)
+כן מסר(guest,camera,host,20250105)
+כן אבדן_או_נזק(rust,camera)
+כן אירע(rust,20250105)
+כן לפני_המסירה_אל(host,rust)
+כן התממש(rust,20250105)
+כן נודע(host,rust,20250105)
+כן יכול_למנוע_אילו_ידע(guest,rust)
+
+# 5(b),12(c) Another loss with no warning duty and a right against an insurer
+כן אבדן_או_נזק(lens,camera)
+כן אירע(lens,20250105)
+כן לפני_המסירה_אל(host,lens)
+כן התממש(lens,20250105)
+כן זכות_כלפי(host,insurance,insurer,lens)
+
+# 2(d),5(b),12(c) Damage complete before delivery after an earlier cause
+כן אבדן_או_נזק(sensor,camera)
+כן אירע(sensor,20250104)
+כן התממש(sensor,20250105)
+כן התממש_לפני_המסירה_אל(host,sensor)
+כן נודע(host,sensor,20250105)
+כן יכול_למנוע_אילו_ידע(guest,sensor)
+כן זכות_כלפי(host,payout,insurer,sensor)

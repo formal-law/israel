@@ -11,8 +11,11 @@ Use YYYYMMDDnn throughout. The final two digits order events on the same day.
 Events count at the query time. “Before” requires a strictly earlier time.
 Use separate instants for competing choices. No duration is computed.
 §21 fixes one boundary, read as 23 October 1965. Earlier relationships
-remain governed by former law. A negative result under this Act says
-nothing about the result under that law. §§19–20 preserve applicable
+remain governed by former law. Here the saving includes third-party effects
+of that grant, since the existence and scope of representative power depend
+on it. A narrower reading of “between principal and agent” could apply §§2,
+3(b) and 7 to a later counterparty. A negative result here says nothing
+about the result under former law. §§19–20 preserve applicable
 special law and repeal book eleven of the Mejelle. Supply the special rule's
 substantive effect separately.
 
@@ -29,10 +32,12 @@ One price or amount per entry, in a common whole currency unit.
 Closed inputs enumerate the history, legal classifications, restrictions,
 exceptions and affirmative evidence of knowledge. Silence on these means
 absence. Use varying facts for uncertain entries. In particular, omit all
-knowledge channels only for actual and constructive ignorance. Legal nature,
-comprehension, reasonable necessity, reliance of a secured right on performance,
-good faith, value given, presence of loss and reasonableness of expenses or
-commitments await evidence. Include comprehension at grant and performance.
+knowledge channels only for actual and constructive ignorance, subject to
+the inferences below and the open question about personal proceedings.
+Legal nature, comprehension, reasonable necessity, reliance of a secured
+right on performance, good faith, value given, presence of loss and
+reasonableness of expenses or commitments await evidence.
+Include comprehension at grant and performance.
 Amounts must be supplied for quantified questions, including candidate
 balances in the money domain. The engine does not validate the calendar,
 exhaustiveness of the history or uniqueness of every item identifier.
@@ -46,13 +51,19 @@ exhaustiveness of the history or uniqueness of every item identifier.
   individual third parties. These do not extend to another party or an earlier
   act. A request enables refusal while neither writing nor copy has been
   produced. Reading §3(b) to require both would allow refusal after display
-  alone. General capacity law determines the agent's own rights and duties.
+  alone. A writing or copy here identifies the principal. Showing it
+  to one person gives that person evidence of existence and identity from
+  then on. It cannot change what was known at an earlier act.
+  General capacity law determines the agent's own rights and duties.
   Comprehension is tested at appointment and performance. Testing only at
   performance could validate a dormant grant to someone unable to understand it
   when made.
 * §§5, 16–17 distinguish direct performance from reasonable incidents. The six
-  exceptional classes need express authority even for an incident. An emergency
-  may exceed ordinary limits. Distinguish permission to appoint a subagent,
+  exceptional classes need express authority even for an incident. Treat
+  the exact subject of a written or oral grant as expressly named unless
+  `הנושא_נלמד_במשתמע` marks an inference. A general power or conduct alone
+  does not express a separate special power. An emergency may exceed
+  ordinary limits. Distinguish permission to appoint a subagent,
   capacity to serve and actual appointment. Link the subordinate mandate to the
   authorized task of the appointing agent, with the same principal, operation
   and counterparty. Supply a chain without cycles. Parent authority is tested
@@ -61,21 +72,33 @@ exhaustiveness of the history or uniqueness of every item identifier.
   action. The presumption follows that grant until rebutted. The remaining
   agent does not gain unilateral power merely through revocation of the other's
   appointment. A reading limited to agents still in office could allow that
-  action.
+  action. Participation or a claim to represent another principal counts
+  only while that part of the joint grant remains effective.
 * §§6, 14–15, 18 distinguish termination, knowledge of it, permission to treat
   the mandate as continuing and actual reliance. The security exception
   requires dependence of the same right at the attempted termination. Give its
   expiry date or link it to the particular debt it secures. Later discharge
-  does not revive an earlier failed cancellation. Cancellation by an agent
-  implies that agent's knowledge. Other knowledge needs evidence, including
-  what a reasonable person should have known and notices received in the usual
-  way. Notice concerns the particular termination that took place. A definite
-  advance notice counts at the end, even if received earlier. If termination is
+  does not revive an earlier failed cancellation. Death and dissolution
+  persist, so the end of protection exposes an existing ground for
+  termination. Reading §14(a) to test only the original event date would
+  preserve that grant. Bankruptcy and diminution of capacity are recorded
+  as events. Their duration and recovery are outside this Act.
+  Cancellation by an agent implies that agent's knowledge. When the
+  agent's own bankruptcy or loss of capacity ends the grant, give
+  `הליך_אישי_העמידו_על_הסיום` for what the proceeding made known or
+  reasonably knowable. The fact of bankruptcy alone leaves this open.
+  Other evidence includes what a reasonable person should have known
+  and notices received in the usual way. Notice concerns the particular
+  termination that took place. A definite advance notice counts at the end,
+  even if received earlier. If termination is
   the only defect, §15(b) adds the §6(b) election only where the agent knew and
   the counterparty did not at performance. Ordinary excess has a separate §6
   route, also barred where the counterparty knew the agency had ended. The
-  principal may ratify after termination. For a company give its actual
-  formation date and identify acts for it.
+  principal may ratify after termination. After a recorded loss of
+  capacity, supply the general law finding `כשיר_לאשר_לאחר_גריעה` for
+  the act and date. Diminished capacity may still allow this act. Later
+  loss cannot undo an earlier effective approval. For a company give its
+  actual formation date and identify acts for it.
 * §6(b) permits election until knowledge of approval, even after approval. The
   first effective election controls. Withdrawal or choosing the agent defeats
   ratification. The claim for loss follows withdrawal. Even a purported
@@ -102,7 +125,12 @@ exhaustiveness of the history or uniqueness of every item identifier.
   values.
 * §§8–9 distinguish acceptance from authority. Displacement affects each
   numbered duty separately, never basic loyalty or obedience. Advance
-  acceptance counts from the start. A role can end even without valid
+  acceptance counts from the start. An authorized act shows acceptance
+  by performance. A proposal, grant or unauthorized act alone does not.
+  An agent acting within the former scope in ignorance of termination
+  takes on the corresponding duties again while relying on §15(a).
+  Reading that section solely as a right to protection would let the agent
+  claim expenses without having to account. A role can end even without valid
   authority. Death before the effective start bars a new appointment. Use a
   dated incident for each alleged breach, including one for a missed occasion
   to perform an outstanding duty. Two simultaneous principals require both
@@ -111,10 +139,13 @@ exhaustiveness of the history or uniqueness of every item identifier.
   `אותו_עניין`. Record a proposed benefit separately if asking before receipt.
   Relevant information and documents held at acceptance are included.
   Disclosure, delivery and accounting accrued during a mandate survive
-  termination. Other conduct duties are evaluated while the role lasts. A
-  different reading could continue duties concerning misuse of information
-  afterwards. Contract remedies require an established breach. Additional
-  remedies require causation and the counterparty's cognizance or assent to
+  termination. Section 8(5) singles out material obtained through the
+  agency. The prohibition on adverse use therefore follows such material
+  held while the duty applied, even after the role ends. Reading all
+  conduct duties as ending together would leave that use outside §8. Other
+  conduct duties are evaluated while the role lasts. Contract remedies
+  require an established breach. Additional remedies require causation
+  and the counterparty's cognizance or assent to
   that breach, a distinct finding under §9(b). Cancellation stops attribution
   prospectively. Damages, restitution and possible double recovery depend on
   other law.
@@ -125,9 +156,13 @@ exhaustiveness of the history or uniqueness of every item identifier.
   document alone. On repeated receipt of the same deed under one mandate,
   the lien suspends every pending demand for that deed. Delivery satisfies
   demands arising from earlier receipts, never later ones. A promise can
-  breach §8(4) without being an actual benefit
-  under §10(b). The result for profit records accrual. Fees and other debts
-  must be independently established. Reasonably incurred expenses and
+  breach §8(4) without being an actual benefit under §10(b). A voluntary
+  bonus or promise from the principal implies consent and is treated as
+  remuneration the agent may keep. A literal “every benefit” could require
+  return even of that bonus. Consent to a third party's gift prevents a
+  §8(4) breach while leaving §10(b) entitlement intact. The result for
+  profit records accrual. Fees and other debts must be independently
+  established. Reasonably incurred expenses and
   commitments are included in the amounts due. Set-off is available for
   reciprocal debts under the same mandate, without automatic extinction.
   Identify the creditor and recorded maturity of an agent's commitment when
@@ -138,7 +173,11 @@ exhaustiveness of the history or uniqueness of every item identifier.
   allocation and other legislation are outside the rules.
 * For §§6, 10–13 link receipts and debts to their particular act where
   authority for that act matters. Otherwise an established mandate is the
-  source. An excess of authority during the mandate does not of itself
+  source. While the mandate is active, a linked deposit, benefit or
+  reasonable preparatory expense can arise before the proposed act even
+  if the deal later falls through. The act must belong to the same
+  mandate. The resulting debts can support a lien or set-off.
+  An excess of authority during the mandate does not of itself
   defeat recovery of related gains or set-off of independently established
   debts arising from the agency. It does not establish indemnity either.
   Without such a grant, a single prior act under the claimed mandate is
@@ -154,7 +193,7 @@ exhaustiveness of the history or uniqueness of every item identifier.
 
 ## Checks
 
-There are 526 checks across 106 assemblies. The original 19 author records
+There are 625 checks across 121 assemblies. The original 19 author records
 include former situations on commencement, gifts, notice, protected mandates,
 ratification and adverse rights, undisclosed principals, breach and retention.
 They exercise repeated mandates and receipts, two equal payments, changing time
@@ -197,8 +236,18 @@ agency. The earlier retention test now identifies the old payment with its own
 debt. Additional controls cover expiry of security, an adverse right and an
 actual subagent appointment.
 
-
 A third independent review led to controls for benefits and agreed debts
 linked to an unauthorized waiver, temporary custody and renewed possession of
 one deed, and the disputed self-contracting example. The existing section
 8 duty remains a separate question from attribution of the transaction.
+
+A fourth review produced 21 executable records. On the preceding draft,
+15 had at least one disagreement and six controls agreed. The revised
+checks cover proof and knowledge, named powers, personal proceedings,
+capacity at approval, joint action, implied acceptance, continuing duties,
+the principal's own bonus, preparations and the end of security. The
+author's `reporting` check now treats misuse of previously held information
+at termination as a breach. The independent questions are unchanged.
+The remaining competing readings concern later acts under an older grant,
+unilateral action by a remaining joint agent and whether diminished capacity
+alone conclusively bars approval.

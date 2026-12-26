@@ -1,0 +1,8 @@
+define case1()
+  under "Third party effects of an earlier mandate are left to prior law" if דין_קודם(@מינוי1)
+define case2()
+  under "Third party effects of an earlier mandate are left to prior law (2)" if not (רשאי_לסרב_להכיר(@מעשה1,@גל,@1966020100))
+define case3()
+  under "Third party effects of an earlier mandate are left to prior law (3)" if not (מחייב_את_השולח(@מעשה1,@1966020100))
+define case4()
+  under "Third party effects of an earlier mandate are left to prior law (4)" if not (חיוב_יחד_ולחוד(@מעשה1,@1966020100))

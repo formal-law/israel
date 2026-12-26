@@ -39,3 +39,13 @@
 כן הוחזר_למלון(watch,inn,20240105)
 ? yes: שומר_שכר(@host,@watch,@20240105)
 ? yes: שומר_שכר(@manager,@watch,@20240105)
+
+## 12(c) The old deposit ended and the watch was on site before the new handover
+כן אבדן_או_נזק(chip,watch)
+כן אירע(chip,20240105)
+כן לפני_המסירה_אל(host,chip)
+? no: אחראי(@host,@guest,@chip)
+? no: אחראי(@manager,@guest,@chip)
+כן אבדן_או_נזק(dent,watch)
+כן אירע(dent,20240105)
+? yes: אחראי(@manager,@guest,@dent)

@@ -35,3 +35,25 @@
 כן התממש_לפני_המסירה_אל(noa,delayed)
 כן זכות_כלפי(noa,cover,insurer,delayed)
 ? no: רשאי_לתבוע(@dan,@noa,@delayed,@cover)
+
+## 2(d),3,7 Moisture reached the bike before transfer but rust developed afterwards
+כן אבדן_או_נזק(rust,bike)
+כן אירע(rust,20200110)
+כן לפני_המסירה_אל(noa,rust)
+כן התממש(rust,20200110)
+כן נודע(noa,rust,20200110)
+כן יכול_למנוע_אילו_ידע(dan,rust)
+כן יכול_למנוע_אילו_ידע(ruth,rust)
+? no: אחראי_לפי_2(@dan,@ruth,@rust)
+? no: אחראי_לפי_2(@noa,@dan,@rust)
+? yes: אחראי_לאי_הודעה(@noa,@dan,@rust)
+? yes: אחראי(@noa,@ruth,@rust)
+? yes: אחראי(@dan,@ruth,@rust)
+
+## 3,7 A result known to precede transfer also places its cause before transfer
+כן אבדן_או_נזק(bend,bike)
+כן אירע(bend,20200110)
+כן התממש(bend,20200110)
+כן התממש_לפני_המסירה_אל(noa,bend)
+? no: אחראי(@dan,@ruth,@bend)
+? no: אחראי(@noa,@dan,@bend)

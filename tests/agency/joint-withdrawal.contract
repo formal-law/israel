@@ -1,0 +1,8 @@
+define case1()
+  under "No unilateral power after withdrawal of a joint agent grant" if not (בתוקף(@מינוי2,@2020020100))
+define case2()
+  under "No unilateral power after withdrawal of a joint agent grant (2)" if בתוקף(@מינוי1,@2020020100)
+define case3()
+  under "No unilateral power after withdrawal of a joint agent grant (3)" if not (מותר_לבצע(@מעשה1,@2020020100))
+define case4()
+  under "Mere participation by the former co-agent does not cure the defect" if not (מותר_לבצע(@נוסף,@2020020100))

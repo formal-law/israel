@@ -1,0 +1,47 @@
+# Written by tools/cases.py from keepers-hotel-delivery.facts. Change that file.
+סוג אדם = host, manager, guest, insurer
+סוג הוצאה = אין
+סוג חוב = אין
+סוג מלון = inn
+סוג נזק = scratch, dent, crack
+סוג נכס = ring, watch
+סוג עניין = שמירה, אחריות, תביעה, השבה, פעולה, שיפוי, עכבון, קיזוז
+סוג פיצוי = refund
+סוג פעולה = אין
+סוג תאריך = 20250104, 20250105
+
+# 12(c) The manager receives a demanded ring after the morning scratch
+כן בעלים_של_מלון(host,inn)
+כן מנהל_מלון(manager,inn)
+כן ניתן_מקום_לינה(guest,inn,20250104)
+כן תחילת_השמירה(host,ring,20250104)
+כן תחילת_השמירה(manager,ring,20250104)
+כן נכס_של(ring,guest)
+כן נמצא_במלון(ring,inn)
+כן חפץ_ערך(ring)
+כן הודיע_על_חפץ(guest,ring,host,20250104)
+כן דרש_למסור(host,ring,guest,20250104)
+כן מסר(guest,ring,manager,20250105)
+כן אבדן_או_נזק(scratch,ring)
+כן אירע(scratch,20250105)
+כן לפני_המסירה_אל(manager,scratch)
+כן נודע(host,scratch,20250105)
+כן יכול_למנוע_אילו_ידע(guest,scratch)
+כן זכות_כלפי(host,refund,insurer,scratch)
+
+# 12(c) The afternoon dent occurred after delivery
+כן אבדן_או_נזק(dent,ring)
+כן אירע(dent,20250105)
+לא לפני_המסירה_אל(manager,dent)
+
+# 12(b),12(c) Disclosed watch already on the premises with no demand
+כן תחילת_השמירה(host,watch,20250105)
+כן תחילת_השמירה(manager,watch,20250105)
+כן נכס_של(watch,guest)
+כן נמצא_במלון(watch,inn)
+כן חפץ_ערך(watch)
+כן הודיע_על_חפץ(guest,watch,manager,20250104)
+כן מסר(guest,watch,host,20250105)
+כן אבדן_או_נזק(crack,watch)
+כן אירע(crack,20250105)
+כן לפני_המסירה_אל(host,crack)

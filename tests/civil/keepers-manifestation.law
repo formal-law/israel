@@ -1,0 +1,50 @@
+# Written by tools/cases.py from keepers-manifestation.facts. Change that file.
+סוג אדם = keeper, owner, insurer
+סוג הוצאה = אין
+סוג חוב = אין
+סוג מלון = אין
+סוג נזק = stain, mould, fade, tear
+סוג נכס = rug
+סוג עניין = שמירה, אחריות, תביעה, השבה, פעולה, שיפוי, עכבון, קיזוז
+סוג פיצוי = refund, cover, insurance, payout
+סוג פעולה = אין
+סוג תאריך = 20250105, 20250106
+
+# 2(d) The rug was damp before delivery and the stain formed later that day
+כן מחזיק_כדין(keeper,rug)
+כן מחזיק_בשביל(keeper,rug,owner)
+כן תחילת_השמירה(keeper,rug,20250105)
+כן אבדן_או_נזק(stain,rug)
+כן אירע(stain,20250105)
+כן לפני_המסירה_אל(keeper,stain)
+כן התממש(stain,20250105)
+לא התממש_לפני_המסירה_אל(keeper,stain)
+כן נודע(keeper,stain,20250105)
+כן יכול_למנוע_אילו_ידע(owner,stain)
+כן זכות_כלפי(keeper,refund,insurer,stain)
+
+# 5(b) The same sequence without any knowledge of the second danger
+כן אבדן_או_נזק(mould,rug)
+כן אירע(mould,20250105)
+כן לפני_המסירה_אל(keeper,mould)
+כן התממש(mould,20250105)
+לא התממש_לפני_המסירה_אל(keeper,mould)
+כן זכות_כלפי(keeper,cover,insurer,mould)
+
+# 2(d),5 Both cause and damage came before receipt
+כן אבדן_או_נזק(fade,rug)
+כן אירע(fade,20250105)
+כן לפני_המסירה_אל(keeper,fade)
+כן התממש(fade,20250105)
+כן התממש_לפני_המסירה_אל(keeper,fade)
+כן נודע(keeper,fade,20250105)
+כן יכול_למנוע_אילו_ידע(owner,fade)
+כן זכות_כלפי(keeper,insurance,insurer,fade)
+
+# 5(b) Both events came after the rug went back
+כן מסר(keeper,rug,owner,20250106)
+כן אבדן_או_נזק(tear,rug)
+כן אירע(tear,20250106)
+כן אחרי_ההחזרה(keeper,tear)
+כן התממש(tear,20250106)
+כן זכות_כלפי(keeper,payout,insurer,tear)
