@@ -1,0 +1,11 @@
+# Written by tools/cases.py from powers.facts. Change that file.
+סוג אדם = רות
+סוג גוף = אין
+סוג מועד = 2004122899, 1974112799, 1974112800, 2004122900
+סוג פריט = זוג
+
+# The old approval provision survives the change in the fine
+כן סיווג(זוג,תפילין)
+כן ביצע(רות,מכירה,זוג,2004122899)
+
+# General rulemaking includes two express marking methods for two product types

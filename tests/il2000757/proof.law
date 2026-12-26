@@ -1,0 +1,17 @@
+# Written by tools/cases.py from proof.facts. Change that file.
+סוג אדם = רות, טל
+סוג גוף = אין
+סוג מועד = 2024030100, 2024040200, 2024030200
+סוג פריט = קלף
+
+# Two distributors of the same unapproved mezuzah make no representation
+כן סיווג(קלף,מזוזה)
+כן ביצע(רות,הפצה,קלף,2024030100)
+כן ביצע(טל,הפצה,קלף,2024030100)
+לא הציג_ככשר(רות,הפצה,קלף,2024030100)
+לא הציג_ככשר(טל,הפצה,קלף,2024030100)
+כן כשר_לפי_דין_תורה(קלף,2024030100)
+
+# Later proof protects the defendant who supplied it on the particular charge
+כן הוכיח_כשרות_בשעת_המעשה(רות,הפצה,קלף,2024030100,2024040200)
+כן ביצע(רות,מכירה,קלף,2024030200)
