@@ -4,6 +4,8 @@ All the readings, expected answers and reviews here are the work of language mod
 
 ## First comparison with cases written from the text
 
+The [question numbers and outcomes](comparisons.md) show both answers for each difference, the answers to disputed questions, skips and failed attempts. Use the listed commits to recover the original records and rules.
+
 Each author had the text and commencement information. A different agent wrote the rules. A third encoded the questions without the answers or rule bodies. The table counts each numbered situation once. **Match** includes a question whose answer was meant to remain open and did. **Disputed** records the draft's choice as a regression only. **Gap** counts questions the translator could not express faithfully and two records too large for the engine to answer. A disputed question without an engine answer counts only as a gap. The snapshots identify the first comparison, before resolving discrepancies. Later tests and repairs do not improve these scores.
 
 | Title and scope | Cases | Match | Difference | Disputed | Gap | Comparison |

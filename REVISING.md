@@ -77,8 +77,9 @@ This is the third level. Work on a branch. `main` holds what was released, and `
    from the independent comparison.
 
 4. **Put the cases to the engine.** Have somebody who does not know the expected answers write the facts, with the second brief.
-   Move their `.facts` files from the scratch folder to `tests/ID/`. Run `python3 -B tools/cases.py LAW tests/ID/*.facts` to make the records
-   and compare the answers with `cases.md`. For each case left out, put one line `12: reason` in `tests/ID/skips.txt`, using its number.
+   Move their `.facts` files from the scratch folder to `tests/ID/`. [Keep the first comparison](#keeping-the-first-comparison)
+   when you run `python3 -B tools/cases.py LAW tests/ID/cases-*.facts` against `cases.md`.
+   For each case left out, put one line `12: reason` in `tests/ID/skips.txt`, using its number.
    Run `python3 -B tools/audit_cases.py ID` to check coverage and the generated files. Disputed answers count only as regression tests.
    A situation that cannot be written shows what the rules are missing. If you change the rules after you have seen the answers, say so in `REVIEW.md`:
    from then on the cases are tests and no longer evidence.
@@ -107,6 +108,25 @@ This is the third level. Work on a branch. `main` holds what was released, and `
    those of this law fail until the release.
 
 Stop and report if a law takes much more than its neighbours. A fault that you cannot repair is written down, with a situation in which it shows.
+
+## Keeping the first comparison
+
+Run `python3 -B tools/first_comparison.py --check inventory/comparisons.md` from this repository with full Git history.
+It checks the frozen files against [the table](inventory/pilot.md) at HEAD. Only the first run's log tells us what the
+engine actually said where it disagreed with an expectation. Later runs cannot replace it.
+
+For a new title keep a private `RUNS/ID/` folder. Before scoring save `git rev-parse HEAD` in `start`. If known,
+save just the lowercase SHA-256 of the executable used in `engine.sha256`. Save the first output of `cases.py`
+in `score.log`, including differences. Keep numbered cases separate from author tests. Commit the original records,
+contracts, manifests and skip reasons before repairs. Preserve any failed attempt in Git separately. Append the
+counts and snapshot to the table and commit it. Extend [the outcomes](inventory/comparisons.md) in a fresh file.
+
+```sh
+python3 -B tools/first_comparison.py --previous inventory/comparisons.md --logs RUNS > RUNS/new.md
+python3 -B tools/first_comparison.py --check RUNS/new.md
+```
+
+After both commands succeed, replace `inventory/comparisons.md` with the checked file. Keep the raw logs outside the repository.
 
 ## A release
 
