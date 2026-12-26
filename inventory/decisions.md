@@ -98,8 +98,8 @@ reviewed them.
 ## What the blind samples changed
 
 Claude received the supplied text, the draft rules, relevant amendment material and access to the engine.
-It had no author notes or expected answers. It chose difficult examples. Each author reproduced disagreements
-and ran the examples again after editing. The replay is an author check. Each sampled title remains a first
+It had no author notes or expected answers. It chose difficult examples. The editor for each title reproduced the disagreements
+and ran the examples again after editing. The replay checks the repair against the same expectations. Each sampled title remains a first
 approximation. No lawyer has checked these readings.
 
 A record can ask several questions. A rejected record supplied no answers. The last two columns count
@@ -114,6 +114,7 @@ These targeted examples cannot estimate accuracy across the lawbook.
 | [Economic policy, §§19–22 only](../tests/il2000337/REVIEW.md) | 28 | 8 | 50 | 25 | 12 |
 | [Tax set-off](../tests/il2001176/REVIEW.md) | 21 | 1 | 46 | 14 | 7 |
 | [Cross-Israel Highway](../tests/il2000700/REVIEW.md) | 25 | 1 | 62 | 22 | 4 |
+| [Mandatory tenders](../tests/il2000652/REVIEW.md) | 26 | 6 | 59 | 20 | 11 |
 
 In economic policy, 16 earlier differences cleared and nine persisted. Three other answers began to
 differ when the model stopped assuming an allocation. The [allocation checks](../tests/il2000337/allocation.facts)
@@ -124,6 +125,11 @@ the affected refund and dated balances to the revised model. Eight differences c
 difference concerned a request before the amendment. The highway replay kept the original records.
 Two remaining differences name the successor authority in 2005, one assumes conversion from permission,
 and one infers invalidity from missing panel data.
+
+The tenders replay resolved 14 differences. Six others became open and five more answers also
+became open. All eleven lacked a fact about the [effect of the regulation](../tests/il2000652/classification.facts).
+A separate run specifying a full exemption produced the eleven expected answers. The table keeps
+the original records for this comparison.
 
 For later drafts, carry forward the following questions.
 
