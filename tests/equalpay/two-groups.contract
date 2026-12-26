@@ -1,0 +1,8 @@
+define case1()
+  under "Employee in two groups told of one only" if not (מסר_מידע_שנתי(@חברה,@דוח_א,@שרה,@20230501))
+define case2()
+  under "Employee in two groups told of one only (2)" if נותר_להודיע_לעובד(@חברה,@דוח_א,@שרה,@20230501)
+define case3()
+  under "Both memberships covered in the correction, even though one ended after preparation" if מסר_מידע_שנתי(@חברה,@דוח_א,@שרה,@20230503)
+define case4()
+  under "Both memberships covered in the correction, even though one ended after preparation (2)" if not (נותר_להודיע_לעובד(@חברה,@דוח_א,@שרה,@20230503))

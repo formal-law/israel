@@ -1,0 +1,8 @@
+define case1()
+  under "An exact 12.5 percent gap in tenths, with the men's mean as reference" if אימות_פער_בקבוצה(@פנימי,@קבוצהא) and אימות_פער_בהיקף(@פנימי,@חלקית)
+define case2()
+  under "An exact 12.5 percent gap in tenths, with the men's mean as reference (2)" if פערי_היקפים(@פנימי) and עקביות_הפערים(@פנימי)
+define case3()
+  under "Equal size, reversed direction in group and wrong size by extent" if not (דיווח_פער_בקבוצה(@שגוי,@קבוצהא) or דיווח_פער_בהיקף(@שגוי,@חלקית))
+define case4()
+  under "A required measurement is absent" if across some record (דיווח_פער_בקבוצה(@אחר,@קבוצהב)) and across some record (not (דיווח_פער_בקבוצה(@אחר,@קבוצהב)))

@@ -1,0 +1,2 @@
+define case1()
+  under "Woman replaces man in the same job" if not (זכאות_להשוואה(@משרת_שרה,@משרת_דן,@20230301))

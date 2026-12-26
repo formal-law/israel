@@ -1,0 +1,8 @@
+define case1()
+  under "2,6 Police pay sale proceeds to a stranger" if אצל_המשטרה(@כסף,@19740101)
+define case2()
+  under "2,6 Police pay sale proceeds to a stranger (2)" if not (אצל_המשטרה(@כסף,@19740103))
+define case3()
+  under "2,6 Police pay sale proceeds to a stranger (3)" if not (חייב_להחזיר_לבעלים(@אבי,@כסף,@דנה,@19740103))
+define case4()
+  under "2,6 Police pay sale proceeds to a stranger (4)" if not (רשאי_למסור_למשטרה(@אבי,@כסף,@19740103))

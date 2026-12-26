@@ -1,0 +1,4 @@
+define case1()
+  under "Group membership is evaluated on the date of preparation" if שייך_בעת_עריכה(@ראשון,@שרה,@קבוצהא) and שייך_בעת_עריכה(@שני,@שרה,@קבוצהב) and שייך_בעת_עריכה(@שלישי,@שרה,@קבוצהא)
+define case2()
+  under "Group membership is evaluated on the date of preparation (2)" if not (שייך_בעת_עריכה(@ראשון,@שרה,@קבוצהב) or שייך_בעת_עריכה(@שני,@שרה,@קבוצהא) or שייך_בעת_עריכה(@שלישי,@שרה,@קבוצהב))

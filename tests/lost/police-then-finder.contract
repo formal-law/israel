@@ -1,0 +1,8 @@
+define case1()
+  under "2,6 A stranger later hands the dog back to the finder" if not (רשאי_למכור(@אבי,@א,@19740102))
+define case2()
+  under "2,6 A stranger later hands the dog back to the finder (2)" if רשאי_למכור(@אבי,@א,@19740103)
+define case3()
+  under "2,6 A stranger later hands the dog back to the finder (3)" if not (רשאי_למסור_למשטרה(@אבי,@כלב,@19740102))
+define case4()
+  under "2,6 A stranger later hands the dog back to the finder (4)" if רשאי_למסור_למשטרה(@אבי,@כלב,@19740103)

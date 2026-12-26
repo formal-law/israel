@@ -25,7 +25,9 @@ open findings. Enter symmetric findings once in either order.
 * §§1–3, 14. The purpose adds no intent test. Each assignment fixes
   worker, employer, job, place and state unit from first through last
   day. Use a new ID on transfer or rehire. Use one job ID for identical
-  work. Equal weight is a judgment on §3's nonexclusive factors.
+  work. Read “employed” to require overlapping employment. Comparison
+  with a predecessor remains arguable. Equal weight is a judgment on
+  §3's nonexclusive factors.
   A state place is a ministry under Civil Service (Appointments) §1.
   List each designation by joint order, with approval, adoption and
   repeal. A group of units must be within one ministry. Use two IDs if
@@ -35,7 +37,7 @@ open findings. Enter symmetric findings once in either order.
   workers. Include zero for no payment. Supply unpriced differences and
   include indirect remuneration. Missing sex or benefit form leaves
   that test open. Birth and parenting benefits are disregarded even in
-  taxable reporting. Separate entitlement, justification, breach and
+  reporting. Separate entitlement, justification, breach and
   burden of proof. Supply the finding that a ground requires this
   differential separately from any allegation. It covers the full gap
   unless limited by a directional maximum per unit. A positive cap needs
@@ -47,9 +49,10 @@ open findings. Enter symmetric findings once in either order.
   circumstances matter separately. Treat a court appointment as operative
   even if authorization is doubtful. Completion ends the expert's remit.
   Fee powers continue during the suit unless the appointment is annulled
-  from inception. Treasury payment needs special circumstances and
-  recorded reasons. We read §5(c) to require consultation and Finance
-  consent for a fee ceiling.
+  from inception. Treasury payment needs special circumstances on decision
+  day. Reasons for funding the appointment may already be on file. They
+  last until withdrawal. We read §5(c) to require consultation and
+  Finance consent for a fee ceiling.
 * §§7, 7A, 8. Split demands into severable items. Delivery applies to
   its own demand. Check five years per supplied accrual date, inclusive
   anniversary, no tolling. The whole suit is timely only if all dates
@@ -58,7 +61,9 @@ open findings. Enter symmetric findings once in either order.
   A stay excludes delay compensation from judgment through appeal
   decision inclusive. The last argument sets the assessment date.
   A contrary appellate direction takes effect on decision and is taken
-  to cover the interval. No compensation amount is computed.
+  to cover the interval. Give separate judgment IDs to severable awards
+  with different stays. Early lifting of an order and compensation amounts
+  are outside this reading of §8(c), which specifies a stay until decision.
 * §§9–10, 12. Standing is distinct from timeliness. Consent to file runs
   from grant to expiry or withdrawal, end date excluded. List representative
   unions under the Collective Agreements Act. A member's union needs
@@ -84,35 +89,45 @@ open findings. Enter symmetric findings once in either order.
   an actual order from 1 June 2022. Read its number as an inclusive lower
   bound through 518. §§6A and 6B(h) identify powers to change schedules.
   Later changes need their texts.
-* §6B(a)–(e). Require §2(2) tax for wages and other remuneration.
+* §6B(a)–(e). We read the §2(2) tax proviso as qualifying the added
+  “other remuneration”. Applying it to ordinary salary too is possible.
   Supply trade-secret status under Commercial Torts §5 and the national
-  security judgment. Inventory all information, including combinations
-  permitting identification. Give employer, payroll year, distinct
-  group IDs per payroll and distinct internal and public report IDs.
-* §6B(c). Only internal preparation triggers notice. Enter first delivery
-  under the internal report ID and worker. For a correction, link a fresh
-  document ID to the original via `הודעה_לפי_דוח`. Enter receipt, one
-  group, types and one gap or no-comparison marker. Keep other-law and
-  proximity findings with the original. §7 restrictions are separate.
-  A valid correction ends the duty on receipt, preserving the failed
-  delivery. A second preparation denotes an independent internal report.
-* §6B(d). Record general release and website posting separately in either
-  order after preparation. If a web post also constitutes public release,
-  record both that day. Same-day delivery or publication satisfies “with”
-  preparation. For later performance supply a proximity finding. Annual
-  completion tests both reports within the year. Promptness and individual
-  notices are separate.
-* Schedules 2 and 3. Enter measured averages and gaps on the statutory
-  wage basis. No gap denominator is specified. Supply all groups and
+  security judgment. Inventory all information and combinations permitting
+  identification. Give employer, payroll year, distinct group IDs per
+  payroll and distinct internal and public report IDs. The link from
+  public to internal or an express designation identifies a public draft.
+  Forwarding an internal report later preserves its original character.
+* §6B(c). Internal preparation triggers notice. Supply initial memberships,
+  joins and exits. For each worker use the groups at preparation, including
+  multiple posts. Enter receipt, types and one gap or no-comparison marker
+  per group. Use the report ID for first delivery. Link a correction to
+  the original via `הודעה_לפי_דוח`. Keep other-law and proximity findings
+  with the original. §7 restrictions are separate. Valid delivery counts
+  once for that worker, employer and payroll year across versions with
+  identical required information. Changed details need fresh notice.
+* §6B(d). Public posting on the employer's website suffices. Private
+  uploads do not count. With no website record the general release.
+  Same-day performance satisfies “with” preparation. For later delivery
+  or publication supply a proximity finding. The annual check uses a
+  single calendar year. Publication just after year end can still be
+  prompt and satisfy `הושלמו_דוחות_לשנת_שכר` for eventual completion.
+  Whether that also satisfies “once a year” deserves review.
+* Schedules 2 and 3. Enter measured averages and absolute gaps on the
+  statutory wage basis. If directions are given, identify the lower-paid
+  sex consistently in reports and notices. Omitted directions permit only
+  magnitude checks. The statute specifies no gap denominator. To recompute
+  a gap supply the reference wage used and both sex means for that cell.
+  Otherwise the reported figure is a measurement. List all groups and
   employment extents across workplaces. Use one value per cell and a
-  separate extent per fraction. Assume two partitions into nonempty cells.
-  The overall mean must lie strictly between the extremes of a partition
-  with unequal exact means. A constant partition fixes it. This check
-  cannot verify payroll weights or account for overlapping groups.
+  separate extent per fraction. The overall mean lies strictly between
+  unequal extremes of any partition. A constant partition fixes it.
+  This assumes both partitions cover the same pay observations once.
+  It cannot verify weights or detect double counting across posts.
 * Supply counts for both sexes. Below-average and contractual minimum-wage
   supplement rates use within-sex denominators. Schedule 2(5) also checks
-  recipients of that sex against all workers. This merits review. Only
-  whole percentages are supported. Confirm any rounding to nearest,
+  recipients of that sex against all workers. This merits review. Use
+  whole percentages or set `סולם_האחוזים` to 1000 for tenths or 10000
+  for hundredths throughout the record. Confirm any rounding to nearest,
   half up. Mark unavailable comparisons for a single-sex workforce, group
   or extent. A blank alone is insufficient. A zero code requires a known
   convention. An absent sex has zero workers in each subset, even without
@@ -161,9 +176,14 @@ union. Two large exploratory reports exceeded the engine's limit of 16
 Boolean parameters per query. Narrower versions reproduced the relevant
 results. Large records with unresolved reporting duties may hit this limit.
 
-The third reading prompted 11 records covering the cap, means, missing
-comparisons, zero subsets, union evidence, notice contents, corrections,
-document identity and publication sequence. The correction example now
-uses an explicit link instead of inferring a shared source from repeated
-figures. For the eight-month delay the draft still finds eventual annual
-completion, with a separate negative result on promptness.
+The third reading prompted 11 records on caps, means, missing comparisons,
+zero subsets, union evidence, notices and publication sequence. An
+eight-month delay can still permit completion within the year and fail
+the separate promptness test.
+
+After the fourth reading we revised two unnumbered expectations. A public
+website post is itself publication and ordinary salary can qualify without
+tax. Two earlier notice controls now use different reported gaps to preserve
+the distinction between a corrected report and repeated information. Added
+checks cover forwarding, multiple posts, transfers, prior reasons, unchanged
+notices, calendar boundaries, gap direction, averages and fractional rates.

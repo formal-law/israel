@@ -1,0 +1,8 @@
+define case1()
+  under "Ordinary salary with no tax finding" if גמול_לעניין_החוק(@משכורת)
+define case2()
+  under "Ordinary salary with no tax finding (2)" if שכר_לדיווח(@משכורת)
+define case3()
+  under "Tax status controls the added benefit" if שכר_לדיווח(@רכב) and גמול_לעניין_החוק(@טלפון)
+define case4()
+  under "Tax status controls the added benefit (2)" if not (שכר_לדיווח(@טלפון))

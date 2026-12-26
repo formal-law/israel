@@ -1,0 +1,4 @@
+define case1()
+  under "One out of eight and one out of sixteen, using hundredths of one percent" if שיעור_מתחת_לממוצע(@ראשון,@אישה) and שיעור_השלמה(@ראשון,@אישה) and שיעור_השלמה_מכלל_העובדים(@ראשון,@אישה)
+define case2()
+  under "Wrong scale on the same workforce" if not (שיעור_מתחת_לממוצע(@שני,@אישה) or שיעור_השלמה(@שני,@אישה) or שיעור_השלמה_מכלל_העובדים(@שני,@אישה))

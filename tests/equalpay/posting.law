@@ -36,6 +36,11 @@
 לא חובת_דיווח_שכר(acme,תקציב_33א,20230502)
 כן של_המעסיק(int,acme,2022)
 כן של_המעסיק(pub,acme,2022)
+# Both reports give exact percentages for a mixed workforce. Proximity is unresolved.
+לא עיגול_לשלם_מקובל(int)
+לא עיגול_לשלם_מקובל(pub)
+לא אפס_מסמן_היעדר_בסיס(int)
+לא אפס_מסמן_היעדר_בסיס(pub)
 כן נערך(int,20230501)
 כן נסמך_על(pub,int)
 כן קבוצה_במקום(acme,2022,g1)

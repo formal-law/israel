@@ -1,0 +1,6 @@
+define case1()
+  under "Website publication only" if דוח_פומבי_פורסם(@חברה,@דוח_ב,@20230501)
+define case2()
+  under "Website publication only (2)" if עמד_בדיווח_השנתי(@חברה,@2022,@20230501)
+define case3()
+  under "Website publication only (3)" if not (נותר_לפרסם_באתר(@חברה,@2022,@20230501))

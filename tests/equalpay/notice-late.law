@@ -1,6 +1,6 @@
 # Written by tools/cases.py from notice-late.facts. Change that file.
 סוג אדם = dana
-סוג אחוז = 10
+סוג אחוז = 10, 15
 סוג דוח = int, int2
 סוג דרישה = אין
 סוג היקף = אין
@@ -47,7 +47,7 @@
 כן פירוט_סוגים(int,g1,משרות)
 כן פירוט_סוגים(int2,g1,משרות)
 כן פער_באחוזים_בקבוצה(int,g1,10)
-כן פער_באחוזים_בקבוצה(int2,g1,10)
+כן פער_באחוזים_בקבוצה(int2,g1,15)
 לא הודעה_מפרה_דין_אחר(int,dana)
 לא הודעה_מפרה_דין_אחר(int2,dana)
 כן הודיע_על_קבוצה(int,dana,g1)
@@ -55,8 +55,8 @@
 כן הודיע_על_פער(int,dana,g1,10)
 כן הודיע_על_קבוצה(int2,dana,g1)
 כן הודיע_על_סוגים(int2,dana,g1,משרות)
-כן הודיע_על_פער(int2,dana,g1,10)
+כן הודיע_על_פער(int2,dana,g1,15)
 כן מסר_הודעה(int2,dana,20230501)
 כן מסר_הודעה(int,dana,20230502)
 
-# Earlier delivery for a different internal report does not discharge this one
+# Earlier delivery for a report with a different gap does not discharge this one

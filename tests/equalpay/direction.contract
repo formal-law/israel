@@ -1,0 +1,8 @@
+define case1()
+  under "Public and internal reports state the same size but opposite directions" if נתוני_תוספת_שלישית(@פנימי) and נתוני_תוספת_שלישית(@פומבי)
+define case2()
+  under "Public and internal reports state the same size but opposite directions (2)" if not (תואם_לדוח_הפנימי(@פומבי,@פנימי))
+define case3()
+  under "Same check on a worker's notice and the correction" if not (הודעה_תואמת_לפער(@פנימי,@פנימי,@שרה,@תכנון))
+define case4()
+  under "Same check on a worker's notice and the correction (2)" if הודעה_תואמת_לפער(@תיקון,@פנימי,@שרה,@תכנון)

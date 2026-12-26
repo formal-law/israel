@@ -1,0 +1,8 @@
+define case1()
+  under "Treasury reasons recorded day before" if רשאי_לחייב_את_האוצר(@מינוי_א,@20230601)
+define case2()
+  under "Treasury reasons recorded day before (2)" if רשאי_לחייב_את_האוצר(@מינוי_א,@20230602)
+define case3()
+  under "No backward use, withdrawal and renewal" if not (רשאי_לחייב_את_האוצר(@מינוי_א,@20230531) or רשאי_לחייב_את_האוצר(@מינוי_א,@20230603))
+define case4()
+  under "No backward use, withdrawal and renewal (2)" if רשאי_לחייב_את_האוצר(@מינוי_א,@20230604)
