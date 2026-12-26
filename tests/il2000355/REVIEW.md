@@ -46,7 +46,9 @@ in common money units and totals per component and day. Give each receipt its ow
   days or invent monthly trips from deemed absence.
 - §§10–13. Difference enforcement compares the gross allowance and award while principal
   remains uncollected. Report direct receipts even if valid difference collection exempts
-  them from deduction. Track partial deductions on the same receipt. The labour court
+  them from deduction. The [notice duty](direct.facts) stays open until the recipient
+  reports that receipt. A late report ends the outstanding duty and leaves the §17(c)
+  deadline measured from receipt. Track partial deductions on the same receipt. The labour court
   hears recovery or payment claims, with clarification left to the issuing forum.
 - §§14–16, 18. Distinguish principal, interest, collection costs and fees, and list only
   institution-administered amounts due. Authorise set-off up to the lesser relevant amount.

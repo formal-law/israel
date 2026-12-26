@@ -15,6 +15,10 @@ The register dates publication of the parent to 9 July 1992. §10 gives 1 Januar
 - §§6C–8. §6C is repealed and has no operative citation. [Projects](projects.facts) tests all-or-nothing area eligibility, an unstarted purchase, later repayment, security construction and ministerial approvals. §6D lists six loan amounts. It supplies no grant amount. The effect of §6D(e) remains unresolved because §6B(c) is absent. The schedule was deleted. §§7A and 7B preserve powers and interpretation without recreating its entries.
 - The dated controls replace the earlier snapshot examples. Each loan identifies one proposed portion or draw with one lender. Closed tables enumerate events, documentary links, official figures and classifications completely for the questions asked. Other qualifications and disputed facts can be open. Dates use the shared Gregorian calendar without holiday adjustments. Same-day publication order needs evidence. Other same-day steps assume the order indicated by the acts.
 
+## Follow-up on §§5A(f) and 5B(c)
+
+The first records tested dates of filing and receipt as if they also answered whether action remained due. [Pending decisions](pending.facts) reproduces the follow-up sample. Its two next-day answers changed. Filing at the lending bank and receipt of the appeal still start independent 60 and 30 day periods. At the end of each day the decision duty remains until performance, even past the deadline. A late decision ends the outstanding duty while preserving the missed deadline. A missing appeal notice in a decision remains a separate defect. No new decision or fresh deadline is inferred.
+
 ## Questions for review
 
 1. §4A(c) twice points to (a). If the minister only files the annual report, must the committee apply the ministerial estimate? Publication uses the specific notice and amount in (b). A literal report trigger changes the 2025 example. Check the enacted cross-references before transferring this treatment.
