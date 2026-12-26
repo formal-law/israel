@@ -1,0 +1,4 @@
+define case1()
+  under "63 May the judge choose a fine under §24(b) for this breach?" if חלופת_קנס_לפי_24ב(@עומר63,@מעשה63,@מקום63,@20250901)
+define case2()
+  under "64 May the judge choose a fine under §24(b) for Omer's conduct?" if not (חלופת_קנס_לפי_24ב(@עומר64,@מעשה64,@מקום64,@20250901))

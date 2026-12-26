@@ -1,0 +1,34 @@
+# Written by tools/cases.py from cases-005-006.facts. Change that file.
+סוג אדם = רינה5, רינה6
+סוג ארגון = אין
+סוג הכרזה = אין
+סוג חודשי_מאסר = 0
+סוג חפץ = ממס5, ממס6
+סוג מועד = 202506021200, 202506102359, 202506101200, 202506111200
+סוג מספר = 0
+סוג מעשה = אין
+סוג מקום = אין
+סוג סגירה = אין
+סוג פעולה = אין
+סוג פריט_לבוש = אין
+סוג צו = צו5, צו6
+סוג רשות = אין
+סוג שטח = אין
+סוג תאריך = 20240101
+
+# 5
+# The two drums form one lot. Completion requires both to move.
+# Unspecified times use noon. The day ends at 23:59.
+# No court proceeding for noncompliance is stated.
+כן ניתן_צו(צו5,רינה5,ממס5,202506021200)
+כן לפי_תקנות_22ב_א_2(צו5)
+כן מועד_אחרון_בצו(צו5,202506102359)
+משתנה הושלם_ביצוע_הצו(צו5,רינה5,202506101200) = הושלם5
+
+# 6
+# The two drums form one lot. Completion requires both to move.
+# Unspecified times use noon. The day ends at 23:59.
+# No court proceeding for noncompliance is stated.
+# The carrier promised delivery on 10 June. The order fixed no deadline.
+כן ניתן_צו(צו6,רינה6,ממס6,202506021200)
+כן לפי_תקנות_22ב_א_2(צו6)

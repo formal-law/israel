@@ -1,0 +1,4 @@
+define case1()
+  under "45 Did Eyal commit the offence in §24(b)(2) on 12 May?" if not (עבירה_לפי_24ב2(@אייל45,@מעשה45,@מקום45,@20250512))
+define case2()
+  under "46 Did Eyal commit the offence in §24(b)(2) on 13 May?" if עבירה_לפי_24ב2(@אייל46,@מעשה46,@מקום46,@20250513)

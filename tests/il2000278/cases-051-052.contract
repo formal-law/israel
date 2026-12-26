@@ -1,0 +1,4 @@
+define case1()
+  under "51 Did the gatekeeper commit the offence in §24(b)(3)?" if עבירה_לפי_24ב3(@שומר51,@מעשה51,@מקום51,@20250616)
+define case2()
+  under "52 Did the gatekeeper commit the offence in §24(b)(3)?" if not (עבירה_לפי_24ב3(@שומר52,@מעשה52,@מקום52,@20250616))

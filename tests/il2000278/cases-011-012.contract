@@ -1,0 +1,4 @@
+define case1()
+  under "11 May the court order sale of the solvent on 2 June?" if רשאי_לצוות_על_מכירת_החומר(@ליאור11,@צו_ממס11,@ממס11,@20250602)
+define case2()
+  under "12 May the court order sale of the solvent on 2 June?" if not (רשאי_לצוות_על_מכירת_החומר(@ליאור12,@צו_ממס12,@ממס12,@20250602))

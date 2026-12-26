@@ -1,0 +1,15 @@
+# 63
+# An unnamed area locates the conduct.
+כן מעשה_בשטח(עומר63,מעשה63,מקום63,20250901)
+כן עבר_על_דין(עומר63,מעשה63,הוראה_לפי_הדינים)
+# Only the act date is relevant. An active declaration is represented as starting on that date.
+משתנה תחילת_תוקף_לפי_9ג(תקופה63,מקום63,20250901) = הייתה_הכרזה63
+? חלופת_קנס_לפי_24ב(@עומר63,@מעשה63,@מקום63,@20250901)
+
+# 64
+# An unnamed area locates the conduct.
+כן מעשה_בשטח(עומר64,מעשה64,מקום64,20250901)
+# Omer complied with all directions.
+# Only the act date is relevant. An active declaration is represented as starting on that date.
+משתנה תחילת_תוקף_לפי_9ג(תקופה64,מקום64,20250901) = הייתה_הכרזה64
+? חלופת_קנס_לפי_24ב(@עומר64,@מעשה64,@מקום64,@20250901)

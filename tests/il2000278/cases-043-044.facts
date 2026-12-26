@@ -1,0 +1,13 @@
+# 43
+# An unnamed area locates the conduct.
+כן מעשה_בשטח(תמר43,מעשה43,מקום43,20250506)
+# The insignia was inside the closed bag.
+לא הוסמך_לענוד(תמר43,מעשה43,סמל43)
+? עבירה_לפי_24ב2(@תמר43,@מעשה43,@מקום43,@20250506)
+
+# 44
+# An unnamed area locates the conduct.
+כן מעשה_בשטח(תמר44,מעשה44,מקום44,20250506)
+כן ענד_סימן_היכר_של_הגא(תמר44,מעשה44,סמל44)
+# Authorization to wear the insignia is unknown.
+? עבירה_לפי_24ב2(@תמר44,@מעשה44,@מקום44,@20250506)

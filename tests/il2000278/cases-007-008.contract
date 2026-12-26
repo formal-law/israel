@@ -1,0 +1,4 @@
+define case1()
+  under "7 May the court also order a contractor to secure the cylinders at Eli's expense on terms the judge sets?" if רשאי_לצוות_על_ביצוע_במקום_הנשפט_ועל_חשבונו(@אלי7,@צו7,@בלונים7,@20250818) and רשאי_לקבוע_תנאי_אכיפה(@אלי7,@צו7,@בלונים7,@20250818)
+define case2()
+  under "8 May the court also order a contractor to secure the cylinders at Ruth's expense solely because she owns the yard?" if not (רשאי_לצוות_על_ביצוע_במקום_הנשפט_ועל_חשבונו(@רות8,@צו8,@בלונים8,@20250818))

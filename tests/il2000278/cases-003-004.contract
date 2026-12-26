@@ -1,0 +1,4 @@
+define case1()
+  under "3 May the court order someone else to finish the move at Rina's expense on 11 June?" if רשאי_לצוות_על_ביצוע_במקום_הנשפט_ועל_חשבונו(@רינה3,@צו3,@ממס3,@202506111200)
+define case2()
+  under "4 May the court order substitute performance at Rina's expense on 11 June?" if not (רשאי_לצוות_על_ביצוע_במקום_הנשפט_ועל_חשבונו(@רינה4,@צו4,@ממס4,@202506111200))

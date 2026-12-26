@@ -1,0 +1,4 @@
+define case1()
+  under "17 May the judge also close the south factory's packing room until the order is performed?" if not (רשאי_לסגור_חלק(@מאיה17,@צו17,@שרף17,@דרום17,@חדר_אריזה17,@20250505))
+define case2()
+  under "18 May the judge also close the south factory's packing room until the order is performed?" if רשאי_לסגור_חלק(@מאיה18,@צו18,@שרף18,@דרום18,@חדר_אריזה18,@20250505)

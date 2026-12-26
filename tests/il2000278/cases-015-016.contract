@@ -1,0 +1,4 @@
+define case1()
+  under "15 May the judge also close the entire factory until the order is performed?" if רשאי_לסגור_מפעל(@מאיה15,@צו15,@שרף15,@מפעל15,@20250505)
+define case2()
+  under "16 May the judge also close the entire factory until the order is performed?" if not (רשאי_לסגור_מפעל(@מאיה16,@צו16,@שרף16,@מפעל16,@20250505))

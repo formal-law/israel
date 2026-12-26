@@ -1,0 +1,2 @@
+define case1()
+  under "13 (disputed) Does §22C still allow the court to order sale of the solvent on 2 June?" if not (רשאי_לצוות_על_מכירת_החומר(@ליאור13,@צו_ממס13,@ממס13,@20250602))

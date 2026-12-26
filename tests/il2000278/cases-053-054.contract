@@ -1,0 +1,4 @@
+define case1()
+  under "53 Is Ron's obstruction covered by §24(b)(3)?" if עבירה_לפי_24ב3(@רון53,@מעשה53,@מקום53,@20250623)
+define case2()
+  under "54 Is Ron's obstruction covered by §24(b)(3)?" if not (עבירה_לפי_24ב3(@רון54,@מעשה54,@מקום54,@20250623))

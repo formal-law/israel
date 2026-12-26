@@ -1,0 +1,4 @@
+define case1()
+  under "43 Did Tamar commit the offence in §24(b)(2)?" if not (עבירה_לפי_24ב2(@תמר43,@מעשה43,@מקום43,@20250506))
+define case2()
+  under "44 Did Tamar commit the offence in §24(b)(2)?" if across some record (עבירה_לפי_24ב2(@תמר44,@מעשה44,@מקום44,@20250506)) and across some record (not (עבירה_לפי_24ב2(@תמר44,@מעשה44,@מקום44,@20250506)))

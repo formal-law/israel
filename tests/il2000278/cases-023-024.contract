@@ -1,0 +1,4 @@
+define case1()
+  under "23 Does that closure still authorize keeping the plant shut on 12 March?" if בתוך_תקופת_הסגירה(@החלטה23,@20250312)
+define case2()
+  under "24 Does that closure still authorize keeping the plant shut on 12 March?" if not (בתוך_תקופת_הסגירה(@החלטה24,@20250312))

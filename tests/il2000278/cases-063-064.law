@@ -1,0 +1,31 @@
+# Written by tools/cases.py from cases-063-064.facts. Change that file.
+סוג אדם = עומר63, עומר64
+סוג ארגון = אין
+סוג הכרזה = תקופה63, תקופה64
+סוג חודשי_מאסר = 0
+סוג חפץ = אין
+סוג מועד = 20250901
+סוג מספר = 0
+סוג מעשה = מעשה63, מעשה64
+סוג מקום = אין
+סוג סגירה = אין
+סוג פעולה = אין
+סוג פריט_לבוש = אין
+סוג צו = אין
+סוג רשות = אין
+סוג שטח = מקום63, מקום64
+סוג תאריך = 20240101
+
+# 63
+# An unnamed area locates the conduct.
+כן מעשה_בשטח(עומר63,מעשה63,מקום63,20250901)
+כן עבר_על_דין(עומר63,מעשה63,הוראה_לפי_הדינים)
+# Only the act date is relevant. An active declaration is represented as starting on that date.
+משתנה תחילת_תוקף_לפי_9ג(תקופה63,מקום63,20250901) = הייתה_הכרזה63
+
+# 64
+# An unnamed area locates the conduct.
+כן מעשה_בשטח(עומר64,מעשה64,מקום64,20250901)
+# Omer complied with all directions.
+# Only the act date is relevant. An active declaration is represented as starting on that date.
+משתנה תחילת_תוקף_לפי_9ג(תקופה64,מקום64,20250901) = הייתה_הכרזה64

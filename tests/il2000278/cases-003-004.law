@@ -1,0 +1,34 @@
+# Written by tools/cases.py from cases-003-004.facts. Change that file.
+סוג אדם = רינה3, רינה4
+סוג ארגון = אין
+סוג הכרזה = אין
+סוג חודשי_מאסר = 0
+סוג חפץ = ממס3, ממס4
+סוג מועד = 202506021200, 202506102359, 202506111200, 202506101200
+סוג מספר = 0
+סוג מעשה = אין
+סוג מקום = אין
+סוג סגירה = אין
+סוג פעולה = אין
+סוג פריט_לבוש = אין
+סוג צו = צו3, צו4
+סוג רשות = אין
+סוג שטח = אין
+סוג תאריך = 20240101
+
+# 3
+# The two drums form one lot. Completion requires both to move.
+# Unspecified times use noon. The day ends at 23:59.
+# No court proceeding for noncompliance is stated.
+כן ניתן_צו(צו3,רינה3,ממס3,202506021200)
+כן לפי_תקנות_22ב_א_2(צו3)
+כן מועד_אחרון_בצו(צו3,202506102359)
+
+# 4
+# The two drums form one lot. Completion requires both to move.
+# Unspecified times use noon. The day ends at 23:59.
+# No court proceeding for noncompliance is stated.
+כן ניתן_צו(צו4,רינה4,ממס4,202506021200)
+כן לפי_תקנות_22ב_א_2(צו4)
+כן מועד_אחרון_בצו(צו4,202506102359)
+כן הושלם_ביצוע_הצו(צו4,רינה4,202506101200)

@@ -1,0 +1,3 @@
+14: The interface has no predicate for a power to order destruction of the solvent.
+22: There is no query about an obligation to close all or part of a plant. The closure predicates ask only about permission.
+28: The interface cannot determine whether the authority has its own power under §22B(a)(3). It addresses only preservation of an existing power.

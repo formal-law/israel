@@ -1,0 +1,4 @@
+define case1()
+  under "33 Is this disobedience covered by §24(b)(1)?" if עבירה_לפי_24ב1(@נועה33,@מעשה33,@מקום33,@20250714)
+define case2()
+  under "34 Is this disobedience covered by §24(b)(1)?" if not (עבירה_לפי_24ב1(@נועה34,@מעשה34,@מקום34,@20250714))

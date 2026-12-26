@@ -1,0 +1,4 @@
+define case1()
+  under "61 Does §24(b) provide for one year's imprisonment or a fine for this breach?" if חודשי_מאסר_או_קנס(@עומר61,@מעשה61,@מקום61,@20250901,@12)
+define case2()
+  under "62 Does §24(b) provide for one year's imprisonment or a fine for this breach?" if across some record (חודשי_מאסר_או_קנס(@עומר62,@מעשה62,@מקום62,@20250901,@12)) and across some record (not (חודשי_מאסר_או_קנס(@עומר62,@מעשה62,@מקום62,@20250901,@12)))

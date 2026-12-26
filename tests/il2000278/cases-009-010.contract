@@ -1,0 +1,4 @@
+define case1()
+  under "9 May the court order a contractor to prepare the missing report at Eli's expense under §22C?" if not (רשאי_לצוות_על_ביצוע_במקום_הנשפט_ועל_חשבונו(@אלי9,@צו9,@בלונים9,@20250818))
+define case2()
+  under "10 May the court order a contractor to secure the cylinders at Eli's expense without first imposing a punishment?" if רשאי_לצוות_על_ביצוע_במקום_הנשפט_ועל_חשבונו(@אלי10,@צו10,@בלונים10,@20250818)

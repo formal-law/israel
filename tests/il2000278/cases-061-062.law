@@ -1,0 +1,31 @@
+# Written by tools/cases.py from cases-061-062.facts. Change that file.
+סוג אדם = עומר61, עומר62
+סוג ארגון = אין
+סוג הכרזה = תקופה61, תקופה62
+סוג חודשי_מאסר = 12
+סוג חפץ = אין
+סוג מועד = 20250901
+סוג מספר = 0
+סוג מעשה = מעשה61, מעשה62
+סוג מקום = אין
+סוג סגירה = אין
+סוג פעולה = אין
+סוג פריט_לבוש = אין
+סוג צו = אין
+סוג רשות = אין
+סוג שטח = מקום61, מקום62
+סוג תאריך = 20240101
+
+# 61
+# An unnamed area locates the conduct.
+כן מעשה_בשטח(עומר61,מעשה61,מקום61,20250901)
+כן עבר_על_דין(עומר61,מעשה61,הוראה_לפי_הדינים)
+# Only the act date is relevant. An active declaration is represented as starting on that date.
+כן תחילת_תוקף_לפי_9ג(תקופה61,מקום61,20250901)
+
+# 62
+# An unnamed area locates the conduct.
+כן מעשה_בשטח(עומר62,מעשה62,מקום62,20250901)
+כן עבר_על_דין(עומר62,מעשה62,הוראה_לפי_הדינים)
+# Only the act date is relevant. An active declaration is represented as starting on that date.
+משתנה תחילת_תוקף_לפי_9ג(תקופה62,מקום62,20250901) = הייתה_הכרזה62

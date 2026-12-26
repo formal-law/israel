@@ -1,0 +1,2 @@
+define case1()
+  under "27 Does the authority retain its power to execute the move on 4 February during the special situation?" if אין_גריעה_מסמכות_לפי_22ב_א_3(@טל27,@צו27,@גז27,@20250204)

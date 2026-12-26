@@ -1,0 +1,4 @@
+define case1()
+  under "35 Is Amir's own use of the first shelter covered by §24(b)(1)?" if עבירה_לפי_24ב1(@אמיר35,@שימוש35,@מקום35,@20250804)
+define case2()
+  under "36 Is Amir's handover of the second shelter covered by §24(b)(1)?" if not (עבירה_לפי_24ב1(@אמיר36,@מסירה36,@מקום36,@20250804))

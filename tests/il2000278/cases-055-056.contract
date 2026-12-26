@@ -1,0 +1,4 @@
+define case1()
+  under "55 Is the applicable prison term under §24(b) one year, with a fine as the alternative?" if חודשי_מאסר_או_קנס(@אילן55,@מעשה55,@עכו55,@20251104,@12)
+define case2()
+  under "56 Is the applicable prison term under §24(b) one year, with a fine as the alternative?" if not (חודשי_מאסר_או_קנס(@אילן56,@מעשה56,@עכו56,@20251105,@12))

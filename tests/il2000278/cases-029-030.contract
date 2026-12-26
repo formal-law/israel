@@ -1,0 +1,4 @@
+define case1()
+  under "29 Does Dana's disobedience fall under §24(b)(1)?" if עבירה_לפי_24ב1(@דנה29,@מעשה29,@מקום29,@20250611)
+define case2()
+  under "30 Does Dana's disobedience fall under §24(b)(1)?" if not (עבירה_לפי_24ב1(@דנה30,@מעשה30,@מקום30,@20250611))

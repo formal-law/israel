@@ -1,0 +1,4 @@
+define case1()
+  under "19 May the court also close the plant's dispatch wing until the paint is sold?" if רשאי_לסגור_חלק(@אדם19,@צו19,@צבע19,@מפעל19,@אגף_משלוח19,@20250406)
+define case2()
+  under "20 May the court also close the plant's dispatch wing until the paint is sold?" if not (רשאי_לסגור_חלק(@אדם20,@צו20,@צבע20,@מפעל20,@אגף_משלוח20,@20250406))

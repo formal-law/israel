@@ -1,0 +1,4 @@
+define case1()
+  under "31 Is this conduct covered by §24(b)(1)?" if עבירה_לפי_24ב1(@גיל31,@מעשה31,@מקום31,@20250707)
+define case2()
+  under "32 Is this conduct covered by §24(b)(1)?" if not (עבירה_לפי_24ב1(@גיל32,@מעשה32,@מקום32,@20250707))

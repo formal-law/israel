@@ -1,0 +1,2 @@
+define case1()
+  under "58 Is three months' imprisonment or a fine the applicable penalty under §24(b)?" if not (חודשי_מאסר_או_קנס(@אילן58,@מעשה58,@עכו58,@20251104,@3))

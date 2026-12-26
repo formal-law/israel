@@ -1,0 +1,2 @@
+define case1()
+  under "21 May the court also close the plant's dispatch wing until the paint is sold?" if רשאי_לסגור_חלק(@אדם21,@צו21,@צבע21,@מפעל21,@אגף_משלוח21,@20250406)

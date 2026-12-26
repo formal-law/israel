@@ -1,0 +1,17 @@
+# 1
+# The two drums form one lot. Completion requires both to move.
+# Unspecified times use noon. The day ends at 23:59.
+# No court proceeding for noncompliance is stated.
+כן ניתן_צו(צו1,רינה1,ממס1,202506021200)
+כן לפי_תקנות_22ב_א_2(צו1)
+כן מועד_אחרון_בצו(צו1,202506102359)
+? רשאי_לצוות_על_ביצוע_במקום_הנשפט_ועל_חשבונו(@רינה1,@צו1,@ממס1,@202506101200)
+
+# 2
+# The two drums form one lot. Completion requires both to move.
+# Unspecified times use noon. The day ends at 23:59.
+# No court proceeding for noncompliance is stated.
+כן ניתן_צו(צו2,רינה2,ממס2,202506021200)
+כן לפי_תקנות_22ב_א_2(צו2)
+כן מועד_אחרון_בצו(צו2,202506102359)
+? רשאי_לצוות_על_ביצוע_במקום_הנשפט_ועל_חשבונו(@רינה2,@צו2,@ממס2,@202506111200)

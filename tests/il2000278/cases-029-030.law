@@ -1,0 +1,34 @@
+# Written by tools/cases.py from cases-029-030.facts. Change that file.
+סוג אדם = דנה29, דנה30
+סוג ארגון = אין
+סוג הכרזה = אין
+סוג חודשי_מאסר = 0
+סוג חפץ = ממס29
+סוג מועד = 20250603, 20250610, 20250611
+סוג מספר = 0
+סוג מעשה = מעשה29, מעשה30
+סוג מקום = אין
+סוג סגירה = אין
+סוג פעולה = אין
+סוג פריט_לבוש = אין
+סוג צו = צו29
+סוג רשות = אין
+סוג שטח = מקום29, מקום30
+סוג תאריך = 20240101
+
+# 29
+# An unnamed area locates the conduct.
+# The continued omission is assessed on 11 June, the first day past the deadline.
+כן ניתן_צו(צו29,דנה29,ממס29,20250603)
+כן לפי_תקנות_22ב_א_2(צו29)
+כן מועד_אחרון_בצו(צו29,20250610)
+# An application to the court is stated. No hearing is reported.
+כן מעשה_בשטח(דנה29,מעשה29,מקום29,20250611)
+כן המעשה_נוגע_לקיום_צו(מעשה29,צו29)
+
+# 30
+# An unnamed area locates the conduct.
+# The continued omission is assessed on 11 June, the first day past the deadline.
+# The insurer’s private demand specified the same deadline of 10 June. It is a private request.
+# An application to the court is stated. No hearing is reported.
+כן מעשה_בשטח(דנה30,מעשה30,מקום30,20250611)

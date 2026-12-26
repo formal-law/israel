@@ -1,0 +1,4 @@
+define case1()
+  under "5 May the court order substitute performance at Rina's expense on 11 June?" if across some record (רשאי_לצוות_על_ביצוע_במקום_הנשפט_ועל_חשבונו(@רינה5,@צו5,@ממס5,@202506111200)) and across some record (not (רשאי_לצוות_על_ביצוע_במקום_הנשפט_ועל_חשבונו(@רינה5,@צו5,@ממס5,@202506111200)))
+define case2()
+  under "6 May the court order substitute performance at Rina's expense on the strength of the missed delivery date?" if not (רשאי_לצוות_על_ביצוע_במקום_הנשפט_ועל_חשבונו(@רינה6,@צו6,@ממס6,@202506111200))
