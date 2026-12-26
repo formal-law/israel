@@ -44,6 +44,7 @@
 כן בעל_דין(הליך100,ליה100)
 כן בעל_דין(הליך100,ארז100)
 # Consent is to the union being heard, not to its filing an action.
+כן אין_ארגון_יציג_במקום(משרת_ליה100,20230601)
 
 # 101
 # Use 1 June 2023 for the proposed action or hearing, with employment since 1 January. The pending claim was filed on 1 May.

@@ -1,0 +1,8 @@
+define case1()
+  under "missing gender and missing state flag" if across some record (הפרת_שכר_שווה(@j1,@j2,@base,@20230601)) and across some record (not (הפרת_שכר_שווה(@j1,@j2,@base,@20230601)))
+define case2()
+  under "missing gender and missing state flag (2)" if across some record (גמול_אחר(@car)) and across some record (not (גמול_אחר(@car)))
+define case3()
+  under "Work connection and no actual remuneration" if not (גמול_אחר(@badge))
+define case4()
+  under "Work connection and no actual remuneration (2)" if not (זכאות_להשוואה(@j2,@j2,@20230601))

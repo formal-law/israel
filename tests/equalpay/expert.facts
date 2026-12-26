@@ -1,0 +1,18 @@
+## expert fee after appointment ended
+כן הוגשה_לפי_החוק(claim,20230101)
+כן בעל_דין(claim,dana)
+כן בעל_דין(claim,acme_party)
+כן ביקש_מומחה(dana,claim,20230201)
+כן מינה_מומחה(app,expert,claim,20230301)
+כן פקע_המינוי(app,20230601)
+כן נסיבות_מיוחדות_למימון(app,20230701)
+כן נרשמו_נימוקי_מימון(app,20230701)
+? yes: תובענה_תלויה(@claim,@20230701)
+? yes: רשאי_לקבוע_שכר_והוצאות(@app,@claim,@20230501)
+? yes: רשאי_לקבוע_שכר_והוצאות(@app,@claim,@20230701)
+? yes: רשאי_לחייב_צד(@app,@dana,@20230701)
+? yes: רשאי_לחייב_את_האוצר(@app,@20230701)
+## Service expires but actual appointment continues to support fees until annulled
+כן בוטל_המינוי_מעיקרו(app,20230702)
+? no: מומחה_מכהן(@app,@expert,@claim,@20230701)
+? no: רשאי_לחייב_צד(@app,@dana,@20230702) or רשאי_לקבוע_שכר_והוצאות(@app,@claim,@20230201)

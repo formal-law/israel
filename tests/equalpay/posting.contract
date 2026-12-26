@@ -1,0 +1,6 @@
+define case1()
+  under "public same day website next day" if דוח_פומבי_פורסם(@acme,@pub,@20230502)
+define case2()
+  under "public same day website next day (2)" if not (דוח_פומבי_פורסם(@acme,@pub,@20230501))
+define case3()
+  under "public same day website next day (3)" if across some record (פרסום_עם_העריכה(@acme,@int,@pub,@20230502)) and across some record (not (פרסום_עם_העריכה(@acme,@int,@pub,@20230502)))

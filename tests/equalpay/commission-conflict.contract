@@ -1,0 +1,6 @@
+define case1()
+  under "commissioner first with other figures closed" if פרסום_באמצעות_הממונה(@body,@pub,@20230201)
+define case2()
+  under "commissioner first with other figures closed (2)" if not (תואם_לדוח_הפנימי(@pub,@int))
+define case3()
+  under "commissioner first with other figures closed (3)" if not (עמד_בדיווח_השנתי(@body,@2022,@20230501))
