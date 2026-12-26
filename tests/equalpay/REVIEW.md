@@ -176,6 +176,11 @@ union. Two large exploratory reports exceeded the engine's limit of 16
 Boolean parameters per query. Narrower versions reproduced the relevant
 results. Large records with unresolved reporting duties may hit this limit.
 
+The engine also caps aggregate terms at 524,288 per request. The group
+and employment-extent checks read each verified single wage amount
+directly. The combined `averages.facts` record now needs 69,225 terms.
+More employers, payrolls or distinct amounts increase that count.
+
 The third reading prompted 11 records on caps, means, missing comparisons,
 zero subsets, union evidence, notices and publication sequence. An
 eight-month delay can still permit completion within the year and fail
