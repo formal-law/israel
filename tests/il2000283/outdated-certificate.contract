@@ -1,0 +1,2 @@
+define case1()
+  under "8(a),8(b) The dismissal letter stated the planned end at release but the parties postponed it" if חייב_לתת_אישור(@חברה,@דנה,@ה1,@20120901) and עבירה_על_אי_מתן_אישור(@חברה,@ה1,@20120901)

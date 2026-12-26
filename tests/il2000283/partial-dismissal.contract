@@ -1,0 +1,4 @@
+define case1()
+  under "6(a),7(a) A payment instead of a release and the balance paid later" if חייב_פיצוי(@חברה,@דנה,@ה1,@20120601)
+define case2()
+  under "6(a),7(a) A payment instead of a release and the balance paid later (2)" if not (חייב_על_ויתור(@חברה,@דנה,@ו1,@20120601) or חייב_פיצוי(@חברה,@דנה,@ה1,@20120602))

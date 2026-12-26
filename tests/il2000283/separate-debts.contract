@@ -1,0 +1,6 @@
+define case1()
+  under "6(a),7(a) Pay for an actual twenty-day release cannot also pay for ten days of missing notice" if סכום_על_ויתור(@ו1,@600000) and סכום_הפיצוי(@ה1,@פיטורים,@300000)
+define case2()
+  under "6(a),7(a) Pay for an actual twenty-day release cannot also pay for ten days of missing notice (2)" if not (חייב_על_ויתור(@חברה,@דנה,@ו1,@20120621))
+define case3()
+  under "6(a),7(a) Pay for an actual twenty-day release cannot also pay for ten days of missing notice (3)" if חייב_פיצוי(@חברה,@דנה,@ה1,@20120621)

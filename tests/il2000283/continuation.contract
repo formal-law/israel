@@ -1,0 +1,2 @@
+define case1()
+  under "2(c),7(b) An employee works one extra day in the same resignation unless the parties cancelled it" if (בוטלה_ההודעה(@מכתב,@20120630) and חייב_פיצוי(@דנה,@חברה,@ה1,@20120702)) or (not בוטלה_ההודעה(@מכתב,@20120630) and not חייב_פיצוי(@דנה,@חברה,@ה1,@20120702))

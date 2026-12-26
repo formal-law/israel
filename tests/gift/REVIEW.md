@@ -18,8 +18,9 @@ Indivisible joint transactions are outside this model. Link gift and promise wit
 when the gift is intended to satisfy the promise. Use distinct identifiers for
 different conditions, duties, changes of position, incidents and documents. Record YYYYMMDD
 throughout, or YYYYMMDDhhmm throughout for order within a day. An event counts at the instant
-shown. The engine orders numbers and does not validate dates. Omitted closed facts are false.
-Use משתנה for uncertain events or exceptions. Open findings stay unresolved when omitted.
+shown. Equal times are simultaneous. Test both orders separately if the sequence is uncertain.
+The engine orders numbers and does not validate dates. Omitted closed facts are false. Use
+משתנה for uncertain events or exceptions. Open findings stay unresolved when omitted.
 
 * **§§1–2.** Record property type, consideration and donative intent separately. A waiver
   of the donor's right against the recipient or forgiveness of the recipient's debt to
@@ -37,17 +38,21 @@ Use משתנה for uncertain events or exceptions. Open findings stay unresolved
   of an identifiable gift can count before dispatch.
   A timely later rejection removes the presumption when reassessing an earlier transfer.
   Independent assent survives unless withdrawn before conveyance. Express acceptance while
-  the presumption still holds can confirm the earlier gift, even after delivery. A stricter
-  reading would require assent by delivery. A finding of dissent ends prior assent and
-  defeats the presumption at that instant. Its persistence is debatable. After timely
-  rejection the presumption has already failed. This reading of §§2 and 6 requires fresh
-  conveyance for renewed assent, for example donor notice to a holder.
+  the presumption holds can confirm the earlier gift. A stricter reading requires assent
+  by delivery. For §2, an informed refusal to the donor by conveyance supplies contrary
+  evidence even when too late to defeat the §3 presumption. Another reading would disregard
+  all late refusals. A finding of non-consent alone is date-specific. It ends prior assent
+  and blocks reliance on the presumption at that instant. If consent failed at conveyance,
+  later assent requires a fresh transfer, for example donor notice to a holder.
 * **§4.** A condition alone imposes no duty. Record מתלה as yes for a suspensive condition
   and no for a terminating one. Omission leaves the effect open. Supply only events that
   count under the term, including prior events if the term covers them.
   Each act or abstention must concern the asset. Record recurring installments separately.
-  Fulfillment counts from the agreed start, or by default from the attempted disposition,
-  even before conveyance. An earlier act needs a term admitting early performance.
+  A completed act counts from the agreed start, by default from the attempted disposition,
+  even before conveyance. Record an earlier agreed start if early performance counts.
+  For abstention מילא_חיוב shows compliance on one day. The restraint continues until
+  פקע_חיוב records expiry or release, or the gift ceases to operate. Breach and remedies
+  are outside this model.
   Demands require an operative gift and an outstanding duty whose start has arrived.
   Claimants are the donor, the beneficiary and, given public interest in that duty,
   the Attorney General or representative.
@@ -55,32 +60,38 @@ Use משתנה for uncertain events or exceptions. Open findings stay unresolved
   without payment. A trustee's return of property may lack that intent. Identify creditor
   and debtor for a promised release. Writing is required for §5 withdrawal and must
   exist by conveyance for performance of a binding undertaking. An oral promise followed
-  by a matching voluntary gift still yields a factual match. The effect of retracting
-  an oral promise is external. A later document counts only if it embodies an undertaking.
+  by matching delivery leaves nothing to withdraw. Later writing cannot revive it or
+  retroactively establish performance of a written obligation. A later document counts
+  only if it embodies an undertaking. Retracting an oral promise is an external question.
 * **§5(b)–(c).** Change of position in reliance or a written waiver bars ordinary withdrawal.
   Date the waiver when it takes effect. Signing in advance does not establish whether
   it operates on delivery. Disgraceful conduct toward the donor or family, or substantial
   financial deterioration of the donor, may independently justify withdrawal. Findings
-  must concern the same incident. Assess deterioration against the donor's position at
-  the promise. §5(c) gives no explicit cutoff for misconduct. מצדיק_חזרה includes whether
+  must concern the same incident. Record kinship on the date of misconduct. Assess
+  deterioration against the donor's position at the promise. §5(c) gives no explicit
+  cutoff for misconduct. מצדיק_חזרה includes whether
   earlier misconduct justifies withdrawal on the date in question, for example after
   later discovery. A narrower reading would exclude all earlier conduct.
-  Withdrawal, fulfillment or other expiry ends permission. A transfer after termination
-  may complete an independent gift. Record the effective dates of undertaking and
-  expiry. The rules do not decide remedies.
+  Withdrawal, fulfillment or other expiry ends permission. Assess each withdrawal at its
+  date. A later timely rejection can permit a fresh withdrawal. Whether it also validates
+  an earlier unsuccessful withdrawal is debatable. Here the donor must withdraw again.
+  A withdrawal from the promise and an end to donative intent are separate events.
+  Record both if appropriate. Delivery after withdrawal can complete an independent gift.
 * **§§4–5, matching performance.** Record the gift's agreed conditions and duties with
   תנאי_במתנה_המובטחת and חיוב_במתנה_המובטחת. Reuse those identifiers for matching
   terms at delivery. A suspensive condition expressly promised need not mature before
   performance. The gift must still be free of any triggered terminating condition.
   Dropping a restriction leaves the recipient at least what was promised.
   An added suspensive condition delays performance until met. An added terminating
-  condition prevents it. Duties must match because others may benefit from them.
+  condition prevents it. Duties must match because even without another beneficiary the
+  donor has a right to demand performance. Omission may represent an agreed amendment.
   The Act leaves substituted terms unresolved. This reading assumes the agreed terms
   include any effective amendments. A stricter reading requires identical conditions.
   A broader one accepts any operative gift. Conditions on the undertaking's own
   validity are external.
 * **§6.** Delivery, delivery of an entitling instrument, and donor notice to a current holder
-  are distinct routes. Possession and entitlement are findings at that instant. Each
+  are distinct routes. Record deliveries by the donor or someone acting for the donor.
+  Record possession at notice and entitlement at document delivery. Each
   הוראות_מיוחדות_להעברה row identifies a disposition governed throughout by special law
   and a candidate date for external vesting. Record all such dates. Omitting all rows
   affirms that no special provision applies, including for land. Mark the row משתנה
@@ -96,8 +107,9 @@ Use משתנה for uncertain events or exceptions. Open findings stay unresolved
   earlier promise as a new gift. The alternative carries the old regime through performance.
   מתנה_לשם_קיום identifies the matching gift even if the promise predates the Act.
   קוימה_ההתחייבות reports performance only of undertakings governed by this Act.
-  קוימה_לפי_הדין_החל and the other questions ending in לפי_הדין_החל defer to an outside
-  source for prior law and other transactions outside this Act, including sales.
+  Questions ending in לפי_הדין_החל defer to an outside source for prior law and other
+  transactions outside this Act, including sales. They cover completion, title, demand,
+  form, performance and withdrawal.
 
 ## Checks
 
@@ -132,6 +144,17 @@ Of 41 questions selected for replay, 37 agreed after revision. One would allow a
 alone after timely rejection. Three assume different inputs for title authority, special
 law and an earlier event. The [boundary tests](own-boundaries.facts) vary those facts
 explicitly. These are selected regressions, outside the blind score.
+
+The eighth reading prompted repairs for [later writing](own-performance.facts),
+[continuing restraints](own-restraint.facts) and [refusal before delivery](own-refusal.facts).
+An earlier restraint test now specifies expiry. An earlier uncertain second delivery
+now varies renewed assent. The original questions remain. Of 61 questions in 27 usable
+review records, 46 agreed after repair. Two other questions seek outcomes under prior
+law through Act-only queries. The [scope tests](own-regime.facts) check new applicable-law
+queries for title and demand. Six differences concern closed lists or event dates.
+The remaining seven concern date-specific non-consent, assent after failed delivery,
+an omitted duty, [withdrawal before delivery](own-withdrawn.facts) and
+[withdrawal before rejection](own-intervening.facts).
 
 The translated records for 31–32, 34–52 and 72–74 now state the assumption that an
 undertaking “to give” the named asset with no other stated purpose expresses donative

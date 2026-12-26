@@ -1,0 +1,4 @@
+define case1()
+  under "2(c),7(a) One extra day of work with no evidence of whether the notified dismissal went ahead" if across some record (חייב_פיצוי(@חברה,@דנה,@ה1,@20120702)) and across some record (not (חייב_פיצוי(@חברה,@דנה,@ה1,@20120702)))
+define case2()
+  under "2(c),7(a) One extra day of work with no evidence of whether the notified dismissal went ahead (2)" if (הסיום_מימש_הודעה_שחלפה(@מכתב) and not חסרה_הודעה(@ה1,@פיטורים)) or (not הסיום_מימש_הודעה_שחלפה(@מכתב) and סכום_הפיצוי(@ה1,@פיטורים,@900000))

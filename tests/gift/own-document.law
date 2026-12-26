@@ -37,3 +37,5 @@
 כן נודע_על_המתנה(אבי,תמונה,20250301)
 כן הודיע_על_דחייה(אבי,תמונה,רות,20250302)
 כן נמסר_לידי(תמונה,ציור,אבי,20250303)
+# Direct rejection has been proved. The remaining question is renewed assent at the next handover.
+משתנה הסכים_למתנה(אבי,תמונה,20250303) = resumed

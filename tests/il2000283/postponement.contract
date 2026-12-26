@@ -1,0 +1,2 @@
+define case1()
+  under "2(c),7(b) A further timely extension or an attempt to revive a notice after a gap" if (דחו_את_התוקף(@מכתב,@20120705,@20120703) and not חייב_פיצוי(@דנה,@חברה,@ה1,@20120705)) or (דחו_את_התוקף(@מכתב,@20120705,@20120704) and חייב_פיצוי(@דנה,@חברה,@ה1,@20120705))

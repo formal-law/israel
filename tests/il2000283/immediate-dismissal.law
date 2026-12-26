@@ -21,7 +21,7 @@
 כן מספרו_בלוח(20240402,45384)
 כן מספרו_בלוח(20240501,45413)
 
-# 6(a),7(a) A payment at immediate dismissal may be allocated to missing notice or to a nominal release
+# 6(a),7(a) Full payment at immediate dismissal under either description
 כן מעסיק(חברה,עבודה)
 כן עובד(דן,עבודה)
 כן תחילת_העבודה(עבודה,20220101)

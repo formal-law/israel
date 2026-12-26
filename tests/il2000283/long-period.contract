@@ -1,0 +1,6 @@
+define case1()
+  under "7(a),13(b) A regulation sets 45 days and a notice gives 35" if תקופת_הודעה(@ה1,@פיטורים,@20120601,@90) and חסרים_חצאי_ימים(@ה1,@פיטורים,@20)
+define case2()
+  under "7(a),13(b) A regulation sets 45 days and a notice gives 35 (2)" if not (ארוכה_דיה(@מכתב,@ה1,@פיטורים))
+define case3()
+  under "7(a),13(b) A regulation sets 45 days and a notice gives 35 (3)" if חייב_פיצוי(@חברה,@דנה,@ה1,@20120706) and סכום_הפיצוי(@ה1,@פיטורים,@300000) and not חייב_פיצוי(@חברה,@דנה,@ה1,@20120707)

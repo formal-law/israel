@@ -1,0 +1,4 @@
+define case1()
+  under "7(b) A mutually agreed earlier end or an employee leaving unilaterally" if ארוכה_דיה(@מכתב,@ה1,@התפטרות)
+define case2()
+  under "7(b) A mutually agreed earlier end or an employee leaving unilaterally (2)" if (הסכימו_להקדים_את_הסיום(@מכתב,@20120611,@20120605) and not חייב_פיצוי(@דנה,@חברה,@ה1,@20120611)) or (not הסכימו_להקדים_את_הסיום(@מכתב,@20120611,@20120605) and סכום_הפיצוי(@ה1,@התפטרות,@600000) and חייב_פיצוי(@דנה,@חברה,@ה1,@20120611))

@@ -1,0 +1,4 @@
+define case1()
+  under "7(a) The parties bring a short dismissal notice forward by ten days" if חייב_פיצוי(@חברה,@דנה,@ה1,@20120611) and סכום_הפיצוי(@ה1,@פיטורים,@300000)
+define case2()
+  under "7(a) The parties bring a short dismissal notice forward by ten days (2)" if not (סכום_הפיצוי(@ה1,@פיטורים,@600000))
