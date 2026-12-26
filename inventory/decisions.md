@@ -33,6 +33,23 @@ covers five laws affected by one membership amendment and seven annual observanc
 conditions and the differences between moving a date, an activity and a sitting. Both notes link to the
 individual reviews and author checks.
 
+## Questions for the whole-law pass
+
+Use the closest relevant note when briefing an author. The question reviewers worked from the supplied texts,
+amendments and publication information. The individual title reviews document the choices the authors implemented,
+including where they differ from a provisional recommendation. These are language model readings without lawyer review.
+
+| If the draft involves | Compare |
+| --- | --- |
+| Several editions and clauses shared by chapters | [Economic efficiency, three editions](questions/slices.md) |
+| Licence status, transitions, qualifying periods, collective control | [Accountants, economic policy and shipping](questions/large.md) |
+| Property, transfers, stays and competing rights | [Movables, spouses, guarantees, standard contracts and trusts](questions/civil.md) |
+| Closure days, accrual, later evidence and exceptions | [Interpretation, limitation, defamation and complaints](questions/timing.md) |
+| Consent, reporting, individuals and continuing institutions | [Publication and identity](questions/evidence.md) |
+| Agreements, qualifying decisions and conversion | [Funds, currency and institutions](questions/finance.md) |
+| Voting, roles, appointment and loss of office | [Public offices and voting](questions/public.md) |
+| Shifted days, individual rights and official acts | [Observances, commemorations and documents](questions/calendar.md) |
+
 ## Students
 
 [Draft review](../tests/students/REVIEW.md) · [Test records](../tests/students/)
