@@ -1,0 +1,6 @@
+define case1()
+  under "The same defect in an unsigned proposal and a signed deal" if not (סמכות_לאישור_בטלות(@א,@שי,@צו,@20241016))
+define case2()
+  under "The same defect in an unsigned proposal and a signed deal (2)" if not (סמכות_לאישור_בטלות(@ב,@שי,@צו,@20241015))
+define case3()
+  under "The same defect in an unsigned proposal and a signed deal (3)" if סמכות_לאישור_בטלות(@ב,@שי,@צו,@20241016)
