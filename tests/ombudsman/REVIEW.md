@@ -1,6 +1,6 @@
 # Local Authorities (Public Complaints Commissioner) Law, 2008
 
-This is a first approximation by a language model. The eight example records contain 105 author checks. No lawyer has reviewed it.
+This is a first approximation by a language model. The ten example records contain 131 author checks. No lawyer has reviewed it.
 
 Source is [Sefer HaHukkim 2147, pp. 440–443](https://fs.knesset.gov.il/17/law/17_lsr_308166.pdf), published 8 April 2008. [Hebrew Wikisource](https://he.wikisource.org/w/index.php?oldid=970457) aided transcription. The printed §11(a) refers to the end of the inquiry procedure. Recheck the scan before sign-off. This title has one supplied edition.
 
@@ -17,6 +17,10 @@ Two examples at `1a55bdb5` informed the draft. Refrigerator safety separates an 
 - **§§15–17.** The first ordinary May deadline after commencement falls in 2009. Identify each version of an annual report separately by its submission year and authority. Compare both deliveries with 1 May, and discussion with two calendar months from first council delivery, inclusively. Public access and website publication coexist with exclusion as evidence. The statutory channels for contact and filing details continue alongside any additional council method. No performance log for publication. See [annual reporting](annual.facts).
 
 Closed lists must be complete, including external findings and officeholders at each relevant moment. Use varying rows for disputed events. Silence in a partial real file is insufficient to establish nonperformance. Use coherent identities, one appointment at a time per authority and one date for each act. Some uniqueness constraints are conventions. Supply candidate days for exact deadline queries. The shared calendar covers 1901–2099. No holiday extensions, procedural calendars, fiscal rules or other statutes are inferred.
+
+## Focused author checks on §§10–12
+
+In [stopping](stop-later.facts), the official who found no initial grounds must still stop the inquiry while it remains active and the official remains authorized. Stopping a different inquiry leaves that duty in force. [Notice](notice-later.facts) separates the recipients and contents required at disposition from what each recipient is still owed. A complete letter for that complaint from the deciding official counts on delivery, including at disposition. Section 12 can excuse findings and reasons while written notice remains due. This sample leaves succession and the separate notices under §§10 and 13 outside the continuing checks.
 
 ## Questions for review
 
