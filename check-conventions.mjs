@@ -114,3 +114,19 @@ const landLex=lexicon(land,vocabularyFor(land));
 assert.equal(landLex.term('קרקע_בישראל_מסא'),'קרקע בישראל');
 assert.equal(landLex.sort('זכות_נדלן'),'זכות');
 console.log('Book-specific abbreviations, collisions and unchanged external names passed.');
+
+// The official in these entries is not the unnamed person argument.
+const inspectors=latest('il2000791');
+const inspector=read(inspectors,inspectors.relations.find(r=>r.name==='מבקר'));
+assert.match(inspector,/שר החקלאות מינה את האדם למבקר/);
+assert.doesNotMatch(inspector,/האדם מינה/);
+const permits=latest('il2000865');
+const request=read(permits,permits.relations.find(r=>r.name==='בקשת_נטיעה_במועד'));
+assert.match(request,/לא יאוחר מ־31 בינואר באותה שנה/);
+const permit=read(permits,permits.relations.find(r=>r.name==='נותר_לפקיד_לתת_רשיון'));
+assert.match(permit,/המנהל אישר את בקשת האדם/);
+assert.match(permit,/לא ניתן לאדם רישיון .* החל מ־.* ועד יום הייחוס \(כולל\)/);
+const proceedings=latest('il2000963');
+assert.match(read(proceedings,proceedings.relations.find(r=>r.name==='מתנהל')),
+  /ההליך לא הסתיים עד יום הייחוס \(כולל\)/);
+console.log('Appointing and licensing authorities, annual deadlines and event cutoffs passed.');

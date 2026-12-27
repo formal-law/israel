@@ -41,7 +41,8 @@ const common={
       בנק_ישראל:office('בנק ישראל'),שר_האוצר:office('שר האוצר')}
   },
   calendar:['תאריך','יום','מועד','זמן'],
-  groupDigits:['סכום'],
+  yearSpans:['תאריך'],
+  groupDigits:['סכום','שקלים','כסף','לירות','אגורות','שקל'],
   frames:{
     'אדם,חשבון':{words:{בעל:{counted:{slot:1,text:'בעלי ה{2}'}}}},
     'אדם,רכב,חשבון':{words:{חשבון_בפיגור:{counted:{slot:3,text:'החשבונות שבפיגור ל{1} בקשר ל{2}'}}}},
@@ -57,6 +58,34 @@ const common={
 // Similar spelling in another book or another segment has no effect.
 const segments=names=>names.split(' ').map(id=>id+'_');
 const terms = {
+  il2000791:{frames:{
+    'אדם,מועד':{words:{
+      מינה_החקלאות_לבדיקה:{event:true,pattern:'שר החקלאות מינה {1:את} למבקר {2:at}',
+        negativePattern:'שר החקלאות לא מינה {1:את} למבקר {2:at}'},
+      חדל_לבדוק:{event:true,pattern:'{1:definite} חדל לשמש מבקר {2:at}',negativePattern:'{1:definite} לא חדל לשמש מבקר {2:at}'},
+      מבקר:{pattern:'{1:definite} משמש מבקר {2:at}',negativePattern:'{1:definite} אינו משמש מבקר {2:at}'}
+    }},
+    'אדם,מינוי,מועד':{words:{
+      מינה_החקלאות_למנהל:{pattern:'שר החקלאות מינה {1:את} למנהל במסגרת {2:definite} {3:at}'}
+    }}
+  }},
+  il2000865:{frames:{
+    'אדם,מקום,תאריך':{words:{
+      אישר_מנהל_בקשה:{pattern:'המנהל אישר את בקשת {1:definite} לנטוע טבק {2:ב} {3:at}'},
+      ניתן_רשיון_נטיעה:{event:true,pattern:'ניתן {1:ל} רישיון לנטוע טבק {2:ב} {3:at}',
+        negativePattern:'לא ניתן {1:ל} רישיון לנטוע טבק {2:ב} {3:at}'},
+      בקשת_נטיעה_במועד:{pattern:'הגשת הבקשה של {1:definite} לנטוע טבק {2:ב} {3:at} עומדת בדרישת המועד'},
+      נותר_לפקיד_לתת_רשיון:{pattern:'על הפקיד לתת {1:ל} רישיון לנטוע טבק {2:ב} {3:at}'},
+      רשאי_לתת_באיחור:{pattern:'הפקיד רשאי לתת {1:ל} רישיון לנטוע טבק {2:ב} גם באיחור {3:at}'}
+    }},
+    'אדם,מקום':{words:{
+      טופס_שטח_באזור:{pattern:'{1:definite} פירט בטופס את שטח החלקה {2:ב} והגיש אותו לפקיד באזור'},
+      רשאי_להגביל_שטח:{pattern:'המנהל רשאי להגביל את שטח הנטיעה {2:ב} ברישיון של {1:definite}'}
+    }},
+    'אדם,מקום,תאריך,שנה':{words:{
+      ביקש_רשיון_נטיעה:{pattern:'{1:definite} ביקש {3:at} רישיון לנטוע טבק {2:ב} באותה {4}'}
+    }}
+  }},
   // The register uses different internal names in each of these books.
   // Restrict the stem and its position to the local naming convention.
   // The reader reserves the original labels and resolves collisions before
@@ -402,5 +431,22 @@ export function vocabularyFor({id,edition,relations,inputs=[]},{sharedOnly=false
   const entry=Object.hasOwn(terms,id)?terms[id]:{};
   const local=typeof entry==='function'?entry(relations):entry;
   if(local.namespace)layers.push(['book',{qualify:(text,section)=>text+' (סעיף '+section+')'}]);
-  return composeVocabulary(...layers,['book',local]);
+  const result=composeVocabulary(...layers,['book',local]);
+  result.calendar=[...result.calendar];
+  for(const type of declared){
+    // Namespace conventions for sort names follow those of the book.
+    // Even after shortening, the reader reserves all original names.
+    if(local.namespace&&!Object.hasOwn(result.sorts,type)){
+      const matches=Array.isArray(local.namespace)?local.namespace.filter(x=>type.startsWith(x)):[local.namespace];
+      const prefix=matches.length===1&&matches[0];
+      const label=prefix&&type.replace(prefix,'');
+      if(label&&label!==type)result.sorts[type]=label.replaceAll('_',' ');
+    }
+    if(type==='שנתפרסום')result.sorts[type]='שנת פרסום';
+    const label=result.sorts[type]??type;
+    if(['יום','תאריך','מועד'].includes(label)||
+       /^(?:תקציב_יום|תאריך[0-9]{2}|מועד_חישוב|תאריך_בדיקה|יום_אשפוז|יוםחוזה|יוםשטר|יום_39|היטל_יום|(?:מים|שונות|הגנה|אשפוז|אכיפה|בריאות|גמלה)_תאריך)$/u.test(type))
+      result.calendar.push(type);
+  }
+  return result;
 }
