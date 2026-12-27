@@ -26,7 +26,8 @@ old structure cannot carry the distinction. Do not polish wording.
 3. **A duty that dies or never ends.** Fix the deadline from the original trigger. The duty exists before anyone
    performs it, survives a late or misdirected act, and ends only on performance to the right person for the right
    item. Repeating the trigger does not reopen a completed duty.
-4. **A conclusion of the law taken as an input**, or several conditions fused into one input name. Split them.
+4. **A conclusion of the law taken as an input**, or several conditions fused into one input name. Split them. One real
+   act has one input. Derive its other descriptions, since a record that supplies only one gets a confident wrong “no”.
 5. **Missing evidence decided silently.** Who, what and when are usually closed registers. Evaluations are open.
    A measured number is a **closed** input with `הנחה` at most one value per object and act, plus a separate **open**
    finding (“over the limit though unmeasured”) read only when no number is recorded. Another person's number
@@ -36,6 +37,7 @@ old structure cannot carry the distinction. Do not polish wording.
    holder. Permission, the act itself and its effect are three different things.
 8. **Commencement.** A date guard on every rule can erase earlier rights. Apply an amendment to what its clause
    says it applies to. If the earlier wording is unavailable, use an explicit open finding for the prior law.
+   If a right needs two events, test both on the day asked about, so that it starts at the later one.
 9. **Boundaries.** “Within”, “at least”, “before”, “more than” each decide the last day. Compute anniversaries by
    calendar day, never by the order of events within a day.
 
