@@ -1,0 +1,6 @@
+define case1()
+  under "Appointment before conferral" if not (חתימת_עובד(@גלית,@א,@גד,@מסמך,@2013010100))
+define case2()
+  under "Appointment before conferral (2)" if חתימת_עובד(@גלית,@א,@גד,@מסמך,@2013010199)
+define case3()
+  under "Five years" if חידוש(@שרת,@גלית,@א,@חידוש)

@@ -1,0 +1,8 @@
+define case1()
+  under "Council and local signatures and distinct permitted work at one ceremony" if not חתימות_חוזה(@עיר,@חוזה) and חתימות_חוזה(@חוץ,@אחר) and חתימות_חוזה(@עיר,@שניהם)
+define case2()
+  under "Council and local signatures and distinct permitted work at one ceremony (2)" if עבירת_משמעת(@דן,@טקס) and not עבירת_משמעת(@גיל,@טקס) and עבירת_משמעת(@גיל,@חדש)
+define case3()
+  under "Council and local signatures and distinct permitted work at one ceremony (3)" if הפקעת_שכר_בגבולות(@דן,@טקס,@600,@300) and not הפקעת_שכר_בגבולות(@דן,@טקס,@601,@300) and not הפקעת_שכר_בגבולות(@דן,@טקס,@600,@301)
+define case4()
+  under "Council and local signatures and distinct permitted work at one ceremony (4)" if not מניעת_הוצאה(@עיר,@חוזה) and מניעת_הוצאה(@עיר,@שניהם)

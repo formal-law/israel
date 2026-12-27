@@ -1,0 +1,6 @@
+define case1()
+  under "Director and deputy" if מינוי_מנהל(@גל,@ראשי,@2013010102) and not מינוי_מנהל(@דן,@משנה,@2013010102)
+define case2()
+  under "Director and deputy (2)" if פרסום_ברשומות(@גל,@ראשי,@2013010102) and פרסום_ברשומות(@גל,@ראשי,@2013010199)
+define case3()
+  under "Director and deputy (3)" if פרסום_ברשומות(@דן,@משנה,@2013010200) and not פרסום_ברשומות(@גל,@ראשי,@2013010200)

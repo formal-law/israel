@@ -1,0 +1,2 @@
+define case1()
+  under "Chair after four years" if פתיחה_נדחית(@קדם,@30,@5) and not פתיחה_נדחית(@אחרי,@30,@5)
