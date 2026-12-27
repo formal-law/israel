@@ -3,6 +3,7 @@
 You turn enacted Hebrew text into rules the engine can run. This page replaces the longer guides for a
 [first approximation](../REVISING.md#three-levels). Everything here is a working reading by language models.
 No lawyer has checked it.
+[Working notes](author-notes.md) cover label forms, month arithmetic, engine limits, sliced laws and error messages.
 
 ## Your job
 
@@ -38,6 +39,9 @@ old structure cannot carry the distinction. Do not polish wording.
    Follow-up acts are where drafts are loosest. An extension, review, cancellation or shorter postponement needs the
    same office and place test as the first act, an input for its result or end, and an effect in every chapter that
    relies on the first act.
+   When the text deems an event ("silence is a refusal"), every deadline, appeal and sanction that starts from the
+   real event also starts from the deemed one: read the derived concept there, not the recorded fact. A definition
+   that opens with "in this chapter" must not reach rules of another chapter.
 5. **Missing evidence decided silently.** Who, what and when are usually closed registers. Evaluations are open.
    A measured number is a **closed** input with `הנחה` at most one value per object and act, plus a separate **open**
    finding (“over the limit though unmeasured”) read only when no number is recorded. Another person's number
@@ -100,7 +104,7 @@ Write `tests/ID/NAME.facts`. Run `python3 -B tools/cases.py LAW tests/ID/NAME.fa
 `.parts` and `.contract`. LAW is the publication folder name of the law.
 
 `cases.py` checks what the questions reach. `test.py` adds up the whole law, so it can hit a limit where `cases.py`
-passed. `python3 -B tools/estimate.py ID NAME` shows each total against its limit and the costliest rules.
+passed. `python3 -B tools/estimate.py ID NAME` shows each total against its limit and the costliest clauses.
 Rerun `cases.py` on every facts file you edit, since `test.py` reads what `cases.py` wrote. A number or date passed as an
 argument is written `@20260101`, in rules and in questions. In rules prefer comparing the date inside the definition,
 because a record that lacks that exact date is refused.
