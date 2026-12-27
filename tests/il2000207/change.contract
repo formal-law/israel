@@ -1,0 +1,8 @@
+define case1()
+  under "Unchanged child protection and an open regulatory question after publication" if שיווק_מילוי_אסור_ביום(@חברה,@מכל,@לבנה,@20240326)
+define case2()
+  under "Unchanged child protection and an open regulatory question after publication (2)" if שיווק_מילוי_אסור_ביום(@חברה,@מכל,@לבנה,@20240327)
+define case3()
+  under "Unchanged child protection and an open regulatory question after publication (3)" if not (חובת_תמונה(@חברה,@מכל,@לבנה,@תקנה,@20240326))
+define case4()
+  under "Unchanged child protection and an open regulatory question after publication (4)" if across some record (חובת_תמונה(@חברה,@מכל,@לבנה,@תקנה,@20240327)) and across some record (not (חובת_תמונה(@חברה,@מכל,@לבנה,@תקנה,@20240327)))

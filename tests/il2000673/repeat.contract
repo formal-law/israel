@@ -1,0 +1,8 @@
+define case1()
+  under "Morning of the second anniversary and following day" if הכפלה(@גל,@שני) and not הכפלה(@גל,@שלישי)
+define case2()
+  under "A later decision against the correct person is still too late" if not (הכפלה(@דן,@חדש))
+define case3()
+  under "A petition on its own does not suspend payment" if not ריבית_שקלית_ודמי_פיגורים(@גל,@ראשון,@30) and ריבית_שקלית_ודמי_פיגורים(@גל,@ראשון,@31)
+define case4()
+  under "A petition on its own does not suspend payment (2)" if not (ריבית_שקלית_ודמי_פיגורים(@דן,@ישן,@31))
