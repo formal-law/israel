@@ -1,0 +1,86 @@
+{
+  "parts": [
+    "calendar",
+    "a1",
+    "a2",
+    "a3",
+    "a4",
+    "a5",
+    "a6",
+    "rd",
+    "bank"
+  ],
+  "assemblies": {
+    "calendar": {
+      "books": [
+        "calendar.law"
+      ],
+      "record": "calendar.cases.law",
+      "contract": "calendar.contract"
+    },
+    "a1": {
+      "books": [
+        "calendar.law",
+        "a1.law"
+      ],
+      "record": "a1.cases.law",
+      "contract": "a1.contract"
+    },
+    "a2": {
+      "books": [
+        "a2-deps.law",
+        "a2.law"
+      ],
+      "record": "a2.cases.law",
+      "contract": "a2.contract"
+    },
+    "a3": {
+      "books": [
+        "calendar.law",
+        "a3-deps.law",
+        "a3.law"
+      ],
+      "record": "a3.cases.law",
+      "contract": "a3.contract"
+    },
+    "a4": {
+      "books": [
+        "calendar.law",
+        "a4.law"
+      ],
+      "record": "a4.cases.law",
+      "contract": "a4.contract"
+    },
+    "a5": {
+      "books": [
+        "calendar.law",
+        "a5.law"
+      ],
+      "record": "a5.cases.law",
+      "contract": "a5.contract"
+    },
+    "a6": {
+      "books": [
+        "a6-deps.law",
+        "a6.law"
+      ],
+      "record": "a6.cases.law",
+      "contract": "a6.contract"
+    },
+    "rd": {
+      "books": [
+        "rd.law"
+      ],
+      "record": "rd.cases.law",
+      "contract": "rd.contract"
+    },
+    "bank": {
+      "books": [
+        "calendar.law",
+        "bank.law"
+      ],
+      "record": "bank.cases.law",
+      "contract": "bank.contract"
+    }
+  }
+}

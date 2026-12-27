@@ -1,0 +1,4 @@
+define case1()
+  under "Month ends and the seventh day" if חלפו_חודשים(@6,@20260331,@20260930) and not חלפו_חודשים(@6,@20260331,@20260929)
+define case2()
+  under "Month ends and the seventh day (2)" if חלפו_יותר_מ(@7,@20270228,@20270308) and not חלפו_יותר_מ(@7,@20270228,@20270307)
