@@ -113,6 +113,7 @@ including where they differ from a provisional recommendation. These are languag
 | Earlier acts and security interests across editions | [Pledges and earlier transactions](questions/collateral.md) |
 | Changed procedures and the effect of prior acts | [Reliance across editions](questions/reliance.md) |
 | Evidence of need and continuing eligibility | [Health services and support](questions/entitlement.md) |
+| Who qualifies and who must provide the service | [Families and education](questions/education.md) |
 
 ## Three comparisons with the preceding rules
 
