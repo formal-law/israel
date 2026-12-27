@@ -1,0 +1,6 @@
+define case1()
+  under "A decision given only after the period does not undo acceptance by silence" if התקבלה_בשתיקה_מסל(@גיל,@שומה,@מאוחרת)
+define case2()
+  under "A decision given only after the period does not undo acceptance by silence (2)" if not (התקבלה_בשתיקה_מסל(@גיל,@שומה,@בזמן))
+define case3()
+  under "A decision given only after the period does not undo acceptance by silence (3)" if not (התקבלה_בשתיקה_מסל(@גיל,@שומה,@בתקופה))
