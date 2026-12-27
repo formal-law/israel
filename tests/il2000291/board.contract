@@ -1,0 +1,8 @@
+define case1()
+  under "The appointment starts on delivery. Two of three voting directors attend. An Authority representative is excluded." if not (תקופת_מינוי(@מינוי,@20261219))
+define case2()
+  under "The appointment starts on delivery. Two of three voting directors attend. An Authority representative is excluded. (2)" if מניין_רגיל(@דן,@מים,@תיאום,@20261220)
+define case3()
+  under "The appointment starts on delivery. Two of three voting directors attend. An Authority representative is excluded. (3)" if not (מניין_רגיל(@יעל,@מים,@תיאום,@20261220) or משתתף_במניין(@אורי,@מים,@תיאום,@20261220))
+define case4()
+  under "The appointment starts on delivery. Two of three voting directors attend. An Authority representative is excluded. (4)" if not (מניין_רגיל(@דן,@מים,@רכש,@20261220))

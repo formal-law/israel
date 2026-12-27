@@ -1,0 +1,8 @@
+define case1()
+  under "Request made on the eve of the July repeal, still outstanding" if נותר_להסכים(@חדשותא,@ספקא,@ערוץ,@20260727)
+define case2()
+  under "Request made on the eve of the July repeal, still outstanding (2)" if not נותר_להסכים(@חדשותא,@ספקא,@ערוץ,@20260728)
+define case3()
+  under "Request made on the eve of the July repeal, still outstanding (3)" if במרשם(@ספקא,@20260727) and במרשם(@ספקא,@20260728)
+define case4()
+  under "Interim transmission only until the rules take effect" if המשך_זמני_לפי_תיקון(@חדשותא,@ערוץ,@20260728) and not המשך_זמני_לפי_תיקון(@חדשותא,@ערוץ,@20260729)

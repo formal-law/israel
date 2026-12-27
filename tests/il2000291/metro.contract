@@ -1,0 +1,4 @@
+define case1()
+  under "The executing company stays eligible outside the Metro dispute." if not (תשתית(@רכבת,@מטרו,@20280729) or בזק_במועד(@מטרו,@20280729))
+define case2()
+  under "The executing company stays eligible outside the Metro dispute. (2)" if תשתית(@רכבת,@תיאום,@20280729)

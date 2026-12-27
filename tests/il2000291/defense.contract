@@ -1,0 +1,4 @@
+define case1()
+  under "The three export percentages average exactly forty. Exactly five billion fails the individual annual threshold." if חברה_ביטחונית_תחרותית(@ים,@20261220)
+define case2()
+  under "The three export percentages average exactly forty. Exactly five billion fails the individual annual threshold. (2)" if not (חברה_ביטחונית_תחרותית(@אוויר,@20261220))

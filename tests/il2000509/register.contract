@@ -1,0 +1,8 @@
+define case1()
+  under "Approval due is separate from actual entry" if רישום(@חברה,@20260728) and not במרשם(@חברה,@20260728)
+define case2()
+  under "Approval due is separate from actual entry (2)" if במרשם(@חברה,@20260729) and not רישום(@חברה,@20260729)
+define case3()
+  under "Approval due is separate from actual entry (3)" if מחיקה(@חברה,@20260730)
+define case4()
+  under "Approval due is separate from actual entry (4)" if not (מחיקה(@חברה,@20260731) or במרשם(@חברה,@20260731))

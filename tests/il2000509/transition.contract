@@ -1,0 +1,8 @@
+define case1()
+  under "Termination of office does not undo the earlier transfer" if not (העברה(@מפעילה,@אתר,@20260701))
+define case2()
+  under "Termination of office does not undo the earlier transfer (2)" if העברה(@מפעילה,@אתר,@20260702) and העברה(@מפעילה,@אתר,@20260703)
+define case3()
+  under "Termination of office does not undo the earlier transfer (3)" if המשך_הוראה(@מפעילה,@תנאי,@20260702)
+define case4()
+  under "Termination of office does not undo the earlier transfer (4)" if not (המשך_הוראה(@מפעילה,@תנאי,@20260703))

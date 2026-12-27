@@ -1,0 +1,8 @@
+define case1()
+  under "Written undertaking alone fails. Completion on day 45 suffices." if not (מניעת_עיצום(@א,@אחד,@20270215) or חובת_הודעה_בחסר(@א,@אחד,@20270215))
+define case2()
+  under "Written undertaking alone fails. Completion on day 45 suffices. (2)" if מניעת_עיצום(@א,@שני,@20270215)
+define case3()
+  under "Written undertaking alone fails. Completion on day 45 suffices. (3)" if חובת_הודעה_בחסר(@א,@אחד,@20270216) and not חובת_הודעה_בחסר(@א,@שני,@20270216)
+define case4()
+  under "Written undertaking alone fails. Completion on day 45 suffices. (4)" if השבה_בריבית(@א,@שני,@20290101) and not השבה_בריבית(@א,@שני,@20290102)

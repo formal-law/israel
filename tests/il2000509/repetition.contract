@@ -1,0 +1,6 @@
+define case1()
+  under "Repeat exactly two years after the warning but for a different file" if תוספת_מחצית(@חברה,@אחר,@20280728)
+define case2()
+  under "Repeat exactly two years after the warning but for a different file (2)" if not (תוספת_מחצית(@חברה,@מאוחר,@20280729))
+define case3()
+  under "Repeat exactly two years after the warning but for a different file (3)" if not (תוספת_מחצית(@חברה,@זר,@20280728))

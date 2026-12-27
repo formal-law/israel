@@ -1,0 +1,6 @@
+define case1()
+  under "Hearing and approval apply to the same appointment. Only Water obtained approval." if not (ביטול_מבקר(@יעל,@מים,@ראשון,@20261221))
+define case2()
+  under "Hearing and approval apply to the same appointment. Only Water obtained approval. (2)" if ביטול_מבקר(@יעל,@מים,@ראשון,@20261222)
+define case3()
+  under "Hearing and approval apply to the same appointment. Only Water obtained approval. (3)" if not (ביטול_מבקר(@יעל,@חשמל,@שני,@20261222) or ביטול_מבקר(@יעל,@מים,@ראשון,@20261223))

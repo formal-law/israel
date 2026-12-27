@@ -1,0 +1,8 @@
+define case1()
+  under "Legacy radio request and the sunset" if חובת_רדיו(@חברה,@רדיו,@חי,@20290331) and חובת_רדיו(@חברה,@רדיו,@חי,@20290401)
+define case2()
+  under "Legacy radio request and the sunset (2)" if not (בטוחה(@חברה,@רדיו,@חי,@20290331))
+define case3()
+  under "Legacy radio request and the sunset (3)" if בטוחה(@חברה,@רדיו,@חי,@20290401)
+define case4()
+  under "Legacy radio request and the sunset (4)" if איסור_גבייה_ישן(@חי,@20131231) and not איסור_גבייה_ישן(@חי,@20140101)

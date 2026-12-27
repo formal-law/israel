@@ -1,0 +1,8 @@
+define case1()
+  under "Wrong manager, late cure and historical lateness" if חובת_דיווח(@יעל,@סתיו,@20260930)
+define case2()
+  under "Wrong manager, late cure and historical lateness (2)" if חובת_דיווח(@רות,@סתיו,@20261030) and not החסיר_דוח(@חברה,@סתיו,@20261030)
+define case3()
+  under "Wrong manager, late cure and historical lateness (3)" if not (חובת_דיווח(@רות,@סתיו,@20261031))
+define case4()
+  under "Wrong manager, late cure and historical lateness (4)" if עיצום_דיווח(@חברה,@סתיו,@20261031)

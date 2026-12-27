@@ -1,0 +1,6 @@
+define case1()
+  under "CPI rises by 1.04 percent. 120000 becomes 121248 and rounds to 121250." if עדכון_בעשרות(@2027,@120000,@12125)
+define case2()
+  under "CPI rises by 1.04 percent. 120000 becomes 121248 and rounds to 121250. (2)" if not (עדכון_בעשרות(@2027,@120000,@12124))
+define case3()
+  under "CPI rises by 1.04 percent. 120000 becomes 121248 and rounds to 121250. (3)" if across some record (עדכון_בעשרות(@2028,@120000,@12125)) and across some record (not (עדכון_בעשרות(@2028,@120000,@12125)))

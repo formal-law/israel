@@ -1,0 +1,6 @@
+define case1()
+  under "A pending dispute. The last day to decide is counted from the response, not receipt." if not (איחור_ועדה(@תשלום,@20270224))
+define case2()
+  under "A pending dispute. The last day to decide is counted from the response, not receipt. (2)" if איחור_ועדה(@תשלום,@20270225) and צו_ביניים(@תשלום,@20270225)
+define case3()
+  under "A pending dispute. The last day to decide is counted from the response, not receipt. (3)" if not (איחור_ועדה(@תשלום,@20270226) or צו_ביניים(@תשלום,@20270226))

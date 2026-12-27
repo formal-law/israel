@@ -1,0 +1,6 @@
+define case1()
+  under "The minister retires, but the approved order is still effective at the first filing. Cancellation precedes the second." if סעיף_34א_חל_על_המסמך(@ראשון,@20180424)
+define case2()
+  under "The minister retires, but the approved order is still effective at the first filing. Cancellation precedes the second. (2)" if not (סעיף_34א_חל_על_המסמך(@שני,@20180424))
+define case3()
+  under "No cure by later taking office." if not (צו_הפרסום_בתוקף(@מוקדם,@20180422))

@@ -1,0 +1,8 @@
+define case1()
+  under "Day thirty permits a request on a point of law. Leave can arrive later." if רשאי_לבקש_רשות(@דן,@מים,@20270201)
+define case2()
+  under "Day thirty permits a request on a point of law. Leave can arrive later. (2)" if not (רשאי_לבקש_רשות(@דן,@מים,@20270202) or רשאי_לבקש_רשות(@יעל,@מים,@20270201))
+define case3()
+  under "Day thirty permits a request on a point of law. Leave can arrive later. (3)" if not (ערעור_מינהלי(@דן,@מים,@20270201))
+define case4()
+  under "Day thirty permits a request on a point of law. Leave can arrive later. (4)" if ערעור_מינהלי(@דן,@מים,@20270210)

@@ -1,0 +1,4 @@
+define case1()
+  under "Council appointments. The Electricity Authority has alternative qualifications. Item fifteen was deleted." if כשירות_לפי_משק_החשמל(@דן,@חשמל,@20261220)
+define case2()
+  under "Council appointments. The Electricity Authority has alternative qualifications. Item fifteen was deleted. (2)" if not (בדיקת_מינוי(@יעל,@חשמל,@20261220) or בדיקת_מינוי(@דן,@מועצה,@20261220))

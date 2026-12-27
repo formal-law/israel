@@ -1,0 +1,4 @@
+define case1()
+  under "Four members. Two affirmative votes suffice for neither a meeting of two nor a majority of four." if not (מניין_הפרטה(@ישיבה,@20261220) or רוב_הפרטה(@ישיבה,@20261220))
+define case2()
+  under "Four members. Two affirmative votes suffice for neither a meeting of two nor a majority of four. (2)" if מניין_הפרטה(@ישיבה,@20261221) and רוב_הפרטה(@ישיבה,@20261221)

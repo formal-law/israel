@@ -1,0 +1,4 @@
+define case1()
+  under "Tiny licence and dedicated tiny licence, same selected stream in separate periods" if not (ערוץ_אחד(@יעל,@חי,@20280729))
+define case2()
+  under "Tiny licence and dedicated tiny licence, same selected stream in separate periods (2)" if ערוץ_אחד(@קטן,@סרט,@20280729)

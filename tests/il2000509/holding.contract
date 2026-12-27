@@ -1,0 +1,4 @@
+define case1()
+  under "An investor in both the broadcaster and the applicant" if not (מינוי_פרטי(@מציע,@20260727))
+define case2()
+  under "An investor in both the broadcaster and the applicant (2)" if מינוי_פרטי(@מציע,@20260728)

@@ -1,0 +1,4 @@
+define case1()
+  under "An outgoing minister's notice to the Attorney General survives departure. Another minister's information is separate." if הודעה_ליועץ(@דן,@א,@20261220) and הודעה_ליועץ(@דן,@א,@20261221)
+define case2()
+  under "An outgoing minister's notice to the Attorney General survives departure. Another minister's information is separate. (2)" if not (הודעה_ליועץ(@דן,@א,@20261222) or הודעה_ליועץ(@יעל,@א,@20261221))

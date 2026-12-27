@@ -1,0 +1,4 @@
+define case1()
+  under "One channel for children suffices even below the three-channel commercial limit" if עיצום_כללי(@חברה,@נוער,@20260728)
+define case2()
+  under "One channel for children suffices even below the three-channel commercial limit (2)" if not (עיצום_כללי(@חברה,@טבע,@20260728))
