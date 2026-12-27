@@ -1,0 +1,6 @@
+define case1()
+  under "Five members with the chair keep the board in power even if one was wrongly appointed" if ההנהלה_מוסמכת(@20061231) and מינוי_פגום(@הדס)
+define case2()
+  under "Five members with the chair keep the board in power even if one was wrongly appointed (2)" if not (ההנהלה_מוסמכת(@20070101))
+define case3()
+  under "Five members with the chair keep the board in power even if one was wrongly appointed (3)" if מכהן_בהנהלה(@אבי,@20081231) and not מכהן_בהנהלה(@אבי,@20090101)

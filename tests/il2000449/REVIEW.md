@@ -1,6 +1,37 @@
-Expected before drafting
-Within 300m and off a designated shore included. Outside marked shore supervision can still apply. Residential entry needs same-place warrant, operations bar police-site entry. Five-year use needs seven votes, longer also minister. Collection commencement split after three and twelve months.
+# Management of the Kinneret Shores Law, 2008
 
-Gazette pages checked: 3006 pp1098,1111–1112 §§5,7–10 using full [printed archive](https://olaw.org.il/laws/law-3006.pdf) text. [Official](https://fs.knesset.gov.il/24/law/24_lsr_650390.pdf). Passed June 30 in sitting begun June 29, 2022, published July 11. [Original issue 2148](https://olaw.org.il/laws/law-2148.pdf) rendered pp461–464 §§52–55 and first schedule. Map retained from printed p464, not the deposited detailed map. [Revision 2934308](https://he.wikisource.org/w/index.php?oldid=2934308), CC BY-SA 4.0. Restored §§52–53 as historical insertions as printed. Mirror marks same-year edits including §53, no separate correction text in linked bills. No reconstruction of later recipient statutes.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-First reading. Point identifies relevant map sector including its offshore projection. External survey evidence required. Inspector authorization bound to enactment and visit, warrant to location. Instrument denotes particular contract, vote, budget or order. Seven votes and minister consent test concerns approval only, procurement independent. Elapsed periods include options. §37א uses October 11 2022 for first five provisions, July 11 2023 generally and for existing contracts. Meeting, staffing, procedure, valid transfer dates and schedule classifications depend on external evidence. Former council and early operation treated by applicable commencement and order, no inference from later transfer date. Ten contracts, changing October cutoff failed start.
+## Sources
+
+[Mirror revision 2934308](https://he.wikisource.org/w/index.php?oldid=2934308), CC BY-SA 4.0. [Official amendment](https://fs.knesset.gov.il/24/law/24_lsr_650390.pdf), [printed archive](https://olaw.org.il/laws/law-3006.pdf), SH 3006 pp. 1098, 1111–1112, passed June 30, 2022, published July 11. [Original issue 2148](https://olaw.org.il/laws/law-2148.pdf), pp. 461–464 checked for §§52–55 and the first schedule in the earlier reading. The map comes from printed p. 464. The deposited detailed map was not seen. §§52–53 are kept as printed insertions and later wordings of the amended laws are not reconstructed. The mirror marks same-year edits, including in §53, without a separate correction text. The schedules are cited as `a1` and `a2`.
+
+## How to supply records
+
+Dates are YYYYMMDD. Closed registers treat what is missing as not having happened, so all appointments, meetings, attendance and votes must be listed. A meeting is identified by its day. A place is one point on the map, on land or in the lake. A contract's period includes every option to extend. Authorities and companies are recorded as persons where they are parties. Unrecorded loan figures leave only that year open.
+
+## Reading by section
+
+* **2, 4, 7, schedules.** The supervision area includes the point 300 metres from the shore line. The Union's own area is the marked part and the water opposite it.
+* **7, 8, 54(d).** Functions pass from the local authority when the Union starts to work, three months after commencement, or up to three months later by order. Business licensing passes only from the Minister's date, and water only if no water company has it. The date 3 August 2010 used in a record comes from the earlier reading and is evidence.
+* **9–12.** By-laws need the Minister's approval and publication. Votes count members in office on the day of the vote. Tender law under §§197–198 is external. A bridging loan is tested at its highest balance.
+* **13, 16, 17, 19.** A term is five years and ends early on the listed events. The two absence tests are read together: nine months and three missed meetings, with a proper earlier notice.
+* **14, 18.** Removal of the chair needs two thirds of all members in a special meeting. Other decisions need a majority of votes cast. One third may demand a meeting and may call it themselves after 14 full days.
+* **20.** Decisions stand despite defects in an appointment. The draft does not extend this to a decision that never had the required votes.
+* **21–22.** Interests in a company count above five percent. A role in the represented body does not count.
+* **24–26.** The Minister's powers need a demand and a missed date. Dissolution also needs a hearing and a written warning.
+* **29–36.** Two different signatories, completed procedures and a budget item. Next year's budget is due with the ministers by 30 November.
+* **37A.** Five sections apply from 11 October 2022 and the rest from 11 July 2023, also to earlier contracts. Steps taken earlier stand.
+* **40–44.** An inspector is authorised for a particular enactment. Entry to homes and security sites is tested for each visit.
+* **45–47.** Transfer happens on the ordered day. The authority may object for 30 days, except about land for public needs.
+* **48–55.** Preserved law, planning observers and the 2008 transition.
+
+Left out: contents of the municipal ordinance chapters, planning appeals and the drawing of the map.
+
+## Questions for review
+
+1. **§19(a).** A member misses three meetings in seven months. The draft keeps the seat until nine months pass. The words could also end it at the third meeting. See `council.facts`, last situation, and `absence.facts`.
+2. **§20.** A person whose appointment was defective casts the seventh vote. The draft does not count the vote for §11, although §20 may save the decision. No record tests this. The first situation of `votes.facts` shows the ordinary count.
+3. **§11(2)(b).** A lease lasts exactly five years. The draft requires seven votes and no approval of the Minister. See `votes.facts`, first situation.
+4. **§22.** A member's brother owns six percent of a supplier. The draft bars the contract, because "relative" includes such companies. See `absence.facts`, second situation.
+5. **§37A.** The transition preserves collection steps "taken before" commencement. The draft uses 11 July 2023 for every step, even under sections that began in October 2022. See `shore.facts`, last situation.

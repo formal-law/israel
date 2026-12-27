@@ -1,0 +1,2 @@
+define case1()
+  under "Withdrawal needs the direction and the court's leave for this client" if הפסקה_אסורה(@אבי,@רון,@תיק1,@20250107) and חייב_נאמנות_ללקוח(@אבי,@רון,@תיק1,@20250107)

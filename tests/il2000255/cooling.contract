@@ -1,0 +1,6 @@
+define case1()
+  under "The outgoing supplier and its affiliate must stay away for six months from a full notice" if פנייה_אסורה(@רות,@טל,@20240730)
+define case2()
+  under "The outgoing supplier and its affiliate must stay away for six months from a full notice (2)" if not (פנייה_אסורה(@גיל,@טל,@20240730))
+define case3()
+  under "The outgoing supplier and its affiliate must stay away for six months from a full notice (3)" if not (פנייה_אסורה(@רות,@טל,@20240731))

@@ -1,0 +1,4 @@
+define case1()
+  under "An unknown employment status leaves the composition open" if across some record (ייצוג_עובדים_תקין(@איגוד,@ברוש,@20200101)) and across some record (not (ייצוג_עובדים_תקין(@איגוד,@ברוש,@20200101)))
+define case2()
+  under "An unknown employment status leaves the composition open (2)" if ייצוג_עובדים_תקין(@איגוד,@ברוש,@20200101) or not עובד_הרשות(@גד,@ברוש,@20200101)

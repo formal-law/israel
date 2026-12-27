@@ -1,0 +1,8 @@
+define case1()
+  under "Removal from the list does not undo an earlier appointment" if מיוצג(@רון,@תיק1,@20250105) and not ברשימה(@אבי,@דרום,@20250105) and זכאי_לערור_על_הרשימה(@אבי,@דרום,@20250105)
+define case2()
+  under "Removal from the list does not undo an earlier appointment (2)" if across some record (מיוצג(@גלית,@תיק2,@20250105)) and across some record (not (מיוצג(@גלית,@תיק2,@20250105)))
+define case3()
+  under "Removal from the list does not undo an earlier appointment (3)" if not מיוצג(@גלית,@תיק2,@20250105) or הסכים_עורך_הדין(@אבי,@גלית,@תיק2)
+define case4()
+  under "The register entry is needed for each outside appointment" if מינוי_טעון_רישום_בפנקס(@אבי,@רון,@תיק1,@20250105)

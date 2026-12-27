@@ -1,0 +1,8 @@
+define case1()
+  under "Review hearings are covered for five years and section 25A hearings for three" if זכאי_לייצוג(@רון,@מעקב1,@20241110) and not זכאי_לייצוג(@רון,@מעקב1,@20241109)
+define case2()
+  under "Review hearings are covered for five years and section 25A hearings for three (2)" if זכאי_לייצוג(@רון,@מעקב1,@20291110) and not זכאי_לייצוג(@רון,@מעקב1,@20291111)
+define case3()
+  under "Review hearings are covered for five years and section 25A hearings for three (3)" if זכאי_לייצוג(@נועם,@דיון1,@20271110) and not זכאי_לייצוג(@נועם,@דיון1,@20271111) and זכאי_לייצוג(@רון,@מעקב1,@20271111)
+define case4()
+  under "Review hearings are covered for five years and section 25A hearings for three (4)" if not (זכאי_לייצוג(@רון,@דיון1,@20271110))

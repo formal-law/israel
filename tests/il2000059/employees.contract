@@ -1,0 +1,6 @@
+define case1()
+  under "Half of the representatives of an authority come from its employees" if ייצוג_עובדים_תקין(@איגוד,@אלון,@20240401)
+define case2()
+  under "A permit helps the single representative only while half of the whole council are employees" if ייצוג_עובדים_תקין(@איגוד,@ברוש,@20240402)
+define case3()
+  under "A permit helps the single representative only while half of the whole council are employees (2)" if not (ייצוג_עובדים_תקין(@איגוד,@ברוש,@20240403))
