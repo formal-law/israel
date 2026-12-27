@@ -1,0 +1,6 @@
+define case1()
+  under "Elapsed days from receipt to service are missing" if across some record (ימ11_הודיע_בזמן(@פוליסהא,@מטעןא,@תאונהא,@דנה,@מבטחא,@מסמךא)) and across some record (not (ימ11_הודיע_בזמן(@פוליסהא,@מטעןא,@תאונהא,@דנה,@מבטחא,@מסמךא)))
+define case2()
+  under "No completed or rounded month count accompanies the abandonment writing" if across some record (ימ11_חיוב_בביטוח_והוצאות(@כיסוי,@מטעןא,@דנה,@כתב,@מבטחא)) and across some record (not (ימ11_חיוב_בביטוח_והוצאות(@כיסוי,@מטעןא,@דנה,@כתב,@מבטחא)))
+define case3()
+  under "No completed or rounded month count accompanies the abandonment writing (2)" if across some record (ימ11_ריבית_חוקית(@כיסוי,@מטעןא,@דנה,@כתב,@מבטחא)) and across some record (not (ימ11_ריבית_חוקית(@כיסוי,@מטעןא,@דנה,@כתב,@מבטחא)))

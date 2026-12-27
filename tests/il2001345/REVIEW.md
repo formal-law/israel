@@ -29,9 +29,11 @@ The [worked examples](../../inventory/decisions.md) at `1a55bdb5` informed ident
 
 ## Author checks and limits
 
-The [split plan](il2001345.units/split.json) and [receipt](il2001345.slices.json) cover 15 chapter assemblies, eight cross-chapter assemblies and four local ones. Their 629 contract checks include migrated scenarios. Eight author records add 60 queries. Reader coverage of 283 keys measures citation only.
+The [split plan](il2001345.units/split.json) and [receipt](il2001345.slices.json) cover 15 chapter assemblies, eight cross-chapter assemblies and four local ones. Their 629 contract checks include migrated scenarios. Ten author records add 69 queries. Reader coverage of 283 keys measures citation only.
 
 Each identifier fixes one transaction, leg, parcel, incident or instrument at the indicated stage. Alternative valuations and proposed writings in one record test separate hypotheses. Comparisons use complete candidate sets, exact common units and supplied elapsed intervals. Calendar dates are Gregorian YYYYMMDD. Distinguish an event, knowledge, service, exercise and decision even on the same day. Closed lists require complete records. Missing open evidence remains uncertain. Many results are individual grounds or duties. Only selected assemblies combine them. No general ledger, reconstruction of missing documents, resolution of conflicting evidence, automatic office succession or judicial discretion is supplied.
+
+[Notice and payment intervals](intervals.facts) compare notices served four and three days after receipt. The same test checks three insurers who received an abandonment writing at different times. In §218 each notice identifies one service to one insurer for the given insured party and incident. Give a repeated service its own notice identifier. In §226 each abandonment writing and insurer identify one assessment. Use a fresh record for a later assessment. Supply completed months for payment and months rounded up for interest, both net of suspension. The draft checks each count separately and assumes consistent rounding. It does not calculate either count from dates. [Missing intervals](unmeasured.facts) leave the corresponding thresholds open even if the record supplies no other elapsed time.
 
 ## Questions for review
 

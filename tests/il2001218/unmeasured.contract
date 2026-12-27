@@ -1,0 +1,4 @@
+define case1()
+  under "No elapsed hours supplied for the private car" if across some record (שוהפרות_פרט_א42(@ספקא,@שכירהא)) and across some record (not (שוהפרות_פרט_א42(@ספקא,@שכירהא)))
+define case2()
+  under "No working day count supplied for the bus" if across some record (שוהפרות_פרט_א44(@ספקא,@הזמנהא)) and across some record (not (שוהפרות_פרט_א44(@ספקא,@הזמנהא)))

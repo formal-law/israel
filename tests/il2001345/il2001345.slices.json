@@ -1,6 +1,6 @@
 {
   "book": "../../../lawbook-israel/חוק-הסחר-הימי-העותומני/rules.law",
-  "rules": "53ec4becf6f62d768d6b173c70acc75946148f0d40968a2619804c6fa3d32c30",
+  "rules": "03f73eabe1857fc34c0edc813404d102e0c4f8f27badc79a3399b28a9d02d3ea",
   "spec": "f0ab3a83b96917476d687aadc2ae0dff860f9b2871a60fa1d54f8e7dfcf76cad",
   "files": {
     "mc01.law": "976c38b2d12567146980fec83de74fad6232675878b30bee172c2ba3a1e22bb1",
@@ -33,7 +33,7 @@
     "mc10.law": "a13116ec6be18269fcc7a25739d309d97c3c44e9dd34de5cef7c67b00c950833",
     "mc10.cases.law": "cc0224e4899ef7260bc1871c74d76fdd04c914d9fb4b86ba0440059d24655388",
     "mc10.contract": "6aa1ffa52b1120b2698fa0fe38ab39baf9a828483520db3436878c1eabe9dfdf",
-    "mc11.law": "37aa1526c9e736d030d5dc5f1bd031307a4f557dcb7420e399d9c6437fc934be",
+    "mc11.law": "00e0397da4d52857725f6677dd36cb9b30216bb563c369a655af9335f1c9e2e3",
     "mc11.cases.law": "38bf612785abf0077e3f1f696e6dfa7b78ab89e343ba8d7a3011c00188942e2c",
     "mc11.contract": "54586d74e812b414caef0911edcdaf1b2f989dc8696888a59565d3f972032418",
     "mc12.law": "3b81074afac0052d27d6701869eed4a9d85d57b1a63df4f859ae3dad9ee09e21",

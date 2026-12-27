@@ -1,0 +1,8 @@
+define case1()
+  under "Private cars supplied in 24 and 25 hours by separate suppliers" if not (שוהפרות_פרט_א42(@ספקא,@שכירהא))
+define case2()
+  under "Private cars supplied in 24 and 25 hours by separate suppliers (2)" if שוהפרות_פרט_א42(@ספקב,@שכירהב)
+define case3()
+  under "Buses supplied in five and six working days on different orders" if not (שוהפרות_פרט_א44(@ספקא,@הזמנהא))
+define case4()
+  under "Buses supplied in five and six working days on different orders (2)" if שוהפרות_פרט_א44(@ספקב,@הזמנהב)
