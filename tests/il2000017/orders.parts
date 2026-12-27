@@ -1,0 +1,4 @@
+book il2000017.units/calendar.law lexicon ../../../hereby/lexicons/he.txt
+book il2000017.units/orders-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000017.units/orders.law lexicon ../../../hereby/lexicons/he.txt
+record orders.law lexicon ../../../hereby/lexicons/he.txt

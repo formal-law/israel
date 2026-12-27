@@ -1,0 +1,8 @@
+define case1()
+  under "A deferral of up to a year moves the start only if the committee approved it, and it leaves the payment mechanism alone" if across some record (תיקון_בתוקף(@20280531)) and across some record (not (תיקון_בתוקף(@20280531)))
+define case2()
+  under "A deferral of up to a year moves the start only if the committee approved it, and it leaves the payment mechanism alone (2)" if not (תיקון_בתוקף(@20280531) and ועדת_הפנים_אישרה_דחייה(@תחילת_התיקון,@20280601))
+define case3()
+  under "A deferral of up to a year moves the start only if the committee approved it, and it leaves the payment mechanism alone (3)" if תיקון_בתוקף(@20280601)
+define case4()
+  under "A deferral of up to a year moves the start only if the committee approved it, and it leaves the payment mechanism alone (4)" if מנגנון_התשלומים_חל(@20290727)

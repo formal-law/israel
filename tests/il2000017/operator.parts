@@ -1,0 +1,4 @@
+book il2000017.units/calendar.law lexicon ../../../hereby/lexicons/he.txt
+book il2000017.units/licence-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000017.units/licence.law lexicon ../../../hereby/lexicons/he.txt
+record operator.law lexicon ../../../hereby/lexicons/he.txt

@@ -1,0 +1,36 @@
+# slice il2000017.slices.json offences
+## A company that dumps heavy waste for a monthly gain of 150,000 faces the highest grade, and one shekel less leaves the third
+כן תאגיד(אלפא)
+כן המעשה_של(מ1,אלפא)
+כן המעשה_ביום(מ1,20280301)
+כן המעשה_לפי(מ1,פסקה_ג1א)
+כן רווח_בחודש(מ1,150000)
+כן המעשה_של(מ2,דן)
+כן המעשה_ביום(מ2,20280301)
+כן המעשה_לפי(מ2,פסקה_ג1א)
+כן רווח_בחודש(מ2,149999)
+לא נזק_או_זיהום_חמור(מ2)
+? yes: קנס_מרבי(@מ1,@8)
+? yes: מאסר_מרבי(@מ1,@5)
+? no: אחריות_קפידה(@מ1)
+? yes: קנס_מרבי(@מ2,@2)
+? yes: מאסר_מרבי(@מ2,@3)
+? yes: אחריות_קפידה(@מ2)
+## Half the quantity reaches the highest grade only with grave damage
+כן המעשה_של(מ3,דן)
+כן המעשה_ביום(מ3,20280301)
+כן המעשה_לפי(מ3,פסקה_ג1א)
+כן היקף_הפסולת(מ3,1250)
+משתנה נזק_או_זיהום_חמור(מ3) = damage
+? open: מאסר_מרבי(@מ3,@5)
+? no: מאסר_מרבי(@מ3,@5) and not נזק_או_זיהום_חמור(@מ3)
+## Acting without registration is an offence only from the amendment's start
+כן המעשה_של(מ4,דן)
+כן המעשה_ביום(מ4,20280126)
+כן המעשה_לפי(מ4,פסקה_ב4ב)
+? no: עבירה_בתוקף(@מ4)
+## An active manager answers for the company's act and a limited partner does not
+כן תפקידו_בתאגיד(רות,אלפא,מנהל_פעיל)
+כן תפקידו_בתאגיד(נועה,אלפא,שותף_מוגבל)
+? yes: נושא_משרה_אחראי(@רות,@מ1)
+? no: נושא_משרה_אחראי(@נועה,@מ1)

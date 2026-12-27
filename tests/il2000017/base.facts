@@ -1,0 +1,31 @@
+# slice il2000017.slices.json base
+## Without a deferral order the amendment starts eighteen months after publication and the payment mechanism three years after it
+סוג תאריך = 20280126, 20280127, 20290726, 20290727
+? no: תיקון_בתוקף(@20280126)
+? yes: תיקון_בתוקף(@20280127)
+? no: מנגנון_התשלומים_חל(@20290726)
+? yes: מנגנון_התשלומים_חל(@20290727)
+## A decision taken in office stays an officer's decision, and one taken after leaving office does not count
+כן החל_לכהן(מיכל,ממונה,20280127)
+כן חדל_לכהן(מיכל,ממונה,20290101)
+כן קיבל_החלטה(מיכל,ה1,20280301)
+כן מין_ההחלטה(ה1,רישום_עוסק)
+כן קיבל_החלטה(מיכל,ה2,20290101)
+כן מין_ההחלטה(ה2,רישום_עוסק)
+? yes: החלטת_ממונה(@ה1,@רישום_עוסק,@20280301)
+? no: החלטת_ממונה(@ה2,@רישום_עוסק,@20290101)
+## Exactly one cubic metre is below the schedule and one litre more is within it
+כן מין_הכלי(מכולה,כלי_אצירה)
+כן מיועד_לפסולת_בניין(מכולה)
+כן מיועד_להתקנה_על_רכב(מכולה)
+כן קיבולת(מכולה,1000)
+כן מין_הכלי(משאית,משא)
+כן מיועד_לפסולת_בניין(משאית)
+כן קיבולת(משאית,1001)
+? no: כלי_מחלק_ג(@מכולה)
+? yes: כלי_מחלק_ג(@משאית)
+## Another person acting for a town does not share its exemption
+כן סוג_הרשות(עיר,עירייה)
+כן הכלי_לפסולת_מתחום(משאית,עיר)
+? yes: רשות_פטורה_לכלי(@עיר,@משאית)
+? no: רשות_פטורה_לכלי(@מיכל,@משאית)

@@ -1,0 +1,4 @@
+book il2000017.units/calendar.law lexicon ../../../hereby/lexicons/he.txt
+book il2000017.units/payments-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000017.units/payments.law lexicon ../../../hereby/lexicons/he.txt
+record payments.law lexicon ../../../hereby/lexicons/he.txt

@@ -1,0 +1,8 @@
+define case1()
+  under "Three months from the end of November end on the last day of February" if not (חלפו_חודשים(@3,@20271130,@20280228))
+define case2()
+  under "Three months from the end of November end on the last day of February (2)" if חלפו_חודשים(@3,@20271130,@20280229)
+define case3()
+  under "Three months from the end of November end on the last day of February (3)" if not (חלפו_יותר_מ(@90,@20271130,@20280228))
+define case4()
+  under "Three months from the end of November end on the last day of February (4)" if חלפו_יותר_מ(@90,@20271130,@20280229)

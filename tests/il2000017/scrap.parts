@@ -1,0 +1,4 @@
+book il2000017.units/calendar.law lexicon ../../../hereby/lexicons/he.txt
+book il2000017.units/scrap-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000017.units/scrap.law lexicon ../../../hereby/lexicons/he.txt
+record scrap.law lexicon ../../../hereby/lexicons/he.txt

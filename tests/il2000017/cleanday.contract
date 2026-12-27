@@ -1,0 +1,8 @@
+define case1()
+  under "The national cleaning day falls in the thirty days before the fifteenth of Nisan, and schools must take part" if יום_ניקיון_כדין(@2027,@20270323)
+define case2()
+  under "The national cleaning day falls in the thirty days before the fifteenth of Nisan, and schools must take part (2)" if not (יום_ניקיון_כדין(@2027,@20270322))
+define case3()
+  under "The national cleaning day falls in the thirty days before the fifteenth of Nisan, and schools must take part (3)" if חסרות_פעולות(@מוסד_חינוך,@2027)
+define case4()
+  under "The national cleaning day falls in the thirty days before the fifteenth of Nisan, and schools must take part (4)" if not (חסרות_פעולות(@מחנה_צבא,@2027))

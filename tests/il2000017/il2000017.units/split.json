@@ -1,0 +1,293 @@
+{
+  "parts": [
+    "calendar",
+    "base",
+    "litter",
+    "conduct",
+    "sites",
+    "register",
+    "applications",
+    "licence",
+    "terms",
+    "joint",
+    "operate",
+    "track",
+    "note",
+    "privacy",
+    "payments",
+    "containers",
+    "haul",
+    "producer",
+    "plans",
+    "scrap",
+    "levy",
+    "rates",
+    "fund",
+    "inspect",
+    "offences",
+    "orders",
+    "court",
+    "fines",
+    "general"
+  ],
+  "assemblies": {
+    "calendar": {
+      "books": [
+        "calendar.law"
+      ],
+      "record": "calendar.cases.law",
+      "contract": "calendar.contract"
+    },
+    "base": {
+      "books": [
+        "calendar.law",
+        "base.law"
+      ],
+      "record": "base.cases.law",
+      "contract": "base.contract"
+    },
+    "litter": {
+      "books": [
+        "calendar.law",
+        "litter-deps.law",
+        "litter.law"
+      ],
+      "record": "litter.cases.law",
+      "contract": "litter.contract"
+    },
+    "conduct": {
+      "books": [
+        "calendar.law",
+        "conduct-deps.law",
+        "conduct.law"
+      ],
+      "record": "conduct.cases.law",
+      "contract": "conduct.contract"
+    },
+    "sites": {
+      "books": [
+        "calendar.law",
+        "sites-deps.law",
+        "sites.law"
+      ],
+      "record": "sites.cases.law",
+      "contract": "sites.contract"
+    },
+    "register": {
+      "books": [
+        "calendar.law",
+        "register-deps.law",
+        "register.law"
+      ],
+      "record": "register.cases.law",
+      "contract": "register.contract"
+    },
+    "applications": {
+      "books": [
+        "calendar.law",
+        "applications-deps.law",
+        "applications.law"
+      ],
+      "record": "applications.cases.law",
+      "contract": "applications.contract"
+    },
+    "licence": {
+      "books": [
+        "calendar.law",
+        "licence-deps.law",
+        "licence.law"
+      ],
+      "record": "licence.cases.law",
+      "contract": "licence.contract"
+    },
+    "terms": {
+      "books": [
+        "calendar.law",
+        "terms-deps.law",
+        "terms.law"
+      ],
+      "record": "terms.cases.law",
+      "contract": "terms.contract"
+    },
+    "joint": {
+      "books": [
+        "calendar.law",
+        "joint-deps.law",
+        "joint.law"
+      ],
+      "record": "joint.cases.law",
+      "contract": "joint.contract"
+    },
+    "operate": {
+      "books": [
+        "calendar.law",
+        "operate-deps.law",
+        "operate.law"
+      ],
+      "record": "operate.cases.law",
+      "contract": "operate.contract"
+    },
+    "track": {
+      "books": [
+        "calendar.law",
+        "track-deps.law",
+        "track.law"
+      ],
+      "record": "track.cases.law",
+      "contract": "track.contract"
+    },
+    "note": {
+      "books": [
+        "calendar.law",
+        "note-deps.law",
+        "note.law"
+      ],
+      "record": "note.cases.law",
+      "contract": "note.contract"
+    },
+    "privacy": {
+      "books": [
+        "calendar.law",
+        "privacy-deps.law",
+        "privacy.law"
+      ],
+      "record": "privacy.cases.law",
+      "contract": "privacy.contract"
+    },
+    "payments": {
+      "books": [
+        "calendar.law",
+        "payments-deps.law",
+        "payments.law"
+      ],
+      "record": "payments.cases.law",
+      "contract": "payments.contract"
+    },
+    "containers": {
+      "books": [
+        "calendar.law",
+        "containers-deps.law",
+        "containers.law"
+      ],
+      "record": "containers.cases.law",
+      "contract": "containers.contract"
+    },
+    "haul": {
+      "books": [
+        "calendar.law",
+        "haul-deps.law",
+        "haul.law"
+      ],
+      "record": "haul.cases.law",
+      "contract": "haul.contract"
+    },
+    "producer": {
+      "books": [
+        "calendar.law",
+        "producer-deps.law",
+        "producer.law"
+      ],
+      "record": "producer.cases.law",
+      "contract": "producer.contract"
+    },
+    "plans": {
+      "books": [
+        "calendar.law",
+        "plans-deps.law",
+        "plans.law"
+      ],
+      "record": "plans.cases.law",
+      "contract": "plans.contract"
+    },
+    "scrap": {
+      "books": [
+        "calendar.law",
+        "scrap-deps.law",
+        "scrap.law"
+      ],
+      "record": "scrap.cases.law",
+      "contract": "scrap.contract"
+    },
+    "levy": {
+      "books": [
+        "calendar.law",
+        "levy-deps.law",
+        "levy.law"
+      ],
+      "record": "levy.cases.law",
+      "contract": "levy.contract"
+    },
+    "rates": {
+      "books": [
+        "calendar.law",
+        "rates-deps.law",
+        "rates.law"
+      ],
+      "record": "rates.cases.law",
+      "contract": "rates.contract"
+    },
+    "fund": {
+      "books": [
+        "calendar.law",
+        "fund-deps.law",
+        "fund.law"
+      ],
+      "record": "fund.cases.law",
+      "contract": "fund.contract"
+    },
+    "inspect": {
+      "books": [
+        "calendar.law",
+        "inspect-deps.law",
+        "inspect.law"
+      ],
+      "record": "inspect.cases.law",
+      "contract": "inspect.contract"
+    },
+    "offences": {
+      "books": [
+        "calendar.law",
+        "offences-deps.law",
+        "offences.law"
+      ],
+      "record": "offences.cases.law",
+      "contract": "offences.contract"
+    },
+    "orders": {
+      "books": [
+        "calendar.law",
+        "orders-deps.law",
+        "orders.law"
+      ],
+      "record": "orders.cases.law",
+      "contract": "orders.contract"
+    },
+    "court": {
+      "books": [
+        "calendar.law",
+        "court-deps.law",
+        "court.law"
+      ],
+      "record": "court.cases.law",
+      "contract": "court.contract"
+    },
+    "fines": {
+      "books": [
+        "calendar.law",
+        "fines-deps.law",
+        "fines.law"
+      ],
+      "record": "fines.cases.law",
+      "contract": "fines.contract"
+    },
+    "general": {
+      "books": [
+        "calendar.law",
+        "general-deps.law",
+        "general.law"
+      ],
+      "record": "general.cases.law",
+      "contract": "general.contract"
+    }
+  }
+}

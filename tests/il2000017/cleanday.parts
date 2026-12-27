@@ -1,0 +1,4 @@
+book il2000017.units/calendar.law lexicon ../../../hereby/lexicons/he.txt
+book il2000017.units/general-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000017.units/general.law lexicon ../../../hereby/lexicons/he.txt
+record cleanday.law lexicon ../../../hereby/lexicons/he.txt

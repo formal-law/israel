@@ -1,0 +1,12 @@
+# Written by tools/cases.py from calendar.facts. Change that file.
+סוג מספר_יום = 46721, 46811, 46812, 46813
+סוג שנה = 2027, 2028
+סוג תאריך = 20271130, 20280228, 20280229, 20280301
+
+# לוח השנה
+כן מספרו_בלוח(20271130,46721)
+כן מספרו_בלוח(20280228,46811)
+כן מספרו_בלוח(20280229,46812)
+כן מספרו_בלוח(20280301,46813)
+
+# Three months from the end of November end on the last day of February
