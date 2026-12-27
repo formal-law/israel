@@ -1,0 +1,6 @@
+define case1()
+  under "A lease alone, without a measured term" if across some record (מקרקעין(@חצר)) and across some record (not (מקרקעין(@חצר)))
+define case2()
+  under "A lease alone, without a measured term (2)" if מקרקעין(@חצר) or not חכירה_מעל_עשור_ללא_מדידה(@חצר)
+define case3()
+  under "A lease alone, without a measured term (3)" if not (מקרקעין(@חצר) and not חכירה_מעל_עשור_ללא_מדידה(@חצר))

@@ -1,0 +1,8 @@
+define case1()
+  under "Thirteen months after receipt and a subsequent matching assessment" if not (סמכות_דרישה(@דן,@לאה,@ראשון,@19840720))
+define case2()
+  under "Thirteen months after receipt and a subsequent matching assessment (2)" if not (מס_נוסף_רבע_הפרש_מסוף_השנה(@לאה,@תיקון,@19840919))
+define case3()
+  under "The assistant made an actual demand within a year, and the chief collector cannot extend" if not (מס_נוסף_רבע_הפרש_מסוף_השנה(@לאה,@טעות,@19840820))
+define case4()
+  under "The assistant made an actual demand within a year, and the chief collector cannot extend (2)" if מס_נוסף_רבע_הפרש_מסוף_השנה(@לאה,@חסר,@19840820)
