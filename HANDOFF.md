@@ -27,9 +27,13 @@ see [one event with several effects](inventory/questions/separateeffects.md).
 * The Civil Service records now include the new currency unit. Two cases for `il2000485` were split
   to keep all their questions within engine limits. The stale certificate for `il2000782` was also
   split and regenerated. Check the complete title even when all the newly written cases pass.
-* All 93 tool tests passed. The whole-book draft regression and reader checks are in progress.
-  The frozen Health Insurance example failed at `browser.cjs` line 145 after a change to the reader
-  vocabulary. Recheck the browser and reader against the same content before closing verification.
+* All 93 tool tests passed. A separate check of 4,557 generated scenarios in the 250 incoming
+  titles found no remaining differences between facts and generated records in that check.
+* The browser exercised 36 edition payloads on a private draft build with 34 frozen examples.
+  The Health Insurance example uses different vocabulary than the current rules at the same
+  edition ID. The renderer now chooses from the declared types. The unchanged browser assertions
+  and a separate reader check of the two affected live titles passed.
+* The whole-book draft regression and live reader scan are still running at this checkpoint.
 
 ### Independent samples
 
