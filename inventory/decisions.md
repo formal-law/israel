@@ -26,6 +26,8 @@ The linked reviews give the actual choices and outstanding questions for each dr
 | A deadline close to commencement | [Students](#students) and [school first aid](#school-first-aid) | Move submission across its deadline while holding approval fixed. Check whether an amendment changes an existing duty or introduces a separate one. |
 | Several conditions on the same person or institution | [Shops](#shops), [bereaved parents](#bereaved-parents) and [school first aid](#school-first-aid) | Change one role or threshold. Check which clauses actually refer to it. |
 | A civil claim or remedy | [Bereaved parents](#bereaved-parents), [shops](#shops) and the [benefits review](../tests/il2000605/REVIEW.md) | Keep the allegation and change the proof. Ask separately about the forum, the violation and each remedy. |
+| Multiple jobs, items or judgments | [Four comparisons](#four-checks-against-the-preceding-rules) | Give one employer notice, authorize one story or satisfy one award. Check the other one. |
+| An event before a change of authority | [Earlier decisions](#dates-versions-and-earlier-decisions) | Move the appointment across the warning date. Keep the later violation fixed. |
 
 See [questions from 19 more titles](first-pass-questions.md) for timing, changes of wording or contracting
 party, separate duties and the scope of exceptions. The [comparison of related provisions](related-provisions.md)
@@ -89,6 +91,7 @@ including where they differ from a provisional recommendation. These are languag
 | Earlier acts, territory and transitional restrictions | [Land use and conduct](questions/jurisdiction.md) |
 | Overlapping claims, review dates and separate decision makers | [Work, property and compensation](questions/payroll.md) |
 | Licences, exemptions and sunset dates | [Commerce and temporary measures](questions/commerce.md) |
+| Declarations, emergency powers and continuing obligations | [Civil defence](questions/shelter.md) |
 
 ## Three comparisons with the preceding rules
 
@@ -249,6 +252,58 @@ A [sale between two possible demand times](../tests/il2001078/assessment.facts) 
 when the temporary extension applied. With [two municipal relief rates](../tests/il2000562/grant.facts)
 the draft counts each month once at its highest rate, an assumption for review. Earlier jurisdiction
 under the deleted [disciplinary schedule item](../tests/il2001234/change.facts) remains open.
+
+## Four checks against the preceding rules
+
+A model read selected Hebrew provisions and ran `law ask` on the rules at `a9b2ec4b`
+and the first approximations, varying the records where needed. No lawyer reviewed these examples.
+
+- **Spouse illness and organ donation §§1–2.** With five ordinary and 53 cancer days already
+  used, both versions allow two more cancer days and seven separate donor days. The old record
+  did not identify employers. The initial draft let Dan charge both vacation balances when
+  he missed only his State job. The [two jobs](../tests/il2000160/jobs.facts) now require
+  separate evidence of absence and notice. Annual totals still follow the worker.
+- **Telegraphic news §§3–6.** Both versions reject a sender's signature in place of the
+  right holder's. One transmission carries two protected stories from the same holder.
+  The old rule and initial draft let one writing cover both. The [correction](../tests/il2000869/consent.facts)
+  confines permission to the named story and transmission. A separate transmission of that
+  story in the same minute still needs consent.
+- **The State in civil proceedings §§6A–7.** Both versions reject the special eviction
+  procedure when the debtor gets 20 days of warning and a neighbour gets 21. In the initial
+  draft a future judgment against the State revived two completed duties. The [replay](../tests/il2000829/representation.facts)
+  keeps both duties closed until judgment and distinguishes two awards issued the same day.
+  Forwarding and carrying out one leaves the other outstanding.
+- **Gyms §4.** Neither version accepts another person's medical certificate for a minor.
+  The old record supplied elapsed time. In the first draft, a certificate delivered late
+  on 1 January 2024 escaped the renewal check early on 1 January 2025. [Renewals](../tests/il2001040/renew.facts)
+  now use calendar anniversaries. Whether both the annual certificate and the two-year
+  declaration remain necessary is open.
+
+### Dates, versions and earlier decisions
+
+A language model varied the linked controls in seven first approximations. The final sample
+passed 228 engine checks in 28 records across eleven editions. No lawyer reviewed it.
+
+- **Broadcast warnings §5.** The first draft counted a warning received before the supervisor’s
+  only appointment. Both editions now check [authority at receipt](../tests/il2001125/il2001125.facts).
+  In [July’s projection](../tests/il2001125/2026-07-28-3572-0992.facts), a cable council warning
+  on 27 July 2028 counted against a repeat the next day, after the regulator changed.
+  A warning from the same council on 28 July failed. Whether earlier warnings survive needs review.
+- **Alcohol advertising §§6, 12.** The draft lost a [consultation](../tests/il2000208/il2000208.facts)
+  with the Second Authority when the committee approved identical text a day later.
+  Both editions now retain it. [July’s projection](../tests/il2000208/2026-07-28-3572-0992.facts)
+  changes the cable route on 28 July 2028. December’s retrospective repeal keeps the former council.
+- **Recycling §§7–8.** When Dan removed the entire lot, the draft still allowed Gal to
+  [remove it again](../tests/il2000077/bins.facts). Removal now ends both proposals.
+  The plant route survives repeal of §8. Prior inspector authority stays open without evidence.
+
+For [Army Radio](../tests/il2000151/il2000151.facts), later regulations did not restart
+the eighteen months. A [district court decision](../tests/il2213979/changes.facts) on
+29 January 2026 used the new ceiling despite earlier filing. The [investment order](../tests/il2000778/il2000778.facts)
+left January 1993 approvals open but preserved the document exemption from a December approval.
+In a [local election](../tests/il2001038/rate.facts), the adult rate changed from 25 to
+18 percent at payment on 16 July 2026. Youth treatment continued. The amendment’s reach
+beyond the Knesset election remains a question for review.
 
 ## What the blind samples changed
 

@@ -52,6 +52,14 @@ Keep the next pass through the drafts separate from this review of questions.
    permission to act from the effect of a completed act, and evidence available when deciding from
    later evidence about that decision. When a holder changes, ask which earlier acts still count
    for this particular interest. Try the same act for an unrelated interest.
+   Put two judgments in one proceeding or two items in one transfer. Give evidence for one
+   item only. Add a later event and ask again about the earlier date. Check whether authority
+   already existed when the person acted.
+   When digits in a date encode the order of events within a day, renumber one earlier event from
+   00 to 99 without changing its order relative to any other event. Ask at 50 on the anniversary.
+   A calendar limit should give the same answer in both records. Explain whether the anniversary
+   counts and what happens on leap days. Treat an actual time of day according to the text.
+   See the [comparisons](inventory/decisions.md#four-checks-against-the-preceding-rules).
    Keep the distinguishing case even when the answer is disputed.
 3. **Review common questions.** Group reports by the decision they require. Check each provision before generalising.
    In the [decision notes](inventory/decisions.md) record the working answer, reason, limits, affected IDs and a test
