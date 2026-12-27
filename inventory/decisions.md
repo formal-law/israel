@@ -552,7 +552,30 @@ These targeted examples cannot estimate accuracy across the lawbook.
 | [Tekuma rehabilitation](../tests/il2230735/REVIEW.md) | 26 | 2 | 60 | 16 | 3 |
 | [State education](../tests/il2000665/REVIEW.md) | 27 | 5 | 45 | 13 | 5 |
 | [Defence export controls](../tests/il2000495/REVIEW.md) | 26 | 7 | 47 | 18 | 8 |
-| **Total** | **573** | **99** | **1333** | **436** | **152** |
+| [Water metering](../tests/il2000980/REVIEW.md) | 18 | 1 | 43 | 10 | 3 |
+| [Wingate Institute](../tests/il2016295/REVIEW.md) | 24 | 1 | 53 | 15 | 4 |
+| [Reserve service](../tests/il2001396/REVIEW.md) | 29 | 8 | 64 | 30 | 7 |
+| [Veterinary surgeons](../tests/il2000523/REVIEW.md) | 36 | 0 | 63 | 24 | 7 |
+| [National priorities, 2013–14](../tests/il2001372/REVIEW.md) | 19 | 10 | 46 | 12 | 3 |
+| **Total** | **699** | **119** | **1602** | **527** | **176** |
+
+For the five titles from water metering through national priorities, the editors
+replayed 126 runnable records unchanged. Of 91 initial differences, 74 cleared
+and 17 persisted. Another 7 answers diverged. The 20 rejected submissions
+contributed no answers.
+
+* The water examples distinguish supply to a specified consumer from a general duty
+  to meter water. The date of completion alone may leave continued supply uncertain.
+* The Wingate questions include whether a deputy had authority and whether work
+  on an existing facility was an upgrade or new construction.
+* In reserve service, evidence that a military order covered a person on a particular
+  date matters. A departure record alone does not establish the destination.
+* In veterinary licensing, two readings differ on the treatment of agency workers and
+  permitted assistants. Separate examples add the order of simultaneous course
+  entries and missing evidence about training and dates.
+* In national priorities, pairing each teaching block with its pupil count can
+  change the result. A marginal cap on the final unit of a purchase and the bands
+  reached by the entire purchase answer different questions.
 
 For the five titles from freedom of information through defence export controls, editors replayed
 118 runnable records unchanged. Of 86 initial differences, 62 cleared and 24 persisted.
