@@ -1,0 +1,6 @@
+define case1()
+  under "No known age or seniority in the record" if across some record (גיל_מספיק(@גל,@מינוי)) and across some record (not (גיל_מספיק(@גל,@מינוי)))
+define case2()
+  under "No known age or seniority in the record (2)" if across some record (ותק_מספיק(@גל,@מינוי)) and across some record (not (ותק_מספיק(@גל,@מינוי)))
+define case3()
+  under "No measurement of prior temporary service" if across some record (מינוי_זמני_אפשרי(@גל,@מינוי)) and across some record (not (מינוי_זמני_אפשרי(@גל,@מינוי)))

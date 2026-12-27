@@ -1,0 +1,9 @@
+## No known age or seniority in the record
+? open: גיל_מספיק(@גל,@מינוי)
+? open: ותק_מספיק(@גל,@מינוי)
+
+## No measurement of prior temporary service
+כן קאדי_אזורי(גל,מינוי)
+כן הסכים_למינוי(גל,מינוי)
+כן הסכים_ראש_ערעורים(מינוי)
+? open: מינוי_זמני_אפשרי(@גל,@מינוי)

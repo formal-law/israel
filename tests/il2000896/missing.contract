@@ -1,0 +1,4 @@
+define case1()
+  under "Missing duration and concentration in isolation" if across some record (בשלוש_שעות(@יחידה)) and across some record (not (בשלוש_שעות(@יחידה)))
+define case2()
+  under "Missing duration and concentration in isolation (2)" if across some record (חריגה_בדגימה(@יחידה)) and across some record (not (חריגה_בדגימה(@יחידה)))

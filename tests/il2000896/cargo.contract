@@ -1,0 +1,6 @@
+define case1()
+  under "A broker and two shipments with different customs histories" if אחריות_אישית_לתשלום(@יעל,@גל,@חבית,@20250401) and not אחריות_אישית_לתשלום(@יעל,@גל,@ארגז,@20250401)
+define case2()
+  under "A broker and two shipments with different customs histories (2)" if מכירה_ללא_התרה(@ארגז,@20250501) and not מכירה_ללא_התרה(@ארגז,@20250430) and not מכירה_ללא_התרה(@ארגז,@20250502)
+define case3()
+  under "A broker and two shipments with different customs histories (3)" if מכירה_לאחר_התרה(@חבית,@20250409) and not מכירה_לאחר_התרה(@חבית,@20250408) and not מכירה_לאחר_התרה(@חבית,@20250410)

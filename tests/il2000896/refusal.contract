@@ -1,0 +1,6 @@
+define case1()
+  under "One saliva refusal, two blood requests and a different vessel" if בסיס_לחשד(@דן,@יעל,@פה) and not דין_מסרב(@דן,@יעל,@פה)
+define case2()
+  under "One saliva refusal, two blood requests and a different vessel (2)" if דרישת_דם_או_שתן(@דן,@יעל,@נוזל) and not דרישת_דם_או_שתן(@דן,@יעל,@למחר)
+define case3()
+  under "One saliva refusal, two blood requests and a different vessel (3)" if דין_מסרב(@דן,@יעל,@חוזרת) and not דין_מסרב(@דן,@יעל,@נוזל)

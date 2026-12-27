@@ -1,0 +1,8 @@
+define case1()
+  under "A signed delegation with later approval and a future appointment" if נטילת_תשלומים(@דן,@היטל,@20250331,@20250403) and not נטילת_תשלומים(@דן,@היטל,@20250331,@20250402)
+define case2()
+  under "A signed delegation with later approval and a future appointment (2)" if not (נטילת_תשלומים(@דן,@אגרה,@20250401,@20250403))
+define case3()
+  under "A signed delegation with later approval and a future appointment (3)" if מנהל_ישיב_בכתב(@דן,@ראשונה,@20250401) and מנהל_ישיב_בכתב(@דן,@ראשונה,@20250402) and not מנהל_ישיב_בכתב(@דן,@ראשונה,@20250403)
+define case4()
+  under "A signed delegation with later approval and a future appointment (4)" if מנהל_ישיב_בכתב(@דן,@נוספת,@20250403)

@@ -1,0 +1,20 @@
+# Written by tools/cases.py from undated.facts. Change that file.
+סוג אדם = גל
+סוג בית_דין = אין
+סוג גיל = 0
+סוג הליך = אין
+סוג חודשים = 0
+סוג ימים = 0
+סוג מינוי = מינוי
+סוג מסמך = אין
+סוג מספרים = 0
+סוג רגע = 0
+סוג שנות_ניסיון = 0
+סוג תאריך = 20240101
+
+# No known age or seniority in the record
+
+# No measurement of prior temporary service
+כן קאדי_אזורי(גל,מינוי)
+כן הסכים_למינוי(גל,מינוי)
+כן הסכים_ראש_ערעורים(מינוי)

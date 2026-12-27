@@ -1,0 +1,6 @@
+define case1()
+  under "A later indictment cannot prevent an earlier lapse" if בטלות(@יעל,@ראשון,@אחת,@20250701) and not בטלות(@יעל,@ראשון,@אחת,@20250630)
+define case2()
+  under "A later indictment cannot prevent an earlier lapse (2)" if בטלות(@יעל,@ראשון,@אחת,@20250702) and not בטלות(@גל,@שני,@שתיים,@20250702)
+define case3()
+  under "A later indictment cannot prevent an earlier lapse (3)" if בטלות(@גל,@שני,@שתיים,@20251001) and בטלות(@גל,@שני,@שתיים,@20251002)

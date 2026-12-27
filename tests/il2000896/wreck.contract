@@ -1,0 +1,6 @@
+define case1()
+  under "Publication for an unknown owner and the sale notice are separate" if סילוק_או_מכירה(@שבר,@20250302) and not סילוק_או_מכירה(@שבר,@20250301) and not סילוק_או_מכירה(@שבר,@20250316)
+define case2()
+  under "Publication for an unknown owner and the sale notice are separate (2)" if פרסום_מכירה(@סירה,@20250316) and not פרסום_מכירה(@אופנועים,@20250316)
+define case3()
+  under "Publication for an unknown owner and the sale notice are separate (3)" if קניין_נקי(@רות,@סירה) and עודף_בנאמנות_וכפוף_לשעבודים(@סירה,@10) and not עודף_בנאמנות_וכפוף_לשעבודים(@סירה,@20)
