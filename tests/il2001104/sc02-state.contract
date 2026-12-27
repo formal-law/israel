@@ -1,0 +1,6 @@
+define case1()
+  under "The State sells shares of a company to the employees of that company" if not (שוקב_נדרש(@מדינה,@הצעה1))
+define case2()
+  under "The State sells shares of a company to the employees of that company (2)" if שוקב_נדרש(@מדינה,@הצעה2)
+define case3()
+  under "The State sells shares of a company to the employees of that company (3)" if not (שוקב_נדרש(@מדינה,@הצעה3))

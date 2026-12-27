@@ -1,0 +1,4 @@
+define case1()
+  under "A guarantor whose accounts were in the prospectus reports while the guarantee is in force" if שוקז_חובת_דוח(@אורן,@אגח1,@דוח1,@20250401) and not שוקז_חובת_דוח(@אורן,@אגח1,@דוח1,@20250501)
+define case2()
+  under "A guarantor whose accounts were in the prospectus reports while the guarantee is in force (2)" if not (שוקז_חובת_דוח(@גפן,@אגח1,@דוח1,@20250401))

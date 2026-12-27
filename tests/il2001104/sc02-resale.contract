@@ -1,0 +1,2 @@
+define case1()
+  under "Shares bought privately from the allottee in a later quarter and sold above the quantity" if שוקב_חוזרת(@רות,@הצעה1,@מניה1) and not שוקב_חוזרת(@גיל,@הצעה2,@מניה1)

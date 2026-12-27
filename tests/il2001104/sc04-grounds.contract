@@ -1,0 +1,6 @@
+define case1()
+  under "A trustee whose term ended still applies to the court until a replacement is appointed" if שוקד_חובת_בקשת_פתיחה(@נאמן1,@אגח1,@20250301,@20250416) and not שוקד_חובת_בקשת_פתיחה(@נאמן1,@אגח1,@20250301,@20250516)
+define case2()
+  under "The third schedule leaves the ground of non-payment for ordinary bonds of a bank, not for a capital instrument" if שוקד_עילה(@אגח1,@20250416) and not שוקד_עילה(@אגח2,@20250416)
+define case3()
+  under "The third schedule leaves the ground of non-payment for ordinary bonds of a bank, not for a capital instrument (2)" if not (שוקד_עילה(@אגח1,@20250301))

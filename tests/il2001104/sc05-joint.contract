@@ -1,0 +1,8 @@
+define case1()
+  under "Holders of three and two per cent ask together for a topic and a position notice. One of them alone cannot" if שוקה_סדר_נאמן(@נאמן1,@נעמי,@אגח1,@ראשון,@נושא1,@20250601) and not שוקה_סדר_נאמן(@נאמן1,@עידו,@אגח1,@ראשון,@נושא2,@20250601)
+define case2()
+  under "Holders of three and two per cent ask together for a topic and a position notice. One of them alone cannot (2)" if שוקה_פנייה_בכתב(@נאמן1,@עידו,@אגח1,@ראשון,@נושא1,@20250601) and not שוקה_פנייה_בכתב(@נאמן1,@עידו,@אגח1,@ראשון,@נושא2,@20250601)
+define case3()
+  under "The trustee gave notice of a meeting for 29 June that was never held. The court may then order one" if not שוקה_כינוס_שיפוטי(@נאמן1,@רון,@אגח1,@ראשון,@20250629) and שוקה_כינוס_שיפוטי(@נאמן1,@רון,@אגח1,@ראשון,@20250706)
+define case4()
+  under "A holder gives notice in time, for a meeting fifty days after the demand" if not (שוקה_כינוס_מחזיק_והוצאות_נאמן(@נאמן1,@רון,@אגח2,@שני))

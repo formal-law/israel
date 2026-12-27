@@ -26,7 +26,7 @@ offering. Use varying rows for disputed entries in these closed lists.
   must concern Israeli higher education admission. Fund financing and
   approval are unnecessary for the general duties.
 - §§3–6 use the minister's two findings at assessment. A grant runs
-  until revocation or the start of its third anniversary. Each renewal
+  until revocation or the end of its third anniversary. Each renewal
   has a fresh ID. The opportunity to respond concerns the same alleged
   breach. Supply effective revocations and any limits excluding a course.
   Tuition participation requires current study, coverage and external
@@ -77,3 +77,7 @@ offering. Use varying rows for disputed entries in these closed lists.
    could leave the kit charge intact. Check the scope of the exception
    and the materials regulations before applying this to ancillary charges
    elsewhere.
+4. **§4.** Is an approval granted on 12 November 2008 still in force on
+   12 November 2011? The draft follows Interpretation Law §10(b) and
+   includes the matching day. [Approvals](approvals.facts) shows that day
+   and the next. Counting the grant day as the first would end it a day earlier.

@@ -1,0 +1,4 @@
+define case1()
+  under "A trustee appointed again after a successor" if שוקה_נאמן(@נאמן1,@אגח1,@20250101) and not שוקה_נאמן(@נאמן1,@אגח1,@20230601)
+define case2()
+  under "A trustee appointed again after a successor (2)" if שוקה_נאמן(@נאמן2,@אגח1,@20230601) and not שוקה_נאמן(@נאמן2,@אגח1,@20250101)

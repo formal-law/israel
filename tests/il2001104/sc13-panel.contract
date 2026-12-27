@@ -1,0 +1,6 @@
+define case1()
+  under "A coordinated deal under section 54 counts as a part C violation: ceiling and seven years" if שוקמ_תקרה(@אלון,@הפרה1,@5000000) and not שוקמ_תקרה(@אלון,@הפרה1,@3000000)
+define case2()
+  under "A coordinated deal under section 54 counts as a part C violation: ceiling and seven years (2)" if שוקמ_עיצום(@אלון,@הפרה1,@5000000) and not שוקמ_עיצום(@ברוש,@הפרה2,@5000000)
+define case3()
+  under "A panel needs three appointed members, not three people who could be appointed" if שוקמ_צוות(@דינה,@רות,@גיל) and not שוקמ_צוות(@ערן,@רות,@גיל)

@@ -1,0 +1,2 @@
+define case1()
+  under "The Bank of Israel controls the exchange and needs no control permit. Another controller does" if שוקט_חריגתשליטה(@אלון,@נעמי,@20250602) and not שוקט_חריגתשליטה(@אלון,@בנק_ישראל,@20250602)

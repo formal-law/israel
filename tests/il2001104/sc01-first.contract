@@ -1,0 +1,4 @@
+define case1()
+  under "A first member for one year is appointed again, and another first member is replaced for the rest of the year" if שוקא_מכהן(@רמי,@חבר_רשות,@20280109) and not שוקא_מכהן(@רמי,@חבר_רשות,@20280110)
+define case2()
+  under "A first member for one year is appointed again, and another first member is replaced for the rest of the year (2)" if שוקא_מכהן(@דליה,@חבר_רשות,@20250109) and not שוקא_מכהן(@דליה,@חבר_רשות,@20250110)

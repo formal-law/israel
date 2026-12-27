@@ -1,0 +1,2 @@
+define case1()
+  under "A pricing underwriter outside the index, with no percentage recorded" if שוקצ_ג_מתמחר(@חתם1,@הפרה1,@הצעה1) and not שוקצ_ג_מתמחר(@חתם1,@הפרה2,@הצעה2)

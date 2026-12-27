@@ -1,0 +1,4 @@
+define case1()
+  under "An investor with an old deal and a recent one sues in time for the recent one" if שוקג_תביעה_במועד(@נעמי,@דורית,@תשקיף1,@הצעה1) and not שוקג_תביעה_במועד(@עידו,@דורית,@תשקיף1,@הצעה1)
+define case2()
+  under "A purchase after the correcting report leaves the liability for an earlier purchase" if שוקג_חבות(@דורית,@רון,@תשקיף1,@הצעה1,@פרט1) and not שוקג_חבות(@דורית,@מיה,@תשקיף1,@הצעה1,@פרט1)

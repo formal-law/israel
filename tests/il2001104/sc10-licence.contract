@@ -1,0 +1,6 @@
+define case1()
+  under "A clearing house operates while its licence is suspended for March" if שוקי_איסור_פתיחה_וניהול(@מסלקה1,@20250315) and not שוקי_איסור_פתיחה_וניהול(@מסלקה1,@20250401)
+define case2()
+  under "A clearing house operates while its licence is suspended for March (2)" if שוקי_תנאים_שינוי_ביטול_והתליה_45דה(@מסלקה1,@20250315)
+define case3()
+  under "An application without an order sets no deadline. After an order the instruction must arrive in time" if שוקי_קיום_במועד_שפורסם(@מסלקה1,@אלון,@הוראה1,@הליך1,@20250315,@20250315) and not שוקי_קיום_במועד_שפורסם(@מסלקה1,@ברוש,@הוראה2,@הליך2,@20250315,@20250315)

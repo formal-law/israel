@@ -1,0 +1,6 @@
+define case1()
+  under "The duty to delist here ends with the delisting" if שוקו_מחיקה_לאחר_חודשיים(@אלון,@מניה1,@20251130) and not שוקו_מחיקה_לאחר_חודשיים(@אלון,@מניה1,@20260101)
+define case2()
+  under "A dual-listed company moves to the reports of chapter F with the holders' consent, another without it" if שוקו_דיווח_לרשות_ולבורסה_במקום_ו_למעט36ג38ו38א(@ברוש,@מניה2,@20251130) and not שוקו_דיווח_לרשות_ולבורסה_במקום_ו_למעט36ג38ו38א(@ברוש,@מניה2,@20260301)
+define case3()
+  under "A dual-listed company moves to the reports of chapter F with the holders' consent, another without it (2)" if שוקו_דיווח_לרשות_ולבורסה_במקום_ו_למעט36ג38ו38א(@גפן,@מניה3,@20260301)

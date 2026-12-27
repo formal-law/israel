@@ -1,0 +1,2 @@
+define case1()
+  under "The presumption covers a director of a traded company and not of a private one" if שוקל_חזקה(@נעמי,@אלון,@עסקה1,@עסקה2) and not שוקל_חזקה(@דן,@ברוש,@עסקה3,@עסקה4)
