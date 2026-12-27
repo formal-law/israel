@@ -1,0 +1,4 @@
+define case1()
+  under "The forty-fifth day and the end of a month" if חלפו_יותר_מ(@45,@20180601,@20180717) and not חלפו_יותר_מ(@45,@20180601,@20180716)
+define case2()
+  under "The forty-fifth day and the end of a month (2)" if חלפו_חודשים(@1,@20200131,@20200229) and not חלפו_חודשים(@1,@20200131,@20200228)

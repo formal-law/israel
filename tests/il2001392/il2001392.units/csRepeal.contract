@@ -1,4 +1,0 @@
-define csRepealOnly()
-  under "csRepealOnly" if גמלתחסרבסיסלאחרביטול(@גמליעל,@גמלצוירוק)
-define csRepealOther()
-  under "csRepealOther" if not גמלתחסרבסיסלאחרביטול(@גמלאורי,@גמלצוירוק) and not גמלתחסרבסיסלאחרביטול(@גמלאורי,@גמלצוכחול)

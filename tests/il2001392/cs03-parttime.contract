@@ -1,0 +1,4 @@
+define case1()
+  under "The part of a post at death governs survivors only after sixty months at that part" if חלקיות_קובעת(@ש1,@שאירי_עובד_שנפטר_בשירותו,@10000) and חלקיות_קובעת(@ש2,@שאירי_עובד_שנפטר_בשירותו,@5000)
+define case2()
+  under "The part of a post at death governs survivors only after sixty months at that part (2)" if חלקיות_קובעת(@ש1,@גמלה_רגילה,@5000) and משכורת_קובעת_לפי_חלקיות(@ש1,@גמלה_רגילה,@6000)

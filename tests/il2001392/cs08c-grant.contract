@@ -1,0 +1,8 @@
+define case1()
+  under "The grant on early leaving grows with the years above the early age" if מענק_שוטר(@ש1,@36000) and מענק_שוטר(@ש2,@18000)
+define case2()
+  under "Payment waits for the police retirement age unless a medical board finds incapacity" if חודש_תחילה_לשוטר(@ש1,@202504) and not חודש_תחילה_לשוטר(@ש1,@202002) and חודש_תחילה_לשוטר(@ש2,@202002)
+define case3()
+  under "Survivors who disagree leave the choice to the officer" if הבוחר(@ש3,@הממונה) and not הבוחר(@ש3,@השאירים) and אחוז_מענק_לשאירים(@ש3,@3000)
+define case4()
+  under "The officer divides when the pensions pass the extreme rate, and may not exceed it" if הממונה_קובע_את_השיעורים(@ש5) and not קביעה_חורגת(@ש5) and קביעה_חורגת(@ש6)

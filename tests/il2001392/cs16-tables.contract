@@ -1,0 +1,4 @@
+define case1()
+  under "Part E for a doctor starts on 14 July 2010 and changes on the 14th of each month" if עדכון_לפי_חלקים_ג_ה(@ש1,@201108,@1910) and עדכון_לפי_חלקים_ג_ה(@ש2,@201108,@3820) and not עדכון_לפי_חלקים_ג_ה(@ש3,@201108,@1910)
+define case2()
+  under "Part E for a doctor starts on 14 July 2010 and changes on the 14th of each month (2)" if עדכון_לפי_חלקים_ג_ה(@ש4,@201201,@32196)

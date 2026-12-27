@@ -1,0 +1,3 @@
+book il2001392.units/cs05c-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2001392.units/cs05c.law lexicon ../../../hereby/lexicons/he.txt
+record cs05c-payee.law lexicon ../../../hereby/lexicons/he.txt

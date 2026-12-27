@@ -1,0 +1,8 @@
+define case1()
+  under "An independent childless widow waits for the age of 45 and receives a grant" if מושהית_עד_45(@ש1,@בתיה,@20210109) and not קצבה_משתלמת_לבן_זוג(@ש1,@בתיה,@20210109) and קצבה_משתלמת_לבן_זוג(@ש1,@בתיה,@20210110)
+define case2()
+  under "An independent childless widow waits for the age of 45 and receives a grant (2)" if מענק_לבן_זוג(@ש1,@בתיה,@24000) and not מענק_לבן_זוג(@ש1,@בתיה,@48000)
+define case3()
+  under "A widow with a small child of the deceased is paid at once" if קצבה_משתלמת_לבן_זוג(@ש2,@דנה,@20200110) and not מושהית_עד_45(@ש2,@דנה,@20200110)
+define case4()
+  under "The widow of a man who served 35 months has a grant under section 27 instead" if זכאי_למענק_לפי_27(@ש3,@חן) and not זכאי_למענק_לפי_27(@ש1,@בתיה)

@@ -1,0 +1,8 @@
+define case1()
+  under "Police recruited on 31 December 2003 and the day after" if חל_החוק_על_השירות(@ש_טל,@20040101) and not חל_החוק_על_השירות(@ש_יעל,@20040101)
+define case2()
+  under "A returning officer with ten years keeps the old law after a break of exactly two years, not a day more" if not עובד_ביטחון_חדש(@ש_כרם2) and עובד_ביטחון_חדש(@ש_לביא2)
+define case3()
+  under "Six months between state service and the prison service" if not עובד_ביטחון_חדש(@ש_מאיר2) and עובד_ביטחון_חדש(@ש_נוי2)
+define case4()
+  under "A request to join the accruing scheme works only from approval" if חל_החוק_על_השירות(@ש_סער,@20100531) and not חל_החוק_על_השירות(@ש_סער,@20100601)

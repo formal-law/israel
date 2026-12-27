@@ -1,0 +1,2 @@
+define case1()
+  under "A claim that rests only on a repealed section has no basis in this text" if לדרישה_אין_בסיס_בנוסח(@ד1) and not לדרישה_אין_בסיס_בנוסח(@ד2)

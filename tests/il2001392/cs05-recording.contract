@@ -1,0 +1,6 @@
+define case1()
+  under "The note must be recorded for a fixed share up to half the joint share" if חובת_רישום_הערה(@פ1,@20210101) and not חובת_רישום_הערה(@פ1,@20210301) and not חובת_רישום_הערה(@פ2,@20210101)
+define case2()
+  under "Notice of the note is late from the fifteenth day and stays due" if חובת_הודעה_על_רישום(@פ1,@20210315) and not איחור_בהודעה_על_רישום(@פ1,@20210315) and איחור_בהודעה_על_רישום(@פ1,@20210316)
+define case3()
+  under "Consent is needed from the intake of the request" if דרושה_הסכמת_הלשעבר(@פ3,@20210101) and not דרושה_הסכמת_הלשעבר(@פ3,@20210301)

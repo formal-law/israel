@@ -1,0 +1,8 @@
+define case1()
+  under "Conscript service lifts the ceiling of 70% by its own months only" if קצבה_עם_שירות_חובה(@ש1,@9120) and not קצבה_עם_שירות_חובה(@ש1,@9600) and not שירות_חובה_נספר(@ש2)
+define case2()
+  under "A police officer with a 60% service disability is topped up to half the salary" if קצבת_נכה_לאחר_בחירה(@ש3,@4000) and קצבת_נכה_לאחר_בחירה(@ש4,@3000)
+define case3()
+  under "A temporary worker injured outside the rehabilitation laws falls under national insurance" if across some record (חוק_הנכים_והמשפחות_חל(@ש5)) and across some record (not (חוק_הנכים_והמשפחות_חל(@ש5)))
+define case4()
+  under "A temporary worker injured outside the rehabilitation laws falls under national insurance (2)" if חוק_הנכים_והמשפחות_חל(@ש5) or ביטוח_לאומי_פרק_ה_חל(@ש5)

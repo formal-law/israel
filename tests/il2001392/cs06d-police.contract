@@ -1,0 +1,6 @@
+define case1()
+  under "A doctor's excess deduction comes off the 2012 update" if עדכון_2012_לרופא(@ש1,@6000) and not עדכון_2012_לרופא(@ש1,@16000) and עדכון_2012_לרופא(@ש2,@16000)
+define case2()
+  under "Part E of schedule 3A stops after July 2011, and the first index follows the same day" if עדכון_נוסף_לשוטר(@ש1,@חלק_ה) and not עדכון_נוסף_לשוטר(@ש3,@חלק_ה)
+define case3()
+  under "Part E of schedule 3A stops after July 2011, and the first index follows the same day (2)" if מדד_קודם_בעדכון_ראשון_לשוטר(@ש1,@201112) and מדד_קודם_בעדכון_ראשון_לשוטר(@ש3,@201108)

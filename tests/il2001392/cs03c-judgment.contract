@@ -1,0 +1,8 @@
+define case1()
+  under "The reduction is halved between the retiree and the former spouse until the former spouse dies" if סכום_ההפחתה(@פ1,@ש1,@400) and סכום_מועבר(@פ1,@ש1,@2800) and נותר_לזכאי(@פ1,@ש1,@20240101,@6800)
+define case2()
+  under "The reduction is halved between the retiree and the former spouse until the former spouse dies (2)" if נותר_לזכאי(@פ1,@ש1,@20250101,@9600) and not נותר_לזכאי(@פ1,@ש1,@20250101,@6800)
+define case3()
+  under "The reduction is halved between the retiree and the former spouse until the former spouse dies (3)" if תחילת_ההפחתה(@פ1,@201802) and not תחילת_ההפחתה(@פ1,@201703)
+define case4()
+  under "A request filed more than two years after the judgment and after the pension began leaves no reduction" if not חלה_הפחתה(@פ2,@ש2) and סכום_מועבר(@פ2,@ש2,@3000) and נותר_לזכאי(@פ2,@ש2,@20240101,@7000)

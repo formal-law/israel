@@ -1,0 +1,8 @@
+define case1()
+  under "Early leaving needs the consent of the right head of organisation" if שוטר_רשאי_לצאת(@ש1,@20130101) and not שוטר_רשאי_לצאת(@ש2,@20130101)
+define case2()
+  under "A pension is lost only by a decision with the minister's approval for a disgraceful offence" if across some record (שוטר_זכאי_בפיטורים(@ש3)) and across some record (not (שוטר_זכאי_בפיטורים(@ש3)))
+define case3()
+  under "A pension is lost only by a decision with the minister's approval for a disgraceful offence (2)" if שוטר_זכאי_בפיטורים(@ש3) or קלון_או_פגיעה_חמורה_בחובה(@ש3)
+define case4()
+  under "A pension is lost only by a decision with the minister's approval for a disgraceful offence (3)" if שוטר_זכאי_בפיטורים(@ש4)

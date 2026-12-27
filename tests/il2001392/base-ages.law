@@ -1,0 +1,11 @@
+# Written by tools/cases.py from base-ages.facts. Change that file.
+סוג אדם = עדי, פז
+סוג כמות = 0
+סוג כסף = 0
+סוג נקודות = 0
+סוג שירות = אין
+סוג תאריך = 20041230, 20041231, 20050430, 20050501, 19490831, 19490901
+
+# Age in part B follows the month of birth
+כן נולד(עדי,19490831)
+כן נולד(פז,19490901)

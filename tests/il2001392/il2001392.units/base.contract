@@ -1,0 +1,4 @@
+define case1()
+  under "Age in part B follows the month of birth" if הגיע_לגיל_בחלק_ב(@עדי,@20041231) and not הגיע_לגיל_בחלק_ב(@עדי,@20041230)
+define case2()
+  under "Age in part B follows the month of birth (2)" if הגיע_לגיל_בחלק_ב(@פז,@20050501) and not הגיע_לגיל_בחלק_ב(@פז,@20050430)

@@ -1,0 +1,6 @@
+define case1()
+  under "A returning pensioner loses a third of the excess, at most a third of the pension, until 60" if קצבה_בצד_משכורת(@אבי,@20250109,@5000) and קצבה_בצד_משכורת(@בתיה,@20250109,@4000)
+define case2()
+  under "A returning pensioner loses a third of the excess, at most a third of the pension, until 60 (2)" if קצבה_בצד_משכורת(@אבי,@20250110,@6000) and not קצבה_בצד_משכורת(@אבי,@20250110,@5000)
+define case3()
+  under "Income equal to the determining salary leaves the pension whole" if קצבה_בצד_משכורת(@גד,@20250109,@6000) and not עודף_ההכנסה(@גד,@1000)

@@ -1,0 +1,7 @@
+# Written by tools/cases.py from repealed-claim.facts. Change that file.
+סוג דרישה = ד1, ד2
+
+# A claim that rests only on a repealed section has no basis in this text
+כן הדרישה_נסמכת_על(ד1,ס22א)
+כן הדרישה_נסמכת_על(ד2,ס22א)
+כן הדרישה_נסמכת_על(ד2,סעיף_אחר)

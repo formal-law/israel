@@ -1,0 +1,4 @@
+define case1()
+  under "Part A for a State employee, and part B for a prosecutor" if עדכון_לפי_חלקים_א_ב(@ש1,@201101,@22320) and עדכון_לפי_חלקים_א_ב(@ש2,@201101,@46140)
+define case2()
+  under "Part A for a State employee, and part B for a prosecutor (2)" if not (עדכון_לפי_חלקים_א_ב(@ש3,@201307,@9412))

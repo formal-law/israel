@@ -1,0 +1,29 @@
+# Written by tools/cases.py from cs05d-transfer.facts. Change that file.
+סוג אדם = אבי, בתיה, גד, דנה, הדס
+סוג זוג = ז1, ז2
+סוג חודש_לוח = 202101, 202102, 202103, 202104
+סוג כסף = 3000, 3001, 2000, 6000
+סוג פסק = פ1, פ2
+סוג קצבה = אין
+סוג שנת_לוח = 2021
+סוג תאריך = 20210115, 20210315, 20210320
+
+# The former spouse's part starts after recording, and after the mandatory age for a disability pensioner
+כן זוג(ז1,אבי,בתיה)
+כן פסק_של_זוג(פ1,ז1,אבי)
+כן סוג_הפסק(פ1,חלוקת_חיסכון_פנסיוני)
+כן נרשמה_הערה(פ1,20210115)
+כן זוג(ז2,גד,דנה)
+כן פסק_של_זוג(פ2,ז2,גד)
+כן סוג_הפסק(פ2,חלוקת_חיסכון_פנסיוני)
+כן נרשמה_הערה(פ2,20210115)
+כן זכאי_לפי_15_2_3_או_17א(פ2)
+כן הגיע_לגיל_פרישת_חובה(גד,20210315)
+
+# A court order holds back one month, and death of the former spouse ends the transfer
+כן צו_המונע_העברה(פ1,202103)
+כן נפטר(בתיה,20210320)
+
+# Half of the pension or the wage protection amount, whichever is higher, is protected except for maintenance
+כן סכום_מוגן_לפי_הגנת_השכר(הדס,2000)
+כן קצבה_לעניין_58(הדס,6000)

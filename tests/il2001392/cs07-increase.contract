@@ -1,0 +1,6 @@
+define case1()
+  under "The increase is ten points at most and stops at 70%" if שיעור_קצבה_מוגדל(@ש1,@6000) and שיעור_קצבה_מוגדל(@ש2,@7000) and not שיעור_קצבה_מוגדל(@ש2,@7300)
+define case2()
+  under "Reaching 65 in the month of retirement excludes the increase" if זכאי_להגדלה_ברשות(@ש1) and not זכאי_להגדלה_ברשות(@ש3)
+define case3()
+  under "Added periods together never pass the actual service" if הגדלה_כוללת_מותרת(@ש1,@70) and הגדלה_כוללת_מותרת(@ש2,@80) and not הגדלה_כוללת_מותרת(@ש1,@80)

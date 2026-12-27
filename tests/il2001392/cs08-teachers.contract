@@ -1,0 +1,8 @@
+define case1()
+  under "A kindergarten teacher may leave at the age in part D after ten years as such" if גננת_רשאית_לצאת(@ש1,@20210101) and not גננת_רשאית_לצאת(@ש2,@20210101) and not גננת_רשאית_לצאת(@ש1,@20150615)
+define case2()
+  under "A teacher's retirement may wait until the next 31 August" if ניתן_לדחות_יציאה_של_מורה(@ש3,@20210831) and not ניתן_לדחות_יציאה_של_מורה(@ש3,@20210901)
+define case3()
+  under "A teacher's retirement may wait until the next 31 August (2)" if ניתן_לדחות_יציאה_של_מורה(@ש7,@20220831) and not ניתן_לדחות_יציאה_של_מורה(@ש7,@20220901)
+define case4()
+  under "A health condition no longer holds after fifteen years, or when it was found late" if השירות_אינו_נושא_גמלה(@ש5) and not השירות_אינו_נושא_גמלה(@ש4) and not השירות_אינו_נושא_גמלה(@ש6)

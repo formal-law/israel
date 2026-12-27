@@ -1,0 +1,3 @@
+book il2001392.units/cs15-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2001392.units/cs15.law lexicon ../../../hereby/lexicons/he.txt
+record cs15-tables.law lexicon ../../../hereby/lexicons/he.txt

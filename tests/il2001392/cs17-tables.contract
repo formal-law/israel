@@ -1,0 +1,2 @@
+define case1()
+  under "A social worker gets a sum, and a rate as well at the Ministry of Health" if תוספת_באגורות_לפי_חלק_ו(@ש1,@201101,@2080) and not עדכון_לפי_חלק_ז(@ש1,@201101,@440) and עדכון_לפי_חלק_ז(@ש2,@201101,@440)

@@ -1,0 +1,4 @@
+define case1()
+  under "Half of the common share is allowed, a little more is not" if השיעור_עד_מחצית_המשותף(@פ_טל) and not השיעור_עד_מחצית_המשותף(@פ_רז)
+define case2()
+  under "The transfer day is the forty-fifth after the notice" if הגיע_מועד_ההעברה(@פ_טל,@20180716) and not הגיע_מועד_ההעברה(@פ_טל,@20180715)

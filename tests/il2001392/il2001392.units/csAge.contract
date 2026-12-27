@@ -1,6 +1,0 @@
-define csAgeApril()
-  under "csAgeApril" if גמלרסףפיטורים(@גמליעל,@196404,@484,@484)
-define csAgeMarch()
-  under "csAgeMarch" if גמלרסףפיטורים(@גמלאורי,@196403,@480,@480)
-define csAgeMix()
-  under "csAgeMix" if not גמלרסףפיטורים(@גמליעל,@196404,@484,@480)

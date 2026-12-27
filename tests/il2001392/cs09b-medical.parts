@@ -1,0 +1,3 @@
+book il2001392.units/cs09b-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2001392.units/cs09b.law lexicon ../../../hereby/lexicons/he.txt
+record cs09b-medical.law lexicon ../../../hereby/lexicons/he.txt

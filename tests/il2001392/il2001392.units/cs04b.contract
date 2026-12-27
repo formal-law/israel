@@ -1,0 +1,6 @@
+define case1()
+  under "Orphans get 10% each and 5% together beside a widow, and the commissioner divides above 70%" if שיעור_ליתום(@ש1,@20200110,@1000) and תוספת_לכלל_היתומים(@ש1,@20200110,@500) and סך_הקצבאות(@ש1,@20200110,@7500)
+define case2()
+  under "Orphans get 10% each and 5% together beside a widow, and the commissioner divides above 70% (2)" if הממונה_קובע_שיעורים(@ש1,@20200110) and סך_שהממונה_חייב_לקבוע(@ש1,@20200110,@7000)
+define case3()
+  under "One orphan without a widow gets 15% and the 15% for all, within the limit" if סך_הקצבאות(@ש2,@20200110,@3000) and not הממונה_קובע_שיעורים(@ש2,@20200110)

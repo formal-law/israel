@@ -1,0 +1,6 @@
+define case1()
+  under "Hospital staff need the grade, judicial pay counts months under section 10(1)" if across some record (עדכון_לפי_חלקים_ח_י(@ש1,@201008,@7368)) and across some record (not (עדכון_לפי_חלקים_ח_י(@ש1,@201008,@7368)))
+define case2()
+  under "Hospital staff need the grade, judicial pay counts months under section 10(1) (2)" if עדכון_לפי_חלקים_ח_י(@ש1,@201008,@7368) or דרגה_גבוהה_לפי_חלק_ח(@ש1)
+define case3()
+  under "Hospital staff need the grade, judicial pay counts months under section 10(1) (3)" if עדכון_לפי_חלקים_ח_י(@ש2,@201001,@1022) and עדכון_לפי_חלקים_ח_י(@ש3,@201001,@1533)

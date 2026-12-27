@@ -1,0 +1,6 @@
+# slice il2001392.slices.json repealed
+## A claim that rests only on a repealed section has no basis in this text
+כן הדרישה_נסמכת_על(ד1,ס22א)
+כן הדרישה_נסמכת_על(ד2,ס22א)
+כן הדרישה_נסמכת_על(ד2,סעיף_אחר)
+? yes: לדרישה_אין_בסיס_בנוסח(@ד1) and not לדרישה_אין_בסיס_בנוסח(@ד2)

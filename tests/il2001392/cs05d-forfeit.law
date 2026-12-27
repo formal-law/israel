@@ -1,0 +1,29 @@
+# Written by tools/cases.py from cs05d-forfeit.facts. Change that file.
+סוג אדם = דנה
+סוג זוג = אין
+סוג חודש_לוח = 0
+סוג כסף = 2000, 5000, 3000, 80000, 100000
+סוג פסק = אין
+סוג קצבה = ק1, ק2, ק3, ק4
+סוג שנת_לוח = 0
+סוג תאריך = 20240101
+
+# Skipping medical examinations risks only the disability part, and only without good reason
+כן שיעורה_לפי_דרגת_נכות(ק1)
+כן נמנע_מבדיקות(ק1)
+לא גרם_לנכותו_בהתנהגות_רעה(ק1)
+לא נהג_בדרך_המעלה_את_נכותו(ק1)
+כן סכום_חודשי(ק1,5000)
+כן קצבה_ללא_הנכות(ק1,3000)
+
+# A forfeiture by the disciplinary court needs its recommendation before the family is paid
+כן נשללה_או_הופסקה(ק2)
+כן השלילה_בהחלטת_בית_הדין(ק2)
+כן חייב_בפרנסתו(ק2,דנה)
+כן נשללה_או_הופסקה(ק3)
+כן חייב_בפרנסתו(ק3,דנה)
+
+# The Treasury claims from a third person no more than the damages
+כן המקרה_מחייב_צד_שלישי(ק4)
+כן פיצוי_שהצד_השלישי_חייב(ק4,80000)
+כן ערך_הגמלה_ששולמה_ותשולם(ק4,100000)

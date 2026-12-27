@@ -1,0 +1,6 @@
+define case1()
+  under "Fifteen days' notice before the officer takes over the payment" if נטילת_הגמלה_תקפה(@אבי,@20210116) and not נטילת_הגמלה_תקפה(@בתיה,@20210116) and משלמים_לידי(@בתיה,@בתיה,@20210116)
+define case2()
+  under "Uncollected pension of the last three months goes to the spouse, older months to the survivors" if מקבל_קצבה_שלא_נגבתה(@גד,@דנה,@202101) and not מקבל_קצבה_שלא_נגבתה(@גד,@הדס,@202101)
+define case3()
+  under "Uncollected pension of the last three months goes to the spouse, older months to the survivors (2)" if מקבל_קצבה_שלא_נגבתה(@גד,@הדס,@202012)

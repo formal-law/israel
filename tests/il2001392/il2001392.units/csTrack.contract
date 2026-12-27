@@ -1,6 +1,0 @@
-define csTrackOfficer()
-  under "csTrackOfficer" if גמלששוטרמנוע(@גמליעל,@גמלתכנות,@גמלצוירוק,@20280401,@20280331)
-define csTrackWrong()
-  under "csTrackWrong" if not גמלששוטרמנוע(@גמלאורי,@גמלתכנות,@גמלצוירוק,@20280401,@20280331)
-define csTrackExcept()
-  under "csTrackExcept" if not גמלששוטרחדש(@גמלרון)

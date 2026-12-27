@@ -1,0 +1,4 @@
+define case1()
+  under "300 months give half the salary, 480 months stop at 70%" if קצבת_פרישה_חודשית(@ש1,@6000) and קצבת_פרישה_חודשית(@ש2,@8400) and not קצבת_פרישה_חודשית(@ש2,@9600)
+define case2()
+  under "A short service dismissed with 50% disability gets 35%, the disability at admission is deducted" if קצבת_פרישה_חודשית(@ש3,@4200) and קצבת_פרישה_חודשית(@ש4,@3120)

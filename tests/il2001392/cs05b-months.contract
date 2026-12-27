@@ -1,0 +1,8 @@
+define case1()
+  under "Payment starts in the month after the cause, for a section 17(1) retiree after the age of 60" if קצבה_בעד_חודש(@ק1,@202101) and not קצבה_בעד_חודש(@ק1,@202012)
+define case2()
+  under "Payment starts in the month after the cause, for a section 17(1) retiree after the age of 60 (2)" if קצבה_בעד_חודש(@ק2,@202104) and not קצבה_בעד_חודש(@ק2,@202103)
+define case3()
+  under "Payment starts in the month after the cause, for a section 17(1) retiree after the age of 60 (3)" if חודש_לתשלום(@ק1,@202101)
+define case4()
+  under "A change in the pension acts from the next month" if השינוי_מובא_בחשבון(@ק1,@20210305,@202104) and not השינוי_מובא_בחשבון(@ק1,@20210305,@202103)

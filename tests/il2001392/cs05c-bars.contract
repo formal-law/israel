@@ -1,0 +1,8 @@
+define case1()
+  under "A sentence of three months stops payment while it is served, two months do not" if אין_תשלום(@ק1,@20210101) and not אין_תשלום(@ק1,@20210401) and not אין_תשלום(@ק2,@20210101)
+define case2()
+  under "During a limited disqualification a person of 60 gets the average wage amount" if אין_תשלום(@ק3,@20201231) and not אין_תשלום(@ק3,@20210101) and תשלום_עד_השכר_הממוצע(@ק3,@20210101)
+define case3()
+  under "Nobody established whether the survivor caused the death" if across some record (אין_תשלום(@ק4,@20210101)) and across some record (not (אין_תשלום(@ק4,@20210101)))
+define case4()
+  under "Nobody established whether the survivor caused the death (2)" if not גרם_למוות_במתכוון_ושלא_כדין(@ק4) or אין_תשלום(@ק4,@20210101)
