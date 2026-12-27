@@ -1,0 +1,19 @@
+# Written by tools/cases.py from anniversary-99.facts. Change that file.
+סוג אדם = אין
+סוג אוסף = אין
+סוג דרישה = אין
+סוג מדד = 0
+סוג מוסד = אין
+סוג מועד = 2022030199, 2025022850, 2025030150, 2025030250, 2022030150
+סוג מועצה = קיץ
+סוג מוצג = אין
+סוג עבירה = אין
+סוג פעולה = אין
+סוג פרסום = אין
+סוג שנה = אין
+סוג תאריך = 20220301
+
+# The whole Museums Council serves three years from appointment
+כן מינוי_המועצה_בידי_השר(קיץ,2022030199)
+
+# Ordering still matters on appointment day

@@ -1,0 +1,8 @@
+define case1()
+  under "The whole Museums Council serves three years from appointment" if תקופת_המועצה(@קיץ,@2025022850)
+define case2()
+  under "The whole Museums Council serves three years from appointment (2)" if not (תקופת_המועצה(@קיץ,@2025030150))
+define case3()
+  under "The whole Museums Council serves three years from appointment (3)" if not (תקופת_המועצה(@קיץ,@2025030250))
+define case4()
+  under "Ordering still matters on appointment day" if תקופת_המועצה(@קיץ,@2022030150)

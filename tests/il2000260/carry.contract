@@ -1,0 +1,6 @@
+define case1()
+  under "December reduction applied in the following fiscal year" if רבעון_דואר(@1993,@1,@90) and נותר_לשלם(@דואר,@1993,@1,@1993010400)
+define case2()
+  under "December reduction applied in the following fiscal year (2)" if not (נותר_לשלם(@דואר,@1993,@1,@1993010500))
+define case3()
+  under "A second entry cannot spend the same credit twice" if נותר_לשלם(@דואר,@1993,@2,@1993040500)

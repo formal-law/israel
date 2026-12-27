@@ -6,9 +6,15 @@ At revision `1a55bdb5`, refrigerator safety informed keeping version-specific ap
 
 Sections 1–3 and 10 give the educational and memorial aims, a Friday shift and the council's seat routes and quotas. [Appointment](appointment.facts) treats the supplied memorial years as scenario labels with independent weekday findings. Morag can recommend through day 45, as earlier checks found. One round is assessed at each instant. Recommendation and public member qualifications are external. Only the ordinary public seats supply the chair and deputy in this reading.
 
-Sections 4–9 cover advice, monitoring, the chair's procedural role, recurring meetings, specific demands, actual expenses, three-year renewable appointments, vacancy protection and conflicts. [Members](members.facts) checks removal, resignation, surviving reimbursement and disclosure to the chair for the same topic. Dates use YYYYMMDD and two ordering digits, with ordinary anniversaries. Appointment, absence, role and event records are complete. Family links use reciprocal spouse facts. Risk and serious convictions require findings. A pending notice persists until delivered. The text supplies no special recipient for a conflicted chair.
+Sections 4–9 cover advice, monitoring, the chair's procedural role, recurring meetings, specific demands, actual expenses, three-year renewable appointments, vacancy protection and conflicts. [Members](members.facts) checks removal, resignation, surviving reimbursement and disclosure to the chair for the same topic. Dates use YYYYMMDD and two ordering digits. Appointment, absence, role and event records are complete. Family links use reciprocal spouse facts. Risk and serious convictions require findings. A pending notice persists until delivered. The text supplies no special recipient for a conflicted chair.
 
 Sections 11–14 use fiscal 2006 for research scholarships and state support. [Support](support.facts) tests consultation on the same instrument, principal activity and outstanding budget duties for each recipient. Each annual process begins independently of submission. Ministers' edits keep the proposal identity. Ministry rules and substantive tests are supplied, with no inference of individual entitlement. Section 13's regulation power is assessed for a particular unissued version.
+
+## Appointment dates
+
+For §7(a) assume the member serves until the opening of the third anniversary of each appointment. In [00](anniversary-00.facts) and [99](anniversary-99.facts) the government has already appointed the council. Changing the order of the individual appointment on 1 March 2006 previously changed one of three answers, on 1 March 2009. All three now agree, and the order still matters on appointment day.
+
+Include the YYYYMMDD date of every term start in `סוג תאריך`. Use the final two digits only to order events within one date. When 29 February has no matching day in the expiry year, the numerical cutoff first takes effect on 1 March. This calendar convention remains provisional.
 
 ## Questions for review
 

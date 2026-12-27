@@ -1,0 +1,10 @@
+## A three-year appointment to an operating public council
+סוג תאריך = 20060301
+כן מינתה_הממשלה(2005110100)
+כן מונה(א,דן,ציבור,2006030100)
+? yes: חבר_פעיל(@2009022850,@דן)
+? no: חבר_פעיל(@2009030150,@דן)
+? no: חבר_פעיל(@2009030250,@דן)
+
+## Ordering still matters on appointment day
+? yes: חבר_פעיל(@2006030150,@דן)

@@ -1,0 +1,8 @@
+define case1()
+  under "The respondent declines on reminder but stays silent in a different file" if מניין_התנגדות(@דין,@רכש,@2026,@שנתי)
+define case2()
+  under "The respondent declines on reminder but stays silent in a different file (2)" if not (מניין_ללא_תגובה(@דין,@רכש,@2026,@שנתי))
+define case3()
+  under "The respondent declines on reminder but stays silent in a different file (3)" if not (מניין_התנגדות(@דין,@שירות,@2026,@שנתי))
+define case4()
+  under "The respondent declines on reminder but stays silent in a different file (4)" if מניין_ללא_תגובה(@דין,@שירות,@2026,@שנתי)

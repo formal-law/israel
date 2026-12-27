@@ -1,0 +1,8 @@
+define case1()
+  under "A three-year appointment to an operating public council" if חבר_פעיל(@2009022850,@דן)
+define case2()
+  under "A three-year appointment to an operating public council (2)" if not (חבר_פעיל(@2009030150,@דן))
+define case3()
+  under "A three-year appointment to an operating public council (3)" if not (חבר_פעיל(@2009030250,@דן))
+define case4()
+  under "Ordering still matters on appointment day" if חבר_פעיל(@2006030150,@דן)

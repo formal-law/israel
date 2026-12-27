@@ -1,0 +1,9 @@
+## The whole Museums Council serves three years from appointment
+סוג תאריך = 20220301
+כן מינוי_המועצה_בידי_השר(קיץ,2022030199)
+? yes: תקופת_המועצה(@קיץ,@2025022850)
+? no: תקופת_המועצה(@קיץ,@2025030150)
+? no: תקופת_המועצה(@קיץ,@2025030250)
+
+## Ordering still matters on appointment day
+? no: תקופת_המועצה(@קיץ,@2022030150)
