@@ -1,0 +1,6 @@
+define case1()
+  under "Secret data are protected until the earlier of two dates" if אסור_להתיר_תכשיר_חדש(@חדש,@20240101)
+define case2()
+  under "Secret data are protected until the earlier of two dates (2)" if not (אסור_להתיר_תכשיר_חדש(@חדש,@20240102))
+define case3()
+  under "Six years and six months abroad may end first" if אסור_להתיר_תכשיר_חדש(@חדש2,@20240201) and not אסור_להתיר_תכשיר_חדש(@חדש2,@20240202)

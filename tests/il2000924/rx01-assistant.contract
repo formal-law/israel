@@ -1,0 +1,6 @@
+define case1()
+  under "An assistant passed the old examination on the last day before the bar" if זכאי_לרישיון_עוזר(@שי,@בקשת_שי,@20240201) and not זכאי_לרישיון_עוזר(@רם,@בקשת_רם,@20240201)
+define case2()
+  under "A temporary resident may be given a temporary licence no longer than the residence" if תקופה_זמנית_מותרת(@זיו,@20240101,@20241231)
+define case3()
+  under "A temporary resident may be given a temporary licence no longer than the residence (2)" if not (תקופה_זמנית_מותרת(@זיו,@20240101,@20250131))

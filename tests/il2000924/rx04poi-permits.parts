@@ -1,0 +1,4 @@
+book il2000924.units/base.law lexicon ../../../hereby/lexicons/he.txt
+book il2000924.units/rx04poi-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000924.units/rx04poi.law lexicon ../../../hereby/lexicons/he.txt
+record rx04poi-permits.law lexicon ../../../hereby/lexicons/he.txt

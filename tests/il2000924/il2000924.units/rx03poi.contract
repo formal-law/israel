@@ -1,0 +1,8 @@
+define case1()
+  under "A pharmacist sells a medical poison on prescription or to a professional # main" if מכירת_רעל_אסורה(@רות,@ע2,@רעלן,@20240101) and not מכירת_רעל_אסורה(@רות,@ע1,@רעלן,@20240101)
+define case2()
+  under "A pharmacist sells a medical poison on prescription or to a professional # main (2)" if across some record (מכירת_רעל_אסורה(@רות,@ע3,@רעלן,@20240101)) and across some record (not (מכירת_רעל_אסורה(@רות,@ע3,@רעלן,@20240101)))
+define case3()
+  under "A pharmacist sells a medical poison on prescription or to a professional # main (3)" if מכירת_רעל_אסורה(@רות,@ע3,@רעלן,@20240101) or לפי_מרשם_של_נותן_מוסמך(@ע3)
+define case4()
+  under "A green label serves separanda and not toxica" if הפרת_שמירת_רעלים(@בית1,@רעלן,@20240101) and not הפרת_שמירת_רעלים(@בית1,@משכך,@20240101)

@@ -1,11 +1,34 @@
 {
   "parts": [
+    "base",
     "rx01",
+    "rx01com",
+    "rx01tech",
+    "rx02med",
     "rx02",
     "rx03",
+    "rx03rx",
+    "rx03poi",
     "rx04",
+    "rx04reg",
+    "rx04poi",
     "rx05",
     "rx06",
+    "rx06com",
+    "rx07eu",
+    "rx07ad",
+    "rx08imp",
+    "rx08dan",
+    "rx09m",
+    "rx10ph",
+    "rx10dr",
+    "rx10tr",
+    "rx10co",
+    "rx10im",
+    "rx11alt",
+    "rx11ins",
+    "rx12pr",
+    "rx12st",
     "rx07",
     "rx08",
     "rx09",
@@ -18,20 +41,55 @@
     "rx16",
     "rx17",
     "rx18",
-    "rx19",
-    "secrecy",
-    "staffing"
+    "rx19"
   ],
   "assemblies": {
+    "base": {
+      "books": [
+        "base.law"
+      ],
+      "record": "base.cases.law",
+      "contract": "base.contract"
+    },
     "rx01": {
       "books": [
+        "base.law",
         "rx01.law"
       ],
       "record": "rx01.cases.law",
       "contract": "rx01.contract"
     },
+    "rx01com": {
+      "books": [
+        "base.law",
+        "rx01com-deps.law",
+        "rx01com.law"
+      ],
+      "record": "rx01com.cases.law",
+      "contract": "rx01com.contract"
+    },
+    "rx01tech": {
+      "books": [
+        "base.law",
+        "rx01tech-deps.law",
+        "rx01tech.law"
+      ],
+      "record": "rx01tech.cases.law",
+      "contract": "rx01tech.contract"
+    },
+    "rx02med": {
+      "books": [
+        "base.law",
+        "rx02med-deps.law",
+        "rx02med.law"
+      ],
+      "record": "rx02med.cases.law",
+      "contract": "rx02med.contract"
+    },
     "rx02": {
       "books": [
+        "base.law",
+        "rx02-deps.law",
         "rx02.law"
       ],
       "record": "rx02.cases.law",
@@ -39,20 +97,62 @@
     },
     "rx03": {
       "books": [
+        "base.law",
+        "rx03-deps.law",
         "rx03.law"
       ],
       "record": "rx03.cases.law",
       "contract": "rx03.contract"
     },
+    "rx03rx": {
+      "books": [
+        "base.law",
+        "rx03rx-deps.law",
+        "rx03rx.law"
+      ],
+      "record": "rx03rx.cases.law",
+      "contract": "rx03rx.contract"
+    },
+    "rx03poi": {
+      "books": [
+        "base.law",
+        "rx03poi-deps.law",
+        "rx03poi.law"
+      ],
+      "record": "rx03poi.cases.law",
+      "contract": "rx03poi.contract"
+    },
     "rx04": {
       "books": [
+        "base.law",
+        "rx04-deps.law",
         "rx04.law"
       ],
       "record": "rx04.cases.law",
       "contract": "rx04.contract"
     },
+    "rx04reg": {
+      "books": [
+        "base.law",
+        "rx04reg-deps.law",
+        "rx04reg.law"
+      ],
+      "record": "rx04reg.cases.law",
+      "contract": "rx04reg.contract"
+    },
+    "rx04poi": {
+      "books": [
+        "base.law",
+        "rx04poi-deps.law",
+        "rx04poi.law"
+      ],
+      "record": "rx04poi.cases.law",
+      "contract": "rx04poi.contract"
+    },
     "rx05": {
       "books": [
+        "base.law",
+        "rx05-deps.law",
         "rx05.law"
       ],
       "record": "rx05.cases.law",
@@ -60,13 +160,152 @@
     },
     "rx06": {
       "books": [
+        "base.law",
+        "rx06-deps.law",
         "rx06.law"
       ],
       "record": "rx06.cases.law",
       "contract": "rx06.contract"
     },
+    "rx06com": {
+      "books": [
+        "base.law",
+        "rx06com-deps.law",
+        "rx06com.law"
+      ],
+      "record": "rx06com.cases.law",
+      "contract": "rx06com.contract"
+    },
+    "rx07eu": {
+      "books": [
+        "base.law",
+        "rx07eu-deps.law",
+        "rx07eu.law"
+      ],
+      "record": "rx07eu.cases.law",
+      "contract": "rx07eu.contract"
+    },
+    "rx07ad": {
+      "books": [
+        "base.law",
+        "rx07ad-deps.law",
+        "rx07ad.law"
+      ],
+      "record": "rx07ad.cases.law",
+      "contract": "rx07ad.contract"
+    },
+    "rx08imp": {
+      "books": [
+        "base.law",
+        "rx08imp-deps.law",
+        "rx08imp.law"
+      ],
+      "record": "rx08imp.cases.law",
+      "contract": "rx08imp.contract"
+    },
+    "rx08dan": {
+      "books": [
+        "base.law",
+        "rx08dan-deps.law",
+        "rx08dan.law"
+      ],
+      "record": "rx08dan.cases.law",
+      "contract": "rx08dan.contract"
+    },
+    "rx09m": {
+      "books": [
+        "base.law",
+        "rx09m-deps.law",
+        "rx09m.law"
+      ],
+      "record": "rx09m.cases.law",
+      "contract": "rx09m.contract"
+    },
+    "rx10ph": {
+      "books": [
+        "base.law",
+        "rx10ph-deps.law",
+        "rx10ph.law"
+      ],
+      "record": "rx10ph.cases.law",
+      "contract": "rx10ph.contract"
+    },
+    "rx10dr": {
+      "books": [
+        "base.law",
+        "rx10dr-deps.law",
+        "rx10dr.law"
+      ],
+      "record": "rx10dr.cases.law",
+      "contract": "rx10dr.contract"
+    },
+    "rx10tr": {
+      "books": [
+        "base.law",
+        "rx10tr-deps.law",
+        "rx10tr.law"
+      ],
+      "record": "rx10tr.cases.law",
+      "contract": "rx10tr.contract"
+    },
+    "rx10co": {
+      "books": [
+        "base.law",
+        "rx10co-deps.law",
+        "rx10co.law"
+      ],
+      "record": "rx10co.cases.law",
+      "contract": "rx10co.contract"
+    },
+    "rx10im": {
+      "books": [
+        "base.law",
+        "rx10im-deps.law",
+        "rx10im.law"
+      ],
+      "record": "rx10im.cases.law",
+      "contract": "rx10im.contract"
+    },
+    "rx11alt": {
+      "books": [
+        "base.law",
+        "rx11alt-deps.law",
+        "rx11alt.law"
+      ],
+      "record": "rx11alt.cases.law",
+      "contract": "rx11alt.contract"
+    },
+    "rx11ins": {
+      "books": [
+        "base.law",
+        "rx11ins-deps.law",
+        "rx11ins.law"
+      ],
+      "record": "rx11ins.cases.law",
+      "contract": "rx11ins.contract"
+    },
+    "rx12pr": {
+      "books": [
+        "base.law",
+        "rx12pr-deps.law",
+        "rx12pr.law"
+      ],
+      "record": "rx12pr.cases.law",
+      "contract": "rx12pr.contract"
+    },
+    "rx12st": {
+      "books": [
+        "base.law",
+        "rx12st-deps.law",
+        "rx12st.law"
+      ],
+      "record": "rx12st.cases.law",
+      "contract": "rx12st.contract"
+    },
     "rx07": {
       "books": [
+        "base.law",
+        "rx07-deps.law",
         "rx07.law"
       ],
       "record": "rx07.cases.law",
@@ -74,6 +313,8 @@
     },
     "rx08": {
       "books": [
+        "base.law",
+        "rx08-deps.law",
         "rx08.law"
       ],
       "record": "rx08.cases.law",
@@ -81,6 +322,8 @@
     },
     "rx09": {
       "books": [
+        "base.law",
+        "rx09-deps.law",
         "rx09.law"
       ],
       "record": "rx09.cases.law",
@@ -88,6 +331,8 @@
     },
     "rx10": {
       "books": [
+        "base.law",
+        "rx10-deps.law",
         "rx10.law"
       ],
       "record": "rx10.cases.law",
@@ -95,6 +340,8 @@
     },
     "rx11": {
       "books": [
+        "base.law",
+        "rx11-deps.law",
         "rx11.law"
       ],
       "record": "rx11.cases.law",
@@ -102,6 +349,8 @@
     },
     "rx12": {
       "books": [
+        "base.law",
+        "rx12-deps.law",
         "rx12.law"
       ],
       "record": "rx12.cases.law",
@@ -144,6 +393,8 @@
     },
     "rx18": {
       "books": [
+        "base.law",
+        "rx18-deps.law",
         "rx18.law"
       ],
       "record": "rx18.cases.law",
@@ -151,26 +402,12 @@
     },
     "rx19": {
       "books": [
+        "base.law",
+        "rx19-deps.law",
         "rx19.law"
       ],
       "record": "rx19.cases.law",
       "contract": "rx19.contract"
-    },
-    "secrecy": {
-      "books": [
-        "secrecy-deps.law",
-        "secrecy.law"
-      ],
-      "record": "secrecy-merged.cases.law",
-      "contract": "secrecy.contract"
-    },
-    "staffing": {
-      "books": [
-        "staffing-deps.law",
-        "staffing.law"
-      ],
-      "record": "staffing-merged.cases.law",
-      "contract": "staffing.contract"
     }
   }
 }

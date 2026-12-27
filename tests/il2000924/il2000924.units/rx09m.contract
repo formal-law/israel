@@ -1,0 +1,8 @@
+define case1()
+  under "Suspension for five years, but conditions only for three # main" if אמצעי_משמעת_כשר(@ק1,@התליה_קצובה,@20200101) and not אמצעי_משמעת_כשר(@ק2,@תנאים_והגבלות,@20200101)
+define case2()
+  under "Suspension for five years, but conditions only for three # main (2)" if not (אמצעי_משמעת_כשר(@ק3,@נזיפה,@20200101))
+define case3()
+  under "Forty-five days to appeal, and no publication before then" if רשאי_לערער_במשמעת(@נקבל_לערעור,@ק1,@סיום_הקובלנה,@20200215) and not רשאי_לערער_במשמעת(@נקבל_לערעור,@ק1,@סיום_הקובלנה,@20200216)
+define case4()
+  under "Forty-five days to appeal, and no publication before then (2)" if חובת_העמדה_לעיון_משמעת(@ק1,@עם_שם_הנקבל,@20200216) and not חובת_העמדה_לעיון_משמעת(@ק1,@עם_שם_הנקבל,@20200215)

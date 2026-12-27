@@ -1,0 +1,2 @@
+define case1()
+  under "Importing without a certificate is an offence, a personal import is not # main" if עבירה_בייבוא_תמרוקים_ב(@חנות,@ייבוא_תמרוק_בלי_תעודה,@20240201) and not עבירה_בייבוא_תמרוקים_ב(@דוד,@ייבוא_תמרוק_בלי_תעודה,@20240201)

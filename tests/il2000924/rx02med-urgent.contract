@@ -1,0 +1,8 @@
+define case1()
+  under "Interim suspension runs in stages of three months" if מותלה_ביניים(@נעם,@20240401)
+define case2()
+  under "Interim suspension runs in stages of three months (2)" if not (מותלה_ביניים(@נעם,@20240402))
+define case3()
+  under "Interim suspension runs in stages of three months (3)" if not (מותלה_ביניים(@גיל,@20240401))
+define case4()
+  under "The panel's consent carries the second stage" if מותלה_ביניים(@הדס,@20240701)

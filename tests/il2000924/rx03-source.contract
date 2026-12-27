@@ -1,0 +1,4 @@
+define case1()
+  under "Stock must come from an authorised source" if החזקה_אסורה(@ורד,@בית1,@תרופה2,@20240101) and not החזקה_אסורה(@ורד,@בית1,@תרופה1,@20240101)
+define case2()
+  under "The patient hears that the pharmacy has no arrangement with the patient's fund" if חובת_יידוע_היעדר_הסדר(@רות,@ע2) and not חובת_יידוע_היעדר_הסדר(@רות,@ע1)

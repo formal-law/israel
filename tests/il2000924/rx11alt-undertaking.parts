@@ -1,0 +1,4 @@
+book il2000924.units/base.law lexicon ../../../hereby/lexicons/he.txt
+book il2000924.units/rx11alt-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000924.units/rx11alt.law lexicon ../../../hereby/lexicons/he.txt
+record rx11alt-undertaking.law lexicon ../../../hereby/lexicons/he.txt

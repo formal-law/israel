@@ -1,0 +1,8 @@
+define case1()
+  under "Seventy days to register an identical preparation # main" if חובה_לרשום(@ב1,@20240311) and חובה_לרשום(@ב1,@20240312)
+define case2()
+  under "Seventy days to register an identical preparation # main (2)" if איחור_ברישום(@ב1,@20240312) and not איחור_ברישום(@ב1,@20240311)
+define case3()
+  under "Seventy days to register an identical preparation # main (3)" if not (חובה_לרשום(@ב2,@20240311))
+define case4()
+  under "Marketing an unregistered preparation needs a permit that is still in force" if מעשה_אסור_בתכשיר(@משווק,@לשווק,@גנרי1,@20240312) and not מעשה_אסור_בתכשיר(@משווק,@לשווק,@גנרי1,@20240311)

@@ -1,0 +1,6 @@
+define case1()
+  under "Glyoxylic acid is banned only in straightening and only until the end of 2027 # main" if הפרת_ההוראות_המאומצות(@ע1,@יצרן,@חומר_אסור) and not הפרת_ההוראות_המאומצות(@ע2,@יצרן,@חומר_אסור)
+define case2()
+  under "Glyoxylic acid is banned only in straightening and only until the end of 2027 # main (2)" if הפרה_בת_עיצום(@ע1,@יצרן,@חומר_אסור) and not הפרה_בת_עיצום(@ע3,@חנות,@חומר_אסור)
+define case3()
+  under "Glyoxylic acid is banned only in straightening and only until the end of 2027 # main (3)" if הפרת_ההוראות_המאומצות(@ע3,@חנות,@חומר_אסור) and אחריות_פלילית_נשללת(@ע3,@חנות)

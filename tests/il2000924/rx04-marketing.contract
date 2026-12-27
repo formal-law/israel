@@ -1,0 +1,6 @@
+define case1()
+  under "Over-the-counter preparations may leave the pharmacy, prescription ones may not # main" if שיווק_קמעונאי_אסור(@קופאי,@ע2) and not שיווק_קמעונאי_אסור(@קופאי,@ע1)
+define case2()
+  under "A wholesaler sells to a pharmacy but not to a grocery without approval" if עסקה_פגומה_של_בית_מסחר(@משווק,@ע4) and not עסקה_פגומה_של_בית_מסחר(@משווק,@ע3)
+define case3()
+  under "A wholesaler sells to a pharmacy but not to a grocery without approval (2)" if שיווק_סיטונאי_אסור(@קופאי,@ע5) and not שיווק_סיטונאי_אסור(@משווק,@ע3)

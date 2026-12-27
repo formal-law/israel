@@ -1,0 +1,6 @@
+define case1()
+  under "Telling anyone but the director leaves the duty standing" if חובה_להודיע_על_פגם(@משווק,@פגם1,@20240101) and not חובה_להודיע_על_פגם(@משווק,@פגם1,@20240201)
+define case2()
+  under "Only the registered owner with an approved importer, or an approved parallel importer, may import" if not (סחר_חוץ_אסור(@יצרנית,@תרופה,@20240201))
+define case3()
+  under "Only the registered owner with an approved importer, or an approved parallel importer, may import (2)" if סחר_חוץ_אסור(@סיטונאי,@תרופה,@20240101) and not סחר_חוץ_אסור(@סיטונאי,@תרופה,@20240201)

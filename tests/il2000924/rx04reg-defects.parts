@@ -1,0 +1,4 @@
+book il2000924.units/base.law lexicon ../../../hereby/lexicons/he.txt
+book il2000924.units/rx04reg-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000924.units/rx04reg.law lexicon ../../../hereby/lexicons/he.txt
+record rx04reg-defects.law lexicon ../../../hereby/lexicons/he.txt

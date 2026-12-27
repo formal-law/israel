@@ -1,8 +1,0 @@
-define secrecyDisclosure()
-  under "secrecyDisclosure" if רוקחגשר_שנה_או_קנס_בגין_גילוי(@צדאלף,@מסמךאלף,@אירועאלף)
-define secrecyPermission()
-  under "secrecyPermission" if not רוקחגשר_שנה_או_קנס_בגין_גילוי(@צדאלף,@מסמךאלף,@אירועבית)
-define secrecyItem()
-  under "secrecyItem" if not רוקחגשר_שנה_או_קנס_בגין_גילוי(@צדאלף,@מסמךבית,@אירועאלף)
-define secrecyPractice()
-  under "secrecyPractice" if רוקחגשר_שנה_או_קנס_בגין_עיסוק(@צדבית,@אירועאלף) and not רוקחגשר_שנה_או_קנס_בגין_עיסוק(@צדאלף,@אירועאלף)

@@ -1,0 +1,8 @@
+define case1()
+  under "An unregistered preparation is suspect, a hearing comes first, and destruction waits # main" if מותר_להשמיד(@תפ1,@20240317) and not מותר_להשמיד(@תפ1,@20240316)
+define case2()
+  under "A seizure without a hearing depends on immediate harm" if across some record (תפיסה_כשרה(@תפ2,@20240116)) and across some record (not (תפיסה_כשרה(@תפ2,@20240116)))
+define case3()
+  under "A harmless product goes back within sixty days of the seizure" if חובת_החזרה(@תפ3,@סוחר,@20240316) and not איחור_בהחזרה(@תפ3,@סוחר,@20240316)
+define case4()
+  under "A harmless product goes back within sixty days of the seizure (2)" if איחור_בהחזרה(@תפ3,@סוחר,@20240317)

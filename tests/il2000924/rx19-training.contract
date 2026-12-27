@@ -1,0 +1,8 @@
+define case1()
+  under "Forty-five days of silence approve the programme # main" if תוכנית_מאושרת(@תכ1,@20240216) and not תוכנית_מאושרת(@תכ1,@20240215)
+define case2()
+  under "Forty-five days of silence approve the programme # main (2)" if not (תוכנית_מאושרת(@תכ2,@20240216))
+define case3()
+  under "Forty-five days of silence approve the programme # main (3)" if הוגשה_מוקדם_דיה(@תכ1)
+define case4()
+  under "Seventy in general is not enough without seventy in English" if עבר_את_הבחינה(@רות,@בח1) and not עבר_את_הבחינה(@אורי,@בח1)

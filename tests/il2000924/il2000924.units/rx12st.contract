@@ -1,0 +1,4 @@
+define case1()
+  under "Operations are exempt, routine work of the army is not # main" if הפקודה_חלה(@פ1,@אין_תחולה) and הפקודה_חלה(@פ2,@תחולה_בהתאמות_נדרשות) and הפקודה_חלה(@פ3,@תחולה_מלאה)
+define case2()
+  under "Operations are exempt, routine work of the army is not # main (2)" if הפקודה_חלה(@פ4,@תחולה_בהתאמות_נדרשות) and not הפקודה_חלה(@פ4,@אין_תחולה)

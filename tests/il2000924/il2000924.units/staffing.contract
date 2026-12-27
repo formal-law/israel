@@ -1,6 +1,0 @@
-define staffingRatio()
-  under "staffingRatio" if רוקחגשר_איסור_בשל_יחס(@צדגימל,@צדאלף,@אתראלף,@משמרתבית)
-define staffingShift()
-  under "staffingShift" if not רוקחגשר_איסור_בשל_יחס(@צדגימל,@צדאלף,@אתראלף,@משמרתאלף)
-define staffingOwner()
-  under "staffingOwner" if not רוקחגשר_איסור_בשל_יחס(@צדבית,@צדאלף,@אתראלף,@משמרתבית)

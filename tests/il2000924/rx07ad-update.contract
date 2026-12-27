@@ -1,0 +1,6 @@
+define case1()
+  under "Acting on a European annex change before Israel adopts it is protected" if הפרת_ההוראות_המאומצות(@ע2,@יצרן,@חומר_מוגבל) and not הפרת_ההוראות_המאומצות(@ע1,@יצרן,@חומר_מוגבל)
+define case2()
+  under "The director may adopt an annex change after the comment period, and old stock may still be sold" if עדכון_חל(@ש1,@20260316) and not עדכון_חל(@ש1,@20260301)
+define case3()
+  under "The director may adopt an annex change after the comment period, and old stock may still be sold (2)" if not (הפרת_ההוראות_המאומצות(@ע3,@חנות,@חומר_מוגבל))

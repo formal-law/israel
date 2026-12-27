@@ -1,0 +1,4 @@
+define case1()
+  under "A home needs a court order, a van does not # main" if פעולת_פיקוח_כדין(@פ1,@גיל) and פעולת_פיקוח_פסולה(@פ2,@גיל)
+define case2()
+  under "An inspector with no visible tag may not act" if פעולת_פיקוח_פסולה(@פ3,@גיל)

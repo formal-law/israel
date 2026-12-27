@@ -1,0 +1,4 @@
+define case1()
+  under "Trading in cosmetics without registration, and claiming a cure # main" if עבירה_בתמרוקים_ב(@יבואן,@תמרוקים_בלי_רישום,@20240101)
+define case2()
+  under "Trading in cosmetics without registration, and claiming a cure # main (2)" if עבירה_בתמרוקים_ב(@חנות,@ייחוס_סגולת_ריפוי,@20240101) and not עבירה_בתמרוקים_ב(@יבואן,@ייחוס_סגולת_ריפוי,@20240101)

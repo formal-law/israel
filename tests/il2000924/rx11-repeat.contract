@@ -1,0 +1,6 @@
+define case1()
+  under "A repeated violation is one within two years of a punished one" if הפרה_חוזרת(@ת2,@ת1) and not הפרה_חוזרת(@ת3,@ת1)
+define case2()
+  under "A repeated violation is one within two years of a punished one (2)" if not (הפרה_חוזרת(@ת3,@ת2))
+define case3()
+  under "Relying on a wrong official translation protects only under the adopted provisions" if הגנת_התרגום(@ת4) and not הגנת_התרגום(@ת5)

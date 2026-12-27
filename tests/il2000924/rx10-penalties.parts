@@ -1,0 +1,4 @@
+book il2000924.units/base.law lexicon ../../../hereby/lexicons/he.txt
+book il2000924.units/rx10-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000924.units/rx10.law lexicon ../../../hereby/lexicons/he.txt
+record rx10-penalties.law lexicon ../../../hereby/lexicons/he.txt

@@ -1,0 +1,4 @@
+define case1()
+  under "Running a pharmacy without an approved responsible pharmacist is an offence of the owner # main" if עבירה_בבית_המרקחת_ב(@בעלים1,@בית_מרקחת_בלי_אחראי,@20240101)
+define case2()
+  under "Running a pharmacy without an approved responsible pharmacist is an offence of the owner # main (2)" if not (עבירה_בבית_המרקחת_ב(@אחר,@בית_מרקחת_בלי_אחראי,@20240101))

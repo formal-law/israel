@@ -1,0 +1,2 @@
+define case1()
+  under "Dispensing a prescription medicine with no prescription # main" if עבירה_בניפוק_ב(@רות,@ניפוק_בלי_מרשם,@20240101)

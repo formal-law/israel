@@ -1,0 +1,4 @@
+define case1()
+  under "Operation needs an approved responsible pharmacist # main" if הפעלה_אסורה(@בעלים2,@בית2,@20240101) and not הפעלה_אסורה(@בעלים1,@בית1,@20240101)
+define case2()
+  under "A substitute serves twenty-one days at most" if ממלא_מקום_אחראי(@בית1,@טל,@20240121) and not ממלא_מקום_אחראי(@בית1,@חן,@20240121)

@@ -1,0 +1,8 @@
+define case1()
+  under "The reduced price protects only a buyer with a doctor's prescription # main" if מכירה_מעל_המחיר(@ע1,@רות) and not מכירה_מעל_המחיר(@ע2,@רות)
+define case2()
+  under "The reduced price protects only a buyer with a doctor's prescription # main (2)" if מכירה_מעל_המחיר(@ע3,@רות)
+define case3()
+  under "A pharmacy on duty may not close early" if תורנות_פגומה(@בית1,@נסגר_מוקדם,@20240201) and not תורנות_פגומה(@בית1,@לא_נפתח_בזמן,@20240201)
+define case4()
+  under "Removing a country without adding one leaves fewer than four" if התוספת_פסולה(@20240101) and not התוספת_פסולה(@20240201)

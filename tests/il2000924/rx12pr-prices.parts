@@ -1,0 +1,4 @@
+book il2000924.units/base.law lexicon ../../../hereby/lexicons/he.txt
+book il2000924.units/rx12pr-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000924.units/rx12pr.law lexicon ../../../hereby/lexicons/he.txt
+record rx12pr-prices.law lexicon ../../../hereby/lexicons/he.txt

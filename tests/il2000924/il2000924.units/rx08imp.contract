@@ -1,0 +1,8 @@
+define case1()
+  under "A traveller's own purchase, a shop's import, and a private label # main" if across some record (ייבוא_בלי_תעודה(@י1,@דוד,@20240201)) and across some record (not (ייבוא_בלי_תעודה(@י1,@דוד,@20240201)))
+define case2()
+  under "A traveller's own purchase, a shop's import, and a private label # main (2)" if ייבוא_בלי_תעודה(@י2,@חנות,@20240201)
+define case3()
+  under "A traveller's own purchase, a shop's import, and a private label # main (3)" if not (ייבוא_בלי_תעודה(@י3,@רשת,@20240201))
+define case4()
+  under "Thirty months of shelf life still needs an expiry date" if שיווק_בלי_סימון_תוקף(@חנות,@קרם,@20240201) and not שיווק_בלי_סימון_תוקף(@רשת,@מותג,@20240201)

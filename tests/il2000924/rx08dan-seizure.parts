@@ -1,0 +1,4 @@
+book il2000924.units/base.law lexicon ../../../hereby/lexicons/he.txt
+book il2000924.units/rx08dan-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000924.units/rx08dan.law lexicon ../../../hereby/lexicons/he.txt
+record rx08dan-seizure.law lexicon ../../../hereby/lexicons/he.txt

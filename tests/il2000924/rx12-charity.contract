@@ -1,0 +1,6 @@
+define case1()
+  under "A charity may pass on a donated medicine, but not a dangerous drug # main" if פטור_לארגון_צדקה(@ח1) and not פטור_לארגון_צדקה(@ח2)
+define case2()
+  under "A schedule on enforcement needs two consents" if תקנה_בתוקף(@צו2,@20240101) and not תקנה_בתוקף(@צו1,@20240101)
+define case3()
+  under "Fees for a temporary licence are deducted" if יתרת_אגרה(@רות,@200) and not יתרת_אגרה(@רות,@300)

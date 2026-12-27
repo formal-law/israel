@@ -1,0 +1,2 @@
+define case1()
+  under "Making an unregistered preparation breaks two items # main" if עבירה_בסחר(@מפעל,@ייצור_או_ייבוא_בלי_אישור,@20240101) and עבירה_בסחר(@מפעל,@תכשיר_לא_רשום,@20240101)

@@ -1,0 +1,8 @@
+define case1()
+  under "An interim suspension lapses after thirty days without a complaint" if התליה_זמנית_נמשכת(@הת1,@דוד,@20240131) and not התליה_זמנית_נמשכת(@הת1,@דוד,@20240201)
+define case2()
+  under "An interim suspension lapses after thirty days without a complaint (2)" if התליה_זמנית_נמשכת(@הת2,@רות,@20240201)
+define case3()
+  under "The holder returns a cancelled licence, and after death the heir does" if חובת_מסירת_רישיון(@דוד,@דוד,@20240131) and חובת_מסירת_רישיון(@רות,@משה,@20240131)
+define case4()
+  under "The holder returns a cancelled licence, and after death the heir does (2)" if not (חובת_מסירת_רישיון(@משה,@משה,@20240131))

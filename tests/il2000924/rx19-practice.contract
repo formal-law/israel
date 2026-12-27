@@ -1,0 +1,2 @@
+define case1()
+  under "The three practical routes have different hours" if השלים_התנסות_מעשית(@רות,@הת1) and not השלים_התנסות_מעשית(@אורי,@הת2)

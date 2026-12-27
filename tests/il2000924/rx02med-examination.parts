@@ -1,0 +1,4 @@
+book il2000924.units/base.law lexicon ../../../hereby/lexicons/he.txt
+book il2000924.units/rx02med-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000924.units/rx02med.law lexicon ../../../hereby/lexicons/he.txt
+record rx02med-examination.law lexicon ../../../hereby/lexicons/he.txt

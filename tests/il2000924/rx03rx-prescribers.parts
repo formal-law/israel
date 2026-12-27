@@ -1,0 +1,4 @@
+book il2000924.units/base.law lexicon ../../../hereby/lexicons/he.txt
+book il2000924.units/rx03rx-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000924.units/rx03rx.law lexicon ../../../hereby/lexicons/he.txt
+record rx03rx-prescribers.law lexicon ../../../hereby/lexicons/he.txt

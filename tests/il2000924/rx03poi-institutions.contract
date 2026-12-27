@@ -1,0 +1,6 @@
+define case1()
+  under "A medicine room of thirty square metres dispenses but does not compound" if חדר_תרופות_כשר(@חדר,@ניפוק_תכשירים_מוכנים,@20240101) and not חדר_תרופות_כשר(@חדר,@רקיחה_לפי_תקנות,@20240101)
+define case2()
+  under "An assistant fills in for fifteen days" if חדר_תרופות_כשר(@חדר,@ניפוק_תכשירים_מוכנים,@20240215) and not חדר_תרופות_כשר(@חדר,@ניפוק_תכשירים_מוכנים,@20240216)
+define case3()
+  under "A physician dispenses at home only with written leave of the director then in office" if ניפוק_אסור_לרופא(@יעל,@ע2) and not ניפוק_אסור_לרופא(@אורי,@ע1)
