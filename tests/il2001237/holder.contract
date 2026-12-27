@@ -1,0 +1,4 @@
+define case1()
+  under "Two identification requests and a later holder" if גילוי_זהות_מושך_או_בעל(@ארז,@דן,@שטר,@מקור,@ישנה,@1) and גילוי_זהות_מושך_או_בעל(@ארז,@דן,@שטר,@מקור,@ישנה,@3) and not גילוי_זהות_מושך_או_בעל(@ארז,@דן,@שטר,@מקור,@ישנה,@4)
+define case2()
+  under "Two identification requests and a later holder (2)" if גילוי_זהות_מושך_או_בעל(@ארז,@דן,@שטר,@מקור,@חוזרת,@6) and not גילוי_זהות_מושך_או_בעל(@ארז,@רות,@שטר,@מקור,@מוקדמת,@6)

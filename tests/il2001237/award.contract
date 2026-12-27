@@ -1,0 +1,4 @@
+define case1()
+  under "Two awards for the same mistaken publication" if שיפוי(@ארז,@מודעה,@ראשון,@80,@7) and not שיפוי(@ארז,@מודעה,@ראשון,@80,@6)
+define case2()
+  under "Two awards for the same mistaken publication (2)" if not (שיפוי(@ארז,@מודעה,@שני,@80,@8))

@@ -1,0 +1,6 @@
+define case1()
+  under "A timely deposit at the extended deadline" if נותר_להודיע_על_מחסור(@ארז,@דנה,@אחד,@מקור,@850) and נותר_להודיע_על_מחסור(@ארז,@דנה,@אחד,@מקור,@860) and not נותר_להודיע_על_מחסור(@ארז,@דנה,@אחד,@מקור,@870)
+define case2()
+  under "A timely deposit at the extended deadline (2)" if נותר_להודיע_על_מחסור(@ארז,@גד,@אחד,@מקור,@870) and משותף(@מקור)
+define case3()
+  under "A timely deposit at the extended deadline (3)" if מועד(@מקור,@930) and not מועד(@מקור,@900) and not חסר_במועד(@אחד,@מקור)
