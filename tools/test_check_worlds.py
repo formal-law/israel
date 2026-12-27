@@ -34,7 +34,7 @@ class CheckWorlds(unittest.TestCase):
             "**1.** First.\n*Question:* Known?\n*Answer:* **Yes.**\n\n"
             "**2.** Second.\n*Question:* Known?\n*Answer:* **Disputed.**\n")
         self.generate("pair", "# 1\nכן ידוע(דן)\n? ידוע(@דן)\n# 2\n? ידוע(@גל)\n", "always", "never")
-        self.generate("own", "## Check\n? no: ידוע(@גל)", "never")
+        self.generate("own", "## Check\n? no: ידוע(@גל)")
         (self.source / "own.answers.json").write_text('{"query":true}')
         (self.source / "manual.parts").touch()
         (self.source / "old.slices.json").touch()
@@ -43,7 +43,9 @@ class CheckWorlds(unittest.TestCase):
     def generate(self, name, facts, *answers):
         path = self.source / (name + ".facts")
         path.write_text(facts)
-        replies = [CompletedProcess([], 0, answer, "") for answer in ("loaded", *answers)]
+        # A file with a disputed case is asked question by question. The other is confirmed in one check.
+        said = ("loaded", *answers) if answers else ("verified case1 on 1 tuples",)
+        replies = [CompletedProcess([], 0, answer, "") for answer in said]
         with patch("cases.subprocess.run", side_effect=replies):
             _, wrong = cases.run("title", path, test.latest())
         self.assertFalse(wrong)
