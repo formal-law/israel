@@ -1,0 +1,8 @@
+define case1()
+  under "The reported payment is 199/200 million and all payments exceed the cap by 1/200 million" if חוב_לאוצר(@סף,@2027,@199,@200,@2028010100) and חיוב_דוח(@סף,@2027,@199,@200)
+define case2()
+  under "The reported payment is 199/200 million and all payments exceed the cap by 1/200 million (2)" if not (חוב_לאוצר(@סף,@2027,@199,@200,@2028010101) or חוב_לאוצר(@סף,@2027,@1,@1,@2028010100))
+define case3()
+  under "The reported payment is 199/200 million and all payments exceed the cap by 1/200 million (3)" if החזר_ממתין(@סף,@2027,@199,@5000200,@2028050101)
+define case4()
+  under "The reported payment is 199/200 million and all payments exceed the cap by 1/200 million (4)" if not (החזר_ממתין(@סף,@2027,@199,@5000200,@2028050102) or החזר_מגיע(@סף,@2027,@200,@5000200) or החזר_מגיע(@סף,@2027,@0,@1))

@@ -1,0 +1,6 @@
+define case1()
+  under "Extra channel waits for capacity. Ninety days run from April 1." if חובת_רדיו(@פרט,@צבא,@שלישי,@20290630)
+define case2()
+  under "Extra channel waits for capacity. Ninety days run from April 1. (2)" if not (איחור_בהפצה(@פרט,@צבא,@שלישי,@20290630))
+define case3()
+  under "Extra channel waits for capacity. Ninety days run from April 1. (3)" if איחור_בהפצה(@פרט,@צבא,@שלישי,@20290701)

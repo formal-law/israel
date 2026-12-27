@@ -17,7 +17,7 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 
 ## Reading by section
 
-* **3.** Exemptions attach to an episode and to one branch of activity. The transfer exemption covers supply only when its source is itself exempt.
+* **3.** Exemptions attach to an episode and to one branch of activity. The §3(b)(1)(d) transfer exemption covers supply only when its source is itself exempt.
 * **4, 6, 6A.** Structural and personal bars are tested on the day the application is considered. Market shares are compared as multiplied totals. The former law on ministerial approval of old licences is an open finding.
 * **7, 9(d), 14, 16, 31A, 33, 58.** One table states who makes each instrument and whose consultation, consent or approval must come first. Publication is a separate duty and not a condition of validity. Whether service criteria fit the development plan (§33) is left to external evidence.
 * **8.** The considerations are tested for applications and for approvals under §§11–13.
@@ -30,6 +30,14 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 * **64–66** amend the Government Companies Law, the Administrative Offences Law and the Civil Service (Appointments) Law. Their combined text belongs to those titles. Sections 7(b), 49(a), 58D(c–d) and the tax definitions of §62(f)(3) were read quickly or left to external evidence.
 
 Untested: partial combinations of transmission and supply licences, an approved share purchase, the list of permitted works on land, and the days of employment in corporate liability.
+
+## Repairs to the first approximation
+
+* **1, §3(b)(1)(c).** The main use of the plot limits the supply exemption alone. `plot` checks distribution to a user with and without rights and a sale on another plot. For §3(b)(1)(a) the existing reading requires a sale qualifying under (c) or (d) to preserve the small producer’s exemption. Whether the description of a sale in (c) alone suffices remains open.
+* **2, §19.** Record each act against a plan with its actor and licence, even for the submitter. `plan` checks a transmission holder’s departure from the system manager’s approved plan, a permitted change and attribution to the right holder. The manager’s plan here concerns transmission and transformation.
+* **3, §49A(b)–(c).** Record actual work under the urgent power by entry and hour. `urgent` separates the original entry from work after 96 hours or a stop order. Later approval works only from its hour. Conditions on continuation other than time limits remain external.
+* **4, §22(c), (e).** `observer` bars a third full consecutive term, with a control for an early departure. Continuity uses exact three-year anniversaries. Shortened terms followed by immediate reappointment and leap-day adjustments remain unresolved.
+* **7, §64(1).** The receiving title applies the special fitness tests for Authority representatives and the chair. See `tests/il2000291/electricity.facts` for the 24-year-old nominee and the five-year experience threshold.
 
 ## Questions for review
 

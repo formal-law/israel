@@ -1,6 +1,6 @@
 # Digital broadcasting stations
 
-First approximation. Language models wrote the draft. Author checks only. No lawyer has reviewed it. The refrigerator safety and military rescue examples at `1a55bdb5` informed the distinction between permission and performance, and testing authority on the day of an act. The 25 records contain 110 checks across the two editions.
+First approximation. Language models wrote the draft. Author checks only. No lawyer has reviewed it. The refrigerator safety and military rescue examples at `1a55bdb5` informed the distinction between permission and performance, and testing authority on the day of an act. The 29 records contain 130 checks across the two editions.
 
 ## Sources
 
@@ -14,6 +14,7 @@ Use YYYYMMDD days and complete registers of appointments, effective licences, ch
 
 * §§1–5 separate screening, appointment, permit and cancellation. A late report discharges the duty but preserves lateness. Discretionary selection criteria and detailed permit terms need external evaluation.
 * §§6–8 distinguish carriage from missed start dates. §7(b1) includes the extra radio content retained in il2068071 §17. The 2018 amendment applies from March 22 that year. The first private appointment ends this route permanently (`radio`). Capacity still limits broadcasts through March 31, 2029 unless operation ends earlier.
+* §7(b) covers the corporation’s ninth and army station’s third radio channels even under a private operator. Record each as additional. Both editions require transmission, a request and spare capacity. Following il2068071 finding 1, four checks exposed overlap with §7(a). The ordinary quota could bypass capacity, count the third army channel against the first two and start the 90 days with the request. The revised quota excludes extras. Their outer limit runs from available capacity (`extra-radio`, `extra-start` and their July counterparts).
 * §§9–12 give base rates. The number audit's 1500000 is §9(g)(2)'s 1.5 million. The CPI helper tests a single annual step in tens of shekels, rounding ties up. Operational cost allocations, private caps and complete tariff reconciliation require further work. July §96 only starts in July 2028 under §138(a). Both editions retain the NIS 790,000 rate for Q2–Q4 2026. The radio cross-reference uses §7(a).
 * §§12A–13D separate licensing, actual carriage, online consent, substitute programming and rights clearance. External telecom rules, investment bands and detailed tender conditions are partial. The mirror predates §95. Its restored §13C also supplies the July edition’s pre-amendment rule. The July edition keeps the interim rule and §149 registration presumption separately. Intervening reliance remains unresolved.
 * The inspection and enforcement chapters and §13(38) cover inspector authority, selected penalty grounds, procedure and rights immunity. Imported offences, delegated procedures, calculation of final sanctions and interest, and all publication details are incomplete. Use separate files for repeat violations and link the same provision. Silence starts the payment clock at expiry of the extended hearing period.

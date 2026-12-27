@@ -1,0 +1,8 @@
+define case1()
+  under "A reason for skipping 5 can suffice. The same reason for skipping 4 cannot." if הודעת_ממצאים(@ירושה)
+define case2()
+  under "A reason for skipping 5 can suffice. The same reason for skipping 4 cannot. (2)" if not (ראיה_לכאורה(@ירושה))
+define case3()
+  under "A reason for skipping 5 can suffice. The same reason for skipping 4 cannot. (3)" if not (בדיקה_לממצאים(@אחר,@4))
+define case4()
+  under "A reason for skipping 5 can suffice. The same reason for skipping 4 cannot. (4)" if הגשה_בתל_אביב(@ירושה) and הגשה_במחוז_נוסף(@ירושה)

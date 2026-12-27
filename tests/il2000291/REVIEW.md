@@ -15,12 +15,13 @@ Use YYYYMMDD, complete event registers and daily snapshots of rights, offices an
 ## Reading by section
 
 - §§1–15A, 57–63A. Enter schedule item numbers, qualifying parent relationships, transaction classification and indexed limits. The ownership chain, full historical transitions, valuation procedure and individual exceptions are partial. Apply general eligibility and exclusions before using specialised chapter tests in isolation.
+- §60A(b)(4a). For item 7, public representatives need the degree and five years under Electricity Sector Law §22(b)(4–5). The chair needs the separate §39 degree and senior experience. Neither test imports age 25. Actual appointments and other seats remain in `il2001102`. See `electricity` and `statutory`.
 - §§16–32, 37–50B. Distinguish a regular appointment decision, delivery of an instrument and active membership. Supply actual appointments, professional evaluations, historical absences, authorised exceptions and additional grounds for termination. Some composition, instruction, consultation and reporting requirements remain external. Quorum uses the roster. An Authority representative cannot supply the missing majority.
 - §§33–36. Publication follows SH 2712 §§28–29, adapted from `il2068071` with its application test for annual reports from 2017 and other filings from 21 April 2018. Supply disclosure classifications and whether a reasonable interval has elapsed. The accounts, shorter submission periods and fault findings are partial.
 - §§51–59, 64–72. Supply institutional actions, annual periods, external company law and relevant conduct. The draft tests selected powers, recipients, offences and transitions. It omits detailed administration and sentencing.
 - §59 chapters. Supply committee membership, decisions, permitted methods, terms and findings on restrictions. Parliamentary approvals, compensation amounts, ongoing offences, ancillary proceedings and enforcement are partial. Give one dispute per pair and one additional response deadline. Treat valid receipt separately from permission to refer. Supply the amendment 24 start date for its temporary report.
 
-The 22 records contain 109 author questions across the two editions. The reader cites all 132 units in each edition. This includes partial provisions.
+The 23 records contain 121 author questions across the two editions. The reader cites all 132 units in each edition. This includes partial provisions.
 
 ## Questions for review
 

@@ -37,8 +37,13 @@ inserted. The transcription notes the extension through 2025, KT 5785 p. 844. Th
   refusal to supply, the floor falls away and no amount is stated, because the section gives none.
 * **15(b)**: the supplement is 90 million, or 110 million for 2022, with 70% when the scores are late. Each hospital's part
   by beds or by scores is left to the notices.
-* **16**: the highest of three amounts is paid only when each is covered. Interest and set-off sums are external. Other
-  debts under 16(d) are not calculated.
+* **16**: the highest of three amounts is paid only when each is covered. Interest and set-off sums are external.
+* **16(d), finding 1 repaired.** The original enactment in il2164882 §3 and the consolidated text both preserve other
+  debts. The 2026 amendment changed the title and section 9. Record each separate debt with its own fund, hospital,
+  start date and any full discharge. Its basis and amount are external. The question concerns the effect of a particular
+  monthly bill from receipt onward. A negative answer leaves the underlying debt to its own terms. In `billing.facts`
+  paying that bill leaves the contractual debt intact until separately discharged. In `extension.facts` two bills arrive
+  in 2026. Section 16(d) here covers 2025 services with a valid extension order and excludes 2026 services.
 * **17**: from 2023 until a new order the 2014 order applies. Its rate is not in this text.
 * **20**: a revocation takes effect from the year in which it was made. Late notice by the Ministers is reported but does not
   block the revocation.

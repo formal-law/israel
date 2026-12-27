@@ -1,0 +1,8 @@
+define case1()
+  under "One million of profit either side of an exact payment at each rate" if תשלום_לפי_רווח_מיוחס_לתקופה(@סף,@2025,@49,@147,@50) and תשלום_לפי_רווח_מיוחס_לתקופה(@סף,@2025,@50,@3,@1) and תשלום_לפי_רווח_מיוחס_לתקופה(@סף,@2025,@51,@153,@50)
+define case2()
+  under "One million of profit either side of an exact payment at each rate (2)" if תשלום_לפי_רווח_מיוחס_לתקופה(@סף,@2026,@24,@72,@25) and תשלום_לפי_רווח_מיוחס_לתקופה(@סף,@2026,@25,@3,@1) and תשלום_לפי_רווח_מיוחס_לתקופה(@סף,@2026,@26,@78,@25)
+define case3()
+  under "One million of profit either side of an exact payment at each rate (3)" if תשלום_לפי_רווח_מיוחס_לתקופה(@סף,@2027,@199,@199,@200) and תשלום_לפי_רווח_מיוחס_לתקופה(@סף,@2027,@200,@1,@1) and תשלום_לפי_רווח_מיוחס_לתקופה(@סף,@2027,@201,@201,@200)
+define case4()
+  under "One million of profit either side of an exact payment at each rate (4)" if not (תשלום_לפי_רווח_מיוחס_לתקופה(@סף,@2025,@49,@3,@1) or תשלום_לפי_רווח_מיוחס_לתקופה(@סף,@2026,@26,@3,@1) or תשלום_לפי_רווח_מיוחס_לתקופה(@סף,@2027,@199,@0,@0))
