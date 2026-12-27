@@ -1,0 +1,8 @@
+define case1()
+  under "Historic allowance, a direction by the mother and a later reserve notification" if מאיות_נקודה(@1996,@3,@15) and יעד_הענקה(@דן,@שירה,@1996) and not יעד_הענקה(@טל,@שירה,@1996) and not יעד_הענקה(@דן,@שירה,@1997)
+define case2()
+  under "Historic allowance, a direction by the mother and a later reserve notification (2)" if not חובת_הודעה_על_צו(@דן,@משרד,@ראשון,@2026031500) and חובת_הודעה_על_צו(@דן,@משרד,@ראשון,@2026031800) and חובת_הודעה_על_צו(@דן,@משרד,@ראשון,@2026032000)
+define case3()
+  under "Historic allowance, a direction by the mother and a later reserve notification (3)" if not חובת_הודעה_על_צו(@דן,@משרד,@ראשון,@2026032200) and חובת_הודעה_על_צו(@דן,@משרד,@שני,@2026032200) and not חובת_הודעה_על_צו(@דן,@משרד,@שני,@2026032201)
+define case4()
+  under "Appointment and delegation have their own publication dates" if not מפקח_מכהן(@דן,@20240502) and מפקח_מכהן(@דן,@20240503) and not העברה_למפקח(@דן,@סמכות,@20240504) and העברה_למפקח(@דן,@סמכות,@20240505) and not העברה_למפקח(@טל,@סמכות,@20240505)
