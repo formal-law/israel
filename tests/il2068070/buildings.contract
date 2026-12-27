@@ -1,0 +1,8 @@
+define case1()
+  under "The first list must cover every building within 60 days and be renewed every three months" if not (רשימה_חסרה(@רשימה1) or רשימה_ראשונה_באיחור(@20180522))
+define case2()
+  under "The first list must cover every building within 60 days and be renewed every three months (2)" if רשימה_חסרה(@רשימה2)
+define case3()
+  under "The first list must cover every building within 60 days and be renewed every three months (3)" if not (עדכון_באיחור(@20181121))
+define case4()
+  under "The first list must cover every building within 60 days and be renewed every three months (4)" if עדכון_באיחור(@20181122)

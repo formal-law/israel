@@ -1,0 +1,8 @@
+define case1()
+  under "Six points at ninety raise level 3 to 4, which carries both groups of linked benefits" if דרגת_הגמלה(@נינה,@20181231,@3) and דרגת_הגמלה(@נינה,@20190101,@4)
+define case2()
+  under "Six points at ninety raise level 3 to 4, which carries both groups of linked benefits (2)" if הטבה_נלווית(@נינה,@הנחה1,@20190101) and הטבה_נלווית(@נינה,@הנחה2,@20190101)
+define case3()
+  under "Six points at ninety raise level 3 to 4, which carries both groups of linked benefits (3)" if not (הטבה_נלווית(@נינה,@הנחה2,@20181231))
+define case4()
+  under "Six points at ninety raise level 3 to 4, which carries both groups of linked benefits (4)" if היקף_שירות_מובטח(@נינה,@20190101,@18) and not היקף_שירות_מובטח(@נינה,@20190101,@17)

@@ -1,0 +1,8 @@
+define case1()
+  under "A civil court is barred from a holy place dispute. A religious court keeps only what the 1922 Order gave it" if אסור_לבית_המשפט(@שלום,@הקדש,@20250101)
+define case2()
+  under "A civil court is barred from a holy place dispute. A religious court keeps only what the 1922 Order gave it (2)" if not (אסור_לבית_המשפט(@רבני,@הקדש,@20250101))
+define case3()
+  under "A civil court is barred from a holy place dispute. A religious court keeps only what the 1922 Order gave it (3)" if אסור_לבית_המשפט(@רבני,@כנסייה,@20250101)
+define case4()
+  under "A civil court is barred from a holy place dispute. A religious court keeps only what the 1922 Order gave it (4)" if not (אסור_לבית_המשפט(@שלום,@חנות,@20250101))

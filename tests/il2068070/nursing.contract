@@ -1,0 +1,8 @@
+define case1()
+  under "A blind person living alone moves from level 1 to level 2 until the regulations" if דרגת_הגמלה(@עדי,@20181101,@2) and דרגת_הגמלה(@עדי,@20190601,@1)
+define case2()
+  under "A blind person living alone moves from level 1 to level 2 until the regulations (2)" if דרגת_הגמלה(@בר,@20181101,@1)
+define case3()
+  under "A blind person living alone moves from level 1 to level 2 until the regulations (3)" if across some record (דרגת_הגמלה(@גיל,@20181101,@2)) and across some record (not (דרגת_הגמלה(@גיל,@20181101,@2)))
+define case4()
+  under "A blind person living alone moves from level 1 to level 2 until the regulations (4)" if היקף_שירות_מובטח(@בר,@20181101,@10) and רשאי_לבחור_כסף_במקום_שירות(@בר,@20181101)
