@@ -1,0 +1,6 @@
+define case1()
+  under "The director replaces the recycled weight for the reporting period only" if קביעה_במקום_דיווח_תקפה(@ה,@רון,@חצי1)
+define case2()
+  under "The director replaces the recycled weight for the reporting period only (2)" if not (עמד_ביעד(@רון,@ציוד_חשמלי,@2024))
+define case3()
+  under "The director replaces the recycled weight for the reporting period only (3)" if עיצום_יעד_ציוד(@רון,@2024,@120)

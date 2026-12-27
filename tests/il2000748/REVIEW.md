@@ -30,7 +30,7 @@ Weights are in kilograms and rates in thousandths. An act (`בוצע`) names a p
 * §§9, 14: an exemption beyond five years is cut off. Recognition lasts five years. Conditions of recognition have start and end days.
 * §§5, 12, 21, 39: reports are due 2 or 6 months after the period. A financial year is the calendar year. A late report remains a breach.
 * §§26, 31, 35, 38: requirements are entered as deficiencies with a day of discovery and of repair.
-* §§47–55: silence turns the notice into a demand on the last day of the argument period. Payment, appeal and arrears run from there.
+* §§47–55: absent a bar, silence turns the notice into a demand on the last day of the argument period. Payment, appeal and arrears run from there.
 * §73: commencement is 1 January 2014, or the day set by approved orders.
 * §§46(e), 50(b): a target missed again doubles the sum. List both the single and the double sum in the record.
 * §50(b): a breach is repeated only if the earlier sanction or conviction came by the day of the new breach.
@@ -39,9 +39,33 @@ Weights are in kilograms and rates in thousandths. An act (`בוצע`) names a p
   Per-ton sums of §46(e) use the amounts printed in the law and not their yearly update.
 * §§70–72 amend three other laws. Only the forum and the enforcement route are stated here. The amendments belong to those titles.
 
-Untested: §§16(ב)–(ג) and 17(ד), assembly deadlines and distributions, the levy and fees, bylaws, §65(ב), refunds, instalments, publication periods, and most links from a duty to its offence.
+Untested: §16(ב)–(ג), assembly deadlines and distributions, the levy and fees, bylaws, §65(ב), refunds, instalments, publication periods, and most links from a duty to its offence.
 
 The weight fixed by the director applies to its whole year, whatever day is asked about.
+
+## Repairs in both editions
+
+These checks address findings 1–6. The readings remain provisional. No lawyer has checked them.
+
+* **1 and 5.** Enter each decision amount as a separate weight entry for one producer and material, without a plant receipt.
+  Under §17(d) record the approved household kilograms allocated to that account and year. The draft reduces the
+  recycling shortfall of the responsible body directly, leaving the sales base and recovery cap unchanged.
+  Of two 15-ton shortfalls, a 20-ton allowance clears one and a 10-ton allowance leaves five tons
+  (15,000 shekels under §46(e), `reduction.facts`). Under §§5(g) and 21(h), supply the final, non-overlapping
+  quantities by process and reporting period, including any zero. The draft treats them as binding for the target.
+  The first half changes from 100 to 60 kg while 50 kg in July remain (`replacement.facts`). Without reasons the
+  body's actual weight still counts (`body-weight.facts`). The text gives no allocation formula. Supply the
+  breakdown and any conversion to kilograms separately. As under §12(e), annual results use the final decisions.
+* **2 and 3.** A demand counts toward repetition until set aside on a timely appeal (`appeal.facts`).
+  The draft applies §§57–58 to the deemed demand itself. An indictment or other sanction through the final
+  argument day, including an extension, prevents it. A later event leaves it intact (`bar.facts`).
+  The text does not expressly discuss annulment for §50(b) or automatic demands under §58(c).
+* **4.** Only demands under §§5(f) and 8(c) affect the §46(b)(1) presumption. A missed retail demand
+  leaves it intact (`presumption.facts`). Record reporting demands under §§12, 21 and 39 as other reporting demands.
+* **6.** Give each security order its issue day and explicit scope, either the whole law or each excluded provision.
+  `security.facts` switches between marking and landfill, then checks full exclusion. The draft handles the
+  model and waste duties in §§7, 8(a), 27(b)–32, 34–38 and 40–42. Finer exclusions and adjustments to
+  aggregate records without a model identifier still require separate treatment.
 
 ## Questions for review
 

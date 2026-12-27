@@ -1,0 +1,6 @@
+define case1()
+  under "A demand set aside before the next breach cannot ground the repeat increase" if ערעור_במועד(@הל1) and בוטל_בערעור(@הל1,@20240916)
+define case2()
+  under "A demand set aside before the next breach cannot ground the repeat increase (2)" if הפרה_חוזרת(@מע2)
+define case3()
+  under "A demand set aside before the next breach cannot ground the repeat increase (3)" if not (הפרה_חוזרת(@מע3))

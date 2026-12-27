@@ -1,0 +1,8 @@
+define case1()
+  under "Household reduction applied to the responsible body, with a remaining shortfall on a second allocation" if הפחתת_משקל_מאושרת(@אקו,@עיר,@20231231)
+define case2()
+  under "Household reduction applied to the responsible body, with a remaining shortfall on a second allocation (2)" if not (הפרה(@מע1,@יעד_מיחזור))
+define case3()
+  under "Household reduction applied to the responsible body, with a remaining shortfall on a second allocation (3)" if not (סכום_יעד_בהליך(@הל,@עופרת,@45000))
+define case4()
+  under "Household reduction applied to the responsible body, with a remaining shortfall on a second allocation (4)" if לא_עמד_ביעד(@אקו,@נגה,@עופרת,@2023) and עיצום_יעד_סוללות(@נגה,@עופרת,@2023,@15000)

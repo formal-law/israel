@@ -1,0 +1,6 @@
+define case1()
+  under "A retail demand leaves the presumption intact, unlike an information demand under section 5" if הפרת_דרישה(@ד1,@רון,@20230331) and חייב_להבטיח_קיום(@רון,@ח1,@20230331)
+define case2()
+  under "A retail demand leaves the presumption intact, unlike an information demand under section 5 (2)" if not (מעשה_הבטחה(@מע1))
+define case3()
+  under "A retail demand leaves the presumption intact, unlike an information demand under section 5 (3)" if מעשה_הבטחה(@מע2)

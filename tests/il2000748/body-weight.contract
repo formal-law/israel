@@ -1,0 +1,6 @@
+define case1()
+  under "A reasoned decision on the body replaces the annual weight on the covered producer account" if עמד_ביעד(@רון,@עופרת,@2023) or נימק(@ה2)
+define case2()
+  under "A reasoned decision on the body replaces the annual weight on the covered producer account (2)" if not (עמד_ביעד(@רון,@עופרת,@2023) and נימק(@ה2))
+define case3()
+  under "A reasoned decision on the body replaces the annual weight on the covered producer account (3)" if עיצום_יעד_סוללות(@רון,@עופרת,@2023,@150) or not נימק(@ה2)
