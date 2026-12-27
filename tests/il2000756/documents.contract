@@ -1,0 +1,8 @@
+define case1()
+  under "A release to another person and a different document do not satisfy this request" if not (נותר_להמציא_למעריך(@בקשה,@רן,@מיכל,@א,@חומר,@0))
+define case2()
+  under "A release to another person and a different document do not satisfy this request (2)" if נותר_להמציא_למעריך(@בקשה,@רן,@מיכל,@א,@חומר,@1)
+define case3()
+  under "A release to another person and a different document do not satisfy this request (3)" if נותר_להמציא_למעריך(@בקשה,@רן,@מיכל,@א,@חומר,@2)
+define case4()
+  under "A release to another person and a different document do not satisfy this request (4)" if not (נותר_להמציא_למעריך(@בקשה,@רן,@מיכל,@א,@חומר,@3))
