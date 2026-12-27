@@ -1,0 +1,6 @@
+define case1()
+  under "A driving teacher's licence, telephone and expiry" if across some record (עיסוק_בלי_רישיון(@דן,@הוראת_נהיגה,@20250110)) and across some record (not (עיסוק_בלי_רישיון(@דן,@הוראת_נהיגה,@20250110)))
+define case2()
+  under "A driving teacher's licence, telephone and expiry (2)" if עיסוק_בלי_רישיון(@דן,@הוראת_נהיגה,@20250111) and טלפון_בשעת_הוראה(@דן,@20250110)
+define case3()
+  under "Without agreement the ministers fix the price for using a transport facility" if מחיר_השימוש_נקבע_בידי(@חברה,@השר_ושר_האוצר_לפי_עלות_ורווח_סביר)

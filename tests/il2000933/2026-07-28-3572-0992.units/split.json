@@ -1,136 +1,302 @@
 {
   "parts": [
+    "calendar",
+    "base",
+    "lists",
+    "bans",
+    "exempt",
     "driving",
+    "novice",
     "taxi",
-    "autonomous",
-    "inspect",
+    "line",
+    "school",
+    "consult",
+    "permit",
+    "operate",
+    "council",
     "trial",
+    "camera",
+    "arrest",
     "sentence",
-    "orders",
+    "pretrial",
+    "officer",
+    "usage",
+    "register",
     "transport",
-    "penalties",
-    "parking",
-    "public",
-    "local",
     "offences",
-    "special",
-    "minimum",
-    "lane"
+    "penalty",
+    "drunk",
+    "suspend",
+    "gear",
+    "parking",
+    "bus",
+    "air",
+    "data",
+    "powers"
   ],
   "assemblies": {
+    "calendar": {
+      "books": [
+        "calendar.law"
+      ],
+      "record": "calendar.cases.law",
+      "contract": "calendar.contract"
+    },
+    "base": {
+      "books": [
+        "base-deps.law",
+        "base.law"
+      ],
+      "record": "base.cases.law",
+      "contract": "base.contract"
+    },
+    "lists": {
+      "books": [
+        "lists-deps.law",
+        "lists.law"
+      ],
+      "record": "lists.cases.law",
+      "contract": "lists.contract"
+    },
+    "bans": {
+      "books": [
+        "bans-deps.law",
+        "bans.law"
+      ],
+      "record": "bans.cases.law",
+      "contract": "bans.contract"
+    },
+    "exempt": {
+      "books": [
+        "exempt-deps.law",
+        "exempt.law"
+      ],
+      "record": "exempt.cases.law",
+      "contract": "exempt.contract"
+    },
     "driving": {
       "books": [
+        "driving-deps.law",
         "driving.law"
       ],
       "record": "driving.cases.law",
       "contract": "driving.contract"
     },
+    "novice": {
+      "books": [
+        "novice-deps.law",
+        "novice.law"
+      ],
+      "record": "novice.cases.law",
+      "contract": "novice.contract"
+    },
     "taxi": {
       "books": [
+        "taxi-deps.law",
         "taxi.law"
       ],
       "record": "taxi.cases.law",
       "contract": "taxi.contract"
     },
-    "autonomous": {
+    "line": {
       "books": [
-        "autonomous.law"
+        "line-deps.law",
+        "line.law"
       ],
-      "record": "autonomous.cases.law",
-      "contract": "autonomous.contract"
+      "record": "line.cases.law",
+      "contract": "line.contract"
     },
-    "inspect": {
+    "school": {
       "books": [
-        "inspect.law"
+        "school-deps.law",
+        "school.law"
       ],
-      "record": "inspect.cases.law",
-      "contract": "inspect.contract"
+      "record": "school.cases.law",
+      "contract": "school.contract"
+    },
+    "consult": {
+      "books": [
+        "consult-deps.law",
+        "consult.law"
+      ],
+      "record": "consult.cases.law",
+      "contract": "consult.contract"
+    },
+    "permit": {
+      "books": [
+        "permit-deps.law",
+        "permit.law"
+      ],
+      "record": "permit.cases.law",
+      "contract": "permit.contract"
+    },
+    "operate": {
+      "books": [
+        "operate-deps.law",
+        "operate.law"
+      ],
+      "record": "operate.cases.law",
+      "contract": "operate.contract"
+    },
+    "council": {
+      "books": [
+        "council-deps.law",
+        "council.law"
+      ],
+      "record": "council.cases.law",
+      "contract": "council.contract"
     },
     "trial": {
       "books": [
+        "trial-deps.law",
         "trial.law"
       ],
       "record": "trial.cases.law",
       "contract": "trial.contract"
     },
+    "camera": {
+      "books": [
+        "camera-deps.law",
+        "camera.law"
+      ],
+      "record": "camera.cases.law",
+      "contract": "camera.contract"
+    },
+    "arrest": {
+      "books": [
+        "arrest-deps.law",
+        "arrest.law"
+      ],
+      "record": "arrest.cases.law",
+      "contract": "arrest.contract"
+    },
     "sentence": {
       "books": [
+        "sentence-deps.law",
         "sentence.law"
       ],
       "record": "sentence.cases.law",
       "contract": "sentence.contract"
     },
-    "orders": {
+    "pretrial": {
       "books": [
-        "orders.law"
+        "pretrial-deps.law",
+        "pretrial.law"
       ],
-      "record": "orders.cases.law",
-      "contract": "orders.contract"
+      "record": "pretrial.cases.law",
+      "contract": "pretrial.contract"
+    },
+    "officer": {
+      "books": [
+        "officer-deps.law",
+        "officer.law"
+      ],
+      "record": "officer.cases.law",
+      "contract": "officer.contract"
+    },
+    "usage": {
+      "books": [
+        "usage-deps.law",
+        "usage.law"
+      ],
+      "record": "usage.cases.law",
+      "contract": "usage.contract"
+    },
+    "register": {
+      "books": [
+        "register-deps.law",
+        "register.law"
+      ],
+      "record": "register.cases.law",
+      "contract": "register.contract"
     },
     "transport": {
       "books": [
+        "transport-deps.law",
         "transport.law"
       ],
       "record": "transport.cases.law",
       "contract": "transport.contract"
     },
-    "penalties": {
-      "books": [
-        "penalties.law"
-      ],
-      "record": "penalties.cases.law",
-      "contract": "penalties.contract"
-    },
-    "parking": {
-      "books": [
-        "parking.law"
-      ],
-      "record": "parking.cases.law",
-      "contract": "parking.contract"
-    },
-    "public": {
-      "books": [
-        "public.law"
-      ],
-      "record": "public.cases.law",
-      "contract": "public.contract"
-    },
-    "local": {
-      "books": [
-        "local.law"
-      ],
-      "record": "local.cases.law",
-      "contract": "local.contract"
-    },
     "offences": {
       "books": [
+        "offences-deps.law",
         "offences.law"
       ],
       "record": "offences.cases.law",
       "contract": "offences.contract"
     },
-    "special": {
+    "penalty": {
       "books": [
-        "special.law"
+        "penalty-deps.law",
+        "penalty.law"
       ],
-      "record": "special.cases.law",
-      "contract": "special.contract"
+      "record": "penalty.cases.law",
+      "contract": "penalty.contract"
     },
-    "minimum": {
+    "drunk": {
       "books": [
-        "minimum-deps.law",
-        "minimum.law"
+        "drunk-deps.law",
+        "drunk.law"
       ],
-      "record": "minimum-merged.cases.law",
-      "contract": "minimum.contract"
+      "record": "drunk.cases.law",
+      "contract": "drunk.contract"
     },
-    "lane": {
+    "suspend": {
       "books": [
-        "lane-deps.law",
-        "lane.law"
+        "suspend-deps.law",
+        "suspend.law"
       ],
-      "record": "lane-merged.cases.law",
-      "contract": "lane.contract"
+      "record": "suspend.cases.law",
+      "contract": "suspend.contract"
+    },
+    "gear": {
+      "books": [
+        "gear-deps.law",
+        "gear.law"
+      ],
+      "record": "gear.cases.law",
+      "contract": "gear.contract"
+    },
+    "parking": {
+      "books": [
+        "parking-deps.law",
+        "parking.law"
+      ],
+      "record": "parking.cases.law",
+      "contract": "parking.contract"
+    },
+    "bus": {
+      "books": [
+        "bus-deps.law",
+        "bus.law"
+      ],
+      "record": "bus.cases.law",
+      "contract": "bus.contract"
+    },
+    "air": {
+      "books": [
+        "air-deps.law",
+        "air.law"
+      ],
+      "record": "air.cases.law",
+      "contract": "air.contract"
+    },
+    "data": {
+      "books": [
+        "data-deps.law",
+        "data.law"
+      ],
+      "record": "data.cases.law",
+      "contract": "data.contract"
+    },
+    "powers": {
+      "books": [
+        "powers-deps.law",
+        "powers.law"
+      ],
+      "record": "powers.cases.law",
+      "contract": "powers.contract"
     }
   }
 }

@@ -1,0 +1,4 @@
+define case1()
+  under "The lower limit for a new driver, the ordinary limit for another, and three hours to the sample" if שיכור_לפי_הפקודה(@דן,@ס1)
+define case2()
+  under "The lower limit for a new driver, the ordinary limit for another, and three hours to the sample (2)" if not (שיכור_לפי_הפקודה(@רות,@ס2))

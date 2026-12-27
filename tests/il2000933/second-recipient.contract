@@ -1,0 +1,4 @@
+define case1()
+  under "In the July edition the second recipient joins two years after publication" if מקבל_התוספת(@ש2,@הרשות_לתקשורת_משודרת) and מקבל_התוספת(@ש2,@תאגיד_השידור_הישראלי)
+define case2()
+  under "In the July edition the second recipient joins two years after publication (2)" if not (מקבל_התוספת(@ש1,@הרשות_לתקשורת_משודרת))

@@ -1,0 +1,4 @@
+define case1()
+  under "Accompaniment by night until six in the morning, by a companion who is old enough" if נהג_בלי_ליווי(@גל,@לילה)
+define case2()
+  under "Accompaniment by night until six in the morning, by a companion who is old enough (2)" if not (נהג_בלי_ליווי(@גל,@מלווה))

@@ -1,0 +1,6 @@
+define case1()
+  under "Silence satisfies consultation only when its own period has ended" if קוימה_התייעצות(@פ1,@20250201) and not קוימה_התייעצות(@פ1,@20250131)
+define case2()
+  under "Silence satisfies consultation only when its own period has ended (2)" if קוימה_התייעצות(@פ2,@20250125) and not קוימה_התייעצות(@פ2,@20250124)
+define case3()
+  under "Silence satisfies consultation only when its own period has ended (3)" if קוימה_התייעצות(@פ3,@20250307) and not קוימה_התייעצות(@פ3,@20250306)

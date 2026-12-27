@@ -1,0 +1,15 @@
+# Written by tools/cases.py from school.facts. Change that file.
+סוג אדם = דן, חברה, קו1
+סוג מצב = ז1
+סוג תאריך = 20240101, 20250111, 20250110
+
+# A driving teacher's licence, telephone and expiry
+כן רישיון_עיסוק(ז1,דן,הוראת_נהיגה)
+כן תחילת_מצב(ז1,20240101)
+כן סוף_מצב(ז1,20250111)
+כן עסק_ב(דן,הוראת_נהיגה,20250110)
+כן עסק_ב(דן,הוראת_נהיגה,20250111)
+כן השתמש_בטלפון_בהוראה(דן,20250110)
+
+# Without agreement the ministers fix the price for using a transport facility
+כן חויב_לאפשר_שימוש(חברה,קו1,20250110)

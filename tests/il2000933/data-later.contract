@@ -1,0 +1,4 @@
+define case1()
+  under "The corporation stays the only recipient after the repealed amendment's date" if מקבל_התוספת(@ש2,@תאגיד_השידור_הישראלי)
+define case2()
+  under "The corporation stays the only recipient after the repealed amendment's date (2)" if not (מקבל_התוספת(@ש2,@הרשות_לתקשורת_משודרת))

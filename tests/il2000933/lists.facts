@@ -1,0 +1,5 @@
+# slice il2000933.slices.json lists
+## Ordinary unlicensed driving is listed and mere non-renewal is not
+? yes: בתוספת(@ס10,@ראשונה) and not בתוספת(@ס10_אי_חידוש,@ראשונה) and בתוספת(@ס10_אי_חידוש,@שלישית)
+? yes: בתוספת(@ס65א1,@שניה) and not עבירה_חמורה_חוזרת(@ס65א1) and עבירה_חמורה_חוזרת(@ס65א2)
+? no: הוראת_תעבורה(@ח301ג)

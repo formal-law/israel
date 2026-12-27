@@ -1,0 +1,3 @@
+book il2000933.units/parking-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000933.units/parking.law lexicon ../../../hereby/lexicons/he.txt
+record parking-price.law lexicon ../../../hereby/lexicons/he.txt

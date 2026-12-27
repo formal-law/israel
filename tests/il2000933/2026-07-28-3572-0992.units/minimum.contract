@@ -1,8 +1,0 @@
-define minimumYes()
-  under "Yes" if דרךגשר_שלושה_חודשים(@דרךגל,@דרךאוטו,@דרךבוקר)
-define minimumActor()
-  under "Actor" if not דרךגשר_שלושה_חודשים(@דרךטל,@דרךאוטו,@דרךבוקר)
-define minimumVehicle()
-  under "Vehicle" if not דרךגשר_שלושה_חודשים(@דרךגל,@דרךמשאית,@דרךבוקר)
-define minimumJourney()
-  under "Journey" if not דרךגשר_שלושה_חודשים(@דרךגל,@דרךאוטו,@דרךערב)

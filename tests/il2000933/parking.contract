@@ -1,0 +1,6 @@
+define case1()
+  under "Clamping needs a listed place, towing does not" if רשאי_להרחיק_או_לנעול(@שוטרת,@ע1,@הרחקה_או_גרירה) and not רשאי_להרחיק_או_לנעול(@שוטרת,@ע1,@נעילת_גלגלים)
+define case2()
+  under "Clamping needs a listed place, towing does not (2)" if רשאי_להרחיק_או_לנעול(@שוטרת,@ע2,@נעילת_גלגלים)
+define case3()
+  under "Release within forty eight hours after payment" if שחרור_באיחור(@ע2) and not שחרור_באיחור(@ע1)

@@ -1,0 +1,6 @@
+define case1()
+  under "Three passengers after the accompaniment period, and an additional permit keeps it alive" if הסיע_נוסעים_מעבר_למותר(@גל,@קיץ) and not הסיע_נוסעים_מעבר_למותר(@גל,@שניים)
+define case2()
+  under "Three passengers after the accompaniment period, and an additional permit keeps it alive (2)" if across some record (הסיע_נוסעים_מעבר_למותר(@גל,@לא_נספר)) and across some record (not (הסיע_נוסעים_מעבר_למותר(@גל,@לא_נספר)))
+define case3()
+  under "Three passengers after the accompaniment period, and an additional permit keeps it alive (3)" if זכאי_למסמך_המשך(@גל,@20250701,@רישיון_נהיגה_עד_תום_התקופה) and not זכאי_למסמך_המשך(@גל,@20250701,@היתר_נהיגה_נוסף)

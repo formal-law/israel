@@ -1,0 +1,4 @@
+define case1()
+  under "A service line licence ends with its year, and the guarantee rises for every five taxis" if הפעלת_קו_כדין(@חברה,@קו_קבוע,@מונית1,@20251231) and הפעלת_קו_בלי_רישיון(@חברה,@קו_קבוע,@20260101)
+define case2()
+  under "A service line licence ends with its year, and the guarantee rises for every five taxis (2)" if ערבות_מספקת(@מ1) and not ערבות_מספקת(@מ2) and ערבות_מספקת(@מ3)

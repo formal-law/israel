@@ -1,0 +1,8 @@
+define case1()
+  under "A tie passes with the chair's vote, and fewer than three members cannot recommend" if התקבלה_המלצה(@נ1) and not התקבלה_המלצה(@נ2)
+define case2()
+  under "A public member absent four times in a row may be removed after a hearing" if רשאי_השר_להעביר_נציג(@דן) and חובת_מינוי_מחליף(@דן,@20250110)
+define case3()
+  under "A public member absent four times in a row may be removed after a hearing (2)" if חבר_הוועדה(@דן,@נציג_ציבור,@20240101) and not חבר_הוועדה(@דן,@נציג_ציבור,@20250110)
+define case4()
+  under "One cyber route is enough for the vehicle licence" if זכאי_לרישיון_רכב_עצמאי(@רכב1)

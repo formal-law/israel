@@ -1,0 +1,15 @@
+# Written by tools/cases.py from second-recipient.facts. Change that file.
+סוג אדם = אין
+סוג בקשה_למידע = אין
+סוג מצב = אין
+סוג ניסוי = אין
+סוג רכב = אין
+סוג שעות_מידע = 0
+סוג תאונה = אין
+סוג תאריך = 20280727, 20280728
+סוג תוספת_שפורסמה = 0
+סוג תשלום = ש1, ש2
+
+# In the July edition the second recipient joins two years after publication
+כן אגרת_רישיון(ש1,רכב_מנועי_אחר,20280727)
+כן אגרת_רישיון(ש2,רכב_מנועי_אחר,20280728)

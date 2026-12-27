@@ -1,0 +1,6 @@
+define case1()
+  under "An officer's thirty days, and the three and six month limits without charge or judgment" if פסילה_בתוקף(@פ5,@נועם,@20250228) and not פסילה_בתוקף(@פ5,@נועם,@20250301)
+define case2()
+  under "An officer's thirty days, and the three and six month limits without charge or judgment (2)" if פסילה_בתוקף(@פ6,@אור,@20250709) and חובה_לבטל_פסילה(@פ6,@20250430)
+define case3()
+  under "An officer's thirty days, and the three and six month limits without charge or judgment (3)" if not (פסילה_בתוקף(@פ6,@אור,@20250710))

@@ -1,0 +1,3 @@
+book il2000933.units/line-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000933.units/line.law lexicon ../../../hereby/lexicons/he.txt
+record line-shared.law lexicon ../../../hereby/lexicons/he.txt

@@ -1,0 +1,6 @@
+define case1()
+  under "A second notice on the same lorry inside three years lasts sixty days" if תקופת_הודעה(@א2,@60) and not תקופת_הודעה(@א2,@30)
+define case2()
+  under "A second notice on the same lorry inside three years lasts sixty days (2)" if not (תקופת_הודעה(@א3,@30))
+define case3()
+  under "Only the trip to the assigned lot is allowed while the notice lasts" if שימוש_ברכב_אסור(@דן,@אחרת) and not שימוש_ברכב_אסור(@דן,@למגרש) and not שימוש_ברכב_אסור(@דן,@אחרי)

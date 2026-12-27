@@ -1,0 +1,6 @@
+define case1()
+  under "Refusing breath is an offence without suspicion, refusing blood needs suspicion or an accident" if נחשב_שעבר_62_3(@דן,@ס1) and not קנס_על_סירוב_מלווה(@דן,@ס1)
+define case2()
+  under "Refusing breath is an offence without suspicion, refusing blood needs suspicion or an accident (2)" if not (קנס_על_סירוב_מלווה(@רות,@ס1))
+define case3()
+  under "One minute of difference in detention matters for someone not suspected" if עיכוב_ארוך_מדי(@דן,@ס1) and not עיכוב_ארוך_מדי(@רות,@ס1)

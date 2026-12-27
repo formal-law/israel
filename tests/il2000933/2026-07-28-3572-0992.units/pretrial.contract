@@ -1,0 +1,6 @@
+define case1()
+  under "A suspended ban is activated by a listed offence inside the period even if judgment comes later" if חובה_להפעיל_תנאי(@פ1,@ה1) and not חובה_להפעיל_תנאי(@פ1,@ה2)
+define case2()
+  under "One extension on the first further conviction replaces activation, and the extended period follows the first" if not (חובה_להפעיל_תנאי(@פ2,@ה3))
+define case3()
+  under "One extension on the first further conviction replaces activation, and the extended period follows the first (2)" if חובה_להפעיל_תנאי(@פ2,@ה4)

@@ -1,0 +1,6 @@
+define case1()
+  under "Ordinary unlicensed driving is listed and mere non-renewal is not" if בתוספת(@ס10,@ראשונה) and not בתוספת(@ס10_אי_חידוש,@ראשונה) and בתוספת(@ס10_אי_חידוש,@שלישית)
+define case2()
+  under "Ordinary unlicensed driving is listed and mere non-renewal is not (2)" if בתוספת(@ס65א1,@שניה) and not עבירה_חמורה_חוזרת(@ס65א1) and עבירה_חמורה_חוזרת(@ס65א2)
+define case3()
+  under "Ordinary unlicensed driving is listed and mere non-renewal is not (3)" if not (הוראת_תעבורה(@ח301ג))

@@ -1,0 +1,4 @@
+define case1()
+  under "A complete application is allowed until the fleet passes the limit in the last order" if רשאי_לתת_היתר(@מפקחת,@ב1,@20250110) and not רשאי_לתת_היתר(@מפקחת,@ב1,@20250115)
+define case2()
+  under "A complete application is allowed until the fleet passes the limit in the last order (2)" if not (ביטוח_להפעלה(@ב1,@20250110))

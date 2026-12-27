@@ -1,0 +1,4 @@
+define case1()
+  under "A dangerous driver ban lapses unless approval was sought within thirty days" if פסילה_בתוקף(@פ7,@טל,@20250209) and not פסילה_בתוקף(@פ7,@טל,@20250210)
+define case2()
+  under "A dangerous driver ban lapses unless approval was sought within thirty days (2)" if פסילה_בתוקף(@פ8,@שי,@20250311) and not פסילה_בתוקף(@פ8,@שי,@20250312)

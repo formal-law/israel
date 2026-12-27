@@ -1,0 +1,8 @@
+define case1()
+  under "Repeated drunk driving inside a year, special reasons, and two later offences without a prior judgment" if פסילת_מינימום(@ה2,@48) and not פסילת_מינימום(@ה3,@48) and פסילת_מינימום(@ה3,@24)
+define case2()
+  under "Repeated drunk driving inside a year, special reasons, and two later offences without a prior judgment (2)" if רשאי_לקצר_מינימום(@ה2) and not רשאי_לקצר_מינימום(@ה3)
+define case3()
+  under "Repeated drunk driving inside a year, special reasons, and two later offences without a prior judgment (3)" if not (פסילת_מינימום(@ה3,@120))
+define case4()
+  under "Repeated drunk driving inside a year, special reasons, and two later offences without a prior judgment (4)" if הפסילה_חלה_על_רישיון_צבאי(@פ1) or not בית_המשפט_פסל_גם_רישיון_צבאי(@פ1)

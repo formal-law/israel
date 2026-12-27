@@ -1,0 +1,3 @@
+book il2000933.units/sentence-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000933.units/sentence.law lexicon ../../../hereby/lexicons/he.txt
+record sentence.law lexicon ../../../hereby/lexicons/he.txt

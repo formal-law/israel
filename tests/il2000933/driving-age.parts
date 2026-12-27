@@ -1,0 +1,3 @@
+book il2000933.units/driving-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000933.units/driving.law lexicon ../../../hereby/lexicons/he.txt
+record driving-age.law lexicon ../../../hereby/lexicons/he.txt

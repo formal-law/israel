@@ -1,0 +1,8 @@
+define case1()
+  under "A tractor used only on the farm is free of fees, and nothing is assumed about its use" if פטור_רכב(@ט1,@אגרת_רישום,@20250110) and not פטור_רכב(@ט1,@רישום,@20250110)
+define case2()
+  under "A tractor used only on the farm is free of fees, and nothing is assumed about its use (2)" if across some record (פטור_רכב(@ט2,@אגרת_רישום,@20250110)) and across some record (not (פטור_רכב(@ט2,@אגרת_רישום,@20250110)))
+define case3()
+  under "A soldier's exemption covers the army vehicle and not a private car" if פטור_מרישיון_נהיגה(@ס1) and not פטור_מרישיון_נהיגה(@ס2)
+define case4()
+  under "A soldier's exemption covers the army vehicle and not a private car (2)" if חסר_סימן_זיהוי_לרכב_כוח(@גיפ,@20250110)

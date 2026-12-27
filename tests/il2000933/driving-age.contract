@@ -1,0 +1,6 @@
+define case1()
+  under "Age for a private car is sixteen years and nine months, and a drug conviction blocks for a year" if רשאית_לתת_רישיון_נהיגה(@בקשה1,@20250310) and not רשאית_לתת_רישיון_נהיגה(@בקשה1,@20250309)
+define case2()
+  under "Age for a private car is sixteen years and nine months, and a drug conviction blocks for a year (2)" if רשאית_לתת_רישיון_נהיגה(@בקשה2,@20250412) and not רשאית_לתת_רישיון_נהיגה(@בקשה2,@20250411)
+define case3()
+  under "Age for a private car is sixteen years and nine months, and a drug conviction blocks for a year (3)" if across some record (רשאית_לתת_רישיון_נהיגה(@בקשה3,@20250412)) and across some record (not (רשאית_לתת_רישיון_נהיגה(@בקשה3,@20250412)))

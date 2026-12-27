@@ -1,0 +1,6 @@
+define case1()
+  under "One passenger in a vest frees the driver, a minor needs a helmet everywhere" if יצא_בלי_אפוד(@דן,@ס1) and not יצא_בלי_אפוד(@דן,@ס2)
+define case2()
+  under "One passenger in a vest frees the driver, a minor needs a helmet everywhere (2)" if חסר_אפוד_ברכב(@ס1)
+define case3()
+  under "Helmet by age, road and motor" if רכיבה_בלי_קסדה(@טל,@ס2) and not רכיבה_בלי_קסדה(@נועם,@ס1)

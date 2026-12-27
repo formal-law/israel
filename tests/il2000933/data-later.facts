@@ -1,0 +1,6 @@
+# slice il2000933.slices.json data
+## The corporation stays the only recipient after the repealed amendment's date
+כן אגרת_רישיון(ש1,רכב_מנועי_אחר,20280727)
+כן אגרת_רישיון(ש2,רכב_מנועי_אחר,20280728)
+? yes: מקבל_התוספת(@ש2,@תאגיד_השידור_הישראלי)
+? no: מקבל_התוספת(@ש2,@הרשות_לתקשורת_משודרת)

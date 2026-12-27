@@ -1,0 +1,6 @@
+define case1()
+  under "A plan runs five years and its traffic order cannot outlast it" if תכנית_אושרה_כדין(@ת1)
+define case2()
+  under "A plan runs five years and its traffic order cannot outlast it (2)" if הסדר_אוויר_תקף(@ה1) and not הסדר_אוויר_תקף(@ה2)
+define case3()
+  under "Half of the fund goes to public transport and clean vehicles" if ייעוד_קרן_הופר(@רמה,@שנה2) and not ייעוד_קרן_הופר(@רמה,@שנה1)

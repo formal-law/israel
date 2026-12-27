@@ -1,0 +1,6 @@
+define case1()
+  under "A listed charge prolongs novice status until payment, but an ordinary fine notice only inside the temporary window" if נהג_חדש(@דנה,@20260228) and not נהג_חדש(@דנה,@20260301)
+define case2()
+  under "A listed charge prolongs novice status until payment, but an ordinary fine notice only inside the temporary window (2)" if חובה_לחדש_לשנתיים(@דנה,@20260115)
+define case3()
+  under "A listed charge prolongs novice status until payment, but an ordinary fine notice only inside the temporary window (3)" if נהג_חדש(@ניר,@20260114) and not נהג_חדש(@ניר,@20260115)

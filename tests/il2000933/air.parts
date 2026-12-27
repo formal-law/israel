@@ -1,0 +1,3 @@
+book il2000933.units/air-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000933.units/air.law lexicon ../../../hereby/lexicons/he.txt
+record air.law lexicon ../../../hereby/lexicons/he.txt

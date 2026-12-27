@@ -1,0 +1,4 @@
+define case1()
+  under "A shared ride must cost at least a fifth less than the special ride" if נסיעה_שיתופית_כדין(@ס1) and not הסעה_בלי_רישיון_נסיעת_שירות(@דן,@ס1)
+define case2()
+  under "A shared ride must cost at least a fifth less than the special ride (2)" if הסעה_בלי_רישיון_נסיעת_שירות(@דן,@ס2) and not מחיר_שיתופי_כדין(@ס2)

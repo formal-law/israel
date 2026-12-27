@@ -1,0 +1,4 @@
+define case1()
+  under "Driverless operation needs a permit for that vehicle or an exemption without passengers" if not (הפעלה_בלי_היתר(@חברה,@ס1))
+define case2()
+  under "Driverless operation needs a permit for that vehicle or an exemption without passengers (2)" if הפעלה_בלי_היתר(@חברה,@ס3) and not הפעלה_בלי_היתר(@חברה,@ס2)

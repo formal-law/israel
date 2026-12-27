@@ -1,0 +1,4 @@
+define case1()
+  under "A suspended ban has no effect before activation, and an excluded vehicle stays open to the driver" if not (פסול_לנהוג(@גל,@מכונית,@20250430))
+define case2()
+  under "A suspended ban has no effect before activation, and an excluded vehicle stays open to the driver (2)" if פסול_לנהוג(@גל,@מכונית,@20250601) and not פסול_לנהוג(@גל,@טרקטורון,@20250601)

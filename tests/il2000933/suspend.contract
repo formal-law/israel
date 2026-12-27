@@ -1,0 +1,4 @@
+define case1()
+  under "Driving while banned needs notice, and hiding a ban when renewing voids nothing before the ban began" if נוהג_בזמן_פסילה(@דן,@ס2) and not נוהג_בזמן_פסילה(@דן,@ס1)
+define case2()
+  under "Driving while banned needs notice, and hiding a ban when renewing voids nothing before the ban began (2)" if בקשה_בהעלמה(@ב1,@דן)

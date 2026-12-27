@@ -1,0 +1,4 @@
+define case1()
+  under "Each doctor, patient and illness has its own reporting duty" if חייב_לדווח_על_מחלה(@רופאה,@אלה,@אפילפסיה,@20250210) and not חייב_לדווח_על_מחלה(@רופאה,@דנה,@אפילפסיה,@20250210)
+define case2()
+  under "Each doctor, patient and illness has its own reporting duty (2)" if across some record (עבירת_אי_דיווח(@רופאה,@אלה,@אפילפסיה,@20250210)) and across some record (not (עבירת_אי_דיווח(@רופאה,@אלה,@אפילפסיה,@20250210)))

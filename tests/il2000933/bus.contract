@@ -1,0 +1,8 @@
+define case1()
+  under "A disabled badge opens a bus lane but not a tram lane, and an ambulance may use both" if רשאי_לנסוע_בנתיב(@דן,@ס1) and not רשאי_לנסוע_בנתיב(@דן,@ס2)
+define case2()
+  under "A disabled badge opens a bus lane but not a tram lane, and an ambulance may use both (2)" if רשאי_לנסוע_בנתיב(@רות,@ס3)
+define case3()
+  under "A line operator that gave no data may lose renewal unless it did all it could" if across some record (רשאי_לא_לחדש_קו_או_מיתקן(@אגד,@20250110)) and across some record (not (רשאי_לא_לחדש_קו_או_מיתקן(@אגד,@20250110)))
+define case4()
+  under "A line operator that gave no data may lose renewal unless it did all it could (2)" if הפרת_חובת_מידע(@אגד,@נתוני_קו_מלאים_ומעודכנים,@20250110) and גבייה_אסורה_בעד_מידע(@אגד)

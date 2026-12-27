@@ -1,0 +1,8 @@
+define case1()
+  under "Three years for one term, an urgent suspension and a hearing within thirty days" if תקופה_ארוכה_מדי(@ה2) and not תקופה_ארוכה_מדי(@ה1)
+define case2()
+  under "Three years for one term, an urgent suspension and a hearing within thirty days (2)" if רשאי_להתלות_לאלתר(@ה1,@20250110) and not רשאי_לפגוע_בהיתר(@ה1,@20250110)
+define case3()
+  under "Three years for one term, an urgent suspension and a hearing within thirty days (3)" if שימוע_לאחר_התליה_באיחור(@ה1,@20250210) and not שימוע_לאחר_התליה_באיחור(@ה1,@20250209)
+define case4()
+  under "The pool is open for three years, longer only by order" if רשאי_לרכוש_מהפול(@חברה,@20250109) and not רשאי_לרכוש_מהפול(@חברה,@20250110)

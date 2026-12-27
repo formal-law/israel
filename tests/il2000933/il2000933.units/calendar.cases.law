@@ -1,0 +1,12 @@
+# Written by tools/cases.py from calendar.facts. Change that file.
+סוג מספר_יום = 45322, 45351, 45352, 45412
+סוג שנה = 2024
+סוג תאריך = 20240131, 20240229, 20240301, 20240430
+
+# לוח השנה
+כן מספרו_בלוח(20240131,45322)
+כן מספרו_בלוח(20240229,45351)
+כן מספרו_בלוח(20240301,45352)
+כן מספרו_בלוח(20240430,45412)
+
+# Calendar periods across a leap February and the last day of a month

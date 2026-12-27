@@ -1,0 +1,10 @@
+# Written by tools/cases.py from lists.facts. Change that file.
+סוג אדם = אין
+סוג היתר = אין
+סוג הרשעה = אין
+סוג מעשה = אין
+סוג מצב = אין
+סוג רכב = אין
+סוג תאריך = 20240101
+
+# Ordinary unlicensed driving is listed and mere non-renewal is not

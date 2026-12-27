@@ -1,0 +1,4 @@
+define case1()
+  under "The old blanket exemption of a large city ends with the year 2026" if פטור_מתשלום_חניה(@דן,@חיפה,@מרכז,@20261231) and not פטור_מתשלום_חניה(@דן,@חיפה,@מרכז,@20270101)
+define case2()
+  under "The old blanket exemption of a large city ends with the year 2026 (2)" if פטור_מתשלום_חניה(@רות,@רמה,@צפון,@20270101) and not פטור_מתשלום_חניה(@רות,@רמה,@דרום,@20261231)

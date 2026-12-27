@@ -1,0 +1,8 @@
+define case1()
+  under "Two earlier events bring ten years, two offences in one event do not, and danger blocks reduction" if פסילת_מינימום(@ה3,@120) and not פסילת_מינימום(@ה6,@120)
+define case2()
+  under "Two earlier events bring ten years, two offences in one event do not, and danger blocks reduction (2)" if not (רשאי_לקצר_מינימום(@ה3))
+define case3()
+  under "Two earlier events bring ten years, two offences in one event do not, and danger blocks reduction (3)" if רשאי_לקצר_מינימום(@ה6)
+define case4()
+  under "A serious offence committed before two years after renewal of the licence brings a ban for life" if פסילה_לצמיתות_חובה(@ה7) and not פסילה_לצמיתות_חובה(@ה8)
