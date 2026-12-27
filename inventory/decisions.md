@@ -111,6 +111,8 @@ including where they differ from a provisional recommendation. These are languag
 | Continuity of orders and grounds for restriction | [Prison administration](questions/prisons.md) |
 | Scope of revised authority and pending orders | [Earlier orders and amendments](questions/earlierorders.md) |
 | Earlier acts and security interests across editions | [Pledges and earlier transactions](questions/collateral.md) |
+| Changed procedures and the effect of prior acts | [Reliance across editions](questions/reliance.md) |
+| Evidence of need and continuing eligibility | [Health services and support](questions/entitlement.md) |
 
 ## Three comparisons with the preceding rules
 
