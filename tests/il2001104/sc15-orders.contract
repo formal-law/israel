@@ -1,0 +1,8 @@
+define case1()
+  under "A property order stands for a year. The senior officer adds a year and the state attorney another" if שוקס_צו_רכוש_בתוקף(@חשבון1,@20230109) and not שוקס_צו_רכוש_בתוקף(@חשבון1,@20230110)
+define case2()
+  under "A property order stands for a year. The senior officer adds a year and the state attorney another (2)" if שוקס_צו_רכוש_בתוקף(@חשבון2,@20250109) and not שוקס_צו_רכוש_בתוקף(@חשבון2,@20250110)
+define case3()
+  under "A property order stands for a year. The senior officer adds a year and the state attorney another (3)" if שוקס_צו_רכוש_בתוקף(@חשבון3,@20250109) and שוקס_פקיעת_צו(@חשבון3,@20250110)
+define case4()
+  under "Insurance of a proceeding is void, the cost of defending it may be insured under the articles" if שוקס_בטלות_ביטוח_או_שיפוי(@תאגיד1,@מור,@הפרה1) and not שוקס_בטלות_ביטוח_או_שיפוי(@תאגיד1,@מור,@הפרה2)

@@ -31,6 +31,7 @@
     },
     "sc02": {
       "books": [
+        "sc02-deps.law",
         "sc02.law"
       ],
       "record": "sc02.cases.law",
@@ -38,6 +39,7 @@
     },
     "sc03": {
       "books": [
+        "sc03-deps.law",
         "sc03.law"
       ],
       "record": "sc03.cases.law",
@@ -45,6 +47,7 @@
     },
     "sc04": {
       "books": [
+        "sc04-deps.law",
         "sc04.law"
       ],
       "record": "sc04.cases.law",
@@ -52,6 +55,7 @@
     },
     "sc05": {
       "books": [
+        "sc05-deps.law",
         "sc05.law"
       ],
       "record": "sc05.cases.law",
@@ -59,6 +63,7 @@
     },
     "sc06": {
       "books": [
+        "sc06-deps.law",
         "sc06.law"
       ],
       "record": "sc06.cases.law",
@@ -66,6 +71,7 @@
     },
     "sc07": {
       "books": [
+        "sc07-deps.law",
         "sc07.law"
       ],
       "record": "sc07.cases.law",
@@ -73,6 +79,7 @@
     },
     "sc08": {
       "books": [
+        "sc08-deps.law",
         "sc08.law"
       ],
       "record": "sc08.cases.law",
@@ -80,6 +87,7 @@
     },
     "sc09": {
       "books": [
+        "sc09-deps.law",
         "sc09.law"
       ],
       "record": "sc09.cases.law",
@@ -87,6 +95,7 @@
     },
     "sc10": {
       "books": [
+        "sc10-deps.law",
         "sc10.law"
       ],
       "record": "sc10.cases.law",
@@ -94,6 +103,7 @@
     },
     "sc11": {
       "books": [
+        "sc11-deps.law",
         "sc11.law"
       ],
       "record": "sc11.cases.law",
@@ -101,6 +111,7 @@
     },
     "sc12": {
       "books": [
+        "sc12-deps.law",
         "sc12.law"
       ],
       "record": "sc12.cases.law",
@@ -108,6 +119,7 @@
     },
     "sc13": {
       "books": [
+        "sc13-deps.law",
         "sc13.law"
       ],
       "record": "sc13.cases.law",
@@ -115,6 +127,7 @@
     },
     "sc14": {
       "books": [
+        "sc14-deps.law",
         "sc14.law"
       ],
       "record": "sc14.cases.law",
@@ -122,6 +135,7 @@
     },
     "sc15": {
       "books": [
+        "sc15-deps.law",
         "sc15.law"
       ],
       "record": "sc15.cases.law",
@@ -129,6 +143,7 @@
     },
     "sc16": {
       "books": [
+        "sc16-deps.law",
         "sc16.law"
       ],
       "record": "sc16.cases.law",
@@ -136,6 +151,7 @@
     },
     "sc17": {
       "books": [
+        "sc17-deps.law",
         "sc17.law"
       ],
       "record": "sc17.cases.law",
@@ -143,6 +159,7 @@
     },
     "sc18": {
       "books": [
+        "sc18-deps.law",
         "sc18.law"
       ],
       "record": "sc18.cases.law",

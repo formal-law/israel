@@ -1,0 +1,8 @@
+define case1()
+  under "Paper offered in 2022 and already extended to September 2026 has one more year within the five year total" if שוקג_תנאי_הארכה(@אלון,@ותיק,@20260802,@20270901)
+define case2()
+  under "Paper offered in 2022 and already extended to September 2026 has one more year within the five year total (2)" if not (שוקג_תנאי_הארכה(@אלון,@ותיק,@20260802,@20270902))
+define case3()
+  under "After the first extension the next one is measured from the new maturity" if שוקג_תנאי_הארכה(@אלון,@שני,@20270901,@20280901)
+define case4()
+  under "After the first extension the next one is measured from the new maturity (2)" if not (שוקג_תנאי_הארכה(@אלון,@שני,@20270902,@20280901))

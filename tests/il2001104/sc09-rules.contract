@@ -1,0 +1,4 @@
+define case1()
+  under "A change of the rules takes effect after ten days unless the Minister objects in time" if not שוקט_תוקף(@אלון,@תיקון1,@20250611) and שוקט_תוקף(@אלון,@תיקון1,@20250612)
+define case2()
+  under "A change of the rules takes effect after ten days unless the Minister objects in time (2)" if not (שוקט_תוקף(@אלון,@תיקון2,@20250701))

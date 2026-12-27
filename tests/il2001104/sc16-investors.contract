@@ -1,0 +1,8 @@
+define case1()
+  under "A person with nine and a half million of liquid assets, and one just at the updated amount" if שוקע_משקיע_בתוספת(@מאיה,@הצעה1) and not שוקע_משקיע_בתוספת(@רוני,@הצעה1)
+define case2()
+  under "A person with nine and a half million of liquid assets, and one just at the updated amount (2)" if not (שוקע_משקיע_בתוספת(@עופר,@הצעה1))
+define case3()
+  under "In the institutional system the advance consent must be renewed by the end of March" if שוקע_משקיע_בתוספת(@מאיה,@הצעה2) and not שוקע_משקיע_בתוספת(@מאיה,@הצעה3)
+define case4()
+  under "The clearing exception stops at a deal of three million" if שוקע_סייג_עסקה(@מניה1,@עסקה1,@2999999) and not שוקע_סייג_עסקה(@מניה1,@עסקה2,@3000000)

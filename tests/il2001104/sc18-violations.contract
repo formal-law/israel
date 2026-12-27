@@ -1,0 +1,8 @@
+define case1()
+  under "Orders outside the period, an order inside it, and a written instruction given on the day itself" if שוקצ_א_הזמנות(@חתם1,@הפרה1,@הצעה1) and not שוקצ_א_הזמנות(@חתם1,@הפרה2,@הצעה1)
+define case2()
+  under "Orders outside the period, an order inside it, and a written instruction given on the day itself (2)" if שוקצ_ג_מסחר(@דקל,@הפרה3,@מניה1) and not שוקצ_ג_מסחר(@דקל,@הפרה4,@מניה1)
+define case3()
+  under "Trading while one should know of inside information, with and without a proved defence" if שוקצ_ג_עסקת_פנים(@דקל,@הפרה5,@מניה1) and not שוקצ_ג_עסקת_פנים(@ליבי,@הפרה5,@מניה1)
+define case4()
+  under "Underwriting above fifteen per cent" if שוקצ_ג_חיתום(@חתם1,@הפרה6,@הצעה1,@16) and not שוקצ_ג_חיתום(@חתם2,@הפרה6,@הצעה1,@15)

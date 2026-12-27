@@ -1,0 +1,6 @@
+define case1()
+  under "A tie that ended inside the two years disqualifies, an older one does not" if שוקכ_כשיר(@בורסה1,@גלית,@מינוי6) and not שוקכ_כשיר(@בורסה1,@תמר,@מינוי5)
+define case2()
+  under "The chief executive gives notice on 1 June. Office may begin after sixty days without an objection" if not שוקכ_שער_כהונה(@בורסה1,@יעל,@מינוי7,@20250603) and שוקכ_שער_כהונה(@בורסה1,@יעל,@מינוי7,@20250731)
+define case3()
+  under "The chief executive gives notice on 1 June. Office may begin after sixty days without an objection (2)" if not (שוקכ_שער_כהונה(@בורסה1,@דנה,@מינוי8,@20250801))

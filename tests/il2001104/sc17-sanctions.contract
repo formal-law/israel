@@ -1,0 +1,8 @@
+define case1()
+  under "A trading platform returns money by the next business day, abroad by the third trading day there" if שוקפ_איחור_העברה(@זירה1,@לקוחה1,@הפרה1) and not שוקפ_איחור_העברה(@זירה1,@לקוח2,@הפרה2)
+define case2()
+  under "A trading platform returns money by the next business day, abroad by the third trading day there (2)" if שוקפ_עיצום(@זירה1,@הפרה1,@643000) and not שוקפ_עיצום(@זירה1,@הפרה1,@8000)
+define case3()
+  under "A client gets the file within a month" if שוקפ_עיון_לקוח(@זירה1,@לקוח2,@תיק2,@הפרה4) and not שוקפ_עיון_לקוח(@זירה1,@לקוחה1,@תיק1,@הפרה3)
+define case4()
+  under "The amount for a reporting corporation follows its equity" if שוקפ_מדרגת_מדווח(@64308000,@39000) and not שוקפ_מדרגת_מדווח(@64308000,@643000)

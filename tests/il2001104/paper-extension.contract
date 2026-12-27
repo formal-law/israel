@@ -1,0 +1,8 @@
+define case1()
+  under "Two extensions of one year, a third beyond five years in all, and an extension before Amendment 77" if שוקגשר_הארכת_מסחרי(@אלון,@חדש,@20260802,@20270901)
+define case2()
+  under "Two extensions of one year, a third beyond five years in all, and an extension before Amendment 77 (2)" if not (שוקגשר_הארכת_מסחרי(@אלון,@חדש,@20260802,@20270902))
+define case3()
+  under "Two extensions of one year, a third beyond five years in all, and an extension before Amendment 77 (3)" if not (שוקגשר_הארכת_מסחרי(@אלון,@ותיק,@20230815,@20260801))
+define case4()
+  under "Two extensions of one year, a third beyond five years in all, and an extension before Amendment 77 (4)" if across some record (שוקגשר_הארכת_מסחרי(@אלון,@חדש,@20260901,@20270901)) and across some record (not (שוקגשר_הארכת_מסחרי(@אלון,@חדש,@20260901,@20270901)))

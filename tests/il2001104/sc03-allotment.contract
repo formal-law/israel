@@ -1,0 +1,8 @@
+define case1()
+  under "Oversubscription. Two business days from allotment, a notice of results" if שוקג_חובת_קרן(@ברוש,@תמר,@הצעה2,@הזמנה_שנדחתה,@20250610) and not שוקג_איחור_בהחזר(@ברוש,@תמר,@הצעה2,@הזמנה_שנדחתה,@20250610)
+define case2()
+  under "Oversubscription. Two business days from allotment, a notice of results (2)" if שוקג_איחור_בהחזר(@ברוש,@תמר,@הצעה2,@הזמנה_שנדחתה,@20250612)
+define case3()
+  under "Oversubscription. Two business days from allotment, a notice of results (3)" if not (שוקג_חובת_קרן(@ברוש,@רון,@הצעה2,@הזמנה_שנדחתה,@20250612))
+define case4()
+  under "Oversubscription. Two business days from allotment, a notice of results (4)" if not שוקג_איחור_בהודעת_תוצאות(@ברוש,@הצעה2,@20250612) and שוקג_איחור_בהודעת_תוצאות(@ברוש,@הצעה2,@20250613)

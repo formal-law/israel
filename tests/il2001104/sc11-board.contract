@@ -1,0 +1,8 @@
+define case1()
+  under "An exchange board of four: majority independent, three recommended. A disqualified member breaks it" if שוקכ_הרכב_בורסה(@בורסה1,@20250601) and not שוקכ_הרכב_בורסה(@בורסה1,@20250801)
+define case2()
+  under "An exchange board of four: majority independent, three recommended. A disqualified member breaks it (2)" if שוקכ_השלמה_מיידית(@בורסה1,@20250801)
+define case3()
+  under "An exchange board of four: majority independent, three recommended. A disqualified member breaks it (3)" if שוקכ_מינוי_תקף(@בורסה1,@נעמי,@מינוי1,@20271231) and not שוקכ_מינוי_תקף(@בורסה1,@נעמי,@מינוי1,@20280101)
+define case4()
+  under "An exchange board of four: majority independent, three recommended. A disqualified member breaks it (4)" if שוקכ_איסור_הפסקה_מוקדמת(@בורסה1,@נעמי,@מינוי1,@20250601) and not שוקכ_איסור_הפסקה_מוקדמת(@בורסה1,@רון,@מינוי3,@20250601)
