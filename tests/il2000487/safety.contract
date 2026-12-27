@@ -1,0 +1,8 @@
+define case1()
+  under "Later loss for safety reasons" if הליך_בטיחות(@ק,@תיק,@2020080102) and השר_רשאי_להורות_על_המשך(@ק,@תיק,@2020080105)
+define case2()
+  under "Later loss for safety reasons (2)" if not (השר_רשאי_להורות_על_המשך(@ק,@תיק,@2020080103) or המשך_עבודה(@ק,@ע,@מ,@תיק,@2020080105))
+define case3()
+  under "Later loss for safety reasons (3)" if המשך_עבודה(@ק,@ע,@מ,@תיק,@2020080106)
+define case4()
+  under "Later loss for safety reasons (4)" if not (המשך_עבודה(@ק,@חדש,@מ,@תיק,@2020080106) or המשך_עבודה(@ק,@ע,@מ,@תיק,@2020080200))

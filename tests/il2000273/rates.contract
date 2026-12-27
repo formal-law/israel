@@ -1,0 +1,8 @@
+define case1()
+  under "A continuous eligibility gap changes the rate only when completed" if מסלול_רביעית(@ניר,@20030701) and not מסלול_רביעית(@ניר,@20040201)
+define case2()
+  under "A continuous eligibility gap changes the rate only when completed (2)" if תשלום_ביניים(@ניר,@20030701,@90) and תשלום_ביניים(@ניר,@20040201,@70)
+define case3()
+  under "A continuous eligibility gap changes the rate only when completed (3)" if מסלול_רביעית(@טל,@20040201)
+define case4()
+  under "A continuous eligibility gap changes the rate only when completed (4)" if across some record (תעריף_זוכה(@טל,@20040201,@100)) and across some record (not (תעריף_זוכה(@טל,@20040201,@100)))

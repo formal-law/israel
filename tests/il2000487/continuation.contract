@@ -1,0 +1,8 @@
+define case1()
+  under "A two-month period for existing placements only" if רשאי_להתיר_מעבר(@ק,@ע,@מ,@2) and המשך_במעבר(@ק,@ע,@מ,@2019090699) and משטר_העגורן(@ק,@צריח,@2019070700)
+define case2()
+  under "A two-month period for existing placements only (2)" if not (רשאי_להתיר_מעבר(@ק,@ע,@מ,@3) or המשך_במעבר(@ק,@ע,@מ,@2019090700) or המשך_במעבר(@ק,@ע,@מ,@2019070701))
+define case3()
+  under "A two-month period for existing placements only (3)" if not (משטר_העגורן(@ק,@צריח,@2019070699) or המשך_במעבר(@ק,@חדש,@מ,@2019070702))
+define case4()
+  under "A two-month period for existing placements only (4)" if הצבה(@ק,@ע,@מ) and רשיון_רגיל_נדרש(@ק,@ע,@2019070699) and רשיון_רגיל_נדרש(@ק,@ע,@2019070700)

@@ -1,0 +1,8 @@
+define case1()
+  under "Approval restarts the prosecution window. Only one offence is charged" if not (החזר(@דן,@ראשון,@2025020199))
+define case2()
+  under "Approval restarts the prosecution window. Only one offence is charged (2)" if החזר(@דן,@ראשון,@2025020200) and not החזר(@רן,@ראשון,@2025020200)
+define case3()
+  under "Approval restarts the prosecution window. Only one offence is charged (3)" if החזר(@דן,@ראשון,@2025020300) and not החזר(@דן,@ראשון,@2025020301)
+define case4()
+  under "Fine remains outstanding after judgment" if פקע(@שני,@2025020301) and not פקע(@שני,@2025020300)

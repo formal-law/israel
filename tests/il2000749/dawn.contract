@@ -1,0 +1,4 @@
+define case1()
+  under "Different instants around sunrise and the certificate anniversary" if סמכויות_שכרות(@דן,@טל,@עיר,@לילה,@אשפוז,@תג,@20270714,@559) and תעודה_תקפה(@דן,@עיר,@תג,@בוקר)
+define case2()
+  under "Different instants around sunrise and the certificate anniversary (2)" if not (סמכויות_שכרות(@דן,@טל,@עיר,@בוקר,@אשפוז,@תג,@20270714,@600) or תעודה_תקפה(@דן,@עיר,@תג,@מאוחר))

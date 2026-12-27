@@ -1,0 +1,8 @@
+define case1()
+  under "One host, successive contractors and a nine-month gap" if הפך_לעובד(@רגיל,@2) and צירוף_ותק(@רגיל,@2,@לפני)
+define case2()
+  under "One host, successive contractors and a nine-month gap (2)" if not (הפך_לעובד(@רגיל,@1) or הפך_לעובד(@ממושך,@2) or הפך_לעובד(@סיעוד,@1))
+define case3()
+  under "Ministerial extension ends at fifteen" if מותר_להאריך(@קצוב,@15) and הפך_לעובד(@קצוב,@2)
+define case4()
+  under "Ministerial extension ends at fifteen (2)" if not (מותר_להאריך(@קצוב,@16) or הפך_לעובד(@קצוב,@1))

@@ -1,0 +1,6 @@
+define case1()
+  under "An unlicensed international service and two alternative employer defences" if עונש(@דן,@טיסה,@12,@50000)
+define case2()
+  under "An unlicensed international service and two alternative employer defences (2)" if יואשם_גם(@רן,@דן,@טיסה,@12,@50000) and not יואשם_גם(@חן,@דן,@טיסה,@12,@50000)
+define case3()
+  under "Permit breach alone on another flight" if עיצום_מוגדל(@דן,@אחרת,@150000) and not יואשם_גם(@רן,@דן,@אחרת,@12,@50000)
