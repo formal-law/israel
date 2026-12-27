@@ -1,0 +1,8 @@
+define case1()
+  under "The historical insertion requires a single association holding and operating" if not (חוק_בתוקף(@1994062199))
+define case2()
+  under "The historical insertion requires a single association holding and operating (2)" if חוק_בתוקף(@1994062200)
+define case3()
+  under "The historical insertion requires a single association holding and operating (3)" if לפטור_לפי_ההוספה(@דן,@פרטי,@1994062200)
+define case4()
+  under "The historical insertion requires a single association holding and operating (4)" if not (לפטור_לפי_ההוספה(@דן,@ציבורי,@1994062200))

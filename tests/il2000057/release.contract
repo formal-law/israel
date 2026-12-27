@@ -1,0 +1,8 @@
+define case1()
+  under "Customs supervision, ordinary removal and a later ministerial exemption for customs alone" if יבוא_בעת_הוצאה(@משלוח,@צפון) and not יבוא_בעת_הוצאה(@מעבר,@צפון)
+define case2()
+  under "Customs supervision, ordinary removal and a later ministerial exemption for customs alone (2)" if not (פטור_בהוצאה(@משלוח,@צפון,@מכס,@2025010104) or סמכות_פטור_אוצר(@משלוח,@צפון,@מכס,@2025010102))
+define case3()
+  under "Customs supervision, ordinary removal and a later ministerial exemption for customs alone (3)" if סמכות_פטור_אוצר(@משלוח,@צפון,@מכס,@2025010104) and not סמכות_פטור_אוצר(@משלוח,@צפון,@מכס,@2025010201)
+define case4()
+  under "Customs supervision, ordinary removal and a later ministerial exemption for customs alone (4)" if פטור_בהוצאה(@משלוח,@צפון,@מכס,@2025010201) and not פטור_בהוצאה(@משלוח,@צפון,@בלו,@2025010201)

@@ -1,0 +1,8 @@
+define case1()
+  under "A request alone changes nothing. Equal periods in different orders count separately" if יסוד_לבקשה(@א,@2026050102) and not יסוד_לבקשה(@א,@2026050101)
+define case2()
+  under "A request alone changes nothing. Equal periods in different orders count separately (2)" if חלף_הזמן(@א,@2026073101) and not חלף_הזמן(@א,@2026073099)
+define case3()
+  under "A request alone changes nothing. Equal periods in different orders count separately (3)" if חלף_הזמן(@א,@2027012701) and not חלף_הזמן(@א,@2027012699)
+define case4()
+  under "A request alone changes nothing. Equal periods in different orders count separately (4)" if חריגת_הארכות(@א,@2027012702) and not חריגת_הארכות(@א,@2027012701)

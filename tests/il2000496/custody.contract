@@ -1,0 +1,8 @@
+define case1()
+  under "Return to the correct source and the police deadline" if להשיב(@תיק,@דן,@1) and להשיב(@תיק,@דן,@2)
+define case2()
+  under "Return to the correct source and the police deadline (2)" if not (להשיב(@תיק,@דן,@3) or איחור_בהשבה(@תיק,@דן,@4))
+define case3()
+  under "Return to the correct source and the police deadline (3)" if להשיב(@רישום,@רות,@1) and להשיב(@רישום,@רות,@2)
+define case4()
+  under "Return to the correct source and the police deadline (4)" if איחור_בהשבה(@רישום,@רות,@4) and not להשיב(@רישום,@רות,@4)

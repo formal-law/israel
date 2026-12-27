@@ -1,0 +1,8 @@
+define case1()
+  under "Producer, exporter and proposed assessment increase" if איסור_ייצור_או_מזקקה(@גל,@מפעל) and not שנתיים_או_עשרת_אלפים(@גל,@מפעל)
+define case2()
+  under "Producer, exporter and proposed assessment increase (2)" if אומדן_הוצאה_לששה_חודשים(@גל,@מפעל,@יין) and not אומדן_מתוקן(@גל,@מפעל)
+define case3()
+  under "Producer, exporter and proposed assessment increase (3)" if ערעור_מחוזי(@גל,@מפעל,@1) and פקיעת_החלטה(@גל,@ייצור,@3)
+define case4()
+  under "Producer, exporter and proposed assessment increase (4)" if כפל_בלו_באי_הוכחה(@דן,@יין,@19910327) and not כפל_בלו_באי_הוכחה(@דן,@יין,@19910326)

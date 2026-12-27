@@ -1,0 +1,8 @@
+define case1()
+  under "Two seven-day vacation balances, only the State job missed" if בהתאם_לבחירה(@דן,@מדינה,@ליווי,@תרומה,@חופשה,@7,@2019020100)
+define case2()
+  under "Two seven-day vacation balances, only the State job missed (2)" if not (רשאי_לזקוף(@דן,@חברה,@ליווי,@תרומה,@חופשה,@7,@2019020100))
+define case3()
+  under "A separate company absence documented to the wrong employer" if not (רשאי_לזקוף(@דן,@חברה,@נוסף,@תרומה,@חופשה,@7,@2019030100))
+define case4()
+  under "A separate company absence documented to the wrong employer (2)" if not (רשאי_לזקוף(@דן,@מדינה,@נוסף,@תרומה,@חופשה,@7,@2019030100))
