@@ -108,7 +108,7 @@ other title holds, and list both groups in `REVIEW.md`. No test shows such a los
 ## Records
 
 Write `tests/ID/NAME.facts`. Run `python3 -B tools/cases.py LAW tests/ID/NAME.facts` to generate the `.law`,
-`.parts` and `.contract`. LAW is the publication folder name of the law.
+`.parts` and `.contract`. LAW is the name of the folder under `publications/*/files/`.
 
 `cases.py` checks what the questions reach. `test.py` adds up the whole law, so it can hit a limit where `cases.py`
 passed. `python3 -B tools/estimate.py ID NAME` shows each total against its limit and the costliest clauses.
