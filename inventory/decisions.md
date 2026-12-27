@@ -146,6 +146,8 @@ including where they differ from a provisional recommendation. These are languag
 | Qualifying dates, overlapping payments and evidence of loss | [Disengagement and compensation](questions/longform.md) |
 | Earlier decisions under amended provisions | [Release and budget arrangements](questions/versionscope.md) |
 | Who decides and when the decision binds | [Public administration](questions/officials.md) |
+| Status changes and continued support | [Care and benefits](questions/carers.md) |
+| Powers, procedures and territorial limits | [Trade and land use](questions/powersabroad.md) |
 
 ## Three comparisons with the preceding rules
 
