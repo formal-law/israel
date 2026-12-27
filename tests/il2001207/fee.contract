@@ -1,0 +1,8 @@
+define case1()
+  under "Who owes the television fee, year by year, and no collection from 2015" if חייב_באגרה(@דן,@2014) and not חייב_באגרה(@דן,@2015)
+define case2()
+  under "Who owes the television fee, year by year, and no collection from 2015 (2)" if חייב_באגרה(@ותיק,@2014) and not חייב_באגרה(@ותיק,@2013)
+define case3()
+  under "Who owes the television fee, year by year, and no collection from 2015 (3)" if not (חייב_באגרה(@חייל,@2014))
+define case4()
+  under "Who owes the television fee, year by year, and no collection from 2015 (4)" if חייב_באגרה(@אזרח,@2010) and not חייב_באגרה(@זר,@2010)

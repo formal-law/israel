@@ -1,0 +1,8 @@
+define case1()
+  under "A bought local production and the length of a premium drama" if הפקה_מקומית_קנויה(@ה1) and סוגה_עילית(@ה1)
+define case2()
+  under "A bought local production and the length of a premium drama (2)" if not (הפקה_מקומית(@ה2))
+define case3()
+  under "A bought local production and the length of a premium drama (3)" if across some record (סוגה_עילית(@ה3)) and across some record (not (סוגה_עילית(@ה3)))
+define case4()
+  under "A bought local production and the length of a premium drama (4)" if שעת_שידור_כשרה(@ה1) and not שעת_שידור_כשרה(@ה3)

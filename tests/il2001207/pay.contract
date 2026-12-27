@@ -1,0 +1,8 @@
+define case1()
+  under "Attendance pay goes to members who are not public employees, and expenses to those who are" if זכאי_לתשלום(@דן,@י1,@גמול) and not זכאי_לתשלום(@דן,@י1,@החזר_הוצאות)
+define case2()
+  under "Attendance pay goes to members who are not public employees, and expenses to those who are (2)" if זכאי_לתשלום(@רות,@י1,@החזר_הוצאות) and not זכאי_לתשלום(@רות,@י1,@גמול)
+define case3()
+  under "Attendance pay goes to members who are not public employees, and expenses to those who are (3)" if not (זכאי_לתשלום(@גיל,@י1,@גמול))
+define case4()
+  under "Attendance pay goes to members who are not public employees, and expenses to those who are (4)" if גוף_מבוקר(@איתור) and גוף_מבוקר(@מועצת_הרשות)

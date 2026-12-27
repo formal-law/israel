@@ -1,0 +1,8 @@
+define case1()
+  under "The Act from its commencement to its repeal, and the councils ending with the liquidator" if החוק_בתוקף(@19650608) and not החוק_בתוקף(@19650607)
+define case2()
+  under "The Act from its commencement to its repeal, and the councils ending with the liquidator (2)" if החוק_בתוקף(@20170514) and not החוק_בתוקף(@20170515)
+define case3()
+  under "The Act from its commencement to its repeal, and the councils ending with the liquidator (3)" if מכהן(@חבר,@20140810) and not מכהן(@חבר,@20140811)
+define case4()
+  under "The Act from its commencement to its repeal, and the councils ending with the liquidator (4)" if מכהן(@מנהל,@20170514) and not מכהן(@מנהל,@20170515)

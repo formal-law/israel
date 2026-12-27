@@ -1,0 +1,3 @@
+book il2001207.units/prod-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2001207.units/prod.law lexicon ../../../hereby/lexicons/he.txt
+record productions.law lexicon ../../../hereby/lexicons/he.txt

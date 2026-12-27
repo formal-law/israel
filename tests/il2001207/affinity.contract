@@ -1,0 +1,8 @@
+define case1()
+  under "A tie to a minister bars service while it lasts, and political activity bars for three years" if פסול_בזיקה(@מ1,@20100531)
+define case2()
+  under "A tie to a minister bars service while it lasts, and political activity bars for three years (2)" if not (פסול_בזיקה(@מ1,@20100601))
+define case3()
+  under "A tie to a minister bars service while it lasts, and political activity bars for three years (3)" if פסול_בזיקה(@מ2,@20100601)
+define case4()
+  under "A tie to a minister bars service while it lasts, and political activity bars for three years (4)" if not (פסול_בזיקה(@מ3,@20100602))

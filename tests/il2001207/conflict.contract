@@ -1,0 +1,8 @@
+define case1()
+  under "A member with an interest stays out, and relatives may not contract with the Authority" if השתתפות_בניגוד_עניינים(@דן,@ה1) and not לא_הודיע_על_קשר(@דן,@ה1)
+define case2()
+  under "A member with an interest stays out, and relatives may not contract with the Authority (2)" if across some record (השתתפות_בניגוד_עניינים(@רות,@ה1)) and across some record (not (השתתפות_בניגוד_עניינים(@רות,@ה1)))
+define case3()
+  under "A member with an interest stays out, and relatives may not contract with the Authority (3)" if התקשרות_אסורה(@חברה1,@20130601) and not התקשרות_אסורה(@חברה2,@20130601)
+define case4()
+  under "A member with an interest stays out, and relatives may not contract with the Authority (4)" if across some record (השתתפות_אסורה_בשידור(@דן,@20130601)) and across some record (not (השתתפות_אסורה_בשידור(@דן,@20130601)))

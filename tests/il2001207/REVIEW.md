@@ -1,11 +1,40 @@
-Historical reading. Expected before drafting: 2017-05-14 operations continue, May 15 stop. Day 59 after written approval retains personality, day 60 ends it absent court variation. A different production's approval cannot authorize this one. A 2013 elderly holder is exempt, 2015 collection barred regardless. A 24-minute episode qualifies but 23 fails. Missing agreement evidence must stay open.
+# Broadcasting Authority Law, 1965 (repealed)
 
-Gazette pages checked: 2471 pp. 778, 803 §92, 806–807 §§100–103, 810 §115, 812 §123 by extracted issue text and rendered pages for the operative clauses. Passed 2014-07-29 and published 2014-08-11. Original publication https://fs.knesset.gov.il/19/law/19_lsr_303857.PDF and print archive https://olaw.org.il/laws/law-2471.pdf . Adapted historical consolidation https://he.wikisource.org/w/index.php?oldid=2994864 CC BY-SA 4.0. Its repeal notice takes precedence over the mirror status flag. https://olaw.org.il/laws/law-0451.pdf original p.106 and last page §§50–52 restore the Wireless Telegraph repeal and give the three months from 1965-03-08. https://olaw.org.il/laws/law-2353.pdf p.346 confirms repeated pension wording, read once for the increase.
+First approximation, a historical reading. The rules give the Act as it stood just before its repeal and add the few rules of the successor Act that decide when it stopped to apply. No lawyer has checked them.
 
-The publication contains the original April 2015 target and fee proration. For actual cutoffs see the successor Act (2002322) §§92,101,103,115,123, amendment 2 https://olaw.org.il/laws/law-2502.pdf p.294 §§9–10 barring collection from fee year 2015 and substituting the temporary director for the new chair, and amendment 7 https://olaw.org.il/laws/law-2636.pdf moving commencement to 2017-05-15. No finding of a particular final Treasury approval, court direction or cancellation notice. The repeal rule for §5 remains conditional.
+## Sources
 
-One authority, search committee and council. Undated old rules are historical questions only for a snapshot when the relevant version applied. They confer no continuing broadcasting powers. Read subject to commencement, specific amendments and §49. The liquidator runs operations from publication to the cutoff. Earlier board regimes, amendment 27 transitional appointments, intervening postponement orders and expired §44ג1 require separate historical reconstruction. The latest message covers repeal and directly associated transitions, not the successor corporation's own general regime.
+- The text is the adapted consolidation https://he.wikisource.org/w/index.php?oldid=2994864 (CC BY-SA 4.0). Its repeal notice takes precedence over the status flag of the mirror.
+- Repeal: Sefer Hahukim 2471, pp. 778, 803 (§92), 806–807 (§§100–103), 810 (§115) and 812 (§123), passed 2014-07-29 and published 2014-08-11. https://fs.knesset.gov.il/19/law/19_lsr_303857.PDF and https://olaw.org.il/laws/law-2471.pdf
+- Commencement: https://olaw.org.il/laws/law-0451.pdf, p. 106 and the last page (§§50–52). Three months run from 1965-03-08.
+- Pension wording: https://olaw.org.il/laws/law-2353.pdf, p. 346. The text repeats one phrase in §24א(א). It is read once.
+- Later amendments of the successor Act: https://olaw.org.il/laws/law-2502.pdf, p. 294, §§9–10 (no fee from 2015, the temporary director in place of the new chair) and https://olaw.org.il/laws/law-2636.pdf (commencement moved to 2017-05-15).
 
-A person can hold multiple roles. A program identifies one production and airing or purchase. A decision identifies one proposal and meeting or one reporting period. Receiver possession binds holder, receiver and year. Dates YYYYMMDD, elapsed full periods, whole percentages and externally measured totals (including minimum across four groups). Apply the schedule to the relevant first channel year. Open evidence includes professional and qualitative determinations, valid appointments, regulations, account totals, pension calculations, court variations, earlier grounds and downstream compliance. This first reading groups procedural details, office duties and public-service objectives. It does not calculate CPI, enumerate all possible programming assessments or implement the successor's entire winding-up process.
+These sources were read in the earlier pass. This pass worked from the consolidated text and the repeal notice in the publication folder and did not open the gazettes again.
 
-19 contract checks. Raising the purchase threshold by one shekel failed purchase on the temporary copy.
+## Reading
+
+- The Act applies from 1965-06-08 through 2017-05-14. Rules on conduct are not tested against the day of the act unless a date matters in them. They describe the last version, so an answer about an earlier year is right only if that version applied then.
+- The institutions of the Authority manage it until 2014-08-10 and the liquidator from 2014-08-11. The notice ends the terms of the old plenum and executive board. The rules treat the council of §14 as standing in their place.
+- Legal personality (§5) ends on day 60 after written Treasury approval, unless a court decides otherwise. No approval has been found, so the rule stays conditional.
+- An office is one appointment of one person. A renewal or an acting appointment is a new one. The last day of a four-year term is the day before its anniversary.
+- The council, the search committee and the director each have their own grounds and deciding body for ending a term. One rule holds all of them.
+- "The nearest shekel" in §28א(ג) rounds a half upward. The index is not calculated: the record gives the previous fee after indexation.
+- Fiscal years end on 31 December. The budget is therefore due at the council by 1 November and at the ministers by 1 December.
+- Premium hours are given as measured totals. The record keeper has to apply the 48-minute hour and leave out repeats.
+- Fines are kept in the pounds of the text and are not converted.
+
+## Not modelled
+
+- Index calculation, the general regime of the successor corporation and most of the winding-up procedure.
+- Earlier versions of the Act, the transitional appointments of amendment 27 and the text of the expired §44ג1.
+- The collection of unpaid fee debts passed to the enforcement authority (§101 of the successor Act).
+- Aims in §3 are listed, but whether they are met stays an open question for each aim.
+
+## Questions for review
+
+1. Does the end of the plenum and executive board on 2014-08-11 also end the terms of a council appointed under §14? The notice names only the old bodies (`validity.facts`).
+2. §21ב(א)(2) asks for two thirds of the members taking part, while §23א(ב)(3) asks for two thirds "of its members" to remove the director. The rules count all serving members for removal, not the thirteen seats (`votes.facts`).
+3. §21 protects decisions while "most council members" serve lawfully. The rules read this as seven of thirteen, and not as most of those serving (`votes.facts`).
+4. §13 keeps the search committee valid with three members for six months. The rules count the months from the day only three were left and require steps to fill the seats at any shortage (`vacancy.facts`).
+5. §44ו(ב) exempts news from the limit on internet content. The rules allow news online even if it is never broadcast (`content.facts`).

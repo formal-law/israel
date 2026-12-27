@@ -1,0 +1,77 @@
+{
+  "parts": [
+    "calendar",
+    "base",
+    "search",
+    "council",
+    "staff",
+    "money",
+    "misc",
+    "prod"
+  ],
+  "assemblies": {
+    "calendar": {
+      "books": [
+        "calendar.law"
+      ],
+      "record": "calendar.cases.law",
+      "contract": "calendar.contract"
+    },
+    "base": {
+      "books": [
+        "base-deps.law",
+        "base.law"
+      ],
+      "record": "base.cases.law",
+      "contract": "base.contract"
+    },
+    "search": {
+      "books": [
+        "search-deps.law",
+        "search.law"
+      ],
+      "record": "search.cases.law",
+      "contract": "search.contract"
+    },
+    "council": {
+      "books": [
+        "council-deps.law",
+        "council.law"
+      ],
+      "record": "council.cases.law",
+      "contract": "council.contract"
+    },
+    "staff": {
+      "books": [
+        "staff-deps.law",
+        "staff.law"
+      ],
+      "record": "staff.cases.law",
+      "contract": "staff.contract"
+    },
+    "money": {
+      "books": [
+        "money-deps.law",
+        "money.law"
+      ],
+      "record": "money.cases.law",
+      "contract": "money.contract"
+    },
+    "misc": {
+      "books": [
+        "misc-deps.law",
+        "misc.law"
+      ],
+      "record": "misc.cases.law",
+      "contract": "misc.contract"
+    },
+    "prod": {
+      "books": [
+        "prod-deps.law",
+        "prod.law"
+      ],
+      "record": "prod.cases.law",
+      "contract": "prod.contract"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+define case1()
+  under "Three remaining members keep the committee alive for six months if the seats are being filled" if האיתור_רשאי_לפעול(@20130315) or not פעלו_למילוי_המקום()
+define case2()
+  under "Three remaining members keep the committee alive for six months if the seats are being filled (2)" if not (האיתור_רשאי_לפעול(@20130316))
+define case3()
+  under "Three remaining members keep the committee alive for six months if the seats are being filled (3)" if across some record (האיתור_רשאי_לפעול(@20130315)) and across some record (not (האיתור_רשאי_לפעול(@20130315)))

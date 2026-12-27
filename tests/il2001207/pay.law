@@ -1,0 +1,16 @@
+# Written by tools/cases.py from pay.facts. Change that file.
+סוג אדם = דן, רות, גיל
+סוג החלטה = אין
+סוג ישיבה = י1
+סוג מינוי = אין
+סוג מניין = 0
+סוג שנים = 0
+סוג תאריך = 20240101
+
+# Attendance pay goes to members who are not public employees, and expenses to those who are
+כן השתתף(דן,י1)
+כן השתתף(רות,י1)
+כן עובד_מדינה_או_גוף_נתמך(רות)
+כן השתתף(גיל,י1)
+כן זכאי_ממקור_אחר(גיל,י1)
+כן נקבעו_כללי_גמול()
