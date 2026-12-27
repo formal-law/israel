@@ -1,0 +1,6 @@
+define case1()
+  under "Temporary track, a discharging cohort and one-off grants" if הוראת_שעה_בשירות(@טל,@20260901) and not הוראת_שעה_בשירות(@עדן,@20260901) and not הוראת_שעה_בשירות(@טל,@20270902)
+define case2()
+  under "Temporary track, a discharging cohort and one-off grants (2)" if מענק_כולל_חד_פעמי(@אור,@2300) and not מענק_כולל_חד_פעמי(@אור,@5000)
+define case3()
+  under "Temporary track, a discharging cohort and one-off grants (3)" if תקרת_חירום(@אור,@20200809,@5300) and תקרת_חירום(@אור,@20200810,@5700) and not תקרת_חירום(@אור,@20210701,@5700)

@@ -1,0 +1,8 @@
+define case1()
+  under "The same seller in a second purchase and a partial tuition refund" if חיוב_ישיר_למוכר(@דן,@טל,@קנייה,@2025110100) and not חיוב_ישיר_למוכר(@דן,@טל,@קנייה,@2025110200)
+define case2()
+  under "The same seller in a second purchase and a partial tuition refund (2)" if השבת_מוכר(@דן,@טל,@קנייה,@2025110300) and השבת_מוכר(@דן,@טל,@קנייה,@2025110400) and not השבת_מוכר(@דן,@טל,@קנייה,@2025110500)
+define case3()
+  under "The same seller in a second purchase and a partial tuition refund (3)" if השבת_מוסד(@דן,@מכללה,@לימוד,@2025110300) and not השבת_מוסד(@דן,@מכללה,@לימוד,@2025110400)
+define case4()
+  under "The same seller in a second purchase and a partial tuition refund (4)" if זיכוי_בהחזר(@דן,@לימוד,@2025110400) and not זיכוי_בהחזר(@דן,@קנייה,@2025110400) and not זיכוי_בהחזר(@דן,@לימוד,@2025110500) and זיכוי_בהחזר(@דן,@קנייה,@2025110500) and not זיכוי_בהחזר(@דן,@קנייה,@2025110600)

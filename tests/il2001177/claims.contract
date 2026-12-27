@@ -1,0 +1,6 @@
+define case1()
+  under "A request on the last day, an appeal against a different decision and a later acquittal" if תביעה_במועד(@רות,@2024070150) and להשיב_יתרה_לבנק(@רות,@2024070150) and להשיב_יתרה_לבנק(@רות,@2024070300) and not להשיב_יתרה_לבנק(@רות,@2024070400)
+define case2()
+  under "A request on the last day, an appeal against a different decision and a later acquittal (2)" if עיכוב(@רות,@אחת,@2024070150) and not מלוא_הטבות(@רות,@אחת,@2024070300) and מלוא_הטבות(@רות,@אחת,@2024070400) and not מלוא_הטבות(@רות,@שתיים,@2024070400)
+define case3()
+  under "A request on the last day, an appeal against a different decision and a later acquittal (3)" if ערעור_לרמטכל(@רות,@שתיים,@2024070200) and not ערעור_לרמטכל(@רות,@שתיים,@2024070300) and ערעור_לרמטכל(@רות,@אחת,@2024070300)

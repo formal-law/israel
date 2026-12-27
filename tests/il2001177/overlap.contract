@@ -1,0 +1,8 @@
+define case1()
+  under "A separate course in the same year and a different annual balance" if השתתפות(@יעל,@מדע,@1) and not השתתפות(@יעל,@מדע,@2) and השתתפות(@יעל,@מדע,@3)
+define case2()
+  under "A separate course in the same year and a different annual balance (2)" if מימון_ביניים(@יעל,@מדע,@1,@70) and not מימון_ביניים(@יעל,@מדע,@1,@85)
+define case3()
+  under "A separate course in the same year and a different annual balance (3)" if השלמה_באחרונה(@יעל,@מדע,@3,@100) and not השלמה_באחרונה(@יעל,@מדע,@3,@130)
+define case4()
+  under "A separate course in the same year and a different annual balance (4)" if not מבחן_התחלה_לפי_יום(@יעל,@מדע,@20231220) and מבחן_התחלה_לפי_יום(@יעל,@מדע,@20231221)
