@@ -776,7 +776,7 @@ depend on which years the record covers.
 Readers received the supplied text, the draft rules, relevant amendment material and access to the engine.
 They had no author notes or expected answers. They chose difficult examples. Through absentees’ property,
 Claude reviewed drafts from a different provider. From AIDS tests through town associations, the readers
-and authors used the same provider. Editors replayed the examples after editing. Each row records its own
+and authors used the same provider. Claude then checked three drafts by Codex. Editors replayed the examples after editing. Each row records its own
 comparison at that time. Each sampled title remains a first approximation. No lawyer has checked these readings.
 
 A record can ask several questions. A rejected record supplied no answers. The last two columns count
@@ -840,7 +840,23 @@ These targeted examples cannot estimate accuracy across the lawbook.
 | [Rabbinical Courts (Divorce Judgments) Law](../tests/il2000135/REVIEW.md) | 17 | 1 | 44 | 4 | 2 |
 | [Work Grant Law](../tests/il2000725/REVIEW.md) | 15 | 0 | 37 | 4 | 0 |
 | [Town Associations Law](../tests/il2000059/REVIEW.md) | 14 | 3 | 40 | 3 | 0 |
-| **Total** | **1221** | **180** | **2905** | **672** | **219** |
+| [Entry into Israel](../tests/il2000324/REVIEW.md) | 7 | 5 | 34 | 9 | 2 |
+| [Shipping and seafarers](../tests/il2000466/REVIEW.md) | 5 | 7 | 22 | 10 | 2 |
+| [Partnerships](../tests/il2000929/REVIEW.md) | 4 | 8 | 23 | 7 | 0 |
+| **Total** | **1237** | **200** | **2984** | **698** | **223** |
+
+On entry, shipping and partnerships, the editors replayed 16 unchanged records. The 20 rejected
+submissions contributed no answers. Of 26 differences across 79 questions, 22 cleared, four
+persisted and none appeared. These are focused comparisons.
+
+* On entry, the draft applies the fee exemption only to the specified class. An undated request
+  leaves its timeliness open. The editor also distinguished a hearing before return from one
+  during the present period of custody.
+* For seafarers, a duty alone leaves the penalty open without evidence of delay. The draft
+  retains a separate youth-list duty for smaller vessels. Both readings differ from the sample.
+* For partnerships, a later restoration can affect registration during an earlier period.
+  Check separately which orders were known at the time of the decision and whether the same
+  partnership was struck off again.
 
 From laboratory accreditation through absentees’ property, editors replayed
 106 unchanged records with 216 questions. The 42 rejected submissions
