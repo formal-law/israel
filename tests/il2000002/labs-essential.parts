@@ -1,0 +1,3 @@
+book il2000002.units/labs-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000002.units/labs.law lexicon ../../../hereby/lexicons/he.txt
+record labs-essential.law lexicon ../../../hereby/lexicons/he.txt

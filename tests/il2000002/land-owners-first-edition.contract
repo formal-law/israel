@@ -1,0 +1,6 @@
+define case1()
+  under "Changes may begin only after approval, and a refusal must be explained until it is" if תקשיא_אסור_להתחיל(@תקשאור,@תקשגל,@תקשאלף,@20270131) and not תקשיא_אסור_להתחיל(@תקשאור,@תקשגל,@תקשאלף,@20270201)
+define case2()
+  under "Changes may begin only after approval, and a refusal must be explained until it is (2)" if תקשיא_איחור_בדחייה_מנומקת(@תקשאור,@תקשגל,@תקשאלף,@20270402) and not תקשיא_איחור_בדחייה_מנומקת(@תקשאור,@תקשגל,@תקשאלף,@20270401) and not תקשיא_חובת_דחייה_מנומקת(@תקשאור,@תקשגל,@תקשאלף,@20270601)
+define case3()
+  under "A road builder who gives twenty-nine days' notice bears the cost" if תקשיא_עלויות_מחדל(@תקשאור,@תקשזר,@תקשאלף) and not תקשיא_עלויות_מחדל(@תקשאור,@תקשגל,@תקשאלף)

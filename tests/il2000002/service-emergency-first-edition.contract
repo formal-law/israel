@@ -1,0 +1,8 @@
+define case1()
+  under "A communications crisis notice delivered at hour 10, extended by the minister and the government" if תקשט_תוקף_בסיס(@תקשאור,@תקשט_ראשונה,@תקשאלף,@57) and not תקשט_תוקף_בסיס(@תקשאור,@תקשט_ראשונה,@תקשאלף,@58)
+define case2()
+  under "A communications crisis notice delivered at hour 10, extended by the minister and the government (2)" if תקשט_הארכת_שר(@תקשאור,@תקשט_ראשונה,@תקשאלף,@153) and not תקשט_הארכת_שר(@תקשאור,@תקשט_ראשונה,@תקשאלף,@154)
+define case3()
+  under "A communications crisis notice delivered at hour 10, extended by the minister and the government (3)" if תקשט_תוקף_הודעה(@תקשאור,@תקשט_ראשונה,@תקשאלף,@321) and not תקשט_תוקף_הודעה(@תקשאור,@תקשט_ראשונה,@תקשאלף,@322)
+define case4()
+  under "A communications crisis notice delivered at hour 10, extended by the minister and the government (4)" if תקשט_החלטה_בתוקף(@תקשאור,@תקשט_דיון,@תקשאלף,@321) and not תקשט_החלטה_בתוקף(@תקשאור,@תקשט_דיון,@תקשאלף,@322)

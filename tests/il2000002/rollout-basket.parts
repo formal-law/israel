@@ -1,0 +1,3 @@
+book il2000002.units/rollout-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000002.units/rollout.law lexicon ../../../hereby/lexicons/he.txt
+record rollout-basket.law lexicon ../../../hereby/lexicons/he.txt

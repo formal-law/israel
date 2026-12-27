@@ -1,0 +1,2 @@
+define case1()
+  under "The residual part catches only a breach that no other part names" if תקשיז_שיורי(@תקשאור,@תקשגימל,@20270101) and תקשיז_שני(@תקשאור,@תקשדלת) and not תקשיז_שיורי(@תקשאור,@תקשדלת,@20270101)

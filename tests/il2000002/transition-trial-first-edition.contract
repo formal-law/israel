@@ -1,0 +1,4 @@
+define case1()
+  under "The 5G trial window closes nine months after publication, or later by one order" if תקשטז_הארכה_יחידה(@תקששר,@תקשצו,@20231001) and not תקשטז_הארכה_יחידה(@תקששר,@תקשצוארוך,@20231002)
+define case2()
+  under "The 5G trial window closes nine months after publication, or later by one order (2)" if תקשטז_חלון(@תקשבית)

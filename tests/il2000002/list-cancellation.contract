@@ -1,0 +1,4 @@
+define case1()
+  under "A mobile operator that charges a cancellation fee commits a listed breach" if תקשיז_ביטול_וקשירה(@תקשאור,@תקשאלף)
+define case2()
+  under "A mobile operator that charges a cancellation fee commits a listed breach (2)" if תקשיז_ראשון(@תקשאור,@תקשאלף)

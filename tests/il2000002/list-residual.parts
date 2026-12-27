@@ -1,0 +1,3 @@
+book il2000002.units/list-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000002.units/list.law lexicon ../../../hereby/lexicons/he.txt
+record list-residual.law lexicon ../../../hereby/lexicons/he.txt

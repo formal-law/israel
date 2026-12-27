@@ -1,0 +1,4 @@
+define case1()
+  under "A number freed from a restricted basket rests for nine months" if תקשטו_מניעת_הקצאה_לאחר(@תקשאור,@תקשגל,@תקשאלף,@20271015) and not תקשטו_מניעת_הקצאה_לאחר(@תקשאור,@תקשגל,@תקשאלף,@20271016)
+define case2()
+  under "A number freed from a restricted basket rests for nine months (2)" if תקשטו_הודעה_קולית_עם_מספר_חדש(@תקשאור,@תקשגל,@תקשאלף,@20270301) and not תקשטו_הודעה_קולית_עם_מספר_חדש(@תקשאור,@תקשגל,@תקשאלף,@20271015)

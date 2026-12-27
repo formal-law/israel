@@ -1,0 +1,4 @@
+define case1()
+  under "Text messages before consent, under consent, after refusal and after new consent" if תקשיב_קנס_61א4_שיגור(@תקשאור,@תקשגל,@תקשבית) and not תקשיב_קנס_61א4_שיגור(@תקשאור,@תקשגל,@תקשאלף) and not תקשיב_קנס_61א4_שיגור(@תקשאור,@תקשגל,@תקשגימל)
+define case2()
+  under "A second unlawful message to the same person defeats a claim of not knowing" if תקשיב_ידיעה(@תקשאור,@תקשזר,@תקשבית) and not תקשיב_ידיעה(@תקשאור,@תקשזר,@תקשאלף)

@@ -1,5 +1,6 @@
 {
   "parts": [
+    "calendar",
     "entry",
     "labs",
     "access",
@@ -21,8 +22,16 @@
     "ceiling"
   ],
   "assemblies": {
+    "calendar": {
+      "books": [
+        "calendar.law"
+      ],
+      "record": "calendar.cases.law",
+      "contract": "calendar.contract"
+    },
     "entry": {
       "books": [
+        "entry-deps.law",
         "entry.law"
       ],
       "record": "entry.cases.law",
@@ -30,6 +39,7 @@
     },
     "labs": {
       "books": [
+        "labs-deps.law",
         "labs.law"
       ],
       "record": "labs.cases.law",
@@ -37,6 +47,7 @@
     },
     "access": {
       "books": [
+        "access-deps.law",
         "access.law"
       ],
       "record": "access.cases.law",
@@ -44,6 +55,7 @@
     },
     "council": {
       "books": [
+        "council-deps.law",
         "council.law"
       ],
       "record": "council.cases.law",
@@ -65,6 +77,7 @@
     },
     "channels": {
       "books": [
+        "channels-deps.law",
         "channels.law"
       ],
       "record": "channels.cases.law",
@@ -72,6 +85,7 @@
     },
     "orbit": {
       "books": [
+        "orbit-deps.law",
         "orbit.law"
       ],
       "record": "orbit.cases.law",
@@ -79,6 +93,7 @@
     },
     "service": {
       "books": [
+        "service-deps.law",
         "service.law"
       ],
       "record": "service.cases.law",
@@ -86,6 +101,7 @@
     },
     "rollout": {
       "books": [
+        "rollout-deps.law",
         "rollout.law"
       ],
       "record": "rollout.cases.law",
@@ -93,6 +109,7 @@
     },
     "land": {
       "books": [
+        "land-deps.law",
         "land.law"
       ],
       "record": "land.cases.law",
@@ -100,6 +117,7 @@
     },
     "crime": {
       "books": [
+        "crime-deps.law",
         "crime.law"
       ],
       "record": "crime.cases.law",
@@ -107,6 +125,7 @@
     },
     "fines": {
       "books": [
+        "fines-deps.law",
         "fines.law"
       ],
       "record": "fines.cases.law",
@@ -114,6 +133,7 @@
     },
     "oversight": {
       "books": [
+        "oversight-deps.law",
         "oversight.law"
       ],
       "record": "oversight.cases.law",
@@ -121,6 +141,7 @@
     },
     "consumer": {
       "books": [
+        "consumer-deps.law",
         "consumer.law"
       ],
       "record": "consumer.cases.law",
@@ -128,6 +149,7 @@
     },
     "transition": {
       "books": [
+        "transition-deps.law",
         "transition.law"
       ],
       "record": "transition.cases.law",
@@ -135,6 +157,7 @@
     },
     "list": {
       "books": [
+        "list-deps.law",
         "list.law"
       ],
       "record": "list.cases.law",
@@ -145,7 +168,7 @@
         "tying-deps.law",
         "tying.law"
       ],
-      "record": "tying-merged.cases.law",
+      "record": "tying.cases.law",
       "contract": "tying.contract"
     },
     "ceiling": {
@@ -153,7 +176,7 @@
         "ceiling-deps.law",
         "ceiling.law"
       ],
-      "record": "ceiling-merged.cases.law",
+      "record": "ceiling.cases.law",
       "contract": "ceiling.contract"
     }
   }

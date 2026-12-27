@@ -1,0 +1,3 @@
+book il2000002.units/ceiling-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000002.units/ceiling.law lexicon ../../../hereby/lexicons/he.txt
+record ceiling.law lexicon ../../../hereby/lexicons/he.txt

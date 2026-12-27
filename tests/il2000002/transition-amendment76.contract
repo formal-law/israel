@@ -1,0 +1,4 @@
+define case1()
+  under "A service that needed no licence has one year to register" if תקשטז_המשך_ללא_רישוי_ורישום(@תקשאור,@תקשאלף) and not תקשטז_המשך_ללא_רישוי_ורישום(@תקשאור,@תקשבית)
+define case2()
+  under "A security instruction given late in the three years outlives them" if תקשטז_דינו_כמורשה_ליג_כחג_כחד(@תקשגל,@תקשגימל) and not תקשטז_דינו_כמורשה_ליג_כחג_כחד(@תקשגל,@תקשדלת)

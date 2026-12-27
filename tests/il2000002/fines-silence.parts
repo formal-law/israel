@@ -1,0 +1,3 @@
+book il2000002.units/fines-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000002.units/fines.law lexicon ../../../hereby/lexicons/he.txt
+record fines-silence.law lexicon ../../../hereby/lexicons/he.txt
