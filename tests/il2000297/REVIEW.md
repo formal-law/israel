@@ -25,7 +25,7 @@ The [June mirror](https://he.wikisource.org/w/index.php?oldid=2854742) and the [
 
 * **1, Schedules 1, 2 and 4.** A mixture or waste counts if it contains a listed substance. An unrecorded hazard property stays open.
 * **3–3ד, Schedules 3 and 5.** The permit must fit the person, activity, level and day. A permit needs a complete application, a fit supervisor, the draft stage and, where required, a public hearing. Item 6.7 at level A has no star, so it needs no public hearing. No row is marked for a senior officer. The list of conditions in 3ד(ב) is not reproduced.
-* **3ב, 3יא, 3יב, 3טו, 24(3).** Lateness runs from proper filing and never amounts to approval.
+* **3ב, 3יא, 3יב, 3טו, 24(3).** Lateness runs from proper filing and never amounts to approval. Months end on the matching day, or on the last day of a shorter month (`month-end.facts`).
 * **3י, 3יד, 15א(ה), 19–24.** One definition of a permit in force joins the ordinary term, renewal, objection, transition and old law, less revocation. Revocation takes effect only if an officer in office acted after a hearing and an opportunity to cure.
 * **5, 6, 10–14א, 16ג.** Rules bind only if signed in office with the required approvals and consultation. Their content is external.
 * **14ב–14טו.** Nominal sums before the yearly update of 14ט.
