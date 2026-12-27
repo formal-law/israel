@@ -1,0 +1,176 @@
+{
+  "parts": [
+    "base",
+    "contract",
+    "terms",
+    "disclose",
+    "exec",
+    "supply",
+    "insolv",
+    "offender",
+    "defects",
+    "freeze",
+    "misuse",
+    "misback",
+    "missing",
+    "mandate",
+    "charges",
+    "access",
+    "excess",
+    "conduct",
+    "related"
+  ],
+  "assemblies": {
+    "base": {
+      "books": [
+        "base.law"
+      ],
+      "record": "base.cases.law",
+      "contract": "base.contract"
+    },
+    "contract": {
+      "books": [
+        "contract-deps.law",
+        "contract.law"
+      ],
+      "record": "contract.cases.law",
+      "contract": "contract.contract"
+    },
+    "terms": {
+      "books": [
+        "terms-deps.law",
+        "terms.law"
+      ],
+      "record": "terms.cases.law",
+      "contract": "terms.contract"
+    },
+    "disclose": {
+      "books": [
+        "disclose-deps.law",
+        "disclose.law"
+      ],
+      "record": "disclose.cases.law",
+      "contract": "disclose.contract"
+    },
+    "exec": {
+      "books": [
+        "exec-deps.law",
+        "exec.law"
+      ],
+      "record": "exec.cases.law",
+      "contract": "exec.contract"
+    },
+    "supply": {
+      "books": [
+        "supply-deps.law",
+        "supply.law"
+      ],
+      "record": "supply.cases.law",
+      "contract": "supply.contract"
+    },
+    "insolv": {
+      "books": [
+        "insolv-deps.law",
+        "insolv.law"
+      ],
+      "record": "insolv.cases.law",
+      "contract": "insolv.contract"
+    },
+    "offender": {
+      "books": [
+        "offender-deps.law",
+        "offender.law"
+      ],
+      "record": "offender.cases.law",
+      "contract": "offender.contract"
+    },
+    "defects": {
+      "books": [
+        "defects-deps.law",
+        "defects.law"
+      ],
+      "record": "defects.cases.law",
+      "contract": "defects.contract"
+    },
+    "freeze": {
+      "books": [
+        "freeze-deps.law",
+        "freeze.law"
+      ],
+      "record": "freeze.cases.law",
+      "contract": "freeze.contract"
+    },
+    "misuse": {
+      "books": [
+        "misuse-deps.law",
+        "misuse.law"
+      ],
+      "record": "misuse.cases.law",
+      "contract": "misuse.contract"
+    },
+    "misback": {
+      "books": [
+        "misback-deps.law",
+        "misback.law"
+      ],
+      "record": "misback.cases.law",
+      "contract": "misback.contract"
+    },
+    "missing": {
+      "books": [
+        "missing-deps.law",
+        "missing.law"
+      ],
+      "record": "missing.cases.law",
+      "contract": "missing.contract"
+    },
+    "mandate": {
+      "books": [
+        "mandate-deps.law",
+        "mandate.law"
+      ],
+      "record": "mandate.cases.law",
+      "contract": "mandate.contract"
+    },
+    "charges": {
+      "books": [
+        "charges-deps.law",
+        "charges.law"
+      ],
+      "record": "charges.cases.law",
+      "contract": "charges.contract"
+    },
+    "access": {
+      "books": [
+        "access-deps.law",
+        "access.law"
+      ],
+      "record": "access.cases.law",
+      "contract": "access.contract"
+    },
+    "excess": {
+      "books": [
+        "excess-deps.law",
+        "excess.law"
+      ],
+      "record": "excess.cases.law",
+      "contract": "excess.contract"
+    },
+    "conduct": {
+      "books": [
+        "conduct-deps.law",
+        "conduct.law"
+      ],
+      "record": "conduct.cases.law",
+      "contract": "conduct.contract"
+    },
+    "related": {
+      "books": [
+        "related-deps.law",
+        "related.law"
+      ],
+      "record": "related.cases.law",
+      "contract": "related.contract"
+    }
+  }
+}

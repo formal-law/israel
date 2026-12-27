@@ -1,0 +1,6 @@
+define case1()
+  under "התניה על זכויות הלקוח" if across some record (תניה_חסרת_תוקף(@נ1)) and across some record (not (תניה_חסרת_תוקף(@נ1)))
+define case2()
+  under "התניה על זכויות הלקוח (2)" if תניה_מותרת(@נ2)
+define case3()
+  under "התניה על זכויות הלקוח (3)" if תניה_חסרת_תוקף(@נ3) and תניה_חסרת_תוקף(@נ4)
