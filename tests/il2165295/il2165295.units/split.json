@@ -1,0 +1,95 @@
+{
+  "parts": [
+    "calendar",
+    "base",
+    "ctrl",
+    "lic",
+    "serv",
+    "xfer",
+    "src",
+    "sanc",
+    "misc",
+    "trans"
+  ],
+  "assemblies": {
+    "calendar": {
+      "books": [
+        "calendar.law"
+      ],
+      "record": "calendar.cases.law",
+      "contract": "calendar.contract"
+    },
+    "base": {
+      "books": [
+        "base-deps.law",
+        "base.law"
+      ],
+      "record": "base.cases.law",
+      "contract": "base.contract"
+    },
+    "ctrl": {
+      "books": [
+        "ctrl-deps.law",
+        "ctrl.law"
+      ],
+      "record": "ctrl.cases.law",
+      "contract": "ctrl.contract"
+    },
+    "lic": {
+      "books": [
+        "lic-deps.law",
+        "lic.law"
+      ],
+      "record": "lic.cases.law",
+      "contract": "lic.contract"
+    },
+    "serv": {
+      "books": [
+        "serv-deps.law",
+        "serv.law"
+      ],
+      "record": "serv.cases.law",
+      "contract": "serv.contract"
+    },
+    "xfer": {
+      "books": [
+        "xfer-deps.law",
+        "xfer.law"
+      ],
+      "record": "xfer.cases.law",
+      "contract": "xfer.contract"
+    },
+    "src": {
+      "books": [
+        "src-deps.law",
+        "src.law"
+      ],
+      "record": "src.cases.law",
+      "contract": "src.contract"
+    },
+    "sanc": {
+      "books": [
+        "sanc-deps.law",
+        "sanc.law"
+      ],
+      "record": "sanc.cases.law",
+      "contract": "sanc.contract"
+    },
+    "misc": {
+      "books": [
+        "misc-deps.law",
+        "misc.law"
+      ],
+      "record": "misc.cases.law",
+      "contract": "misc.contract"
+    },
+    "trans": {
+      "books": [
+        "trans-deps.law",
+        "trans.law"
+      ],
+      "record": "trans.cases.law",
+      "contract": "trans.contract"
+    }
+  }
+}

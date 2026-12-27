@@ -1,0 +1,3 @@
+book il2165295.units/xfer-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2165295.units/xfer.law lexicon ../../../hereby/lexicons/he.txt
+record conflict.law lexicon ../../../hereby/lexicons/he.txt

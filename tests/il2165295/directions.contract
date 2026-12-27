@@ -1,0 +1,8 @@
+define case1()
+  under "A direction binds only the regulator's own bodies, and a body added by order needs a law named in the first schedule" if הוראה_חלה(@הור1,@בנק_א,@20240101) and not הוראה_חלה(@הור1,@מבטחת,@20240101)
+define case2()
+  under "A direction binds only the regulator's own bodies, and a body added by order needs a law named in the first schedule (2)" if not (הוראה_חלה(@הור2,@קרן,@20240101))
+define case3()
+  under "A direction binds only the regulator's own bodies, and a body added by order needs a law named in the first schedule (3)" if הוראה_חלה(@הור3,@מידעון,@20240101) and not הוראה_חלה(@הור3,@מידעון,@20240601)
+define case4()
+  under "A direction binds only the regulator's own bodies, and a body added by order needs a law named in the first schedule (4)" if חסר_פרסום_הוראה(@הור3)

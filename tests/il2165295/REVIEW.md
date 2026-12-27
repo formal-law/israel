@@ -1,18 +1,42 @@
-# Financial information service
-Gazette pages checked: 3570 cover, p916 adoption line, p945 §§76–77 via full issue text and rendered p945, https://olaw.org.il/laws/law-3570.pdf . The six changes start 26 January 2027. Preserve the pre-effective provisions in the reading, including both bureaus. The scan in §76(4) prints ללשכת where §50(א) in the consolidation has לשכת. Read the removal as identifying that same business bureau as in the other five changes. §77 exceptions affect only the principal credit data act. Issue 3510 §55 inner §5 earlier changes to §§41 and 82 cross-checked against the shared transcription. Pinned line comparison matched. §§72–75,77,78א identify receiving statutes. §76 retains printed מז despite editorial מז1 suggestion. Earlier incorporations and delegated instruments remain outside this publication.
- 
-Expected results before implementation
-* A qualifying transfer is tied to the same recipient and customer. A different recipient with no undertaking cannot receive representative data. Unknown authority stays unresolved.
-* Crossing 20 percent includes the linked holder. Day 30 is timely after emergency suspension. The fifth counted daily request can attract a fee, the fourth and a live interaction cannot.
-* A payment company with exactly ten million monthly volume has a fifty thousand base. An exempt account blocks access. An owner can revoke a joint mandate. A nonowner of another account cannot.
-* The business bureau exits the approval branch on 26 January 2027. A payment company enters the basket regime on 1 June 2026.
+# Financial Information Service Law, 2021
 
-https://fs.knesset.gov.il/25/law/25_lsr_14253576.pdf
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-[Pinned mirror](https://he.wikisource.org/w/index.php?oldid=3038378), CC BY-SA 4.0. Current first reading only.
+## Sources
 
-Gazette pages checked: 2933 pp328–329 §§72–78 (issue text, https://olaw.org.il/laws/law-2933.pdf). The original §75 adds מז1. The mirror's §78א identifies a later incorporation. Read the activity restriction with the portfolio statute's permitted activities. Correction publication history remains open.
+* Consolidated text: https://he.wikisource.org/w/index.php?oldid=3038378 (CC BY-SA 4.0). Latest amendment: https://fs.knesset.gov.il/25/law/25_lsr_14253576.pdf
+* Checked by the first reader, not repeated here: SH 3570 cover, p. 916 (adoption) and p. 945 (§§76–77), https://olaw.org.il/laws/law-3570.pdf . Amendment 4 takes the business information bureau out of §§1, 2(ב), 13, 50, 51 and schedule six. It starts six months after publication, on 26 January 2027. The exceptions in its §77 concern only the credit data law. The scan of §76(4) prints ללשכת where the consolidation of §50(א) has לשכת. The removal is read as naming the same bureau.
+* SH 2933 pp. 328–329 (§§72–78), https://olaw.org.il/laws/law-2933.pdf . The original §75 adds item מז1, while §76 prints מז, which is kept. SH 3510 §55 was compared for the earlier changes to §§41 and 82.
+* The notes of the consolidation record orders that postponed two dates: bank securities baskets to 15 September 2023 and larger or multi-signature corporate accounts to 14 April 2024. The rules use these dates. The orders themselves were not checked in this pass.
+* Later incorporations, delegated instruments and the history of corrections remain open. Schedules one and ten are empty.
 
-One observation set per dated case. Role keys associate a provider, customer, receiving entity or source with an operation, account, basket or single transfer. Dates use YYYYMMDD. Measured windows and durations come from evidence, including ten-minute clustering, annual averages and the prior-account joint status. Apply the pinned §79 postponement annotations to the bank securities basket and larger or multisignature corporate accounts in the rules. Use 14 April 2025 for expiry by the later anniversary and 31 March 2026 for the new source delays. Reporting modeled as five June cycles starting in 2023. Delegated thresholds, appointed bodies (empty schedules 1 and 10), professional status, reasonable conduct, agency findings, individual procedure and listed violation observations remain open. Treat amount bands by offender capacity for a single proceeding. The source-specific doubling test isolates that branch from unrelated open approval and service evidence.
+## How to supply records
 
-All 16 contracts verified. Changing the fifth request threshold to strictly above five failed Fee in the temporary copy.
+* The law is split into parts. Each `.facts` file names the part it loads. `base` holds standing, licences, control and office.
+* Dates are year, month, day. An end date is the first day on which the state no longer holds. The exceptions are the last day of access, of an authorisation, of a deadline and of the need for data (`יום_אחרון_שנדרש`): these are the last day included.
+* A closed relation is a complete list. Regulations, orders and exemptions are closed too: what is not listed was not made. Evaluations by a regulator or court are open.
+* A licence, approval, suspension or revocation takes effect as recorded. Whether it was lawful is asked separately (`הופסק_כדין`).
+* The seventh business day after a given day comes from an outside calendar. `חסר_יום_עסקים` reports a missing one.
+* Requests for one customer within ten minutes are recorded as one cluster. Holdings are in hundredths of a percent, volumes in millions of shekels.
+* A sanction record says which schedule item the act matches. The breach itself is examined in the other parts.
+
+## Reading by section
+
+* §§1–3: service means collection through the interface. Access with the customer's credentials is governed by §§60 and 81. A bank with a licence from the Authority but no approval is not authorised.
+* §§4–8, 13–20: the approval needs only §4(א)(3). Suspension on the spot needs a hearing within 30 days. A repair order holds back measures until its deadline. §20 duties run from the event until the report.
+* §§9–12: no permit is needed after a transfer by operation of law. A sale order by the chairman needs reasons and a hearing.
+* §§21–28, 38: each act is tested against a written agreement, its chosen uses and sources. Withdrawal by the customer starts the two-day notice and the deletion period. Secrecy outlives the agreement.
+* §§29–37: the recipient's standing is tested on the day of transfer. A contract signed after day 30 does not excuse a financial body from deletion. Exactly 20 percent makes a related party.
+* §§39–48, 65(א), 79(ב): source type, basket and account type each have their own first day. Any current owner may revoke.
+* §§49–58: base amounts, doubling, committee ceilings and fines. Fines are in tenths of the Penal Law §61(א)(4) fine. The credential offence and item 21 start on 14 April 2025.
+* §§59, 61–78א, 82–83: defects, powers, who makes which order with whose consent, first directions, reports.
+
+Left to outside evidence: procedures of the securities, banking and other laws applied by reference, contents of regulations, and the proviso in §28(א) that a narrowed agreement must still allow the service. The six commercial matters of §33 are listed, but its general duty to disclose every material detail is not tested.
+
+## Questions for review
+
+1. §13(א) and the definition of the provider's regulator: a credit licensee that is also a payment company. For approval both regulators fit the words, while its supervision belongs to the Authority alone. The draft follows the words. `roles.facts`.
+2. §41(ד)(1) with §79(ב)(5ב): a payment company first licensed in 2025. The draft gives it three years as a new source, beyond 1 June 2026. The other reading applies the general date to everyone who existed on it. `small.facts`.
+3. §7(ג): the chairman orders a defect repaired by a date. The draft bars revocation for a defect until then. The words may leave the Authority free to act at once. `revoke.facts`.
+4. §29(ג)(4): the body contracts with the customer on day 31. The draft treats the deletion as late. Another reading lets the contract cure it. `transfer.facts`.
+5. §§2 and 81(ב): an applicant uses customers' credentials during transition. The draft sees no unlicensed service, because collection is defined through the interface. On a wider reading the transition clause lifts only §60. `practice.facts`, `veteran.facts`.
