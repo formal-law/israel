@@ -8,7 +8,7 @@
 
 Edit tests/ID/STEM.units/PART.law, then run this. It joins the parts in the order
 of split.json into the draft rules.law and records the new digests. An extract is a
-book that is not itself a part. With --sync each extract keeps its names, drops the
+book named PART-deps.law or similar that is not itself a part. With --sync each extract keeps its names, drops the
 ones that are gone, adds whatever its assembly needs from the other parts and takes
 the current wording from the rules. Run tools/test.py --draft ID afterwards.
 
@@ -104,7 +104,7 @@ def main():
         done = set()
         for case in sorted(split["assemblies"].values(), key=lambda case: sum(name not in parts for name in case["books"])):
             for name in case["books"]:
-                if name not in parts and name not in done:
+                if name.endswith(("deps.law", "dependencies.law")) and name not in parts and name not in done:
                     own = "".join((units / book).read_text() for book in case["books"] if book != name)
                     (units / name).write_text(extract(joined.decode(), own, (units / name).read_text()))
                     done.add(name)
