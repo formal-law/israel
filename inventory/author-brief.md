@@ -80,6 +80,9 @@ lists item by item unless a rule depends on the item. Say in `REVIEW.md` what is
   unchanged to the top, and add `סוג ימים = 7, 14` with the periods you use. Then `חלפו_יותר_מ(@14,א,ב)` and
   `חלפו_חודשים(@12,א,ב)`. A literal argument needs `@`. In a comparison write the number bare. The calendar costs
   heads for every pair of days, so leave it out when whole years suffice. Only if order within a day matters use moments with a day for each.
+  A period of N months written as plain arithmetic breaks at New Year, since 20251015 + 300 is no date. Use
+  `חלפו_חודשים`, or test both forms: within three months is `ת <= א + 300 או (א + 8000 <= ת וגם ת <= א + 9100)`.
+  Include a record that crosses New Year.
 
 ## Records
 
@@ -88,6 +91,9 @@ Write `tests/ID/NAME.facts`. Run `python3 -B tools/cases.py LAW tests/ID/NAME.fa
 
 `cases.py` checks what the questions reach. `test.py` adds up the whole law, so it can hit a limit where `cases.py`
 passed. `python3 -B tools/estimate.py ID NAME` shows each total against its limit and the costliest rules.
+Rerun `cases.py` on every facts file you edit, since `test.py` reads what `cases.py` wrote. A number or date passed as an
+argument is written `@20260101`, in rules and in questions. In rules prefer comparing the date inside the definition,
+because a record that lacks that exact date is refused.
 
 ```text
 ## Only the timely request binds the office
