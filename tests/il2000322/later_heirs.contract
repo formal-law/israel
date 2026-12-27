@@ -1,0 +1,8 @@
+define case1()
+  under "Only one later heir at a time and none after disqualification" if not (זוכה_לפי_הוראה(@א,@שלישי,@20250201) or זוכה_לפי_הוראה(@א,@רביעי,@20250201))
+define case2()
+  under "Only one later heir at a time and none after disqualification (2)" if זוכה_לפי_הוראה(@א,@שלישי,@20250301) and not זוכה_לפי_הוראה(@א,@רביעי,@20250301)
+define case3()
+  under "Only one later heir at a time and none after disqualification (3)" if זוכה_לפי_הוראה(@א,@רביעי,@20250401) and not זוכה_לפי_הוראה(@א,@שלישי,@20250401)
+define case4()
+  under "Only one later heir at a time and none after disqualification (4)" if not (זוכה_לפי_הוראה(@א,@רביעי,@20250501))

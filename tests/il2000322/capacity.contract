@@ -1,0 +1,8 @@
+define case1()
+  under "A 17-year-old makes one will abroad and one at home after moving" if דין_הכשרות_לצוות(@צ,@חוץ) and דין_הכשרות_לצוות(@בית,@ישראל)
+define case2()
+  under "A 17-year-old makes one will abroad and one at home after moving (2)" if not (צוואה_בת_תוקף(@בית,@20250110))
+define case3()
+  under "A 17-year-old makes one will abroad and one at home after moving (3)" if צוואה_בת_תוקף(@צ,@20250110) or חסר_כשרות_לפי_דין_המושב(@צ,@חוץ)
+define case4()
+  under "A 17-year-old makes one will abroad and one at home after moving (4)" if not (צוואה_בת_תוקף(@צ,@20250110) and חסר_כשרות_לפי_דין_המושב(@צ,@חוץ))

@@ -1,0 +1,6 @@
+define case1()
+  under "The father is disqualified, then the only remaining sibling is disqualified" if שיעור_בן_הזוג(@ע,@דינה,@חצי,@20250101) and יורש_על_פי_דין(@ע,@אב,@20250101)
+define case2()
+  under "The father is disqualified, then the only remaining sibling is disqualified (2)" if שיעור_בן_הזוג(@ע,@דינה,@שני_שלישים,@20250201) and יורש_על_פי_דין(@ע,@אח,@20250201) and not יורש_על_פי_דין(@ע,@אב,@20250201)
+define case3()
+  under "The father is disqualified, then the only remaining sibling is disqualified (3)" if שיעור_בן_הזוג(@ע,@דינה,@הכול,@20250301) and not שיעור_בן_הזוג(@ע,@דינה,@חצי,@20250301) and not יורש_על_פי_דין(@ע,@אח,@20250301)

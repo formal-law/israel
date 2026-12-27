@@ -1,0 +1,8 @@
+define case1()
+  under "Creditors invited and all disclosed debts settled. Only the son knew of another debt" if הוזמנו_וסולקו_הידועים(@עא,@20230601) and אחראי_לחוב(@ח1,@בן,@מה_שקיבל,@20230601) and not אחראי_לחוב(@ח1,@בת,@מה_שקיבל,@20230601)
+define case2()
+  under "Creditors invited and all disclosed debts settled. Only the son knew of another debt (2)" if not (רשאי_לדרוש_השתתפות(@ח1,@בן,@בת))
+define case3()
+  under "Another debt known personally to both, the daughter has paid exactly her ceiling or one shekel less" if not (רשאי_לדרוש_השתתפות(@ח2,@בן,@בת) and שילם_לנושה(@ח2,@בת,@100))
+define case4()
+  under "Another debt known personally to both, the daughter has paid exactly her ceiling or one shekel less (2)" if רשאי_לדרוש_השתתפות(@ח2,@בן,@בת) or שילם_לנושה(@ח2,@בת,@100)

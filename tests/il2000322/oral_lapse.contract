@@ -1,0 +1,8 @@
+define case1()
+  under "An oral will expressly revokes an older will and contradicts its provision" if צוואה_בת_תוקף(@חדשה,@20241201) and בוטלה_צוואה(@צ,@20241201) and נדחית_מפני_חדשה(@ישנה,@20241201)
+define case2()
+  under "An oral will expressly revokes an older will and contradicts its provision (2)" if פקעה_צוואה_בעל_פה(@חדשה,@20241202) and not בוטלה_צוואה(@צ,@20241202)
+define case3()
+  under "An oral will expressly revokes an older will and contradicts its provision (3)" if not (נדחית_מפני_חדשה(@ישנה,@20241202))
+define case4()
+  under "An oral will expressly revokes an older will and contradicts its provision (4)" if זוכה_לפי_הוראה(@ישנה,@בת,@20250110) and not זוכה_לפי_הוראה(@חד,@יוסי,@20250110)
