@@ -42,10 +42,13 @@ old structure cannot carry the distinction. Do not polish wording.
    When the text deems an event ("silence is a refusal"), every deadline, appeal and sanction that starts from the
    real event also starts from the deemed one: read the derived concept there, not the recorded fact. A definition
    that opens with "in this chapter" must not reach rules of another chapter.
+   Test a follow-up act against the state in force that day, not the original term: an ended term cannot be extended.
 5. **Missing evidence decided silently.** Who, what and when are usually closed registers. Evaluations are open.
    A measured number is a **closed** input with `הנחה` at most one value per object and act, plus a separate **open**
    finding (“over the limit though unmeasured”) read only when no number is recorded. Another person's number
    must not reopen the first one's answer. Never put `הנחה` over an open input: each unlisted cell becomes an unknown.
+   A sum over a missing amount is 0, which can grant a full benefit in silence. Compare multiplied totals instead of an
+   average that may not be whole, or let a "missing value" finding cover every amount the result uses, the spouse's too.
 6. **An exception attached to one ground** while other grounds escape it, or an exception wider than its words.
 7. **Authority.** Test whether the office was held when the act was done. Earlier valid acts survive a change of
    holder. Permission, the act itself and its effect are three different things.
