@@ -1,0 +1,8 @@
+define case1()
+  under "At exactly eighteen months the old decision stands outside the new route" if קבלה_בזמן(@א,@שניים,@36,@2024022101) and not תחולת_תיקון_עשרים_וארבע(@א,@2024022101)
+define case2()
+  under "A pending reduction is an independent ground and changes the regulatory minimum" if תלויה_בערב_התחילה(@ב) and תחולת_תיקון_עשרים_וארבע(@ב,@2024022100)
+define case3()
+  under "A pending reduction is an independent ground and changes the regulatory minimum (2)" if תום_תקופה_מזערית_בתקנות(@תקנות,@ב,@20240731,@2024022099) and not תום_תקופה_מזערית_בתקנות(@תקנות,@ב,@20240731,@2024022100)
+define case4()
+  under "A pending reduction is an independent ground and changes the regulatory minimum (3)" if תום_תקופה_מזערית_בתקנות(@תקנות,@ב,@20250131,@2024022101)

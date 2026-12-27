@@ -1,0 +1,6 @@
+define case1()
+  under "The family sequence precedes heirs unless a designated beneficiary takes" if מקבל_בפטירה(@דן,@לי) and not מקבל_בפטירה(@גיל,@לי) and not מקבל_בפטירה(@רון,@לי)
+define case2()
+  under "Defective records for one worker require action only on that permit share" if לבטל_ולהפחית_מכסה(@דן,@לי,@20240131) and not לבטל_ולהפחית_מכסה(@דן,@יאן,@20240131)
+define case3()
+  under "Defective records for one worker require action only on that permit share (2)" if not לבטל_ולהפחית_מכסה(@דן,@לי,@20240201) and איסור_הגדלה_בשנה_הראשונה(@דן,@20250131)

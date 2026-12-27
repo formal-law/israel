@@ -1,0 +1,6 @@
+define case1()
+  under "Objections to decisions made before commencement" if רשאי_להשיג(@לי,@א,@אחד,@2024022100) and not תחולת_תיקון_עשרים_וארבע(@א,@2024022100)
+define case2()
+  under "Objections to decisions made before commencement (2)" if תחולת_תיקון_עשרים_וארבע(@א,@2024022102) and not תחולת_תיקון_עשרים_וארבע(@ב,@2024022202)
+define case3()
+  under "Objections to decisions made before commencement (3)" if not (רשאי_להשיג(@לי,@ב,@שניים,@2024022202))

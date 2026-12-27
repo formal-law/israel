@@ -1,0 +1,8 @@
+define case1()
+  under "The same official owes two distinct year-end reports" if נותר_שלב_בדוח(@דן,@זכויות,@2024,@שר,@2024123199) and not נותר_שלב_בדוח(@דן,@פנים,@2024,@שר,@2024123199)
+define case2()
+  under "Publication and submission to the committee survive handover independently" if נותר_שלב_בדוח(@גיל,@פנים,@2024,@ועדה,@2025040199) and not נותר_שלב_בדוח(@גיל,@פנים,@2024,@פרסום,@2025040199)
+define case3()
+  under "Publication and submission to the committee survive handover independently (2)" if not חלף_מועד_אפריל(@גיל,@פנים,@2024,@2025040199) and חלף_מועד_אפריל(@גיל,@פנים,@2024,@2025040200)
+define case4()
+  under "Publication and submission to the committee survive handover independently (3)" if not (חלף_מועד_אפריל(@גיל,@פנים,@2024,@2025040201))
