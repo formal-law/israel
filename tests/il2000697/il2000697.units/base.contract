@@ -1,0 +1,8 @@
+define case1()
+  under "An act belongs to whoever held the office that day, and a delegate cannot make regulations" if פעל(@שר_האוצר,@מ1) and not פעל(@שר_האוצר,@מ2)
+define case2()
+  under "A delegation survives a change of minister until it is revoked" if פעל(@שר_האוצר,@מ3)
+define case3()
+  under "A delegation survives a change of minister until it is revoked (2)" if not (פעל(@שר_האוצר,@מ4) or פעל(@שר_האוצר,@תקנות1))
+define case4()
+  under "An updated amount replaces the printed one only in its own year" if המעשה_עובר_סף(@בטלות_חוזה_מדינה,@מ5) and not המעשה_עובר_סף(@בטלות_חוזה_מדינה,@מ1)

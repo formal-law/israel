@@ -1,0 +1,8 @@
+define case1()
+  under "A freeze ends with the year and spares whoever relied on an approval before the decision" if חיקוק_מוקפא(@חיק,@20261231) and not חיקוק_מוקפא(@חיק,@20270101)
+define case2()
+  under "A freeze ends with the year and spares whoever relied on an approval before the decision (2)" if אין_עילת_תביעה(@תב1,@משה) and not אין_עילת_תביעה(@תב2,@רבקה)
+define case3()
+  under "When the Knesset refuses, the government must transfer money with committee approval" if חייבת_הממשלה_להעביר(@הק2,@20260801)
+define case4()
+  under "The updated plan is due on June 1" if איחור_בתכנית_מעודכנת(@2026,@20260602) and not איחור_בתכנית_מעודכנת(@2026,@20260601)

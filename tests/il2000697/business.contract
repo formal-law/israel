@@ -1,0 +1,8 @@
+define case1()
+  under "The five percent gap of a business enterprise is measured in cash and carried from year to year" if הפרש_מעל_5_אחוזים(@דואר,@20260301) and not הפרש_מעל_5_אחוזים(@דואר,@20260201)
+define case2()
+  under "Services supplied are receipts of the year though no cash came in" if הוצאות_מעל_תקבולי_הסעיף(@דואר,@2025) and not הוצאות_מעל_תקבולי_הסעיף(@דואר,@2026)
+define case3()
+  under "Quarterly update: missing after October 1 unless approved on the minister's proposal" if חסר_עדכון_רבעוני(@20251101) and not חסר_עדכון_רבעוני(@20261001)
+define case4()
+  under "Quarterly update: missing after October 1 unless approved on the minister's proposal (2)" if not (חסר_בחוק_התקציב(@2023,@תקציב_רגיל))

@@ -1,0 +1,8 @@
+define case1()
+  under "Without an approved budget a corporation spends one twelfth a month, on old items only" if הוצאת_ביניים_מותרת(@ה1) and הוצאה_ללא_תקציב(@ה2)
+define case2()
+  under "Without an approved budget a corporation spends one twelfth a month, on old items only (2)" if not (הוצאת_ביניים_מותרת(@ה3))
+define case3()
+  under "Without an approved budget a corporation spends one twelfth a month, on old items only (3)" if איחור_בהגשת_תקציב(@רשות,@2026)
+define case4()
+  under "The approval counts only with every other approval the law requires" if התקציב_מאושר(@רשות,@2026,@20260315) and not התקציב_מאושר(@רשות,@2026,@20260301)

@@ -1,0 +1,6 @@
+define case1()
+  under "Fifty percent or fifty million, whichever is lower, and a declared security situation" if טעון_אישור_ועדת_הבטחון(@ש2) and not טעון_אישור_ועדת_הבטחון(@ש1)
+define case2()
+  under "The notice is due by the nearest of the four dates" if איחור_בהודעת_בטחון(@ש1,@20260702) and not איחור_בהודעת_בטחון(@ש1,@20260701)
+define case3()
+  under "The notice is due by the nearest of the four dates (2)" if not (חייב_הודעת_בטחון(@ש1,@20260702))

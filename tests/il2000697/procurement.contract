@@ -1,0 +1,4 @@
+define case1()
+  under "After forty million has left the special programmes every further transfer needs approval, given also by silence" if טעון_אישור_ועדת_הבטחון(@ש2) and not טעון_אישור_ועדת_הבטחון(@ש1)
+define case2()
+  under "After forty million has left the special programmes every further transfer needs approval, given also by silence (2)" if שינוי_בטחוני_כדין(@ש2) and not שינוי_בטחוני_כדין(@ש3)

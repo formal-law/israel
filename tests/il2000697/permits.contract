@@ -1,0 +1,4 @@
+define case1()
+  under "The permit's ceiling counts all credit taken under it" if אשראי_אסור(@א2) and not אשראי_אסור(@א1)
+define case2()
+  under "A project of three years with an outside party needs both ministers" if מיזם_אסור(@מ1) and not מיזם_אסור(@מ2)

@@ -1,0 +1,6 @@
+define case1()
+  under "Commitments from last year's surplus stop at 85 percent" if התחייבות_המשכית_מותרת(@מ1) and not התחייבות_המשכית_מותרת(@מ2)
+define case2()
+  under "December is reported by the last day of January" if איחור_בגילוי(@20251231,@דיווח_לוועדת_הכספים,@20260201) and not איחור_בגילוי(@20251231,@דיווח_לוועדת_הכספים,@20260131)
+define case3()
+  under "December is reported by the last day of January (2)" if חייב_בגילוי(@20251231,@פרסום_באתר_האוצר,@20260131) and not חייב_בגילוי(@20251231,@פרסום_באתר_האוצר,@20260201)

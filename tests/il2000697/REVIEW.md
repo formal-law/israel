@@ -1,9 +1,15 @@
-First reading [pinned text](https://he.wikisource.org/w/index.php?oldid=3079811), CC BY-SA 4.0. [Gazette](https://fs.knesset.gov.il/25/law/25_lsr_12846775.pdf).
+Foundations of the Budget Law, 1985
+
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
+
+## Sources
+
+[pinned text](https://he.wikisource.org/w/index.php?oldid=3079811), CC BY-SA 4.0. [Gazette](https://fs.knesset.gov.il/25/law/25_lsr_12846775.pdf).
 Gazette pages checked: SH 3512 pp.454–455, March 31, 2026. [Printed issue](https://olaw.org.il/laws/law-3512.pdf) and official PDF browser text. Compared the rendered p.455 amendment 60 (§2 adding §12ג) and §3 commencement. Enacted March 30 in the sitting begun March 29. Applies from January 1, 2026. The campaign started February 28. The base in the separate general reserve programme comes from §23(a)(2) of the deficit law. §23(a)(3) is not the appropriation cross-reference.
 The pinned statute has no separate schedule. Its references to schedules of other laws remain external. Repeals retained. Restored the scrambled §3א(י)(3) cross-reference to (ט)(2) and (3) per the immediately preceding education exceptions. Kept the permanent and temporary §40א formulas distinct.
-Expect exactly NIS 28 billion to fail. A higher direct amount suffices only with the required activity, restricted purpose, consultation and both findings for this allocation. Do not import 2025 committee approvals into 2026. An unrelated consultation or contract cannot satisfy another proposal. Missing evidence stays open. Ordinary §11 transfer triggers require both thresholds. Business expenditure increases and ordinary defence use alternative triggers. A state contract missing budget authority fails strictly above NIS 960,000, subject to exemptions. Test temporary worker day 120, local credit exceptions, development liens and recovery windows separately.
-One proposal identifies a single allocation, transfer, agreement or action in a fiscal year. A programme identifies an appropriation line within its budget section. Actors include institutions and officeholders in dated roles, with payor, contractor and supplier bound per transaction. Values are NIS, integer days or months as named, rates in basis points. Net ratios and direct aggregate spending come from the corresponding accounts. Thresholds use the printed values before discretionary or quarterly updates unless the record supplies updated assessments. Specific approvals, index calculations, external eligibility, administrative findings and delegated rules are evidence. This first reading does not reconstruct historical nested amendments or compute the budget.
-## Earlier publication gaps
+
+### Earlier publication gaps
+
 All 63 snapshot links are type 2, including latest bill 1056942. No non-bill links. The 62 earlier publications below remain separate history work. Of these, 13 series 6075 metadata gaps were resolved by the pinned Bill, LawBinding and DocumentBill records in israel/inventory/run/notes/missing-receipts.json. The act page and amendment binding pages are distinct. Bills 153723 and 417273 each have four bindings. These historic document links are not independently scan-verified.
 | Date | Type | LawID | Series | Issue | Act page | Evidence |
 |---|---|---|---|---|---|---|
@@ -70,7 +76,46 @@ All 63 snapshot links are type 2, including latest bill 1056942. No non-bill lin
 | 2024-08-14 | 2 | 2167975 | 6071 | 3287 | 1430 | Earlier bill receipt. |
 | 2025-03-24 | 2 | 2224907 | 6071 | 3381 | 358 | Earlier bill receipt. |
 
-## Verification and scope
-Draft check passed with 38 named contracts. Temporary copies only. Admitting exactly 28 billion under §12ג failed strictDirect. Removing the §27 signature link failed wrongSigner. The missing test checks equivalence to an open consultation on the same transaction across both possibilities. The synthetic credit ledger explicitly excludes other rates for the selected transaction and self-holdings to keep the possible-world enumeration bounded. The §44 ratios use the audited denominator with deficit coverage excluded and property tax discounts excluded for ordinary accumulated and current deficit. The special numerator excludes development funds. An approval date uses YYYYMMDD. Historical windows apply to their dated records only.
+## How to supply records
 
-This is an initial section-level reading. §§49א, 49ב and 51 are repealed and impose no conditions alongside §§49 and 50. Detailed administrative procedures, special programme classifications, discretionary adjustments, exact computed monetary caps, audits and rolling accounting balances still require the named underlying facts. The tests exercise selected outcomes, not every subparagraph. No claim of exhaustive financial or historical reconstruction.
+- Every decision, approval, notice, payment, contract and commitment is a separate named act (מעשה) with a day, an amount where the law counts one, and the person or body that did it. Office is recorded by start and end dates, so authority is tested on the day of the act. An accompanying approval, consent, consultation or notice is its own act, linked to the act it serves.
+- Registers (acts, dates, amounts, office holders, classes of bodies) are closed: what is not recorded did not happen. Evaluations ("special reasons", "knowingly", "material defect", "sale of shares requires it") are open and leave the answer open until someone decides them.
+- Amounts are whole shekels. Rates are hundredths of a percent. A measured number has at most one value. Where a missing audited report would otherwise hide a condition (§45ב), an open finding takes its place.
+- Commencement of amendment 31 is supplied as a date, because the text does not print it. Dates used for it in the test files are invented.
+- A corporation's budget year is supplied by its first day. A continuing-budget month is identified by its last day.
+- Dates of 21 working days are supplied, because the calendar has no holidays.
+- §40א figures belong to the binding plan. After an update under §40א(ט), record the updated figures.
+
+## Reading by section
+
+- §§1–13: transfers, commitments, staffing caps and quarterly updates are computed from rows and acts. Limits printed in the law are compared with the updated amount when an update is recorded. §12ג and the related security provisions apply from January 1, 2026. Exactly 28 billion does not suffice.
+- §§14, 20, 49א, 49ב, 51: repealed. They support no duty or power.
+- §21: government participation, control and ministerial determinations carry dates. Bank of Israel, local authorities and government companies stay out of paragraph (1) of "corporation".
+- §22: until approval, spending in each calendar month is limited to one twelfth of the last approved budget and to items it contained. An order under §22(ה) replaces that rule. Another rule in the corporation's own law displaces §22(ג)–(ה).
+- §§25–26: deductions are cumulative and stop at the excess. National Insurance benefits are outside stopping work and deductions.
+- §§27, 43: "above" is strict. A contract above the higher sum is void when any one of the required conditions is missing.
+- §28א: only paragraph (1) corporations, without National Insurance. A postponement beyond May 31 gives nothing after that day. The duty to submit survives the due date.
+- §29: an agreement is void only for the contrary benefit, so each benefit is recorded separately.
+- §29א: the examination starts after the hearing period and lasts up to four months unless an extension is justified.
+- §31ד: use, transfer, charge and attachment of development money are tested against the named work and the amount transferred for it.
+- §§31ה–31יג: periods run from the later of approval and appointment of the accountant. The special account is available once.
+- §31יד: thirty days include the opening day. A proposal submitted within them adds up to thirty days from its submission.
+- §31טז(ח): the exemption requires full payment of both wages and pensions.
+- §§32–33ג: security forces must report under §33א(ז), but §33א(ה) and (ו) do not reach them.
+- §§34–39: status as an employee and responsibility for the field are tested on the day of the act. Under §36 either proof is enough. Under §47(ה)(1) lack of knowledge must be joined by a role that did not require knowing.
+- §40א: the permanent 99, 98 and 98 percent and the temporary formula for the plan tabled with the 2022 budget are separate. A balancing act must remove the excess the measure causes, or cover its whole effect when the plan already exceeds the limit. New revenue does not balance new expenditure.
+- §41: a freeze ends with the fiscal year. Action under an approval before the Knesset's decision is protected.
+- §43א: thirty days without payment precede set-off. Collection as a tax has no such wait.
+- §§44–47: control starts at exactly half. Ratios are computed from the last audited report. A permit ceiling counts all credit taken under it.
+- §§47א–47ד: surplus commitments stop at 85 percent. Publication is due on the last day of the next month and remains due afterwards.
+- §49: reports are due by June 30. §50: a delegate may give administrative directions but not regulations.
+
+Not modelled: content of rules, orders and forms made by ministers, procedure in the disciplinary tribunal, geographic measurement of the nine kilometre line, and the amounts in other statutes. They enter as recorded facts. Situations in one test file share one world.
+
+## Questions for review
+
+1. §11: two transfers in one year each stay below the approval threshold but together pass it. The draft tests each transfer alone, in contrast to §19(ה1), which counts from the start of the year. The acts of transfer with their dates show it.
+2. §22(ד): a corporation without an approved budget spends nothing in January and two twelfths in February. The draft forbids the second twelfth, because the limit is "each month". Another reading carries the unused twelfth forward. The dated payments show it.
+3. §12ג: a security allocation is made without the committee notice that §12(א) requires. The draft does not require it, because §12ג is silent. The notice record shows it.
+4. §34(ב): an employee approves an unlawful act without knowing it is unlawful. The draft finds an offence, because "knowingly" appears only in §34(א). The record of approval and the finding on knowledge show it.
+5. §43(ב): the expenditure was budgeted but the authority to commit was not. The draft treats the contract as void when either is missing. The two budget records show it.

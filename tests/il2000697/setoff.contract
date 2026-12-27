@@ -1,0 +1,4 @@
+define case1()
+  under "Set-off waits thirty days after the notice, collection as a tax does not" if קיזוז_מותר(@ק2) and not קיזוז_מותר(@ק1)
+define case2()
+  under "Set-off waits thirty days after the notice, collection as a tax does not (2)" if גבייה_מותרת(@ג1)

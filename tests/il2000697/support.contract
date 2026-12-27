@@ -1,0 +1,6 @@
+define case1()
+  under "Two ministries: the last fifth waits for the certificate of the larger section" if תשלום_תמיכה_כדין(@ש1) and not תשלום_תמיכה_כדין(@ש2)
+define case2()
+  under "Two ministries: the last fifth waits for the certificate of the larger section (2)" if תשלום_תמיכה_כדין(@ש3)
+define case3()
+  under "Two ministries: the last fifth waits for the certificate of the larger section (3)" if not (מעל_תקרת_90(@במה,@2026))

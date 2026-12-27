@@ -1,0 +1,6 @@
+define case1()
+  under "Exactly 28 billion is not above 28 billion" if הקצאה_כדין(@הק2) and not הקצאה_כדין(@הק1)
+define case2()
+  under "Additional activity adds its own direct cost, and an unmeasured total stays open" if עלו_ההוצאות_על_28_מיליארד(@ממ3)
+define case3()
+  under "Additional activity adds its own direct cost, and an unmeasured total stays open (2)" if across some record (עלו_ההוצאות_על_28_מיליארד(@ממ4)) and across some record (not (עלו_ההוצאות_על_28_מיליארד(@ממ4)))

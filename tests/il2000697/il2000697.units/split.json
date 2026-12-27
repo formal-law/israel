@@ -1,0 +1,194 @@
+{
+  "parts": [
+    "calendar",
+    "base",
+    "bodies",
+    "budget",
+    "support",
+    "changes",
+    "special",
+    "defence",
+    "corp",
+    "reports",
+    "wages",
+    "dev",
+    "recov",
+    "distress",
+    "info",
+    "discipline",
+    "legis",
+    "contracts",
+    "credit",
+    "cont",
+    "loans"
+  ],
+  "assemblies": {
+    "calendar": {
+      "books": [
+        "calendar.law"
+      ],
+      "record": "calendar.cases.law",
+      "contract": "calendar.contract"
+    },
+    "base": {
+      "books": [
+        "base-deps.law",
+        "base.law"
+      ],
+      "record": "base.cases.law",
+      "contract": "base.contract"
+    },
+    "bodies": {
+      "books": [
+        "bodies-deps.law",
+        "bodies.law"
+      ],
+      "record": "bodies.cases.law",
+      "contract": "bodies.contract"
+    },
+    "budget": {
+      "books": [
+        "budget-deps.law",
+        "budget.law"
+      ],
+      "record": "budget.cases.law",
+      "contract": "budget.contract"
+    },
+    "support": {
+      "books": [
+        "support-deps.law",
+        "support.law"
+      ],
+      "record": "support.cases.law",
+      "contract": "support.contract"
+    },
+    "changes": {
+      "books": [
+        "changes-deps.law",
+        "changes.law"
+      ],
+      "record": "changes.cases.law",
+      "contract": "changes.contract"
+    },
+    "special": {
+      "books": [
+        "special-deps.law",
+        "special.law"
+      ],
+      "record": "special.cases.law",
+      "contract": "special.contract"
+    },
+    "defence": {
+      "books": [
+        "defence-deps.law",
+        "defence.law"
+      ],
+      "record": "defence.cases.law",
+      "contract": "defence.contract"
+    },
+    "corp": {
+      "books": [
+        "corp-deps.law",
+        "corp.law"
+      ],
+      "record": "corp.cases.law",
+      "contract": "corp.contract"
+    },
+    "reports": {
+      "books": [
+        "reports-deps.law",
+        "reports.law"
+      ],
+      "record": "reports.cases.law",
+      "contract": "reports.contract"
+    },
+    "wages": {
+      "books": [
+        "wages-deps.law",
+        "wages.law"
+      ],
+      "record": "wages.cases.law",
+      "contract": "wages.contract"
+    },
+    "dev": {
+      "books": [
+        "dev-deps.law",
+        "dev.law"
+      ],
+      "record": "dev.cases.law",
+      "contract": "dev.contract"
+    },
+    "recov": {
+      "books": [
+        "recov-deps.law",
+        "recov.law"
+      ],
+      "record": "recov.cases.law",
+      "contract": "recov.contract"
+    },
+    "distress": {
+      "books": [
+        "distress-deps.law",
+        "distress.law"
+      ],
+      "record": "distress.cases.law",
+      "contract": "distress.contract"
+    },
+    "info": {
+      "books": [
+        "info-deps.law",
+        "info.law"
+      ],
+      "record": "info.cases.law",
+      "contract": "info.contract"
+    },
+    "discipline": {
+      "books": [
+        "discipline-deps.law",
+        "discipline.law"
+      ],
+      "record": "discipline.cases.law",
+      "contract": "discipline.contract"
+    },
+    "legis": {
+      "books": [
+        "legis-deps.law",
+        "legis.law"
+      ],
+      "record": "legis.cases.law",
+      "contract": "legis.contract"
+    },
+    "contracts": {
+      "books": [
+        "contracts-deps.law",
+        "contracts.law"
+      ],
+      "record": "contracts.cases.law",
+      "contract": "contracts.contract"
+    },
+    "credit": {
+      "books": [
+        "credit-deps.law",
+        "credit.law"
+      ],
+      "record": "credit.cases.law",
+      "contract": "credit.contract"
+    },
+    "cont": {
+      "books": [
+        "cont-deps.law",
+        "cont.law"
+      ],
+      "record": "cont.cases.law",
+      "contract": "cont.contract"
+    },
+    "loans": {
+      "books": [
+        "loans-deps.law",
+        "loans.law"
+      ],
+      "record": "loans.cases.law",
+      "contract": "loans.contract"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+define case1()
+  under "The examination lasts four months from the end of the hearing, across the new year" if מעבר_לתשלום_המותר(@ת1,@נ1) and not מעבר_לתשלום_המותר(@ת2,@נ1)
+define case2()
+  under "Attachment of a budget allotment is never possible, assignment only under prior regulations" if הכבדה_אסורה(@ע1) and not הכבדה_אסורה(@ה1)
+define case3()
+  under "A health corporation needs both ministers" if not (תאגיד_בריאות_רשאי_לפעול(@קרן,@20261015))

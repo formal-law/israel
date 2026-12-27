@@ -1,0 +1,3 @@
+book il2000697.units/bodies-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000697.units/bodies.law lexicon ../../../hereby/lexicons/he.txt
+record bodies.law lexicon ../../../hereby/lexicons/he.txt

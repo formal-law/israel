@@ -1,0 +1,5 @@
+# slice il2000697.slices.json calendar
+## Thirty days and whole months are counted by the calendar, across the new year
+סוג תאריך = 20251231, 20260130, 20260131, 20251015, 20260115
+? yes: חלפו_יותר_מ(@30,@20251231,@20260131) and not חלפו_יותר_מ(@30,@20251231,@20260130)
+? yes: חלפו_חודשים(@3,@20251015,@20260115)

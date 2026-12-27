@@ -1,0 +1,6 @@
+define case1()
+  under "In a business enterprise either the amount or the share calls for prior approval" if טעון_אישור_מוקדם(@ה1) and not טעון_אישור_מוקדם(@ה2)
+define case2()
+  under "The general reserve may not feed a business enterprise, and the notice is due by November 30" if מקור_הרזרבה_תקין(@ר2) and not מקור_הרזרבה_תקין(@ר1)
+define case3()
+  under "The general reserve may not feed a business enterprise, and the notice is due by November 30 (2)" if שינוי_כדין(@ר2) and not שינוי_כדין(@ר3)

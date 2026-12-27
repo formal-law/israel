@@ -1,0 +1,8 @@
+define case1()
+  under "Prior approval needs both the amount and the share to be passed" if טעון_אישור_מוקדם(@ה2) and not טעון_אישור_מוקדם(@ה1)
+define case2()
+  under "Prior approval needs both the amount and the share to be passed (2)" if שינוי_כדין(@ה1) and not שינוי_כדין(@ה2)
+define case3()
+  under "A missing original amount leaves the need for approval open" if across some record (טעון_אישור_מוקדם(@ה3)) and across some record (not (טעון_אישור_מוקדם(@ה3)))
+define case4()
+  under "A missing original amount leaves the need for approval open (2)" if טעון_אישור_מוקדם(@ה3) or not עולה_על_השיעור_ללא_מדידה(@ה3,@פ3)

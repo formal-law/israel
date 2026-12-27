@@ -1,0 +1,6 @@
+define case1()
+  under "An unbudgeted state contract above 960,000 is void, unless it is one of the section 6(c) commitments" if חוזה_מדינה_בטל(@ח2) and not חוזה_מדינה_בטל(@ח1)
+define case2()
+  under "An unbudgeted state contract above 960,000 is void, unless it is one of the section 6(c) commitments (2)" if not (חוזה_מדינה_בטל(@ח3))
+define case3()
+  under "An unbudgeted state contract above 960,000 is void, unless it is one of the section 6(c) commitments (3)" if חסרה_הצהרה_בחוזה_מדינה(@ח1)

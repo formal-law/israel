@@ -1,0 +1,6 @@
+define case1()
+  under "A benefit outside the civil service norm is void unless approved beforehand" if ההסכם_בטל(@ש1) and not ההסכם_בטל(@ש2)
+define case2()
+  under "A benefit outside the civil service norm is void unless approved beforehand (2)" if across some record (ההסכם_בטל(@ש3)) and across some record (not (ההסכם_בטל(@ש3)))
+define case3()
+  under "The reduction equals what was paid because of the breach" if הפחתת_שכר_כדין(@ה1) and not הפחתת_שכר_כדין(@ה2)

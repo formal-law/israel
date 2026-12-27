@@ -1,0 +1,4 @@
+define case1()
+  under "Thirty days and whole months are counted by the calendar, across the new year" if חלפו_יותר_מ(@30,@20251231,@20260131) and not חלפו_יותר_מ(@30,@20251231,@20260130)
+define case2()
+  under "Thirty days and whole months are counted by the calendar, across the new year (2)" if חלפו_חודשים(@3,@20251015,@20260115)
