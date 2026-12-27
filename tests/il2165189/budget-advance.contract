@@ -1,0 +1,4 @@
+define case1()
+  under "An advance lowers the half share but never the yearly minimum of five hundred million" if העברה_באיחור(@2026,@20270101)
+define case2()
+  under "An advance lowers the half share but never the yearly minimum of five hundred million (2)" if not (העברה_באיחור(@2027,@20280101))

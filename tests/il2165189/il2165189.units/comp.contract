@@ -1,0 +1,4 @@
+define case1()
+  under "The chair needs both ministers and five years of practice, and each exposed body gets its own hearing" if חבר_כשיר_בוועדת_פיצויים(@דן,@עורך_דין_יושב_ראש,@20250201) and not חבר_כשיר_בוועדת_פיצויים(@גל,@עורך_דין_יושב_ראש,@20250201)
+define case2()
+  under "The chair needs both ministers and five years of practice, and each exposed body gets its own hearing (2)" if חייבת_ועדת_הפיצויים_להודיע(@המדינה,@תביעה1,@20250201) and not חייבת_ועדת_הפיצויים_להודיע(@ועדה1,@תביעה1,@20250201)

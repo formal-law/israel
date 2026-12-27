@@ -1,0 +1,4 @@
+define case1()
+  under "Immunity for damage follows silence and the chair's approval, not a council permission" if רשאית_לבצע_במקום_גוף_התשתית(@נתע,@ב1,@20250201) and אין_עילה_נגד_החברה(@ב1)
+define case2()
+  under "Immunity for damage follows silence and the chair's approval, not a council permission (2)" if רשאית_לבצע_במקום_גוף_התשתית(@נתע,@ב2,@20250201) and not אין_עילה_נגד_החברה(@ב2)

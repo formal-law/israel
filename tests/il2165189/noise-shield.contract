@@ -1,0 +1,2 @@
+define case1()
+  under "Shielding that removes 25 decibels raises the night limit from 70 to 75, not to 95" if רעש_בלתי_סביר(@ע1,@בית) and not רעש_בלתי_סביר(@ע1,@בית2)

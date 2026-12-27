@@ -1,0 +1,210 @@
+{
+  "parts": [
+    "cal",
+    "base",
+    "auth",
+    "council",
+    "mgmt",
+    "budget",
+    "better",
+    "vest",
+    "transit",
+    "levy",
+    "collect",
+    "dev",
+    "comp",
+    "coord",
+    "clear",
+    "permits",
+    "orders",
+    "noise",
+    "panel",
+    "misc"
+  ],
+  "assemblies": {
+    "cal": {
+      "books": [
+        "cal.law"
+      ],
+      "record": "cal.cases.law",
+      "contract": "cal.contract"
+    },
+    "base": {
+      "books": [
+        "cal.law",
+        "base.law"
+      ],
+      "record": "base.cases.law",
+      "contract": "base.contract"
+    },
+    "auth": {
+      "books": [
+        "cal.law",
+        "base.law",
+        "auth.law"
+      ],
+      "record": "auth.cases.law",
+      "contract": "auth.contract"
+    },
+    "council": {
+      "books": [
+        "cal.law",
+        "base.law",
+        "council.law"
+      ],
+      "record": "council.cases.law",
+      "contract": "council.contract"
+    },
+    "mgmt": {
+      "books": [
+        "cal.law",
+        "base.law",
+        "mgmt.law"
+      ],
+      "record": "mgmt.cases.law",
+      "contract": "mgmt.contract"
+    },
+    "budget": {
+      "books": [
+        "cal.law",
+        "base.law",
+        "budget.law"
+      ],
+      "record": "budget.cases.law",
+      "contract": "budget.contract"
+    },
+    "better": {
+      "books": [
+        "cal.law",
+        "base.law",
+        "better.law"
+      ],
+      "record": "better.cases.law",
+      "contract": "better.contract"
+    },
+    "vest": {
+      "books": [
+        "cal.law",
+        "base.law",
+        "vest-deps.law",
+        "vest.law"
+      ],
+      "record": "vest.cases.law",
+      "contract": "vest.contract"
+    },
+    "transit": {
+      "books": [
+        "cal.law",
+        "base.law",
+        "transit-deps.law",
+        "transit.law"
+      ],
+      "record": "transit.cases.law",
+      "contract": "transit.contract"
+    },
+    "levy": {
+      "books": [
+        "cal.law",
+        "base.law",
+        "levy-deps.law",
+        "levy.law"
+      ],
+      "record": "levy.cases.law",
+      "contract": "levy.contract"
+    },
+    "collect": {
+      "books": [
+        "cal.law",
+        "base.law",
+        "collect.law"
+      ],
+      "record": "collect.cases.law",
+      "contract": "collect.contract"
+    },
+    "dev": {
+      "books": [
+        "cal.law",
+        "base.law",
+        "dev-deps.law",
+        "dev.law"
+      ],
+      "record": "dev.cases.law",
+      "contract": "dev.contract"
+    },
+    "comp": {
+      "books": [
+        "cal.law",
+        "base.law",
+        "comp.law"
+      ],
+      "record": "comp.cases.law",
+      "contract": "comp.contract"
+    },
+    "coord": {
+      "books": [
+        "cal.law",
+        "base.law",
+        "coord.law"
+      ],
+      "record": "coord.cases.law",
+      "contract": "coord.contract"
+    },
+    "clear": {
+      "books": [
+        "cal.law",
+        "base.law",
+        "clear.law"
+      ],
+      "record": "clear.cases.law",
+      "contract": "clear.contract"
+    },
+    "permits": {
+      "books": [
+        "cal.law",
+        "base.law",
+        "permits-deps.law",
+        "permits.law"
+      ],
+      "record": "permits.cases.law",
+      "contract": "permits.contract"
+    },
+    "orders": {
+      "books": [
+        "cal.law",
+        "base.law",
+        "orders.law"
+      ],
+      "record": "orders.cases.law",
+      "contract": "orders.contract"
+    },
+    "noise": {
+      "books": [
+        "cal.law",
+        "base.law",
+        "noise.law"
+      ],
+      "record": "noise.cases.law",
+      "contract": "noise.contract"
+    },
+    "panel": {
+      "books": [
+        "cal.law",
+        "base.law",
+        "panel-deps.law",
+        "panel.law"
+      ],
+      "record": "panel.cases.law",
+      "contract": "panel.contract"
+    },
+    "misc": {
+      "books": [
+        "cal.law",
+        "base.law",
+        "misc-deps.law",
+        "misc.law"
+      ],
+      "record": "misc.cases.law",
+      "contract": "misc.contract"
+    }
+  }
+}

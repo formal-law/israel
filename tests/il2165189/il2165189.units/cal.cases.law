@@ -1,0 +1,11 @@
+# Written by tools/cases.py from cal.facts. Change that file.
+סוג מספר_יום = 45658, 45679, 45680
+סוג שנה = 2025
+סוג תאריך = 20250101, 20250122, 20250123
+
+# לוח השנה
+כן מספרו_בלוח(20250101,45658)
+כן מספרו_בלוח(20250122,45679)
+כן מספרו_בלוח(20250123,45680)
+
+# The last day of a counted period is still in time

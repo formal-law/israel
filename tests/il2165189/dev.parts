@@ -1,0 +1,5 @@
+book il2165189.units/cal.law lexicon ../../../hereby/lexicons/he.txt
+book il2165189.units/base.law lexicon ../../../hereby/lexicons/he.txt
+book il2165189.units/dev-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2165189.units/dev.law lexicon ../../../hereby/lexicons/he.txt
+record dev.law lexicon ../../../hereby/lexicons/he.txt

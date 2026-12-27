@@ -1,0 +1,5 @@
+book il2165189.units/cal.law lexicon ../../../hereby/lexicons/he.txt
+book il2165189.units/base.law lexicon ../../../hereby/lexicons/he.txt
+book il2165189.units/transit-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2165189.units/transit.law lexicon ../../../hereby/lexicons/he.txt
+record transit.law lexicon ../../../hereby/lexicons/he.txt

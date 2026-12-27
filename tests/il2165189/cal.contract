@@ -1,0 +1,2 @@
+define case1()
+  under "The last day of a counted period is still in time" if חלפו_יותר_מ(@21,@20250101,@20250123) and not חלפו_יותר_מ(@21,@20250101,@20250122)

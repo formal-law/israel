@@ -1,0 +1,8 @@
+define case1()
+  under "Seven idle years return the land against repayment, unless the owner waives in time" if not (חלפה_תקופת_הקירוי(@קרקע1,@20320101))
+define case2()
+  under "Seven idle years return the land against repayment, unless the owner waives in time (2)" if חייב_להודיע_על_חלוף_התקופה(@גל,@קרקע1,@20320102) and not חייב_להודיע_על_חלוף_התקופה(@דן,@קרקע1,@20320102)
+define case3()
+  under "Seven idle years return the land against repayment, unless the owner waives in time (3)" if השטח_חוזר_לבעל_הקרקע(@גל,@קרקע1,@20320401) and not השטח_חוזר_לבעל_הקרקע(@דן,@קרקע1,@20320401) and ויתר_או_לא_השיב(@דן,@קרקע1,@20320401)
+define case4()
+  under "Seven idle years return the land against repayment, unless the owner waives in time (4)" if חלפה_תקופת_הקירוי(@קרקע2,@20320402) and not חלפה_תקופת_הקירוי(@קרקע2,@20320401)

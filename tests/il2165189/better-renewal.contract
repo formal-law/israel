@@ -1,0 +1,8 @@
+define case1()
+  under "A municipal choice of 72 percent becomes 60 on an early application and 50 for a plan submitted before approval" if חובת_תשלום_כוללת(@ר1,@60) and סכום_מס(@ר1,@240) and not חובת_תשלום_כוללת(@ר1,@72)
+define case2()
+  under "A municipal choice of 72 percent becomes 60 on an early application and 50 for a plan submitted before approval (2)" if חובת_תשלום_כוללת(@ר2,@72) and not חובת_תשלום_כוללת(@ר2,@60)
+define case3()
+  under "A municipal choice of 72 percent becomes 60 on an early application and 50 for a plan submitted before approval (3)" if חובת_תשלום_כוללת(@ר3,@50) and סכום_מס(@ר3,@200) and סכום_היטל(@ר3,@400)
+define case4()
+  under "A municipal choice of 72 percent becomes 60 on an early application and 50 for a plan submitted before approval (4)" if חובת_תשלום_כוללת(@ר4,@50) and not חובת_תשלום_כוללת(@ר4,@25)

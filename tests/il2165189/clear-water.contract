@@ -1,0 +1,8 @@
+define case1()
+  under "Work in a well protection zone may start after silence or after the council overrides a refusal" if מותרת_פעולה_באזור_מגן(@נתע,@ב1,@20250216) and not מותרת_פעולה_באזור_מגן(@נתע,@ב1,@20250215)
+define case2()
+  under "Work in a well protection zone may start after silence or after the council overrides a refusal (2)" if מותרת_פעולה_באזור_מגן(@נתע,@ב2,@20250302) and not מותרת_פעולה_באזור_מגן(@נתע,@ב2,@20250301)
+define case3()
+  under "Work in a well protection zone may start after silence or after the council overrides a refusal (3)" if מותרת_פעולה_באזור_מגן(@נתע,@ב3,@20250216) and not מותרת_פעולה_באזור_מגן(@נתע,@ב3,@20250215)
+define case4()
+  under "Work in a well protection zone may start after silence or after the council overrides a refusal (4)" if סירוב_פגום(@ב3)

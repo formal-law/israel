@@ -1,0 +1,4 @@
+# slice il2165189.slices.json cal
+## The last day of a counted period is still in time
+סוג תאריך = 20250101, 20250122, 20250123
+? yes: חלפו_יותר_מ(@21,@20250101,@20250123) and not חלפו_יותר_מ(@21,@20250101,@20250122)

@@ -1,0 +1,4 @@
+book il2165189.units/cal.law lexicon ../../../hereby/lexicons/he.txt
+book il2165189.units/base.law lexicon ../../../hereby/lexicons/he.txt
+book il2165189.units/auth.law lexicon ../../../hereby/lexicons/he.txt
+record auth-deals.law lexicon ../../../hereby/lexicons/he.txt
