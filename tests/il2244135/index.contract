@@ -1,0 +1,8 @@
+define case1()
+  under "Different index bases and competent authorities" if בסיס_השוואת_מדד(@2027,@ינואר_הקודם) and not בסיס_השוואת_מדד(@2028,@ינואר_הקודם)
+define case2()
+  under "Different index bases and competent authorities (2)" if תקרה_שנתית(@2027021599,@5000) and תקרה_שנתית(@2027021600,@5100)
+define case3()
+  under "Different index bases and competent authorities (3)" if תקרה_שנתית(@2028021599,@5100) and תקרה_שנתית(@2028021600,@5200)
+define case4()
+  under "Different index bases and competent authorities (4)" if ממונה_ומוסמך_להתקין_תקנות(@משמר_הכנסת,@יור_הכנסת,@2026071000) and not ממונה_ומוסמך_להתקין_תקנות(@משמר_הכנסת,@ביטחון,@2026071000)

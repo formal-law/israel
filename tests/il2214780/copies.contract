@@ -1,0 +1,6 @@
+define case1()
+  under "Forwarding the record leaves the decision outstanding" if חובת_בית_המשפט(@א,@החלטה,@שבס,@0) and חובת_בית_המשפט(@א,@החלטה,@שבס,@1) and not חובת_בית_המשפט(@א,@החלטה,@שבס,@2)
+define case2()
+  under "Forwarding the record leaves the decision outstanding (2)" if חובת_העברה_לעצור(@א,@החלטה,@שבס,@רון,@2) and חובת_העברה_לעצור(@א,@החלטה,@שבס,@רון,@1440) and not חובת_העברה_לעצור(@א,@החלטה,@שבס,@רון,@1500)
+define case3()
+  under "Forwarding the record leaves the decision outstanding (3)" if מסירה_בגבול(@א,@פרוטוקול,@רון,@1440) and not מסירה_בגבול(@א,@החלטה,@רון,@1500) and not מסירה_בגבול(@א,@החלטה,@שי,@3)

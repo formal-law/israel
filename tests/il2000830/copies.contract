@@ -1,0 +1,8 @@
+define case1()
+  under "Separate decisions on the same day and a fifth anniversary" if להמציא_העתק(@ראשונה,@דן,@לשכת_בריאות,@2017011000) and להמציא_העתק(@ראשונה,@דן,@לשכת_בריאות,@2017011100) and not להמציא_העתק(@ראשונה,@דן,@לשכת_בריאות,@2017011200)
+define case2()
+  under "Separate decisions on the same day and a fifth anniversary (2)" if להמציא_העתק(@שנייה,@דן,@משטרה,@2017011100) and not להמציא_העתק(@שנייה,@דן,@משטרה,@2017011000) and להמציא_העתק(@שנייה,@דן,@לשכת_בריאות,@2017011200)
+define case3()
+  under "Separate decisions on the same day and a fifth anniversary (3)" if היועץ_רשאי_לבקש_חקירה_שנית(@ראשונה,@דן,@2022011050) and היועץ_רשאי_לבקש_חקירה_שנית(@שנייה,@דן,@2022011050)
+define case4()
+  under "Separate decisions on the same day and a fifth anniversary (4)" if not (היועץ_רשאי_לבקש_חקירה_שנית(@ראשונה,@דן,@2022011101))

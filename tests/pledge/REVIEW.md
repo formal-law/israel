@@ -1,4 +1,19 @@
-# חוק המשכון
+# Pledge Law §§1–27
+
+This first approximation retains the five printed states, earlier source notes and contracts. Only author checks were run for this revision. No lawyer has reviewed it. At revision `1a55bdb5` the refrigerator example helped separate the item, holder and beneficiary. The military rescue example informed the sequence of demand, performance and assessment.
+
+The account below preserves the earlier readings. In each edition §§1–8 distinguish the secured obligation, creation, competing claims and substitute property. Sections 9–16 follow compensation, use, redemption and recourse. Sections 17–23 distinguish available realization routes, exercise and liability. Sections 24–27 address the debtor definition, implementation and transition. Each case remains an assessment of one pledge on one asset. Parties may overlap. Closed lists assume complete evidence within that assessment, including same-day ordering and performance by the time in question.
+
+* [Substitution](substitution.facts) tracks two different §9 demands after loss. One remains outstanding after performance of the other. A payment to a stranger leaves the §10 claim unpaid. An action identifies a particular demand and the relevant compensation right or proceeds. Sequence within a day is supplied by a response to that demand. This record also ran on the original print.
+* [Notices](notices.facts) distinguishes steps, known recipients, future service and a completed realization. The §19 notice test below now admits same-day service only with proof of priority and sufficient lead time.
+* [Institutions](institutions.facts) keeps an earlier pledge and registration effective against a rival across the 2005, 2008 and 2017 changes. The institution’s self-help route turns on the assessment date. The original edition records keep the April and July fruit presumptions separate despite the October start. All 167 historical checks and 27 new checks passed in their respective editions.
+
+## Questions for review
+
+* §§10(b)–(c), 24. If a third party pledges an orchard and the creditor takes perishable fruit under presumed permission, does the owner alone receive compensation or can the principal claim it too? An express grant identifies the payee here. With only the presumption the model identifies a payee only for a single debtor. The generic payment duty remains. Check the reach of the extended debtor definition before allocating the amount.
+* §19(b). Can notice reach a known junior creditor early on the day of sale? The first step in [notices](notices.facts) accepts a proved reasonable interval. A separate-day requirement would bar it. Check how courts measure reasonable time and evidence of actual receipt. The distinction also matters for other advance notices.
+
+## Earlier reading preserved
 
 First reading of §§1–27. The base transcription uses the [Hebrew Wikisource
 consolidation](https://he.wikisource.org/w/index.php?oldid=3107985) and was

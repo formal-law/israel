@@ -1,0 +1,6 @@
+define case1()
+  under "Approval and consultation for the same text before enactment" if רשאי_להתקין(@סל,@2002010103) and not רשאי_להתקין(@סל,@2002010104)
+define case2()
+  under "Approval and consultation for the same text before enactment (2)" if סל_לעולה(@רות,@2002010103) and not סל_לעולה(@רות,@2002010104) and סל_לעולה(@דן,@2004010101)
+define case3()
+  under "Approval and consultation for the same text before enactment (3)" if סל_לעולה(@דן,@2002063099) and סל_לעולה(@דן,@2002070100)

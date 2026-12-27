@@ -1,0 +1,6 @@
+define case1()
+  under "An earlier owner exhausted all but 200 of the police dog’s annual limit" if תשלום_מוכח(@גל,@בנגי,@טיפול,@2026,@2026100102,@4800) and not תשלום_מוכח(@גל,@בנגי,@פוליסה,@2026,@2026100102,@500)
+define case2()
+  under "An earlier owner exhausted all but 200 of the police dog’s annual limit (2)" if החזר_מותר(@נטע,@בנגי,@פוליסה,@2026,@2026100102,@200) and not החזר_מותר(@נטע,@בנגי,@פוליסה,@2026,@2026100102,@201)
+define case3()
+  under "An earlier owner exhausted all but 200 of the police dog’s annual limit (3)" if החזר_מותר(@נטע,@בנגי,@פוליסה,@2026,@2026100200,@200) and not החזר_מותר(@נטע,@בנגי,@פוליסה,@2026,@2026100300,@1)

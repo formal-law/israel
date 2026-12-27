@@ -1,0 +1,6 @@
+define case1()
+  under "Prior custody without a warrant counts. Approval belongs to a specific request" if הארכה(@א,@45,@90) and not הארכה(@ג,@45,@91) and הארכה(@ב,@45,@91)
+define case2()
+  under "Prior custody without a warrant counts. Approval belongs to a specific request (2)" if הארכה(@ב,@44,@90) and not הארכה(@ג,@44,@90) and not הארכה(@ב,@46,@92)
+define case3()
+  under "Prior custody without a warrant counts. Approval belongs to a specific request (3)" if בתוספת(@ג) and not תום_חקירה(@ג)

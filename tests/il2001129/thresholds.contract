@@ -1,0 +1,6 @@
+define case1()
+  under "Equal and higher publications in alternative series. Vary components only above the floor" if יש_לעדכן(@א,@20040501) and not יש_לעדכן(@א,@20040701) and יש_לעדכן(@ב,@20040701)
+define case2()
+  under "Equal and higher publications in alternative series. Vary components only above the floor (2)" if not (יש_לעדכן(@א,@20050601) or יש_לעדכן(@א,@20050701) or יש_לעדכן(@א,@20061101) or יש_לעדכן(@א,@20051002))
+define case3()
+  under "Equal and higher publications in alternative series. Vary components only above the floor (3)" if יש_לעדכן(@א,@20051001) and ניתן_לשנות_רכיבים(@ב,@20040701,@105) and not ניתן_לשנות_רכיבים(@א,@20051001,@104)

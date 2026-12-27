@@ -1,0 +1,8 @@
+define case1()
+  under "Earlier dealing on notice day and later assignment" if not (עוולה(@ראשונה,@2017080702) or נותרו_תמלוגים_סבירים(@ראשונה,@דן,@רות,@2017080702))
+define case2()
+  under "Earlier dealing on notice day and later assignment (2)" if נותרו_תמלוגים_סבירים(@ראשונה,@דן,@רות,@2017080703) and נותרו_תמלוגים_סבירים(@ראשונה,@דן,@רות,@2017080800)
+define case3()
+  under "Earlier dealing on notice day and later assignment (3)" if בעלים(@שבב,@גל,@2017080705) and עוולה(@שנייה,@2017080705)
+define case4()
+  under "Earlier dealing on notice day and later assignment (4)" if not (נותרו_תמלוגים_סבירים(@ראשונה,@דן,@גל,@2017080800) or נותרו_תמלוגים_סבירים(@ראשונה,@דן,@רות,@2017080801))
