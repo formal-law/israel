@@ -1,0 +1,6 @@
+define case1()
+  under "The personal representative answers for an unassessed year only if death came within three years" if מסגו_חיוב_תשלום_ומעשים_במקום_המת(@בת,@אב,@2022) and not מסגו_חיוב_תשלום_ומעשים_במקום_המת(@בת,@סב,@2022)
+define case2()
+  under "A demanded list stays due until delivered, and is late after the day named in the notice" if מסגו_רשימה_חתומה_אמת_הכנסה_שם_מען(@סוכן,@חייב,@שכר,@2025,@20260331) and not מסגו_החלת_אי_מסירה(@סוכן,@חייב,@שכר,@2025,@20260331)
+define case3()
+  under "A demanded list stays due until delivered, and is late after the day named in the notice (2)" if מסגו_החלת_אי_מסירה(@סוכן,@חייב,@שכר,@2025,@20260401) and not מסגו_רשימה_חתומה_אמת_הכנסה_שם_מען(@סוכן,@חייב,@שכר,@2025,@20260410)

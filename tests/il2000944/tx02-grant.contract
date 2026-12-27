@@ -1,0 +1,4 @@
+define case1()
+  under "The lender's grant within a year of repayment counts only up to the loan" if מסאג_סכום_מענק(@דנה,@קרן,@מענק1,@הלוואה1,@2025,@300)
+define case2()
+  under "The lender's grant within a year of repayment counts only up to the loan (2)" if not (מסאג_מענק_מלווה(@דנה,@קרן,@מענק2,@הלוואה1,@2025))

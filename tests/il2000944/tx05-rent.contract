@@ -1,0 +1,8 @@
+define case1()
+  under "Rent from a former business asset is exempt at 35 per cent up to two per cent a year of use" if מסאו_שיעור_זכאות(@דנה,@חנות,@20)
+define case2()
+  under "Rent from a former business asset is exempt at 35 per cent up to two per cent a year of use (2)" if מסאו_שיעור_זכאות(@דנה,@מחסן,@70)
+define case3()
+  under "Rent from a former business asset is exempt at 35 per cent up to two per cent a year of use (3)" if מסאו_פטור_שכירות(@דנה,@שוכר,@שכירות1,@חנות,@2026,@6879)
+define case4()
+  under "Another pension is exempt at 35 per cent after retirement" if מסאו_סכום_פטור_קצבה_אחרת(@רון,@קצבה1,@2026,@350)

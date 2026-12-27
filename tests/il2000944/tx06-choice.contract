@@ -1,0 +1,6 @@
+define case1()
+  under "A resident entitled on two grounds gets no amount until choosing one" if מסאז_מסלול_אפשרי(@דנה,@שדרות,@2026,@מסאז_דרומי)
+define case2()
+  under "A resident entitled on two grounds gets no amount until choosing one (2)" if not (מסאז_מסלול_נבחר(@דנה,@שדרות,@2026,@מסאז_דרומי))
+define case3()
+  under "A resident entitled on two grounds gets no amount until choosing one (3)" if מסאז_זיכוי_סופי(@רון,@2026,@20000)

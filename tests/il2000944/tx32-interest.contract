@@ -1,0 +1,8 @@
+define case1()
+  under "Paying in the second month after the year end halves the interest" if מסדג_פטור_להקדמה(@דן,@חוב1,@100) and not מסדג_פטור_להקדמה(@דן,@חוב1,@50)
+define case2()
+  under "Paying in the second month after the year end halves the interest (2)" if מסדג_פטור_להקדמה(@רות,@חוב2,@50)
+define case3()
+  under "Paying in the second month after the year end halves the interest (3)" if מסדג_ריבית_ביום(@רות,@חוב2,@20260201) and not מסדג_ריבית_ביום(@רות,@חוב2,@20260202)
+define case4()
+  under "Paying in the second month after the year end halves the interest (4)" if not (מסדג_ריבית_ביום(@רות,@חוב2,@20251231))

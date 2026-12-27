@@ -1,0 +1,4 @@
+define case1()
+  under "A ten percent holder is taxed on a share of the undistributed passive profit" if מסבו_רווחים_שלא_שולמו(@אגם,@2025,@730)
+define case2()
+  under "A ten percent holder is taxed on a share of the undistributed passive profit (2)" if מסבו_סכום_רעיוני(@אגם,@דנה,@2025,@73)

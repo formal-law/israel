@@ -1,0 +1,2 @@
+define case1()
+  under "Restrictions wait a full year from the collection warrant" if מסדג_בקשת_הגבלה_לרשם(@דן,@חוב1,@20260901) and not מסדג_בקשת_הגבלה_לרשם(@דן,@חוב1,@20260831)

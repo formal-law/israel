@@ -1,0 +1,4 @@
+define case1()
+  under "Interest on undeposited withholding runs from the 14th of the month before" if מסדג_ריבית_ניכוי_מתחילה(@חברה,@ניכוי1,@20251214) and מסדג_ריבית_ניכוי_מסתיימת(@חברה,@ניכוי1,@20260316)
+define case2()
+  under "Interest on undeposited withholding runs from the 14th of the month before (2)" if not (מסדג_ריבית_ניכוי_מתחילה(@חברה,@ניכוי2,@20251214))

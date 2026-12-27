@@ -1,0 +1,6 @@
+define case1()
+  under "Excess expenses of an exempt body at ninety percent, not on payroll already taxed" if מסדב_שיעור_מקדמת_עודפות(@עמותה,@2026,@אירוח,@90)
+define case2()
+  under "Excess expenses of an exempt body at ninety percent, not on payroll already taxed (2)" if מסדב_שיעור_מקדמת_עודפות(@חנות,@2026,@אירוח,@45)
+define case3()
+  under "Excess expenses of an exempt body at ninety percent, not on payroll already taxed (3)" if not (מסדב_עודפת(@חנות,@2026,@שווירכב))

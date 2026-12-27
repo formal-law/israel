@@ -1,0 +1,6 @@
+define case1()
+  under "A past Israeli beneficiary blocks the foreign class only when a public beneficiary takes part" if מסבח_תושבי_חוץ(@רימון,@2026)
+define case2()
+  under "A past Israeli beneficiary blocks the foreign class only when a public beneficiary takes part (2)" if not (מסבח_תושבי_חוץ(@תאנה,@2026))
+define case3()
+  under "A past Israeli beneficiary blocks the foreign class only when a public beneficiary takes part (3)" if מסבח_תושבי_חוץ(@גפן,@2026)

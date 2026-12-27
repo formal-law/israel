@@ -1,0 +1,8 @@
+define case1()
+  under "Unkept books add ten percent and then twenty" if מסדג_תוספת_פנקסים(@דן,@2024,@10) and מסדג_תוספת_פנקסים(@דן,@2025,@20)
+define case2()
+  under "Unkept books add ten percent and then twenty (2)" if מסדג_הגדלת_מקדמות(@דן,@2026,@20) and not מסדג_הגדלת_מקדמות(@דן,@2026,@40)
+define case3()
+  under "Wrong set-off is fined threefold and unexcused non-withholding fifteen percent" if מסדג_קנס_פי_שלושה(@רות,@ניכוי1,@3000)
+define case4()
+  under "Wrong set-off is fined threefold and unexcused non-withholding fifteen percent (2)" if across some record (מסדג_קנס_אי_ניכוי(@חברה,@ניכוי2,@150)) and across some record (not (מסדג_קנס_אי_ניכוי(@חברה,@ניכוי2,@150)))

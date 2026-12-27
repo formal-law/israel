@@ -1,0 +1,6 @@
+define case1()
+  under "Six years from the first payment free the account, three suffice for study, and a repeated third closes it" if מסאה_משיכה_לעובד(@דנה,@משיכה1,@2025,@חשבון1)
+define case2()
+  under "Six years from the first payment free the account, three suffice for study, and a repeated third closes it (2)" if not (מסאה_משיכה_לעובד(@דנה,@משיכה2,@2025,@חשבון1))
+define case3()
+  under "Six years from the first payment free the account, three suffice for study, and a repeated third closes it (3)" if מסאה_מועד_תשלום_ראשון(@חשבון1,@20220101)

@@ -1,5 +1,6 @@
 {
   "parts": [
+    "cal",
     "tx01",
     "tx02",
     "tx03",
@@ -42,6 +43,13 @@
     "schedule"
   ],
   "assemblies": {
+    "cal": {
+      "books": [
+        "cal.law"
+      ],
+      "record": "cal.cases.law",
+      "contract": "cal.contract"
+    },
     "tx01": {
       "books": [
         "tx01.law"
@@ -51,6 +59,7 @@
     },
     "tx02": {
       "books": [
+        "cal.law",
         "tx02.law"
       ],
       "record": "tx02.cases.law",
@@ -58,6 +67,7 @@
     },
     "tx03": {
       "books": [
+        "cal.law",
         "tx03.law"
       ],
       "record": "tx03.cases.law",
@@ -65,6 +75,7 @@
     },
     "tx04": {
       "books": [
+        "cal.law",
         "tx04.law"
       ],
       "record": "tx04.cases.law",
@@ -72,6 +83,7 @@
     },
     "tx05": {
       "books": [
+        "cal.law",
         "tx05.law"
       ],
       "record": "tx05.cases.law",
@@ -79,6 +91,7 @@
     },
     "tx06": {
       "books": [
+        "cal.law",
         "tx06.law"
       ],
       "record": "tx06.cases.law",
@@ -86,6 +99,7 @@
     },
     "tx07": {
       "books": [
+        "cal.law",
         "tx07.law"
       ],
       "record": "tx07.cases.law",
@@ -93,6 +107,7 @@
     },
     "tx08": {
       "books": [
+        "cal.law",
         "tx08.law"
       ],
       "record": "tx08.cases.law",
@@ -100,6 +115,7 @@
     },
     "tx09": {
       "books": [
+        "cal.law",
         "tx09.law"
       ],
       "record": "tx09.cases.law",
@@ -114,6 +130,7 @@
     },
     "tx11": {
       "books": [
+        "cal.law",
         "tx11.law"
       ],
       "record": "tx11.cases.law",
@@ -170,6 +187,7 @@
     },
     "tx19": {
       "books": [
+        "cal.law",
         "tx19.law"
       ],
       "record": "tx19.cases.law",
@@ -177,6 +195,7 @@
     },
     "tx20": {
       "books": [
+        "cal.law",
         "tx20.law"
       ],
       "record": "tx20.cases.law",
@@ -184,6 +203,7 @@
     },
     "tx21": {
       "books": [
+        "cal.law",
         "tx21.law"
       ],
       "record": "tx21.cases.law",
@@ -191,6 +211,7 @@
     },
     "tx22": {
       "books": [
+        "cal.law",
         "tx22.law"
       ],
       "record": "tx22.cases.law",
@@ -198,6 +219,7 @@
     },
     "tx23": {
       "books": [
+        "cal.law",
         "tx23.law"
       ],
       "record": "tx23.cases.law",
@@ -205,6 +227,7 @@
     },
     "tx24": {
       "books": [
+        "cal.law",
         "tx24.law"
       ],
       "record": "tx24.cases.law",
@@ -212,6 +235,7 @@
     },
     "tx25": {
       "books": [
+        "cal.law",
         "tx25.law"
       ],
       "record": "tx25.cases.law",
@@ -219,6 +243,7 @@
     },
     "tx26c": {
       "books": [
+        "cal.law",
         "tx26c.law"
       ],
       "record": "tx26.cases.law",
@@ -226,6 +251,7 @@
     },
     "tx27": {
       "books": [
+        "cal.law",
         "tx27.law"
       ],
       "record": "tx27.cases.law",
@@ -233,6 +259,7 @@
     },
     "tx28": {
       "books": [
+        "cal.law",
         "tx28.law"
       ],
       "record": "tx28.cases.law",
@@ -240,6 +267,7 @@
     },
     "tx29": {
       "books": [
+        "cal.law",
         "tx29.law"
       ],
       "record": "tx29.cases.law",
@@ -247,6 +275,7 @@
     },
     "tx30": {
       "books": [
+        "cal.law",
         "tx30.law"
       ],
       "record": "tx30.cases.law",
@@ -254,6 +283,7 @@
     },
     "tx31c": {
       "books": [
+        "cal.law",
         "tx31c.law"
       ],
       "record": "tx31.cases.law",
@@ -261,6 +291,7 @@
     },
     "tx32": {
       "books": [
+        "cal.law",
         "tx32.law"
       ],
       "record": "tx32.cases.law",
@@ -268,6 +299,7 @@
     },
     "tx33": {
       "books": [
+        "cal.law",
         "tx33.law"
       ],
       "record": "tx33.cases.law",
@@ -275,6 +307,7 @@
     },
     "tx34": {
       "books": [
+        "cal.law",
         "tx34.law"
       ],
       "record": "tx34.cases.law",
@@ -282,6 +315,7 @@
     },
     "tx35": {
       "books": [
+        "cal.law",
         "tx35.law"
       ],
       "record": "tx35.cases.law",
@@ -289,6 +323,7 @@
     },
     "tx36": {
       "books": [
+        "cal.law",
         "tx36.law"
       ],
       "record": "tx36.cases.law",
@@ -320,6 +355,7 @@
     },
     "schedule": {
       "books": [
+        "cal.law",
         "schedule-deps.law",
         "schedule.law"
       ],

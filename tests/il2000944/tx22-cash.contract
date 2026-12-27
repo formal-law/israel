@@ -1,0 +1,8 @@
+define case1()
+  under "Cash-only exit works holder by holder, and one who kept shares through a relative spoils it" if מסגג_יציאה_מלאה(@מעבירה,@קולטת,@מיזוג)
+define case2()
+  under "Cash-only exit works holder by holder, and one who kept shares through a relative spoils it (2)" if across some record (מסגג_יציאה_מלאה(@מעבירה,@קולטת,@אחר)) and across some record (not (מסגג_יציאה_מלאה(@מעבירה,@קולטת,@אחר)))
+define case3()
+  under "Cash-only exit works holder by holder, and one who kept shares through a relative spoils it (3)" if מסגג_יציאה_מלאה(@מעבירה,@קולטת,@אחר) or מסגג_קיבל_בקולטת_עם_קרוביו(@רות,@אחר)
+define case4()
+  under "Earlier losses are set off from the tax year after the merger" if מסגג_אחרי_שנת_מיזוג(@מיזוג,@2025) and not מסגג_אחרי_שנת_מיזוג(@מיזוג,@2024)

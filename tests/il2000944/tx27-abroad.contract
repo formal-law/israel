@@ -1,0 +1,8 @@
+define case1()
+  under "Transfers abroad count together only inside twelve months, and bind that year and the next" if מסגח_העברה(@דן,@2025) and מסגח_העברה(@דן,@2026)
+define case2()
+  under "Transfers abroad count together only inside twelve months, and bind that year and the next (2)" if not מסגח_העברה(@רות,@2025) and not מסגח_העברה(@רות,@2026)
+define case3()
+  under "Notice of a new business is due on its first day and stays due until given" if מסגח_כתב_בו_ביום(@דן,@חנות,@20260301) and not מסגח_הודעת_עסק_באיחור(@דן,@חנות,@20260301)
+define case4()
+  under "Notice of a new business is due on its first day and stays due until given (2)" if not (מסגח_כתב_בו_ביום(@דן,@חנות,@20260310))

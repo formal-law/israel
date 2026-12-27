@@ -1,0 +1,4 @@
+define case1()
+  under "A second-degree student has four tax years, a researcher twelve up to the ceiling" if מסאה_סטודנט(@דנה,@אוניברסיטה,@מלגה1,@2026)
+define case2()
+  under "A second-degree student has four tax years, a researcher twelve up to the ceiling (2)" if not (מסאה_סטודנט(@רון,@אוניברסיטה,@מלגה2,@2026))

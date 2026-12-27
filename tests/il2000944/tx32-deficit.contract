@@ -1,0 +1,8 @@
+define case1()
+  under "A deficit above half the tax draws fifteen percent unless care is proved" if מסדג_קנס_גרעון(@דן,@שומה1,@מס,@15)
+define case2()
+  under "A deficit above half the tax draws fifteen percent unless care is proved (2)" if not (מסדג_קנס_גרעון(@רות,@שומה2,@מס,@15))
+define case3()
+  under "The surtax is tested apart only from 2029" if מסדג_גרעון(@שומה4,@תוספת_למס,@10000) and not מסדג_גרעון(@שומה3,@תוספת_למס,@10000)
+define case4()
+  under "The surtax is tested apart only from 2029 (2)" if across some record (מסדג_קנס_גרעון(@גל,@שומה4,@תוספת_למס,@15)) and across some record (not (מסדג_קנס_גרעון(@גל,@שומה4,@תוספת_למס,@15)))

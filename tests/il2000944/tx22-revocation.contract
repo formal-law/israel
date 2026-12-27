@@ -1,0 +1,6 @@
+define case1()
+  under "Benefits fall away on a notice within four years after the year of the report, for the party notified" if מסגג_ביטול_למפרע(@קולטת,@מיזוג,@2026) and not מסגג_ביטול_למפרע(@מעבירה,@מיזוג,@2026)
+define case2()
+  under "Benefits fall away on a notice within four years after the year of the report, for the party notified (2)" if מסגג_שומה_מתוקנת(@קולטת,@מיזוג,@2026,@שומה) and not מסגג_שומה_מתוקנת(@קולטת,@מיזוג,@2026,@איחור)
+define case3()
+  under "Benefits fall away on a notice within four years after the year of the report, for the party notified (3)" if מסגג_ערעור_נפרד(@קולטת,@מיזוג,@2026,@20320101) and not מסגג_ערעור_נפרד(@קולטת,@מיזוג,@2026,@20320301)

@@ -1,0 +1,6 @@
+define case1()
+  under "Three unrelated recipients in two years make a shelf plan" if מסגח_מודל(@מדף) and not מסגח_מודל(@פזור)
+define case2()
+  under "The position form is in time up to sixty days after the return" if מסגח_חסר_עמדה(@דן,@2025,@20260630) and not מסגח_חסר_עמדה(@דן,@2025,@20260629)
+define case3()
+  under "The position form is in time up to sixty days after the return (2)" if not (מסגח_חסר_עמדה(@רות,@2025,@20260630))

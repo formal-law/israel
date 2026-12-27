@@ -1,0 +1,4 @@
+define case1()
+  under "Seizing a car away from the debtor's yard needs notice and spares a disabled person's car" if מסדג_עיקול_רכב_מותר(@דן,@חוב1,@רכב1,@20260901)
+define case2()
+  under "Seizing a car away from the debtor's yard needs notice and spares a disabled person's car (2)" if not (מסדג_עיקול_רכב_מותר(@דן,@חוב1,@רכב2,@20260901))

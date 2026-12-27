@@ -1,0 +1,4 @@
+define case1()
+  under "Half of a receipt above the threshold may be forfeited, but not by a deputy" if מסדא_רשאי_לחלט(@פקיד,@קבלה1,@1000,@20250401)
+define case2()
+  under "Half of a receipt above the threshold may be forfeited, but not by a deputy (2)" if not (מסדא_רשאי_לחלט(@סגן,@קבלה1,@1000,@20250401))

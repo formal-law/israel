@@ -1,0 +1,6 @@
+define case1()
+  under "A first degree gives a point for three years after it ends, or after the internship if so chosen" if מסאי_מסלול_אקדמי(@דנה,@2026,@מסאי_ראשון,@2)
+define case2()
+  under "A first degree gives a point for three years after it ends, or after the internship if so chosen (2)" if not (מסאי_מסלול_אקדמי(@דנה,@2027,@מסאי_ראשון,@2))
+define case3()
+  under "A first degree gives a point for three years after it ends, or after the internship if so chosen (3)" if מסאי_מסלול_אקדמי(@רון,@2027,@מסאי_ראשון,@2)

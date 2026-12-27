@@ -1,0 +1,4 @@
+define case1()
+  under "A payment of unstated capacity goes to the oldest withholding debt in proportion" if מסדג_זקיפה(@תשלום1,@ניכוי_ישן,@מס_שבחוב,@400) and מסדג_זקיפה(@תשלום1,@ניכוי_ישן,@ריבית_שבחוב,@100)
+define case2()
+  under "A payment of unstated capacity goes to the oldest withholding debt in proportion (2)" if not (מסדג_חוב_ראשון_לזקיפה(@תשלום1,@חוב_נישום) or מסדג_חוב_ראשון_לזקיפה(@תשלום1,@ניכוי_חדש))

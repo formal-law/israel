@@ -1,0 +1,4 @@
+define case1()
+  under "Disability insurance is deductible to 3.5 per cent, less what the employer paid above four per cent" if מסאט_ניכוי_ביטוח_מותר(@דנה,@פוליסה1,@2025)
+define case2()
+  under "Disability insurance is deductible to 3.5 per cent, less what the employer paid above four per cent (2)" if not (מסאט_ניכוי_ביטוח_מותר(@רון,@פוליסה2,@2025))

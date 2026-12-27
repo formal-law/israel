@@ -1,0 +1,4 @@
+define case1()
+  under "The financial form is due by the day the return is filed and a company has no turnover exemption" if מסדו_חסר_טופס_6111(@חברה,@2025)
+define case2()
+  under "The financial form is due by the day the return is filed and a company has no turnover exemption (2)" if not (מסדו_חסר_טופס_6111(@עוסקת,@2025))

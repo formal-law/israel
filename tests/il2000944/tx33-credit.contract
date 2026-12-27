@@ -1,0 +1,6 @@
+define case1()
+  under "The credit is capped at the source's share of the tax and the rest carries five years" if מסדד_זיכוי(@דן,@עסק,@2023,@5000) and not מסדד_זיכוי(@דן,@עסק,@2023,@9000)
+define case2()
+  under "The credit is capped at the source's share of the tax and the rest carries five years (2)" if מסדד_עודף(@דן,@עסק,@2023,@4000)
+define case3()
+  under "The credit is capped at the source's share of the tax and the rest carries five years (3)" if מסדד_מותר_להפחית_עודף(@דן,@עסק,@2023,@עסק,@2028) and not מסדד_מותר_להפחית_עודף(@דן,@עסק,@2023,@עסק,@2029)

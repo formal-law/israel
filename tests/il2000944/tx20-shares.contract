@@ -1,0 +1,8 @@
+define case1()
+  under "Only a lightly taxed dividend of the last 24 months reduces the company's loss on the shares" if מסגא_דיבידנד_להפחתה(@אם,@בת,@מכירה,@מניות,@דיבגבול)
+define case2()
+  under "Only a lightly taxed dividend of the last 24 months reduces the company's loss on the shares (2)" if not (מסגא_דיבידנד_להפחתה(@אם,@בת,@מכירה,@מניות,@דיבישן) or מסגא_דיבידנד_להפחתה(@אם,@בת,@מכירה,@מניות,@דיבממוסה))
+define case3()
+  under "Distributable profits run from the year of purchase to the year before the sale" if מסגא_נכלל_בחלוקה(@בת,@מכירה,@רווחרכישה)
+define case4()
+  under "Distributable profits run from the year of purchase to the year before the sale (2)" if not (מסגא_נכלל_בחלוקה(@בת,@מכירה,@רווחמכירה) or מסגא_נכלל_בחלוקה(@בת,@מכירה,@רווחקודם))

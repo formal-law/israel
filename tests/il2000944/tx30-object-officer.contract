@@ -1,0 +1,4 @@
+define case1()
+  under "An officer who set the assessment may not hear the objection" if מסדא_דיון_פסול_בהשגה(@פקיד,@שומה1,@20270201)
+define case2()
+  under "An officer who set the assessment may not hear the objection (2)" if not (מסדא_דיון_פסול_בהשגה(@עמיתה,@שומה1,@20270201))

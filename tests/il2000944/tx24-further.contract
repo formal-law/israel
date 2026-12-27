@@ -1,0 +1,4 @@
+define case1()
+  under "A further change inside the required period is harmless only on a request made before it" if מסגה_מוגן(@אלון,@ראשון,@נוסף) and not מסגה_מוגן(@ברוש,@ראשון,@נוסף)
+define case2()
+  under "A tax-exempt sale of the new share is a dividend only inside two years" if מסגה_דיבידנד_לבעלים(@רות,@מניה,@ראשון,@2027) and not מסגה_דיבידנד_לבעלים(@דן,@מניה,@ראשון,@2028)

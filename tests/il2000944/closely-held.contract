@@ -1,0 +1,6 @@
+define case1()
+  under "Seventy percent for twenty-two months presumes employment for the measured company and stays open for the unmeasured one" if מסבב_חזקת_עבודה_מתחילת_שירות(@ארז,@דנה,@לקוח,@2026)
+define case2()
+  under "Seventy percent for twenty-two months presumes employment for the measured company and stays open for the unmeasured one (2)" if not (מסבב_חזקת_עבודה_מתחילת_שירות(@ברוש,@דנה,@לקוח,@2026))
+define case3()
+  under "Seventy percent for twenty-two months presumes employment for the measured company and stays open for the unmeasured one (3)" if across some record (מסבב_חזקת_עבודה_מתחילת_שירות(@תמר,@דנה,@לקוח,@2026)) and across some record (not (מסבב_חזקת_עבודה_מתחילת_שירות(@תמר,@דנה,@לקוח,@2026)))

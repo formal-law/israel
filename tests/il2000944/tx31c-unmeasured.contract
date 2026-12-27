@@ -1,0 +1,2 @@
+define case1()
+  under "A shareholding that was never measured leaves the credit open" if across some record (מסדב_קיזוז_הניכוי(@אח,@דמיאח,@2026,@20260716)) and across some record (not (מסדב_קיזוז_הניכוי(@אח,@דמיאח,@2026,@20260716)))

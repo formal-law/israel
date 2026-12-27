@@ -1,0 +1,4 @@
+define case1()
+  under "One beneficiary who is not a relative takes the whole trust out of the relatives track" if not (מסבז_קרובים(@ורד,@2025))
+define case2()
+  under "One beneficiary who is not a relative takes the whole trust out of the relatives track (2)" if מסבז_מסלול_נהנה_שאינו_קרוב(@ורד,@2025)

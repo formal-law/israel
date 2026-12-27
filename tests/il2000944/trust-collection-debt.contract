@@ -1,0 +1,4 @@
+define case1()
+  under "A beneficiary who received more pays no more than the whole debt" if מסבח_מרב_גבייה_מנהנה(@נאמנה,@רון,@הדר,@2026,@100)
+define case2()
+  under "A beneficiary who received more pays no more than the whole debt (2)" if not (מסבח_מרב_גבייה_מנהנה(@נאמנה,@רון,@הדר,@2026,@300))

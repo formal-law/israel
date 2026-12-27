@@ -1,0 +1,6 @@
+define case1()
+  under "Foreign tax on a later dividend is credited first against foreign income and then against local income" if מסבו_זיכוי_תחילה_מחוץ(@אגם,@דנה,@2025,@2027,@20)
+define case2()
+  under "Foreign tax on a later dividend is credited first against foreign income and then against local income (2)" if מסבו_זיכוי_מקומי(@אגם,@דנה,@2025,@2027,@15)
+define case3()
+  under "Foreign tax on a later dividend is credited first against foreign income and then against local income (3)" if מסבו_תשלום_יתרה_בסוף_שנה(@אגם,@דנה,@2025,@2027,@10)

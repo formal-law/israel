@@ -1,0 +1,4 @@
+define case1()
+  under "When a will trust ends its loss follows the last four years of distributions" if מסבח_חלק_נהנה_בהפסד(@תמר,@ורד,@הפסד_הון,@2026,@300)
+define case2()
+  under "When a will trust ends its loss follows the last four years of distributions (2)" if not (מסבח_חלק_נהנה_בהפסד(@תמר,@ורד,@הפסד_הון,@2026,@700))

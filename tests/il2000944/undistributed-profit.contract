@@ -1,0 +1,8 @@
+define case1()
+  under "The director may treat at most half of what is left after the dividend as distributed, once five years have passed" if מסבט_רשות_הוראה(@אלון,@2020)
+define case2()
+  under "The director may treat at most half of what is left after the dividend as distributed, once five years have passed (2)" if not (מסבט_רשות_הוראה(@ברוש,@2020))
+define case3()
+  under "The director may treat at most half of what is left after the dividend as distributed, once five years have passed (3)" if not (מסבט_רשות_הוראה(@ארז,@2020))
+define case4()
+  under "The director may treat at most half of what is left after the dividend as distributed, once five years have passed (4)" if not (מסבט_רשות_הוראה(@תמר,@2020))

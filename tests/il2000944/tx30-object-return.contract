@@ -1,0 +1,4 @@
+define case1()
+  under "After a no-return assessment only a return is an objection" if not (מסדא_השגה_כדין(@גל,@שומה3,@20270131))
+define case2()
+  under "After a no-return assessment only a return is an objection (2)" if מסדא_השגה_כדין(@נעה,@שומה4,@20270131)

@@ -1,0 +1,8 @@
+define case1()
+  under "The five million ceiling counts the relative's investment, and an unknown improper purpose keeps recognition open" if מסגא_הכרה_עד_חמישה_מיליונים(@דן,@חברה,@מנה,@2025) or מסגא_מטרת_מס_בלתי_נאותה_עיקרית(@דן,@מנה)
+define case2()
+  under "The five million ceiling counts the relative's investment, and an unknown improper purpose keeps recognition open (2)" if across some record (מסגא_הכרה_עד_חמישה_מיליונים(@דן,@חברה,@מנה,@2025)) and across some record (not (מסגא_הכרה_עד_חמישה_מיליונים(@דן,@חברה,@מנה,@2025)))
+define case3()
+  under "The five million ceiling counts the relative's investment, and an unknown improper purpose keeps recognition open (3)" if not (מסגא_הכרה_עד_חמישה_מיליונים(@דן,@חברה,@מנהעודפת,@2025))
+define case4()
+  under "The five million ceiling counts the relative's investment, and an unknown improper purpose keeps recognition open (4)" if מסגא_חבות_החברה_על_מלוא_השקעות_בתוספת_הצמדה_וריבית(@חברה,@מנה,@2026) and not מסגא_חבות_החברה_על_מלוא_השקעות_בתוספת_הצמדה_וריבית(@חברה,@מנה,@2025)

@@ -1,0 +1,6 @@
+define case1()
+  under "The annual employer report is due by 30 April and skips private household staff" if not (מסדב_חובת_דוח_שנתי(@משפחה,@2026,@טופס_0126))
+define case2()
+  under "The annual employer report is due by 30 April and skips private household staff (2)" if not (מסדב_איחור_בדוח_שנתי(@חברה,@2026,@טופס_0126,@20270430))
+define case3()
+  under "The annual employer report is due by 30 April and skips private household staff (3)" if מסדב_איחור_בדוח_שנתי(@חברה,@2026,@טופס_0126,@20270501)

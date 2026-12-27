@@ -1,0 +1,8 @@
+define case1()
+  under "A dividend is taxed at 30 per cent if the holding was substantial in the twelve months before" if מסגז_דיבידנד(@דן,@2026,@חלוקה,@30) and not מסגז_דיבידנד(@דן,@2026,@חלוקה,@25)
+define case2()
+  under "A dividend is taxed at 30 per cent if the holding was substantial in the twelve months before (2)" if מסגז_דיבידנד(@רות,@2026,@חלוקה,@25) and not מסגז_דיבידנד(@רות,@2026,@חלוקה,@30)
+define case3()
+  under "A co-operative repays the reduced tax within thirty days of distributing the profit" if מסגז_החזרהבשלושים(@אגודה,@2026,@רווח,@20260331) and not מסגז_החזרה_באיחור(@אגודה,@2026,@רווח,@20260331)
+define case4()
+  under "A co-operative repays the reduced tax within thirty days of distributing the profit (2)" if מסגז_החזרה_באיחור(@אגודה,@2026,@רווח,@20260401)

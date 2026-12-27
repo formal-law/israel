@@ -1,0 +1,2 @@
+define case1()
+  under "A nine percent holder is not taxed on undistributed profit" if not (מסבו_דיבידנד_רעיוני_לפי_זכויות_סוף_שנה_ותקופה(@אגם,@שיר,@2025))

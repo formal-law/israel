@@ -1,0 +1,4 @@
+define case1()
+  under "An open index-linking question leaves the debt rate at 15 or 25 percent" if across some record (מסבי_תקרת_יחיד_בשלב_עליון(@נועם,@פדיון,@אגחשונה,@15)) and across some record (not (מסבי_תקרת_יחיד_בשלב_עליון(@נועם,@פדיון,@אגחשונה,@15)))
+define case2()
+  under "An open index-linking question leaves the debt rate at 15 or 25 percent (2)" if מסבי_תקרת_יחיד_בשלב_עליון(@נועם,@פדיון,@אגחשונה,@15) or not מסבי_ללא_הצמדה_או_חלקית_עד_פדיון(@אגחשונה,@פדיון)

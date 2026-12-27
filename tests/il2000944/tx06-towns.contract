@@ -1,0 +1,6 @@
+define case1()
+  under "A Negev town adds six per cent to the points credit, and the credit stops at the ceiling and at the tax" if מסאז_אחוז_חלה(@דנה,@2026,@13) and מסאז_תקרה_חלה(@דנה,@2026,@162000)
+define case2()
+  under "A Negev town adds six per cent to the points credit, and the credit stops at the ceiling and at the tax (2)" if מסאז_זיכוי_לפני_הגבלה(@דנה,@2026,@21060)
+define case3()
+  under "A Negev town adds six per cent to the points credit, and the credit stops at the ceiling and at the tax (3)" if מסאז_זיכוי_סופי(@דנה,@2026,@20000)

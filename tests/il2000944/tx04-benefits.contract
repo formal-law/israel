@@ -1,0 +1,6 @@
+define case1()
+  under "A water dividend is exempt through 2026, and a private life policy is exempt without a severance rule" if מסאה_פטור_מים(@עירייה,@תאגיד,@דיבידנד1,@2026)
+define case2()
+  under "A water dividend is exempt through 2026, and a private life policy is exempt without a severance rule (2)" if not (מסאה_פטור_מים(@עירייה,@תאגיד,@דיבידנד2,@2027))
+define case3()
+  under "A water dividend is exempt through 2026, and a private life policy is exempt without a severance rule (3)" if מסאה_חיים(@אלמנה,@מנוח,@פוליסה1,@2026)

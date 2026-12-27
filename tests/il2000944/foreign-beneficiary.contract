@@ -1,0 +1,8 @@
+define case1()
+  under "A foreign beneficiary trust loses its class from the start once the officer finds the declarations false" if not (מסבח_סיווג_בתוקף(@הדר,@2025))
+define case2()
+  under "A foreign beneficiary trust loses its class from the start once the officer finds the declarations false (2)" if מסבח_סיווג_בתוקף(@ורד,@2025)
+define case3()
+  under "A foreign beneficiary trust loses its class from the start once the officer finds the declarations false (3)" if not (מסבח_סיווג_בתוקף(@ורד,@2026))
+define case4()
+  under "A foreign beneficiary trust loses its class from the start once the officer finds the declarations false (4)" if מסבח_ישראלי_רעיוני_75ז(@נאמנה,@ורד,@2026)

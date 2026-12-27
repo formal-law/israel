@@ -1,0 +1,8 @@
+define case1()
+  under "An employee's unrecorded receipt also reaches the taxpayer unless both defences are proved" if מסדה_עבירה_של(@קופאי,@תקבול1,@אי_רישום_תקבול_216_7)
+define case2()
+  under "An employee's unrecorded receipt also reaches the taxpayer unless both defences are proved (2)" if מסדה_עבירה_של(@חנות,@תקבול1,@אי_רישום_תקבול_216_7)
+define case3()
+  under "A company officer escapes with one proved defence, and only if in office on the day" if מסדה_אחריות_נושא_תפקיד(@מנהלת,@חנות,@תקבול1)
+define case4()
+  under "A company officer escapes with one proved defence, and only if in office on the day (2)" if not (מסדה_אחריות_נושא_תפקיד(@קודם,@חנות,@תקבול1) or מסדה_אחריות_נושא_תפקיד(@חשב,@חנות,@תקבול1))

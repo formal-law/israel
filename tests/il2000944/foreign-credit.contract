@@ -1,0 +1,2 @@
+define case1()
+  under "A later dividend is reduced by the adjusted notional dividend up to the distribution" if מסבו_הפחתה_צמודה_עד_החלוקה(@אגם,@דנה,@2025,@2027,@180)

@@ -1,0 +1,8 @@
+define case1()
+  under "Severance is exempt up to a month's salary a year and never above 3,900 a year, and death doubles both" if מסאה_פטור_פרישה(@דנה,@חברה,@מענק1,@2025,@7800)
+define case2()
+  under "Severance is exempt up to a month's salary a year and never above 3,900 a year, and death doubles both (2)" if מסאה_פטור_פרישה(@רון,@חברה,@מענק2,@2025,@6000)
+define case3()
+  under "Severance is exempt up to a month's salary a year and never above 3,900 a year, and death doubles both (3)" if not (מסאה_פטור_פרישה(@רון,@חברה,@מענק2,@2025,@7800))
+define case4()
+  under "Severance is exempt up to a month's salary a year and never above 3,900 a year, and death doubles both (4)" if מסאה_פטור_מוות(@גיל,@חברה,@מענק3,@2025,@15600)

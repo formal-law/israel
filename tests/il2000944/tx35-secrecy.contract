@@ -1,0 +1,8 @@
+define case1()
+  under "Disclosure to an outsider is an offence and to a spouse of the shared years is not" if not (מסדו_עבירת_גילוי(@פקידה,@נעה,@תיק1))
+define case2()
+  under "Disclosure to an outsider is an offence and to a spouse of the shared years is not (2)" if מסדו_עבירת_גילוי(@פקידה,@גרושה,@תיק1)
+define case3()
+  under "Disclosure to an outsider is an offence and to a spouse of the shared years is not (3)" if מסדו_לא_יידרש_לגלות_לבית_משפט(@פקידה,@תיק1,@20260601) and not מסדו_לא_יידרש_לגלות_לבית_משפט(@פקידה,@תיק1,@20260531)
+define case4()
+  under "The accountant general's window closes on 30 June 2027 and never opens for personal data" if מסדו_מסירה_מותרת_לפי_235(@חשב,@נתונים1) and not מסדו_מסירה_מותרת_לפי_235(@חשב,@נתונים2)

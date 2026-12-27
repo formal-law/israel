@@ -1,0 +1,4 @@
+define case1()
+  under "Pension deposits earn 35 per cent and life cover 25 within the income ceilings" if מסאי_סכום_זיכוי_45א(@דנה,@2026,@1475)
+define case2()
+  under "Pension deposits earn 35 per cent and life cover 25 within the income ceilings (2)" if not (מסאי_מסגרת(@רון,@2026))

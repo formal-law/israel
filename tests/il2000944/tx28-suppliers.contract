@@ -1,0 +1,8 @@
+define case1()
+  under "A burden notice counts on day fifteen, not on day sixteen" if not (מסגט_חובת_מסירת_ידיעות(@ספק1,@קשרים1,@20260121))
+define case2()
+  under "A burden notice counts on day fifteen, not on day sixteen (2)" if מסגט_חובת_מסירת_ידיעות(@ספק1,@קשרים1,@20260105)
+define case3()
+  under "A burden notice counts on day fifteen, not on day sixteen (3)" if מסגט_חובת_מסירת_ידיעות(@ספק2,@קשרים2,@20260121)
+define case4()
+  under "Custody at twenty percent" if מסגט_משמורת(@נאמנת,@2026)

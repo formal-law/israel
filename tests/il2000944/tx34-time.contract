@@ -1,0 +1,6 @@
+define case1()
+  under "Six years from the tax year for an ordinary offence and ten for fraud" if מסדה_מותר_להגיש_תביעה(@דן,@דוח1,@אי_ניכוי_218,@20261231)
+define case2()
+  under "Six years from the tax year for an ordinary offence and ten for fraud (2)" if not (מסדה_מותר_להגיש_תביעה(@דן,@דוח1,@אי_ניכוי_218,@20270101))
+define case3()
+  under "Six years from the tax year for an ordinary offence and ten for fraud (3)" if מסדה_מותר_להגיש_תביעה(@דן,@דוח2,@מרמה_220,@20301231) and not מסדה_מותר_להגיש_תביעה(@דן,@דוח2,@מרמה_220,@20310101)

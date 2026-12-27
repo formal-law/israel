@@ -1,0 +1,6 @@
+define case1()
+  under "Advances follow the last year assessed by 1 January and count a spouse's payment" if מסדב_סכום_מקדמה(@דן,@2026,@6000) and not מסדב_סכום_מקדמה(@דן,@2026,@9000)
+define case2()
+  under "Advances follow the last year assessed by 1 January and count a spouse's payment (2)" if not (מסדב_איחור_במקדמה(@דן,@2026,@2,@20260316))
+define case3()
+  under "Advances follow the last year assessed by 1 January and count a spouse's payment (3)" if מסדב_איחור_במקדמה(@דן,@2026,@3,@20260316)

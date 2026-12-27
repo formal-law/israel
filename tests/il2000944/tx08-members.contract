@@ -1,0 +1,4 @@
+define case1()
+  under "A former member's fund payments stay barred for two years after leaving" if מסאט_עודף_פיצויים_לחבר(@דנה,@חברה,@פיצוי1,@2026,@50)
+define case2()
+  under "A former member's fund payments stay barred for two years after leaving (2)" if not (מסאט_עודף_פיצויים_לחבר(@דנה,@חברה,@פיצוי2,@2026,@50))

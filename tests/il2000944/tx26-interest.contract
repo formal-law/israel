@@ -1,0 +1,8 @@
+define case1()
+  under "The interest deduction shrinks above 48,000, and is larger for a couple in retirement" if מסגז_ניכויבסיס(@דן,@2026,@5920) and not מסגז_ניכויבסיס(@דן,@2026,@7920)
+define case2()
+  under "The interest deduction shrinks above 48,000, and is larger for a couple in retirement (2)" if מסגז_תקרתפרישה(@רות,@2026,@20000,@13000) and not מסגז_תקרתפרישה(@רות,@2026,@20000,@16000)
+define case3()
+  under "The interest deduction shrinks above 48,000, and is larger for a couple in retirement (3)" if across some record (מסגז_תקרתפרישה(@אבי,@2026,@20000,@16000)) and across some record (not (מסגז_תקרתפרישה(@אבי,@2026,@20000,@16000)))
+define case4()
+  under "The interest deduction shrinks above 48,000, and is larger for a couple in retirement (4)" if מסגז_תקרתפרישה(@אבי,@2026,@20000,@16000) or not מסגז_הגיע_לפרישת_חובה(@נועה,@2026)

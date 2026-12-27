@@ -1,0 +1,6 @@
+define case1()
+  under "Two percent is charged on the surplus above the highest shield, after the dividend of the year" if מסבט_סכום_עודפים(@אלון,@2026,@4000000)
+define case2()
+  under "Two percent is charged on the surplus above the highest shield, after the dividend of the year (2)" if מסבט_תוספת_שני_אחוזים_מעודף_פחות_חלוקה(@אלון,@2026,@76000)
+define case3()
+  under "Two percent is charged on the surplus above the highest shield, after the dividend of the year (3)" if not (מסבט_פטור_מתוספת(@אלון,@2026))

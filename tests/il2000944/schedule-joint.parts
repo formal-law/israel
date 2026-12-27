@@ -1,0 +1,4 @@
+book il2000944.units/cal.law lexicon ../../../hereby/lexicons/he.txt
+book il2000944.units/schedule-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000944.units/schedule.law lexicon ../../../hereby/lexicons/he.txt
+record schedule-joint.law lexicon ../../../hereby/lexicons/he.txt

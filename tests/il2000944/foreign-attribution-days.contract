@@ -1,0 +1,2 @@
+define case1()
+  under "The share is reduced for the days held in the year of purchase" if מסבו_סכום_רעיוני(@אגם,@רון,@2025,@73)

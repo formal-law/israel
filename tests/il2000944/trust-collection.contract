@@ -1,0 +1,2 @@
+define case1()
+  under "A beneficiary pays at most what was distributed since the debt year" if מסבח_מרב_גבייה_מנהנה(@נאמנה,@דנה,@הדר,@2026,@70)

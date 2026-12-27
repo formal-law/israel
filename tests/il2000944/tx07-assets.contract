@@ -1,0 +1,6 @@
+define case1()
+  under "Depreciation stops when the whole price has been deducted, and a grant lowers the price" if מסאח_סכום_פחת_לשנה(@דנה,@מכונה,@2025,@50)
+define case2()
+  under "Depreciation stops when the whole price has been deducted, and a grant lowers the price (2)" if מסאח_הפחתת_מחיר(@דנה,@מכונה,@1000)
+define case3()
+  under "Foreign alimony is deductible between the two ordered sums" if מסאח_מזונות(@רון,@גרוש,@מזונות1,@2025,@600)

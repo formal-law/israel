@@ -1,0 +1,4 @@
+define case1()
+  under "A loss from grafted citrus runs from the fifth and sixth years to the sixth and seventh, a year later if planted after November" if מסאט_קיזוז_הדרים(@דנה,@מטע1,@הפסד1,@הכנסה1,@2026)
+define case2()
+  under "A loss from grafted citrus runs from the fifth and sixth years to the sixth and seventh, a year later if planted after November (2)" if not (מסאט_קיזוז_הדרים(@דנה,@מטע2,@הפסד2,@הכנסה2,@2026))

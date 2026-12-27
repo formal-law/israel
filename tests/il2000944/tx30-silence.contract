@@ -1,0 +1,6 @@
+define case1()
+  under "An undecided objection is accepted only after the later of the two periods" if not (מסדא_ההשגה_התקבלה_בחלוף_הזמן(@דן,@שומה1,@20311020))
+define case2()
+  under "An undecided objection is accepted only after the later of the two periods (2)" if מסדא_ההשגה_התקבלה_בחלוף_הזמן(@דן,@שומה1,@20311021)
+define case3()
+  under "An undecided objection is accepted only after the later of the two periods (3)" if not (מסדא_ההשגה_התקבלה_בחלוף_הזמן(@רות,@שומה2,@20311021))

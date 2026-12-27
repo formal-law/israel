@@ -1,0 +1,6 @@
+define case1()
+  under "Pay above the ceiling of a financial corporation also lowers the ceiling" if מסאט_עלות_שכר_עודפת(@מנהלת,@בנק,@2025,@1000000)
+define case2()
+  under "Pay above the ceiling of a financial corporation also lowers the ceiling (2)" if not (מסאט_עלות_שכר_עודפת(@סמנכל,@בנק,@2025,@1))
+define case3()
+  under "Pay above the ceiling of a financial corporation also lowers the ceiling (3)" if מסאט_עלות_שכר_עודפת(@יועץ,@בנק,@2025,@6000000)

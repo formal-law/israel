@@ -1,0 +1,4 @@
+define case1()
+  under "Three rest days in the five days before the due date postpone payment" if not (מסדב_איחור_במקדמה(@דן,@2026,@9,@20260917))
+define case2()
+  under "Three rest days in the five days before the due date postpone payment (2)" if מסדב_איחור_במקדמה(@דן,@2026,@9,@20260918)

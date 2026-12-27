@@ -1,0 +1,4 @@
+define case1()
+  under "An immigrant of 2022 or later earns a twelfth a month in the first year and a quarter after it" if מסאי_סך_נקודות_עולה(@דנה,@2026,@5)
+define case2()
+  under "An immigrant of 2022 or later earns a twelfth a month in the first year and a quarter after it (2)" if not (מסאי_חלקי_שנים_עשר(@דנה,@2026,@55,@1))

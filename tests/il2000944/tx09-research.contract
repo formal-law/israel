@@ -1,0 +1,4 @@
+define case1()
+  under "Donations and research funding together stop at half of the income" if מסאי_סכום_זיכוי_תרומה(@גיל,@2026,@10500)
+define case2()
+  under "Donations and research funding together stop at half of the income (2)" if not (מסאי_זיכוי_תרומה(@יעל,@2026))

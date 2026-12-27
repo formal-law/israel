@@ -1,0 +1,6 @@
+define case1()
+  under "A house company's request counts on the last day of three months and not the day after" if מסבב_בית(@אלון,@2025)
+define case2()
+  under "A house company's request counts on the last day of three months and not the day after (2)" if מסבב_הודעה_בזמן(@אלון,@20250415)
+define case3()
+  under "A house company's request counts on the last day of three months and not the day after (3)" if not (מסבב_הודעה_בזמן(@ברוש,@20250416))

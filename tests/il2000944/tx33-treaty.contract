@@ -1,0 +1,8 @@
+define case1()
+  under "An order ends with a later order and a trust holding company is no treaty resident" if מסדד_גומלת(@אלפא,@הסכם1,@20260531) and not מסדד_גומלת(@אלפא,@הסכם1,@20260601)
+define case2()
+  under "An order ends with a later order and a trust holding company is no treaty resident (2)" if not (מסדד_גומלת(@בטא,@הסכם2,@20260531))
+define case3()
+  under "An order ends with a later order and a trust holding company is no treaty resident (3)" if מסדד_תושב_לעניין_ההסכם(@דן,@2026) and not מסדד_תושב_לעניין_ההסכם(@נאמן,@2026)
+define case4()
+  under "Late decisions reopen a credit for two years" if מסדד_תיקון_בלי_התיישנות(@שומה1,@20260601) and not מסדד_תיקון_בלי_התיישנות(@שומה1,@20260602)

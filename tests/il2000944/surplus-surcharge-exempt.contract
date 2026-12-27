@@ -1,0 +1,6 @@
+define case1()
+  under "A dividend that is large enough exempts the company from the surcharge" if מסבט_סכום_עודפים(@ברוש,@2026,@3000000)
+define case2()
+  under "A dividend that is large enough exempts the company from the surcharge (2)" if מסבט_פטור_מתוספת(@ברוש,@2026)
+define case3()
+  under "A dividend that is large enough exempts the company from the surcharge (3)" if not (מסבט_תוספת_שני_אחוזים_מעודף_פחות_חלוקה(@ברוש,@2026,@54000))

@@ -1,0 +1,6 @@
+define case1()
+  under "Bracket rates by age and the additional tax on income above 640,000" if מסגז_מדרגה(@דן,@2026,@פנסיה,@84120,@10) and מסגז_מדרגה(@דן,@2026,@פנסיה,@84121,@14)
+define case2()
+  under "Bracket rates by age and the additional tax on income above 640,000 (2)" if מסגז_מדרגה(@רות,@2026,@פנסיה,@84120,@31) and not מסגז_מדרגה(@רות,@2026,@פנסיה,@84120,@10)
+define case3()
+  under "Bracket rates by age and the additional tax on income above 640,000 (3)" if מסגז_עודףכללי(@דן,@2026,@3000) and not מסגז_עודףכללי(@רות,@2026,@0)

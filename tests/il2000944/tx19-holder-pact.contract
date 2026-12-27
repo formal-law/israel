@@ -1,0 +1,4 @@
+define case1()
+  under "An unproven voting pact leaves open whether nine and one percent add up" if across some record (מסבי_מהותי_בחברה(@גל,@מכרשלישי,@מניה)) and across some record (not (מסבי_מהותי_בחברה(@גל,@מכרשלישי,@מניה)))
+define case2()
+  under "An unproven voting pact leaves open whether nine and one percent add up (2)" if not מסבי_מהותי_בחברה(@גל,@מכרשלישי,@מניה) or מסבי_הסכם_שיתוף_קבוע_בענין_מהותי(@גל,@נועה,@חברה,@20260601)

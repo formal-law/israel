@@ -1,0 +1,8 @@
+define case1()
+  under "A missing excuse finding leaves the late return open, a timely first return clears a missed opening notice" if across some record (מסדה_עבירה_של(@דן,@דוח1,@איחור_בדוח_216_4)) and across some record (not (מסדה_עבירה_של(@דן,@דוח1,@איחור_בדוח_216_4)))
+define case2()
+  under "A missing excuse finding leaves the late return open, a timely first return clears a missed opening notice (2)" if מסדה_עבירה_של(@דן,@דוח1,@איחור_בדוח_216_4) or מסדה_סיבה_מספקת(@דן,@דוח1)
+define case3()
+  under "A missing excuse finding leaves the late return open, a timely first return clears a missed opening notice (3)" if not (מסדה_עבירה_של(@רות,@פתיחה1,@אי_הודעה_על_פתיחה_215א))
+define case4()
+  under "A missing excuse finding leaves the late return open, a timely first return clears a missed opening notice (4)" if מסדה_תוספת_לקנס(@גל,@פתיחה2,@1500)

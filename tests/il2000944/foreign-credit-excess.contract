@@ -1,0 +1,4 @@
+define case1()
+  under "Foreign tax above the cap passes to the third chapter" if מסבו_יתרה_לפרק_שלישי(@אגם,@דנה,@2025,@2027,@5)
+define case2()
+  under "Foreign tax above the cap passes to the third chapter (2)" if not (מסבו_יתרה_לפרק_שלישי(@אגם,@דנה,@2025,@2027,@10))

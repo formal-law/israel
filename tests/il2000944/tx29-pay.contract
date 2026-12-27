@@ -1,0 +1,6 @@
+define case1()
+  under "A related-group cost above the ceiling is reported by the controlling corporation" if מסגי_חובת_דיווח_שכר(@אם,@בנק,@סוחר,@2026)
+define case2()
+  under "A related-group cost above the ceiling is reported by the controlling corporation (2)" if not (מסגי_חובת_דיווח_שכר(@בנק,@בנק,@סוחר,@2026))
+define case3()
+  under "A related-group cost above the ceiling is reported by the controlling corporation (3)" if not (מסגי_חובת_דיווח_שכר(@אם,@בנק,@מנכל,@2026))

@@ -1,0 +1,4 @@
+define case1()
+  under "A foreign company appoints an unqualified representative, so the VAT representative acts" if מסבה_נציג(@זרה,@רואה,@2026)
+define case2()
+  under "A foreign company appoints an unqualified representative, so the VAT representative acts (2)" if not (מסבה_נציג(@זרה,@קרובה,@2026))

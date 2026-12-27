@@ -1,0 +1,2 @@
+define case1()
+  under "Interest that is exactly half of the income is not most of it" if not (מסבו_נשלטת(@גל,@2025))

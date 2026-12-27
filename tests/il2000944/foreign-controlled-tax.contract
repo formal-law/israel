@@ -1,0 +1,2 @@
+define case1()
+  under "A foreign tax above fifteen percent leaves the company uncontrolled" if not (מסבו_נשלטת(@ברק,@2025))

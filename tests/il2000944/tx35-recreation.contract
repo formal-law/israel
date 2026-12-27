@@ -1,0 +1,4 @@
+define case1()
+  under "The recreation contribution is withholding on its pay day until the temporary order ends" if מסדו_העברה_לפקיד_לפי_166(@מעביד,@השתתפות1,@20291231) and not מסדו_העברה_לפקיד_לפי_166(@מעביד,@השתתפות1,@20300101)
+define case2()
+  under "The recreation contribution is withholding on its pay day until the temporary order ends (2)" if מסדו_נחשב_ניכוי_לפי_164(@מעביד,@השתתפות2,@20250801) and not מסדו_נחשב_ניכוי_לפי_164(@מעביד,@השתתפות2,@20250601)

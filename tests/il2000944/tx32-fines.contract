@@ -1,0 +1,8 @@
+define case1()
+  under "A fine accrues for each full month and a later filing stops it" if not (מסדג_קנס_דוח(@דן,@דוח1,@20260529,@500))
+define case2()
+  under "A fine accrues for each full month and a later filing stops it (2)" if מסדג_קנס_דוח(@דן,@דוח1,@20260530,@500)
+define case3()
+  under "A fine accrues for each full month and a later filing stops it (3)" if מסדג_קנס_דוח(@דן,@דוח1,@20260915,@1000) and not מסדג_קנס_דוח(@דן,@דוח1,@20260915,@1500)
+define case4()
+  under "Filing after a date that was postponed on request doubles the monthly fine" if מסדג_קנס_דוח(@רות,@מידע1,@20260915,@400) and not מסדג_קנס_דוח(@רות,@מידע1,@20260530,@400)

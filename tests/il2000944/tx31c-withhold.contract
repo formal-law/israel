@@ -1,0 +1,6 @@
+define case1()
+  under "Withholding is remitted by the prescribed day and credited to the employee" if מסדב_חובת_העברה(@חברה,@שכר,@20260715) and not מסדב_איחור_בהעברה(@חברה,@שכר,@20260715)
+define case2()
+  under "Withholding is remitted by the prescribed day and credited to the employee (2)" if מסדב_איחור_בהעברה(@חברה,@שכר,@20260716)
+define case3()
+  under "Withholding is remitted by the prescribed day and credited to the employee (3)" if מסדב_קיזוז_הניכוי(@שכיר,@שכר,@2026,@20260716) and not מסדב_קיזוז_הניכוי(@שכיר,@שכר,@2027,@20260716)

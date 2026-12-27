@@ -1,0 +1,6 @@
+define case1()
+  under "Control that comes back within three years of the transfer counts as never lost" if מסאט_שליטה_נמשכת(@דנה,@נכס1,@העברה1)
+define case2()
+  under "Control that comes back within three years of the transfer counts as never lost (2)" if not (מסאט_שליטה_נמשכת(@רון,@נכס2,@העברה2))
+define case3()
+  under "Replacing equipment deducts the smaller of the unrecovered cost and the new cost" if מסאט_ניכוי_החלפה(@גיל,@מכונה,@החלפה1,@2025,@250)

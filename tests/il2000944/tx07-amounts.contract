@@ -1,0 +1,8 @@
+define case1()
+  under "The training-fund deduction stops at 4.5 per cent of income and at 7,020" if מסאח_השתלמות(@דנה,@2025,@4500)
+define case2()
+  under "The training-fund deduction stops at 4.5 per cent of income and at 7,020 (2)" if מסאח_השתלמות(@רון,@2025,@7020)
+define case3()
+  under "Head-office costs are spread over the long works and the other income" if מסאח_בסיס_הנהלה(@קבלן,@בניין,@2025,@60)
+define case4()
+  under "Head-office costs are spread over the long works and the other income (2)" if not (מסאח_יחידת_עבודה(@קבלן,@כביש,@2025))

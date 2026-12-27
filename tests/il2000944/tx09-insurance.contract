@@ -1,0 +1,6 @@
+define case1()
+  under "Insurance fees are deductible at 52 per cent after the refund, and a larger refund is income" if מסאי_ניכוי_ביטוח(@דנה,@2026,@416)
+define case2()
+  under "Insurance fees are deductible at 52 per cent after the refund, and a larger refund is income (2)" if מסאי_רווח_עסקי(@רון,@2026,@520)
+define case3()
+  under "Care in an institution earns 35 per cent of what exceeds an eighth of the income" if מסאי_מוסד_שלושים_וחמש(@גיל,@2026,@7000)

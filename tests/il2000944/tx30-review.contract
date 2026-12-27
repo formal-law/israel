@@ -1,0 +1,6 @@
+define case1()
+  under "The Director reviews an unexamined return only after a conviction or ransom" if מסדא_רשאי_לעיין(@מנהלת,@גל,@2025,@20311020)
+define case2()
+  under "The Director reviews an unexamined return only after a conviction or ransom (2)" if not (מסדא_רשאי_לעיין(@מנהלת,@גל,@2025,@20320101))
+define case3()
+  under "The Director reviews an unexamined return only after a conviction or ransom (3)" if not (מסדא_רשאי_לעיין(@מנהלת,@נעה,@2025,@20311020))

@@ -1,0 +1,6 @@
+define case1()
+  under "A claimed document goes to the assessor when nobody applies within seven days" if מסדו_בקשת_חסיון_במועד(@מסמך1) and not מסדו_בקשת_חסיון_במועד(@מסמך2)
+define case2()
+  under "A claimed document goes to the assessor when nobody applies within seven days (2)" if not (מסדו_גורל_המסמך(@מסמך2,@20260608,@נמסר_לפקיד) or מסדו_חובת_מסירה_לפקיד(@עורכת,@מסמך2))
+define case3()
+  under "A claimed document goes to the assessor when nobody applies within seven days (3)" if מסדו_גורל_המסמך(@מסמך2,@20260609,@נמסר_לפקיד) and not מסדו_גורל_המסמך(@מסמך1,@20260609,@נמסר_לפקיד)

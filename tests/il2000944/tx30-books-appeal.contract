@@ -1,0 +1,2 @@
+define case1()
+  under "An application against a decision is in time for sixty days" if מסדא_פנייה_במועד(@חנות,@החלטה1) and not מסדא_פנייה_במועד(@חנות,@החלטה2)

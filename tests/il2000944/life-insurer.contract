@@ -1,0 +1,4 @@
+define case1()
+  under "A life insurer with 80 of 100 premiums from abroad takes the higher investment base" if not (מסבא_רווח_חיים_מחוץ(@חיים,@2026,@10))
+define case2()
+  under "A life insurer with 80 of 100 premiums from abroad takes the higher investment base (2)" if מסבא_רווח_חיים_מחוץ(@חיים,@2026,@20)

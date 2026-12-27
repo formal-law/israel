@@ -1,0 +1,4 @@
+define case1()
+  under "A holder of fifty percent gets no credit for tax that was not remitted, one of forty-nine does" if not (מסדב_קיזוז_הניכוי(@בעלים,@דמיניהול,@2026,@20260716))
+define case2()
+  under "A holder of fifty percent gets no credit for tax that was not remitted, one of forty-nine does (2)" if מסדב_קיזוז_הניכוי(@שותפה,@דמישותפה,@2026,@20260716)

@@ -1,0 +1,4 @@
+define case1()
+  under "A settlement within twice the top fine stops the proceeding from the day it is taken" if מסדה_חובת_שחרור(@רות,@דוח3,@20260601) and not מסדה_חובת_שחרור(@רות,@דוח3,@20260531)
+define case2()
+  under "A settlement within twice the top fine stops the proceeding from the day it is taken (2)" if not (מסדה_ההליך_נפסק(@גל,@דוח4,@20260601))

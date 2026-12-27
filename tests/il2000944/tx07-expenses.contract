@@ -1,0 +1,6 @@
+define case1()
+  under "Pay owed to a controlling member counts in the year if the tax was withheld by 31 March and sent within seven days" if מסאח_בעל_שליטה(@חברה1,@דנה,@שכר1,@2025)
+define case2()
+  under "Pay owed to a controlling member counts in the year if the tax was withheld by 31 March and sent within seven days (2)" if not (מסאח_בעל_שליטה(@חברה2,@רון,@שכר2,@2025))
+define case3()
+  under "Pay owed to a controlling member counts in the year if the tax was withheld by 31 March and sent within seven days (3)" if not (מסאח_בעל_שליטה(@חברה3,@גיל,@שכר3,@2025))

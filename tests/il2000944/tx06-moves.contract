@@ -1,0 +1,4 @@
+define case1()
+  under "Moving in the middle of the year gives a proportional credit only after twelve straight months" if מסאז_זיכוי_סופי(@דנה,@2026,@1400)
+define case2()
+  under "Moving in the middle of the year gives a proportional credit only after twelve straight months (2)" if not (מסאז_בסיס_יחסי(@רון,@ירוחם,@2026))

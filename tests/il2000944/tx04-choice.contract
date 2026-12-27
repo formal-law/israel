@@ -1,0 +1,4 @@
+define case1()
+  under "A chosen continuity needs new work within a year, and the choice can be withdrawn for two years" if מסאה_רצף(@דנה,@חברה,@מענק1,@2024)
+define case2()
+  under "A chosen continuity needs new work within a year, and the choice can be withdrawn for two years (2)" if not (מסאה_רצף(@רון,@חברה,@מענק2,@2024))

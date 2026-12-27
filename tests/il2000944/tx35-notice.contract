@@ -1,0 +1,8 @@
+define case1()
+  under "Registered mail counts on the sixth day and a printed summons to appear does not bind" if מסדו_הומצאה_ביום(@הודעה1,@דן,@20260607) and not מסדו_הומצאה_ביום(@הודעה1,@דן,@20260606)
+define case2()
+  under "Registered mail counts on the sixth day and a printed summons to appear does not bind (2)" if not (מסדו_הומצאה_ביום(@הודעה2,@דן,@20260607))
+define case3()
+  under "Registered mail counts on the sixth day and a printed summons to appear does not bind (3)" if מסדו_הודעה_בת_תוקף(@הודעה1) and not מסדו_הודעה_בת_תוקף(@הודעה2)
+define case4()
+  under "Registered mail counts on the sixth day and a printed summons to appear does not bind (4)" if across some record (מסדו_הודעה_בת_תוקף(@הודעה3)) and across some record (not (מסדו_הודעה_בת_תוקף(@הודעה3)))

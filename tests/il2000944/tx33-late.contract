@@ -1,0 +1,8 @@
+define case1()
+  under "Foreign tax paid after twenty-four months counts in the year of payment, a municipal tax never" if מסדד_בר_זיכוי(@חברה,@עסק,@2026,@מס1) and not מסדד_בר_זיכוי(@חברה,@עסק,@2023,@מס1)
+define case2()
+  under "Foreign tax paid after twenty-four months counts in the year of payment, a municipal tax never (2)" if not (מסדד_בר_זיכוי(@חברה,@עסק,@2026,@מס2))
+define case3()
+  under "Foreign tax paid after twenty-four months counts in the year of payment, a municipal tax never (3)" if across some record (מסדד_בר_זיכוי(@חברה,@עסק,@2026,@מס3)) and across some record (not (מסדד_בר_זיכוי(@חברה,@עסק,@2026,@מס3)))
+define case4()
+  under "Foreign tax paid after twenty-four months counts in the year of payment, a municipal tax never (4)" if מסדד_בר_זיכוי(@חברה,@עסק,@2026,@מס3) or מסדד_ההכנסה_פטורה_בישראל(@מס3)

@@ -1,0 +1,6 @@
+define case1()
+  under "Two unrecorded receipts within twelve months, one after a warning" if מסדא_חזקה_לשנה_קודמת(@חנות,@2024) and not מסדא_חזקה_לשנה_קודמת(@חנות,@2023)
+define case2()
+  under "Two unrecorded receipts within twelve months, one after a warning (2)" if not (מסדא_חזקה_לשנה_קודמת(@קיוסק,@2024))
+define case3()
+  under "Two unrecorded receipts within twelve months, one after a warning (3)" if מסדא_פסילה(@קיוסק,@קבלה3)

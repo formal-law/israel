@@ -1,0 +1,6 @@
+define case1()
+  under "Spouses together hold ten percent, and a holding sold down eleven months ago still raises the rate" if מסבי_מהותי_בסוף_יום(@דן,@חברה,@20200101) and not מסבי_מהותי_בסוף_יום(@דן,@חברה,@20250701)
+define case2()
+  under "Spouses together hold ten percent, and a holding sold down eleven months ago still raises the rate (2)" if מסבי_תקרת_יחיד_בשלב_עליון(@דן,@מכר,@מניה,@30) and מסבי_תקרת_ביניים(@דן,@מכר,@מניה,@25)
+define case3()
+  under "Spouses together hold ten percent, and a holding sold down eleven months ago still raises the rate (3)" if not (מסבי_מהותי_בחברה(@דן,@מכרשני,@מניה))

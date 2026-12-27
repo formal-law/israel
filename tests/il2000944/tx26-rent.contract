@@ -1,0 +1,8 @@
+define case1()
+  under "Ten per cent rent tax is due by 30 January and stays due until paid" if across some record (מסגז_שלושיםיום(@דן,@2025,@דירה,@20260130)) and across some record (not (מסגז_שלושיםיום(@דן,@2025,@דירה,@20260130)))
+define case2()
+  under "Ten per cent rent tax is due by 30 January and stays due until paid (2)" if מסגז_שלושיםיום(@דן,@2025,@דירה,@20260130) or מסגז_עסק(@דן,@2025,@דירה)
+define case3()
+  under "Ten per cent rent tax is due by 30 January and stays due until paid (3)" if מסגז_שלושיםיום(@רות,@2025,@דירה,@20260130) and not מסגז_מס_שכירות_באיחור(@רות,@2025,@דירה,@20260130)
+define case4()
+  under "Ten per cent rent tax is due by 30 January and stays due until paid (4)" if מסגז_מס_שכירות_באיחור(@רות,@2025,@דירה,@20260131) and not מסגז_שלושיםיום(@רות,@2025,@דירה,@20260210)

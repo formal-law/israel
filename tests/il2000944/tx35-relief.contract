@@ -1,0 +1,6 @@
+define case1()
+  under "A temporary relief regulation dies after three months unless extended to the year's end" if not (מסדו_אסור_לתת_הקלה(@דן,@הקלה1,@20260901))
+define case2()
+  under "A temporary relief regulation dies after three months unless extended to the year's end (2)" if מסדו_אסור_לתת_הקלה(@דן,@הקלה1,@20260902)
+define case3()
+  under "A temporary relief regulation dies after three months unless extended to the year's end (3)" if מסדו_הקלה_לשעה_בתוקף(@תקנות2,@20261231) and not מסדו_הקלה_לשעה_בתוקף(@תקנות2,@20270101)
