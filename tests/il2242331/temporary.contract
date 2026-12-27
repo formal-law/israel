@@ -1,0 +1,6 @@
+define case1()
+  under "Without a qualifying change, the higher tier starts at 122.88 percent" if גבול_מדרגה(@קופה,@מרכז,@חבילה,@2026,@12288) and not גבול_מדרגה(@קופה,@מרכז,@חבילה,@2026,@10000)
+define case2()
+  under "Without a qualifying change, the higher tier starts at 122.88 percent (2)" if מדרגת_ביניים(@קופה,@מרכז,@רגיל,@2026,@8138) and not מדרגת_ביניים(@קופה,@מרכז,@רגיל,@2026,@8139)
+define case3()
+  under "Without a qualifying change, the higher tier starts at 122.88 percent (3)" if תשלום_מעל_המדרגה(@קופה,@מרכז,@חבילה,@2026,@10517) and not תשלום_מעל_המדרגה(@קופה,@מרכז,@חבילה,@2026,@10518)

@@ -1,0 +1,4 @@
+define case1()
+  under "A licensed producer and a separate revenue stream" if חובת_תמלוגים_בגביית_מס(@דן,@בר,@אטלס,@צפון,@ייצור,@2024122503)
+define case2()
+  under "A licensed producer and a separate revenue stream (2)" if not (חובת_תמלוגים_בגביית_מס(@דן,@רות,@אטלס,@צפון,@תיקון,@2024122503))

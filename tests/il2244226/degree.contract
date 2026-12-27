@@ -1,0 +1,8 @@
+define case1()
+  under "The combined fee crosses the twenty point bracket" if תעריף_משולב(@דן,@ראשון,@19,@12760) and not תעריף_משולב(@דן,@ראשון,@19,@15200)
+define case2()
+  under "The combined fee crosses the twenty point bracket (2)" if תעריף_משולב(@דן,@שני,@20,@16000) and not תעריף_משולב(@דן,@שני,@20,@13360)
+define case3()
+  under "The combined fee crosses the twenty point bracket (3)" if not (חובה_לפרוס(@ראשון,@19))
+define case4()
+  under "The combined fee crosses the twenty point bracket (4)" if פריסה_רגילה(@שני,@כתב,@20,@60) and not פריסה_רגילה(@שני,@כתב,@20,@61)

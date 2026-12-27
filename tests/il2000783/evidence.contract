@@ -1,0 +1,6 @@
+define case1()
+  under "Separate demands for evidence from successive managers" if המצאת_ראיות(@דן,@בקשה,@אטלס,@2025010100)
+define case2()
+  under "Separate demands for evidence from successive managers (2)" if not (המצאת_ראיות(@דן,@בקשה,@אטלס,@2025010600))
+define case3()
+  under "Separate demands for evidence from successive managers (3)" if הפרה_מנויה(@דן,@אטלס,@תזכורת,@2025010600,@12000)

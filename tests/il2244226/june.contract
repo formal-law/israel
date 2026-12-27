@@ -1,0 +1,4 @@
+define case1()
+  under "The original schedule at a decision on 7 October" if מופרז(@דן,@שי,@צבא,@ישן,@20240101,@20,@23000,@32201)
+define case2()
+  under "The original schedule at a decision on 7 October (2)" if not (מורכבות_נוספת(@דן,@שי,@צבא,@מחלה,@0,@20,@20))

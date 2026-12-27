@@ -1,0 +1,4 @@
+define case1()
+  under "Missing admission duration without any recorded lengths" if across some record (מיועד_להעברה(@קופה,@מרכז,@חסר,@20260501)) and across some record (not (מיועד_להעברה(@קופה,@מרכז,@חסר,@20260501)))
+define case2()
+  under "Missing admission duration without any recorded lengths (2)" if across some record (סף_תשלומים(@אחר)) and across some record (not (סף_תשלומים(@אחר)))

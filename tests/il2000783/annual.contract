@@ -1,0 +1,8 @@
+define case1()
+  under "Annual reporting deadlines" if דיווח_לכספים(@לירון,@2025,@2025030199) and not איחור_לכספים(@לירון,@2025,@2025030199)
+define case2()
+  under "Annual reporting deadlines (2)" if איחור_לכספים(@לירון,@2025,@2025030200)
+define case3()
+  under "Annual reporting deadlines (3)" if not (איחור_במרס(@2025,@2025033199))
+define case4()
+  under "Annual reporting deadlines (4)" if איחור_במרס(@2025,@2025040100)

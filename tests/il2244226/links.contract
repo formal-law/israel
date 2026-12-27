@@ -1,0 +1,6 @@
+define case1()
+  under "A pension for the same injury and a qualifying delay" if תוספת_בצו(@דן,@שי,@חדש,@רגל)
+define case2()
+  under "A pension for the same injury and a qualifying delay (2)" if not (תוספת_בצו(@דן,@שי,@חדש,@יד))
+define case3()
+  under "A first contact more than seven years after a hostile injury" if תוספת_בצו(@דן,@שי,@איבה,@יד) and not תוספת_בצו(@טל,@שי,@איבה,@יד)

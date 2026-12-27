@@ -1,0 +1,4 @@
+define case1()
+  under "A final decision and thirty days for the application" if ערעור_לשלום(@דן,@צו,@2025013199)
+define case2()
+  under "A final decision and thirty days for the application (2)" if not (ערעור_לשלום(@דן,@צו,@2025020100))

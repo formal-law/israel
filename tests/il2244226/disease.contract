@@ -1,0 +1,4 @@
+define case1()
+  under "The schedule adds a disease without a direct external cause" if מחלה_מיוחדת(@חדש,@מחלה)
+define case2()
+  under "The schedule adds a disease without a direct external cause (2)" if not (מחלה_מיוחדת(@חדש,@שמיעה) or מחלה_מיוחדת(@חדש,@צליל) or מחלה_מיוחדת(@חדש,@פגיעה))

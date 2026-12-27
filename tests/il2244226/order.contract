@@ -1,0 +1,8 @@
+define case1()
+  under "The same eligibility decision on publication day" if not (מופרז(@דן,@שי,@צבא,@ישן,@20240101,@20,@31000,@32201))
+define case2()
+  under "The same eligibility decision on publication day (2)" if not (מופרז(@דן,@שי,@צבא,@ישן,@20240101,@20,@31000,@43400))
+define case3()
+  under "The same eligibility decision on publication day (3)" if מופרז(@דן,@שי,@צבא,@ישן,@20240101,@20,@31000,@43401)
+define case4()
+  under "The same eligibility decision on publication day (4)" if מורכבות_נוספת(@דן,@שי,@צבא,@מחלה,@0,@20,@20)

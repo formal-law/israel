@@ -1,0 +1,6 @@
+define case1()
+  under "Average floor multiplier and opening year" if מקדם_ממוצע(@קופה,@מרכז,@רגיל,@9700) and not מקדם_ממוצע(@קופה,@מרכז,@רגיל,@9600)
+define case2()
+  under "Average floor multiplier and opening year (2)" if רצפה_רגילה(@קופה,@מרכז,@רגיל,@2026,@1900) and הפחתת_חובה(@קופה,@מרכז,@רגיל,@2026) and not הפחתת_חובה(@קופה,@מרכז,@חבילה,@2026)
+define case3()
+  under "Average floor multiplier and opening year (3)" if רצפה_מופחתת_בחובה(@קופה,@מרכז,@רגיל,@2026,@1805) and not רצפה_מופחתת_בחובה(@קופה,@מרכז,@רגיל,@2026,@1900)

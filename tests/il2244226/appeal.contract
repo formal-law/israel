@@ -1,0 +1,6 @@
+define case1()
+  under "Payment follows a successful nontechnical appeal for this client" if גביית_ערעור(@דן,@שי,@ערעור,@שכר,@3,@0,@7200,@7200)
+define case2()
+  under "Payment follows a successful nontechnical appeal for this client (2)" if not (גביית_ערעור(@דן,@שי,@ערעור,@זר,@3,@0,@7200,@7200))
+define case3()
+  under "Payment follows a successful nontechnical appeal for this client (3)" if not (גביית_ערעור(@דן,@שי,@ערעור,@שכר,@3,@0,@7200,@7201))

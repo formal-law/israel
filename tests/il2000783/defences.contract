@@ -1,0 +1,4 @@
+define case1()
+  under "Defence and the date of office" if not (דרישה_ממנהל(@נגה,@דן,@גל,@אטלס,@איחור,@2025041600))
+define case2()
+  under "Defence and the date of office (2)" if not (דרישה_ממנהל(@נגה,@דן,@ניר,@אטלס,@איחור,@2025041600))

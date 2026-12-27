@@ -1,0 +1,4 @@
+define case1()
+  under "The morning of the fourth anniversary" if פרסום_עיצום(@דן,@אטלס,@מידע,@שם,@2028123199)
+define case2()
+  under "The morning of the fourth anniversary (2)" if not (פרסום_עיצום(@דן,@אטלס,@מידע,@שם,@2029010100))

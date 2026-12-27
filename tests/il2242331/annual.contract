@@ -1,0 +1,6 @@
+define case1()
+  under "The annual floor and opposing ceilings" if העברת_פער(@קופה,@מרכז,@רגיל,@2027,@1000) and תקרה_מתואמת(@קופה,@מרכז,@חבילה,@2027,@11000)
+define case2()
+  under "The annual floor and opposing ceilings (2)" if תשלום_שנתי(@קופה,@מרכז,@רגיל,@2027,@1900) and not תשלום_שנתי(@קופה,@מרכז,@רגיל,@2027,@1000)
+define case3()
+  under "The annual floor and opposing ceilings (3)" if תשלום_שנתי(@קופה,@מרכז,@חבילה,@2027,@12270) and not תשלום_שנתי(@קופה,@מרכז,@חבילה,@2027,@12271)

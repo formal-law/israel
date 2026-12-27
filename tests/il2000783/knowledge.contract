@@ -1,0 +1,8 @@
+define case1()
+  under "Domestic exposure carries duties on the specific knowledge" if חובה_על_הנעבר(@רות,@חשיפה,@סודיות,@2025010100)
+define case2()
+  under "Domestic exposure carries duties on the specific knowledge (2)" if not (חובה_על_הנעבר(@גל,@חשיפה,@סודיות,@2025010100))
+define case3()
+  under "Domestic exposure carries duties on the specific knowledge (3)" if עבירת_ידע_שלוש_שנים(@דן,@חשיפה,@אטלס,@2025010100)
+define case4()
+  under "Domestic exposure carries duties on the specific knowledge (4)" if not (עבירת_ידע_שלוש_שנים(@רות,@חשיפה,@אטלס,@2025010100))

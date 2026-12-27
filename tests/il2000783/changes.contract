@@ -1,0 +1,8 @@
+define case1()
+  under "Control and direct foreign ownership" if לחתום_בהגשה(@רות,@מניות,@אטלס,@2025010200)
+define case2()
+  under "Control and direct foreign ownership (2)" if not (דיווח_לוועדה(@רות,@מניות,@אטלס,@2025010300))
+define case3()
+  under "Control and direct foreign ownership (3)" if דיווח_לוועדה(@דן,@מניות,@אטלס,@2025010300)
+define case4()
+  under "Control and direct foreign ownership (4)" if הפרה_מנויה(@דן,@אטלס,@מניות,@2025010300,@6000)
