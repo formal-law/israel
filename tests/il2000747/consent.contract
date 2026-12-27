@@ -1,0 +1,8 @@
+define case1()
+  under "Two disclosures to Ruth, one withdrawal and renewal, no consent for disclosure to Dan" if not (חובת_סודיות(@טל,@ראשון,@רות,@25) or חובת_סודיות(@טל,@שני,@רות,@25))
+define case2()
+  under "Two disclosures to Ruth, one withdrawal and renewal, no consent for disclosure to Dan (2)" if חובת_סודיות(@טל,@ראשון,@רות,@49) and not חובת_סודיות(@טל,@שני,@רות,@49)
+define case3()
+  under "Two disclosures to Ruth, one withdrawal and renewal, no consent for disclosure to Dan (3)" if not (חובת_סודיות(@טל,@ראשון,@רות,@74) or חובת_סודיות(@טל,@שני,@רות,@74))
+define case4()
+  under "Two disclosures to Ruth, one withdrawal and renewal, no consent for disclosure to Dan (4)" if חובת_סודיות(@טל,@אחר,@דן,@25) and חובת_סודיות(@טל,@אחר,@דן,@74)
