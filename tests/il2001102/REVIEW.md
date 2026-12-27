@@ -1,6 +1,40 @@
-Current first reading. Earlier changes consolidated only. [Pinned revision](https://he.wikisource.org/w/index.php?oldid=3024580) CC BY-SA 4.0. [Official text](https://fs.knesset.gov.il/25/law/25_lsr_7458915.pdf) [print archive](https://fs.knesset.gov.il/25/law/25_lsr_7458915.pdf).
-Gazette pages checked: SH ספר החוקים 3432, עמ׳ 688 p688 §§1–2 amending §31A via printed issue and rendered pages. Enacted 2025-06-23, published 2025-06-25.
-[SH3432](https://olaw.org.il/laws/law-3432.pdf) checked against official browser text. Restored §59(d) and §§64–66 from [1996 original](https://fs.knesset.gov.il/13/law/13_lsr_211303.PDF) and [SH1579 pp220,222](https://olaw.org.il/laws/law-1579.pdf), rendered. §60A administrative deferrals are editorial references (KT 5780 pp132,1496 and 5781 p764 through June 3 2021). Schedule expired.
-Expect monthly domestic unit 400 at half tariff, unit 401 and business use excluded. Woman aged 62 on income support qualifies under the special rule through 2025 only. Reject reduction in benefit value and withholding Finance consent. Approval of another regulation cannot permit removing an added group. Test 17 and 19 per mille inclusive, with wrong year and missing evidence.
-One monthly household observation per consumer and year, units numbered from 1. Cap inputs are exact per mille of total payments, never rounded. The 2025 comparator describes the former 1.5% rule, distinct from the 2026 commencement. Proposed benefits supplied in common value units. A regulation identifies the amendment and group. Each licence has one holder per snapshot, one outstanding payment per debtor, creditor and licence. An action identifies a site, time and any affected installation, with the actual power in MW supplied for a generation check. All evidence open. Specialized exemptions, cross-ownership caps, price methodology, detailed transitional conditions, external law and offences need deeper review. Dates YYYYMMDD.
-16 contracts passed. Excluding 17 per mille failed capFirst in scratch.
+# Electricity Sector Law, 1996
+
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
+
+## Sources
+
+[Pinned consolidated text](https://he.wikisource.org/w/index.php?oldid=3024580), CC BY-SA 4.0. [Official text of Amendment 20](https://fs.knesset.gov.il/25/law/25_lsr_7458915.pdf), Sefer HaHukim 3432, p. 688, §§1–2 amending §31A, enacted 2025-06-23 and published 2025-06-25. [SH 3432](https://olaw.org.il/laws/law-3432.pdf) was checked against the official text. §59(d) and §§64–66 were restored from the [1996 original](https://fs.knesset.gov.il/13/law/13_lsr_211303.PDF) and [SH 1579, pp. 220 and 222](https://olaw.org.il/laws/law-1579.pdf). The deferrals made under §60A (KT 5780 pp. 132 and 1496, KT 5781 p. 764) are editorial references and are not in the text. The Schedule has expired. The former wording of earlier amendments is not available here.
+
+## How to supply records
+
+* Days are `YYYYMMDD`. Closed inputs are complete registers. Open inputs are evaluations and stay unknown when nobody recorded them.
+* Every licence, application, episode of activity, sale, transaction, instrument, appointment, decision and entry has its own name. Generation and the sale of that electricity are two episodes joined by `מקור_החשמל`.
+* A bill names the first day of its month. Price and charge use the same money unit. A charge is excessive only if it exceeds the exact amount by a whole unit.
+* Power is in kilowatts. Market volumes are for the date examined. `חסר_נתון_נתח`, `חסר_נתון_תקרה`, `חסר_תעריף_לתשלום` and `חסר_הספק_המיתקן` report missing measurements.
+* Hours of an urgent entry are counted from one origin. A limit on its length is recorded as a stop order.
+* The commencement of Amendment 16 and the publication of Amendment 14 are supplied as dates, since the text does not state them.
+
+## Reading by section
+
+* **3.** Exemptions attach to an episode and to one branch of activity. The transfer exemption covers supply only when its source is itself exempt.
+* **4, 6, 6A.** Structural and personal bars are tested on the day the application is considered. Market shares are compared as multiplied totals. The former law on ministerial approval of old licences is an open finding.
+* **7, 9(d), 14, 16, 31A, 33, 58.** One table states who makes each instrument and whose consultation, consent or approval must come first. Publication is a separate duty and not a condition of validity. Whether service criteria fit the development plan (§33) is left to external evidence.
+* **8.** The considerations are tested for applications and for approvals under §§11–13.
+* **9, 17A.** A licence ends only by a decision made with authority: ground, hearing, and ministerial approval where required. Payment before cancellation ends the §17A duty.
+* **11–15.** Approval must precede the transaction.
+* **22–29, 41.** Office is computed from the appointment, its term and each way it can end. A conflict of interest bars appointment and is reported as a prohibition afterwards. It does not end the office by itself.
+* **46–50.** Every owner or possessor must consent or be served with an authorisation. The 25 days must have passed in full.
+* **52–55.** Conduct and penalties are stated. The base fines and the mental element outside §52(b) come from the Penal Law. Interference and connection under §54 are read as acts without right or the supplier's permission.
+* **60, 60A.** Extensions feed the single definition of a licence in force. Replacement of the unified licence is recorded per branch, not per area.
+* **64–66** amend the Government Companies Law, the Administrative Offences Law and the Civil Service (Appointments) Law. Their combined text belongs to those titles. Sections 7(b), 49(a), 58D(c–d) and the tax definitions of §62(f)(3) were read quickly or left to external evidence.
+
+Untested: partial combinations of transmission and supply licences, an approved share purchase, the list of permitted works on land, and the days of employment in corporate liability.
+
+## Questions for review
+
+1. **§13(c) and §15(b).** A person holds means of control in a network company without approval and a dividend is declared. Section 13(c) denies it, while §15(b) lets the person share profits. The draft applies §13(c) to an unlawful holding and §15(b) to rights under a void transaction (`grants`, `licence`).
+2. **§31A(b)(1).** Regulations replace 50 percent of 400 units by 40 percent of 600. The largest possible benefit rises, but a household using 400 units gets less. The draft rejects them, because the floor must hold at every level of use (`regulations`).
+3. **§6A.** Does the bar on generation bind the electricity company while it holds the old unified licence, or only after separate licences under §4(b1)(2)? The draft applies it at once, since §60A(f) grants permissions despite §6A (`transition`).
+4. **§3(b)(1)(a) and (g).** A small producer sells to a neighbour under the Authority's rules. Paragraph (g) exempts the supply, but paragraph (a) keeps the generation exemption only for sales under (c) or (d). The draft requires a generation licence (`exemptions` shows the sale without any rules).
+5. **§25(a).** Three members serve and two seats are vacant. Do two members present form a quorum? The draft counts a majority of serving members because of §26. Counting five seats would require three (`meetings`).
