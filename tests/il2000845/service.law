@@ -1,0 +1,11 @@
+# Written by tools/cases.py from service.facts. Change that file.
+סוג אדםבס = P, L
+סוג אירועבס = X, Y
+סוג כלאז_משך = 2, 3, 5, 1, 4
+
+# Each party must receive that order even after the other has been served
+כן כלאז_החלטת_מניעה(X)
+כן כלאז_הוראת_מניעה_לזוג(X,P,L,2)
+כן כלאז_מסירת_הוראה_בכתב(X,P,3)
+כן כלאז_מסירת_הוראה_בכתב(Y,L,3)
+כן כלאז_מסירת_הוראה_בכתב(X,L,5)

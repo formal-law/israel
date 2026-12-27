@@ -1,9 +1,32 @@
 # Prisons Ordinance
 
-Gazette pages checked: Official https://fs.knesset.gov.il/25/law/25_lsr_14308445.pdf browserText lines 0–71 and rendered SH 3575 p1048 https://olaw.org.il/laws/law-3575.pdf checked for both extensions, §3 transition, signatures and adoption date. CC BY-SA 4.0 adaptation https://he.wikisource.org/w/index.php?oldid=3099029. Applied §1(2) without duplicated superseded causal language and §2 through 31 July 2027 for §36 rather than the mirror's January date. Transition belongs to the amending Act and is linked to §19כ. Publication 29 July 2026 taken as commencement. Consolidated duplicate headings for both versions, retained their timing and all schedules including the revoked third. Normalized spelling of second schedule heading. Omitted comparison index, editorial amendment history and historical signatures. Earlier revised text issue 21 p459 and intervening changes require separate historical reconstruction.
+The earlier Gazette comparison used the official https://fs.knesset.gov.il/25/law/25_lsr_14308445.pdf browserText lines 0–71 and rendered SH 3575 p1048 https://olaw.org.il/laws/law-3575.pdf checked for both extensions, §3 transition, signatures and adoption date. CC BY-SA 4.0 adaptation https://he.wikisource.org/w/index.php?oldid=3099029. The text applies §1(2) once and follows the printed §2 extension of §36 through 31 July 2027. The mirror used January. Transition belongs to the amending Act and is linked to §19כ. Publication 29 July 2026 taken as commencement. Consolidated duplicate headings for both versions, retained their timing and all schedules including the revoked third. Normalized spelling of second schedule heading. Omitted comparison index, editorial amendment history and historical signatures. Earlier revised text issue 21 p459 and intervening changes require separate historical reconstruction.
 Restored §19טו(b)–(e) from rendered https://olaw.org.il/laws/law-2499.pdf p244 in place of text duplicated from §19יד in the consolidation.
 
-## Integrated chapter checks
+## First approximation of the whole Ordinance
+
+The 22 chapters and all three joint records retain their 196 earlier assertions. The 146 additional assertions are author checks only. No lawyer has reviewed the result. At revision `1a55bdb5` the refrigerator safety example separated an act from the resulting state, a useful distinction for custody, destruction and return of belongings. The military rescue example distinguished people and the times of qualifying events. That distinction matters for admissions and notices, leave and departure, later convictions and payments to several people. Both examples had two clean model readings.
+
+### Changes and limits
+
+* **§§1–19יט.** In `property`, a custody episode ties each article to the person released. Actual return or destruction ends the physical return duty. `ward` distinguishes admission for observation from the ward head's notices to two offices. `copies` keeps the written separation decision due when grounds are withheld. `hearing` distinguishes performance from meeting the 48-hour limit.
+* **Amendment §§1–3, §§19כ–כא and 36.** Apply the replaced causal phrases through 28 July 2026, and the new ones from 29 July. The temporary periods come from this consolidation. No earlier edition or complete former definition of the special security situation is supplied. Treat satisfaction of that term as evidence. `emergency` checks authority when the committee acts, separate ministerial and commissioner reports, and notice after cancellation. A document identifies a declaration with one current extension stage. Time in that stage and countable days are supplied for the observation. Dated delivery and cancellation govern a sequence of observations. `saving` contrasts an operative declaration with a lapsed one and applies the changed occupancy test to the placement. Water and food remain due in both cases. The enabling period ends on 31 January 2027.
+* **§§20–52.** In `leave`, authority, cause and half served are assessed at grant. The 45-day remaining term is assessed on departure. Ordinary leave remains available on the same terms. The working reading keeps the reference to the operations notified on 8 October 2023 identifiable through 31 July 2027. The March 2027 check depends on that reading and requires no live declaration. The earlier security definition is missing and the last control leaves that earlier factual test open. A licence remains due on a subsisting grant. Police powers are tested at exercise. `service` tracks the written direction for each of prisoner and lawyer. `group` joins the scheduled conviction to the prisoner's status, suspicions, intelligence advice and duration for the group route only.
+* **§§52א–68ו and first schedule.** `condition` places the additional offence within the suspended sentence period and waits for conviction, which can be later as in §110נט(b). `noon` separates the manager's immediate duty from lateness on an ordinary adjusted release day. `bands` derives the initial release duty using the actual schedule, the applicable sentence basis in months, the shortest remainder in weeks and the occupancy and exclusion tests for the same decision. The last temporary day and first permanent day give different results. Priority and possible enlargement remain separate. The printed overlap in part C still needs a determination where the two results differ.
+* **§§69–110עג.** `visitor` follows the interview request to the requested visitor. `renewal` follows notification after day 60, subject to the special 90-day rule. `retirement` checks which adjudicator may finish which case. `stay` distinguishes the tribunal at sentence, its chair until filing or expiry, and the appellate president on filing. `collection` tracks each collected component and its own payee. Aggregate statutory limits and the amount actually collected remain evidence.
+* **§§111–133 and remaining schedules.** `followup` runs the senior officer's two months from receipt. Outstanding defects require reasons. `annual` keeps the March deadline and privacy restriction distinct from later performance. The earlier checks for search safeguards, expired special custody, annulled private prisons, protected records and discipline schedules remain in their chapters.
+
+Closed histories assume complete records of the named occurrences, including timely committee votes, individual collection components and their recipients. Other predicates may stay open. A date alone cannot separate two acts that day. For ordered events the records use ordinal positions, elapsed units or dates with two extra digits for order. For the stay and follow-up controls, the last calendar day is supplied and counts in full. Moving service or sentence from position 00 to 99 leaves the result unchanged at position 50 on that day. A leap day counts as an ordinary calendar day in elapsed periods. If the ending month lacks a matching day, its applicable last day must be supplied. These rules do not compute that date. Duration tests in the chapter records still use supplied elapsed time, status at the relevant stage and incorporated-law findings. They do not reconstruct service histories or the prison population.
+
+## Questions for review
+
+1. **Amendment §3.** A declaration made before 29 July already expired in June. Does the phrase covering prior declarations revive it until 15 September? `saving` reads continuation as requiring a declaration still in force at commencement. `emergency` leaves missing lapse evidence open. An express revival or a decision applying this transition to a spent instrument would distinguish the readings. This question recurs with temporary extensions.
+2. **§19יט(b).** A prisoner files an appeal against a treatment order without obtaining a stay. Does the 48-hour hearing deadline still run? `hearing` applies the final sentence from filing independently of the stay. A narrower reading confines it to the preceding stay procedure. A ruling on a non-stayed appeal would distinguish the two.
+3. **§110סו(c).** A tribunal awards compensation solely for distress under §110סה(a1). Should the affected person receive it directly? `collection` applies the express exception only to §110סה(a), leaving the other component for the general fund. A broader reading would include the distress award. Check whether that later paragraph is treated as part of the cross-reference for payment purposes.
+
+## Earlier chapter records
+
+The following notes document the original checks, including historical mutation results. The changes above govern the additional checks. The chapter labels identify the parts in the split receipt.
 
 Each chapter has its own finite test record. Joint tests reuse the relevant declarations and definitions verbatim with common role populations and matching event, site and person identities. External evidence remains local to the stated scenario.
 
@@ -17,55 +40,7 @@ Synthetic scenarios vary age and timing independently. Approval, recommendation 
 
 Expect bed first inmate first prison only, pre-charge detainee excluded but separate §9 rights. Hospital appointment minimum two, ends on earlier event. Open status unresolved.
 
-## Coverage
-
-- 11 משמורת_חוקית
-- 11 משמעת_ותקנות_גם_בחוץ
-- 11א חשש
-- 11א אישור_ציבורי
-- 11א כבילת_קטין
-- 11א הודעת_סוהר_ורשות_שופט_להסיר
-- 11ב זכאי
-- 11ב חובת_מיטה
-- 11ב כבוד_בריאות_תברואה_ניקיון_וטיפול_נדרש
-- 11ב השגחה
-- 11ב מזרן_שמיכות_אישיים_וחפצים_כתקנות
-- 11ב מים_ומזון_מתאים_בכמות_והרכב
-- 11ב בגדים_מוצרי_ניקיון_ומצעים_כפקודות
-- 11ב תאורה_ואוורור_סבירים
-- 11ב הליכה_יומית_באוויר_לפי_תקנות
-- 11ב פרסום_בולט_של_זכויות_וחובות
-- 11ב דיווח_שנתי_לשר
-- 11ב תקנות_ביצוע_ותנאים_נוספים
-- 11ג שילוב_פנאי_או_חינוך_לפי_תקנות_ופקודות
-- 11ד בחינת_נציב_ושילוב_מרבי
-- 11ד שילוב_בשיקום_לפי_תקנות_ופקודות
-- 11ד חובת_הוראות
-- 11ה שמירת_זכויות_9
-- 12 צו_כללי_או_פרטי_חרף_צו_מאסר
-- 12 בדיקה_לפני_העברה
-- 13 העברה_גם_ללא_הכרזה
-- 13 חלק_מהמקור
-- 13 החזרה
-- 14 ייעוד_גם_בחוץ
-- 15 תחולה
-- 15 העברה_לבדיקה
-- 15 הודעה_לנציב_ומחוזי_ואשפוז_באגף
-- 15 העברה_לבית_חולים_לבדיקה
-- 15 הוראת_אשפוז_9
-- 15 בחירת_נציב_אגף_או_בית_שקבע_מחוזי
-- 15 הכרעת_ראש_שירותי_נפש
-- 15 כדין_כפוי
-- 15 החזרה_מהסתכלות_או_אשפוז
-- 15 הודעת_ראש_לנציב_ומחוזי_והעברה_לפי_קביעת_נציב
-- 16 רשות_אשפוז
-- 16 משמורת_באשפוז
-- 16 תעודת_המשך_חתומה_למנהל_בסוף_כל_חודש
-- 17 הודעה_למנהל_והחזרה_מיידית
-- 18 חובת_זהירות
-- 18 חוקיות_מוגבלת
-- 19 מינוי
-- 19 אחריות_וסמכות_נחוצה_ונוכחות_אחד_תמיד
+§§11–11ה cover lawful custody, restraints, basic conditions and rehabilitation. §§12–14 address transfers and temporary accommodation. §§15–19 separate the mental health assessment, choice of hospital, return and continuing custody, including §15(h), and duties during outside hospitalization.
 
 Temporary mutation כ >= 2 → כ > 2 failed pr02Pair.
 pr02.txt oldid 3099029. Person, official, origin and destination are distinct roles per transfer snapshot. §11ב first prisoner and site, unlike pre-charge detainee. §§11א–ה external orders, regulatory detail and §9 rights preserved. §§12–19 judgments and signed notices are observations per incident, mental health statuses under 1991 law, no assessment inferred. §19 ends at first terminating event.
@@ -117,7 +92,7 @@ Pinned current pr09. Event uniquely identifies petition, reference date, facilit
 
 ## pr10
 
-pr10 §§68א–ו revision 3099029 CC BY-SA 4.0. Expected inclusive 20220320–20261231, half served enough only with excess and applicable group. Wrong requester prevents delay. Event identifies one decision snapshot, document a single order or report. §68א shortest weeks, sentences in months, external civil or military determinations. §68ב count and operative capacity include hospitalized, leave and detained persons, aggregated externally. §§68ג–ג2 table values imported per pr21 month group and week ceiling, service stoppage substitutes remaining sentence. Additional release authorization distinct from actual enlargement and excluded column B of part C. §68ד tie assessed per pair within group, priority counts supplied externally. §§68ה–ו external victim and incorporated parole procedure, statutory reporting buckets at applicable annual or six-month observation.
+pr10 §§68א–ו revision 3099029 CC BY-SA 4.0. Expected inclusive 20220320–20261231, half served enough only with excess and applicable group. Wrong requester prevents delay. Event identifies one decision snapshot, document a single order or report. §68א shortest weeks, sentences in months, external civil or military determinations. §68ב count and operative capacity include hospitalized, leave and detained persons, aggregated externally. §§68ג–ג2 now use the pr21 month group and week ceiling in the joint release rules, service stoppage substitutes remaining sentence. Additional release authorization distinct from actual enlargement and excluded column B of part C. §68ד tie assessed per pair within group, priority counts supplied externally. §§68ה–ו external victim and incorporated parole procedure, statutory reporting buckets at applicable annual or six-month observation.
 
 Mutation in a temporary copy replacing י <= 20261231 with י < 20261231 failed pr10End(). 8 distinguishing checks.
 
@@ -164,7 +139,7 @@ Six tests. Substituting representative failed pr17Authority. One complaint per e
 
 ## pr18
 
-pr18.txt §§128א–ה, revision 3099029 CC BY-SA 4.0. Expected December 31 inclusive and no following-day power, different facility fails. Custody leads to detention rather than exclusion on refusal. No force risking injury. Roles guard, subject, site, appointment document and encounter are distinct. §128א incorporated terms external. §§128ב–ג identity of deployment and directions bound. §128ד tests authorization prerequisites separately from proof of subsisting appointment, assumes lawful underlying demands and actual seizures under this chapter where specified. Detention imports §§72–74 and 44, mechanics external. §128ה first effective date external, all powers expired today.
+pr18.txt §§128א–ה, revision 3099029 CC BY-SA 4.0. Expected December 31 inclusive and no following-day power, different facility fails. Refusal by a person in custody engages the detention rule. No force risking injury. Roles guard, subject, site, appointment document and encounter are distinct. §128א incorporated terms external. §§128ב–ג identity of deployment and directions bound. §128ד tests authorization prerequisites separately from proof of subsisting appointment, assumes lawful underlying demands and actual seizures under this chapter where specified. Detention imports §§72–74 and 44, mechanics external. §128ה first effective date external, all powers expired today.
 
 Mutation in a temporary copy replacing י <= 20041231 with י < 20041231 failed pr18Day(). 7 distinguishing checks.
 
@@ -183,7 +158,7 @@ Mutation in a temporary copy replacing י <= 331 with י < 331 failed pr20Due().
 ## pr21
 
 One month excluded. Six months allows eight weeks temporary, two permanent. Seven months with 13 weeks and parole depends on C overlap, wrong inmate cannot borrow decision. Dates inclusive from 20 March 2022 to 31 December 2026.
-Pinned reader. Visually checked SH2941 p486 overlap C(2),(3) lower limit six months both. SH3067 changes C column C amounts only. Raw thresholds satisfy any row, combined C requires specific determination if outcomes differ. No ordinary column B over 36 months. One sentence and parole decision per inmate/event at reference date. §68ג group selection, half served and extensions external. Six-month strict mutation fails Test1.
+Pinned reader. Visually checked SH2941 p486 overlap C(2),(3) lower limit six months both. SH3067 changes C column C amounts only. Raw thresholds satisfy any row, combined C requires specific determination if outcomes differ. No ordinary column B over 36 months. One sentence and parole decision per inmate/event at reference date. In the standalone schedule checks §68ג group selection, half served and extensions are external. Six-month strict mutation fails Test1.
 
 ## pr22
 

@@ -1,0 +1,14 @@
+# Written by tools/cases.py from noon.facts. Change that file.
+סוג אדםבס = M, A, B
+סוג אירועבס = X
+סוג כלאט_דקה = 540, 600, 725, 539, 660, 720, 721
+
+# Responsibility from eligibility, deadline at noon and eventual performance
+כן כלאט_מנהל(M,X)
+כן כלאט_אסיר(A,X)
+כן כלאט_הגיעמועד(A,X)
+כן כלאט_זכאות_בדקה(A,X,540)
+לא כלאט_חריפה(A,X)
+לא כלאט_מסוכנת(A,X)
+כן כלאט_שוחררבדקה(B,X,600)
+כן כלאט_שוחררבדקה(A,X,725)

@@ -1,0 +1,12 @@
+# slice il2000845.slices.json pr04
+## 19 a late appeal hearing ends the outstanding duty and leaves the missed deadline
+כן כלאד_החלטה(A,Appeal,D)
+כן כלאד_הגשת_ערעור_בשעה(Appeal,D,10)
+כן כלאד_דיון_בערעור_בשעה(Appeal,X,25)
+כן כלאד_דיון_בערעור_בשעה(Appeal,D,60)
+? yes: כלאד_נותר_לדון_בערעור(@A,@Appeal,@D,@10)
+? yes: כלאד_נותר_לדון_בערעור(@A,@Appeal,@D,@25)
+? no: כלאד_חלפו_ארבעים_ושמונה_בלי_דיון(@A,@Appeal,@D,@58)
+? yes: כלאד_נותר_לדון_בערעור(@A,@Appeal,@D,@59)
+? no: כלאד_נותר_לדון_בערעור(@A,@Appeal,@D,@60)
+? yes: כלאד_חלפו_ארבעים_ושמונה_בלי_דיון(@A,@Appeal,@D,@60)

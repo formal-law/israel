@@ -1,0 +1,8 @@
+define case1()
+  under "Mandatory forwarding to the requested official visitor and optional interview" if כלאכ_על_המנהל_להעביר(@X,@S,@M,@A,@V,@1)
+define case2()
+  under "Mandatory forwarding to the requested official visitor and optional interview (2)" if כלאכ_על_המנהל_להעביר(@X,@S,@M,@A,@V,@2)
+define case3()
+  under "Mandatory forwarding to the requested official visitor and optional interview (3)" if not (כלאכ_על_המנהל_להעביר(@X,@S,@M,@A,@V,@3))
+define case4()
+  under "Mandatory forwarding to the requested official visitor and optional interview (4)" if כלאכ_איןחובתראיון(@V,@A,@S,@X)

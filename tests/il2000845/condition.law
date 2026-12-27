@@ -1,0 +1,18 @@
+# Written by tools/cases.py from condition.facts. Change that file.
+סוג אדםבס = A, B
+סוג אירועבס = Old, X, Y
+סוג כלאח_ימים = 1
+סוג כלאח_כסף = 10
+סוג כלאח_מספר = 20, 40, 45, 41, 43, 44
+סוג מסמךבס = Order
+
+# Offence on the last eligible day with a conviction after the period
+כן כלאח_תנאי(A,Old)
+כן כלאח_תקופה_בפסק(A,Old,20,40)
+כן כלאח_מעשה_נוסף(A,X,40)
+כן כלאח_זהה_או_דומה(A,Old,X)
+כן כלאח_הרשעה_נוספת(B,X,40)
+כן כלאח_הרשעה_נוספת(A,X,45)
+כן כלאח_מעשה_נוסף(A,Y,41)
+כן כלאח_זהה_או_דומה(A,Old,Y)
+כן כלאח_הרשעה_נוספת(A,Y,43)

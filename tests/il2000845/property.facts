@@ -1,0 +1,22 @@
+# slice il2000845.slices.json pr01
+## 7 a return belongs to one prisoner and one article
+סוג כלאא_חודשים = 22
+סוג כלאא_שנים = 17
+כן כלאא_משמורת_כדין(A,North)
+כן כלאא_הופקד_לפרק_המאסר(A,Coat,North,Leave)
+כן כלאא_הופקד_לפרק_המאסר(A,Case,North,Leave)
+כן כלאא_הביא(A,Case,North)
+לא כלאא_רשאי(A,Case,North)
+כן כלאא_הביא(A,Coat,North)
+לא כלאא_רשאי(A,Coat,North)
+כן כלאא_שוחרר(A,North,Leave)
+כן כלאא_יום_שחרור(Leave,20260901)
+כן כלאא_הוחזר_בפועל(B,Coat,North,20260902)
+כן כלאא_הוחזר_בפועל(A,Case,North,20260902)
+כן כלאא_הוחזר_בפועל(A,Coat,North,20260903)
+? no: כלאא_נותר_להחזיר(@A,@Coat,@North,@20260831)
+? yes: כלאא_נותר_להחזיר(@A,@Coat,@North,@20260901)
+? yes: כלאא_נותר_להחזיר(@A,@Coat,@North,@20260902)
+? no: כלאא_נותר_להחזיר(@A,@Coat,@North,@20260903)
+? yes: כלאא_נותר_להחזיר(@A,@Case,@North,@20260901)
+? no: כלאא_נותר_להחזיר(@A,@Case,@North,@20260902)

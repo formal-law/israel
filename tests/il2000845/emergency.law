@@ -1,0 +1,50 @@
+# Written by tools/cases.py from emergency.facts. Change that file.
+סוג אדםבס = אין
+סוג אירועבס = Ask
+סוג כלאה_גוף = Sub
+סוג כלאה_חודשים = 1
+סוג כלאה_ימים = 1
+סוג כלאה_תאריך = 20260728, 20260729, 20260730, 20260731, 20260802, 20260804, 20260801, 20260803
+סוג מסמךבס = Old, Saved, New, Unknown
+סוג מתקןבס = אין
+
+# 19K the same evidence changes eligibility for a new declaration and the substitute committee
+כן כלאה_מצב_ביטחוני_שבשלו_ננקטו_הפעולות(Old)
+לא כלאה_עלייה_מכוח_פעולות_אוקטובר(Old)
+כן כלאה_צורך_מיידי(Old)
+כן כלאה_חסר_שטח(Old)
+כן כלאה_המלצת_נציב(Old)
+כן כלאה_הסכמת_ראש_ממשלה(Old)
+כן כלאה_הסכמת_שר_ביטחון(Old)
+כן כלאה_אין_ועדה_לביטחון_לאומי(Old)
+לא כלאה_ביטחון_לאומי(Old,Sub)
+כן כלאה_חוץ_וביטחון(Old,Sub)
+
+# 19KA the two officers report separately in response to the same referral
+כן כלאה_פנייה(Old,Sub)
+כן כלאה_מועד_פנייה(Old,Ask)
+כן כלאה_יום_דיווח(Old,Ask,20260729)
+כן כלאה_דיווח_נמסר(Ask,Sub,שר_הצעדים,20260730)
+כן כלאה_דיווח_נמסר(Ask,Sub,נציב_הנתונים,20260731)
+
+# Cancellation ends operation immediately and creates a separate notification duty
+כן כלאה_ניתן_לפני_תחילה(Saved)
+לא כלאה_פקע_לפני_תחילה(Saved)
+כן כלאה_הוכרז(Saved)
+כן כלאה_נמסר(Saved)
+כן כלאה_בוטל(Saved)
+כן כלאה_ביטול_ביום(Saved,20260802)
+כן כלאה_נודע_לנציב_על_ביטול(Old,20260802)
+כן כלאה_נודע_לנציב_על_ביטול(Saved,20260804)
+
+# A substitute's vote the day before the new power remains ineffective
+כן כלאה_אישור_במועד(Old,Sub,20260728)
+כן כלאה_אין_ועדה_לביטחון_לאומי(New)
+כן כלאה_חוץ_וביטחון(New,Sub)
+כן כלאה_אישור_במועד(New,Sub,20260729)
+
+# A date of issue alone does not decide whether an earlier declaration lapsed
+כן כלאה_ניתן_לפני_תחילה(Unknown)
+כן כלאה_הוכרז(Unknown)
+כן כלאה_נמסר(Unknown)
+לא כלאה_בוטל(Unknown)

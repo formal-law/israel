@@ -1,0 +1,13 @@
+# Written by tools/cases.py from copies.facts. Change that file.
+סוג אדםבס = A, B
+סוג אירועבס = אין
+סוג כלאג_מספר = 1, 2, 3
+סוג מסמךבס = D
+סוג מתקןבס = אין
+
+# 19 separation copies are still due when reasons are withheld
+כן כלאג_החלטה_מינהלית(A,D)
+כן כלאג_ניתנה_החלטה(A,D,1)
+כן כלאג_מצא_נותן_פגיעה_בעילה(A,D)
+כן כלאג_קיבל_העתק(B,D,2)
+כן כלאג_קיבל_העתק(A,D,3)

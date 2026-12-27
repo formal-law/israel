@@ -1,0 +1,8 @@
+define case1()
+  under "Separate publication by the officer completes one year's report" if נותר_לפרסם_דוח(@רשות,@2017,@2018010100)
+define case2()
+  under "Separate publication by the officer completes one year's report (2)" if נותר_לפרסם_דוח(@רשות,@2017,@2019020100)
+define case3()
+  under "Separate publication by the officer completes one year's report (3)" if not (נותר_לפרסם_דוח(@רשות,@2017,@2019020300))
+define case4()
+  under "Separate publication by the officer completes one year's report (4)" if נותר_לפרסם_דוח(@רשות,@2018,@2019020300)

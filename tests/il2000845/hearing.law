@@ -1,0 +1,12 @@
+# Written by tools/cases.py from hearing.facts. Change that file.
+סוג אדםבס = A
+סוג אירועבס = Appeal
+סוג כלאד_מספר = 10, 25, 60, 58, 59
+סוג מסמךבס = D, X
+סוג מתקןבס = אין
+
+# 19 a late appeal hearing ends the outstanding duty and leaves the missed deadline
+כן כלאד_החלטה(A,Appeal,D)
+כן כלאד_הגשת_ערעור_בשעה(Appeal,D,10)
+כן כלאד_דיון_בערעור_בשעה(Appeal,X,25)
+כן כלאד_דיון_בערעור_בשעה(Appeal,D,60)

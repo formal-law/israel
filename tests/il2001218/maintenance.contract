@@ -1,0 +1,6 @@
+define case1()
+  under "Part A item 58 excludes the certificate route but leaves the temporary rule intact" if שוחיבור_התראה_במקום_עיצום(@קטן,@תקלה,@חלקאשו,@3830)
+define case2()
+  under "Part A item 58 excludes the certificate route but leaves the temporary rule intact (2)" if שוחיבור_תעריף_להפרה(@רגיל,@תקלה,@חלקאשו,@13680)
+define case3()
+  under "Part A item 58 excludes the certificate route but leaves the temporary rule intact (3)" if not (שוחיבור_התראה_במקום_עיצום(@רגיל,@תקלה,@חלקאשו,@13680))

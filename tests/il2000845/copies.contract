@@ -1,0 +1,8 @@
+define case1()
+  under "19 separation copies are still due when reasons are withheld" if כלאג_העתק_חסר(@A,@D,@1)
+define case2()
+  under "19 separation copies are still due when reasons are withheld (2)" if כלאג_העתק_חסר(@A,@D,@2)
+define case3()
+  under "19 separation copies are still due when reasons are withheld (3)" if not (כלאג_חובת_מסירת_נימוקים(@A,@D,@2))
+define case4()
+  under "19 separation copies are still due when reasons are withheld (4)" if not (כלאג_העתק_חסר(@A,@D,@3))

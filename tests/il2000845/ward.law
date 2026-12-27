@@ -1,0 +1,16 @@
+# Written by tools/cases.py from ward.facts. Change that file.
+סוג אדםבס = A, Director
+סוג אירועבס = Assessment
+סוג כלאב_מספר = 1, 2, 3, 4
+סוג מסמךבס = אין
+סוג מתקןבס = Site
+
+# 15 the ward admits a prisoner before both officials have been notified
+כן כלאב_אסיר_של(A,Site)
+לא כלאב_התקבל_בצו_מעצר(A,Site)
+כן כלאב_ראש_אגף(Director,Site)
+כן כלאב_מצא_הכרח_באשפוז(Director,A)
+כן כלאב_קביעת_ראש_במועד(Assessment,A,Director,Site,1)
+כן כלאב_מסר_קביעה(Assessment,Director,נציב_בתי_הסוהר,2)
+כן כלאב_התקבל_לתצפית(Assessment,A,3)
+כן כלאב_מסר_קביעה(Assessment,Director,פסיכיאטר_מחוזי,4)

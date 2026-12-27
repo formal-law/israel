@@ -1,0 +1,15 @@
+# Written by tools/cases.py from visitor.facts. Change that file.
+סוג אדםבס = M, A, V, W
+סוג אירועבס = X
+סוג כלאכ_עת = 1, 2, 3
+סוג מסמךבס = D
+סוג מתקןבס = S
+
+# Mandatory forwarding to the requested official visitor and optional interview
+כן כלאכ_מנהל(M,S)
+כן כלאכ_אסיר(A,S)
+כן כלאכ_מינהשרבכללי(V)
+כן כלאכ_בקשה(A,S,X)
+כן כלאכ_פנייה_לראיון(X,A,V,1)
+כן כלאכ_שלח_עם_הערות(X,M,W,2)
+כן כלאכ_שלח_עם_הערות(X,M,V,3)

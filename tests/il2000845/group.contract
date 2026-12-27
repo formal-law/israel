@@ -1,0 +1,8 @@
+define case1()
+  under "Schedule conviction still requires both suspicions, advice and a covered prisoner" if כלאגשר_סמכות_הגבלה_בשל_הרשעה(@A,@X,@3)
+define case2()
+  under "Schedule conviction still requires both suspicions, advice and a covered prisoner (2)" if not (כלאגשר_סמכות_הגבלה_בשל_הרשעה(@A,@X,@4))
+define case3()
+  under "Schedule conviction still requires both suspicions, advice and a covered prisoner (3)" if not (כלאגשר_סמכות_הגבלה_בשל_הרשעה(@B,@X,@3))
+define case4()
+  under "Schedule conviction still requires both suspicions, advice and a covered prisoner (4)" if not (כלאגשר_סמכות_הגבלה_בשל_הרשעה(@C,@X,@3))
