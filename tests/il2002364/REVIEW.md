@@ -10,7 +10,7 @@
 
 Use whole shekels for forecasts. Use a single exact unit throughout a tax ledger, including the indexed threshold and proposed outputs. The engine checks equalities without rounding. [Thirds of a shekel](thirds.facts) represent the fractional seven-month and one-third allocations. Other denominators may need a finer unit. Large combined ledgers can exceed the engine limits on aggregate terms or unknown facts. The examples separate different accounts and arithmetic checks. Some tests use small synthetic bases.
 
-Refrigerator safety informed [approval sequence and actual conclusion of an agreement](approval.facts). Military rescue informed [retaining the same person and payer across group calculations](tax.facts). Both examples had two clean model readings at `1a55bdb5`. The eight records here contain 76 author checks. No lawyer has reviewed the models.
+Refrigerator safety informed [approval sequence and actual conclusion of an agreement](approval.facts). Military rescue informed [retaining the same person and payer across group calculations](tax.facts). Both examples had two clean model readings at `1a55bdb5`. The eight records at the time of the blind sample contained 76 author checks. No lawyer has reviewed the models.
 
 ## Blind sample and replay
 
@@ -25,6 +25,12 @@ Replaying unchanged records cleared 24 differences. Nine persisted and three wer
 - The three new differences are open cost, excess and reporting answers. The record proves control at year-end alone. The expense date needs separate evidence.
 
 Separate runs supplied the missing group status at payment and assumed that the tax provisions applied to the unapproved agreement. Those seven open answers then matched. The zero-grant and four rounding differences remain. These runs reused the review questions.
+
+## Later revision of the §1 banking exclusion
+
+The [anniversary checks](anniversary.facts) preserve the order of same-day licensing and assessment. The seven-year exclusion ends at the start of the seventh anniversary of the later date, using the first licence in a continuous period and 31 March 2026. A licence on commencement day therefore has the same endpoint as an earlier one. For 29 February the draft provisionally uses 1 March when necessary.
+
+Moving only the licensing positions from 00 to 99 changed two of four answers, including the bank licensed on commencement day. The revised comparisons give all eight expected answers. The 30 original runnable blind records were also replayed unchanged. The same 12 of 97 answers differed. The four rejected submissions and the scope limits described above remain part of that earlier review.
 
 ## Questions for review
 
