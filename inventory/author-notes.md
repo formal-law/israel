@@ -82,6 +82,8 @@ times everything around them).
 * Parts and assemblies in `split.json` have the same names, calendar included. Each needs a nonempty `PART.cases.law` and
   `PART.contract`. Run `cases.py` on a facts file of the part, copy its `.law` and `.contract` there under those names, and
   reslice.
+* To slice an unsliced law, write the parts and `split.json`, an empty `PART.cases.law` and `PART.contract` for each part, and a stub `ID.slices.json` whose
+  `book` has the same form as in another sliced law (`tests/il2000128`). Then run `reslice.py ID --fresh`, which cannot create the first receipt itself.
 * To use another part's definitions, list `PART-deps.law` first in `books` and create it empty. `--sync` fills it. `--fresh`
   also clears leftovers, but drops names that only a question uses.
 * After changing a shared part, rerun `cases.py` for every part that loads it and renew those copies. Do not edit units
