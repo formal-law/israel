@@ -1,0 +1,6 @@
+define case1()
+  under "The conditional approval for non-unloading facilities expires on the earlier specified date" if אישור_שר_במועד(@ראשון,@אתר,@2017020200) and not אישור_שר_במועד(@שני,@אתר,@2017020200)
+define case2()
+  under "The conditional approval for non-unloading facilities expires on the earlier specified date (2)" if אישור_שר_במועד(@שני,@אתר,@2017020199) and not אישור_שר_במועד(@ראשון,@אתר,@2017090100)
+define case3()
+  under "The conditional approval for non-unloading facilities expires on the earlier specified date (3)" if לפרסם_אישור_ורשימה(@ראשון,@אתר,@2017020200) and not לפרסם_אישור_ורשימה(@שני,@אתר,@2017020200)

@@ -1,0 +1,6 @@
+define case1()
+  under "Silence on the first schedule. A different proposal receives a response" if ניתן_להתקין(@דן,@א,@2025012300) and not ניתן_להתקין(@דן,@א,@2025012299)
+define case2()
+  under "Silence on the first schedule. A different proposal receives a response (2)" if ניתן_להתקין(@דן,@ג,@2025012299)
+define case3()
+  under "Termination notice for compressed unloading alone escapes committee approval" if ניתן_להתקין(@דן,@הודעה,@2025012300) and not ניתן_להתקין(@דן,@תקנה,@2025012300)

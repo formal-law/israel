@@ -1,0 +1,6 @@
+define case1()
+  under "Two licences, hearing on only one and a later cancellation" if not (לבטל_או_לסרב_לחדש(@גל,@דן,@ראשון,@2025010101))
+define case2()
+  under "Two licences, hearing on only one and a later cancellation (2)" if לבטל_או_לסרב_לחדש(@גל,@דן,@ראשון,@2025010102) and not לבטל_או_לסרב_לחדש(@גל,@דן,@שני,@2025010102)
+define case3()
+  under "Two licences, hearing on only one and a later cancellation (3)" if not (לבטל_או_לסרב_לחדש(@גל,@דן,@ראשון,@2025010200))

@@ -1,0 +1,8 @@
+define case1()
+  under "One seizure per object, a different giver and a separate indictment" if להחזיר_לנותן(@גל,@דן,@דף,@2024010199) and להחזיר_לנותן(@גל,@דן,@דף,@2024010200)
+define case2()
+  under "One seizure per object, a different giver and a separate indictment (2)" if not (להחזיר_לנותן(@גל,@רון,@חוזה,@2024010200))
+define case3()
+  under "One seizure per object, a different giver and a separate indictment (3)" if המועד_חלף(@גל,@דן,@דף,@2024070200) and not המועד_חלף(@גל,@דן,@דף,@2024070199)
+define case4()
+  under "One seizure per object, a different giver and a separate indictment (4)" if להחזיר_לנותן(@גל,@דן,@דף,@2024070200) and not להחזיר_לנותן(@גל,@דן,@דף,@2024070201)
