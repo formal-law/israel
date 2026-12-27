@@ -1,0 +1,8 @@
+define case1()
+  under "Approval by an authorised deputy stands, and one given after the authority ended does not" if רשימה_מאושרת(@אור,@20260607) and not רשימה_מאושרת(@אור,@20260531)
+define case2()
+  under "Approval by an authorised deputy stands, and one given after the authority ended does not (2)" if not (רשימה_מאושרת(@עוז,@20260607))
+define case3()
+  under "A missing affidavit cannot be cured, another defect can until day 28, a body only by substitution" if ליקוי_שלא_תוקן(@קבוצה,@בלי_תצהיר) and תוקן_במועד(@מתוקנת) and not תוקן_במועד(@מאחרת)
+define case4()
+  under "A missing affidavit cannot be cured, another defect can until day 28, a body only by substitution (2)" if יש_ליקוי(@מוחלפת,@חתימת_גוף_חסרה) and not ליקוי_שלא_תוקן(@מוחלפת,@חתימת_גוף_חסרה)

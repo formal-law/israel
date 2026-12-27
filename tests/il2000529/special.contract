@@ -1,0 +1,8 @@
+define case1()
+  under "Canvassing on the evening before, a discharged soldier, and the hall that costs more than last year" if תעמולה_אסורה(@מ1) and not תעמולה_אסורה(@מ2)
+define case2()
+  under "Canvassing on the evening before, a discharged soldier, and the hall that costs more than last year (2)" if תעמולה_אסורה(@מ3) and not תעמולה_אסורה(@מ4)
+define case3()
+  under "A soldier votes at a military station only while serving and only in general elections" if רשאי_להצביע_במיוחדת(@נועה,@ק9,@ב1)
+define case4()
+  under "A soldier votes at a military station only while serving and only in general elections (2)" if not (רשאי_להצביע_במיוחדת(@גיל,@ק9,@ב1) or רשאי_להצביע_במיוחדת(@נועה,@ק9,@ב2))

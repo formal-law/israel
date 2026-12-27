@@ -1,0 +1,6 @@
+define case1()
+  under "A second link voids both, and cancellation by day 8 frees the first" if מקושרות(@אור,@עוז,@20260619) and מקושרות(@עוז,@אור,@20260619)
+define case2()
+  under "A second link voids both, and cancellation by day 8 frees the first (2)" if התקשרות_אסורה(@אור,@עוז,@20260620) and not מקושרות(@אור,@תקווה,@20260620)
+define case3()
+  under "A second link voids both, and cancellation by day 8 frees the first (3)" if מקושרות(@אור,@עוז,@20260622)

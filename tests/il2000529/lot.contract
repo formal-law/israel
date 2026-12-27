@@ -1,0 +1,8 @@
+define case1()
+  under "Equal surpluses with one seat left are decided by lot" if נדרש_גורל(@אור,@עוז) and not נדרש_גורל(@אור,@תקווה)
+define case2()
+  under "Equal surpluses with one seat left are decided by lot (2)" if זכתה_במנדטים(@תקווה,@2)
+define case3()
+  under "After the lot the winner has two seats and the loser one" if זכתה_במנדטים(@אלף,@2) and זכתה_במנדטים(@בית,@1)
+define case4()
+  under "After the lot the winner has two seats and the loser one (2)" if not (נדרש_גורל(@אלף,@בית))

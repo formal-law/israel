@@ -1,0 +1,6 @@
+define case1()
+  under "A third with the chair is enough on 24 hours' notice, half on a short notice before polling day" if ישיבה_חוקית(@י1) and ישיבה_חוקית(@י2)
+define case2()
+  under "A third with the chair is enough on 24 hours' notice, half on a short notice before polling day (2)" if not (ישיבה_חוקית(@י3))
+define case3()
+  under "The day before the election, one member of four after an hour is not enough on three hours' notice" if ישיבה_חוקית(@י5) and not ישיבה_חוקית(@י4)

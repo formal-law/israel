@@ -1,0 +1,8 @@
+define case1()
+  under "The books place 29 February and new year in the right year, and periods run past them" if בשנה(@20240229,@2024) and בשנה_מעוברת(@20240229)
+define case2()
+  under "The books place 29 February and new year in the right year, and periods run past them (2)" if not (בשנה(@20251231,@2026) or בשנה_מעוברת(@20251231))
+define case3()
+  under "The books place 29 February and new year in the right year, and periods run past them (3)" if בתוך_ימים(@7,@20251231,@20260107) and בתוך_ימים(@7,@20251231,@20260108)
+define case4()
+  under "The books place 29 February and new year in the right year, and periods run past them (4)" if not (בתוך_ימים(@7,@20240229,@20251231))

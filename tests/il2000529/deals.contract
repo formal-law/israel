@@ -1,0 +1,6 @@
+define case1()
+  under "A coalition agreement is delivered within three days, not counting rest days" if חובת_מסירת_הסכם(@צ1,@ה1,@20260604) and not איחור_בגילוי(@ה1,@20260604)
+define case2()
+  under "A coalition agreement is delivered within three days, not counting rest days (2)" if איחור_בגילוי(@ה1,@20260605) and not איחור_בגילוי(@ה2,@20260609)
+define case3()
+  under "A promise never to move someone from a council post is barred, one about a private post is not" if הסכם_אסור(@ה3) and ערבות_בטלה(@ה3) and not הסכם_אסור(@ה4)

@@ -1,0 +1,31 @@
+# Written by tools/cases.py from seats.facts. Change that file.
+סוג אדם = דן, רות, גיל, נועה
+סוג בחירות = ב1
+סוג מקום_ברשימה = 1, 3, 4
+סוג קולות = 200, 172, 146, 420, 250, 190, 140
+סוג רשימה = אור, עוז, תקווה, שלום, זעיר, נדחית
+
+# Five seats: a list below three quarters of the quota drops out, and linked lists share one surplus
+כן מושבי_המועצה(ב1,5)
+כן מתמודדת(אור,ב1)
+כן מתמודדת(עוז,ב1)
+כן מתמודדת(תקווה,ב1)
+כן מתמודדת(שלום,ב1)
+כן קולותיה(אור,420)
+כן קולותיה(עוז,250)
+כן קולותיה(תקווה,190)
+כן קולותיה(שלום,140)
+כן הסכם_עודפים(עוז,תקווה)
+
+# The council members are the first on the list who are still candidates
+כן מועמד_פעיל_במקום(דן,אור,1)
+כן מועמד_פעיל_במקום(רות,אור,3)
+כן מועמד_פעיל_במקום(גיל,אור,4)
+כן מועמד_פעיל_במקום(נועה,עוז,1)
+
+# A voters' group below half of the final quotient loses the whole deposit, an unapproved list a fifth
+כן מתמודדת(זעיר,ב1)
+כן ערבון_של_קבוצת_בוחרים(שלום)
+כן ערבון_של_קבוצת_בוחרים(זעיר)
+כן ערבון_של_קבוצת_בוחרים(נדחית)
+כן לא_אושרה_סופית(נדחית)

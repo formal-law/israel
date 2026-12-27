@@ -1,0 +1,8 @@
+define case1()
+  under "A political institution needs every committee member's consent on the day, a clubhouse is always barred" if מקום_קלפי_פסול(@ק1,@20260531) and not מקום_קלפי_פסול(@ק1,@20260601)
+define case2()
+  under "A political institution needs every committee member's consent on the day, a clubhouse is always barred (2)" if מקום_קלפי_פסול(@ק2,@20260601) and not מקום_קלפי_פסול(@ק3,@20260601)
+define case3()
+  under "More than 900 voters need an order after a turnout below five percent, and 4,500 is the ceiling" if חריגה_ממספר_בוחרים(@ק2) and חריגה_ממספר_בוחרים(@ק3) and not חריגה_ממספר_בוחרים(@ק1)
+define case4()
+  under "One accessible station is not enough in a town with more than twenty stations" if חסרות_קלפיות_נגישות(@ב1) and חובת_תמרור(@ק3)

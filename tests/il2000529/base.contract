@@ -1,0 +1,8 @@
+define case1()
+  under "An election day is counted back across the new year, and an office ends on the first day without it" if לא_יאוחר_מיום(@ב1,@20251231,@20) and not לא_יאוחר_מיום(@ב1,@20260101,@20)
+define case2()
+  under "An election day is counted back across the new year, and an office ends on the first day without it (2)" if מוסמך_לפעול_כמנהל(@דן,@ב1,@20251201) and not מוסמך_לפעול_כמנהל(@דן,@ב1,@20251231)
+define case3()
+  under "An election day is counted back across the new year, and an office ends on the first day without it (3)" if מוסמך_לפעול_כמנהל(@רות,@ב1,@20251231) and not מוסמך_לפעול_כמנהל(@רות,@ב1,@20251201)
+define case4()
+  under "An election day is counted back across the new year, and an office ends on the first day without it (4)" if רשות_בתחולת_החוק(@חיפה) and not רשות_בתחולת_החוק(@גליל)
