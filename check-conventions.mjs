@@ -93,3 +93,24 @@ assert.match(limits,/מספר חודשי המאסר גדול מ־3 וכן מספ
 assert.match(limits,/מספר חודשי המאסר גדול מ־84/);
 assert.match(limits,/מספר השנים שחלפו מההשלמה קטן מ־14/);
 console.log('Distinct measurement fields keep their own thresholds across alternatives.');
+
+// These exact namespace markers are local to one register. Ambiguous
+// short names must remain distinct even if a later edition adds a term.
+const access=latest('il2001218');
+const accessLex=lexicon(access,vocabularyFor(access));
+assert.equal(accessLex.sort('גוףשו'),'גוף');
+assert.equal(accessLex.term('שוחיה_אילוף_לשירות'),'אילוף לשירות');
+const tagged=accessLex.lookup('שוחיה_אילוף_לשירות');
+const bare={...tagged,name:'אילוף_לשירות'};
+const paired={...access,inputs:[...access.inputs,bare]};
+const collision=lexicon(paired,vocabularyFor(paired));
+assert.notEqual(collision.term(tagged.name),collision.term(bare.name));
+const unrelated={id:'other',inputs:[tagged],relations:[]};
+const foreign=lexicon(unrelated,vocabularyFor(unrelated));
+assert.equal(foreign.term(tagged.name),'שוחיה אילוף לשירות');
+assert.equal(foreign.sort('גוףשו'),'גוףשו');
+const land=latest('il2001072');
+const landLex=lexicon(land,vocabularyFor(land));
+assert.equal(landLex.term('קרקע_בישראל_מסא'),'קרקע בישראל');
+assert.equal(landLex.sort('זכות_נדלן'),'זכות');
+console.log('Book-specific abbreviations, collisions and unchanged external names passed.');
