@@ -1,0 +1,8 @@
+define case1()
+  under "Liability of the responsible officers and an independent production duty" if מחוזי_שנה_או_עשרים_אלף_לירות(@אחד,@מעשה) and not אחריות_מנהל(@שני,@חברה,@מעשה)
+define case2()
+  under "Liability of the responsible officers and an independent production duty (2)" if שיפוט_ישראלי(@חברה,@מעשה) and חילוט_אפשרי(@חברה,@סחר,@מעשה) and not חילוט_אפשרי(@חברה,@אחרת,@מעשה)
+define case3()
+  under "Liability of the responsible officers and an independent production duty (3)" if נטל_הראיה(@אחד,@היתר,@1) and not הצגה_נדרשת(@אחד,@היתר,@1)
+define case4()
+  under "Liability of the responsible officers and an independent production duty (4)" if הצגה_נדרשת(@אחד,@היתר,@2) and הצגה_נדרשת(@אחד,@היתר,@3) and not הצגה_נדרשת(@אחד,@היתר,@4)

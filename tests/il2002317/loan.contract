@@ -1,0 +1,8 @@
+define case1()
+  under "Seventy votes and delivery on day 31 after approval" if חובה_להעביר_לאוצר_בתוך_שלושים_יום(@סיוע,@משבר) and not חובה_להעביר_לאוצר_בתוך_שלושים_יום(@מאוחר,@משבר)
+define case2()
+  under "Seventy votes and delivery on day 31 after approval (2)" if אישור_הקלה(@סיוע,@משבר,@הארכה) and not אישור_הקלה(@סיוע,@משבר,@מחילה)
+define case3()
+  under "Seventy votes and delivery on day 31 after approval (3)" if העברת_הלוואה_תלויה(@סיוע,@משבר,@0) and העברת_הלוואה_תלויה(@סיוע,@משבר,@30)
+define case4()
+  under "Seventy votes and delivery on day 31 after approval (4)" if איחור_בהעברה(@סיוע,@משבר,@31) and not העברת_הלוואה_תלויה(@סיוע,@משבר,@31)
