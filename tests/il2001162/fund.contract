@@ -1,0 +1,8 @@
+define case1()
+  under "Each order covers its own wage period, day 42 included" if חובת_הפקדה_לקופה(@חנות,@א,@שני,@20250101) and חובת_הפקדה_לקופה(@חנות,@א,@שני,@20250212)
+define case2()
+  under "Each order covers its own wage period, day 42 included (2)" if not (חובת_הפקדה_לקופה(@חנות,@א,@ראשון,@20250212) or חובת_הפקדה_לקופה(@חנות,@ב,@שני,@20250212))
+define case3()
+  under "Each order covers its own wage period, day 42 included (3)" if בתוך_מועד_הפקדה(@א,@שני,@20250212) and not בתוך_מועד_הפקדה(@א,@שני,@20250213)
+define case4()
+  under "Each order covers its own wage period, day 42 included (4)" if הופקד_באיחור(@א,@שני,@20250214) and not חובת_הפקדה_לקופה(@חנות,@א,@שני,@20250214) and not הופקד_באיחור(@א,@ראשון,@20250214)

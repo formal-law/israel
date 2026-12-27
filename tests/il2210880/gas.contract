@@ -1,0 +1,8 @@
+define case1()
+  under "Urgent inspection and overlapping tax periods" if רשאי_להמשיך_לספק(@בית,@כחול,@20240107,@דן,@1) and not רשאי_להמשיך_לספק(@בית,@כחול,@20240107,@דן,@2)
+define case2()
+  under "Urgent inspection and overlapping tax periods (2)" if not (דחיית_בדיקה_שלושה_חודשים(@חדש,@כחול,@20260531,@1))
+define case3()
+  under "Urgent inspection and overlapping tax periods (3)" if דחיית_מס_שלושה_חודשים_מיום(@חלק,@20260531) and not דחיית_מס_שלושה_חודשים_מיום(@חלק,@20260228)
+define case4()
+  under "Urgent inspection and overlapping tax periods (4)" if דחיית_מס_שלושה_חודשים_מיום(@מאוחר,@20260601) and not דחיית_מס_שלושה_חודשים_מיום(@מאוחר,@20260531)

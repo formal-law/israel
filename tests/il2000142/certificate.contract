@@ -1,0 +1,6 @@
+define case1()
+  under "A signed certificate covers only the identified grave" if קבר_צבאי(@ראשון) and not קבר_צבאי(@שני)
+define case2()
+  under "A signed certificate covers only the identified grave (2)" if מאסר_שלוש_שנים(@גד,@ראשון,@גן)
+define case3()
+  under "A signed certificate covers only the identified grave (3)" if across some record (מאסר_שלוש_שנים(@שי,@ראשון,@גן)) and across some record (not (מאסר_שלוש_שנים(@שי,@ראשון,@גן)))

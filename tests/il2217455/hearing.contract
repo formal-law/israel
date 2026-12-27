@@ -1,0 +1,8 @@
+define case1()
+  under "An earlier release, six months measured from release and special reasons" if תחולה(@תיק,@דן,@20240504) and not תחולה(@תיק,@דן,@20240503) and not תחולה(@חוץ,@דן,@20240504)
+define case2()
+  under "An earlier release, six months measured from release and special reasons (2)" if מועד_קביל(@מנומק,@דן) and not מועד_קביל(@תיק,@דן)
+define case3()
+  under "An earlier release, six months measured from release and special reasons (3)" if כשיר_למגבלות(@מנומק,@דן,@14) and not כשיר_למגבלות(@מנומק,@דן,@13)
+define case4()
+  under "Listed conduct predates the Counterterrorism Act" if רשאי_לדון(@מנומק,@דן,@גל) and not רשאי_להגביל(@מנומק,@דן,@גל,@3)

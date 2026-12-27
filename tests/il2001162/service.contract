@@ -1,0 +1,8 @@
+define case1()
+  under "Saved national civilian service, pro rata calculation and floor" if שירות(@דן,@חנות,@6,@20260830) and not שירות(@גל,@חנות,@6,@20260901)
+define case2()
+  under "Saved national civilian service, pro rata calculation and floor (2)" if חוב_ישיר_שטרם_סולק(@דן,@חנות,@דן,@20270228) and not חוב_ישיר_שטרם_סולק(@דן,@חנות,@דן,@20260901)
+define case3()
+  under "Saved national civilian service, pro rata calculation and floor (3)" if פיצוי_יחסי_לפני_הגדלה(@דן,@חנות,@100,@18,@150) and not בסיס_חודשי(@דן,@חנות,@90)
+define case4()
+  under "Saved national civilian service, pro rata calculation and floor (4)" if קדימה(@דן,@חנות,@150) and not קדימה(@דן,@חנות,@200)

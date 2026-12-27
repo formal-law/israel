@@ -1,0 +1,6 @@
+define case1()
+  under "Protected resignations on the two possible dates, with the same tenure" if זכאות_מוגנת(@דן,@אלף,@20250130) and not מוגן(@דן,@אלף,@20250129)
+define case2()
+  under "Protected resignations on the two possible dates, with the same tenure (2)" if not (מוגן(@דן,@בית,@20250130) or זכאות_מוגנת(@גל,@אלף,@20250130))
+define case3()
+  under "Protected resignations on the two possible dates, with the same tenure (3)" if מוגן(@גל,@אלף,@20250130) and תחילה(@20250129) and תחילה(@20250130) and ותק(@דן,@אלף)

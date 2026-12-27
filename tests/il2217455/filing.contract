@@ -1,0 +1,8 @@
+define case1()
+  under "Relative present at the injury and actual notice" if נפגע(@בקשתהגנה,@גל) and not נפגע(@בקשתהגנה,@טל)
+define case2()
+  under "Relative present at the injury and actual notice (2)" if מועד_קביל(@בקשתהגנה,@דן) and רשאי_להגביל(@בקשתהגנה,@דן,@גל,@3)
+define case3()
+  under "Relative present at the injury and actual notice (3)" if הודעה_חסרה(@בקשתהגנה,@גל,@20241104) and הודעה_חסרה(@בקשתהגנה,@גל,@20241105) and not הודעה_חסרה(@בקשתהגנה,@גל,@20241106)
+define case4()
+  under "Application while the defendant remains in custody" if מועד_קביל(@מוקדם,@דן)

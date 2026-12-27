@@ -1,0 +1,8 @@
+define case1()
+  under "Separate limits on withholding pay, restitution and review after a refusal" if אמצעי(@דן,@תיקא,@5,@6,@10)
+define case2()
+  under "Separate limits on withholding pay, restitution and review after a refusal (2)" if השבה(@דן,@עיר,@תיקא,@6)
+define case3()
+  under "Separate limits on withholding pay, restitution and review after a refusal (3)" if not (השבה(@דן,@עיר,@תיקא,@7))
+define case4()
+  under "Separate limits on withholding pay, restitution and review after a refusal (4)" if not (בקשה_להפסקה(@דן,@תיקב,@6))

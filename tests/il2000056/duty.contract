@@ -1,0 +1,8 @@
+define case1()
+  under "Payment for another tax is insufficient. Later payment leaves the classification at transfer intact" if נותר_לשלם(@ציוד,@מכס,@2024010102) and נותר_לשלם(@ציוד,@מכס,@2024010104)
+define case2()
+  under "Payment for another tax is insufficient. Later payment leaves the classification at transfer intact (2)" if not (נותר_לשלם(@ציוד,@מכס,@2024010101) or נותר_לשלם(@ציוד,@מכס,@2024010105))
+define case3()
+  under "Payment for another tax is insufficient. Later payment leaves the classification at transfer intact (3)" if מוברח_לפי_פקודת_המכס(@גל,@הובלה,@ציוד,@מכס,@2024010104)
+define case4()
+  under "Free Port Zones section 24 requires all four relief findings for disapplication" if אין_תחולת_סעיף_24(@ציוד) and not אין_תחולת_סעיף_24(@מכשיר)

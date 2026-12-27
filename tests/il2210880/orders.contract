@@ -1,0 +1,4 @@
+define case1()
+  under "An order limited to one permit and a later order missing approval" if הארכה(@בית,@20260601) and not הארכה(@חצר,@20260601)
+define case2()
+  under "An order limited to one permit and a later order missing approval (2)" if הארכה_באישור_ממשלה(@ראשון,@1,@1) and not הארכה_באישור_ממשלה(@אחר,@1,@2)

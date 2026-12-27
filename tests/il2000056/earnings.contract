@@ -1,0 +1,8 @@
+define case1()
+  under "The former category still governs December earnings paid in January" if בסיס_זיכוי(@גל,@2015,@קבוע,@20151231) and not בסיס_זיכוי(@גל,@2015,@קודם,@20151231)
+define case2()
+  under "The former category still governs December earnings paid in January (2)" if בסיס_זיכוי(@גל,@2016,@חדש,@20160101) and not בסיס_זיכוי_שנתי(@גל,@2016,@קודם)
+define case3()
+  under "The former category still governs December earnings paid in January (3)" if נשללת_הנחת_פקודה_11(@גל,@2016,@חדש)
+define case4()
+  under "Publication in March did not postpone the January change" if בסיס_זיכוי_שנתי(@גל,@2016,@לפני) and בסיס_זיכוי_שנתי(@גל,@2016,@אחרי)

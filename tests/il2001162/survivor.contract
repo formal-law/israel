@@ -1,0 +1,6 @@
+define case1()
+  under "Statutory pension displaces only its beneficiary's share" if תשלום_ישיר_מחוץ_לעזבון(@חן,@חנות,@גל,@20241001) and not תשלום_ישיר_מחוץ_לעזבון(@חן,@חנות,@חנות,@20241001)
+define case2()
+  under "Statutory pension displaces only its beneficiary's share (2)" if חוב_ישיר_שטרם_סולק(@חן,@חנות,@דן,@20241001) and חוב_ישיר_שטרם_סולק(@חן,@חנות,@דן,@20241002)
+define case3()
+  under "Statutory pension displaces only its beneficiary's share (3)" if not (חוב_ישיר_שטרם_סולק(@חן,@חנות,@גל,@20241001) or חוב_ישיר_שטרם_סולק(@חן,@חנות,@דן,@20241003))
