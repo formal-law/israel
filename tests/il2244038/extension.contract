@@ -1,0 +1,6 @@
+define case1()
+  under "A later committee approval cannot validate an earlier issue" if not (הארכה_כדין(@ראשון,@2028,@2027123001))
+define case2()
+  under "A later committee approval cannot validate an earlier issue (2)" if הארכה_כדין(@ראשון,@2028,@2027123003) and not הארכה_כדין(@שני,@2028,@2027123003)
+define case3()
+  under "A later committee approval cannot validate an earlier issue (3)" if בתוקף(@2029) and not בתוקף(@2030)
