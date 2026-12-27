@@ -1,0 +1,8 @@
+define case1()
+  under "Residual district powers and acts of the distinct locust officer" if not בעל_סמכות(@שי,@אישור,@1964050200) and בעל_סמכות(@שי,@אישור,@1964050300)
+define case2()
+  under "Residual district powers and acts of the distinct locust officer (2)" if not שימור_תוקף(@שי,@אישור,@1964050200) and שימור_תוקף(@שי,@אישור,@1964050300) and not שימור_תוקף(@שי,@אחר,@1964050301)
+define case3()
+  under "Residual district powers and acts of the distinct locust officer (3)" if כניסה_ועבודות(@גל,@שדה,@1964050200) and כניסה_ועבודות(@גל,@שדה,@1964050300) and not כניסה_ועבודות(@שי,@שדה,@1964050300)
+define case4()
+  under "The saved approval cannot authorize a private car" if תפיסה(@דן,@כפר,@עגלה,@אישור,@1964050300) and not תפיסה(@דן,@כפר,@רכב,@אישור,@1964050300) and not תפיסה(@דן,@כפר,@עגלה,@אישור,@1964050301)
