@@ -152,6 +152,12 @@ including where they differ from a provisional recommendation. These are languag
 | Prior acts and the effect of a later decision | [Proceedings and institutions](questions/hearings.md) |
 | Payment conditions and effective dates | [Work and wages](questions/wages.md) |
 | Institutional powers, approvals and enforcement | [Insurance supervision](questions/chapters.md) |
+| The last day of a period of days, months or years | [Counting across laws](questions/lastday.md) |
+| Vacant places, defective appointments, abstentions and consecutive terms | [Seats, votes and terms of office](questions/seats.md) |
+| Silence of an authority, late acts, missing hearings and overlong permissions | [Silence, delay and defects in official acts](questions/officialacts.md) |
+| Repeated breaches, amounts above a ceiling and late performance | [Crossing a limit and performing late](questions/crossing.md) |
+| “Or” read as “and”, the reach of a qualifier and broken references | [Lists, qualifiers and references](questions/wording.md) |
+| Early commencement, lapsed emergencies and earlier approvals | [Earlier events under a new or lapsing law](questions/carryover.md) |
 
 ## Three comparisons with the preceding rules
 
@@ -818,7 +824,13 @@ These targeted examples cannot estimate accuracy across the lawbook.
 | [Flight compensation](../tests/il2001417/REVIEW.md) | 12 | 0 | 40 | 2 | 0 |
 | [Capital investments, 1950](../tests/il2000779/REVIEW.md) | 12 | 1 | 36 | 1 | 1 |
 | [Notaries](../tests/il2000433/REVIEW.md) | 12 | 0 | 40 | 3 | 0 |
-| **Total** | **883** | **162** | **2048** | **629** | **203** |
+| [State Economy Arrangements 1989](../tests/il2000255/REVIEW.md) | 20 | 0 | 59 | 3 | 0 |
+| [US Forces Status Agreement Law](../tests/il2000277/REVIEW.md) | 15 | 0 | 40 | 1 | 0 |
+| [Knowledge-Intensive Industry Encouragement (temporary)](../tests/il2209817/REVIEW.md) | 19 | 0 | 54 | 2 | 0 |
+| [Reduction of the Use of Cash Law](../tests/il2068051/REVIEW.md) | 44 | 0 | 45 | 0 | 0 |
+| [Civil Service (Appointments) Law](../tests/il2001393/REVIEW.md) | 15 | 1 | 40 | 2 | 1 |
+| [Sports Betting (Regulation) Law](../tests/il2000737/REVIEW.md) | 19 | 2 | 46 | 2 | 0 |
+| **Total** | **1015** | **165** | **2332** | **639** | **204** |
 
 From laboratory accreditation through absentees’ property, editors replayed
 106 unchanged records with 216 questions. The 42 rejected submissions
