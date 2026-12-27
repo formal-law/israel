@@ -1,0 +1,4 @@
+define case1()
+  under "The payment order chapter does not apply to private maintenance, but does to maintenance the Institute collects" if not (חובה_לבקש_צו_תשלומים(@חייב_א,@תיק_א,@20250303))
+define case2()
+  under "The payment order chapter does not apply to private maintenance, but does to maintenance the Institute collects (2)" if חובה_לבקש_צו_תשלומים(@חייב_א,@תיק_ס,@20250303)

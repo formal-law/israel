@@ -1,0 +1,6 @@
+define case1()
+  under "A registrar who finds that a reported circumstance does not justify delay may order execution, until a new circumstance arises" if not (מותר_לבצע_צו_גוף(@צו_א,@לפני_הצהריים,@20250410))
+define case2()
+  under "A registrar who finds that a reported circumstance does not justify delay may order execution, until a new circumstance arises (2)" if מותר_לבצע_צו_גוף(@צו_א,@לפני_הצהריים,@20250420)
+define case3()
+  under "A registrar who finds that a reported circumstance does not justify delay may order execution, until a new circumstance arises (3)" if not (מותר_לבצע_צו_גוף(@צו_א,@לפני_הצהריים,@20250501))

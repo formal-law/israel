@@ -1,0 +1,8 @@
+define case1()
+  under "A private maintenance arrest is cancelled only for recorded special reasons after hearing the debtor" if not (רשאי_להחליט_לאחר_מאסר(@רשם_א,@צו_א,@ביטול_המאסר,@20250408))
+define case2()
+  under "A private maintenance arrest is cancelled only for recorded special reasons after hearing the debtor (2)" if not (רשאי_להחליט_לאחר_מאסר(@רשם_א,@צו_ב,@ביטול_המאסר,@20250407))
+define case3()
+  under "A private maintenance arrest is cancelled only for recorded special reasons after hearing the debtor (3)" if רשאי_להחליט_לאחר_מאסר(@רשם_א,@צו_ב,@ביטול_המאסר,@20250408)
+define case4()
+  under "In a file of the National Insurance Institute the registrar may decide without them" if רשאי_להחליט_לאחר_מאסר(@רשם_א,@צו_ס,@ביטול_המאסר,@20250407)

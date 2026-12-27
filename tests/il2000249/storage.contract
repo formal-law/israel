@@ -1,0 +1,6 @@
+define case1()
+  under "A private debtor's movable in storage may be attached, until the registrar exempts it" if not (רשאי_לעקל_מיטלטל(@רשם_א,@הליך_א,@ציור,@20250302))
+define case2()
+  under "A private debtor's movable in storage may be attached, until the registrar exempts it (2)" if רשאי_לעקל_מיטלטל(@רשם_א,@הליך_א,@ציור,@20250303)
+define case3()
+  under "A private debtor's movable in storage may be attached, until the registrar exempts it (3)" if not (רשאי_לעקל_מיטלטל(@רשם_א,@הליך_א,@ציור,@20250601))

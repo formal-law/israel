@@ -1,0 +1,6 @@
+define case1()
+  under "The ten-day notice is for an asset that arrived after service, not for one the bank already held" if תחולה_על_נכס(@צו_א,@חשבון,@20250313)
+define case2()
+  under "The ten-day notice is for an asset that arrived after service, not for one the bank already held (2)" if not (חובת_הודעה_על_נכס_שהגיע(@בנק,@צו_א,@חשבון,@20250320))
+define case3()
+  under "The ten-day notice is for an asset that arrived after service, not for one the bank already held (3)" if חובת_הודעה_על_נכס_שהגיע(@בנק,@צו_א,@פיקדון,@20250320)

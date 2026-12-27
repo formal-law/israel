@@ -52,6 +52,12 @@ Clauses that delegate power are represented as conditions on the regulation. The
 4. **§7א2.** The debts total exactly 150,000. Paragraph (1) covers a total that does not exceed that sum and paragraph (2) a total of at least that sum. The draft applies both. See `service.facts`.
 5. **§67(ד) with §7ב.** A debtor misses the 21-day examination and appears later. The draft ends the presumption of evasion on the day the debtor appears, and lets a registrar's contrary finding displace it. See `payments.facts` for the later appearance and `data.facts` for the contrary finding.
 
+6. **§81א(ג1) with §7(ה).** A cheque or note is filed and the warning is served. The objection period is thirty days, while §7(ה) waits only for the period named in the warning, and only §81א1(ה)(2) on sum-certain claims displaces §7(ה) in terms. The draft waits thirty days for a note as well, but lets the registrar permit an earlier step. See `claims.facts`.
+
+## Second reading
+
+A second same-provider model read the law beside the rules without the engine and reported 19 mismatches. All 19 are repaired in both editions, each with a regression situation (§§7, 7א, 21, 22, 44, 45, 66ד–66ז, 69–69ב1, 69יב, 70, 73, 74, 74יז, 81א–81ב1), and none remains open. No lawyer reviewed it.
+
 ## Checks
 
 Run `tools/test.py --draft il2000249`, `tools/check_draft_reader.py il2000249` and `tools/audit_measurements.py il2000249`. The reader cites all 272 sections in both editions. The audit lists no flags. The records test selected contrasts in every part, not every clause.

@@ -1,0 +1,4 @@
+define case1()
+  under "Only an appearance after the registration invitation counts, for the debtor or against" if not (תנאי_לרישום(@תיק_א,@חייב_א,@הוכח_בדיון_הרישום,@20251201))
+define case2()
+  under "Only an appearance after the registration invitation counts, for the debtor or against (2)" if תנאי_לרישום(@תיק_א,@חייב_א,@חזקת_השתמטות_ולא_התייצב,@20251201)

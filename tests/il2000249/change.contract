@@ -1,0 +1,4 @@
+define case1()
+  under "An instalment order is changed only if the change is justified despite the harm to the creditor" if not (רשאי_לשנות_פריסה(@רשם_א,@תיק_א,@חייב_א,@20250601))
+define case2()
+  under "An instalment order is changed only if the change is justified despite the harm to the creditor (2)" if רשאי_לשנות_פריסה(@רשם_א,@תיק_א,@חייב_א,@20250602)

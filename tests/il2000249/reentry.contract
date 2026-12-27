@@ -1,0 +1,8 @@
+define case1()
+  under "A repeat registration after the first ground has lapsed must also be deleted once the debt is paid" if not (צו_רישום_כדין(@תיק_א,@חייב_א,@הוכח_בפני_הרשם,@20251001))
+define case2()
+  under "A repeat registration after the first ground has lapsed must also be deleted once the debt is paid (2)" if מותר_רישום_חוזר(@תיק_א,@חייב_א,@הוכח_בפני_הרשם,@20251001)
+define case3()
+  under "A repeat registration after the first ground has lapsed must also be deleted once the debt is paid (3)" if not (חובת_מחיקה_מן_המרשם(@תיק_א,@חייב_א,@20251001))
+define case4()
+  under "A repeat registration after the first ground has lapsed must also be deleted once the debt is paid (4)" if חובת_מחיקה_מן_המרשם(@תיק_א,@חייב_א,@20251101)

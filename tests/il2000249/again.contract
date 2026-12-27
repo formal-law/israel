@@ -1,0 +1,8 @@
+define case1()
+  under "A restriction returns without a notice only if it was lifted because the debtor was complying, and payment then ends it" if הוטלה_מחדש(@תיק_א,@חייב_א,@שימוש_בכרטיס_חיוב,@20250601)
+define case2()
+  under "A restriction returns without a notice only if it was lifted because the debtor was complying, and payment then ends it (2)" if not (הוטלה_מחדש(@תיק_א,@חייב_א,@ייסוד_תאגיד_או_עניין_בו,@20250601))
+define case3()
+  under "A restriction returns without a notice only if it was lifted because the debtor was complying, and payment then ends it (3)" if not (חובה_לבטל_הגבלה(@תיק_א,@חייב_א,@שימוש_בכרטיס_חיוב,@20250601))
+define case4()
+  under "A restriction returns without a notice only if it was lifted because the debtor was complying, and payment then ends it (4)" if חובה_לבטל_הגבלה(@תיק_א,@חייב_א,@שימוש_בכרטיס_חיוב,@20250701)

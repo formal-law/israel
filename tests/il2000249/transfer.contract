@@ -1,0 +1,4 @@
+define case1()
+  under "A claim that fails its conditions goes to the court, and the duty ends when the court decides" if חובת_עיכוב_והעברה_לבית_משפט(@תיק_א,@חייב_א,@20250531)
+define case2()
+  under "A claim that fails its conditions goes to the court, and the duty ends when the court decides (2)" if not (חובת_עיכוב_והעברה_לבית_משפט(@תיק_א,@חייב_א,@20250601))
