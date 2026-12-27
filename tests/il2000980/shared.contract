@@ -1,0 +1,6 @@
+define case1()
+  under "Full recovery from one liable person exhausts the same installation cost for both" if גביית_מחיר_והוצאות_סבירות_ללא_סעיף_שתים_עשרה_לפקודה(@טל,@גל,@שעון,@20240401)
+define case2()
+  under "Full recovery from one liable person exhausts the same installation cost for both (2)" if not (גביית_מחיר_והוצאות_סבירות_ללא_סעיף_שתים_עשרה_לפקודה(@טל,@גל,@שעון,@20240402))
+define case3()
+  under "Another meter remains outstanding" if גביית_מחיר_והוצאות_סבירות_ללא_סעיף_שתים_עשרה_לפקודה(@טל,@גל,@נוסף,@20240402)
