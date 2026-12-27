@@ -8,7 +8,8 @@ At `1a55bdb5` the refrigerator example separated acts from resulting states, app
 establishment and holding office. Military rescue traced distinct participants in a joint action,
 used for conflicts, family links and delivery to a changing chair. Both had two clean model readings.
 
-Use YYYYMMDDnn with nn ordering acts within each day. Assume commencement on publication,
+Use YYYYMMDDnn with nn ordering acts within each day. List each event and question date as
+YYYYMMDD in `יום_אזרחי`. Assume commencement on publication,
 8 August 2007. List all events, current roles, represented interests, relationships and relevant
 risks, including potential conflicts before appointment. For doubtful rows in these lists use
 varying findings. Open questions include territorial authority, suitability and ability to assist.
@@ -22,8 +23,8 @@ varying findings. Open questions include territorial authority, suitability and 
   chair. Enter each appointment and the selection supporting it at the effective moment. Current
   employment, residence and suitability can change. The draft checks proper composition separately
   from actual service and leaves defective appointments open to outside remedies. It tests a full
-  new board, without certifying mixed transitional boards. Terms run to the fifth anniversary at
-  the corresponding instant, treating a missing leap date as expiring on 1 March. Record early
+  new board, without certifying mixed transitional boards. Terms begin at appointment and end at the start
+  of the fifth anniversary, treating a missing leap date as expiring on 1 March. Record early
   departures and fresh appointments. The pay prohibition and lack of entitlement to meeting fees
   and expenses are separate.
 - §4. Record each source of risk separately within a matter, including another office, own or family
@@ -41,6 +42,15 @@ varying findings. Open questions include territorial authority, suitability and 
   consultation on that text.
 - §9. Existing local houses are covered from commencement. Prior board members remain subject to
   member rules during transition. A similar office alone does not establish board membership.
+
+## Calendar checks
+
+The earlier calculation compared event positions across years. Replaying the same appointment
+at positions 00 and 99 and asking at 50 on the fifth anniversary changed both membership and
+the pay restriction. Both pairs now agree. [Terms](terms.facts) also checks service between two
+appointments on the same date. [Leap](leap.facts) checks a February 29 start and a separate
+early departure during the final day. The calendar convention needs legal review. The 61 earlier
+author checks and seven additional checks passed. All nine sections have reader citations.
 
 ## Questions for review
 

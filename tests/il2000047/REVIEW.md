@@ -6,11 +6,17 @@ Enter complete events, official classifications, office starts and ends using YY
 
 - §§1–3. Audit duties cover all five domains and five standards, with additional matters the Comptroller deems necessary. A demand by the office binds an audited recipient to provide each necessary item immediately. Later delivery answers only that request. The draft does not determine an acceptable delay.
 - §§4–6. The incumbent handles complaints as Ombudsman within the scope supplied by law. Further legal functions, accountability only to the Knesset and independence from government remain distinct. See [audit checks](audit.facts).
-- §§7–9. Check Israeli citizenship, residence, further conditions and the one-term restriction at election. Require a secret Knesset ballot under prescribed procedures. Check both spoken and signed forms of the prescribed pledge before the Knesset. Seven years run from actual entry to the anniversary instant by numeric date order, approximate for leap days. See [election checks](election.facts).
+- §§7–9. Check Israeli citizenship, residence, further conditions and the one-term restriction at election. Require a secret Knesset ballot under prescribed procedures. Check both spoken and signed forms of the prescribed pledge before the Knesset. Seven years run from actual entry. The seventh anniversary is the first day out of office. See [election checks](election.facts).
 - §§10–12. The Finance Committee determines the proposed budget and publication must accompany the State budget. [Payment checks](budget.facts) distinguish the officeholder, former holder and survivors, and test authority by law, Knesset decision or specifically empowered committee. They do not award a sum. Maintain Knesset contact. Test submission and publication separately under external procedures and limits.
 - §§13–14. On a 120-member House assumption, record one affirmative count per vote. Permanent medical inability requires 61, misconduct 90, both after the prescribed process. Effective removal bars further service from that decision. Temporary inability can require a statutory substitute without removal. Appointment procedure and duration come from implementing law. See [vote checks](il2000047.facts).
 
 At `1a55bdb5`, refrigerator safety informed distinctions between compliance and the underlying event, and military rescue the link of an incumbent to the relevant period and particular ground.
+
+## Anniversary checks
+
+The last two digits order events within a day. The calendar convention above is provisional. On the existing numeric calendar, a 29 February anniversary missing from a later year falls on 1 March. Confirm day counting before applying this reading elsewhere.
+
+Record each entry day as YYYYMMDD in the date list. The [00](anniversary-00.facts) and [99](anniversary-99.facts) records move only actual entry within 2 January 2010. The previous rule still counted the Comptroller as serving on 2 January 2017 at rank 50 after an entry at rank 99. Five of six fixed checks passed before the change and all six pass now. Two additional checks distinguish entry before and after the question on the day of entry.
 
 ## Questions for review
 

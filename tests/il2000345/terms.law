@@ -12,6 +12,7 @@
 סוג פעולה = אין
 סוג שירות = אין
 סוג שנה = 0
+סוג תאריך = 20050101, 20100101, 20110101
 סוג תקנות = אין
 
 # Extension requires an unexpired term and lasts for one further period

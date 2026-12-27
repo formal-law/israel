@@ -1,0 +1,4 @@
+define case1()
+  under "A leap-day term reaches its fifth anniversary on 1 March" if בוועד(@דן,@גבעה,@2021022899) and not בוועד(@דן,@גבעה,@2021030100)
+define case2()
+  under "A leap-day term reaches its fifth anniversary on 1 March (2)" if בוועד(@גל,@גבעה,@2021022849) and not בוועד(@גל,@גבעה,@2021022850)

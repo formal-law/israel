@@ -1,0 +1,6 @@
+define case1()
+  under "One year after appointment of the first fifteen" if מקום_לתוספת_שנתית(@2009,@2009010150)
+define case2()
+  under "One year after appointment of the first fifteen (2)" if not (מקום_לתוספת_שנתית(@2008,@2008123199))
+define case3()
+  under "One year after appointment of the first fifteen (3)" if מקום_לתוספת_שנתית(@2009,@2009010100) and מקום_לתוספת_שנתית(@2009,@2009010200)

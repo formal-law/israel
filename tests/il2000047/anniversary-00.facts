@@ -1,0 +1,9 @@
+## Seven years from entry into the office of Comptroller
+סוג תאריך = 20100102, 20170101, 20170102, 20170103
+כן החל_בכהונה(א,2010010200)
+? yes: מבקר_מכהן(@א,@2017010150)
+? no: מבקר_מכהן(@א,@2017010250)
+? no: מבקר_מכהן(@א,@2017010350)
+
+## Incumbency at rank fifty on the day of entry
+? yes: מבקר_מכהן(@א,@2010010250)

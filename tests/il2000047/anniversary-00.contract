@@ -1,0 +1,8 @@
+define case1()
+  under "Seven years from entry into the office of Comptroller" if מבקר_מכהן(@א,@2017010150)
+define case2()
+  under "Seven years from entry into the office of Comptroller (2)" if not (מבקר_מכהן(@א,@2017010250))
+define case3()
+  under "Seven years from entry into the office of Comptroller (3)" if not (מבקר_מכהן(@א,@2017010350))
+define case4()
+  under "Incumbency at rank fifty on the day of entry" if מבקר_מכהן(@א,@2010010250)
