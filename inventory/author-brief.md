@@ -1,0 +1,137 @@
+# Brief for a first-pass author
+
+You turn enacted Hebrew text into rules the engine can run. This page replaces the longer guides for a
+[first approximation](../REVISING.md#three-levels). Everything here is a working reading by language models.
+No lawyer has checked it.
+
+## Your job
+
+For each assigned ID revise `rules.law` against `text.he.txt` in its publication folder, write a few contrasting
+records in `tests/ID/`, and rewrite `tests/ID/REVIEW.md`. Read `update.he.txt` beside `files/` for commencement,
+transition and application clauses, which may appear only there. The old rules are a source of sound definitions
+and vocabulary. Their usual faults are below. Keep what is right, repair what is wrong and rewrite only where the
+old structure cannot carry the distinction. Do not polish wording.
+
+* Edit only `publications/*/files/LAW/rules.law` for your laws and `tests/ID/`. Never edit `text.he.txt`,
+  tools, inventory, another law or `../lawbook-israel`. Make no commits. Put scratch in the folder you were given.
+* Hebrew belongs in files. Reports and `REVIEW.md` are in English. No machine paths in any file.
+* If a law has several editions, each has its own text. Carry a change to every edition it applies to.
+
+## The faults to look for in the old rules
+
+1. **One “case” for everybody.** A fact with no person, thing, act or document lets one party's evidence decide
+   another's answer. Give each input the fields the text distinguishes, and join them in the rule.
+2. **No time.** Date events. A state starts with an event and ends with another. Ask on a day and read only events
+   up to that day. Later events must never change an earlier answer.
+3. **A duty that dies or never ends.** Fix the deadline from the original trigger. The duty exists before anyone
+   performs it, survives a late or misdirected act, and ends only on performance to the right person for the right
+   item. Repeating the trigger does not reopen a completed duty.
+4. **A conclusion of the law taken as an input**, or several conditions fused into one input name. Split them.
+5. **Missing evidence decided silently.** See the table. A threshold on an open number needs care: give each
+   measured thing one value, `הנחה` at most one per object and act, and let only an unmeasured case stay open.
+   Another person's number must not reopen the first one's answer.
+6. **An exception attached to one ground** while other grounds escape it, or an exception wider than its words.
+7. **Authority.** Test whether the office was held when the act was done. Earlier valid acts survive a change of
+   holder. Permission, the act itself and its effect are three different things.
+8. **Commencement.** A date guard on every rule can erase earlier rights. Apply an amendment to what its clause
+   says it applies to. If the earlier wording is unavailable, use an explicit open finding for the prior law.
+9. **Boundaries.** “Within”, “at least”, “before”, “more than” each decide the last day. Compute anniversaries by
+   calendar day, never by the order of events within a day.
+
+Leave judicial and professional evaluations (“reasonable”, “special reasons”) as open findings on the right
+subject. Give amounts, rates, periods and quorums that the text states as rules. Do not transcribe long tariffs or
+lists item by item unless a rule depends on the item. Say in `REVIEW.md` what is left to external evidence.
+
+## The language in one page
+
+```text
+סוג תפקיד = יושב_ראש, חבר               type with fixed members. Leave Person-like types undeclared: records supply them
+יחידה תאריך = 1                          numeric type, comparable with < <= = >= > and + *
+נתון הגיש(מגיש:אדם,ב:בקשה,ת:תאריך) סגור   input. סגור: unlisted is false. פתוח: unlisted is unknown
+הנחה כל ב:בקשה (מספר ת:תאריך (הוגשה(ב,ת)) <= 1)
+הגדרה חייב_להשיב(ר:אדם,ב:בקשה,ת:תאריך)
+  לפי "5(א) חובת תשובה" עבור ק:תאריך,מ:אדם אם הגיש(מ,ב,ק) וגם ק <= ת וגם ממונה(ר,ת) וגם אינו נענתה(ב,ת)
+```
+
+* One line per declaration or clause. A clause line starts with two spaces. Several clauses are alternatives.
+* `וגם או אינו`, `קיים x:T (…)`, `כל x:T (…)`, `מספר x:T (…) <= 3`, `סכום x:T,n:N (…)`. `קיים כל מספר` take **one**
+  variable: nest them. `עבור` and `סכום` take several. A variable cannot be rebound inside its own scope.
+* `@קבוע` is a constant. Two names may be the same person: write `אינו א = ב`. No unconditional clause: use `אם 1 = 1`.
+* Labels are unique across everything loaded together, and start with the section number, which the reader cites.
+  Keep every section cited that was cited before.
+* `הנחה` reads inputs only. No recursion through `אינו`. Keywords cannot be names: סוג נתון סגור פתוח כן לא משתנה
+  הגדרה כאשר לפי עבור אם וגם או אינו קיים כל מספר סכום גודל הנחה חל תיעוד עם מין תפקיד יחידה נקודה קטגוריה הרחבה.
+* A role type that no input or definition uses, or a numeric comparison across units, is an error. The number types
+  of a rule are filled from the record, so a constant only in a rule comparison is fine.
+* **Size.** The engine multiplies whole types. Keep definitions to the fields they need, at most about four `עבור`
+  variables per clause. Put `קיים` around the part that uses it. Split days-heavy steps into their own definition.
+* **Dates.** Days are `YYYYMMDD`. A year later is `+ 10000`. For counts of days or months copy `tools/calendar.law`
+  unchanged to the top, and add `סוג ימים = 7, 14` with the periods you use. Use `חלפו_יותר_מ(ימים,א,ב)` and
+  `חלפו_חודשים(ח,א,ב)`. Only if order within a day matters use moments with a day for each.
+
+## Records
+
+Write `tests/ID/NAME.facts`. Run `python3 -B tools/cases.py LAW tests/ID/NAME.facts` to generate the `.law`,
+`.parts` and `.contract`. LAW is the publication folder name of the law.
+
+```text
+## Only the timely request binds the office
+סוג תאריך = 20240131
+כן הגיש(דן,ב1,20240101)
+משתנה ממונה(רות,20240131) = office
+? yes: חייב_להשיב(@רות,@ב1,@20240131) or not ממונה(@רות,@20240131)
+? no: חייב_להשיב(@רות,@ב2,@20240131)
+? open: חייב_להשיב(@רות,@ב1,@20240131)
+```
+
+Facts use bare names. Questions use Hebrew predicates, English `and or not` and `@` before every constant.
+All situations of a file share one world. At most 16 open findings may be reached by a contract.
+
+* Aim at the central conclusions: each holds once and fails once, on its nearest contrast. Prefer one record with
+  two people, two items or two dates to two single ones. Budget: 2–4 files and 10–25 questions for a law under
+  2,000 words, 4–7 files and 25–60 questions up to 10,000, about one file per chapter above that.
+* Include where relevant: the last day and the day after; a duty before performance, after a wrong delivery and
+  after the right one; a change of office; a second person's different measurement; missing evidence, together with
+  a check of the *direction* of dependence (as in the first question above); an act on each side of commencement.
+* Carry over the situations of the old tests that still matter, then delete old files whose vocabulary is gone
+  (`git rm` is not needed, just remove them). Every edition needs at least one passing test.
+* An old `.law`/`.contract` pair without `.facts` that still passes may stay.
+
+## Sliced laws
+
+`tests/ID/ID.units/PART.law` are the source. Edit the parts, then run `python3 -B tools/reslice.py ID --sync` to
+rebuild `rules.law`, the shared extracts and the receipt. Use `python3 -B tools/chapter_plan.py ID` for the plan. Write
+new records as `.facts` starting with `# slice ID PART`, which loads only that assembly. Work through the text one
+part at a time: read its text, repair, reslice with `--check PART`, note questions, go on. Preserve the existing
+sound rules: they are usually worth repairing in place. When several authors share a title, edit only your parts,
+prefix new labels and names with your part, and run every command that reads the receipt as `flock tests/ID/ID.units …`.
+On a digest error another author was writing. Retry.
+
+## Speed
+
+Read each text once, in order. For a long law work chapter by chapter and write each chapter to disk before the
+next. Write whole files rather than many small edits. Think about the law, not about style. Do not run exploratory
+engine queries when a facts file would keep the answer. Batch commands. Fix all reported errors at once.
+
+## Checks before you report a title
+
+```sh
+JOBS=1 python3 -B tools/test.py --draft ID
+python3 -B tools/check_draft_reader.py ID
+python3 -B tools/audit_measurements.py ID
+```
+
+The reader check must list no lost section. Justify any remaining measurement flag in `REVIEW.md`.
+
+`REVIEW.md` has these headings and stays under about 700 words (1,500 for a sliced law):
+
+1. Title line in English, then: “First approximation. Author checks only. No lawyer has reviewed it. Informed by the
+   refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.”
+2. **Sources**: keep the existing source links, licence, page references, corrections and historical gaps.
+3. **How to supply records**: conventions for dates, closed registers, what must be complete.
+4. **Reading by section**: the choices that matter, what is external or left out and why.
+5. **Questions for review**: up to five. Each gives the section, the smallest ordinary situation where two readings
+   differ, what the draft does and which record shows it.
+
+Report per ID in at most eight lines: status of the three checks, sections lost if any, number of records and
+questions, the two hardest questions, and any fault in the tools or this brief that others should know.

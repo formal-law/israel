@@ -30,7 +30,8 @@ Use the most thoroughly checked laws to teach the first pass. Cover the catalogu
 After each batch, review the difficult points together and give new authors the answers that carry over.
 Keep the next pass through the drafts separate from this review of questions.
 
-1. **Assign a batch.** Give each author the enacted text, the guide, two [worked examples](inventory/decisions.md)
+1. **Assign a batch.** The [author brief](inventory/author-brief.md) condenses this page, the guide and the decisions
+   for a first-pass author. Where it is not used, give each author the enacted text, the guide, two [worked examples](inventory/decisions.md)
    and the relevant decisions. Give one editor responsibility for the editions and shared definitions of a large law.
    Check `publications/EVENT/update.he.txt` beside `files/` when present. A commencement, transition or application
    clause can appear only in the amendment. Give each reader the same source passages and publication dates.
