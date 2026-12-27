@@ -1,0 +1,8 @@
+define case1()
+  under "An old insect permit lasts until 1 June 2019 or its later end and covers insects only" if מורשה_לפעולה(@ותיקה,@א) and not מורשה_לפעולה(@ותיקה,@ב)
+define case2()
+  under "An old insect permit lasts until 1 June 2019 or its later end and covers insects only (2)" if not (מורשה_לפעולה(@ותיקה,@ג))
+define case3()
+  under "An old insect permit lasts until 1 June 2019 or its later end and covers insects only (3)" if מורשה_לפעולה(@מאוחר,@ד)
+define case4()
+  under "An old insect permit lasts until 1 June 2019 or its later end and covers insects only (4)" if אגרת_מעבר(@מדביר_צבאי,@אגרת_בחינה,@150)

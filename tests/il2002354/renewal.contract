@@ -1,0 +1,8 @@
+define case1()
+  under "Renewal is asked for 60 days ahead and after two courses" if זכאי_לרישיון(@דנה,@מדביר_בדירות) and not זכאי_לרישיון(@רון,@מדביר_בדירות)
+define case2()
+  under "Renewal is asked for 60 days ahead and after two courses (2)" if חידוש_פגום(@טל,@מדביר_בדירות)
+define case3()
+  under "A cancelled licence blocks a new request for two years" if זכאי_לרישיון(@נגה,@מדביר_בדירות) and not זכאי_לרישיון(@אור,@מדביר_בדירות)
+define case4()
+  under "An urgent suspension may come before the hearing" if אמצעי_אפשרי(@רון,@התליה_מיידית_30_יום) and not אמצעי_אפשרי(@רון,@ביטול)
