@@ -1,0 +1,8 @@
+define case1()
+  under "Turning eighteen and a repeated request on the same channel" if not (יידוע_מחדש_ושינוי_פרטים(@דן,@טלפון,@1))
+define case2()
+  under "Turning eighteen and a repeated request on the same channel (2)" if יידוע_מחדש_ושינוי_פרטים(@דן,@טלפון,@2) and יידוע_מחדש_ושינוי_פרטים(@דן,@טלפון,@3) and not יידוע_מחדש_ושינוי_פרטים(@דן,@טלפון,@4)
+define case3()
+  under "Turning eighteen and a repeated request on the same channel (3)" if טרם_אישר(@עיר,@דן,@אישור,@ראשונה,@1) and טרם_אישר(@עיר,@דן,@אישור,@ראשונה,@2) and not טרם_אישר(@עיר,@דן,@אישור,@ראשונה,@3)
+define case4()
+  under "Turning eighteen and a repeated request on the same channel (4)" if טרם_אישר(@עיר,@דן,@אישור,@שנייה,@4)
