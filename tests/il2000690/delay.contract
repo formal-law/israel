@@ -1,0 +1,4 @@
+define case1()
+  under "The other worker and a separate collection each have a nine-day delay" if not (חובת_ריבית_והצמדה_לשירות(@מדינה,@עובד,@19961231,@שכר))
+define case2()
+  under "The other worker and a separate collection each have a nine-day delay (2)" if חובת_ריבית_והצמדה_לשירות(@מדינה,@עובד,@19961231,@תוספת)

@@ -1,0 +1,4 @@
+define case1()
+  under "Two makes sold by the same primary agent have separate agreements" if not (מונח_ראשי(@דן,@גל,@ראשון))
+define case2()
+  under "Two makes sold by the same primary agent have separate agreements (2)" if מונח_ראשי(@דן,@גל,@שני)

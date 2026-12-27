@@ -1,0 +1,8 @@
+define case1()
+  under "The annual total and each consecutive absence have different keys" if not (מוסך_חריגה_שנתית(@אור,@דן,@צפון,@2025,@ראשון))
+define case2()
+  under "The annual total and each consecutive absence have different keys (2)" if מוסך_חריגה_שנתית(@אור,@דן,@צפון,@2026,@שני)
+define case3()
+  under "The annual total and each consecutive absence have different keys (3)" if not (מוסך_רישום_לשנה(@אור,@דן,@צפון,@ראשון))
+define case4()
+  under "The annual total and each consecutive absence have different keys (4)" if מוסך_רישום_לשנה(@אור,@דן,@צפון,@שני)

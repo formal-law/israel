@@ -1,0 +1,8 @@
+define case1()
+  under "Neither registration interval is supplied" if across some record (מיבא_זעיר_רכב(@רכב,@20250818)) and across some record (not (מיבא_זעיר_רכב(@רכב,@20250818)))
+define case2()
+  under "Neither registration interval is supplied (2)" if across some record (מיבא_גיל_רישום(@רכב)) and across some record (not (מיבא_גיל_רישום(@רכב)))
+define case3()
+  under "Neither registration interval is supplied (3)" if across some record (מיבא_חוץ(@רכב)) and across some record (not (מיבא_חוץ(@רכב)))
+define case4()
+  under "Neither registration interval is supplied (4)" if not מיבא_זעיר_רכב(@רכב,@20250818) or מיבא_גיל_רישום(@רכב)

@@ -1,0 +1,4 @@
+define case1()
+  under "A separate finding records service without the manager in another year" if not (קנס_חריגת_היעדרות(@דן,@ראשון))
+define case2()
+  under "A separate finding records service without the manager in another year (2)" if קנס_חריגת_היעדרות(@דן,@שני)

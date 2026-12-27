@@ -1,0 +1,8 @@
+define case1()
+  under "Hearing on day six from responses" if not (פיטורים_ביטחוניים(@דן,@א))
+define case2()
+  under "Hearing on day six from responses (2)" if שימוע_בתוך_חמישה_ימים(@טל,@ב)
+define case3()
+  under "Different ages in one registration period" if not (חובת_הורה_היסטורית(@דני,@רן))
+define case4()
+  under "Different ages in one registration period (2)" if בגיל_חמש(@גל) and מגיל_חמש(@עלמה) and not בגיל_חמש(@עלמה)

@@ -1,0 +1,8 @@
+define case1()
+  under "Another advisory committee has three qualified experts" if not (הרכב_ועדה_מייעצת(@מקור,@8,@10))
+define case2()
+  under "Another advisory committee has three qualified experts (2)" if שלושה_מומחים(@חלופה)
+define case3()
+  under "Only twelve representatives on another roster" if not (הרכב_ועדה_מייעצת(@שנייה,@8,@10))
+define case4()
+  under "Only twelve representatives on another roster (2)" if שלושה_עשר_נציגים(@שלישית)

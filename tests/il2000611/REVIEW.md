@@ -21,3 +21,7 @@ For §§4–6 enter the first of each benefit month and include 1 April 2008. Mo
 ## Questions for review
 
 Does §6(c) by itself give a survivor recognized only under decision 2898 arrears for October 2007? The draft starts that presumption in April. Section 5(c)(1) names prior recognition under §5(b)(2) or an approved application. A further bridge would affect unpaid months. Does printed §5(c)(3) mean §5א(b) as the parallel list and §5(b)(3) suggest? That reading gives the special route the fee exemption and grant from January 2008.
+
+## Measurement checks
+
+For §§2–3 the register gives one exact age per person and period when known. age.facts checks both rates for two retirees in the same family row and month. unmeasured.facts uses one unresolved age threshold for both columns. Either rate remains possible and exactly one applies on those facts.

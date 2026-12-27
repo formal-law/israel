@@ -1,0 +1,6 @@
+define case1()
+  under "No evidence of elapsed time" if across some record (החלפת_רושם(@צפון,@השנה)) and across some record (not (החלפת_רושם(@צפון,@השנה)))
+define case2()
+  under "No evidence of elapsed time (2)" if across some record (אחרי_שבעה_ימים(@חנות,@קבלה)) and across some record (not (אחרי_שבעה_ימים(@חנות,@קבלה)))
+define case3()
+  under "No evidence of elapsed time (3)" if across some record (חלף_שבוע_מהמשלוח(@ראשון)) and across some record (not (חלף_שבוע_מהמשלוח(@ראשון)))

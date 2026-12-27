@@ -1,0 +1,8 @@
+define case1()
+  under "Another retiree has reached eighty in the same assessment period" if not (אלפיות_בסיס(@דן,@20080401,@456))
+define case2()
+  under "Another retiree has reached eighty in the same assessment period (2)" if אלפיות_בסיס(@דן,@20080401,@427)
+define case3()
+  under "Another retiree has reached eighty in the same assessment period (3)" if not (אלפיות_בסיס(@יעל,@20080401,@427))
+define case4()
+  under "Another retiree has reached eighty in the same assessment period (4)" if אלפיות_בסיס(@יעל,@20080401,@456)

@@ -135,11 +135,31 @@ all 134 original contract questions including equivalences and inverse checks. T
 [receipt](il2006522.slices.json) binds their source lines. [Quota](quota.facts) tests a matching make and
 holder against the ordinary 20 and temporary 60. [Delivery](delivery.facts) joins the same instrument and
 issuer to the seller, buyer, car and act in §§2, 81 and 203. Earlier comparisons, including the wrong
-vehicle in `joinedFailure` and the wrong make in `jointMismatch`, belong to the original work. The 19 author
-records contain 202 additional checks. In the second sale, a single price, threshold and total advance
+vehicle in `joinedFailure` and the wrong make in `jointMismatch`, belong to the original work. The 25 author
+records contain 227 additional checks. In the second sale, a single price, threshold and total advance
 leave the coverage question open. Its inverse check stays in that record. Handover and refund have
 a separate record. Sections 154 and 173 use ordered moments distinct from elapsed days and committee
 counts. The reader cites all 256 sections.
+
+In the duration tests for §§2, 32–57, 143 and 198, list each measured interval once. Missing
+measurements leave the relevant comparison open. [Registration](registration.facts) checks elapsed
+months from manufacture to registration and days from first foreign registration to shipment. Use one
+import and registration per vehicle record. At a single observation date, the time left to register and
+the time since sale or registration are separate measurements. [An unmeasured vehicle](unmeasured.facts)
+can satisfy either age bound. Passing the twelve-month test also satisfies the two-year test.
+
+[Agencies](agencies.facts) assumes one agreement under review per pair of parties and make. A shortening
+order can cover several lengths. Use separate records for successive agreements with the same parties
+and make in §2. In §§41–42 use a separate application. [Agreements](agreements.facts) compares the
+importer’s term with the agent’s term, then tests supply commitments in years and the duty after sale in
+months. For §§35, 41 and 48 an explicit replacement period supplies the applicable limit. If a change is
+known but its length is missing, the comparison needs separate evidence. Other elapsed periods attach
+to the specific referral, hearing, report, dispute, arrival or termination under consideration.
+
+[Absence](absence.facts) uses a total for one manager, workshop and year. Each absence and each
+extension has its own action. Experience refers to the certificate and date under review.
+[The sanction check](annual_limit.facts) uses a separate finding for each workshop and year.
+These records supply counts and do not reconstruct attendance from daily logs.
 
 The slices reuse exact lines for linked questions. Other chapter records supply the adjoining findings
 locally. In particular a sale record does not automatically populate all the sanction inputs. Fact dates at

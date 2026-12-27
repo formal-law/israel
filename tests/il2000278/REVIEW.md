@@ -74,3 +74,7 @@ The original 20 checks remain. Elsewhere this is a first reading with open evide
 Elapsed time starts from the stated event. §9C 48-hour counts exclude Sabbaths and festivals. When the government changes or extends a ministerial declaration, count 48 hours from the government declaration and five days from the ministerial declaration. Committee action includes prior approval of a granted extension. Record the end of any fixed term separately. Dates are YYYYMMDD. Amendment §8 uses 5 May 2024, 45 days after publication, with the anniversary included for transition claims absent external extensions. Fiancée coverage includes deaths from 7 October 2023 and special retroactive payment applies to deaths before commencement. §§9E–H expired and the schedule was repealed. §14A(b)'s reference to repealed §21(b) and §21A's literal §9D reference remain.
 
 Regulations, rehabilitation categories and awards, injury and death causation, effective declarations outside the expiry examples, shelter exceptions, mixed costs, valuations and procedural discretion require separate evidence.
+
+## Measurement checks
+
+The §1 snapshot covers one observation of the current attack period per area. The hours run from the first attack in that period. duration.facts checks separate areas at 23 and 24 hours and an earlier all-clear. Without an interval or an all-clear, unmeasured.facts leaves expiry open. The separately dated findings still supply status for other observations.

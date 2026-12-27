@@ -1,0 +1,6 @@
+define case1()
+  under "Neither continuation period has been measured" if across some record (תוספת_יומית_נמשכת(@דן,@ראשון,@2000,@100)) and across some record (not (תוספת_יומית_נמשכת(@דן,@ראשון,@2000,@100)))
+define case2()
+  under "Neither continuation period has been measured (2)" if across some record (לפחות_יום_לאחר_ההתראה(@דן,@ראשון)) and across some record (not (לפחות_יום_לאחר_ההתראה(@דן,@ראשון)))
+define case3()
+  under "Neither continuation period has been measured (3)" if across some record (לפחות_יום_המשך(@דן,@ראשון) and not לפחות_יום_לאחר_ההתראה(@דן,@ראשון)) and across some record (not (לפחות_יום_המשך(@דן,@ראשון) and not לפחות_יום_לאחר_ההתראה(@דן,@ראשון)))

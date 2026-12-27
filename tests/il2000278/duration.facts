@@ -1,0 +1,12 @@
+## An attack in another area has reached the twenty-four-hour limit
+כן החלה_התקפה(East)
+לא ארגעה(East)
+כן שעות_מהתקפה_ראשונה(East,23)
+כן שעות_מהתקפה_ראשונה(West,24)
+? yes: שעת_התקפה(@East)
+כן החלה_התקפה(West)
+לא ארגעה(West)
+? no: שעת_התקפה(@West)
+כן החלה_התקפה(South)
+כן ארגעה(South)
+? no: שעת_התקפה(@South)

@@ -13,3 +13,7 @@ First approximation by language models. Author checks only, no lawyer review. At
 ## Questions for review
 
 Does §5(6א) reach a proposal already before a committee on commencement? The transition record applies it to an active matter covered under the referenced law. A rule limited to new introductions would exclude it. No reopening of completed proceedings is inferred. The procedural question may recur in other amendments.
+
+## Measurement checks
+
+For §9(b)(4) each appointment has separate totals for qualified experts and organization representatives. roster.facts checks the two shortfalls against other appointments with three and thirteen respectively. Only one measured total is accepted per category and appointment. unmeasured.facts and organizations.facts leave each missing count unresolved in turn.

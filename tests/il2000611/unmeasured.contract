@@ -1,0 +1,8 @@
+define case1()
+  under "No measurement supplied for this occurrence" if across some record (אלפיות_בסיס(@דן,@20080401,@456)) and across some record (not (אלפיות_בסיס(@דן,@20080401,@456)))
+define case2()
+  under "No measurement supplied for this occurrence (2)" if across some record (אלפיות_בסיס(@דן,@20080401,@427)) and across some record (not (אלפיות_בסיס(@דן,@20080401,@427)))
+define case3()
+  under "No measurement supplied for this occurrence (3)" if אלפיות_בסיס(@דן,@20080401,@456) or אלפיות_בסיס(@דן,@20080401,@427)
+define case4()
+  under "No measurement supplied for this occurrence (4)" if not (אלפיות_בסיס(@דן,@20080401,@456) and אלפיות_בסיס(@דן,@20080401,@427))

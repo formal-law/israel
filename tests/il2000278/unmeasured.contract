@@ -1,0 +1,2 @@
+define case1()
+  under "No measurement supplied for this occurrence" if across some record (שעת_התקפה(@East)) and across some record (not (שעת_התקפה(@East)))

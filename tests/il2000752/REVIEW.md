@@ -16,6 +16,8 @@ The [consolidation](https://he.wikisource.org/w/index.php?oldid=3020664) is cred
 
 Dates use YYYYMMDD and two further sequence digits for ordered events. School years are identifiers. Supply one annual age per pupil through the age-18 comparison, one contemporaneous count per class, one school per payment and complete dated event and performance records. Repeated absence episodes with different reasons or counts need separate snapshots. Calendar checks use end-of-day status. Undated tests concern their own decision, incident or annual snapshot. Classifications, exemptions, ministerial findings, professional assessments, approved charges, actual payment amounts and procedures prescribed by regulation remain external.
 
+[Elapsed days](measure.facts) are measured once for each §3 employment event, §3A authority and school year, or §4 dispatch. Give each start or termination of employment and each letter its own event. Use a new snapshot for another registration deadline in the same school year or for a later assessment. [Missing counts](unmeasured.facts) leave each time test open. The independent ground for replacing a registrar still applies.
+
 ## Questions for review
 
 * §§6(c), 12E. A full temporary order cuts one pupil’s alternative tuition. In cuts.facts another pupil retains support, and the first retains underlying eligibility. A broader interpretation could also change the fee prohibition or insurance during withdrawal. The draft leaves those baseline incidents tied to eligibility and placement. Guidance on replacement schooling would clarify the effect.

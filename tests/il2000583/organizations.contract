@@ -1,0 +1,2 @@
+define case1()
+  under "No organization count supplied" if across some record (הרכב_ועדה_מייעצת(@מקור,@8,@10)) and across some record (not (הרכב_ועדה_מייעצת(@מקור,@8,@10)))
