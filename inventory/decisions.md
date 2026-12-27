@@ -124,6 +124,7 @@ including where they differ from a provisional recommendation. These are languag
 | Service, accrual and payment conditions | [Work and earnings](questions/earnings.md) |
 | Commencement, transfer and authority to spend | [Institutional changes](questions/exceptions.md) |
 | Reporting and service under successive lists | [Notice across editions](questions/notice.md) |
+| Earlier transactions and concurrent amendments | [Housing and students](questions/continuation.md) |
 
 ## Three comparisons with the preceding rules
 
