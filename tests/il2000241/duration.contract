@@ -1,0 +1,8 @@
+define case1()
+  under "Pre-commencement contract for nineteen years" if not (בלתי_קצוב(@ראשון))
+define case2()
+  under "Another pre-commencement contract for twenty years" if בלתי_קצוב(@שני)
+define case3()
+  under "Only the earlier contract depends on the missing duration" if across some record (בלתי_קצוב(@חסר)) and across some record (not (בלתי_קצוב(@חסר)))
+define case4()
+  under "Only the earlier contract depends on the missing duration (2)" if בלתי_קצוב(@חדש)

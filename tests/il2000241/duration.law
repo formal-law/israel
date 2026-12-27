@@ -1,0 +1,28 @@
+# Written by tools/cases.py from duration.facts. Change that file.
+סוג אדם = אין
+סוג אירוע = אין
+סוג בית = אין
+סוג בקשה = אין
+סוג דירה = אין
+סוג הוראה = אין
+סוג הסכם = ראשון, שני, חסר, חדש
+סוג חודש = 6
+סוג מספר = 19, 20
+סוג פיקדון = אין
+סוג צו = אין
+סוג רגע = 2026093000
+סוג רישיון = אין
+סוג שינוי = אין
+סוג שירות = אין
+
+# Pre-commencement contract for nineteen years
+לא לאחר_תחילה_כולל(ראשון)
+כן שנות_חוזה(ראשון,19)
+
+# Another pre-commencement contract for twenty years
+לא לאחר_תחילה_כולל(שני)
+כן שנות_חוזה(שני,20)
+
+# Only the earlier contract depends on the missing duration
+לא לאחר_תחילה_כולל(חסר)
+כן לאחר_תחילה_כולל(חדש)

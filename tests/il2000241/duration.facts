@@ -1,0 +1,15 @@
+## Pre-commencement contract for nineteen years
+סוג חודש = 6
+סוג רגע = 2026093000
+לא לאחר_תחילה_כולל(ראשון)
+כן שנות_חוזה(ראשון,19)
+? no: בלתי_קצוב(@ראשון)
+## Another pre-commencement contract for twenty years
+לא לאחר_תחילה_כולל(שני)
+כן שנות_חוזה(שני,20)
+? yes: בלתי_קצוב(@שני)
+## Only the earlier contract depends on the missing duration
+לא לאחר_תחילה_כולל(חסר)
+כן לאחר_תחילה_כולל(חדש)
+? open: בלתי_קצוב(@חסר)
+? yes: בלתי_קצוב(@חדש)
