@@ -87,6 +87,7 @@
     },
     "jf11": {
       "books": [
+        "jf11-deps.law",
         "jf11.law"
       ],
       "record": "jf11.cases.law",

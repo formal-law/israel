@@ -1,0 +1,8 @@
+define case1()
+  under "Low value after a year. Both fee conditions met but one extra consecutive day" if קרנותז_סף(@זית,@ראשון)
+define case2()
+  under "Low value after a year. Both fee conditions met but one extra consecutive day (2)" if קרנותז_המשך(@זית,@ראשון)
+define case3()
+  under "Low value after a year. Both fee conditions met but one extra consecutive day (3)" if not (קרנותז_פירוקאומיזוג(@אור,@זית,@ראשון))
+define case4()
+  under "Low value after a year. Both fee conditions met but one extra consecutive day (4)" if קרנותז_פירוקאומיזוג(@אור,@זית,@שני)
