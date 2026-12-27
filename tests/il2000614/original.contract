@@ -1,0 +1,8 @@
+define case1()
+  under "Original employer charge, lawful care and delayed settlement" if היטל_בשיעור_שמונה_בנוסח_הראשון(@חברה,@דן,@תחזוקה,@20030701) and not היטל_בשיעור_שמונה_בנוסח_הראשון(@בית,@דן,@טיפול,@20030701)
+define case2()
+  under "Original employer charge, lawful care and delayed settlement (2)" if איסור_ניכוי_במישרין_או_בעקיפין_בנוסח_הראשון(@חברה,@דן,@תחזוקה) and not איסור_ניכוי_במישרין_או_בעקיפין_בנוסח_הראשון(@בית,@דן,@תחזוקה)
+define case3()
+  under "Original employer charge, lawful care and delayed settlement (3)" if נותר_לשלם_לפקיד_השומה_בנוסח_הראשון(@חברה,@דן,@תחזוקה,@20030701) and not נותר_לשלם_לפקיד_השומה_בנוסח_הראשון(@חברה,@דן,@תחזוקה,@20030717)
+define case4()
+  under "Original employer charge, lawful care and delayed settlement (4)" if אי_תשלום_כאי_העברת_מס_בנוסח_הראשון(@חברה,@דן,@תחזוקה,@20030716) and not אי_תשלום_כאי_העברת_מס_בנוסח_הראשון(@חברה,@דן,@תחזוקה,@20030715)

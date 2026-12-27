@@ -1,0 +1,8 @@
+define case1()
+  under "A management company owes two separate transfers to the State" if העברה_בזמן_למדינה(@קרן,@עיר,@שכר,@14) and not העברה_בזמן_למדינה(@קרן,@עיר,@שכר,@15)
+define case2()
+  under "A management company owes two separate transfers to the State (2)" if מנהלת_חייבת_להעביר(@קרן,@עיר,@שכר,@0) and not מנהלת_חייבת_להעביר(@עיר,@קרן,@שכר,@0)
+define case3()
+  under "A management company owes two separate transfers to the State (3)" if מנהלת_חייבת_להעביר(@קרן,@עיר,@תוספת,@14) and not מנהלת_חייבת_להעביר(@קרן,@עיר,@שכר,@14)
+define case4()
+  under "A management company owes two separate transfers to the State (4)" if איחור_מנהלת(@קרן,@עיר,@תוספת,@15) and not מנהלת_חייבת_להעביר(@קרן,@עיר,@תוספת,@15)
