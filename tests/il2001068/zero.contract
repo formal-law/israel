@@ -1,0 +1,8 @@
+define case1()
+  under "Services to people from abroad" if מס_בשיעור_אפס(@לילה) and not מס_בשיעור_אפס(@לילה_לסמי)
+define case2()
+  under "Services to people from abroad (2)" if מס_בשיעור_אפס(@ייעוץ_מרחוק) and not מס_בשיעור_אפס(@ייעוץ_כאן) and not מס_בשיעור_אפס(@גם_לאחי)
+define case3()
+  under "Shares for a business: ninety percent, and the later sale" if מס_בשיעור_אפס(@מיזוג) and not מס_בשיעור_אפס(@כמעט)
+define case4()
+  under "Shares for a business: ninety percent, and the later sale (2)" if מכירה_חוזרת_חייבת(@מכירת_המכונה) and not מכירה_חוזרת_חייבת(@מכירת_האחרת)

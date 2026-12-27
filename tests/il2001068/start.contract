@@ -1,0 +1,6 @@
+define case1()
+  under "Contracts signed before the law began" if פטורה_במעבר(@מקרר) and חייבת_במעבר(@תנור) and not פטורה_במעבר(@תנור)
+define case2()
+  under "Contracts signed before the law began (2)" if דירה_באפס_במעבר(@דירה) and not דירה_באפס_במעבר(@דירה_ב)
+define case3()
+  under "Contracts signed before the law began (3)" if תשלום_חייב_במעבר(@דירה_ב,@19760801,@850) and not תשלום_חייב_במעבר(@דירה,@19760801,@850)

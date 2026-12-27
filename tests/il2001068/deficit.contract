@@ -1,0 +1,8 @@
+define case1()
+  under "The deficit fine needs more than half a million and more than half the tax" if קנס_גירעון(@דן,@2026,@180000) and not קנס_גירעון(@רות,@2026,@180000)
+define case2()
+  under "The deficit fine needs more than half a million and more than half the tax (2)" if זכאי_להחזר_קנס_גירעון(@גד,@2026) and not קנס_גירעון(@גד,@2026,@180000)
+define case3()
+  under "Seizing a parked car, and a guarantor" if רשאי_לעקל_רכב(@ליד_הבית,@20260101) and not רשאי_לעקל_רכב(@רחוק,@20260101)
+define case4()
+  under "Seizing a parked car, and a guarantor (2)" if גבייה_מן_הערב(@אורי,@דן,@20260101,@תובענה_אזרחית) and not גבייה_מן_הערב(@אורי,@דן,@20260101,@פקודת_המסים_גבייה)

@@ -1,0 +1,8 @@
+define case1()
+  under "Weekly fine, first six months and after" if קנס_פיגורים(@חוב,@20260122,@100) and קנס_פיגורים(@חוב,@20260123,@200)
+define case2()
+  under "Weekly fine, first six months and after (2)" if שיעור_קנס_שבועי(@חוב,@20260716,@2) and שיעור_קנס_שבועי(@חוב,@20260715,@1)
+define case3()
+  under "Weekly fine, first six months and after (3)" if not (קנס_פיגורים(@ויתור,@20260122,@100))
+define case4()
+  under "Tax before double tax before a fine" if נזקף_לפני(@מס_חדש,@קנס_ישן) and נזקף_לפני(@מס_ישן,@מס_חדש) and not נזקף_לפני(@קנס_ישן,@מס_ישן)

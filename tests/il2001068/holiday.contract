@@ -1,0 +1,4 @@
+define case1()
+  under "Three days of rest in the five days before the date" if איחור_בדוח(@דן,@ינואר_דן,@20260220) and not איחור_בדוח(@דן,@ינואר_דן,@20260216)
+define case2()
+  under "A paper report does not count when an online one is required" if חייב_להגיש_דוח(@דן,@ינואר_דן,@20260216) and not הדוח_נחשב_מוגש(@ינואר_דן,@20260216)

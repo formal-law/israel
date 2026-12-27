@@ -1,0 +1,6 @@
+define case1()
+  under "Interest for a taxpayer whose refund is late" if תשלום_ריבית_לזכאי(@מוקדם,@20260216) and not תשלום_ריבית_לזכאי(@מוקדם,@20260215)
+define case2()
+  under "Interest for a taxpayer whose refund is late (2)" if תשלום_ריבית_לזכאי(@אחרי_המועד,@20260304) and not תשלום_ריבית_לזכאי(@אחרי_המועד,@20260303)
+define case3()
+  under "Interest for a taxpayer whose refund is late (3)" if תשלום_ריבית_לזכאי(@נבדק,@20260304) and not תשלום_ריבית_לזכאי(@נבדק,@20260303)

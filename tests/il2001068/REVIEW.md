@@ -1,13 +1,47 @@
-First reading of [pinned text](https://he.wikisource.org/w/index.php?oldid=3023585), CC BY-SA 4.0. [Gazette](https://fs.knesset.gov.il/25/law/25_lsr_12846788.pdf), enacted 2026-03-30, published 2026-03-31. No linked correction seen.
-Gazette pages checked: SH3510 p350 adoption text, pp385,387,405–406 rendered §53 inner §§8,12 and §§54–55 inner §§11–12. Excerpt as numbered within §55. Publication governs where no different start specified. Original §147 dates follow KT3539 p1793 and KT3550 p1951 as cited in pinned notes. Preserve base sums and distinguish dated adjustments in rules.
-Earlier publications remain historical gaps. 
-Expect social bank status to defeat the name branch only, not an independent current account ground. Apply the earliest available offset and both five-year tests. Test foreign business, documentary evidence, cash penalty and time windows separately.
+# Value Added Tax Law, 1975
 
-Assumptions and limits. 2026 snapshot. Dates YYYYMMDD. §4 uses ordinary calendar tax years (first lookback year 2021), ordinal year since financial registration, one specified later target year, separate evidence of intervening opportunities, no relief before publication. Special accounting calendars need separate evidence. §53 R&D exclusion by first eligible tax year. §31ב date bounds from mirror note. Monetary gates in NIS reflect indexed figures noted in pinned text as of 2026 (§47א July onward). Months for deduction and arrears, years for retention, lease, assessment, amendment and estate, days for notifications, appeals and invoicing. One transaction includes one invoice, amounts net. Open evidence includes underlying taxable use, legal capacity, documentary quality, special rates, delegated exceptions, approvals, assessments and proof. Rules express principal routes and powers, compress long lists, procedural variants and penalty exceptions. No computation of indexation, allocation or final tax.
-24 checks pass. Temporary mutations failed named checks (original | replacement | first failure):
-ש >= 2021|ש > 2021|carry
-ז <= 5|ז <= 6|tooLate
-ניתן_היה_קודם(א,ש)|ניתן_היה_קודם(א,@2021)|earlierUse
-אירוח_במלון(ע)|אירוח_במלון(@מכר)|hotel
-ס > 5000|ס >= 5000|exact
-עיצום_מזומן(א,ע)|עיצום_מזומן(@רון,ע)|penalty
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
+
+## Sources
+
+* Text: https://he.wikisource.org/w/index.php?oldid=3023585, CC BY-SA 4.0, cut at the publication of 2026-03-31.
+* Amendment 67: https://fs.knesset.gov.il/25/law/25_lsr_12846788.pdf, SH 3510, enacted 2026-03-30 and published 2026-03-31. Pages 350, 385, 387, 405 and 406 were compared. No linked correction was seen.
+* The commencement dates behind section 147 follow KT 3539 p. 1793 and KT 3550 p. 1951, as cited in the notes of the pinned text. Those pages and earlier amendments were not compared.
+* The 2026 amounts come from the notes of the pinned text: 122,833 (exempt dealer), 212,218 (wages), 362 and 29,112 from July 2026 (section 47א), and the allocation thresholds of 10,000 from January and 5,000 from June 2026. No official index notice was checked. Amounts for other years are recorded.
+
+## How to supply records
+
+The law is split into 23 parts in `il2001068.units`. Each part is tested with the definitions it needs from the others. A fact file names its part in the first line.
+
+* Give each sale, invoice, report, assessment, debt, act and decision its own name. Record who did it, to whom and on which day.
+* `תאריך` is written as YYYYMMDD. List every tax year in which a date falls, even if nothing else happens in it. Otherwise the record is refused.
+* Amounts are whole shekels. Add amounts that only a result needs, for example a fine or the unused balance of a loss, with `סוג שקלים`.
+* Closed facts are complete lists. Evaluations are open: that a sale was commercial, that an invoice was issued unlawfully, that the aim was evasion, that parties are related. Leave them out and the answer stays open.
+* Some chapters start from the result of another, so that they can be tested alone. Chapter 9 records the day on which tax became chargeable under chapter 6. Chapters 13 and 14 record the debt and the day of the return, notice or customs payment.
+
+## Reading by section
+
+* **1.** Status is computed for each day. The social bank exception of amendment 67 removes only the ground of using the word "bank", so a social bank with current accounts stays a financial institution. An exempt dealer is tested by the higher of last year's turnover and the figure known by that day. A person registered as authorised stays so until registered again.
+* **4.** A bank's loss from 2021 on is used against profits in order, at the first opportunity. Each loss year is followed alone. If two loss years are carried forward together, the same profit is counted against both, so record one at a time.
+* **14–29.** The person liable and the day of charge are found for each sale. An undisclosed agent makes two sales.
+* **30–37.** Most zero-rate paragraphs share one list of described sales. Conditions that turn on the buyer, the share of votes or export papers have their own rules.
+* **38–41.** Deduction runs six months from the invoice. A cash fine blocks it until an appeal against the fine succeeds.
+* **52–64.** Registration, hearing, delayed effect and appeal are separate steps. An appeal suspends the change.
+* **67–75.** The return is due after 15 days, or 23 for detailed reporting, and moves when three of the five days before it were rest days. The fourth working day afterwards is recorded from the calendar.
+* **76–83.** Each assessment has its own clock. A year without a decision accepts the objection.
+* **88–105.** Each debt has its own due day and disputed part. The weekly fine is totalled for the first six months. After that only the weekly rate is given.
+* **106–106ב.** Collection from a recipient, an estate or an officer has its own cap and time limit.
+* **107–116.** Delegation needs publication where the text says so. An appeal suspends an order under section 112 but not a ban under section 113.
+* **117–121.** The record describes the act. The aim is a separate open fact, so the same false invoice can be punished in two ways.
+* **147–150.** One commencement day is recorded for each deal.
+* **Regulations.** One table gives the competent minister, the consultation and the approval for each subject. Validity is tested by who held office when the regulation was made.
+
+Not modelled in full: the calculation of index differences and interest, the list of imported Customs and Income Tax Ordinance sections, the internal procedure of the books committee, appeals joined under section 95(ב2)(1), and the forfeiture procedure beyond its result. Sections 42, 57, 122, 131א and 144א contain no rule in this text and are only listed.
+
+## Questions for review
+
+1. **Section 1, social bank.** A public benefit company with a banking licence opens current accounts paid by cheque. If the new exception covers every ground, it is a non-profit body and pays wage tax. If it covers only the use of the word "bank", it is a financial institution and pays tax on wages and profits. The draft takes the second reading. Record: `status.facts`.
+2. **Section 106(ב), when the debt must be final.** A trader gives a machine to a sister in June 2022, and the tax debt becomes final in March 2023. The opening words speak of a person who had a final debt and transferred property. The time limit also counts from the later year in which the debt became final. The draft allows collection from the sister. Record: `third.facts`.
+3. **Section 91(א)(1), the ninety days.** The Director holds back a refund of 1,000 during an objection. May 500 be held again after the hold lapses, on the same objection? The draft says no until an appeal is filed. Record: `payment.facts`.
+4. **Section 59(א), "two consecutive years".** A dealer registered as authorised has a turnover of exactly 120,000 in 2024 and less in 2025. The draft requires a turnover below the amount in both years, so the Director need not change the registration, although the definition of an exempt dealer includes the exact amount. Record: `register.facts`.
+5. **Section 117(א2), wrong cross-reference.** An adviser gives a third client the same opinion and does not say so. The offence refers to section 67ב(ו), which concerns online filing. The duty to tell the client is in section 67ג(ה). The draft treats the omission as an offence. Record: `crime.facts`.

@@ -1,0 +1,6 @@
+define case1()
+  under "Who made the order, and what approval it needed" if תקנה_תקפה(@צו_ישן) and not תקנה_תקפה(@צו_שלא_בזמן)
+define case2()
+  under "Who made the order, and what approval it needed (2)" if תקנה_תקפה(@פנקסים_מאושר) and not תקנה_תקפה(@פנקסים)
+define case3()
+  under "Who made the order, and what approval it needed (3)" if תקנה_תקפה(@חתימה) and not תקנה_תקפה(@חתימה_ב)

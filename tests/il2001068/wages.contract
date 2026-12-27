@@ -1,0 +1,4 @@
+define case1()
+  under "A non-profit is taxed on wages above the yearly amount" if חייב_במס_שכר(@עמותה,@20250601) and not חייב_במס_שכר(@עמותה,@20260601)
+define case2()
+  under "A non-profit is taxed on wages above the yearly amount (2)" if חייב_במס_שכר(@מכון,@20260601) and not חייב_במס_שכר(@מכון,@20250601)

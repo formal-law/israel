@@ -1,0 +1,8 @@
+define case1()
+  under "Goods by delivery or by receipt, a consignment, and a service in special relations" if חל_חיוב(@אצל_הקטן,@20260210,@40) and not חל_חיוב(@אצל_הקטן,@20260105,@100)
+define case2()
+  under "Goods by delivery or by receipt, a consignment, and a service in special relations (2)" if חל_חיוב(@אצל_הגדול,@20260105,@100) and not חל_חיוב(@אצל_הגדול,@20260210,@40)
+define case3()
+  under "Goods by delivery or by receipt, a consignment, and a service in special relations (3)" if חל_חיוב(@במשגור,@20260315,@60) and not חל_חיוב(@במשגור,@20260105,@100)
+define case4()
+  under "Goods by delivery or by receipt, a consignment, and a service in special relations (4)" if חל_חיוב(@מקדמה_גדולה,@20260105,@100)
