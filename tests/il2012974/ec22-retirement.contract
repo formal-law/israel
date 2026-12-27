@@ -1,0 +1,8 @@
+define case1()
+  under "Retirement ages of women born near the limits of the table" if תקת_גיל_פרישה(@דנה,@744) and תקת_גיל_פרישה(@רות,@748) and not תקת_בקבוצת_ההעלאה(@דנה)
+define case2()
+  under "Retirement ages of women born near the limits of the table (2)" if תקת_הגיעה_לגיל_פרישה(@מיה,@20180330) and not תקת_הגיעה_לגיל_פרישה(@מיה,@20180329)
+define case3()
+  under "Retirement ages of women born near the limits of the table (3)" if תקת_הגיעה_לגיל_פרישה(@גיל,@20221201) and not תקת_הגיעה_לגיל_פרישה(@גיל,@20221130) and תקת_גיל_לפי_חלק_ה(@גיל,@708)
+define case4()
+  under "Retirement ages of women born near the limits of the table (4)" if תקת_באיחור(@לפי_סעיף_9_ב,@20170501) and not תקת_באיחור(@לפי_סעיף_9_ג,@20170731) and תקת_באיחור(@לפי_סעיף_9_ג,@20180329)

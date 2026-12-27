@@ -1,0 +1,8 @@
+define case1()
+  under "Withdrawals of an amount already taxed, and balances at retirement" if תקג_הכנסת_מעביד(@ה1,@20190501) and תקג_ניכוי_נשאר_כהפקדת_עובד(@ה1,@20190501)
+define case2()
+  under "Withdrawals of an amount already taxed, and balances at retirement (2)" if not (תקג_הכנסת_מעביד(@ה2,@20190501) or תקג_רווחים_125ג(@ה1,@20190501))
+define case3()
+  under "Withdrawals of an amount already taxed, and balances at retirement (3)" if תקג_השארה_לקצבה(@פ1) and תקג_השארה_לקצבה(@פ4)
+define case4()
+  under "Withdrawals of an amount already taxed, and balances at retirement (4)" if not (תקג_השארה_לקצבה(@פ2) or תקג_השארה_לקצבה(@פ3))

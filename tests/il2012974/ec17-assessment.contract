@@ -1,0 +1,8 @@
+define case1()
+  under "Equal shares in a renewing kibbutz, a personal route and missing details" if תקפ_חלק_ביתרה(@נעם,@גבע,@2017,@200) and תקפ_חלק_ביתרה(@שקד,@גבע,@2017,@200)
+define case2()
+  under "Equal shares in a renewing kibbutz, a personal route and missing details (2)" if תקפ_מסלול_השומה(@רמה,@2017,@שומה_אישית_60ב) and not תקפ_דוח_חסר(@גבע,@2017)
+define case3()
+  under "Equal shares in a renewing kibbutz, a personal route and missing details (3)" if across some record (תקפ_שיעור_מרבי(@נעם,@גבע,@2017,@חלק_החבר_ביתרה_וברווחים)) and across some record (not (תקפ_שיעור_מרבי(@נעם,@גבע,@2017,@חלק_החבר_ביתרה_וברווחים)))
+define case4()
+  under "Equal shares in a renewing kibbutz, a personal route and missing details (4)" if תקפ_שיעור_מרבי(@אביב,@רמה,@2017,@הכנסת_הקיבוץ_מנכסיו)

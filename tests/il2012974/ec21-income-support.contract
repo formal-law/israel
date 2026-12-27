@@ -1,0 +1,8 @@
+define case1()
+  under "Income support rates in 2017 and 2018" if תקש_שיעור_הגמלה(@ג1,@3599) and תקש_שיעור_הגמלה(@ג2,@6403) and תקש_פחות_סכום_בסיסי_לילד(@ג2)
+define case2()
+  under "Income support rates in 2017 and 2018 (2)" if not (תקש_שיעור_הגמלה(@ג3,@3677))
+define case3()
+  under "Income support rates in 2017 and 2018 (3)" if תקש_יש_לשלם(@ג4,@20170701) and not תקש_יש_לשלם(@ג4,@20170630)
+define case4()
+  under "Income support rates in 2017 and 2018 (4)" if תקש_שיעור_השתתפות_32_א(@20171231,@5006) and not תקש_שיעור_השתתפות_32_א(@20180101,@5006)

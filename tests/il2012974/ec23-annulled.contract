@@ -1,0 +1,4 @@
+define case1()
+  under "The same flats without the scenario: the annulled chapter imposes nothing" if not (תקתא_חייב_במס(@דנה,@20170601))
+define case2()
+  under "The same flats without the scenario: the annulled chapter imposes nothing (2)" if not (תקתא_דירה_חייבת(@דנה,@ד3,@2017))

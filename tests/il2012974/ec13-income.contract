@@ -1,0 +1,6 @@
+define case1()
+  under "Software income of two companies, corporate tax and dividends" if תקמ_מס_חברות(@פ1,@120)
+define case2()
+  under "Software income of two companies, corporate tax and dividends (2)" if not (תקמ_מס_חברות(@פ2,@120) or תקמ_מס_חברות(@פ3,@120))
+define case3()
+  under "Software income of two companies, corporate tax and dividends (3)" if תקמ_מס_דיבידנד(@ד1,@40) and תקמ_מס_דיבידנד(@ד2,@200)

@@ -1,0 +1,8 @@
+define case1()
+  under "Dividends to a foreign parent under plans filed on and after the commencement day" if תקנ_מס_5_אחוזים(@ד1)
+define case2()
+  under "Dividends to a foreign parent under plans filed on and after the commencement day (2)" if not (תקנ_מס_5_אחוזים(@ד2))
+define case3()
+  under "Dividends to a foreign parent under plans filed on and after the commencement day (3)" if across some record (תקנ_מס_5_אחוזים(@ד3)) and across some record (not (תקנ_מס_5_אחוזים(@ד3)))
+define case4()
+  under "Dividends to a foreign parent under plans filed on and after the commencement day (4)" if תקנ_תכנית_מזכה(@ת1,@חדשה) and not תקנ_תכנית_מזכה(@ת2,@ישנה)

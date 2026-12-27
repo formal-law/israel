@@ -1,0 +1,8 @@
+define case1()
+  under "Yearly payment above the ceiling, unused ceilings moved to one type of service" if תקי_תקרה_מותאמת(@ז1,@2019,@אחר,@640)
+define case2()
+  under "Yearly payment above the ceiling, unused ceilings moved to one type of service (2)" if תקי_במדרגה(@ז1,@2019,@מעל_התקרה_הכוללת) and not תקי_במדרגה(@ז1,@2019,@בין_הרצפה_לתקרה)
+define case3()
+  under "Yearly payment above the ceiling, unused ceilings moved to one type of service (3)" if תקי_מופחת(@ז1,@2019,@אחר,@179)
+define case4()
+  under "Yearly payment above the ceiling, unused ceilings moved to one type of service (4)" if not (תקי_תשלום_יתר(@ז1,@2019))

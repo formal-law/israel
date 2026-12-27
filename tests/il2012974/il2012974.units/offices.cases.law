@@ -1,0 +1,7 @@
+# Written by tools/cases.py from offices-holder.facts. Change that file.
+סוג גורם = רות, דן
+סוג תאריך = 20190131, 20190303
+
+# Two ministers in turn
+כן מכהן(רות,שר_האוצר,20190131)
+כן מכהן(דן,שר_האוצר,20190303)

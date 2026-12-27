@@ -1,0 +1,8 @@
+define case1()
+  under "Purchases by a fund in different hospitals and in special circumstances" if תקגשר_צריכה(@ר1) and תקגשר_סוג_השירות(@ר1,@פנימיות)
+define case2()
+  under "Purchases by a fund in different hospitals and in special circumstances (2)" if not (תקגשר_צריכה(@ר2) or תקגשר_צריכה(@ר3))
+define case3()
+  under "Purchases by a fund in different hospitals and in special circumstances (3)" if תקגשר_צריכה(@ר5) and not תקגשר_צריכה(@ר4)
+define case4()
+  under "Purchases by a fund in different hospitals and in special circumstances (4)" if תקגשר_צריכה(@ר6) and not תקגשר_צריכה(@ר7)

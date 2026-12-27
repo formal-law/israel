@@ -1,0 +1,6 @@
+define case1()
+  under "A saver who sold a flat, deposited the price and later bought another flat" if תקתג_הפקדה_מותרת(@ה1) and not תקתג_הפקדה_מותרת(@ה2)
+define case2()
+  under "A saver who sold a flat, deposited the price and later bought another flat (2)" if תקתג_עד_18_חודשים(@20180630,@20191230) and not תקתג_עד_18_חודשים(@20180630,@20191231)
+define case3()
+  under "A saver who sold a flat, deposited the price and later bought another flat (3)" if תקתג_רכישה_חלופית(@ד1,@ח1) and תקתג_רווחים_פטורים(@ר1)

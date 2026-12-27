@@ -1,0 +1,4 @@
+define case1()
+  under "Thirty days, six months and an office holder" if חלפו_חודשים(@1,@20190131,@20190228) and not חלפו_יותר_מ(@30,@20190131,@20190302)
+define case2()
+  under "Thirty days, six months and an office holder (2)" if חלפו_לפחות(@30,@20190131,@20190302) and חלפו_יותר_מ(@30,@20190131,@20190303)

@@ -1,0 +1,8 @@
+define case1()
+  under "Tax brackets for individuals of different ages and with rejected books" if תקס_שיעור_שולי(@פ1,@74640,@10) and תקס_שיעור_שולי(@פ1,@74641,@14)
+define case2()
+  under "Tax brackets for individuals of different ages and with rejected books (2)" if תקס_שיעור_שולי(@פ2,@74640,@31) and תקס_שיעור_שולי(@פ3,@74640,@31)
+define case3()
+  under "Tax brackets for individuals of different ages and with rejected books (3)" if תקס_מס_נוסף(@פ1,@1800)
+define case4()
+  under "Tax brackets for individuals of different ages and with rejected books (4)" if תקס_רבעי_נקודה(@פ2,@לימודי_מקצוע_40ד,@3) and תקס_רבעי_נקודה(@פ4,@לימודי_מקצוע_40ד,@4)

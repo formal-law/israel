@@ -1,0 +1,8 @@
+define case1()
+  under "Transfers by the betting council and the state's supplement" if תקת_המועצה_חייבת(@תשלום_2018,@20180101,@100) and not תקת_המועצה_חייבת(@תשלום_2017,@20180101,@100)
+define case2()
+  under "Transfers by the betting council and the state's supplement (2)" if תקת_יתרות_המזומנים(@200) and תקת_המדינה_משלימה(@50)
+define case3()
+  under "Transfers by the betting council and the state's supplement (3)" if תקת_המדינה_מאחרת(@20180501) and not תקת_המדינה_מאחרת(@20180430)
+define case4()
+  under "Transfers by the betting council and the state's supplement (4)" if תקת_השתתפות_תקפה(@פ1) and not תקת_השתתפות_תקפה(@פ2)

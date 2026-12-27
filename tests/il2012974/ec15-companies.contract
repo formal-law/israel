@@ -1,0 +1,6 @@
+define case1()
+  under "Company income in three years and a special assessment period across 2017" if תקס_שיעור_לחבר_בני_אדם(@פ1,@25) and תקס_שיעור_לחבר_בני_אדם(@פ2,@24) and תקס_שיעור_לחבר_בני_אדם(@פ3,@23)
+define case2()
+  under "Company income in three years and a special assessment period across 2017 (2)" if תקס_חלוקה(@פ4,@מוקדם,@184000) and תקס_חלוקה(@פ4,@יתרה,@181000)
+define case3()
+  under "Company income in three years and a special assessment period across 2017 (3)" if תקס_שיעור_החלק(@פ4,@מוקדם,@25) and תקס_שיעור_החלק(@פ4,@יתרה,@24) and not תקס_שיעור_לחבר_בני_אדם(@פ4,@24)

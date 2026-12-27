@@ -1,0 +1,8 @@
+define case1()
+  under "Ownership of flats in the scenario before the annulment" if תקתא_חייב_במס(@דנה,@20170601) and not תקתא_חייב_במס(@גיל,@20170601)
+define case2()
+  under "Ownership of flats in the scenario before the annulment (2)" if תקתא_דירה_חייבת(@דנה,@ד3,@2017) and not תקתא_דירה_חייבת(@דנה,@ד1,@2017)
+define case3()
+  under "Ownership of flats in the scenario before the annulment (3)" if תקתא_בסיס(@דנה,@ד3,@2017,@140000) and not תקתא_פטור_מן_המס(@דנה,@2017)
+define case4()
+  under "Ownership of flats in the scenario before the annulment (4)" if not (תקתא_מס_לדירה(@דנה,@ד3,@2017,@6000))

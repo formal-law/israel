@@ -1,0 +1,8 @@
+define case1()
+  under "Flats used by shareholders before and after the commencement" if תקע_תוצאה(@מ1,@פטור_ממס_רכישה) and תקע_שיעור_שבח_עד_ההעברה(@מ1,@השיעור_המרבי_שבסעיף_121)
+define case2()
+  under "Flats used by shareholders before and after the commencement (2)" if תקע_מועד_חיוב(@מ2,@20181231) and not תקע_מועד_חיוב(@מ2,@20171231)
+define case3()
+  under "Flats used by shareholders before and after the commencement (3)" if תקע_מועד_חיוב(@מ3,@20171231) and תקע_סכום_ההכנסה(@מ3,@1500000)
+define case4()
+  under "Flats used by shareholders before and after the commencement (4)" if not (תקע_מועד_חיוב(@מ1,@20181231))

@@ -1,0 +1,6 @@
+define case1()
+  under "The airports authority pays one instalment a day late, and rental registers with no scenario before the annulment" if תקתג_העברה_חסרה(@יוני_2017,@20180101) and not תקתג_העברה_חסרה(@דצמבר_2017,@20180101)
+define case2()
+  under "The airports authority pays one instalment a day late, and rental registers with no scenario before the annulment (2)" if תקתג_הוראה_בתוקף(@סעיף_40ב_ב_2,@20171210) and not תקתג_הוראה_בתוקף(@סעיף_40ב_ב_2,@20171211)
+define case3()
+  under "The airports authority pays one instalment a day late, and rental registers with no scenario before the annulment (3)" if not (תקתג_נתוני_חוזה_במאגר(@ח1) or תקתג_נתוני_חוזה_במאגר(@ח2))

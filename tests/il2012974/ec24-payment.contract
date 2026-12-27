@@ -1,0 +1,8 @@
+define case1()
+  under "Tax payments, late declarations and additions, in the scenario before the annulment" if תקתב_לא_שולם_במועד(@גיל,@2017,@מחצית_ביוני,@20170701) and not תקתב_לא_שולם_במועד(@דנה,@2017,@מחצית_ביוני,@20170701)
+define case2()
+  under "Tax payments, late declarations and additions, in the scenario before the annulment (2)" if תקתב_שולם_באיחור(@ח1) and תקתב_לאחר_מועד_החיוב(@ח2,@20180701) and not תקתב_לאחר_מועד_החיוב(@ח2,@20180630)
+define case3()
+  under "Tax payments, late declarations and additions, in the scenario before the annulment (3)" if תקתב_תשלום_נוסף_על_פיגור(@ה1,@200) and תקתב_תשלום_נוסף_על_אי_הגשה(@ה2,@20170701,@500)
+define case4()
+  under "Tax payments, late declarations and additions, in the scenario before the annulment (4)" if not (תקתב_תשלום_נוסף_על_אי_הגשה(@ה1,@20170701,@500))

@@ -1,0 +1,8 @@
+define case1()
+  under "Four kibbutzim, a late request and a young member" if תקפ_מתחדש(@גבע,@2017) and תקפ_שיתופי(@רמה,@2017) and תקפ_מתחדש(@רמה,@2018)
+define case2()
+  under "Four kibbutzim, a late request and a young member (2)" if תקפ_חבר(@נעם,@גבע,@2017) and not תקפ_חבר(@שקד,@גבע,@2017) and תקפ_חבר(@שקד,@רמה,@2017)
+define case3()
+  under "Four kibbutzim, a late request and a young member (3)" if across some record (תקפ_נשום_כשיתופי(@עיר,@2017)) and across some record (not (תקפ_נשום_כשיתופי(@עיר,@2017)))
+define case4()
+  under "Four kibbutzim, a late request and a young member (4)" if תקפ_שומה_נפרדת(@פ1) and תקפ_דוח_חבר(@נעם,@2017) and not תקפ_שומה_נפרדת(@פ2)

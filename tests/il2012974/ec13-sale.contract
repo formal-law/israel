@@ -1,0 +1,6 @@
+define case1()
+  under "A special technological enterprise sells assets to a related foreign company" if תקמ_מס_רווח_הון(@פ1,@60) and not תקמ_מס_רווח_הון(@פ2,@60)
+define case2()
+  under "A special technological enterprise sells assets to a related foreign company (2)" if across some record (תקמ_מס_רווח_הון(@פ3,@60)) and across some record (not (תקמ_מס_רווח_הון(@פ3,@60)))
+define case3()
+  under "A special technological enterprise sells assets to a related foreign company (3)" if תקמ_תקופת_עשר_שנים(@מפעל,@2027) and not תקמ_תקופת_עשר_שנים(@מפעל,@2028)

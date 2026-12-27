@@ -1,0 +1,8 @@
+define case1()
+  under "Employers charged for benefits after late registration" if תקר_מכפלת_השכר(@ב1,@5) and תקר_מכפלת_השכר(@ב2,@10) and not תקר_חיוב_בתחולה(@ב3)
+define case2()
+  under "Employers charged for benefits after late registration (2)" if תקר_הסכום_בתקרה(@ב2) and not תקר_הסכום_בתקרה(@ב1)
+define case3()
+  under "Employers charged for benefits after late registration (3)" if across some record (תקר_דרישת_תשלום(@ב2,@20180215)) and across some record (not (תקר_דרישת_תשלום(@ב2,@20180215)))
+define case4()
+  under "Employers charged for benefits after late registration (4)" if תקר_בפיגור_עם_הצמדה(@ב2,@20180318) and תקר_חלק_המעסיק(@ב2,@אחר,@300)

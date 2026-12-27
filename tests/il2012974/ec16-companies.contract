@@ -1,0 +1,8 @@
+define case1()
+  under "A consultant with one client, a dividend order and the 25 percent dividend" if תקע_מיוחסת_ליחיד(@פ1,@עבודה_לפי_2_2)
+define case2()
+  under "A consultant with one client, a dividend order and the 25 percent dividend (2)" if across some record (תקע_הוראה_תקפה(@ה1)) and across some record (not (תקע_הוראה_תקפה(@ה1)))
+define case3()
+  under "A consultant with one client, a dividend order and the 25 percent dividend (3)" if תקע_הוראה_תקפה(@ה1) or not תקע_התוצאה_הימנעות_או_הפחתת_מס(@ה1)
+define case4()
+  under "A consultant with one client, a dividend order and the 25 percent dividend (4)" if תקע_שיעור_25(@ד1) and not תקע_שיעור_25(@ד2)

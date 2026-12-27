@@ -1,0 +1,8 @@
+define case1()
+  under "Paper and online declarations in the scenario before the annulment" if תקתא_כאילו_לא_הוגש(@מ1) and תקתא_שומה_עצמית(@מ2)
+define case2()
+  under "Paper and online declarations in the scenario before the annulment (2)" if across some record (תקתא_מעשה_תקף(@מ2,@קביעה_לפי_מיטב_השפיטה)) and across some record (not (תקתא_מעשה_תקף(@מ2,@קביעה_לפי_מיטב_השפיטה)))
+define case3()
+  under "Paper and online declarations in the scenario before the annulment (3)" if not (תקתא_מעשה_תקף(@מ2,@אישור_לפי_126_1))
+define case4()
+  under "Paper and online declarations in the scenario before the annulment (4)" if תקתא_מותר_לקבוע_בהיעדר_הצהרה(@דנה,@2017,@20170401) and not תקתא_מותר_לקבוע_בהיעדר_הצהרה(@גיל,@2017,@20170402)

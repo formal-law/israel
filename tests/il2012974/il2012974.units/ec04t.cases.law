@@ -1,0 +1,5 @@
+# Written by tools/cases.py from ec04t-table.facts. Change that file.
+סוג סכום = 34000, 49000, 19691000, 29537000
+סוג שנה = 2017, 2018, 2020, 2021, 2023, 2024, 2025
+
+# Printed columns, with the last column headed 2025

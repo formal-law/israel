@@ -1,13 +1,17 @@
 {
   "parts": [
+    "calendar",
+    "offices",
     "ec01",
     "ec02",
     "ec03",
     "ec04",
+    "ec04t",
     "ec05",
     "ec06",
     "ec07",
     "ec08",
+    "ecHospital",
     "ec09",
     "ec10",
     "ec11",
@@ -25,13 +29,27 @@
     "ec23",
     "ec24",
     "ec25",
-    "ec26",
-    "ecPension",
-    "ecHospital"
+    "ec26"
   ],
   "assemblies": {
+    "calendar": {
+      "books": [
+        "calendar.law"
+      ],
+      "record": "calendar.cases.law",
+      "contract": "calendar.contract"
+    },
+    "offices": {
+      "books": [
+        "offices.law"
+      ],
+      "record": "offices.cases.law",
+      "contract": "offices.contract"
+    },
     "ec01": {
       "books": [
+        "calendar.law",
+        "offices.law",
         "ec01.law"
       ],
       "record": "ec01.cases.law",
@@ -39,6 +57,8 @@
     },
     "ec02": {
       "books": [
+        "calendar.law",
+        "offices.law",
         "ec02.law"
       ],
       "record": "ec02.cases.law",
@@ -46,6 +66,8 @@
     },
     "ec03": {
       "books": [
+        "calendar.law",
+        "offices.law",
         "ec03.law"
       ],
       "record": "ec03.cases.law",
@@ -53,13 +75,24 @@
     },
     "ec04": {
       "books": [
+        "calendar.law",
+        "offices.law",
         "ec04.law"
       ],
       "record": "ec04.cases.law",
       "contract": "ec04.contract"
     },
+    "ec04t": {
+      "books": [
+        "ec04t.law"
+      ],
+      "record": "ec04t.cases.law",
+      "contract": "ec04t.contract"
+    },
     "ec05": {
       "books": [
+        "calendar.law",
+        "offices.law",
         "ec05.law"
       ],
       "record": "ec05.cases.law",
@@ -67,6 +100,8 @@
     },
     "ec06": {
       "books": [
+        "calendar.law",
+        "offices.law",
         "ec06.law"
       ],
       "record": "ec06.cases.law",
@@ -74,6 +109,8 @@
     },
     "ec07": {
       "books": [
+        "calendar.law",
+        "offices.law",
         "ec07.law"
       ],
       "record": "ec07.cases.law",
@@ -81,13 +118,27 @@
     },
     "ec08": {
       "books": [
+        "calendar.law",
+        "offices.law",
         "ec08.law"
       ],
       "record": "ec08.cases.law",
       "contract": "ec08.contract"
     },
+    "ecHospital": {
+      "books": [
+        "calendar.law",
+        "offices.law",
+        "ecHospital.law"
+      ],
+      "record": "ecHospital.cases.law",
+      "contract": "ecHospital.contract"
+    },
     "ec09": {
       "books": [
+        "calendar.law",
+        "offices.law",
+        "ecHospital.law",
         "ec09.law"
       ],
       "record": "ec09.cases.law",
@@ -95,6 +146,9 @@
     },
     "ec10": {
       "books": [
+        "calendar.law",
+        "offices.law",
+        "ecHospital.law",
         "ec10.law"
       ],
       "record": "ec10.cases.law",
@@ -102,6 +156,9 @@
     },
     "ec11": {
       "books": [
+        "calendar.law",
+        "offices.law",
+        "ecHospital.law",
         "ec11.law"
       ],
       "record": "ec11.cases.law",
@@ -109,6 +166,8 @@
     },
     "ec12": {
       "books": [
+        "calendar.law",
+        "offices.law",
         "ec12.law"
       ],
       "record": "ec12.cases.law",
@@ -116,6 +175,8 @@
     },
     "ec13": {
       "books": [
+        "calendar.law",
+        "offices.law",
         "ec13.law"
       ],
       "record": "ec13.cases.law",
@@ -123,6 +184,8 @@
     },
     "ec14": {
       "books": [
+        "calendar.law",
+        "offices.law",
         "ec14.law"
       ],
       "record": "ec14.cases.law",
@@ -130,6 +193,8 @@
     },
     "ec15": {
       "books": [
+        "calendar.law",
+        "offices.law",
         "ec15.law"
       ],
       "record": "ec15.cases.law",
@@ -137,6 +202,8 @@
     },
     "ec16": {
       "books": [
+        "calendar.law",
+        "offices.law",
         "ec16.law"
       ],
       "record": "ec16.cases.law",
@@ -144,6 +211,8 @@
     },
     "ec17": {
       "books": [
+        "calendar.law",
+        "offices.law",
         "ec17.law"
       ],
       "record": "ec17.cases.law",
@@ -151,6 +220,8 @@
     },
     "ec18": {
       "books": [
+        "calendar.law",
+        "offices.law",
         "ec18.law"
       ],
       "record": "ec18.cases.law",
@@ -158,6 +229,8 @@
     },
     "ec19": {
       "books": [
+        "calendar.law",
+        "offices.law",
         "ec19.law"
       ],
       "record": "ec19.cases.law",
@@ -165,6 +238,8 @@
     },
     "ec20": {
       "books": [
+        "calendar.law",
+        "offices.law",
         "ec20.law"
       ],
       "record": "ec20.cases.law",
@@ -172,6 +247,8 @@
     },
     "ec21": {
       "books": [
+        "calendar.law",
+        "offices.law",
         "ec21.law"
       ],
       "record": "ec21.cases.law",
@@ -179,6 +256,8 @@
     },
     "ec22": {
       "books": [
+        "calendar.law",
+        "offices.law",
         "ec22.law"
       ],
       "record": "ec22.cases.law",
@@ -186,6 +265,8 @@
     },
     "ec23": {
       "books": [
+        "calendar.law",
+        "offices.law",
         "ec23.law"
       ],
       "record": "ec23.cases.law",
@@ -193,6 +274,8 @@
     },
     "ec24": {
       "books": [
+        "calendar.law",
+        "offices.law",
         "ec24.law"
       ],
       "record": "ec24.cases.law",
@@ -200,6 +283,8 @@
     },
     "ec25": {
       "books": [
+        "calendar.law",
+        "offices.law",
         "ec25.law"
       ],
       "record": "ec25.cases.law",
@@ -207,28 +292,12 @@
     },
     "ec26": {
       "books": [
+        "calendar.law",
+        "offices.law",
         "ec26.law"
       ],
       "record": "ec26.cases.law",
       "contract": "ec26.contract"
-    },
-    "ecPension": {
-      "books": [
-        "ec01.law",
-        "ec02.law",
-        "ecPension.law"
-      ],
-      "record": "ecPension.cases.law",
-      "contract": "ecPension.contract"
-    },
-    "ecHospital": {
-      "books": [
-        "ec10.law",
-        "ec11.law",
-        "ecHospital.law"
-      ],
-      "record": "ecHospital.cases.law",
-      "contract": "ecHospital.contract"
     }
   }
 }

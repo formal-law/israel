@@ -1,0 +1,8 @@
+define case1()
+  under "Purchases at the end of the period, an extension order and an agreement" if תקכ_חל_על_הרכישה(@ר1) and not תקכ_חל_על_הרכישה(@ר2)
+define case2()
+  under "Purchases at the end of the period, an extension order and an agreement (2)" if not (תקכ_חל_על_הרכישה(@ר3) or תקכ_חל_על_הרכישה(@ר4))
+define case3()
+  under "Purchases at the end of the period, an extension order and an agreement (3)" if not (תקכ_הוארך(@20250101))
+define case4()
+  under "Purchases at the end of the period, an extension order and an agreement (4)" if תקכ_שנת_בסיס(@ז2,@2019,@2018) and תקכ_שנת_בסיס(@ז1,@2025,@2021)

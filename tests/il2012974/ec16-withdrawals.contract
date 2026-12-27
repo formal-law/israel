@@ -1,0 +1,8 @@
+define case1()
+  under "Loans from a company repaid, drawn again and left unpaid" if not (תקע_מועד_חיוב(@מ1,@20181231))
+define case2()
+  under "Loans from a company repaid, drawn again and left unpaid (2)" if תקע_מועד_חיוב(@מ2,@20181231) and תקע_הכנסה(@מ2,@20181231,@דיבידנד)
+define case3()
+  under "Loans from a company repaid, drawn again and left unpaid (3)" if תקע_דין_היתרה(@מ4,@סעיף_3ט) and not תקע_מועד_חיוב(@מ4,@20171231)
+define case4()
+  under "Loans from a company repaid, drawn again and left unpaid (4)" if across some record (תקע_מועד_חיוב(@מ5,@20171231)) and across some record (not (תקע_מועד_חיוב(@מ5,@20171231)))

@@ -1,0 +1,2 @@
+define case1()
+  under "Two ministers in turn" if מכהן(@רות,@שר_האוצר,@20190131) and not מכהן(@רות,@שר_האוצר,@20190303)

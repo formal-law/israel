@@ -1,0 +1,8 @@
+define case1()
+  under "Alternative agreements, a return after high growth, limits for 2020" if תקי_חל_הסכם(@ז1,@20190901) and not תקי_חל_הסכם(@ז1,@20201231)
+define case2()
+  under "Alternative agreements, a return after high growth, limits for 2020 (2)" if not (תקי_חל_הסכם(@ז2,@20190902))
+define case3()
+  under "Alternative agreements, a return after high growth, limits for 2020 (3)" if תקי_חריגה_מגבולות_2020(@ז1)
+define case4()
+  under "Alternative agreements, a return after high growth, limits for 2020 (4)" if not (תקי_חריגה_מגבולות_2020(@ז2))

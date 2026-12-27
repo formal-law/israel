@@ -1,0 +1,8 @@
+define case1()
+  under "Notices to a fund, and minimum and maximum payments for 2020" if תקט_מזערי_2020(@ז1,@1020) and not תקט_מזערי_2020(@ז2,@1020)
+define case2()
+  under "Notices to a fund, and minimum and maximum payments for 2020 (2)" if not (תקט_איחור_בהודעה(@תקרות_ורצפות,@2019,@קופה,@20190302))
+define case3()
+  under "Notices to a fund, and minimum and maximum payments for 2020 (3)" if תקט_איחור_בהודעה(@תקרות_ורצפות,@2019,@אחרת,@20190302) and not תקט_איחור_בהודעה(@תקרות_ורצפות,@2019,@אחרת,@20190301)
+define case4()
+  under "Notices to a fund, and minimum and maximum payments for 2020 (4)" if תקט_נותר_להודיע(@מזערי_ומרבי_2020,@2020,@קופה,@20201015) and not תקט_נותר_להודיע(@מזערי_ומרבי_2020,@2020,@קופה,@20201016)

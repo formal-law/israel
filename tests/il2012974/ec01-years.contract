@@ -1,0 +1,6 @@
+define case1()
+  under "Identical defaults for 2017 and 2018 warnings" if תקא_קנס_מינהלי(@ניר,@2018,@20200405)
+define case2()
+  under "Identical defaults for 2017 and 2018 warnings (2)" if not (תקא_קנס_מינהלי(@ותיק,@2017,@20200405) or תקא_קנס_מינהלי(@גל,@2018,@20200405))
+define case3()
+  under "Identical defaults for 2017 and 2018 warnings (3)" if תקא_תמה_תקופת_ההשלמה(@ותיק,@2017,@20200405) and תקא_נותר_להפקיד(@ותיק,@2017,@20200405)

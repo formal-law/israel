@@ -1,0 +1,8 @@
+define case1()
+  under "Ceilings in 2017 and 2018, a floor by last year's use and a raised ceiling" if תקט_תקרת_צריכה_ברוטו(@ז1,@פנימיות,@2017,@9900000)
+define case2()
+  under "Ceilings in 2017 and 2018, a floor by last year's use and a raised ceiling (2)" if תקט_תקרת_צריכה_ברוטו(@ז1,@פנימיות,@2018,@10167300)
+define case3()
+  under "Ceilings in 2017 and 2018, a floor by last year's use and a raised ceiling (3)" if תקט_תקרת_צריכה_ברוטו(@ז1,@פנימיות,@2019,@10400000)
+define case4()
+  under "Ceilings in 2017 and 2018, a floor by last year's use and a raised ceiling (4)" if תקט_רצפת_צריכה_ברוטו(@ז1,@2018,@9658935) and תקט_תקרה_כוללת(@ז1,@2018,@10167300)

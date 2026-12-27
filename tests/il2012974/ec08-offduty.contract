@@ -1,0 +1,8 @@
+define case1()
+  under "Off-duty injuries, a traffic conviction and a family claim" if תקח_משפחות_חוץ(@פ1) and not תקח_נכות_חוץ(@פ1)
+define case2()
+  under "Off-duty injuries, a traffic conviction and a family claim (2)" if תקח_נכות_חוץ(@פ2)
+define case3()
+  under "Off-duty injuries, a traffic conviction and a family claim (3)" if תקח_נכות_חוץ(@פ5) and not תקח_נכות_חוץ(@פ3)
+define case4()
+  under "Off-duty injuries, a traffic conviction and a family claim (4)" if not (תקח_נכות_חוץ(@פ4))
