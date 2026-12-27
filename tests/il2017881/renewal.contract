@@ -1,0 +1,4 @@
+define case1()
+  under "Members considered for their second pair of terms" if not (חידוש_לארבע_שנים(@רן))
+define case2()
+  under "Members considered for their second pair of terms (2)" if חידוש_לארבע_שנים(@גל)

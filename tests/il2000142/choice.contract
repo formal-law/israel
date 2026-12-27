@@ -1,0 +1,6 @@
+define case1()
+  under "A different family’s twelve-hour choice does not cure the thirteen-hour delay" if not (בחירה_בזמן(@דן,@גד,@גן))
+define case2()
+  under "A different family’s twelve-hour choice does not cure the thirteen-hour delay (2)" if בחירה_בזמן(@לוי,@שי,@הר)
+define case3()
+  under "A different family’s twelve-hour choice does not cure the thirteen-hour delay (3)" if בחירה_בזמן(@דן,@גד,@חוף)

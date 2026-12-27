@@ -1,0 +1,2 @@
+define case1()
+  under "An unrecorded service duration stays open without another measurement" if across some record (כלאל_בלתי_קצובה(@A,@X)) and across some record (not (כלאל_בלתי_קצובה(@A,@X)))

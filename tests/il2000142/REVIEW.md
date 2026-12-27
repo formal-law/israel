@@ -15,3 +15,7 @@ First approximation with author checks only. No lawyer has reviewed it. At `1a55
 **§4I.** A qualifying firefighter has no other security role. Should a dedicated plot be available? The draft follows the express reference through §4F(3A). Reading §1's narrower security list as an additional condition would exclude the firefighter. The same issue can arise when an amendment extends a list without updating a general definition.
 
 **§3A(d).** Bodies remain at the latest cancellation date. The draft flags the deadline even then and requires evacuation for the ordinary power to cancel. A reading that suspends the duty pending evacuation would avoid that conflict. The instrument supplies no extension procedure.
+
+## Measurement checks
+
+Under §4(c) each choice has its own elapsed hours from notice, for this deceased person, relative and site. choice.facts checks separate families and repeated choices for one site. Any timely choice satisfies this timing test. Conflicting destinations are outside it. The list covers all measured choices. Flag a further unmeasured choice separately. With no measurement, unmeasured.facts leaves timeliness open.

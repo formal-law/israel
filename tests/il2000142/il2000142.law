@@ -1,6 +1,7 @@
 # Written by tools/cases.py from il2000142.facts. Change that file.
 סוג אדם = דן, שי, גד, טל, אור, ים
 סוג אתר = הר
+סוג בחירה = אין
 סוג הצעה = אין
 סוג ועדה = אין
 סוג חודשים = 0

@@ -1,6 +1,7 @@
 # Written by tools/cases.py from change.facts. Change that file.
 סוג גורם = חברה
 סוג חפיסה = לבנה
+סוג מודעה = אין
 סוג מוצר = מכל
 סוג מספר = 0
 סוג סדרה = אין

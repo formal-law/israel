@@ -14,11 +14,15 @@ The earlier visual check against [YP 14122 pp 2534–35](https://www.new.isa.gov
 
 ## Reading the records
 
-The 13 assemblies retain the 146 earlier contract checks, including their logical conditions when evidence varies. Each assembly reads the corresponding part of the one rulebook. Extracts reuse its exact lines for the two joint agreement tests and the Schedule 1 link in jf11. The 16 author records add 208 questions. Alternative dates for one act in the earlier records compare versions of the law. They do not imply two performances.
+The 13 assemblies retain the 146 earlier contract checks, including their logical conditions when evidence varies. Each assembly reads the corresponding part of the one rulebook. Extracts reuse its exact lines for the two joint agreement tests and the Schedule 1 link in jf11. The 20 author records add 220 questions. Alternative dates for one act in the earlier records compare versions of the law. They do not imply two performances.
 
 An act identifies one request, transaction, meeting or finding. Use a separate identifier for each repetition. Dated histories use complete lists of specified events, including deliveries. Findings such as approvals, actual stop orders, adequacy, reasonableness and regulated exceptions can remain open. In the other snapshot rules a role or fact must hold at the relevant act, including registration, approval or service at that time. These tests do not reconstruct all changes of officer, legal capacity or holdings. Cross-referenced statutes and the content and effective dates of regulations generally require evidence.
 
 Calendar dates are YYYYMMDD. Day numbers in the replacement and meeting records count consecutive days. The end of three calendar months and business day deadlines come from the applicable calendar. Ordered moments in the defect and forwarding records distinguish acts within a day. Other dated questions use the end of the day and assume any necessary order within that day is independently established. Immediate duties start when triggered. A later filing can end an outstanding duty while a missed deadline remains visible.
+
+A company’s time out of office is a snapshot. Identify a separate publication, order or replacement by its document and a separate breach by its finding. In §§10–12, §104A and Schedule 1 B(6) and C(26), list the measured durations once per subject and occasion, with separate entries for distinct units and windows. A missing count leaves the corresponding comparison open. The earlier jf01 and inKind records specify that a full year without service had not elapsed. The deed comparison supplies zero months. [Trustee periods](trustee_periods.facts) tests the year and publication limits, and [board periods](board_periods.facts) compares six and seven months for distinct findings.
+
+[Low value](low_value.facts) tests the 90-day threshold for two funds. [Missing measurements](unmeasured.facts) leaves the threshold and permission to continue open even when there are no other day counts. The longest run and the two window counts are supplied independently for the same finding. The model does not reconstruct daily balances or check consistency between windows.
 
 ## Coverage and checks
 

@@ -1,6 +1,7 @@
 # Written by tools/cases.py from cigar.facts. Change that file.
 סוג גורם = דן
 סוג חפיסה = חום
+סוג מודעה = אין
 סוג מוצר = גדול, קטן
 סוג מספר = 1301, 1300
 סוג סדרה = אין

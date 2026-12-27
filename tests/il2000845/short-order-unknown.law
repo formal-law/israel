@@ -1,0 +1,12 @@
+# Written by tools/cases.py from short-order-unknown.facts. Change that file.
+סוג אדםבס = אין
+סוג אירועבס = אין
+סוג כלאה_גוף = כלאה_ראשון, כלאה_שני
+סוג כלאה_חודשים = 2, 3
+סוג כלאה_ימים = 6
+סוג כלאה_תאריך = 20260729, 20260915, 20260916, 20270131, 20270201
+סוג מסמךבס = X
+סוג מתקןבס = אין
+
+# An unrecorded order duration stays open without another measurement
+כן כלאה_הארכה_קצרה_ממשלתית(X)

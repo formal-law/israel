@@ -1,0 +1,2 @@
+define case1()
+  under "No measurement supplied for this occurrence" if across some record (מודעת_נזק(@חלון,@שבועון)) and across some record (not (מודעת_נזק(@חלון,@שבועון)))

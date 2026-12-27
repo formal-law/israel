@@ -1,6 +1,7 @@
 # Written by tools/cases.py from transfer.facts. Change that file.
 סוג אדם = דן, גד, שי
 סוג אתר = גן, אחר
+סוג בחירה = אין
 סוג הצעה = אין
 סוג ועדה = אין
 סוג חודשים = 10, 11

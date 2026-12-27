@@ -1,6 +1,7 @@
 # Written by tools/cases.py from seizure.facts. Change that file.
 סוג גורם = דן, גל
 סוג חפיסה = א, ב
+סוג מודעה = אין
 סוג מוצר = אין
 סוג מספר = 0
 סוג סדרה = אין

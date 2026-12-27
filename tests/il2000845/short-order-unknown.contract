@@ -1,0 +1,2 @@
+define case1()
+  under "An unrecorded order duration stays open without another measurement" if across some record (כלאה_שלב_נוסף(@X)) and across some record (not (כלאה_שלב_נוסף(@X)))

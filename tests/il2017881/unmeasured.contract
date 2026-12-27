@@ -1,0 +1,2 @@
+define case1()
+  under "No length of the qualifying break supplied" if across some record (חידוש_לארבע_שנים(@רן)) and across some record (not (חידוש_לארבע_שנים(@רן)))

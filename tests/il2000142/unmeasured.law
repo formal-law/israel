@@ -1,0 +1,17 @@
+# Written by tools/cases.py from unmeasured.facts. Change that file.
+סוג אדם = דן, גד
+סוג אתר = גן
+סוג בחירה = אין
+סוג הצעה = אין
+סוג ועדה = אין
+סוג חודשים = 0
+סוג ימים = 0
+סוג מועד = 0
+סוג קבר = אין
+סוג שעות = 0
+סוג תאריך = 20240101
+סוג תעודה = אין
+סוג תקנה = אין
+
+# No measurement supplied for this occurrence
+כן רשום_בכרטיס(דן,גד)

@@ -1,0 +1,8 @@
+define case1()
+  under "No run or window count is available after the anniversary" if across some record (קרנותז_סף(@זית,@ראשון)) and across some record (not (קרנותז_סף(@זית,@ראשון)))
+define case2()
+  under "No run or window count is available after the anniversary (2)" if across some record (קרנותז_המשך(@זית,@ראשון)) and across some record (not (קרנותז_המשך(@זית,@ראשון)))
+define case3()
+  under "No run or window count is available after the anniversary (3)" if across some record (קרנותז_פירוקאומיזוג(@אור,@זית,@ראשון)) and across some record (not (קרנותז_פירוקאומיזוג(@אור,@זית,@ראשון)))
+define case4()
+  under "No run or window count is available after the anniversary (4)" if not קרנותז_המשך(@זית,@ראשון) or קרנותז_סף(@זית,@ראשון)

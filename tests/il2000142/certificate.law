@@ -1,6 +1,7 @@
 # Written by tools/cases.py from certificate.facts. Change that file.
 סוג אדם = גד, שי
 סוג אתר = גן
+סוג בחירה = אין
 סוג הצעה = אין
 סוג ועדה = אין
 סוג חודשים = 0

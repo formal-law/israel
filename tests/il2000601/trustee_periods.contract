@@ -1,0 +1,8 @@
+define case1()
+  under "A year without serving as trustee is measured for each company" if not (קרנותא_פקע(@טל))
+define case2()
+  under "A year without serving as trustee is measured for each company (2)" if קרנותא_פקע(@גל)
+define case3()
+  under "Publication of the second list does not bring the first into force" if not (קרנותא_רשימה(@אחת,@בדיקה))
+define case4()
+  under "Publication of the second list does not bring the first into force (2)" if קרנותא_רשימה(@שנייה,@בדיקה)

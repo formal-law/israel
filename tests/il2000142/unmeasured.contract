@@ -1,0 +1,2 @@
+define case1()
+  under "No measurement supplied for this occurrence" if across some record (בחירה_בזמן(@דן,@גד,@גן)) and across some record (not (בחירה_בזמן(@דן,@גד,@גן)))

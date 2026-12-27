@@ -1,0 +1,4 @@
+define case1()
+  under "A late matching placement and a timely placement on the wrong page" if not (מודעת_נזק(@חלון,@שבועון))
+define case2()
+  under "A late matching placement and a timely placement on the wrong page (2)" if מודעת_נזק(@כרזה,@יומון)

@@ -1,6 +1,7 @@
 # Written by tools/cases.py from annual.facts. Change that file.
 סוג גורם = דן
 סוג חפיסה = אין
+סוג מודעה = אין
 סוג מוצר = א, ב
 סוג מספר = 601, 603, 101, 531, 602
 סוג סדרה = אין

@@ -5,9 +5,18 @@ Restored §19טו(b)–(e) from rendered https://olaw.org.il/laws/law-2499.pdf p
 
 ## First approximation of the whole Ordinance
 
-The 22 chapters and all three joint records retain their 196 earlier assertions. The 146 additional assertions are author checks only. No lawyer has reviewed the result. At revision `1a55bdb5` the refrigerator safety example separated an act from the resulting state, a useful distinction for custody, destruction and return of belongings. The military rescue example distinguished people and the times of qualifying events. That distinction matters for admissions and notices, leave and departure, later convictions and payments to several people. Both examples had two clean model readings.
+The 22 chapters and all three joint records retain their 196 earlier assertions. The 159 additional assertions are author checks only. No lawyer has reviewed the result. At revision `1a55bdb5` the refrigerator safety example separated an act from the resulting state, a useful distinction for custody, destruction and return of belongings. The military rescue example distinguished people and the times of qualifying events. That distinction matters for admissions and notices, leave and departure, later convictions and payments to several people. Both examples had two clean model readings.
 
 ### Changes and limits
+
+The three measurement records and their single-unknown companions add 13 checks.
+[Short orders](short-order.facts) tests the one extra government period under §19K(c) per declaration.
+[Remaining term](remaining.facts) tests §36(a2)(1) per prisoner, proposed leave and departure day.
+[Service years](service-years.facts) tests §85(b) per officer and application. Six days, 46 days
+and 19 completed years respectively still fail when another record supplies five, 45 and 20.
+A later departure may have a different balance. Each input records at most one known amount
+at that point. Only an absent amount uses a separate open finding on the threshold. The earlier
+second-application control denies reaching 20 years without assigning a particular shorter term.
 
 * **§§1–19יט.** In `property`, a custody episode ties each article to the person released. Actual return or destruction ends the physical return duty. `ward` distinguishes admission for observation from the ward head's notices to two offices. `copies` keeps the written separation decision due when grounds are withheld. `hearing` distinguishes performance from meeting the 48-hour limit.
 * **Amendment §§1–3, §§19כ–כא and 36.** Apply the replaced causal phrases through 28 July 2026, and the new ones from 29 July. The temporary periods come from this consolidation. No earlier edition or complete former definition of the special security situation is supplied. Treat satisfaction of that term as evidence. `emergency` checks authority when the committee acts, separate ministerial and commissioner reports, and notice after cancellation. A document identifies a declaration with one current extension stage. Time in that stage and countable days are supplied for the observation. Dated delivery and cancellation govern a sequence of observations. `saving` contrasts an operative declaration with a lapsed one and applies the changed occupancy test to the placement. Water and food remain due in both cases. The enabling period ends on 31 January 2027.

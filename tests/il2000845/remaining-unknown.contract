@@ -1,0 +1,2 @@
+define case1()
+  under "An unrecorded remaining term stays open without another measurement" if across some record (כלאו_יתרה(@A,@L,@20260729)) and across some record (not (כלאו_יתרה(@A,@L,@20260729)))

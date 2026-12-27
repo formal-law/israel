@@ -1,0 +1,6 @@
+define case1()
+  under "One six-day extension and an unrelated five-day extension" if not (כלאה_שלב_נוסף(@X))
+define case2()
+  under "One six-day extension and an unrelated five-day extension (2)" if כלאה_שלב_נוסף(@Y)
+define case3()
+  under "One six-day extension and an unrelated five-day extension (3)" if across some record (כלאה_שלב_נוסף(@Z)) and across some record (not (כלאה_שלב_נוסף(@Z)))

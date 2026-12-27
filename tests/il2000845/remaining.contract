@@ -1,0 +1,8 @@
+define case1()
+  under "Another prisoner has 45 days remaining on another leave" if not (כלאו_יתרה(@A,@L,@20260729))
+define case2()
+  under "Another prisoner has 45 days remaining on another leave (2)" if כלאו_יתרה(@B,@M,@20260729)
+define case3()
+  under "The remaining term can change for the same prisoner on a later departure" if כלאו_יתרה(@A,@L,@20260730)
+define case4()
+  under "The remaining term can change for the same prisoner on a later departure (2)" if across some record (כלאו_יתרה(@B,@M,@20260730)) and across some record (not (כלאו_יתרה(@B,@M,@20260730)))

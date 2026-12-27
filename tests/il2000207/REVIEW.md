@@ -19,3 +19,7 @@ The refrigerator safety example at 1a55bdb5 informed the match between a specifi
 
 * In cigar.facts a customs cigar with a fully reconstructed wrapper weighs 1,301 mg without the filter. The specialist shop exception removes the §9B uniformity requirement. The draft retains §9C1 when regulations cover that product. An express regulatory exclusion would change the second result. Similar exceptions turn on their statutory scope.
 * Under §§9B, 9C1 and 11, change.facts leaves the picture duty open on publication without regulations evidence. An immediate generic picture requirement would supply a duty independently. The text refers to prescribed images and permits selection by type. A commencement or interim direction could distinguish those readings across similar regulation-dependent offences.
+
+## Measurement checks
+
+Section 3(b)(1) assesses each listed health notice against the particular advertisement and paper. placement.facts keeps the page, elapsed days, size and day-of-week requirements on the same placement. A second notice may qualify independently. The list identifies all notices in issue. When a matching notice has no recorded interval, unmeasured.facts leaves the seven-day test open.

@@ -1,0 +1,4 @@
+define case1()
+  under "One fund is below the half minimum for 89 consecutive days and another for 90" if not (קרנותז_סף(@זית,@ראשון))
+define case2()
+  under "One fund is below the half minimum for 89 consecutive days and another for 90 (2)" if קרנותז_סף(@דקל,@שני)

@@ -1,0 +1,4 @@
+define case1()
+  under "One board omits a listed task for different periods in two findings" if not (קרנותי_תפקיד_יח(@אור,@זית,@אביב,@20270202))
+define case2()
+  under "One board omits a listed task for different periods in two findings (2)" if קרנותי_תפקיד_יח(@אור,@זית,@סתיו,@20270202)
