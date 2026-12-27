@@ -109,6 +109,8 @@ including where they differ from a provisional recommendation. These are languag
 | Changes to jurisdiction, summons and testimony | [Criminal procedure](questions/procedure.md) |
 | Preparation for admission and evidence of training | [Disability access](questions/access.md) |
 | Continuity of orders and grounds for restriction | [Prison administration](questions/prisons.md) |
+| Scope of revised authority and pending orders | [Earlier orders and amendments](questions/earlierorders.md) |
+| Earlier acts and security interests across editions | [Pledges and earlier transactions](questions/collateral.md) |
 
 ## Three comparisons with the preceding rules
 
