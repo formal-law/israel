@@ -52,6 +52,7 @@ for(const time of ['מועד','תאריך','רגע','עת']){
     add(time+',תאריך',{ביום:day,יום:day,יום_המועד:day,יום_האירוע:day});
   }
 }
+add('תאריך,מספר_יום',{מספרו_בלוח:{dayNumber:'ימים'}});
 add('מעשה,תאריך',{יום_המעשה:say('{1:definite} נעשה {2:ב}','{1:definite} לא נעשה {2:ב}')});
 add('אדם,מעשה',{עשה:say('{1:definite} עשה {2:את}','{1:definite} לא עשה {2:את}')});
 add('הליך,אדם',{החייב:say('{2:definite} הוא החייב {1:at}','{2:definite} אינו החייב {1:at}')});
@@ -68,10 +69,12 @@ export const conventions={
 export function calendarWords(relations){
   const library=new Set(relations.filter(r=>r.library==='calendar').map(r=>r.name));
   const frames={};
-  if(library.has('חלפו_יותר_מ'))frames['ימים,תאריך,תאריך']={words:{
-    חלפו_יותר_מ:say('מ{א} עד {ב} חלפו יותר מ־{כ:duration}',
-                   'מ{א} עד {ב} לא חלפו יותר מ־{כ:duration}')
-  }};
+  for(const id of ['חלפו_יותר_מ','אחרי_יותר_מ']){
+    if(!library.has(id))continue;
+    const frame=frames['ימים,תאריך,תאריך']??={words:{}};
+    frame.words[id]=say('מ{א} עד {ב} חלפו יותר מ־{כ:duration}',
+                        'מ{א} עד {ב} לא חלפו יותר מ־{כ:duration}');
+  }
   if(library.has('חלפו_חודשים'))frames['חודשים,תאריך,תאריך']={words:{
     חלפו_חודשים:say('מ{א} עד {ב} חלפו לפחות {ח:duration}',
                    'מ{א} עד {ב} טרם חלפו {ח:duration}')

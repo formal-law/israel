@@ -8,6 +8,9 @@ CALENDAR = Path(__file__).with_name("calendar.law").read_text().splitlines()
 def calendar_tokens(heading, clause):
     """Preserve the signature and expression, ignoring spacing and the citation."""
     code = re.sub(r'^\s*לפי "[^"]+"', '', clause)
+    # An earlier convention called the same strict comparison by this
+    # name. Require the same complete signature and arithmetic either way.
+    heading = re.sub(r'^הגדרה אחרי_יותר_מ(?=\()', 'הגדרה חלפו_יותר_מ', heading)
     return tuple(re.findall(r'\w+|[^\w\s]', heading + ' ' + code))
 
 

@@ -38,3 +38,11 @@ assert(uses.some(r=>/לא חלפו יותר מ־[0-9]+ ימים/.test(read(doc,r
 delete duration.library;
 assert(!vocabularyFor(doc).frames['ימים,תאריך,תאריך']?.words.חלפו_יותר_מ);
 console.log('Positive and negative citizenship, calendar provenance and day counts passed.');
+const aliases=latest('il2000848');
+assert(aliases.relations.some(r=>r.name==='אחרי_יותר_מ'&&r.library==='calendar'));
+const inline=latest('il2000040');
+const windowRule=inline.relations.find(r=>r.name==='חלון_לבקשת_הרוב');
+assert(!windowRule.library);
+const clause=read(inline,windowRule);
+assert(clause.includes('49 ימים')&&!clause.includes('סכום הערכים של מספר יום'));
+console.log('Alternate calendar names and inline date bounds passed.');
