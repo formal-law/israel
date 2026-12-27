@@ -1,0 +1,8 @@
+define case1()
+  under "Written objection and publication order have different clocks" if not (התנגדות_לגילוי(@דן,@א,@מניה,@20270227))
+define case2()
+  under "Written objection and publication order have different clocks (2)" if התנגדות_לגילוי(@דן,@א,@מניה,@20270228)
+define case3()
+  under "Written objection and publication order have different clocks (3)" if not (פרסום_למרות_התנגדות(@דן,@א,@מניה,@20270529))
+define case4()
+  under "Written objection and publication order have different clocks (4)" if פרסום_למרות_התנגדות(@דן,@א,@מניה,@20270530)
