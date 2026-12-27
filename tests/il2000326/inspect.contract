@@ -1,0 +1,4 @@
+define case1()
+  under "An inspector loses authority between two otherwise identical visits" if מותרת_כניסה(@רון,@יעל,@בוקר)
+define case2()
+  under "An inspector loses authority between two otherwise identical visits (2)" if not (מותרת_כניסה(@רון,@יעל,@ערב))
