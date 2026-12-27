@@ -65,3 +65,6 @@
 כן מועד_מתן(היתר,20071230)
 לא תם_תוקף(היתר)
 לא בוטל(היתר)
+
+# An expired marketing licence at the export decision
+לא בתוקף(נוסף)

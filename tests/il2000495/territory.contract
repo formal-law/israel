@@ -1,0 +1,6 @@
+define case1()
+  under "The second list alone applies only to the territorial transfer" if not (ציוד_ביטחוני(@ציוד) or טעון_יצוא(@חברה,@משלוח,@ציוד) or במעבר(@משלוח,@ציוד))
+define case2()
+  under "The second list alone applies only to the territorial transfer (2)" if עסקת_שטחים(@העברה,@ציוד) and not עסקת_שטחים(@משלוח,@ציוד)
+define case3()
+  under "A different category of equipment still falls under the ordinary export definition" if טעון_יצוא(@חברה,@אזור,@אחר) and not עסקת_שטחים(@אזור,@אחר)
