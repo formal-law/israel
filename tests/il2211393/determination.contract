@@ -1,0 +1,8 @@
+define case1()
+  under "A timely determination starts its own fourteen days and can be corrected. Acceptance by silence cannot" if not (איחור_לאחר_קביעה(@בזמן,@20240729,@2024072950))
+define case2()
+  under "A timely determination starts its own fourteen days and can be corrected. Acceptance by silence cannot (2)" if איחור_לאחר_קביעה(@בזמן,@20240730,@2024073050)
+define case3()
+  under "A timely determination starts its own fourteen days and can be corrected. Acceptance by silence cannot (3)" if not (תיקון_אפשרי(@שתיקה,@2024073050))
+define case4()
+  under "A timely determination starts its own fourteen days and can be corrected. Acceptance by silence cannot (4)" if תיקון_אפשרי(@בזמן,@2024073050)

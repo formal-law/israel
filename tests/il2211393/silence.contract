@@ -1,0 +1,8 @@
+define case1()
+  under "Fourteen days to pay also run from acceptance by silence" if not (איחור_לאחר_קביעה(@שתיקה,@20240730,@2024073050))
+define case2()
+  under "Fourteen days to pay also run from acceptance by silence (2)" if איחור_לאחר_קביעה(@שתיקה,@20240731,@2024073150)
+define case3()
+  under "Fourteen days to pay also run from acceptance by silence (3)" if not (איחור_לאחר_קביעה(@שתיקה,@20240801,@2024080150))
+define case4()
+  under "Fourteen days to pay also run from acceptance by silence (4)" if איחור_לאחר_קביעה(@מאוחרת,@20240731,@2024073150)

@@ -1,0 +1,6 @@
+define case1()
+  under "The police officer agrees before the stated time, another stays silent until it ends" if אסור_לפרסם(@דוח_א,@20250114) and not אסור_לפרסם(@דוח_א,@20250115)
+define case2()
+  under "The police officer agrees before the stated time, another stays silent until it ends (2)" if אסור_לפרסם(@דוח_ב,@20250120) and not אסור_לפרסם(@דוח_ב,@20250121)
+define case3()
+  under "The police officer agrees before the stated time, another stays silent until it ends (3)" if not (אסור_לפרסם(@דוח_ג,@20250121))

@@ -25,7 +25,7 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 - §12(6) and (29): an involved person notifies orally and in writing; one who was prevented notifies in writing when the obstacle ends. Notice to both directors within 72 hours is separate.
 - §12(9)–(17): each document has a triggering day and a set of recipients, and the duty ends separately for each recipient on delivery. Thresholds are strict.
 - §12(19): each recipient of a recommendation has a separate clock of 45 or 90 days, and progress reports every six months.
-- §12(23)–(27): transfer of an investigation, investigation abroad, information from other states and the police objection.
+- §12(23)–(27): transfer of an investigation, investigation abroad, information from other states and the police objection. The police officer may agree before the stated time ends, and silence counts as consent the day after it (`police.facts`).
 - §§12(31) and 13: regulations need the Authority's proposal or consultation.
 - Not modelled: the wider Air Navigation Law, the content of Annex 13, criminal penalties for silence, and the Authority's duty to answer comments on a draft within 60 days.
 
