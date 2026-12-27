@@ -1,0 +1,3 @@
+book il2000128.units/banker-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000128.units/banker.law lexicon ../../../hereby/lexicons/he.txt
+record banker.law lexicon ../../../hereby/lexicons/he.txt

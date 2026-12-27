@@ -1,0 +1,17 @@
+# Written by tools/cases.py from reports.facts. Change that file.
+סוג אדם = אין
+סוג חודשי_סטייה = 6, 5
+סוג כתב = אין
+סוג מעשה = אין
+סוג שנה = 2023, 2024
+סוג תאריך = 20230101, 20240331, 20240401, 20240701, 20240115
+
+# Yearly reports are due by the end of March and each recipient counts separately
+כן נבדקת_שנה(2023)
+כן הוגש(דוח_מצב_המשק,לממשלה,2023,20240331)
+
+# Six straight months outside the range require an explanation and the finance minister's attendance
+כן הוגש(דוח_מדיניות_ראשון,לוועדת_הכספים,2024,20240701)
+כן חודשי_סטייה_רצופים(20240701,6)
+כן הוגש(דוח_מדיניות_שני,לוועדת_הכספים,2023,20240115)
+כן חודשי_סטייה_רצופים(20240115,5)

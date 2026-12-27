@@ -1,0 +1,6 @@
+define case1()
+  under "An extension with all approvals keeps the order alive into the next period" if across some record (עסקה_אסורה(@סוחרת,@עסקה1,@20250301)) and across some record (not (עסקה_אסורה(@סוחרת,@עסקה1,@20250301)))
+define case2()
+  under "An extension with all approvals keeps the order alive into the next period (2)" if עסקה_אסורה(@סוחרת,@עסקה1,@20250301) or not אישר(@ועדת_הכספים,@הארכה,@20250228)
+define case3()
+  under "An extension with all approvals keeps the order alive into the next period (3)" if not (עסקה_אסורה(@סוחרת,@עסקה2,@20250901))

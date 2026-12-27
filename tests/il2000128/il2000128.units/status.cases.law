@@ -1,0 +1,22 @@
+# Written by tools/cases.py from status.facts. Change that file.
+סוג אדם = אבי, ברק
+סוג גוף = אין
+סוג ישיבה = אין
+סוג כתב = אין
+סוג מעשה = אין
+סוג תאריך = 20240101, 20240201, 20100531, 20100601
+סוג תעודה = תעודה1
+
+# Post-retirement limits reach every employee, section 3 only the senior ones
+כן שירת_בבנק(אבי)
+כן פרש(אבי,20240101)
+כן שירת_בבנק(ברק)
+כן מונה_להנהלה_בידי_הנגיד(ברק)
+כן פרש(ברק,20240201)
+
+# The certificate proves the coin until the contrary is shown, and the old laws ended on 1 June 2010
+כן תעודה_על_מטבע(תעודה1)
+כן נחזית_מאת_הנגיד_או_מורשה(תעודה1)
+משתנה הוכח_היפוכה(תעודה1) = rebutted
+כן נבדק_חוק(חוק_בנק_ישראל_1954)
+כן נבדק_חוק(חוק_ניירות_ערך)

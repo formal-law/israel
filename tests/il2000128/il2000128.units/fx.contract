@@ -1,0 +1,8 @@
+define case1()
+  under "An order of the finance minister lapses after fourteen days unless the government approved it in time, and six months end any order" if צו_איסור_בתוקף(@צו1,@20240915)
+define case2()
+  under "An order of the finance minister lapses after fourteen days unless the government approved it in time, and six months end any order (2)" if not (צו_איסור_בתוקף(@צו1,@20240916))
+define case3()
+  under "An order of the finance minister lapses after fourteen days unless the government approved it in time, and six months end any order (3)" if צו_איסור_בתוקף(@צו2,@20250228)
+define case4()
+  under "An order of the finance minister lapses after fourteen days unless the government approved it in time, and six months end any order (4)" if not (צו_איסור_בתוקף(@צו3,@20240916))

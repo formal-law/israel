@@ -1,0 +1,158 @@
+{
+  "parts": [
+    "calendar",
+    "base",
+    "office",
+    "boards",
+    "publish",
+    "ops",
+    "reserves",
+    "currency",
+    "banker",
+    "fx",
+    "reports",
+    "stability",
+    "penalties",
+    "crimes",
+    "pay",
+    "profits",
+    "status"
+  ],
+  "assemblies": {
+    "calendar": {
+      "books": [
+        "calendar.law"
+      ],
+      "record": "calendar.cases.law",
+      "contract": "calendar.contract"
+    },
+    "base": {
+      "books": [
+        "base-deps.law",
+        "base.law"
+      ],
+      "record": "base.cases.law",
+      "contract": "base.contract"
+    },
+    "office": {
+      "books": [
+        "office-deps.law",
+        "office.law"
+      ],
+      "record": "office.cases.law",
+      "contract": "office.contract"
+    },
+    "boards": {
+      "books": [
+        "boards-deps.law",
+        "boards.law"
+      ],
+      "record": "boards.cases.law",
+      "contract": "boards.contract"
+    },
+    "publish": {
+      "books": [
+        "publish-deps.law",
+        "publish.law"
+      ],
+      "record": "publish.cases.law",
+      "contract": "publish.contract"
+    },
+    "ops": {
+      "books": [
+        "ops-deps.law",
+        "ops.law"
+      ],
+      "record": "ops.cases.law",
+      "contract": "ops.contract"
+    },
+    "reserves": {
+      "books": [
+        "reserves-deps.law",
+        "reserves.law"
+      ],
+      "record": "reserves.cases.law",
+      "contract": "reserves.contract"
+    },
+    "currency": {
+      "books": [
+        "currency-deps.law",
+        "currency.law"
+      ],
+      "record": "currency.cases.law",
+      "contract": "currency.contract"
+    },
+    "banker": {
+      "books": [
+        "banker-deps.law",
+        "banker.law"
+      ],
+      "record": "banker.cases.law",
+      "contract": "banker.contract"
+    },
+    "fx": {
+      "books": [
+        "fx-deps.law",
+        "fx.law"
+      ],
+      "record": "fx.cases.law",
+      "contract": "fx.contract"
+    },
+    "reports": {
+      "books": [
+        "reports-deps.law",
+        "reports.law"
+      ],
+      "record": "reports.cases.law",
+      "contract": "reports.contract"
+    },
+    "stability": {
+      "books": [
+        "stability-deps.law",
+        "stability.law"
+      ],
+      "record": "stability.cases.law",
+      "contract": "stability.contract"
+    },
+    "penalties": {
+      "books": [
+        "penalties-deps.law",
+        "penalties.law"
+      ],
+      "record": "penalties.cases.law",
+      "contract": "penalties.contract"
+    },
+    "crimes": {
+      "books": [
+        "crimes-deps.law",
+        "crimes.law"
+      ],
+      "record": "crimes.cases.law",
+      "contract": "crimes.contract"
+    },
+    "pay": {
+      "books": [
+        "pay-deps.law",
+        "pay.law"
+      ],
+      "record": "pay.cases.law",
+      "contract": "pay.contract"
+    },
+    "profits": {
+      "books": [
+        "profits-deps.law",
+        "profits.law"
+      ],
+      "record": "profits.cases.law",
+      "contract": "profits.contract"
+    },
+    "status": {
+      "books": [
+        "status-deps.law",
+        "status.law"
+      ],
+      "record": "status.cases.law",
+      "contract": "status.contract"
+    }
+  }
+}
