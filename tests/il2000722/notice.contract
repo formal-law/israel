@@ -1,0 +1,6 @@
+define case1()
+  under "The customer has an effective channel and four staff across contractors" if היקף(@מזמין,@שכר,@2025070100) and שלישית(@מזמין,@קבלן,@דן,@שכר)
+define case2()
+  under "The customer has an effective channel and four staff across contractors (2)" if not (אחריות_אזרחית(@מזמין,@קבלן,@דן,@שכר,@2025073199) or אחריות_אזרחית(@מזמין,@קבלן,@דן,@שכר,@2025080101))
+define case3()
+  under "The customer has an effective channel and four staff across contractors (3)" if אחריות_אזרחית(@מזמין,@קבלן,@דן,@שכר,@2025080100) and יום_שכר(@מזמין,@שכר,@2025080900)

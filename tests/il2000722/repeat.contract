@@ -1,0 +1,6 @@
+define case1()
+  under "Distinct dates for the previous breach and subsequent warning" if not (בתוך_שנתיים(@2024022900,@2026022850) or בתוך_שנתיים(@2024022999,@2026022850) or חוזרת(@קבלן,@שוב))
+define case2()
+  under "Distinct dates for the previous breach and subsequent warning (2)" if חוזרת_אחרי_התראה(@קבלן,@שוב) and הודעת_כוונה(@קבלן,@שוב,@2026022850)
+define case3()
+  under "Distinct dates for the previous breach and subsequent warning (3)" if תוספת_חלקי_חמישים(@קבלן,@שוב,@52) and תוספת_בכסף(@קבלן,@שוב,@6240)

@@ -1,0 +1,8 @@
+define case1()
+  under "A public director warning requires both appointments at issue" if not (אזהרה_מוסמכת(@מוקדמת,@רון,@2026010101) or פיקוח_שטרם_בוצע(@מוקדמת,@רון,@2026010200))
+define case2()
+  under "A public director warning requires both appointments at issue (2)" if פיקוח_שטרם_בוצע(@תקפה,@רון,@2026010103) and פיקוח_שטרם_בוצע(@תקפה,@רון,@2026010200)
+define case3()
+  under "A public director warning requires both appointments at issue (3)" if not (פסקת_קנס_מנהל(@תקפה,@רון,@2026010299,@2) or פיקוח_שטרם_בוצע(@תקפה,@רון,@2026010301))
+define case4()
+  under "A public director warning requires both appointments at issue (4)" if פסקת_קנס_מנהל(@תקפה,@רון,@2026010301,@2) and not פסקת_קנס_מנהל(@תקפה,@רון,@2026010301,@1)

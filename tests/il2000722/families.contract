@@ -1,0 +1,6 @@
+define case1()
+  under "The new schedule item and the severance fiction" if משפחות(@קבלן,@עובד,@ראשון) and בסיס_בחקיקה(@קבלן,@ראשון,@35000)
+define case2()
+  under "The new schedule item and the severance fiction (2)" if not (הפרה(@קבלן,@מוקדם) or משפחות(@קבלן,@עובד,@שני) or הפרה(@קבלן,@התפטר))
+define case3()
+  under "The minimum wage entry applies on both dates" if בסיס_בחקיקה(@קבלן,@שכר_קודם,@35000) and בסיס_בחקיקה(@קבלן,@שכר_חדש,@35000)

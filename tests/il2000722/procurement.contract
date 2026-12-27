@@ -1,0 +1,6 @@
+define case1()
+  under "Original public procurement amendment" if מניין_הפרות(@שמירה,@מאוחד,@1) and מניין_הפרות(@ניקוי,@מאוחד,@2)
+define case2()
+  under "Original public procurement amendment (2)" if סייג_עסקה(@שמירה,@2016022799) and not סייג_עסקה(@שמירה,@2016022850)
+define case3()
+  under "Original public procurement amendment (3)" if סייג_עסקה(@ניקוי,@2016022850)

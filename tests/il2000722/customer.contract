@@ -1,0 +1,8 @@
+define case1()
+  under "The contractor cures but the customer takes no cancellation steps" if קנס_לעובד(@מזמין,@קבלן,@רות,@חופשה) and התראה_למזמין(@מזמין,@קבלן,@חופשה,@2025060101)
+define case2()
+  under "The contractor cures but the customer takes no cancellation steps (2)" if not (התראה_למזמין(@מזמין,@קבלן,@חופשה,@2025060199) or כוונה_למזמין(@מזמין,@קבלן,@חופשה,@2025070199))
+define case3()
+  under "The contractor cures but the customer takes no cancellation steps (3)" if כוונה_למזמין(@מזמין,@קבלן,@חופשה,@2025070200) and מדרגת_מזמין(@מזמין,@קבלן,@חופשה,@חלק_ב,@2025070200)
+define case4()
+  under "The contractor cures but the customer takes no cancellation steps (4)" if not (כוונה_למזמין(@מזמין,@קבלן,@חופשה,@2025070201))
