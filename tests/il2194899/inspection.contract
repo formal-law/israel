@@ -1,0 +1,8 @@
+define case1()
+  under "Entry to a dwelling needs a warrant unless it is a supervised home, and an official without authority cannot act" if not (פעולת_פיקוח_מותרת(@פ1))
+define case2()
+  under "Entry to a dwelling needs a warrant unless it is a supervised home, and an official without authority cannot act (2)" if פעולת_פיקוח_מותרת(@פ2)
+define case3()
+  under "Entry to a dwelling needs a warrant unless it is a supervised home, and an official without authority cannot act (3)" if not (פעולת_פיקוח_מותרת(@פ3))
+define case4()
+  under "Entry to a dwelling needs a warrant unless it is a supervised home, and an official without authority cannot act (4)" if across some record (גילוי_אסור(@דן,@תיק1,@20240601)) and across some record (not (גילוי_אסור(@דן,@תיק1,@20240601)))

@@ -1,0 +1,6 @@
+define case1()
+  under "Surplus equipment may be held 48 hours, longer only with consent and never beyond 35 days" if החזקת_עודף_ממושכת_מדי(@משאית,@3) and not החזקת_עודף_ממושכת_מדי(@משאית,@2)
+define case2()
+  under "Surplus equipment may be held 48 hours, longer only with consent and never beyond 35 days (2)" if החזקת_עודף_ממושכת_מדי(@טנדר,@5) and not החזקת_עודף_ממושכת_מדי(@טנדר,@4)
+define case3()
+  under "Surplus equipment may be held 48 hours, longer only with consent and never beyond 35 days (3)" if השר_הממונה_על(@משאית,@שר_התחבורה) and not השר_הממונה_על(@משאית,@שר_הבינוי_והשיכון)

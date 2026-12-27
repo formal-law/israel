@@ -1,0 +1,6 @@
+define case1()
+  under "Registered post counts after 72 hours. A notice on the door supports only seizure, after twelve hours" if הצו_מחייב(@צו1,@דן,@5) and not הצו_מחייב(@צו1,@דן,@4)
+define case2()
+  under "Registered post counts after 72 hours. A notice on the door supports only seizure, after twelve hours (2)" if חייב_להעמיד(@דן,@צו1,@5) and not חייב_להעמיד(@דן,@צו1,@4)
+define case3()
+  under "Registered post counts after 72 hours. A notice on the door supports only seizure, after twelve hours (3)" if מותר_לתפוס(@מנוף,@3) and not מותר_לתפוס(@מנוף,@2) and not חייב_להעמיד(@רות,@צו2,@5)

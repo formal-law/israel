@@ -1,0 +1,4 @@
+define case1()
+  under "An ordinary soldier cannot be authorised. Operational use needs an appointed officer and the minister" if צו_בתוקף(@צו1,@משאית,@20260301) and not צו_בתוקף(@צו2,@משאית,@20260301)
+define case2()
+  under "An ordinary soldier cannot be authorised. Operational use needs an appointed officer and the minister (2)" if צו_בתוקף(@צו4,@משאית,@20260301) and not צו_בתוקף(@צו3,@משאית,@20260301)

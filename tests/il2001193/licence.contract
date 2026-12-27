@@ -1,0 +1,8 @@
+define case1()
+  under "A licence that ran out during service lasts fourteen days after return" if הרישיון_בתוקף(@משאית,@20260316) and not הרישיון_בתוקף(@משאית,@20260317)
+define case2()
+  under "A licence that ran out during service lasts fourteen days after return (2)" if הרישיון_בתוקף(@טנדר,@20260309) and not הרישיון_בתוקף(@טנדר,@20260310)
+define case3()
+  under "A licensing order approved in the owner's absence starts after fourteen days unless challenged" if צו_רישוי_בתוקף(@ע1,@20260317) and not צו_רישוי_בתוקף(@ע1,@20260316) and not צו_רישוי_בתוקף(@ע2,@20260317)
+define case4()
+  under "A licensing order approved in the owner's absence starts after fourteen days unless challenged (2)" if רשאי_לבקש_ביטול_אישור(@ע1,@20260316) and not רשאי_לבקש_ביטול_אישור(@ע1,@20260317)

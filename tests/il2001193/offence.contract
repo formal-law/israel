@@ -1,0 +1,8 @@
+define case1()
+  under "Export during a declaration doubles the maximum, and an officer's permit removes the offence" if עונש_מרבי(@חברה,@מק1,@36) and עונש_מרבי(@חברה,@מק2,@18) and not עבירה(@חברה,@מק3)
+define case2()
+  under "Export during a declaration doubles the maximum, and an officer's permit removes the offence (2)" if across some record (אחראי_לעבירת_תאגיד(@דן,@מק1)) and across some record (not (אחראי_לעבירת_תאגיד(@דן,@מק1)))
+define case3()
+  under "Export during a declaration doubles the maximum, and an officer's permit removes the offence (3)" if אחראי_לעבירת_תאגיד(@דן,@מק1) or הוכיח_אמצעים_סבירים(@דן,@מק1)
+define case4()
+  under "Export during a declaration doubles the maximum, and an officer's permit removes the offence (4)" if not (אחראי_לעבירת_תאגיד(@רות,@מק1))

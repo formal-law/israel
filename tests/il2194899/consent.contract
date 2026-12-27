@@ -1,0 +1,8 @@
+define case1()
+  under "A represented person who can consent must consent personally before the results go to the treating party" if not (מסירה_מותרת(@מ1))
+define case2()
+  under "A represented person who can consent must consent personally before the results go to the treating party (2)" if across some record (מסירה_מותרת(@מ2)) and across some record (not (מסירה_מותרת(@מ2)))
+define case3()
+  under "A represented person who can consent must consent personally before the results go to the treating party (3)" if מסירה_מותרת(@מ3)
+define case4()
+  under "A represented person who can consent must consent personally before the results go to the treating party (4)" if חובת_מסירת_אבחון(@ב1,@20240602) and not חובת_מסירת_אבחון(@ב1,@20240603)

@@ -1,0 +1,6 @@
+define case1()
+  under "Ordinary post is a presumption that can be displaced" if across some record (הצו_מחייב(@צו1,@דן,@2)) and across some record (not (הצו_מחייב(@צו1,@דן,@2)))
+define case2()
+  under "Ordinary post is a presumption that can be displaced (2)" if הצו_מחייב(@צו1,@דן,@2) or הוכח_שלא_הגיע_לידיעה(@צו1,@דן)
+define case3()
+  under "Ordinary post is a presumption that can be displaced (3)" if not (הצו_מחייב(@צו1,@דן,@1))

@@ -1,0 +1,8 @@
+define case1()
+  under "At eighteen the motor test moves from the child benefit to forty percent permanent impairment" if אדם_עם_מוגבלות(@בוריס,@20240531)
+define case2()
+  under "At eighteen the motor test moves from the child benefit to forty percent permanent impairment (2)" if not (אדם_עם_מוגבלות(@בוריס,@20240601))
+define case3()
+  under "At eighteen the motor test moves from the child benefit to forty percent permanent impairment (3)" if אדם_עם_מוגבלות(@אנה,@20240601)
+define case4()
+  under "At eighteen the motor test moves from the child benefit to forty percent permanent impairment (4)" if not (אדם_עם_מוגבלות(@וורה,@20240602))

@@ -1,0 +1,4 @@
+define case1()
+  under "Fourteen days a year include inspections. The minister can extend to 35 at most" if חריגה_מהתקופה_השנתית(@טנדר,@2026) and not חריגה_מהתקופה_השנתית(@משאית,@2026)
+define case2()
+  under "Fourteen days a year include inspections. The minister can extend to 35 at most (2)" if חריגה_מהתקופה_השנתית(@מנוף,@2026) and not חריגה_מהתקופה_השנתית(@טרקטור,@2026)

@@ -1,0 +1,6 @@
+define case1()
+  under "A service needs approval of the plan that contains it and a phase-in order, while earlier services continue until a level is set" if זכאי_לשירות(@אנה,@ש1,@20240710) and not זכאי_לשירות(@אנה,@ש1,@20240701)
+define case2()
+  under "A service needs approval of the plan that contains it and a phase-in order, while earlier services continue until a level is set (2)" if not (זכאי_לשירות(@אנה,@ש2,@20240710))
+define case3()
+  under "A service needs approval of the plan that contains it and a phase-in order, while earlier services continue until a level is set (3)" if זכאי_לשירות(@בוריס,@ש3,@20240710)

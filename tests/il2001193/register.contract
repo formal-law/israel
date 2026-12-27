@@ -1,0 +1,8 @@
+define case1()
+  under "Registration starts when the notice is sent and needs an authorised officer" if ציוד_רשום(@משאית,@20250102) and not ציוד_רשום(@משאית,@20250101) and not ציוד_רשום(@משאית,@20260101)
+define case2()
+  under "Registration starts when the notice is sent and needs an authorised officer (2)" if not (ציוד_רשום(@טנדר,@20250102))
+define case3()
+  under "A corporate owner appoints a contact, and details under section 4 prevail over another register" if חסר_ממונה_על_ציוד(@חברה,@20250102) and not חסר_ממונה_על_ציוד(@חברה,@20250201)
+define case4()
+  under "A corporate owner appoints a contact, and details under section 4 prevail over another register (2)" if בעל_רשום(@דן,@משאית) and not בעל_רשום(@רות,@משאית) and בעל_רשום(@רות,@טנדר)
