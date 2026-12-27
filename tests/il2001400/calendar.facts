@@ -1,0 +1,6 @@
+# slice il2001400.slices.json calendar
+## Months end on the day of the same number or on the last day of the month
+? yes: חלפו_חודשים(@6,@20230831,@20240229)
+? no: חלפו_חודשים(@6,@20230831,@20240228)
+? no: חלפו_יותר_מ(@60,@20240202,@20240402)
+? yes: חלפו_יותר_מ(@60,@20240202,@20240403)

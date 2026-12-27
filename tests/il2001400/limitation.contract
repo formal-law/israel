@@ -1,0 +1,8 @@
+define case1()
+  under "A right added by the reform is barred only two years after commencement" if not (הבקשה_התיישנה(@רות,@20280201))
+define case2()
+  under "A right added by the reform is barred only two years after commencement (2)" if הבקשה_התיישנה(@רות,@20280202)
+define case3()
+  under "A right added by the reform is barred only two years after commencement (3)" if not (הבקשה_התיישנה(@תמר,@20280301))
+define case4()
+  under "A right added by the reform is barred only two years after commencement (4)" if הבקשה_התיישנה(@תמר,@20280302)

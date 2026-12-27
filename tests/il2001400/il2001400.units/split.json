@@ -1,0 +1,227 @@
+{
+ "parts": [
+  "calendar",
+  "base",
+  "newsol",
+  "fund",
+  "bridge",
+  "retire",
+  "rate",
+  "return",
+  "salary",
+  "reduced",
+  "supp",
+  "divide",
+  "share",
+  "surv",
+  "amount",
+  "choice",
+  "trans",
+  "start",
+  "multi",
+  "agree",
+  "claims",
+  "court",
+  "pay",
+  "third"
+ ],
+ "assemblies": {
+  "calendar": {
+   "books": [
+    "calendar.law"
+   ],
+   "record": "calendar.cases.law",
+   "contract": "calendar.contract"
+  },
+  "base": {
+   "books": [
+    "base-deps.law",
+    "base.law"
+   ],
+   "record": "base.cases.law",
+   "contract": "base.contract"
+  },
+  "newsol": {
+   "books": [
+    "newsol-deps.law",
+    "newsol.law"
+   ],
+   "record": "newsol.cases.law",
+   "contract": "newsol.contract"
+  },
+  "fund": {
+   "books": [
+    "calendar.law",
+    "fund-deps.law",
+    "fund.law"
+   ],
+   "record": "fund.cases.law",
+   "contract": "fund.contract"
+  },
+  "bridge": {
+   "books": [
+    "bridge-deps.law",
+    "bridge.law"
+   ],
+   "record": "bridge.cases.law",
+   "contract": "bridge.contract"
+  },
+  "retire": {
+   "books": [
+    "retire-deps.law",
+    "retire.law"
+   ],
+   "record": "retire.cases.law",
+   "contract": "retire.contract"
+  },
+  "rate": {
+   "books": [
+    "rate-deps.law",
+    "rate.law"
+   ],
+   "record": "rate.cases.law",
+   "contract": "rate.contract"
+  },
+  "return": {
+   "books": [
+    "return-deps.law",
+    "return.law"
+   ],
+   "record": "return.cases.law",
+   "contract": "return.contract"
+  },
+  "salary": {
+   "books": [
+    "salary-deps.law",
+    "salary.law"
+   ],
+   "record": "salary.cases.law",
+   "contract": "salary.contract"
+  },
+  "reduced": {
+   "books": [
+    "reduced-deps.law",
+    "reduced.law"
+   ],
+   "record": "reduced.cases.law",
+   "contract": "reduced.contract"
+  },
+  "supp": {
+   "books": [
+    "supp-deps.law",
+    "supp.law"
+   ],
+   "record": "supp.cases.law",
+   "contract": "supp.contract"
+  },
+  "divide": {
+   "books": [
+    "calendar.law",
+    "divide-deps.law",
+    "divide.law"
+   ],
+   "record": "divide.cases.law",
+   "contract": "divide.contract"
+  },
+  "share": {
+   "books": [
+    "share-deps.law",
+    "share.law"
+   ],
+   "record": "share.cases.law",
+   "contract": "share.contract"
+  },
+  "surv": {
+   "books": [
+    "surv-deps.law",
+    "surv.law"
+   ],
+   "record": "surv.cases.law",
+   "contract": "surv.contract"
+  },
+  "amount": {
+   "books": [
+    "amount-deps.law",
+    "amount.law"
+   ],
+   "record": "amount.cases.law",
+   "contract": "amount.contract"
+  },
+  "choice": {
+   "books": [
+    "choice-deps.law",
+    "choice.law"
+   ],
+   "record": "choice.cases.law",
+   "contract": "choice.contract"
+  },
+  "trans": {
+   "books": [
+    "calendar.law",
+    "trans-deps.law",
+    "trans.law"
+   ],
+   "record": "trans.cases.law",
+   "contract": "trans.contract"
+  },
+  "start": {
+   "books": [
+    "start-deps.law",
+    "start.law"
+   ],
+   "record": "start.cases.law",
+   "contract": "start.contract"
+  },
+  "multi": {
+   "books": [
+    "multi-deps.law",
+    "multi.law"
+   ],
+   "record": "multi.cases.law",
+   "contract": "multi.contract"
+  },
+  "agree": {
+   "books": [
+    "agree-deps.law",
+    "agree.law"
+   ],
+   "record": "agree.cases.law",
+   "contract": "agree.contract"
+  },
+  "claims": {
+   "books": [
+    "calendar.law",
+    "claims-deps.law",
+    "claims.law"
+   ],
+   "record": "claims.cases.law",
+   "contract": "claims.contract"
+  },
+  "court": {
+   "books": [
+    "calendar.law",
+    "court-deps.law",
+    "court.law"
+   ],
+   "record": "court.cases.law",
+   "contract": "court.contract"
+  },
+  "pay": {
+   "books": [
+    "calendar.law",
+    "pay-deps.law",
+    "pay.law"
+   ],
+   "record": "pay.cases.law",
+   "contract": "pay.contract"
+  },
+  "third": {
+   "books": [
+    "third-deps.law",
+    "third.law"
+   ],
+   "record": "third.cases.law",
+   "contract": "third.contract"
+  }
+ }
+}

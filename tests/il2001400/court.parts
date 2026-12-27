@@ -1,0 +1,4 @@
+book il2001400.units/calendar.law lexicon ../../../hereby/lexicons/he.txt
+book il2001400.units/court-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2001400.units/court.law lexicon ../../../hereby/lexicons/he.txt
+record court.law lexicon ../../../hereby/lexicons/he.txt

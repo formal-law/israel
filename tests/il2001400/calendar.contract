@@ -1,0 +1,8 @@
+define case1()
+  under "Months end on the day of the same number or on the last day of the month" if חלפו_חודשים(@6,@20230831,@20240229)
+define case2()
+  under "Months end on the day of the same number or on the last day of the month (2)" if not (חלפו_חודשים(@6,@20230831,@20240228))
+define case3()
+  under "Months end on the day of the same number or on the last day of the month (3)" if not (חלפו_יותר_מ(@60,@20240202,@20240402))
+define case4()
+  under "Months end on the day of the same number or on the last day of the month (4)" if חלפו_יותר_מ(@60,@20240202,@20240403)

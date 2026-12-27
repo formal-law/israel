@@ -1,0 +1,3 @@
+book il2001400.units/reduced-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2001400.units/reduced.law lexicon ../../../hereby/lexicons/he.txt
+record recovery-split.law lexicon ../../../hereby/lexicons/he.txt

@@ -1,0 +1,8 @@
+define case1()
+  under "A disability below thirty-five percent opens neither the disability pension nor the pension for another reason" if not (עילה_לקצבה(@עדי,@נכות_בשירות,@20080101))
+define case2()
+  under "A disability below thirty-five percent opens neither the disability pension nor the pension for another reason (2)" if not (עילה_לקצבה(@עדי,@פיטורים_אחרים,@20080101))
+define case3()
+  under "Thirty-five percent is enough, and a dismissal for another reason after the same service opens a pension" if עילה_לקצבה(@נעם,@פיטורים_אחרים,@20080101)
+define case4()
+  under "Thirty-five percent is enough, and a dismissal for another reason after the same service opens a pension (2)" if עילה_לקצבה(@ליאור,@נכות_בשירות,@20080101)

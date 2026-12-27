@@ -1,0 +1,3 @@
+book il2001400.units/salary-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2001400.units/salary.law lexicon ../../../hereby/lexicons/he.txt
+record salary-base.law lexicon ../../../hereby/lexicons/he.txt

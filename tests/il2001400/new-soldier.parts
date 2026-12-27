@@ -1,0 +1,3 @@
+book il2001400.units/newsol-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2001400.units/newsol.law lexicon ../../../hereby/lexicons/he.txt
+record new-soldier.law lexicon ../../../hereby/lexicons/he.txt

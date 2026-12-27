@@ -1,0 +1,3 @@
+book il2001400.units/rate-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2001400.units/rate.law lexicon ../../../hereby/lexicons/he.txt
+record rates.law lexicon ../../../hereby/lexicons/he.txt
