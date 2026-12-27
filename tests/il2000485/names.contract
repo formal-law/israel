@@ -1,0 +1,6 @@
+define case1()
+  under "A struck-off body keeps its name for two years, a registered one without limit" if שם_תפוס(@שם_גל,@אור,@20270104)
+define case2()
+  under "A struck-off body keeps its name for two years, a registered one without limit (2)" if not (שם_תפוס(@שם_גל,@אור,@20270105) or שם_תפוס(@שם_אור,@אור,@20270104))
+define case3()
+  under "A struck-off body keeps its name for two years, a registered one without limit (3)" if שם_תפוס(@שם_אור,@ברק,@20270104)

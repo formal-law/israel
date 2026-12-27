@@ -1,0 +1,8 @@
+define case1()
+  under "Only a delegated deputy acts, and only the named minister regulates, with the committee's approval where required" if מוסמך_להפעיל(@דן,@חקירה,@20250101) and not מוסמך_להפעיל(@דן,@חקירה,@20250601)
+define case2()
+  under "Only a delegated deputy acts, and only the named minister regulates, with the committee's approval where required (2)" if מוסמך_להפעיל(@נועה,@מחיקה,@20250601) and not מוסמך_להפעיל(@נועה,@חקירה,@20250601)
+define case3()
+  under "Only a delegated deputy acts, and only the named minister regulates, with the committee's approval where required (3)" if הותקנו_בסמכות(@תק1) and not הותקנו_בסמכות(@תק2) and not הותקנו_בסמכות(@תק3)
+define case4()
+  under "Two authorized committee members bind the association, one does not" if מחייבת_את_העמותה(@חוזה,@אור) and not מחייבת_את_העמותה(@שטר,@אור)

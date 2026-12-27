@@ -1,0 +1,6 @@
+define case1()
+  under "A material defect needs a sitting of the audit committee without the managers" if חייבת_ישיבה_בליקוי(@ל1,@20250601) and not חייבת_ישיבה_בליקוי(@ל1,@20250610)
+define case2()
+  under "A material defect needs a sitting of the audit committee without the managers (2)" if נכח_שלא_כדין(@מנהל,@י1,@דיון)
+define case3()
+  under "The internal auditor may attend without being asked and must be told of the sitting" if רשאי_לנכוח(@ענת,@י1,@דיון) and לא_הוזמן_לישיבה(@ענת,@י1) and not לא_הוזמן_לישיבה(@ענת,@י2)

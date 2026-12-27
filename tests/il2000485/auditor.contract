@@ -1,0 +1,6 @@
+define case1()
+  under "Over ten million an internal auditor is needed, by consent or by the general meeting" if חסר_מבקר_פנימי(@הר,@20250301) and not חסר_מבקר_פנימי(@הר,@20250601)
+define case2()
+  under "Over ten million an internal auditor is needed, by consent or by the general meeting (2)" if not (מינוי_מבקר_כדין(@מ4))
+define case3()
+  under "The Minister raised the amount from June 2025" if חייבת_במבקר_פנימי(@ים,@20250301) and not חייבת_במבקר_פנימי(@ים,@20250601)
