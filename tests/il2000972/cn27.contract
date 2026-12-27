@@ -1,0 +1,6 @@
+define case1()
+  under "Accumulated benefit reaches one after 48 months, and a taxi registered a day late is outside" if מכס27_פרט(@מונית1,@20231231,@1000,@1200,@10000,@0,@18222000000)
+define case2()
+  under "Accumulated benefit reaches one after 48 months, and a taxi registered a day late is outside (2)" if not (מכס27_פרט(@מונית2,@20231231,@1000,@1200,@10000,@0,@18222000000))
+define case3()
+  under "Accumulated benefit reaches one after 48 months, and a taxi registered a day late is outside (3)" if מכס27_פרט(@מונית3,@20231231,@1000,@1000,@10000,@0,@18221000000)

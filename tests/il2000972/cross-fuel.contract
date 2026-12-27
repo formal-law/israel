@@ -1,0 +1,8 @@
+define case1()
+  under "Chapters 27 and 38 share one yearly tenth, and an approval covers only the chapter it names" if מכס5_עומד_באישור(@שמן,@צפון,@2026) and מכס8_מורשה(@ממס,@צפון,@2026)
+define case2()
+  under "Chapters 27 and 38 share one yearly tenth, and an approval covers only the chapter it names (2)" if not מכס8_מורשה(@שמן,@צפון,@2026) and not מכס5_עומד_באישור(@ממס,@צפון,@2026)
+define case3()
+  under "A chapter 38 approval that brings the plant's year to 101 of 1,000 fails, although its own share is small" if מכס5_אישור_בסמכות(@אישור38ב) and not מכס5_רשאי_לאשר(@אישור38ב,@38,@צפון,@2026)
+define case4()
+  under "An approval signed after the office ended carries neither chapter" if not (מכס5_אישור_בסמכות(@אישור_מאוחר))

@@ -1,0 +1,2 @@
+define case1()
+  under "A smaller credit just above 125 cubic centimetres" if מכס23_אופנוע5ד(@אופנוע_126,@25,@220) and not מכס23_אופנוע5ד(@אופנוע_126,@25,@720)

@@ -159,6 +159,7 @@
     },
     "cn06": {
       "books": [
+        "cn05-deps.law",
         "cn06.law"
       ],
       "record": "cn06.cases.law",
@@ -166,6 +167,7 @@
     },
     "cn07": {
       "books": [
+        "cn05-deps.law",
         "cn07.law"
       ],
       "record": "cn07.cases.law",
@@ -173,6 +175,7 @@
     },
     "cn08": {
       "books": [
+        "cn05-deps.law",
         "cn08.law"
       ],
       "record": "cn08.cases.law",
@@ -306,6 +309,7 @@
     },
     "cn27": {
       "books": [
+        "ex09-deps.law",
         "cn27.law"
       ],
       "record": "cn27.cases.law",

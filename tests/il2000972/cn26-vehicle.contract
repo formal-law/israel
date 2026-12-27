@@ -1,0 +1,8 @@
+define case1()
+  under "An immigrant's car: the foreign licence must have been valid on the eve of entry" if מכס26_סיווג_רכב(@רכב1,@נועה,@כניסה1)
+define case2()
+  under "An immigrant's car: the foreign licence must have been valid on the eve of entry (2)" if not (מכס26_סיווג_רכב(@רכב2,@נועה,@כניסה1))
+define case3()
+  under "Relief a spouse had on an earlier car blocks, unless it came before the marriage and the car was kept four years" if not (מכס26_סיווג_רכב(@רכב3,@עומר,@כניסה1))
+define case4()
+  under "Relief a spouse had on an earlier car blocks, unless it came before the marriage and the car was kept four years (2)" if מכס26_סיווג_רכב(@רכב4,@עומר,@כניסה1)

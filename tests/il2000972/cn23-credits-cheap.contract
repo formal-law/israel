@@ -1,0 +1,2 @@
+define case1()
+  under "The credits of a cheap motorcycle stop at half its tax" if מכס23_אופנוע5ד(@אופנוע_זול,@70,@1000) and not מכס23_אופנוע5ד(@אופנוע_זול,@70,@1730)

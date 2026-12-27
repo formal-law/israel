@@ -1,0 +1,2 @@
+define case1()
+  under "Motorcycle safety credits of a large engine taxed at 70 percent" if מכס23_אופנוע5ד(@אופנוע_גדול,@70,@1730)

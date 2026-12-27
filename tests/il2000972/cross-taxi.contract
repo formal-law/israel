@@ -1,0 +1,8 @@
+define case1()
+  under "One record of a former taxi serves both item 822 and its note, and both choose the same row" if פטמ9_עודף_הטבה(@מונית_א,@20231231) and מכס27_פרט(@מונית_א,@20231231,@1000,@1200,@10000,@0,@18222000000)
+define case2()
+  under "At equal amounts neither the item nor the note finds an excess" if פטמ9_מונית_לשעבר(@מונית_ב,@20231231) and not פטמ9_עודף_הטבה(@מונית_ב,@20231231) and מכס27_פרט(@מונית_ב,@20231231,@1000,@1000,@10000,@0,@18221000000)
+define case3()
+  under "A taxi of 3,001 cc or first registered in 2020 is outside both" if not פטמ9_מונית_לשעבר(@מונית_ג,@20231231) and not פטמ9_מונית_לשעבר(@מונית_ד,@20231231)
+define case4()
+  under "A taxi of 3,001 cc or first registered in 2020 is outside both (2)" if not מכס27_הפסקה(@מונית_ג,@20231231) and not מכס27_הפסקה(@מונית_ד,@20231231)
