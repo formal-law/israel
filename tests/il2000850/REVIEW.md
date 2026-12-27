@@ -1,10 +1,42 @@
-Expected from §38 before coding. The written appointment and signed copy from the actual occupier must match the operator and operation. Trained woman aged 18 qualifies on July 12 and fails the gender condition the day before. Missing ladder evidence remains open. At exactly two metres §50 does not trigger. Continuous lift gets 12 months, ordinary mechanical lift six. Special humidity procedure needs a gap at least 2.2 and notice. Moving equipment to another workplace must not transfer authority.
+# Safety at Work Ordinance [New Version], 5730–1970
 
-First reading. Official https://fs.knesset.gov.il/20/law/20_lsr_389372.pdf and archive https://olaw.org.il/laws/law-2648.pdf. Pinned https://he.wikisource.org/w/index.php?oldid=3077357 (CC BY-SA 4.0).
-Gazette pages checked: issue 2648 cover and printed p.1016 §1, browserText L9–13,44–46 matched to official document and rendered full-issue page 2. Amendment 10 replaces גבר with מי and has no delayed commencement. Earlier binding LawTypeID 6002 LawID 2002270, original role 47585, new text issue 16 p.337, 1970-08-30, predates this publication. The separate original publication event and intervening amendments remain open. This reading covers the consolidated body and attaches the unnumbered textile schedule to §164. Excludes signatures, comparison table and bilingual glossary after that schedule. §1 retains קטר before an editorial correction to קיטור.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-The model uses one actor type for people, employers and authorities, with separate plant, room, location, operation, equipment, document, inspection, order and material identities. The operator, appointing occupier, plant, operation, document, age and date travel together through §38. The safety comparison excludes only that operator doing that operation. Equipment inspections and reports share inspection identity. Records describe single candidate uses or decisions with elapsed calendar periods supplied externally. A variable threshold argument measures that observation, not an independent department-wide count. All facts remain open. Publication is the new qualification boundary. Other provisions are consolidated snapshots, with historical triggers applied where printed and no general reconstruction of predecessor penalties. Values in historical monetary units follow the printed sections. Special coverage predicates identify those sites for the listed duties only, not all chapters.
+## Sources
 
-Lengths in centimetres except where specified, room volume litres, ordinary heat in degrees C, textile readings in tenths C, oxygen mg/l and time HHMM. Schedule §6(2) treated as a special threshold instead of making the higher temperature redundant. Table comparison is exact for all 41 printed dry readings. No interpolation. Each membership of a technical class, risk, adequacy, external regulation, certification and special extension requires evidence. Rules distinguish triggers, exemptions, inspection windows and selected consequences. Detailed engineering specifications, regulatory approvals, evidentiary merits, narrower site lists and sentencing alternatives are not all independently calculated.
+- Text as amended to 12 July 2017: [official document](https://fs.knesset.gov.il/20/law/20_lsr_389372.pdf), [archive copy](https://olaw.org.il/laws/law-2648.pdf), [pinned Wikisource revision](https://he.wikisource.org/w/index.php?oldid=3077357) (CC BY-SA 4.0).
+- Gazette issue 2648, cover and printed page 1016 section 1, was matched to the official document. Amendment 10 replaces גבר with מי in section 38(ב) and has no delayed commencement.
+- The New Version appeared in issue 16, page 337, on 30 August 1970 (LawTypeID 6002, LawID 2002270, original role 47585), before this publication. Its separate publication event and the intervening amendments remain open.
+- The unnumbered textile schedule is attached to section 164. Signatures, the comparison table and the bilingual glossary are excluded. Section 1 keeps the printed קטר, which an editor corrected to קיטור.
 
-30 contracts passed. Accepting a different occupier in §38 fails place, shifting the publication boundary by a day fails current. Wrong lift inspection, separate workplace service, first-aid rounding, absent ladder evidence, humidity table, construction forecast and temporary suspension tested independently.
+## How to supply records
+
+- Record days as YYYYMMDD. Occupation, ownership, employment, activities and inspector authorisations have a start day. An end day is the first day on which the state no longer exists, and its start must also be recorded.
+- Record the Minister and each inspector for the days on which they act. A certificate survives a change of office.
+- Give each room, machine part, operation, loading, inspection, visit and demand its own identity. An inspection belongs to one device and one day.
+- Units are centimetres, kilograms and litres of room volume. Temperatures are in tenths of a degree. Fines keep the currency printed in the section.
+- A missing count or measurement has its own open input.
+- Personal liability refers to an identified breach: one set of premises and one part of the Ordinance.
+- Adequacy, danger, the content of regulations and proof in court are inputs.
+
+## Reading by section
+
+- **1–14, 174, 180–194.** Activities make premises a factory. Docks, building sites and lifts receive only the parts listed for them.
+- **15–36.** Cleaning, room volume and temperature are tested by room and day. An exemption removes the presumption of overcrowding, but not actual harm to health.
+- **37–57.** Section 38 joins one trained person, one appointment and one operation. Trade in unsafe machines depends on the construction day.
+- **58–87, 100א–119א.** The ban on use and the duty of periodic inspection are separate. So are the reports to the occupier and to the inspector. The deadline day is still in time.
+- **88–100, 120–136.** Entry to a confined space is tested for each person. A timely action against an escape order suspends the offence, not the order.
+- **137–173.** One first-aid box serves up to 150 workers. The humidity table has all 41 printed rows, without interpolation.
+- **172א–173ט.** Authority follows the rank that gave the authorisation. An organisation's silence for 21 days completes consultation, but not a required consent.
+- **175–218.** Notices, registers and inspectors' powers are tested by day. A demand ends only when it is met.
+- **219–246.** The occupier, the actual offender and a responsible manager are tested separately. Fines are compared with the printed maximum only.
+
+The day and month counts are shorter than the common calendar because section 115 needs 48 months. Their clauses cite the sections that set the periods. Law before 2017 is not reconstructed, except the former wording of section 38 and the older dates printed in the text.
+
+## Questions for review
+
+1. **Sections 60, 75, 104.** A boiler was examined on 10 January 2018 and is not examined again by 10 March 2019. May it be operated on 11 March? The draft finds a breach of the inspection duty but no separate ban on use, because section 104 has no words of prohibition like those for lifts. `pressure.facts`
+2. **Section 195(א).** Notice is given on 1 January. May the occupier start on 11 January, or must ten full days lie between, giving 12 January? The draft allows 11 January. `opening.facts`
+3. **Section 225.** An offence lasts three days. Is the additional 600 shekels due for all three days or only for the two after the first? The draft counts two, a maximum of 11,200 shekels. `penalties.facts`
+4. **Section 17(ב).** A floor is washed on Monday 8 January. Must it be washed again by Monday 15 January, or on any day of the next calendar week? The draft uses seven days. `cleaning.facts`
+5. **Section 38(ב), Amendment 10.** A woman was appointed in June 2017, when the text required a man. Does that appointment serve from 12 July without a new one? The draft lets it serve, since all conditions are tested on the day of the operation. `machinery.facts`
