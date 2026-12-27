@@ -1,0 +1,6 @@
+define case1()
+  under "No rate is printed for the fifth year, even when the whole debt is secured" if חוב_מכוסה(@פ1,@ע1)
+define case2()
+  under "No rate is printed for the fifth year, even when the whole debt is secured (2)" if not (חוב_מכוסה(@פ2,@ע2))
+define case3()
+  under "No rate is printed for the fifth year, even when the whole debt is secured (3)" if חוב_מכוסה(@פ3,@ע3)

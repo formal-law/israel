@@ -1,13 +1,41 @@
-First consolidated reading. Expected before drafting
+# Bankruptcy Ordinance [New Version], 1980
 
-Only §97 survives for new matters. An earlier pending bankruptcy retains its prior rules. Timely registration, a due listed debtor, a listed contract or a business transfer in good faith for value changes trustee enforceability only on the matching assignment and right. Missing proof stays open.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-[Mirror](https://he.wikisource.org/w/index.php?oldid=2981523), CC BY-SA 4.0. [Official gazette](https://fs.knesset.gov.il/20/law/20_lsr_491934.pdf) https://olaw.org.il/laws/law-2708.pdf
-Gazette pages checked: SH 2708, cover, p.310 adoption, pp.393 and 417 §§358, 373 and 375 rendered and checked with existing §373 transcript. Adopted 2018-03-05, published 2018-03-15.
-Earlier publication gaps (type, LawID, date) (6002, 2002294, '1980-09-09'). No reconstruction of earlier snapshots.
+## Sources
 
-The 1980 new text retains §§1–242 and the §86(7) schedule for saved matters. The first and second former schedules are repealed. Insolvency Act §358 repeals the ordinance except §97, effective 2019-09-15 under §373. The mirror cites §376 in its editorial lead. The printed saving is §373(b), for bankruptcy proceedings pending immediately beforehand. §375(a) translates earlier legislative references for individuals. §375(b) counts a prior receivership order for the §163(c)(4) lookback.
+- [Mirror](https://he.wikisource.org/w/index.php?oldid=2981523), CC BY-SA 4.0. [Official gazette](https://fs.knesset.gov.il/20/law/20_lsr_491934.pdf) https://olaw.org.il/laws/law-2708.pdf
+- Gazette pages checked earlier: SH 2708, cover, p. 310 adoption, pp. 393 and 417, §§358, 373 and 375, rendered and checked with the existing §373 transcript. Adopted 2018-03-05, published 2018-03-15.
+- Earlier publication gap (type, LawID, date): (6002, 2002294, '1980-09-09'). No earlier snapshot is reconstructed.
+- Insolvency Act §358 repeals the Ordinance except §97. §373 makes this effective on 15 September 2019, eighteen months after publication. §373(b) keeps the earlier law for bankruptcy proceedings pending on the eve of that day. §375(a) reads older references to a bankrupt as references to an individual with an order opening proceedings. The first and second schedules are repealed. The §86(7) schedule remains for saved cases.
 
-Each case denotes an individual proceeding and a single evaluation snapshot. Motion, asset, creditor, assignment, assigned right and trustee are separate identities. Dates in דין קודם compare an observation during the proceeding with commencement. שמור applies this at the observation date. Reading §97 with §375 uses the corresponding individual opening order in the new regime. §97 does not infer an effective transfer from mere satisfaction of an exception. No extrapolation of the former provisions to a new case. Thresholds use the printed base amounts subject to §241. Some composite external findings, subordinate regulations, alternative powers and valuation details remain open. This is a first reading, without historical reconstruction.
+## How to supply records
 
-28 checks cover continued and closed cases, unresolved opening, trustee identity, transaction and obligation scope, remedies, committee voting, protected items and appeal time. Independent mutations broke Surviving and ListedButFuture (wrong contractual right), Mapping and ClosedAfter (date inclusivity), Ten, Appeal and WrongTrustee.
+Each part in `il2000963.units` is one chapter, with the shared part `base`. A proceeding (`הליך`) belongs to one debtor. Record the petition with its filer and day. The receiving order, adjudication, discharge, their cancellation and any other end of the case are dated events. Closed registers must be complete up to the day asked about. `כונס_רשמי` lists who held the office on each day used. A demand, consent or certificate counts only if its author held the office on that day.
+
+Evaluations stay open: reasonableness, good faith, intent, need, prospects. Amounts, values and percentages are closed with at most one value. A protected item or small estate without a recorded value uses a separate open finding. If a record uses a slice without the day numbers of the calendar, list the years in `סוג שנה`.
+
+Updated amounts under §§78(1) and 241 are entered with their first day. Without an entry the printed amount applies: 87,564 (§7), 17,514 (§17), 35,128 (§19A) and 25,630 (§78).
+
+## Reading by section
+
+- **Saving.** The filing day decides whether the Ordinance applies. A case that ended before the repeal does not resume, but its discharge remains effective. Only §97 also reaches new cases, through the opening order.
+- **§§2–19A.** Acts of bankruptcy, petition and order are separate. Seven days for a notice count from the day after service. A secured petitioner counts only the excess over the estimate, unless ready to waive. The receiver's certificate or the special case route opens a debtor's order.
+- **§§20–32, 56–60A.** Stay, temporary order (45 days, one extension of 30), reports, examinations, arrest grounds and information orders. Duties last until performed to the holder of the office.
+- **§§33–41, 52–55.** Votes are weighed by value and number among those present and voting. Exactly three quarters suffices. Later payments and sales survive cancellation.
+- **§§61–70.** Late notice blocks the hearing. Each fact in §63(b) is separate, and time limits in (9) and (11) are computed. A discharge does not release guarantors or excepted debts.
+- **§§71–90.** Provable debts, set-off, priority classes, relation back, protected property and a second bankruptcy.
+- **§§91–102.** Incomplete execution, gifts within two and ten years, unregistered assignments right by right, preferences within three months, and protected dealings.
+- **§§103–171.** Vesting follows the trustee in office. A committee's consent covers one act. Disclaimer ends 28 days after a written demand. Money held over ten days and above the limit has consequences.
+- **§§172–211.** Forum, leave to appeal, 45 days for appeals from the receiver, partners, small cases, deceased debtors and unclaimed money.
+- **§§212–229.** The offences have the printed maximum terms and the three-year limit. The physical elements of each paragraph are one finding per act, since they restate the text. Status, period, mental element and defence are separate.
+- **Repealed headings.** §§31, 110, 117, 121, 145, 146, 153, 161, 180, 203 and 233 have no operative text and are listed as repealed.
+- **Left outside.** Forms, regulations, fees, index figures and rates, the tariff update formula, the bank named by the minister, and the general criminal and company law. Arithmetic of actual dividends and the split of a payment between principal and interest (§134(b)) are described but not computed. Court powers without conditions in the text (§§177, 181, 185–187, 190) are stated together for the court seised.
+
+## Questions for review
+
+1. **§216.** The opening words punish acts done after adjudication or a receiving order, yet many paragraphs concern acts up to a year before the petition. Dan hid an asset exactly a year before the petition. The draft requires the later order for the person and applies the paragraph's own period to the act (`offences`).
+2. **§35(g).** The table has no percentage for a proposal made from the fourth anniversary of the order until the fifth. The draft treats such a proposal as not covered unless the court set other rates (`composition-table`).
+3. **§78(1).** Is 25,630 the ceiling for each worker or for all workers together? The draft applies it to each worker (`provable-debts`).
+4. **§208.** An heir pays a debt in good faith after notice of the petition but before the administration order. The payment does not release the heir, although the act remains valid. The draft keeps the two results apart (`deceased-estate`).
+5. **§96.** Does a gift fall by the day of adjudication, or by the earlier start of bankruptcy under §84? For a gift two years and a day before adjudication the results may differ. The draft uses the day of adjudication (`transactions`).

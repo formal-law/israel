@@ -1,0 +1,8 @@
+define case1()
+  under "Forty five days and a month that ends in February" if חלפו_חודשים(@1,@20190131,@20190228)
+define case2()
+  under "Forty five days and a month that ends in February (2)" if not (חלפו_חודשים(@2,@20190131,@20190318))
+define case3()
+  under "Forty five days and a month that ends in February (3)" if not (חלפו_יותר_מ(@45,@20190131,@20190317))
+define case4()
+  under "Forty five days and a month that ends in February (4)" if חלפו_יותר_מ(@45,@20190131,@20190318)

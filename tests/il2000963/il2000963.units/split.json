@@ -1,0 +1,185 @@
+{
+  "parts": [
+    "calendar",
+    "base",
+    "petition",
+    "creditor",
+    "debtor",
+    "receiving",
+    "compos",
+    "adjud",
+    "control",
+    "discharge",
+    "claims",
+    "assets",
+    "trans",
+    "realize",
+    "dividend",
+    "trustee",
+    "court",
+    "estate",
+    "offence",
+    "proof"
+  ],
+  "assemblies": {
+    "calendar": {
+      "books": [
+        "calendar.law"
+      ],
+      "record": "calendar.cases.law",
+      "contract": "calendar.contract"
+    },
+    "base": {
+      "books": [
+        "base-deps.law",
+        "base.law"
+      ],
+      "record": "base.cases.law",
+      "contract": "base.contract"
+    },
+    "petition": {
+      "books": [
+        "petition-deps.law",
+        "petition.law"
+      ],
+      "record": "petition.cases.law",
+      "contract": "petition.contract"
+    },
+    "creditor": {
+      "books": [
+        "creditor-deps.law",
+        "creditor.law"
+      ],
+      "record": "creditor.cases.law",
+      "contract": "creditor.contract"
+    },
+    "debtor": {
+      "books": [
+        "debtor-deps.law",
+        "debtor.law"
+      ],
+      "record": "debtor.cases.law",
+      "contract": "debtor.contract"
+    },
+    "receiving": {
+      "books": [
+        "receiving-deps.law",
+        "receiving.law"
+      ],
+      "record": "receiving.cases.law",
+      "contract": "receiving.contract"
+    },
+    "compos": {
+      "books": [
+        "compos-deps.law",
+        "compos.law"
+      ],
+      "record": "compos.cases.law",
+      "contract": "compos.contract"
+    },
+    "adjud": {
+      "books": [
+        "adjud-deps.law",
+        "adjud.law"
+      ],
+      "record": "adjud.cases.law",
+      "contract": "adjud.contract"
+    },
+    "control": {
+      "books": [
+        "control-deps.law",
+        "control.law"
+      ],
+      "record": "control.cases.law",
+      "contract": "control.contract"
+    },
+    "discharge": {
+      "books": [
+        "discharge-deps.law",
+        "discharge.law"
+      ],
+      "record": "discharge.cases.law",
+      "contract": "discharge.contract"
+    },
+    "claims": {
+      "books": [
+        "claims-deps.law",
+        "claims.law"
+      ],
+      "record": "claims.cases.law",
+      "contract": "claims.contract"
+    },
+    "assets": {
+      "books": [
+        "assets-deps.law",
+        "assets.law"
+      ],
+      "record": "assets.cases.law",
+      "contract": "assets.contract"
+    },
+    "trans": {
+      "books": [
+        "trans-deps.law",
+        "trans.law"
+      ],
+      "record": "trans.cases.law",
+      "contract": "trans.contract"
+    },
+    "realize": {
+      "books": [
+        "realize-deps.law",
+        "realize.law"
+      ],
+      "record": "realize.cases.law",
+      "contract": "realize.contract"
+    },
+    "dividend": {
+      "books": [
+        "dividend-deps.law",
+        "dividend.law"
+      ],
+      "record": "dividend.cases.law",
+      "contract": "dividend.contract"
+    },
+    "trustee": {
+      "books": [
+        "trustee-deps.law",
+        "trustee.law"
+      ],
+      "record": "trustee.cases.law",
+      "contract": "trustee.contract"
+    },
+    "court": {
+      "books": [
+        "court-deps.law",
+        "court.law"
+      ],
+      "record": "court.cases.law",
+      "contract": "court.contract"
+    },
+    "estate": {
+      "books": [
+        "estate-deps.law",
+        "estate.law"
+      ],
+      "record": "estate.cases.law",
+      "contract": "estate.contract"
+    },
+    "offence": {
+      "books": [
+        "offence-deps.law",
+        "offence.law"
+      ],
+      "record": "offence.cases.law",
+      "contract": "offence.contract"
+    },
+    "proof": {
+      "books": [
+        "proof-deps.law",
+        "proof.law"
+      ],
+      "record": "proof.cases.law",
+      "contract": "proof.contract"
+    }
+  }
+}
