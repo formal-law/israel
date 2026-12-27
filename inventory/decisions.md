@@ -689,14 +689,14 @@ These targeted examples cannot estimate accuracy across the lawbook.
 | [Freedom of information, latest edition](../tests/il2000657/REVIEW.md) | 19 | 8 | 62 | 21 | 4 |
 | [Television accessibility, December edition](../tests/il2001226/REVIEW.md) | 20 | 5 | 56 | 18 | 5 |
 | [Tekuma rehabilitation](../tests/il2230735/REVIEW.md) | 26 | 2 | 60 | 16 | 3 |
-| [State education](../tests/il2000665/REVIEW.md) | 27 | 5 | 45 | 13 | 5 |
+| [State education](../tests/il2000665/REVIEW.md) | 27 | 5 | 45 | 13 | 4 |
 | [Defence export controls](../tests/il2000495/REVIEW.md) | 26 | 7 | 47 | 18 | 8 |
 | [Water metering](../tests/il2000980/REVIEW.md) | 18 | 1 | 43 | 10 | 3 |
 | [Wingate Institute](../tests/il2016295/REVIEW.md) | 24 | 1 | 53 | 15 | 4 |
 | [Reserve service](../tests/il2001396/REVIEW.md) | 29 | 8 | 64 | 30 | 7 |
 | [Veterinary surgeons](../tests/il2000523/REVIEW.md) | 36 | 0 | 63 | 24 | 7 |
 | [National priorities, 2013–14](../tests/il2001372/REVIEW.md) | 19 | 10 | 46 | 12 | 3 |
-| **Total** | **699** | **119** | **1602** | **527** | **176** |
+| **Total** | **699** | **119** | **1602** | **527** | **175** |
 
 For the five titles from water metering through national priorities, the editors
 replayed 126 runnable records unchanged. Of 91 initial differences, 74 cleared
@@ -717,7 +717,7 @@ contributed no answers.
   reached by the entire purchase answer different questions.
 
 For the five titles from freedom of information through defence export controls, editors replayed
-118 runnable records unchanged. Of 86 initial differences, 62 cleared and 24 persisted.
+118 runnable records unchanged. Of 86 initial differences, 63 cleared and 23 persisted.
 One new difference appeared. The 27 rejected submissions contributed no answers.
 
 * In freedom of information, two remaining differences involve missing evidence of the
@@ -729,8 +729,9 @@ One new difference appeared. The 27 rejected submissions contributed no answers.
 * The Tekuma examples ask whether a report remains overdue after late delivery and
   what can be inferred without evidence of the filer’s authority or the tax base.
 * In state education, registration by one parent and a declaration by that parent are
-  separate questions. Four differences concern interpretations. In the fifth, a textbook
-  record gave five years without excluding a shorter period for the same school.
+  separate questions. Four differences concern interpretations. An earlier difference
+  cleared on replay when five completed years of textbook use excluded a shorter
+  period for the same school. Another school could still have used the book for four years.
 * In defence export controls, the remaining differences include a record expecting
   opposite answers to the same question, missing evidence of the actor’s status,
   expired licences and the distinction between a payment regime and an actual surcharge.
