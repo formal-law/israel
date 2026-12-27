@@ -1,0 +1,2 @@
+define case1()
+  under "A new head delivers Dan's certificate to Rina, then to Dan, and sends the auditor a copy" if חייב_להעביר_העתק(@גלית,@ד1,@מיכל,@20240310) and not חייב_להעביר_העתק(@גלית,@ד1,@מיכל,@20240320)

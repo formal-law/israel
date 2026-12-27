@@ -33,6 +33,10 @@ Consolidation: https://he.wikisource.org/w/index.php?oldid=2934002 (CC BY-SA 4.0
 4. §2(b). A supervisor hands over a certificate five days after the transfer to the Civil Service Commission. The draft treats it as no performance (`certificate.facts`, fifth question).
 5. §3(b). The complainant objects a day before the Knesset report. The draft judges the objection on the day of the report (`reports.facts`, ninth question).
 
+## Certificate checks
+
+Both records use the years 2020 and 2024 from the dates and keep Dan’s and Rina’s complaints together. To stay within the engine limit, `certificate.facts` checks entitlement, delivery and transfer notice, and `certificate-copy.facts` checks the duty to send the auditor a copy before and after it is sent. All nine questions keep their expected answers.
+
 ## Blind sample
 
 A fresh same-provider model read the text and the rules without the tests or these notes. It wrote 12 runnable records, none rejected, with 33 questions. Two answers differed before the repair and none after it. A transfer recorded only as the supervisor's act did not count as a transfer to the receiving body under §2(b)–(c), and a complaint about acts in a body did not count as concerning that body under §2(d). Both are now derived. `transfer.facts` holds the regression. No lawyer reviewed it.
