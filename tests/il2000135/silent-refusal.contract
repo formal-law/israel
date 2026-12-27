@@ -1,0 +1,6 @@
+define case1()
+  under "After a refusal by silence a follow-up is due within 45 days of the twenty-first day" if not (מעקב_באיחור(@פסק4,@20260506))
+define case2()
+  under "After a refusal by silence a follow-up is due within 45 days of the twenty-first day (2)" if מעקב_באיחור(@פסק4,@20260507)
+define case3()
+  under "After a refusal by silence a follow-up is due within 45 days of the twenty-first day (3)" if not (מעקב_באיחור(@פסק5,@20260507))
