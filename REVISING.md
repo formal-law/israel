@@ -60,6 +60,11 @@ Keep the next pass through the drafts separate from this review of questions.
    Put two judgments in one proceeding or two items in one transfer. Give evidence for one
    item only. Add a later event and ask again about the earlier date. Check whether authority
    already existed when the person acted.
+   If a record supplies an exact length or amount, give an unrelated person a different
+   value and ask the first question again. Check whether the first measurement can now
+   take both values. For a single measurement, identify the object, act and unit before
+   requiring a unique value. Leave missing measurements open. The [two funds](tests/il2000601/directions.facts)
+   illustrate this with an offer interval in years and a redemption interval in months.
    When digits in a date encode the order of events within a day, renumber one earlier event from
    00 to 99 without changing its order relative to any other event. Ask at 50 on the anniversary.
    A calendar limit should give the same answer in both records. Explain whether the anniversary
