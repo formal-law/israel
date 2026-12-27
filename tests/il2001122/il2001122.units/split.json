@@ -24,6 +24,7 @@
   "assemblies": {
     "cp01": {
       "books": [
+        "cp01-deps.law",
         "cp01.law"
       ],
       "record": "cp01.cases.law",
@@ -38,6 +39,7 @@
     },
     "cp03": {
       "books": [
+        "cp03-deps.law",
         "cp03.law"
       ],
       "record": "cp03.cases.law",
@@ -45,6 +47,7 @@
     },
     "cp04": {
       "books": [
+        "cp04-deps.law",
         "cp04.law"
       ],
       "record": "cp04.cases.law",
@@ -52,6 +55,7 @@
     },
     "cp05": {
       "books": [
+        "cp05-deps.law",
         "cp05.law"
       ],
       "record": "cp05.cases.law",
@@ -59,6 +63,7 @@
     },
     "cp06": {
       "books": [
+        "cp06-deps.law",
         "cp06.law"
       ],
       "record": "cp06.cases.law",
@@ -66,6 +71,7 @@
     },
     "cp07": {
       "books": [
+        "cp07-deps.law",
         "cp07.law"
       ],
       "record": "cp07.cases.law",
@@ -80,6 +86,7 @@
     },
     "cp09": {
       "books": [
+        "cp09-deps.law",
         "cp09.law"
       ],
       "record": "cp09.cases.law",
@@ -87,6 +94,7 @@
     },
     "cp10": {
       "books": [
+        "cp10-deps.law",
         "cp10.law"
       ],
       "record": "cp10.cases.law",
@@ -94,6 +102,7 @@
     },
     "cp11": {
       "books": [
+        "cp11-deps.law",
         "cp11.law"
       ],
       "record": "cp11.cases.law",
@@ -108,6 +117,7 @@
     },
     "cp13": {
       "books": [
+        "cp13-deps.law",
         "cp13.law"
       ],
       "record": "cp13.cases.law",

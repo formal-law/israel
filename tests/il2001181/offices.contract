@@ -1,0 +1,6 @@
+define case1()
+  under "A signature and reimbursement are specific to each transaction" if חתימה_משותפת_וייצוג(@דן,@רן,@עסקה)
+define case2()
+  under "A signature and reimbursement are specific to each transaction (2)" if not חתימה_משותפת_וייצוג(@דן,@רן,@נפרדת)
+define case3()
+  under "A signature and reimbursement are specific to each transaction (3)" if נותר_להחזיר(@רן,@עסקה,@2024050101) and נותר_להחזיר(@רן,@עסקה,@2024050102) and not נותר_להחזיר(@רן,@עסקה,@2024050201)

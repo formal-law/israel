@@ -1,2 +1,8 @@
 define cpfood()
   under "cpfood" if ספמקוםמזון(@תיקאלף,@עבירהאלף,@ערכאהאלף) and not ספמקוםמזון(@תיקאלף,@עבירהאלף,@ערכאהבית) and not ספמקוםמזון(@תיקאלף,@עבירהבית,@ערכאהאלף) and ספ01שיווק(@תיקאלף,@עבירהבית,@ערכאהאלף)
+define cpFoodMove()
+  under "same listed count sold elsewhere in the second file" if ספמקוםמזון(@תיקבית,@עבירהאלף,@ערכאהבית) and not ספמקוםמזון(@תיקבית,@עבירהאלף,@ערכאהאלף)
+define cpFoodMaker()
+  under "residence of the complainant about this count applies to the producer" if ספמקוםייצור(@תיקאלף,@עבירהאלף,@יצרן,@ערכאהבית) and not ספמקוםייצור(@תיקאלף,@עבירהאלף,@משווק,@ערכאהבית) and not ספמקוםייצור(@תיקאלף,@עבירהאלף,@יצרן,@ערכאהאלף)
+define cpFoodJoinder()
+  under "local venue extends to the other charge only in the joined indictment" if ספמקוםמצורף(@תיקאלף,@עבירהבית,@משווק,@ערכאהאלף) and not ספמקוםמצורף(@תיקבית,@עבירהבית,@משווק,@ערכאהבית)

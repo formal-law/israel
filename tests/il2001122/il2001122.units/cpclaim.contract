@@ -1,2 +1,6 @@
 define cpclaim()
   under "cpclaim" if ספקובלנהמשולבת(@תיקאלף,@עבירהאלף,@צדאלף) and not ספקובלנהמשולבת(@תיקבית,@עבירהאלף,@צדאלף) and not ספקובלנהמשולבת(@תיקאלף,@עבירהבית,@צדאלף) and ספ05קובלנה(@תיקאלף,@עבירהבית,@צדאלף)
+define cpClaimConsent()
+  under "same count and officer but only one proposed complaint is authorized" if ספקובלנהמשולבת(@תיקבית,@עבירהאלף,@צדגימל) and not ספקובלנהמשולבת(@תיקבית,@עבירהאלף,@צדאלף)
+define cpClaimOfficial()
+  under "consent concerning one officer cannot be reused for another" if ספאישורממוקד(@תיקבית,@עבירהאלף,@צדגימל,@צדבית) and not ספאישורממוקד(@תיקבית,@עבירהאלף,@צדגימל,@צדאלף)

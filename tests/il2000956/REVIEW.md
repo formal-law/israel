@@ -1,13 +1,19 @@
-First reading of il2000956. The current consolidation follows the pinned CC BY-SA 4.0 mirror https://he.wikisource.org/w/index.php?oldid=2967259.
-Official https://fs.knesset.gov.il/15/law/15_lsr_300176.pdf
-Print https://olaw.org.il/laws/law-1721.pdf
-Earlier versions and separate amendment history remain open, including these earlier links
-6002 LawID 2001935 1933-12-31
-6002 LawID 2068756 1934-09-27
-6002 LawID 2069174 1939-08-10
-6002 LawID 2069300 1941-12-18
+# Merchandise marks
 
-Gazette pages checked: 1721 cover and rendered pp. 44 §1 and vote, 54 §8, 56 §§11–12. §12 covers software rental, patents and registrations outside this ordinance.
-Expected from text: noncitrus Jaffa barred except compliant product or special permit, owner consent specific to user and mark, denial appeal through day 30, export order expires at seven days unless timely case on those goods, unknown import origin notice leaves prohibition open.
-One snapshot per alleged act. Persons include groups. Mark denotes one particular inscription including modifiers, goods one lot, order one detention, file one proceeding and decision one committee disposition. Durations are elapsed from statutory trigger, calendar dates YYYYMMDD. Proof and historical usage are evidence inputs. Fines retain nominal printed units. Other laws and prior versions including repeals remain external.
-Changing < 7 to <= 7 failed expiry. Anniversary dates supplied per offence and first discovery by the prosecutor.
+This first approximation has author checks only. No lawyer reviewed it. The refrigerator safety example at `1a55bdb5` informed matching an inscription to its user and lot. Military rescue at the same revision informed separating legal entitlement from proof and a right to apply from the later decision.
+
+[Pinned consolidation](https://he.wikisource.org/w/index.php?oldid=2967259), CC BY-SA 4.0. Earlier work checked the cover of [Gazette 1721](https://olaw.org.il/laws/law-1721.pdf), p.44 §1 and vote, p.54 §8 and p.56 §§11–12 against the [official amendment](https://fs.knesset.gov.il/15/law/15_lsr_300176.pdf). Section 12 concerns other enactments. Amendment §§8 and 11 repeal only §6A on 1 January 2000. Its earlier substantive wording remains unknown. I retain the adjacent provisions across that date. Earlier history remains unresolved, including series 6002 LawIDs 2001935 (31 December 1933), 2068756 (27 September 1934), 2069174 (10 August 1939) and 2069300 (18 December 1941).
+
+## Scope
+
+* §§1–2 cover the Ordinance, goods, indirect descriptions, misleading presentation, alterations and the cumulative false-name test. People include groups. Each inscription includes its modifiers. §2A distinguishes noncitrus goods, compliant citrus products, special permits, stopping orders, six-month stays and export detention. An actual order triggers separate notice to each recipient. A timely live proceeding preserves detention only for the relevant goods. The older review reported that retaining the order on day seven without proceedings failed its expiry test.
+* §§3, 6–7 and 16 cover application, packaging, reliance on commercial documents, owner consent and its burden, selling and causing an offence. The protected citrus name defeats the ordinary lack-of-intent and §15 defences. Seller precautions, disclosure, the professional marker's exemption and costs, employee protection and independent proceedings remain distinct. Penalties use the printed nominal amounts.
+* §§6B–6D treat Jerusalem permission as specific to the holder, lot and wording. Lawful-use proof is separate. The three-member composition, exceptional purpose, hearing before cancellation, reasons, publication, individual notice and appeals are distinct. The thirty-day appeal window runs from first knowledge. §§4–5, 6A, 8–9 and 15A–15G have no operative text in the current consolidation.
+* §§10–12 distinguish evidence of shipment, principal liability for participation from Israel, search, delivery to the judge, confiscation and possible disposal or compensation. §13 bars proceedings after the earlier of three years from the offence and one year from first discovery by this prosecutor. The anniversary counts, using 28 February when 29 February is absent. §§14–15 cover import grounds, discretionary responses, settlement and historic good-faith usage with required clarification.
+
+Event lists use calendar dates. Matching same-day acts assume trigger before performance. Undated facts describe the act or decision under review, including office, judicial assessments, permit conditions and the evidence of a claimed defence. The rules do not determine prior law, other remedies, actual good faith, financial conversion or general customs procedure.
+
+## Questions for review
+
+* Under §2A(g)–(h), an application filed on the seventh day after detention could preserve it if expiry is at the close of that day. I retain the earlier elapsed-day reading requiring filing before seven days have elapsed. [Two lots](export.facts) contrast days six and seven. I read completion of timely proceedings as ending detention even before ordinary expiry.
+* Under §6C, a foreign cloth bears Jerusalem as an approved name and also claims it was made there. I permit only the authorised non-description. Treating the permit as covering any inscription on the lot would change [the origin claim](jerusalem.facts) and the proof question under §6B.

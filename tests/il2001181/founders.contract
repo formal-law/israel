@@ -1,0 +1,8 @@
+define case1()
+  under "Separate proposed histories while a founder survives" if ביטול_והעברת_נכסים_והכנסות_לפי_צוואה(@ראשון,@פיזור)
+define case2()
+  under "Separate proposed histories while a founder survives (2)" if not ביטול_והעברת_נכסים_והכנסות_לפי_צוואה(@ראשון,@אחרת)
+define case3()
+  under "Separate proposed histories while a founder survives (3)" if (ביטול_והעברת_נכסים_והכנסות_לפי_צוואה(@רביעי,@שם_הקרן) and not הסכמת_המייסדים_לשינוי(@רביעי)) or (not ביטול_והעברת_נכסים_והכנסות_לפי_צוואה(@רביעי,@שם_הקרן) and הסכמת_המייסדים_לשינוי(@רביעי))
+define case4()
+  under "Separate proposed histories while a founder survives (4)" if across some record (בוטלה_הקרן(@רביעי,@שם_הקרן,@2005010101)) and across some record (not (בוטלה_הקרן(@רביעי,@שם_הקרן,@2005010101)))
