@@ -1,0 +1,4 @@
+define case1()
+  under "A valid early filing takes effect at commencement" if תשלום_למפרע_טרם_הושלם(@מיה,@עמית,@20240505) and not תשלום_למפרע_טרם_הושלם(@מיה,@עמית,@20240504)
+define case2()
+  under "Full payment for this award precedes the filing" if בקשת_מעבר_הוגשה_במועד(@טל,@ניר,@20240801) and not תשלום_למפרע_טרם_הושלם(@טל,@ניר,@20240801)
