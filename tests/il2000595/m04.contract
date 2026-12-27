@@ -1,0 +1,8 @@
+define case1()
+  under "Only the officer commanding the soldier may hear a disciplinary traffic charge" if מוסמך_צבד(@תיק,@גיל,@נהיגה,@יעל)
+define case2()
+  under "Only the officer commanding the soldier may hear a disciplinary traffic charge (2)" if across some record (מוסמך_צבד(@תיק,@גיל,@נהיגה,@דן)) and across some record (not (מוסמך_צבד(@תיק,@גיל,@נהיגה,@דן)))
+define case3()
+  under "Only the officer commanding the soldier may hear a disciplinary traffic charge (3)" if (מוסמך_צבד(@תיק,@גיל,@נהיגה,@דן) and רמטכל_הסמיך_לעבירה_צבד(@תיק,@דן,@נהיגה)) or not רמטכל_הסמיך_לעבירה_צבד(@תיק,@דן,@נהיגה)
+define case4()
+  under "Only the officer commanding the soldier may hear a disciplinary traffic charge (4)" if not (תעבורה_צבד(@נהיגה_בחובה))

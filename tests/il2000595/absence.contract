@@ -1,0 +1,6 @@
+define case1()
+  under "Eighteen months of absence raise the intent presumption for this soldier and this absence only" if עריקה_בגדר_סמכות_משולבת(@גיל,@נטישה,@20250801)
+define case2()
+  under "Eighteen months of absence raise the intent presumption for this soldier and this absence only (2)" if not (עריקה_בגדר_סמכות_משולבת(@גיל,@נטישה2,@20250801))
+define case3()
+  under "Eighteen months of absence raise the intent presumption for this soldier and this absence only (3)" if not (עריקה_בגדר_סמכות_משולבת(@יעל,@נטישה,@20250801))

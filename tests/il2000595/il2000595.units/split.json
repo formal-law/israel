@@ -39,6 +39,7 @@
     },
     "m03": {
       "books": [
+        "m03-deps.law",
         "m03.law"
       ],
       "record": "m03.cases.law",
@@ -46,6 +47,7 @@
     },
     "m04": {
       "books": [
+        "m04-deps.law",
         "m04.law"
       ],
       "record": "m04.cases.law",
@@ -53,6 +55,7 @@
     },
     "m05": {
       "books": [
+        "m05-deps.law",
         "m05.law"
       ],
       "record": "m05.cases.law",
@@ -88,6 +91,7 @@
     },
     "m10": {
       "books": [
+        "m10-deps.law",
         "m10.law"
       ],
       "record": "m10.cases.law",
@@ -95,6 +99,7 @@
     },
     "m11": {
       "books": [
+        "m11-deps.law",
         "m11.law"
       ],
       "record": "m11.cases.law",
@@ -102,6 +107,7 @@
     },
     "m12": {
       "books": [
+        "m12-deps.law",
         "m12.law"
       ],
       "record": "m12.cases.law",
@@ -109,6 +115,7 @@
     },
     "m13": {
       "books": [
+        "m13-deps.law",
         "m13.law"
       ],
       "record": "m13.cases.law",
@@ -123,6 +130,7 @@
     },
     "m15": {
       "books": [
+        "m15-deps.law",
         "m15.law"
       ],
       "record": "m15.cases.law",
@@ -130,6 +138,7 @@
     },
     "m16": {
       "books": [
+        "m16-deps.law",
         "m16.law"
       ],
       "record": "m16.cases.law",

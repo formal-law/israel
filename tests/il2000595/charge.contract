@@ -1,0 +1,6 @@
+define case1()
+  under "The desertion example fits the soldier charged with desertion, and no one else and no other act" if דוגמת_עריקה_בסמכות_משולבת(@גיל,@נטישה,@כתב,@20250801)
+define case2()
+  under "The desertion example fits the soldier charged with desertion, and no one else and no other act (2)" if not (דוגמת_עריקה_בסמכות_משולבת(@דן,@נטישה,@כתב,@20250801))
+define case3()
+  under "The desertion example fits the soldier charged with desertion, and no one else and no other act (3)" if not (דוגמת_עריקה_בסמכות_משולבת(@גיל,@היעדרות,@כתב,@20250801))

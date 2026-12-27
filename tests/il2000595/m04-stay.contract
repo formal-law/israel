@@ -1,0 +1,6 @@
+define case1()
+  under "The chief advocate's objection runs from knowledge, and the stay for review lasts seven or four days" if ערר_ראשי_צבד(@תיק4,@עדי,@20240317)
+define case2()
+  under "The chief advocate's objection runs from knowledge, and the stay for review lasts seven or four days (2)" if עיכוב_לבירור_צבד(@תיק,@גיל,@אורי,@20240308)
+define case3()
+  under "The chief advocate's objection runs from knowledge, and the stay for review lasts seven or four days (3)" if not (עיכוב_לבירור_צבד(@תיק,@גיל,@שיר,@20240308))

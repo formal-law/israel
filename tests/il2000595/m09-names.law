@@ -1,0 +1,30 @@
+# Written by tools/cases.py from m09-names.facts. Change that file.
+סוג אדם_משותף = יעל, דן, נועה, גיל, קטין1, קטין2, חשוד1, חשוד2
+סוג הליך_משותף = תיק1, תיק2
+סוג יום_משותף = 20260101
+סוג כמות_צבט = 17, 18
+סוג מושב_צבט = 0
+סוג מעשה_משותף = ירי, כתבה
+
+# Dates in play
+
+# The name of a soldier suspected in an operation stays secret after the case is closed or ends in acquittal
+כן מבצעי_צבט(יעל,תיק1,ירי)
+כן הוחלט_לסגור_צבט(יעל,תיק1,ירי)
+כן מבצעי_צבט(דן,תיק1,ירי)
+כן אישום_צבט(דן,תיק1,ירי)
+כן חלוט_צבט(דן,תיק1,ירי)
+כן מבצעי_צבט(נועה,תיק1,ירי)
+כן אישום_צבט(נועה,תיק1,ירי)
+
+# A minor who testifies in a sexual offence case, and one in another case
+כן זיהוי_צבט(גיל,קטין1,תיק2,כתבה)
+כן גיל_צבט(קטין1,תיק2,כתבה,17)
+כן נוגע_לעבירת_מין_צבט(קטין1,תיק2)
+כן זיהוי_צבט(גיל,קטין2,תיק2,כתבה)
+כן גיל_צבט(קטין2,תיק2,כתבה,17)
+
+# An order protecting the inquiry lapses with the indictment unless the court said otherwise
+כן צו_צבט(חשוד1,תיק2,כתבה)
+כן צו_צבט(חשוד2,תיק2,כתבה)
+כן אישום_צבט(חשוד2,תיק2,כתבה)

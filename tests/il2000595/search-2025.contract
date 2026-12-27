@@ -1,0 +1,6 @@
+define case1()
+  under "Earlier chapter record" if חיפוש_מאושר_בעדים_משולב(@גיל_משותף,@ראשון_משותף,@20260630)
+define case2()
+  under "Earlier chapter record (2)" if עילה_מאושרת_צבז(@גיל_משותף,@שני_משותף,@20260630) and not חיפוש_מאושר_בעדים_משולב(@גיל_משותף,@שני_משותף,@20260630)
+define case3()
+  under "Earlier chapter record (3)" if not חיפוש_מאושר_בעדים_משולב(@גיל_משותף,@ראשון_משותף,@20260701)

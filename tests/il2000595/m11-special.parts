@@ -1,0 +1,3 @@
+book il2000595.units/m11-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000595.units/m11.law lexicon ../../../hereby/lexicons/he.txt
+record m11-special.law lexicon ../../../hereby/lexicons/he.txt
