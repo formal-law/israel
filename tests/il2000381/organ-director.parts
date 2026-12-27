@@ -1,0 +1,3 @@
+book il2000381.units/organ-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000381.units/organ.law lexicon ../../../hereby/lexicons/he.txt
+record organ-director.law lexicon ../../../hereby/lexicons/he.txt

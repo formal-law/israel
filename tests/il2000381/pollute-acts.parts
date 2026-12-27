@@ -1,0 +1,3 @@
+book il2000381.units/pollute-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000381.units/pollute.law lexicon ../../../hereby/lexicons/he.txt
+record pollute-acts.law lexicon ../../../hereby/lexicons/he.txt

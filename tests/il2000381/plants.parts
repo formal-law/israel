@@ -1,0 +1,3 @@
+book il2000381.units/plants-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000381.units/plants.law lexicon ../../../hereby/lexicons/he.txt
+record plants.law lexicon ../../../hereby/lexicons/he.txt

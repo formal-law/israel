@@ -1,0 +1,3 @@
+book il2000381.units/ration-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000381.units/ration.law lexicon ../../../hereby/lexicons/he.txt
+record ration.law lexicon ../../../hereby/lexicons/he.txt

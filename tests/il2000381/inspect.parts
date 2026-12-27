@@ -1,0 +1,3 @@
+book il2000381.units/inspect-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000381.units/inspect.law lexicon ../../../hereby/lexicons/he.txt
+record inspect.law lexicon ../../../hereby/lexicons/he.txt

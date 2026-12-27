@@ -1,0 +1,194 @@
+{
+  "parts": [
+    "cal",
+    "base",
+    "protect",
+    "pollute",
+    "pollcrime",
+    "licence",
+    "supply",
+    "ration",
+    "inject",
+    "plants",
+    "collect",
+    "planning",
+    "build",
+    "compense",
+    "tariff",
+    "organ",
+    "court",
+    "sanction",
+    "sanctpay",
+    "inspect",
+    "final"
+  ],
+  "assemblies": {
+    "cal": {
+      "books": [
+        "cal.law"
+      ],
+      "record": "cal.cases.law",
+      "contract": "cal.contract"
+    },
+    "base": {
+      "books": [
+        "base-deps.law",
+        "base.law"
+      ],
+      "record": "base.cases.law",
+      "contract": "base.contract"
+    },
+    "protect": {
+      "books": [
+        "protect-deps.law",
+        "protect.law"
+      ],
+      "record": "protect.cases.law",
+      "contract": "protect.contract"
+    },
+    "pollute": {
+      "books": [
+        "pollute-deps.law",
+        "pollute.law"
+      ],
+      "record": "pollute.cases.law",
+      "contract": "pollute.contract"
+    },
+    "pollcrime": {
+      "books": [
+        "pollcrime-deps.law",
+        "pollcrime.law"
+      ],
+      "record": "pollcrime.cases.law",
+      "contract": "pollcrime.contract"
+    },
+    "licence": {
+      "books": [
+        "licence-deps.law",
+        "licence.law"
+      ],
+      "record": "licence.cases.law",
+      "contract": "licence.contract"
+    },
+    "supply": {
+      "books": [
+        "supply-deps.law",
+        "supply.law"
+      ],
+      "record": "supply.cases.law",
+      "contract": "supply.contract"
+    },
+    "ration": {
+      "books": [
+        "ration-deps.law",
+        "ration.law"
+      ],
+      "record": "ration.cases.law",
+      "contract": "ration.contract"
+    },
+    "inject": {
+      "books": [
+        "inject-deps.law",
+        "inject.law"
+      ],
+      "record": "inject.cases.law",
+      "contract": "inject.contract"
+    },
+    "plants": {
+      "books": [
+        "plants-deps.law",
+        "plants.law"
+      ],
+      "record": "plants.cases.law",
+      "contract": "plants.contract"
+    },
+    "collect": {
+      "books": [
+        "collect-deps.law",
+        "collect.law"
+      ],
+      "record": "collect.cases.law",
+      "contract": "collect.contract"
+    },
+    "planning": {
+      "books": [
+        "planning-deps.law",
+        "planning.law"
+      ],
+      "record": "planning.cases.law",
+      "contract": "planning.contract"
+    },
+    "build": {
+      "books": [
+        "build-deps.law",
+        "build.law"
+      ],
+      "record": "build.cases.law",
+      "contract": "build.contract"
+    },
+    "compense": {
+      "books": [
+        "compense-deps.law",
+        "compense.law"
+      ],
+      "record": "compense.cases.law",
+      "contract": "compense.contract"
+    },
+    "tariff": {
+      "books": [
+        "tariff-deps.law",
+        "tariff.law"
+      ],
+      "record": "tariff.cases.law",
+      "contract": "tariff.contract"
+    },
+    "organ": {
+      "books": [
+        "organ-deps.law",
+        "organ.law"
+      ],
+      "record": "organ.cases.law",
+      "contract": "organ.contract"
+    },
+    "court": {
+      "books": [
+        "court-deps.law",
+        "court.law"
+      ],
+      "record": "court.cases.law",
+      "contract": "court.contract"
+    },
+    "sanction": {
+      "books": [
+        "sanction-deps.law",
+        "sanction.law"
+      ],
+      "record": "sanction.cases.law",
+      "contract": "sanction.contract"
+    },
+    "sanctpay": {
+      "books": [
+        "sanctpay-deps.law",
+        "sanctpay.law"
+      ],
+      "record": "sanctpay.cases.law",
+      "contract": "sanctpay.contract"
+    },
+    "inspect": {
+      "books": [
+        "inspect-deps.law",
+        "inspect.law"
+      ],
+      "record": "inspect.cases.law",
+      "contract": "inspect.contract"
+    },
+    "final": {
+      "books": [
+        "final-deps.law",
+        "final.law"
+      ],
+      "record": "final.cases.law",
+      "contract": "final.contract"
+    }
+  }
+}
