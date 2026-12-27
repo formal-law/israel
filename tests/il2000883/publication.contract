@@ -1,0 +1,4 @@
+define case1()
+  under "Publication ends after two years for a person and four for a company" if הפרסום_נמשך(@הפרה2,@20280331) and not הפרסום_נמשך(@הפרה2,@20280401)
+define case2()
+  under "Publication ends after two years for a person and four for a company (2)" if הפרסום_נמשך(@הפרה3,@20280401)

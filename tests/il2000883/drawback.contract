@@ -1,0 +1,8 @@
+define case1()
+  under "A tourist's car loses drawback in steps" if הישבון_תייר(@תום,@רכב,@90) and not הישבון_תייר(@תום,@רכב,@60)
+define case2()
+  under "A tourist's car loses drawback in steps (2)" if מדרגת_תייר(@20240110,@20260111,@60) and not מדרגת_תייר(@20240110,@20260111,@90)
+define case3()
+  under "A tourist's car loses drawback in steps (3)" if מדרגת_תייר(@20240110,@20250110,@100) and מדרגת_תייר(@20240110,@20250111,@90)
+define case4()
+  under "A tourist's car loses drawback in steps (4)" if not (מדרגת_תייר(@20240110,@20261011,@20))

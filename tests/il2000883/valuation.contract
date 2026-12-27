@@ -1,0 +1,8 @@
+define case1()
+  under "The transaction value adds listed costs and leaves out buying commission" if ערך_למכס(@סחורה1,@1100)
+define case2()
+  under "The transaction value adds listed costs and leaves out buying commission (2)" if not (ערך_למכס(@סחורה1,@1000))
+define case3()
+  under "Relations matter only when they moved the price" if יחסים_מיוחדים(@סחורה2) and not עסקה_כשרה(@סחורה2)
+define case4()
+  under "Relations matter only when they moved the price (2)" if ערך_למכס(@סחורה2,@1200) and not ערך_למכס(@סחורה2,@1300)

@@ -1,0 +1,8 @@
+define case1()
+  under "Release may be cancelled only before delivery and on a reasonable basis" if ניתנה_התרה(@משלוח,@צריכה_בארץ,@20260111) and not ניתנה_התרה(@משלוח,@ייצוא,@20260111)
+define case2()
+  under "Release may be cancelled only before delivery and on a reasonable basis (2)" if across some record (רשאי_לבטל_התרה(@הצהרה,@משלוח,@20260111)) and across some record (not (רשאי_לבטל_התרה(@הצהרה,@משלוח,@20260111)))
+define case3()
+  under "Release may be cancelled only before delivery and on a reasonable basis (3)" if רשאי_לבטל_התרה(@הצהרה,@משלוח,@20260112)
+define case4()
+  under "Release may be cancelled only before delivery and on a reasonable basis (4)" if not (רשאי_לבטל_התרה(@הצהרה,@משלוח,@20260113))

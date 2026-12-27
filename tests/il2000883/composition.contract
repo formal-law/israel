@@ -1,0 +1,6 @@
+define case1()
+  under "A paid composition ends proceedings and does not reach an importer's false declaration" if חסום_הליך_לאחר_כופר(@גיל,@נגיעה_בטובין,@ארגז,@20260201)
+define case2()
+  under "A paid composition ends proceedings and does not reach an importer's false declaration (2)" if not (ניתן_לכפר(@דנה,@השתמטות_או_מסמך_כוזב,@משלוח))
+define case3()
+  under "Information leaves the authority only on a listed ground" if גילוי_אסור(@פקידה,@ידיעה1,@20260110) and not גילוי_אסור(@פקידה,@ידיעה2,@20260110)

@@ -1,0 +1,2 @@
+define case1()
+  under "Books are produced for other goods of the last five years" if חייב_להמציא_פנקסים(@רמי,@קודמים,@20260112) and not חייב_להמציא_פנקסים(@רמי,@ישנים,@20260112)

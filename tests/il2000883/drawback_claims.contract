@@ -1,0 +1,6 @@
+define case1()
+  under "Full drawback needs export within six months and a claim within three months of loading" if הישבון_מלא(@סחורה1) and not הישבון_מלא(@סחורה2)
+define case2()
+  under "Full drawback needs export within six months and a claim within three months of loading (2)" if not (זכאי_לתשלום_הישבון(@דנה,@סחורה1,@20261010))
+define case3()
+  under "A fine for breach of the drawback regulations takes the higher amount" if קנס_הישבון(@אורי,@1200) and not קנס_הישבון(@אורי,@1000)

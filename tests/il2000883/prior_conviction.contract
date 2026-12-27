@@ -1,0 +1,2 @@
+define case1()
+  under "A conviction within five years opens imprisonment where the penalty was money" if מאסר_בשל_הרשעה_קודמת(@אורי,@20260110) and not מאסר_בשל_הרשעה_קודמת(@נגה,@20260110)

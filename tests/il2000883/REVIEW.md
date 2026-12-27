@@ -1,17 +1,44 @@
-# Customs Ordinance
-Gazette pages checked: issue 3510 cover, p350 adoption, p362 §23 in rendered scan and p369 §§36–37 in text at https://olaw.org.il/laws/law-3510.pdf . Apply chapter VI after six months from publication on 31 March 2026, hence 30 September 2026. Earlier publication gap LawTypeID 6002 LawID 2001799 binding 47911, new version series 6072 issue 3 p39 of 29 July 1957. Historical reconstruction of that publication and the intervening amendments remains separate. The nonoperative bilingual glossary following signatures is outside the statutory text.
+# Review notes: Customs Ordinance [New Version] (il2000883)
 
-Corrected the pinned §1 collapse of import and export into one definition against amendment 28, §1(1), rendered p256 https://olaw.org.il/laws/law-2702.pdf and https://fs.knesset.gov.il/20/law/20_lsr_491910.pdf . Retain the actual wording at §§87 and 116 without editorial suggestions.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-Expected before coding
-* Only the same licensed issuer, guarantee, rights claimant and detained lot count. Bank guarantees survive both sides of the September change. Personal use excludes the intellectual property hold. Standards review can still delay release.
-* Test ship and flight manifest cutoffs, missing supporting evidence, the 45-day limit, transit exceptions, private warehouse ownership, shortage multipliers and tourist drawback steps. A separate declaration or a license at a different warehouse must not suffice.
-* Try omitted notice, repeated infringement with wrong provision and amount, electronic service, and multiple schedule rates.
+## Sources
 
-https://fs.knesset.gov.il/25/law/25_lsr_12846788.pdf
+- [Pinned mirror](https://he.wikisource.org/w/index.php?oldid=3108010), CC BY-SA 4.0, as amended through amendment 31. Chapter VI of that amendment (other guarantors) begins on 30 September 2026, six months after 31 March 2026 (`update.he.txt`).
+- [Issue 3510](https://olaw.org.il/laws/law-3510.pdf): cover, page 350 (adoption), page 362 (section 23), page 369 (sections 36–37).
+- [Amendment 28, section 1(1), page 256](https://olaw.org.il/laws/law-2702.pdf), also on the [Knesset site](https://fs.knesset.gov.il/20/law/20_lsr_491910.pdf). It corrects the mirror's merger of import and export into one definition in section 1. Sections 87 and 116 keep their wording.
+- [Additional Knesset publication](https://fs.knesset.gov.il/25/law/25_lsr_12846788.pdf).
+- The new version began in series 6072, issue 3, page 39, 29 July 1957. The Knesset record has an earlier gap (LawTypeID 6002, LawID 2001799, binding 47911). Earlier wording is not reconstructed. The bilingual glossary is outside the text and has no operation.
 
-[Pinned mirror](https://he.wikisource.org/w/index.php?oldid=3108010), CC BY-SA 4.0. Current first reading only.
+## How to supply records
 
-The unit of goods is one consignment line or a separately identified package. The vehicle, warehouse, declaration, security, document and act retain their own identities. Parties may be owners, agents, guarantors, recipients, rights holders, officers or licensees. Read one customs journey per vehicle, one license period per warehouse and one current declaration per purpose for each consignment, with prior events named explicitly. The guarantor issues the specific instrument deposited by the rights holder against that lot. Count periods from the statutory trigger indicated, using elapsed statutory workdays where specified and calendar months to the relevant anniversary. Extensions beyond the initial IP hold and suit periods require special reasons. Separate clocks use their own evidence. Authorization, regulatory constraints, agreements, appraisal adjustments, classification, objective valuation evidence, indexed tariffs, annual aggregates, prevailing interest and judicial findings are external. Use consistent exact monetary units in each computation, observing legacy pound denominations. Percentage tests exercise exact integral results. Schedule sums precede annual updates. The repeat rule requires the same substantive provision on two distinct acts. The schedule control-transfer rule addresses the interest holder as named in row 5 despite §223ב(h) naming the licensee.
+- An act of the customs authority is a decision with one kind, one subject, a giver and a day (`נתן_החלטה`, `סוגה`, `לגבי`). It counts only if the giver held the power that day.
+- Closed facts are treated as false when absent. Complete the record before relying on a "no". Judgments such as reasonable suspicion, intent and reasonable cause are open and leave the answer open when absent.
+- One consignment, package or vessel is one item. Keep each file small.
+- Hours before arrival are whole hours. Working days are not derived: record the last working day of each count (`יום_אחרון`, `יום_עסקים_שלישי`).
+- Record payment once with `שולם_מכס`, and zero duty as `סכום_המכס` 0: unpaid duty blocks release.
+- Duty amounts, tax differences, price additions and daily rates are measured outside these rules. Pounds, new shekels and fines fixed by section 61 of the Penal Law are not converted.
+- Record a tax difference of 0 when there is none. Percentages yield only whole amounts.
 
-All 24 contract cases passed. Substituting a different issuer for the same security in §200א failed WrongIssuer in a temporary verification. Coverage is a first reading with delegated rules and some cumulative documentary and procedural requirements represented by compound evidence.
+## Reading by section
+
+- 1–13: ownership, ports, delegated power, working hours.
+- 14–39: control begins on import (section 144) and ends on delivery or export. Security, luggage and post.
+- 40–67: prohibitions and transit, ships and unloading, manifests, declarations and release. A late declaration does not cure a missed deadline.
+- 68–99: annual licences, stored goods, shortage, sale.
+- 100–123: export, clearance, ship stores.
+- 123א–155: who pays, when, at which day's rate, valuation in the statutory order, refunds, payment under protest.
+- 156–162ג: drawback, including the tourist's five steps.
+- 163–206: coasting, agents, searches, seizure, holds for rights holders, forfeiture.
+- 207–223: offences and maximum penalties. 223א–223יח and the Schedule: administrative amounts, procedure and publication.
+- 224–241: proceedings, burden, electronic delivery, composition, secrecy, reportable opinions and positions.
+
+The content of regulations is not modelled.
+
+## Questions for review
+
+1. **Section 200א(ג), (ז).** A licensed credit provider's guarantee is lodged on 29 September 2026 and the hold continues the next day. Does it become valid then, or must it be lodged again? The draft looks at the day of lodging. `rights_hold.facts` shows both days.
+2. **Section 70(ג).** A licence is first granted in June and its fee is paid before the grant. Does the 1 January date defeat it? The draft accepts payment up to the day of grant. An existing licence paid on 2 January has expired. `warehouses.facts` shows the existing licence.
+3. **Section 190(א).** Goods are seized on 31 January. Does the month end on 28 February or run into March? The draft ends it on 28 February. `seizure.facts` shows 28 February and 1 March.
+4. **Section 223ו(ב).** A second breach occurs within two years of the first, but before any sanction was imposed for the first. Is it a repeat? The draft requires the earlier sanction to exist on the day of the second breach. `administrative_repeat.facts` shows a sanction imposed in between.
+5. **Schedule row 5 and section 223ב(ח).** The section speaks of a warehouse licensee, while the row names a holder of means of control who transfers them. Who pays the 40,000? The draft sets the amount for whoever is recorded as the violator. `administrative_amounts.facts` shows the amount.

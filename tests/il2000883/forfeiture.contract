@@ -1,0 +1,8 @@
+define case1()
+  under "Two hundred and fifty tons divide forfeiture from a fine" if כלי_מחולט(@סירה) and not כלי_מחולט(@אנייה)
+define case2()
+  under "Two hundred and fifty tons divide forfeiture from a fine (2)" if תקרת_קנס_אנייה(@אנייה,@2400000) and not תקרת_קנס_אנייה(@אנייה,@2260000)
+define case3()
+  under "Smuggling requires an intent and carries the packing with it" if מחולט(@שעונים) and מחולט(@ארגז)
+define case4()
+  under "Smuggling requires an intent and carries the packing with it (2)" if across some record (טובין_לחילוט(@כובעים)) and across some record (not (טובין_לחילוט(@כובעים)))

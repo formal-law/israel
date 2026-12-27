@@ -1,0 +1,6 @@
+define case1()
+  under "A claimant told to sue loses the goods after two months without a suit" if not (מוחרם(@מצלמות,@20260501))
+define case2()
+  under "A claimant told to sue loses the goods after two months without a suit (2)" if מוחרם(@מצלמות,@20260502)
+define case3()
+  under "A claimant told to sue loses the goods after two months without a suit (3)" if not (חייבים_להחזיר_לתובע(@מצלמות,@20260511))
