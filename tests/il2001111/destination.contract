@@ -1,0 +1,2 @@
+define case1()
+  under "The Defence Minister identifies one place on one day" if עזיבה(@דן,@19481001) and not עזיבה(@דן,@19481002)

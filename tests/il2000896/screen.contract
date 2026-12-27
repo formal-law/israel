@@ -1,0 +1,6 @@
+define case1()
+  under "A contrary finding and a sample before the act each defeat the presumption" if חזקה(@גל,@ראשונה,@251,@60) and not חזקה(@טל,@שנייה,@251,@60) and not חזקה(@רות,@שלישית,@251,@60)
+define case2()
+  under "A contrary finding and a sample before the act each defeat the presumption (2)" if not (בשלוש_שעות(@שלישית))
+define case3()
+  under "A second officer learns of the positive result before the demand" if דרישת_דם_או_שתן(@נועם,@חן,@בדיקה) and דרישת_דם_או_שתן(@דן,@חן,@בדיקה)

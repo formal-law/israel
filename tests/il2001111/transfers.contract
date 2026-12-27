@@ -1,0 +1,4 @@
+define case1()
+  under "A gift before the donor became absent and a transfer to move property abroad for an absentee" if נפקד_עד(@דן,@19480601) and not העברה_בטלה_והקניה(@דן,@גל,@מכונית,@מתנה,@19480501)
+define case2()
+  under "A gift before the donor became absent and a transfer to move property abroad for an absentee (2)" if העברה_בטלה_והקניה(@גל,@דן,@זהב,@הברחה,@19480501) and not מוקנה(@זהב,@19480601) and מוקנה(@זהב,@19510101)

@@ -1,0 +1,4 @@
+define case1()
+  under "The officer and court each hear the operator before deciding" if פסילת_חובה_לתשעים(@חן,@עבירה,@20260103) and not פסילת_חובה_לתשעים(@חן,@עבירה,@20260101)
+define case2()
+  under "The officer and court each hear the operator before deciding (2)" if חובת_פסילה_עד_פסק(@טל,@עבירה,@20260105) and not חובת_פסילה_עד_פסק(@טל,@עבירה,@20260103)

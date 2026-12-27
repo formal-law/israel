@@ -1,0 +1,8 @@
+define case1()
+  under "Distinct certificates for a person and a property with rebuttal of the first only" if not (נפקד_עד(@דן,@19510101) or נכס_נפקד_גם_ללא_זיהוי(@שדה,@19510101))
+define case2()
+  under "Distinct certificates for a person and a property with rebuttal of the first only (2)" if נפקד_עד(@דן,@19520101) and not נפקד_עד(@דן,@19530101)
+define case3()
+  under "Distinct certificates for a person and a property with rebuttal of the first only (3)" if מוקנה(@שדה,@19520101) and נכס_נפקד_גם_ללא_זיהוי(@שדה,@19530101)
+define case4()
+  under "Distinct certificates for a person and a property with rebuttal of the first only (4)" if not (נכס_נפקד(@דן,@שדה,@19520101))

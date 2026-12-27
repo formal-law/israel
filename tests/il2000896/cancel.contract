@@ -1,0 +1,8 @@
+define case1()
+  under "A hearing on one request and two cancellations with different evidence" if חובת_ביטול_שיפוטי(@מסמך,@20260104) and not הליך_ביטול(@מסמך,@20260102)
+define case2()
+  under "A hearing on one request and two cancellations with different evidence (2)" if not להודיע_לרשות_על_הביטול(@מסמך,@20260105) and not הודעה_פעילה(@מסמך,@20260105)
+define case3()
+  under "A hearing on one request and two cancellations with different evidence (3)" if across some record (להודיע_לרשות_על_הביטול(@אחר,@20260105)) and across some record (not (להודיע_לרשות_על_הביטול(@אחר,@20260105)))
+define case4()
+  under "A hearing on one request and two cancellations with different evidence (4)" if (להודיע_לרשות_על_הביטול(@אחר,@20260105) and ביטל_קצין_את_ההודעה(@אחר,@20260105)) or (not להודיע_לרשות_על_הביטול(@אחר,@20260105) and not ביטל_קצין_את_ההודעה(@אחר,@20260105))

@@ -1,0 +1,4 @@
+define case1()
+  under "New ownership after release and a separate lawful acquisition in Israel" if נכס_נפקד(@דן,@דירה,@19550101) and נכס_נפקד_ברגע(@דן,@דירה,@1955010101)
+define case2()
+  under "New ownership after release and a separate lawful acquisition in Israel (2)" if not (נכס_נפקד(@גל,@חנות,@19550101))

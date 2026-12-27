@@ -1,0 +1,8 @@
+define case1()
+  under "Repairs on opposite sides of vesting and a lease granted after delivery became due" if not (בטלות(@גל,@דירה,@גג,@19520101) or עבירה_חמורה(@גל,@דירה,@גג,@19520101))
+define case2()
+  under "Repairs on opposite sides of vesting and a lease granted after delivery became due (2)" if בטלות(@גל,@דירה,@רצפה,@19530101) and עבירה_חמורה(@גל,@דירה,@רצפה,@19530101)
+define case3()
+  under "Repairs on opposite sides of vesting and a lease granted after delivery became due (3)" if not (בטלות(@גל,@דירה,@רצפה,@19510101))
+define case4()
+  under "Repairs on opposite sides of vesting and a lease granted after delivery became due (4)" if חייב_למסור(@גל,@דן,@דירה,@1952010101) and not חייב_למסור(@גל,@דן,@דירה,@1952010102) and מוגן_בדמי_חוזה_לאחר_הפחתה(@גל,@דירה,@19520101)

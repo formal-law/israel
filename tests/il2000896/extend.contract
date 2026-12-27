@@ -1,0 +1,4 @@
+define case1()
+  under "Distinct periods and a timely extension to judgment" if פסילה_קיימת(@איתמר,@ראשון,@אחת,@20260304) and not פסילה_קיימת(@איתמר,@ראשון,@אחת,@20260305)
+define case2()
+  under "Distinct periods and a timely extension to judgment (2)" if פסילה_קיימת(@גל,@שני,@שתיים,@20260303) and not פסילה_קיימת(@גל,@שני,@שתיים,@20260304) and not פסילה_קיימת(@גל,@שני,@שתיים,@20260305)

@@ -1,0 +1,6 @@
+define case1()
+  under "A missing term cannot defeat the maximum counted from licence delivery" if צו_פעיל(@ראשון,@20260103)
+define case2()
+  under "A missing term cannot defeat the maximum counted from licence delivery (2)" if across some record (צו_פעיל(@ראשון,@20260502)) and across some record (not (צו_פעיל(@ראשון,@20260502)))
+define case3()
+  under "A missing term cannot defeat the maximum counted from licence delivery (3)" if not צו_פעיל(@ראשון,@20260503) and החזרה(@רות,@ראשון,@20260503)

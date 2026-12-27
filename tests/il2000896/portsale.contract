@@ -1,0 +1,4 @@
+define case1()
+  under "Suitability precedes a prompt sale, and release starts the ordinary claim period" if מכירה_והקצאת_תמורה_כפי_שנקבע(@דגים,@20250103) and not מכירה_והקצאת_תמורה_כפי_שנקבע(@דגים,@20250104)
+define case2()
+  under "Suitability precedes a prompt sale, and release starts the ordinary claim period (2)" if מכירה_לאחר_התרה(@מזוודה,@20250111) and not מכירה_לאחר_התרה(@קופסה,@20250111) and not מכירה_לאחר_התרה(@תיבה,@20250111)

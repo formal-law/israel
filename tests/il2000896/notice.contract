@@ -1,0 +1,8 @@
+define case1()
+  under "An earlier indictment is struck after delivery" if not מניעת_שימוש(@מסמך,@20260105) and not העברה_אסורה(@מסמך,@20260105) and העברה_אסורה(@מסמך,@20260106)
+define case2()
+  under "An earlier indictment is struck after delivery (2)" if הודעה_פעילה(@מסמך,@20260106) and בטלות_בהימחק_אישום(@מסמך,@20260107) and not הודעה_פעילה(@מסמך,@20260107)
+define case3()
+  under "An earlier indictment is struck after delivery (3)" if תובע_יודיע_לבעל(@רות,@מסמך,@20260107) and not תובע_יודיע_לבעל(@רות,@מסמך,@20260108)
+define case4()
+  under "An earlier indictment is struck after delivery (4)" if תובע_יודיע_לרשות(@מסמך,@20260108) and not תובע_יודיע_לרשות(@מסמך,@20260109)

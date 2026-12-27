@@ -1,0 +1,6 @@
+define case1()
+  under "A sole absent director and a present shareholder versus an empty class" if כל_בעלי_התפקיד_נפקדים(@חברה,@מנהל,@19500101) and נפקד(@חברה)
+define case2()
+  under "A sole absent director and a present shareholder versus an empty class (2)" if not (כל_בעלי_התפקיד_נפקדים(@חברה,@בעל_מניות,@19500101) or כל_בעלי_התפקיד_נפקדים(@חברה,@חבר,@19500101))
+define case3()
+  under "A sole absent director and a present shareholder versus an empty class (3)" if חיסול_או_פירוק_בצו(@חברה,@עסק)
