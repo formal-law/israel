@@ -1,0 +1,8 @@
+define case1()
+  under "A suspension, return, and renewed request by the same officer" if החזרה_מיידית(@דן,@ק,@נגב_א,@1) and החזרה_מיידית(@דן,@ק,@נגב_א,@2) and not החזרה_מיידית(@דן,@ק,@נגב_א,@3)
+define case2()
+  under "A suspension, return, and renewed request by the same officer (2)" if not (חובת_הצגה(@מוקדם,@1))
+define case3()
+  under "A suspension, return, and renewed request by the same officer (3)" if חובת_הצגה(@ראשון,@2) and not חובת_הצגה(@ראשון,@3)
+define case4()
+  under "A suspension, return, and renewed request by the same officer (4)" if חובת_הצגה(@שני,@4)

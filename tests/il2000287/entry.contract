@@ -1,0 +1,8 @@
+define case1()
+  under "Inspector appointments by delegates across commencement and the unchanged ban on misleading sales" if כניסה(@גל,@משלוח,@שדה) and not כניסה(@גל,@משלוח,@בית)
+define case2()
+  under "Inspector appointments by delegates across commencement and the unchanged ban on misleading sales (2)" if not כניסה(@טל,@משלוח,@שדה) and not סמכות_רישוי(@בר,@אחר)
+define case3()
+  under "Inspector appointments by delegates across commencement and the unchanged ban on misleading sales (3)" if שנה_או_אלפיים(@טל,@קודם,@שתילא) and שנה_או_אלפיים(@טל,@אחר,@שתילא)
+define case4()
+  under "Inspector appointments by delegates across commencement and the unchanged ban on misleading sales (4)" if not שנה_או_אלפיים(@טל,@קודם,@שתילב) and שנה_או_אלפיים(@טל,@אחר,@שתילב)

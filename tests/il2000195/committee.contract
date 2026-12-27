@@ -1,0 +1,6 @@
+define case1()
+  under "Two draft steward regulations and an unchanged first aid power" if סמכות_תקנות(@דן,@אחת,@2023020900) and not סמכות_תקנות(@דן,@אחרת,@2023020900)
+define case2()
+  under "Two draft steward regulations and an unchanged first aid power (2)" if not סמכות_תקנות(@דן,@אחת,@2023020800) and סמכות_תקנות(@דן,@אחרת,@2023020800)
+define case3()
+  under "Two draft steward regulations and an unchanged first aid power (3)" if סמכות_תקנות(@דן,@עזרה,@2023020800) and סמכות_תקנות(@דן,@עזרה,@2023020900)

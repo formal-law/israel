@@ -1,0 +1,6 @@
+define case1()
+  under "One judgment between two grants. A licence remains valid for the earlier act" if הענקה_ומסירה_מכוח_הדין(@טל,@גבורה,@1967060499) and מוגן_מעיקול_ומנכסי_פשיטת_רגל(@טל,@גבורה,@2017040103)
+define case2()
+  under "One judgment between two grants. A licence remains valid for the earlier act (2)" if not פסול_לענידה(@טל,@מערכה,@2017040101) and פסול_לענידה(@טל,@מערכה,@2017040102) and not פסול_לענידה(@טל,@מופת,@2017040103)
+define case3()
+  under "One judgment between two grants. A licence remains valid for the earlier act (3)" if רישיון_תקף(@טל,@מערכה,@כתב,@2017040101) and not רישיון_תקף(@טל,@מערכה,@כתב,@2017040102) and שימוש_או_ייצור_אסורים(@טל,@מערכה,@הודעה)

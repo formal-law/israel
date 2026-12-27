@@ -1,0 +1,6 @@
+define case1()
+  under "Only the chair’s order interrupts the licence before the deadline" if רשאי_למכור_ברשיון(@גל,@משלוח,@היתר) and not רשאי_למכור_ברשיון(@גל,@צו,@היתר)
+define case2()
+  under "Only the chair’s order interrupts the licence before the deadline (2)" if הפסקה_בתוקף(@היתר,@צו) and not ביטול_בתוקף(@היתר,@צו)
+define case3()
+  under "Only the chair’s order interrupts the licence before the deadline (3)" if ביטול_בתוקף(@היתר,@מחר) and not הפסקה_בתוקף(@היתר,@מחר)

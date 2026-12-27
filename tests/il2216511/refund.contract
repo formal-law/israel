@@ -1,0 +1,4 @@
+define case1()
+  under "The report controls refund attribution, independently of actual assessed profit" if החזר_ממתין(@סף,@2027,@1,@2028050101) and החזר_ממתין(@סף,@2027,@1,@2028050200)
+define case2()
+  under "The report controls refund attribution, independently of actual assessed profit (2)" if not (החזר_ממתין(@סף,@2027,@1,@2028050100) or החזר_ממתין(@סף,@2027,@1,@2028050300))
