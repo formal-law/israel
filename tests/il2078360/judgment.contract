@@ -1,0 +1,8 @@
+define case1()
+  under "Two convictions in one judgment lapse together, and a reduced term shortens both" if not (התיישן(@מ1,@20290601) or התיישן(@מ2,@20290601))
+define case2()
+  under "Two convictions in one judgment lapse together, and a reduced term shortens both (2)" if התיישן(@מ1,@20290602) and התיישן(@מ2,@20290602) and not נמחק(@מ1,@20300101)
+define case3()
+  under "A community service order without conviction lapses at once and leaves the register after five years; two records hold one disqualification" if התיישן(@מ3,@20230101) and not נמחק(@מ3,@20280101) and נמחק(@מ3,@20280102)
+define case4()
+  under "A community service order without conviction lapses at once and leaves the register after five years; two records hold one disqualification (2)" if פסול(@פסילה,@20280102)

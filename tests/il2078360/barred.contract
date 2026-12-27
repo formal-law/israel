@@ -1,0 +1,6 @@
+define case1()
+  under "Long custody under chapter seven never lapses and holds a later record, until the President decides" if not (התיישן(@ל1,@20450602) or נמחק(@ל1,@20450602) or התיישן(@ל2,@20450101))
+define case2()
+  under "Long custody under chapter seven never lapses and holds a later record, until the President decides (2)" if התיישן(@ל2,@20450602) and חסום_מסעיף_24(@ל1,@20230101)
+define case3()
+  under "One month less, and the same offence does lapse" if התיישן(@ל3,@20230101) and נמחק(@ל3,@20450101)

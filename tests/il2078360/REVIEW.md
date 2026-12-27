@@ -1,9 +1,38 @@
-First current reading. Prior publication history awaits backfill. Pinned mirror 714bd03fb8789e3d4cb096028027253a88a6d5e9, Open Book of Laws / Wikisource https://he.wikisource.org/w/index.php?oldid=3082571 (CC BY-SA 4.0). Incorporated sections identify their destinations under the original enactment. Snapshot includes promulgated substitutions, subject to commencement.
-https://fs.knesset.gov.il/25/law/25_lsr_14253576.pdf
-Gazette pages checked: 3570 cover, pp.916, 944–945 §§75,77. Official browser capture ends before §75. Checked both provisions against rendered complete issue https://olaw.org.il/laws/law-3570.pdf
-Earlier print extracts checked at https://olaw.org.il/laws/law-3315.pdf §3 p.70 and https://olaw.org.il/laws/law-3404.pdf §3 p.506 (11(f) and item 5(27)), https://olaw.org.il/laws/law-3407.pdf §23 p.530 (347 removed), https://olaw.org.il/laws/law-3499.pdf §§1–3 pp.288–289 (16א, effective 24 August 2026), https://olaw.org.il/laws/law-3527.pdf §36 p.579 (4(3)). Already reflected despite missing metadata citations. Original https://olaw.org.il/laws/law-2783.pdf p.327 shows schedule two with heading only. Rendered https://olaw.org.il/laws/law-3510.pdf p.406 §14 places 8ד after ולעניין מינוי לפי סעיפים. Followed the printed insertion over mirror licensing placement. Amendment 13 takes effect 26 January 2027, unaffected by exceptions for other credit sections.
-Expected before drafting — compliant bank officer-information request under 7א qualifies on January 26, fails the previous day or with another subject's consent and remains open with missing evidence. A deleted entry is excluded. A single adult noncustodial ordinary conviction prescribes after four years if punishment completed.
+# Criminal Information and Rehabilitation of Offenders Law, 2019
 
-Person identity is shared among subject, relative, lawyer and employer. An institution or official receiving data in an official capacity is a designated recipient, not the data subject. One request identifies one right, purpose and review cycle. Consent links subject, recipient and that request, including renewals for the same right. One entry concerns one person and one underlying event. Transfer joins two recipient identities on that same entry. Dates are YYYYMMDD and elapsed whole months count from adjudication for prescription, from prescription for deletion, and from transmission for employer record retention. The 12 July 2022 general commencement follows the postponement reported in the mirror. All factual evidence is open. The synthetic domains are local to the contracts.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-The annual limits are encoded in months. Adjusted custody including activated conditional terms, alignment with other convictions, exceptional orders, consent documents and applicable secondary rules require independent evidence. The first reading separates direct access, section 11 recipients, rights, tenders, foreign requests, driving, employers, pending and closed files, acquittals, handling and sanctions. It does not exhaust every institutional subcategory, transfer agreement, disclosure restriction or notice procedure. Original §§45–55 identify incorporated changes by receiving statute under SH 2783. Earlier legal snapshots remain outstanding. In a temporary copy allowing any person's consent in the bank disclosure rule failed wrongSubject.
+## Sources
+
+Pinned mirror 714bd03fb8789e3d4cb096028027253a88a6d5e9, [Open Book of Laws / Wikisource](https://he.wikisource.org/w/index.php?oldid=3082571) (CC BY-SA 4.0). Latest amendment: [SH 3570](https://fs.knesset.gov.il/25/law/25_lsr_14253576.pdf), pp. 916, 944–945 §§75, 77 ([complete issue](https://olaw.org.il/laws/law-3570.pdf)).
+
+Earlier extracts checked: [3315](https://olaw.org.il/laws/law-3315.pdf) §3 p. 70, [3404](https://olaw.org.il/laws/law-3404.pdf) §3 p. 506 (11(ו), item 5(27)), [3407](https://olaw.org.il/laws/law-3407.pdf) §23 p. 530 (347 removed), [3499](https://olaw.org.il/laws/law-3499.pdf) §§1–3 pp. 288–289 (16א, effective 24 August 2026), [3527](https://olaw.org.il/laws/law-3527.pdf) §36 p. 579 (item 4(3)), [3510](https://olaw.org.il/laws/law-3510.pdf) p. 406 §14 (placement of 8ד follows the printed insertion). The original, [2783](https://olaw.org.il/laws/law-2783.pdf) p. 327, prints schedule two with a heading only. The credit-officer addition to item 5(13) starts 26 January 2027. Prior wordings await backfill. The mirror reports a postponement of commencement to 12 July 2022.
+
+## How to supply records
+
+* Dates are `YYYYMMDD`. One `רישום` is one entry on one person: a judgment entry, or a police file that may later become one. `אדם` includes bodies and officials.
+* Record every opening, indictment, closing, stay, acquittal and judgment. An omitted completion of a punishment leaves the entry unlapsed.
+* One punishment linked to several convictions counts in full for each. An order made on a conviction is linked to it and to its punishment. Record a fine as a separate punishment from a suspended term.
+* Schedule items are numbers: 513 is item 5(13) of schedule one, 604 is item 4 of schedule six.
+* A request has one applicant, one person and one legal route. Record the right it concerns, otherwise consent and notice are not required. Record a new start of an office, guardianship, power of attorney or helper only after the previous one ended.
+* Record the postponement of commencement, and the last day set by regulations under 30(ג) for each unindicted file.
+
+## Reading by section
+
+* **3, 5, 10–16א**: delivery needs a route, consent, guidelines and scope. Direct access is separate. Routes, purposes and professional judgments are open findings where the text calls for evaluation.
+* **17–25**: a period includes its anniversary. A later conviction inside a running period joins all running periods. An entry already lapsed stays lapsed while its deletion period is joined. Presidential decisions prevail over the periods and section 24.
+* **23**: no deletion period exists for a minor's incapacity finding, service order or undertaking without conviction. The entry stays unless other evidence is supplied.
+* **27–33**: a closed misdemeanour file ceases to count after seven years, or five for a minor, without a further act.
+* **34**: an offence before twelve never enters either register.
+* **36–38, 42**: entitlement is tested on the day of the decision, not the day of receipt.
+* **Left to external evidence**: content of regulations, police orders and other enactments, the biometric regime in 15(ו), definitions borrowed from other laws, rules on corporations, fees, the manner of viewing on a screen. 58(ב), a duty to submit first regulations, has no rule.
+* **45–56**: the amendments belong to the named titles. Only their commencement and the repeal are stated.
+* The number audit lists schedule item codes, 8400 (84 months times 100) and nothing else. No measurement flags.
+
+## Questions for review
+
+1. **19(א)(1–2)**: two minor convictions in one judgment. Is each an additional entry for the other, giving seven years rather than four? The draft says yes. See `series.facts`.
+2. **18(ז)**: a person is convicted in the fourth year. The draft extends the first entry to the end of the second one's period, and a third conviction in that extension extends both again. See `series.facts` and `chains.facts`.
+3. **21(ב)(3)**: must the deleted entry be material to a proceeding also when the Attorney General or an appointing body asks? The draft requires this only of the representative and the court. See `access.facts`.
+4. **3(ב)**: may a body entitled to police information ask the person directly? The draft permits it, except for an employer under 16א. See `conduct.facts` for an employer without a route.
+5. **33(ג)**: does the file lapse by itself after seven years, or only when the police cancel it? The draft treats it as cancelled. See `files.facts`.

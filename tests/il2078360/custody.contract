@@ -1,0 +1,6 @@
+define case1()
+  under "An activated suspended term lengthens the period" if not (התיישן(@פס2,@20250602) or התיישן(@פס2,@20281201))
+define case2()
+  under "An activated suspended term lengthens the period (2)" if התיישן(@פס2,@20281202)
+define case3()
+  under "A life driving ban holds only its own record" if התיישן(@פס4,@20290601) and not התיישן(@פס3,@20301001)

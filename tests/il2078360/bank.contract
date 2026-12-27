@@ -1,0 +1,8 @@
+define case1()
+  under "Bank supervision needs consent for the right person, guidelines and, for section 7A, the later commencement" if not (ניתן_למסירה(@ב1,@י1,@20270125))
+define case2()
+  under "Bank supervision needs consent for the right person, guidelines and, for section 7A, the later commencement (2)" if ניתן_למסירה(@ב1,@י1,@20270126) and על_המשטרה_למסור(@ב1,@י1,@20270126)
+define case3()
+  under "Bank supervision needs consent for the right person, guidelines and, for section 7A, the later commencement (3)" if not (תנאי_המסירה(@ב2,@20270126))
+define case4()
+  under "Bank supervision needs consent for the right person, guidelines and, for section 7A, the later commencement (4)" if זכאי_במסלול(@ב2,@20270126) and טעונה_הסכמה(@ב2)
