@@ -1,0 +1,6 @@
+define case1()
+  under "An order makes the digital address a duty, except for a person who settled abroad" if not חייב_מען_דיגיטלי(@נערה,@טלפון_נייד,@20250228) and חייב_מען_דיגיטלי(@נערה,@טלפון_נייד,@20250301)
+define case2()
+  under "An order makes the digital address a duty, except for a person who settled abroad (2)" if not חייב_מען_דיגיטלי(@מהגר,@טלפון_נייד,@20250301) and not חייב_מען_דיגיטלי(@סבתא,@טלפון_נייד,@20250301)
+define case3()
+  under "An order makes the digital address a duty, except for a person who settled abroad (3)" if not חייב_בדיקה_חוזרת(@סבתא,@20250228) and חייב_בדיקה_חוזרת(@סבתא,@20250301)

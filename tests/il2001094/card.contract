@@ -1,0 +1,8 @@
+define case1()
+  under "Face viewing needs the short-range interface, a prior scan of this card and authority" if צפייה_אסורה(@פקיד,@תעודה1,@20250401) and not צפייה_אסורה(@שוטרת,@תעודה1,@20250401)
+define case2()
+  under "Face viewing needs the short-range interface, a prior scan of this card and authority (2)" if not פגם_בתעודה(@תעודה1) and not פגם_בתעודה(@תעודה2) and פגם_בתעודה(@תעודה3)
+define case3()
+  under "A notice of lost control defeats a written assumption of liability" if not אינו_אחראי_לנזק(@דן,@תעודה1,@20250401) and אינו_אחראי_לנזק(@דן,@תעודה1,@20250410)
+define case4()
+  under "A notice of lost control defeats a written assumption of liability (2)" if חייב_להודיע_על_פגיעה(@דן,@תעודה1,@20250401) and not חייב_להודיע_על_פגיעה(@דן,@תעודה1,@20250410)

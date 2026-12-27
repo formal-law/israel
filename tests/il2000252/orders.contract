@@ -1,0 +1,4 @@
+define case1()
+  under "Changing the second schedule needs consultation with the joint committee" if not תקנות_בסמכות(@צו1) and תקנות_בסמכות(@צו2)
+define case2()
+  under "Changing the second schedule needs consultation with the joint committee (2)" if not להעביר_לממשלה(@20140114) and להעביר_לממשלה(@20140115)

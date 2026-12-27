@@ -1,0 +1,4 @@
+define case1()
+  under "A conditional suspension starts only when a listed new offence is found" if רשום(@ותיק,@הנדסאי,@20190701) and not רשום(@ותיק,@הנדסאי,@20191001)
+define case2()
+  under "A conditional suspension starts only when a listed new offence is found (2)" if הופעל_התנאי(@קובלנה1,@20191001) and not הופעל_התנאי(@קובלנה1,@20190701)

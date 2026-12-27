@@ -1,0 +1,8 @@
+define case1()
+  under "A suspension runs despite an appeal, and the 45th day from service is in time" if ערעור_במועד(@קובלנה1,@הנקבל) and not ערעור_במועד(@קובלנה1,@בעד_התביעה)
+define case2()
+  under "A suspension runs despite an appeal, and the 45th day from service is in time (2)" if רשום(@ותיק,@הנדסאי,@20180531) and not רשום(@ותיק,@הנדסאי,@20180725) and not רשום(@ותיק,@הנדסאי,@20181130) and רשום(@ותיק,@הנדסאי,@20181201)
+define case3()
+  under "A suspension runs despite an appeal, and the 45th day from service is in time (3)" if not מותר_להעמיד_לעיון(@קובלנה1,@20181201) and מותר_להעמיד_לעיון(@קובלנה1,@20190101) and not מותר_לפרסם_שם(@קובלנה1,@20190101)
+define case4()
+  under "A suspension runs despite an appeal, and the 45th day from service is in time (4)" if not (חריגה_מן_האמצעים(@קובלנה1,@התליה))

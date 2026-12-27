@@ -1,0 +1,4 @@
+define case1()
+  under "Without a complaint the interim suspension lapses after thirty days" if מותלה(@ותיק,@20180331) and not מותלה(@ותיק,@20180401)
+define case2()
+  under "Without a complaint the interim suspension lapses after thirty days (2)" if מותלה(@חדשה,@20180401) and מותלה(@חדשה,@20190228) and not מותלה(@חדשה,@20190301)

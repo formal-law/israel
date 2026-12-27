@@ -1,0 +1,6 @@
+define case1()
+  under "A short panel may sit with consent but may not finish" if מותב_כשר(@דיון1) and not מותב_כשר(@דיון2) and מותב_כשר(@דיון3)
+define case2()
+  under "A short panel may sit with consent but may not finish (2)" if not פגם_בדיון(@דיון1) and פגם_בדיון(@דיון2)
+define case3()
+  under "A short panel may sit with consent but may not finish (3)" if across some record (פגם_בדיון(@דיון3)) and across some record (not (פגם_בדיון(@דיון3)))

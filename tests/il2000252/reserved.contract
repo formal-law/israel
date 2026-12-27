@@ -1,0 +1,2 @@
+define case1()
+  under "Reserved work needs registration in the branch, unless another law authorizes" if עבירה_פלילית(@חשמלאי,@20140201) and not עבירה_פלילית(@ותיק,@20140201) and not עבירה_פלילית(@מהנדסת,@20140201)

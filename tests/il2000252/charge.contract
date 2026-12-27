@@ -1,0 +1,6 @@
+define case1()
+  under "The ground for not filing changed on 22 February 2018, and only a prosecutor may use it" if חייב_להגיש_קובלנה(@תובעת,@מעשה1,@20180201) and not חייב_להגיש_קובלנה(@תובעת,@מעשה1,@20180222)
+define case2()
+  under "The ground for not filing changed on 22 February 2018, and only a prosecutor may use it (2)" if חייב_להגיש_קובלנה(@תובעת,@מעשה2,@20180222)
+define case3()
+  under "The ground for not filing changed on 22 February 2018, and only a prosecutor may use it (3)" if across some record (חייב_להגיש_קובלנה(@תובעת,@מעשה3,@20180222)) and across some record (not (חייב_להגיש_קובלנה(@תובעת,@מעשה3,@20180222)))

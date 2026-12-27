@@ -1,0 +1,6 @@
+define case1()
+  under "Adult on the birthday, and a duty to register that ends with registration" if not זכאי_להירשם(@נועה,@הנדסאי,@בניין,@20140109) and זכאי_להירשם(@נועה,@הנדסאי,@בניין,@20140110)
+define case2()
+  under "Adult on the birthday, and a duty to register that ends with registration (2)" if יש_לרשום(@נועה,@הנדסאי,@בניין,@20140110) and not יש_לרשום(@נועה,@הנדסאי,@בניין,@20140201)
+define case3()
+  under "Adult on the birthday, and a duty to register that ends with registration (3)" if not (זכאי_להירשם(@אורי,@הנדסאי,@בניין,@20140110))

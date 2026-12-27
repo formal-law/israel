@@ -1,0 +1,8 @@
+define case1()
+  under "One notice releases the others, and the tenth day is in time" if חייב_להודיע(@אם,@לידה1,@20250301) and not חייב_להודיע(@אם,@לידה1,@20250311)
+define case2()
+  under "One notice releases the others, and the tenth day is in time (2)" if not חייב_להודיע(@אם,@לידה2,@20250301) and חייב_להודיע(@מנהל,@לידה2,@20250311)
+define case3()
+  under "One notice releases the others, and the tenth day is in time (3)" if not עבירת_אי_הודעה(@אם,@לידה1,@20250312) and עבירת_אי_הודעה(@מנהל,@לידה2,@20250312)
+define case4()
+  under "A birth without a professional needs both medical confirmations or a genetic test" if חסר_צירוף(@לידה3) and not חסר_צירוף(@לידה4) and חסר_צירוף(@לידה1) and not חסר_צירוף(@לידה2)

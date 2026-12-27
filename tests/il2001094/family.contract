@@ -1,0 +1,8 @@
+define case1()
+  under "Three hundred days after an earlier marriage" if not (יירשם_כהורה(@אב,@ילד1,@20251101))
+define case2()
+  under "Three hundred days after an earlier marriage (2)" if יירשם_כהורה(@אב,@ילד2,@20251101)
+define case3()
+  under "Partnership covenant: partner, widow or single" if מצבו_במרשם(@ליה,@בן_זוג_בברית_הזוגיות,@20200101) and מצבו_במרשם(@ליה,@אלמן,@20250101) and not מצבו_במרשם(@ליה,@פנוי,@20250101)
+define case4()
+  under "Partnership covenant: partner, widow or single (2)" if מצבו_במרשם(@גיל,@פנוי,@20250101) and not מצבו_במרשם(@גיל,@אלמן,@20250101)

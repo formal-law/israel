@@ -1,0 +1,8 @@
+define case1()
+  under "The chief registrar needs consent or a judgment for religion, and seven days for an urgent address" if מותר_לרשום(@לידה1) and not מותר_לרשום(@דת1)
+define case2()
+  under "The chief registrar needs consent or a judgment for religion, and seven days for an urgent address (2)" if מותר_לרשום(@מען1) and not מותר_לרשום(@מען2)
+define case3()
+  under "Contrary evidence blocks registration as a Jew until rebutted or decided" if not מותר_לרשום(@לאום1) and מותר_לרשום(@לאום2)
+define case4()
+  under "Contrary evidence blocks registration as a Jew until rebutted or decided (2)" if across some record (רשאי_לעכב_רישום(@לאום2)) and across some record (not (רשאי_לעכב_רישום(@לאום2)))
