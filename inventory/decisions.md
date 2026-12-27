@@ -140,6 +140,7 @@ including where they differ from a provisional recommendation. These are languag
 | Terms of office and limits on decisions | [Central and local government](questions/administration.md) |
 | The scope of authority and its exceptions | [Institutions and territory](questions/boundaries.md) |
 | Changing guarantors and import restrictions | [Vehicle licensing](questions/motors.md) |
+| Evidence, liability and entitlement | [Individual rights and tax](questions/accounts.md) |
 
 ## Three comparisons with the preceding rules
 
