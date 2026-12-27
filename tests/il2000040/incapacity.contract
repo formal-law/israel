@@ -1,0 +1,6 @@
+define case1()
+  under "A cabinet finding lasts three days. Committee approval by two thirds keeps it" if נבצר_זמנית(@נ1,@20270113) and not נבצר_זמנית(@נ1,@20270114) and not נבצר_זמנית(@נ2,@20270110)
+define case2()
+  under "A cabinet finding lasts three days. Committee approval by two thirds keeps it (2)" if נבצר_זמנית(@נ3,@20270114) and not נבצר_דרך_קבע(@נ3,@20270419) and נבצר_דרך_קבע(@נ3,@20270420)
+define case3()
+  under "A cabinet finding lasts three days. Committee approval by two thirds keeps it (3)" if יום_101_למילוי_מקום(@ג1,@20270420) and not יום_101_למילוי_מקום(@ג1,@20270419)

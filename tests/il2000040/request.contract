@@ -1,0 +1,6 @@
+define case1()
+  under "Sixty-one members may ask within twenty-one days, with written consent" if על_הנשיא_להטיל_לפי_הבקשה(@ה1,@דן,@20270224) and not על_הנשיא_להטיל_לפי_הבקשה(@ה2,@דן,@20270224) and not על_הנשיא_להטיל_לפי_הבקשה(@ה3,@דן,@20270224)
+define case2()
+  under "Sixty-one members may ask within twenty-one days, with written consent (2)" if איחור_בהטלה_לפי_הבקשה(@ה1,@דן,@20270225) and not איחור_בהטלה_לפי_הבקשה(@ה1,@דן,@20270224)
+define case3()
+  under "Sixty-one members may ask within twenty-one days, with written consent (3)" if על_הנשיא_להודיע_על_כישלון(@ה2,@20270223) and not על_הנשיא_להודיע_על_כישלון(@ה1,@20270223)

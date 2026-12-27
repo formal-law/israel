@@ -1,0 +1,6 @@
+define case1()
+  under "Emergency regulations end after three months, and cannot bar access to the courts" if תקנות_חירום_בתוקף(@ק1,@20270430) and not תקנות_חירום_בתוקף(@ק1,@20270501) and תקנות_חירום_בתוקף(@ק3,@20270501)
+define case2()
+  under "Emergency regulations end after three months, and cannot bar access to the courts (2)" if not (תקנות_חירום_בתוקף(@ק2,@20270131))
+define case3()
+  under "Emergency regulations end after three months, and cannot bar access to the courts (3)" if טרם_הונחו(@ק1,@20270501)

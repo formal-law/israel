@@ -1,0 +1,6 @@
+define case1()
+  under "Forty members may demand one debate a month. An amendment needs sixty-one in every reading" if דרישת_דיון_תקפה(@ד1) and not דרישת_דיון_תקפה(@ד2) and דרישת_דיון_תקפה(@ד3) and not דרישת_דיון_תקפה(@ד4)
+define case2()
+  under "Forty members may demand one debate a month. An amendment needs sixty-one in every reading (2)" if שינוי_תקף(@הצ1) and not שינוי_תקף(@הצ2)
+define case3()
+  under "Forty members may demand one debate a month. An amendment needs sixty-one in every reading (3)" if תקנות_ענישה_מאושרות(@ק1,@20270416) and not תקנות_ענישה_מאושרות(@ק1,@20270415)

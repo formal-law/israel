@@ -1,0 +1,6 @@
+define case1()
+  under "A minister whose Knesset membership stopped under section 42g can become acting Prime Minister, a deputy minister cannot" if כשיר_לממלא_מקום(@רות,@20270201) and not כשיר_לממלא_מקום(@טל,@20270201) and not כשיר_לממלא_מקום(@נועם,@20270201)
+define case2()
+  under "A minister whose Knesset membership stopped under section 42g can become acting Prime Minister, a deputy minister cannot (2)" if יכול_להרכיב(@נועם,@20270201) and יכול_להרכיב(@רות,@20270201) and not יכול_להרכיב(@טל,@20270201)
+define case3()
+  under "A minister whose Knesset membership stopped under section 42g can become acting Prime Minister, a deputy minister cannot (3)" if ממלא_מקום(@רות,@20270201) and חידוש_חברות_בכנסת(@רות,@20270201) and מכהן(@נועם,@סגן_שר,@20270110)

@@ -1,0 +1,8 @@
+define case1()
+  under "A committee term lasts three years, a started case may be finished, and a third consecutive term is barred" if חבר_ועדת_המשמעת(@רות,@20220531)
+define case2()
+  under "A committee term lasts three years, a started case may be finished, and a third consecutive term is barred (2)" if not (חבר_ועדת_המשמעת(@רות,@20220601))
+define case3()
+  under "A committee term lasts three years, a started case may be finished, and a third consecutive term is barred (3)" if רשאי_לדון(@רות,@תיק1,@20220601)
+define case4()
+  under "A committee term lasts three years, a started case may be finished, and a third consecutive term is barred (4)" if not (רשאי_לדון(@רות,@תיק2,@20220601))

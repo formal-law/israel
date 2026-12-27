@@ -1,0 +1,8 @@
+define case1()
+  under "A plain majority installs a government at first. Replacing a serving one takes sixty-one" if מכהן(@דן,@ראש_הממשלה,@20270101) and מכהן(@רות,@שר,@20270301) and not מכהן(@רות,@שר,@20261231)
+define case2()
+  under "A plain majority installs a government at first. Replacing a serving one takes sixty-one (2)" if ממשלה_מכהנת(@ג1,@20270301) and not ממשלה_מכהנת(@ג1,@20270401) and ממשלה_מכהנת(@ג3,@20270401)
+define case3()
+  under "A plain majority installs a government at first. Replacing a serving one takes sixty-one (3)" if not (ממשלה_מכהנת(@ג2,@20270401) or מכהן(@רות,@שר,@20270401))
+define case4()
+  under "A plain majority installs a government at first. Replacing a serving one takes sixty-one (4)" if טרם_הצהיר(@רות,@שר,@20270101)

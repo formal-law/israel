@@ -1,0 +1,8 @@
+define case1()
+  under "The complainant gets a reasoned notice and thirty days to object" if חייב_להודיע_למתלונן(@תובע,@תיק1,@20230602) and not חייב_להודיע_למתלונן(@תובע,@תיק1,@20230610)
+define case2()
+  under "The complainant gets a reasoned notice and thirty days to object (2)" if ערר_במועד(@מאיה,@תיק1,@20230710)
+define case3()
+  under "The complainant gets a reasoned notice and thirty days to object (3)" if not (ערר_במועד(@מאיה,@תיק1,@20230711))
+define case4()
+  under "The complainant gets a reasoned notice and thirty days to object (4)" if not (ערר_במועד(@תובע,@תיק1,@20230710))

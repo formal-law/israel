@@ -1,0 +1,6 @@
+define case1()
+  under "Forty-eight hours run from delivery to the right person. A retraction in time saves the office" if הסתיים_לפי_כתב(@כ1,@3) and not הסתיים_לפי_כתב(@כ1,@2)
+define case2()
+  under "Forty-eight hours run from delivery to the right person. A retraction in time saves the office (2)" if not (הסתיים_לפי_כתב(@כ2,@4) or הסתיים_לפי_כתב(@כ3,@4))
+define case3()
+  under "Forty-eight hours run from delivery to the right person. A retraction in time saves the office (3)" if מכהן(@רות,@שר,@20270201) and not מכהן(@רות,@שר,@20270203) and מכהן(@גיל,@שר,@20270204)

@@ -1,0 +1,6 @@
+define case1()
+  under "Money paid through a bank is protected for thirty days, or ninety in the special situation" if פעולה_אסורה(@עיקול1) and not פעולה_אסורה(@עיקול2)
+define case2()
+  under "Money paid through a bank is protected for thirty days, or ninety in the special situation (2)" if פעולה_אסורה(@עיקול3) and not פעולה_אסורה(@עיקול4)
+define case3()
+  under "Money paid through a bank is protected for thirty days, or ninety in the special situation (3)" if across some record (פעולה_אסורה(@עיקול5)) and across some record (not (פעולה_אסורה(@עיקול5)))

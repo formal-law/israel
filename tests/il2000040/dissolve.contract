@@ -1,0 +1,6 @@
+define case1()
+  under "The Prime Minister can dissolve with the President's consent, but not after resigning" if across some record (רשאי_לפזר_את_הכנסת(@דן,@ג1,@20270301)) and across some record (not (רשאי_לפזר_את_הכנסת(@דן,@ג1,@20270301)))
+define case2()
+  under "The Prime Minister can dissolve with the President's consent, but not after resigning (2)" if not (רשאי_לפזר_את_הכנסת(@רות,@ג2,@20270301))
+define case3()
+  under "The Prime Minister can dissolve with the President's consent, but not after resigning (3)" if רשאי_לפזר_את_הכנסת(@דן,@ג1,@20270301) or not רוב_מתנגד_המונע_פעולה_תקינה(@ג1)

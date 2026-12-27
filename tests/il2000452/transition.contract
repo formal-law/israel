@@ -1,0 +1,8 @@
+define case1()
+  under "Eighteen months for the old register, and one more month for a trainee who had completed twelve" if זכאי_לרישום_מעבר(@רות,@20070201)
+define case2()
+  under "Eighteen months for the old register, and one more month for a trainee who had completed twelve (2)" if not (זכאי_לרישום_מעבר(@רות,@20070202))
+define case3()
+  under "Eighteen months for the old register, and one more month for a trainee who had completed twelve (3)" if חודשי_התמחות_נדרשים(@דן,@15) and חודשי_התמחות_נדרשים(@לי,@12)
+define case4()
+  under "Eighteen months for the old register, and one more month for a trainee who had completed twelve (4)" if לימודים_מוכרים_במעבר(@דן) and not לימודים_מוכרים_במעבר(@לי)

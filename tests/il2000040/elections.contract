@@ -1,0 +1,4 @@
+define case1()
+  under "Elections fall on the last Tuesday within ninety days. Only a majority of members can move them" if מועד_הבחירות(@ה2,@20270525) and not מועד_הבחירות(@ה2,@20270518) and not מועד_הבחירות(@ה2,@20270601)
+define case2()
+  under "Elections fall on the last Tuesday within ninety days. Only a majority of members can move them (2)" if מועד_הבחירות(@ה1,@20270601) and not מועד_הבחירות(@ה1,@20270525)

@@ -1,0 +1,4 @@
+define case1()
+  under "Sixty days, and no more than thirty further days by extension" if רשאי_לערור(@דן,@בקשה5,@20250302) and not רשאי_לערור(@דן,@בקשה5,@20250303)
+define case2()
+  under "Sixty days, and no more than thirty further days by extension (2)" if רשאי_לערור(@דן,@בקשה6,@20250401) and not רשאי_לערור(@דן,@בקשה6,@20250402)

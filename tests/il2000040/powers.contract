@@ -1,0 +1,8 @@
+define case1()
+  under "Delegation needs the minister's own power, a public servant and no rule making" if רשאי_לאצול(@רות,@אבי,@רישוי,@20270101) and not רשאי_לאצול(@רות,@דן,@רישוי,@20270101) and not רשאי_לאצול(@רות,@אבי,@תקנות_רישוי,@20270101)
+define case2()
+  under "Delegation needs the minister's own power, a public servant and no rule making (2)" if הממשלה_רשאית_לאצול_לשר(@חוזים) and not הממשלה_רשאית_לאצול_לשר(@מלחמה)
+define case3()
+  under "Delegation needs the minister's own power, a public servant and no rule making (3)" if across some record (רשאי_ליטול(@רות,@פיקוח,@20270101)) and across some record (not (רשאי_ליטול(@רות,@פיקוח,@20270101)))
+define case4()
+  under "Delegation needs the minister's own power, a public servant and no rule making (4)" if רשאי_ליטול(@רות,@פיקוח,@20270101) or משתמעת_כוונה_אחרת(@פיקוח)

@@ -1,5 +1,37 @@
-First reading [pinned text](https://he.wikisource.org/w/index.php?oldid=2986762), CC BY-SA 4.0. [Gazette](https://fs.knesset.gov.il/25/law/25_lsr_4810658.pdf).
-Gazette pages checked: SH 3287 pp.1430,1494–95 §§70,74 Knesset text. SH 3038 p.123 §§52–54 via https://olaw.org.il/laws/law-3038.pdf . §70(3) expressly refers to §48(a), so the ministry remains in the heading and (b). Privacy amendment from 14 August 2025. External interest law supplies rates and commencement. The source’s editorial 2026 adjustments are not enactment text.
-Expect operating carrier only, no crew PNR, exactly 48 hours permitted. Deny access across agencies, require human review, conceal after six months and erase at five years. Missing data leaves the claim open. Appeals timely through day 45.
-Each datum represents a single field or processed result per subject and flight. Authority, requesting worker and recipient bound to the same request. One enforcement file per carrier/flight/act, age inputs in completed months, days or years as named. Monetary rules use statutory baseline before annual CPI and delegated reductions. No calculation of index, legal interest or external powers. Committee detail and individual form fields remain in text.
-Passenger data and schedules. 11 checks, strict 48-hour mutation failed flight. Baseline amounts before indexation.
+# Powers to Collect and Analyse Passenger Data Law 2023, first approximation
+
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
+
+## Sources
+
+[Pinned text](https://he.wikisource.org/w/index.php?oldid=2986762), CC BY-SA 4.0. [Privacy Protection Law amendment 13](https://fs.knesset.gov.il/25/law/25_lsr_4810658.pdf), S.H. 3287 pp. 1430, 1494–95 §§70 and 74. Original law [S.H. 3038](https://olaw.org.il/laws/law-3038.pdf) p. 123 §§52–54. The amendment names §48(a), so the words “in the Ministry of Justice” stay in the heading and in (b). It took effect on 14 August 2025. Editorial 2026 amounts were not used.
+
+## How to supply records
+
+* Days are YYYYMMDD. The order of events within a day is not recorded.
+* Record delivery for one flight, one person, one part of the first schedule and one stage. Hours before departure are counted from the first delivery. If they were not measured, a separate finding stays open.
+* The interface, the demand and the flight day decide when the running duty to deliver begins.
+* One item of data concerns one person and has one source. External data also needs its supplying authority.
+* One act of processing has a performer, a type, a day, a purpose and, where relevant, the authority that asked for it.
+* A violation is failure to meet one demand for one flight. Its count of missing persons is the count in the demand.
+* Offices, employment and appointments are tested on the day of the act.
+
+## Reading by section
+
+* **§§1–3.** The operating carrier owes the data. Crew have no booking part. Check-in requires only the travel document and flight parts. Security, completeness and accuracy are one finding for each stage.
+* **§§4–6.** The duty to have a representative and the duty to give notice of the representative are separate. A demand is valid only if made by the head or deputy after a failure.
+* **§12, fifth schedule.** An offence must be in the list and also carry three years. Whether an act falls within a listed statute is an input.
+* **§§9, 13.** Consent of the head of the centre, authorization and posting are separate events. External data stays closed to a centre worker until the supplying authority permits access. Entry control data is excepted.
+* **§§16, 22.** Results may enter another database or support action against a person only after individual examination by a competent person and a finding of need.
+* **§17.** Six months run from the last transfer for the flight. Five years run from receipt of the item.
+* **§§29–30.** All conditions for a foreign transfer must be met. Transfer of an authority's own results is a separate power.
+* **§§31–47.** Amounts are before annual indexation. Silence turns the notice into a demand after the argument period, and payment has another thirty days. The deputy may impose a sanction but §46(ב) gives consent to a stay to the head alone.
+* **§§48–54.** The head of the Privacy Protection Authority has the supervisory powers from 14 August 2025. Until then they belonged to the registrar of databases. Procedures were due by 3 October 2023.
+
+## Questions for review
+
+1. **§2(א), 3(א).** A carrier receives a demand on 1 January and flies on 20 January before the interface exists. Must it already deliver the data in another way? The draft starts the running duty with the interface or the end of its period. See `delivery.facts`.
+2. **§6(א).** The section refers to times in §3(א) “or (ג)”, but §3(ג) sets no time. A carrier ignores a request about one named passenger under §3(ב). Can that lead to a completion demand? The draft requires a failure at one of the three regular stages.
+3. **§6(ב).** A carrier breaches delivery instructions issued by the head of the centre under §3(ג)(1), but no regulations. Section 6(ב) speaks of regulations. The draft leaves that breach as an open finding and does not decide this point.
+4. **§25(ג), 16(ג).** Police request a search and a centre employee examines its result before it reaches them. Is that enough? The draft requires examination by the police access officer. For health authorities the centre's examination suffices. See `review.facts`.
+5. **§35(ד), 39.** A carrier stays silent after notice on 1 June. The draft makes payment due thirty days after the argument period ends and interest begins on 1 August. See `sanction.facts`.

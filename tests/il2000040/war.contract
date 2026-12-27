@@ -1,0 +1,6 @@
+define case1()
+  under "A committee decision needs an earlier delegation and the Prime Minister's finding" if פעולה_בלי_החלטה(@פ2) and not פעולה_בלי_החלטה(@פ1) and not פעולה_בלי_החלטה(@פ3)
+define case2()
+  under "A committee decision needs an earlier delegation and the Prime Minister's finding (2)" if טרם_נמסרה_הודעה(@פ1,@ועדת_המשנה,@20270302) and not טרם_נמסרה_הודעה(@פ1,@מליאת_הכנסת,@20270302) and not טרם_נמסרה_הודעה(@פ1,@ועדת_החוץ_והביטחון,@20270302)
+define case3()
+  under "A committee decision needs an earlier delegation and the Prime Minister's finding (3)" if טרם_נמסרה_הודעה(@פ3,@ועדת_החוץ_והביטחון,@20270302)

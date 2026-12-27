@@ -1,0 +1,4 @@
+define case1()
+  under "A small foreign pension leaves the annual grant, whose sum and threshold are indexed" if זכאי_למענק_שנתי(@מרים,@מענק_הטבות_שנתי,@2025) and not זכאי_למענק_שנתי(@מרים,@מענק_הטבות_שנתי,@2024) and סכום_המענק(@מענק_הטבות_שנתי,@2025,@715000)
+define case2()
+  under "A small foreign pension leaves the annual grant, whose sum and threshold are indexed (2)" if not (זכאי_למענק_שנתי(@יעל,@מענק_הטבות_שנתי,@2025) or זכאי_למענק_שנתי(@אבי,@מענק_הטבות_שנתי,@2025))

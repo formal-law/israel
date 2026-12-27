@@ -1,0 +1,4 @@
+define case1()
+  under "A persecution pension that ended after 1 June 2014 bars section 3, one that ended that day does not" if זכאי_כנכה_רדיפות(@דן,@20250101) and not זכאי_כנכה_רדיפות(@רות,@20250101)
+define case2()
+  under "A pension paid three months ahead is converted at the first month's rate" if תגמול_לתשלום(@דן,@202503,@100000) and not תגמול_לתשלום(@דן,@202503,@80000) and תגמול_לתשלום(@רות,@202503,@300000)

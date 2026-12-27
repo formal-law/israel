@@ -1,0 +1,8 @@
+define case1()
+  under "Sixty passes and fifty-nine fails, and a school diploma needs no substitute exams" if תנאי_השכלה(@רות,@20230601)
+define case2()
+  under "Sixty passes and fifty-nine fails, and a school diploma needs no substitute exams (2)" if not (תנאי_השכלה(@דן,@20230601))
+define case3()
+  under "Sixty passes and fifty-nine fails, and a school diploma needs no substitute exams (3)" if תנאי_השכלה(@לי,@20230601)
+define case4()
+  under "Sixty passes and fifty-nine fails, and a school diploma needs no substitute exams (4)" if not (בגיר_תושב_או_אזרח(@לי,@20230601))

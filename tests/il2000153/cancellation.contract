@@ -1,0 +1,6 @@
+define case1()
+  under "A fall below the number and a cancellation with or without consultation" if עילה_לביטול(@גן_א,@20250101) and גן_בוטני_מוכר(@גן_א,@20250101)
+define case2()
+  under "A fall below the number and a cancellation with or without consultation (2)" if not (גן_בוטני_מוכר(@גן_א,@20250601))
+define case3()
+  under "A fall below the number and a cancellation with or without consultation (3)" if חובת_פרסום(@ביטול2,@20250601)

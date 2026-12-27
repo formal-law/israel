@@ -1,0 +1,8 @@
+define case1()
+  under "An interim suspension lapses after three months unless extended, and needs a chance to be heard" if not (רשום(@רות,@20230414))
+define case2()
+  under "An interim suspension lapses after three months unless extended, and needs a chance to be heard (2)" if רשום(@רות,@20230415)
+define case3()
+  under "An interim suspension lapses after three months unless extended, and needs a chance to be heard (3)" if not (רשום(@דן,@20230415))
+define case4()
+  under "An interim suspension lapses after three months unless extended, and needs a chance to be heard (4)" if רשום(@לי,@20230115)

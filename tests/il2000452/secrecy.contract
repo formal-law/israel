@@ -1,0 +1,8 @@
+define case1()
+  under "Disclosure without leave is an offence, later court leave does not cure it, and a suspended adviser may not be employed" if הפרת_סודיות(@רות,@מסמך,@20230510)
+define case2()
+  under "Disclosure without leave is an offence, later court leave does not cure it, and a suspended adviser may not be employed (2)" if not (הפרת_סודיות(@רות,@דוח,@20230515))
+define case3()
+  under "Disclosure without leave is an offence, later court leave does not cure it, and a suspended adviser may not be employed (3)" if עונשין(@רות,@20230510)
+define case4()
+  under "Disclosure without leave is an offence, later court leave does not cure it, and a suspended adviser may not be employed (4)" if העסקה_אסורה(@רות,@דן,@20230531) and not העסקה_אסורה(@רות,@דן,@20230601)

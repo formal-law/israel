@@ -1,7 +1,30 @@
-Compared the mirror transcription with the [original gazette](https://fs.knesset.gov.il/18/law/18_lsr_301074.pdf). Section 19 and relevant §49(a)–(d). Same Land Authority renaming as the other group members (il2001211, il2000153, il2000631, il2000280), effective 1 January 2010; commencement of Authority operations depends on the collective agreement. Appointments, orders, permits, and administrative findings are external evidence. Consolidation [revision](https://he.wikisource.org/w/index.php?oldid=2935852), CC BY-SA 4.0.
+# Botanical Gardens Act 2006 (il2000153)
 
-Expected answers from §§2,8,9,13,18–19. A qualifying applicant with 3,000 species needs no waiver. At 2,999 the same applicant needs Council approval and ministerial reasons. Three unjustified absences in nine do not exceed one third. Half the membership cannot constitute a majority. A delegated inspection must cover a recognized garden at a reasonable time. Publication on 2006-01-04 (SH 2051 p.250) gives 2006-04-04 commencement per the pinned metadata and 2006-10-04 for submission of first regulations by calendar months.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-Each record is a current snapshot. Garden, person, meeting, seat, year and specific act or topic remain distinct. One application per act, one vote per meeting and one incumbent director are assumed. Species count belongs to the queried garden at application. Quorum parameters are attendance and membership. Vote parameters are for and against among actual voters at a quorate meeting before the chair's extra vote. Absences use one total per year and one longest unexcused run per person. Seat counts are required quotas, with composition checked seat by seat. Chair references include only the statutory office unless the deputy is explicit.
+## Sources
 
-Prior recognition in force, topic-specific risks, valid plans, ministerial funding standards, external statutory definitions, additional conditions and actual decisions require independent findings. The order and consultation are tied to the same instrument. Section 15 covers all implementation subjects including diversity, documentation, education, research and public visits. No regulation, attendance or publication is inferred from a power or duty. Dates use YYYYMMDD. Rules concern the current text, with separate temporal questions for the Act and amendment. Missing findings stay open. In a temporary copy, allowing the courtyard's approval for another applicant broke threshold. Draft checks passed. This is a limited reading.
+* [Consolidated text](https://he.wikisource.org/w/index.php?oldid=2935852), CC BY-SA 4.0. Published 4 January 2006, Gazette 2051 p. 250, so in force from 4 April 2006.
+* [Israel Land Administration Act (Amendment 7), 2009](https://fs.knesset.gov.il/18/law/18_lsr_301074.pdf), sections 19 and 49(a)–(d). It renames the Land Administration as the Land Authority in section 4(ב)(4) from 1 January 2010. The start of the Authority's work depended on a collective agreement, which is external.
+
+## How to supply records
+
+Every decision, appointment, meeting and vote is a separate object with a day. Decisions, consultations, approvals, office holders, attendance, votes and departures are closed registers. List all members and all meetings of the year being checked. The five conditions for recognition are findings attached to the decision and may stay open. A condition that later fails is recorded on the day it failed. Name the people and years used in the questions.
+
+## Reading by section
+
+* 2: recognition needs a request, consultation, all listed conditions and 3,000 species. Fewer species suffice when the Council approved and the minister has reasons. A purpose fixed by order needs a valid order.
+* 3: recognition ends only by a decision after consultation and on a ground that existed that day. Suspension is treated like cancellation from its day on.
+* 4–8: an appointment needs the Agriculture Minister, consultation with the Academy, a fitting person and no bar. It lasts four years, with one further term. A replacement serves out the predecessor's term. The professional member may not be a State employee, and a public member leaves on becoming one.
+* 8(ב): four meetings missed in a row without good reason, or more than a third of the year's meetings. An excused absence breaks the run.
+* 9–10: a quorum is more than half the serving members with the chair or the permanent deputy. A tie passes only with the chair's additional vote. `ההחלטה_מוגנת` counts members whose appointment was defective.
+* 11: a member is barred when the matter touches the member, a relative or their body and a conflict is likely. The member must tell the chair once this becomes known.
+* 12–19: support criteria, inspection at a reasonable time, pay rules by the Finance Minister, regulations, publication and the first regulations by 4 October 2006.
+
+## Questions for review
+
+1. Section 10: a State employee was appointed to the professional seat and cast the deciding vote. `התקבלה` ignores that vote and `ההחלטה_מוגנת` counts it, so the two answers differ (`council`).
+2. Section 9(א): five were appointed and one appointment was void. The draft counts a majority of the four serving members, not of the eleven seats in section 4 (`council`).
+3. Section 8(ב): the year had only one meeting so far and the member missed it. The draft already allows removal, because one of one is more than a third (`absence`).
+4. Section 3 with 2(ב): a garden recognised with fewer than 3,000 species loses more of them. The draft gives no ground for cancellation, since it never had to meet that condition.
+5. Section 8(א): a member who resigned is appointed again later. The draft still treats the earlier resignation as ending membership. Use a new name for the person's second period.

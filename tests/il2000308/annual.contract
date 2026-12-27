@@ -1,0 +1,6 @@
+define case1()
+  under "One qualifying day gives the whole needy grant, without a request" if זכאי_למענק_נזקק(@דן,@2025) and not זכאי_למענק_נזקק(@דן,@2026) and סכום_המענק(@מענק_נזקק,@2025,@1100000)
+define case2()
+  under "One qualifying day gives the whole needy grant, without a request (2)" if ניצול_שואה_נזקק(@רות,@20250101) and not זכאי_למענק_נזקק(@רות,@2025)
+define case3()
+  under "One qualifying day gives the whole needy grant, without a request (3)" if not מענק_שנתי_באיחור(@דן,@מענק_נזקק,@2025,@20250131) and מענק_שנתי_באיחור(@דן,@מענק_נזקק,@2025,@20250201)

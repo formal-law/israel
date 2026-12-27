@@ -1,0 +1,2 @@
+define case1()
+  under "An end that falls on a day of rest moves to the next working day" if הסתיים_לפי_כתב(@כ1,@4) and not הסתיים_לפי_כתב(@כ1,@3)

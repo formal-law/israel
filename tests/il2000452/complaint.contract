@@ -1,0 +1,8 @@
+define case1()
+  under "Five years from the council's first knowledge, one year from cancellation" if רשאי_להגיש_קובלנה(@תובע,@תיק1,@20230601)
+define case2()
+  under "Five years from the council's first knowledge, one year from cancellation (2)" if not (רשאי_להגיש_קובלנה(@תובע,@תיק1,@20230602))
+define case3()
+  under "Five years from the council's first knowledge, one year from cancellation (3)" if רשאי_להגיש_קובלנה(@תובע,@תיק2,@20230601) and not רשאי_להגיש_קובלנה(@תובע,@תיק2,@20230602)
+define case4()
+  under "Five years from the council's first knowledge, one year from cancellation (4)" if not (רשאי_להגיש_קובלנה(@רות,@תיק1,@20230601))

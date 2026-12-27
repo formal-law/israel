@@ -1,0 +1,6 @@
+define case1()
+  under "A convicted Prime Minister stays until the Knesset removes or the judgment is final" if מכהן(@דן,@ראש_הממשלה,@20270215) and not מכהן(@דן,@ראש_הממשלה,@20270401)
+define case2()
+  under "A convicted Prime Minister stays until the Knesset removes or the judgment is final (2)" if התפטרה_הממשלה(@ג2,@20270215) and not התפטרה_הממשלה(@ג1,@20270215) and התפטרה_הממשלה(@ג1,@20270401)
+define case3()
+  under "A convicted Prime Minister stays until the Knesset removes or the judgment is final (3)" if ועדת_הכנסת_מאחרת(@דן,@20270401) and not ועדת_הכנסת_מאחרת(@דן,@20270215)

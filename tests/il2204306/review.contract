@@ -1,0 +1,8 @@
+define case1()
+  under "A search result may be used only after a person has examined it" if צעד_אסור(@חיפוש,@משרד_הבריאות,@הפעלת_סמכות_כלפי_אדם,@20250602)
+define case2()
+  under "A search result may be used only after a person has examined it (2)" if not (צעד_אסור(@חיפוש,@משרד_הבריאות,@הפעלת_סמכות_כלפי_אדם,@20250603))
+define case3()
+  under "A serious offence must be on the list as well as carry three years" if למטרה_מותרת(@בדיקה1)
+define case4()
+  under "A serious offence must be on the list as well as carry three years (2)" if מטרה_אסורה(@בדיקה2)

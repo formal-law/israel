@@ -1,0 +1,8 @@
+define case1()
+  under "First committee procedures were due six months after publication and temporary ones fill the gap" if not (איחור_בנוהל(@נוהלי_שלוחות,@20231003))
+define case2()
+  under "First committee procedures were due six months after publication and temporary ones fill the gap (2)" if איחור_בנוהל(@נוהלי_שלוחות,@20231004)
+define case3()
+  under "First committee procedures were due six months after publication and temporary ones fill the gap (3)" if נוהל_זמני(@רון,@נוהלי_שלוחות,@20231101)
+define case4()
+  under "First committee procedures were due six months after publication and temporary ones fill the gap (4)" if not (נוהל_זמני(@רון,@נוהלי_דיווח,@20231101))

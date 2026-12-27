@@ -1,0 +1,6 @@
+define case1()
+  under "Eighty members extend the incapacity. Before the twenty-sixth Knesset the answer needs the earlier text" if נבצר_זמנית(@נ1,@20270209) and not נבצר_זמנית(@נ2,@20270209)
+define case2()
+  under "Eighty members extend the incapacity. Before the twenty-sixth Knesset the answer needs the earlier text (2)" if across some record (נבצר_זמנית(@נ4,@20260101)) and across some record (not (נבצר_זמנית(@נ4,@20260101)))
+define case3()
+  under "Eighty members extend the incapacity. Before the twenty-sixth Knesset the answer needs the earlier text (3)" if נבצר_זמנית(@נ4,@20260101) or not הנוסח_הקודם_מחייב_תוצאה_אחרת(@20260101)

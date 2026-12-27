@@ -1,0 +1,8 @@
+define case1()
+  under "The quarterly grant starts with the month of the request and stops with a second pension" if across some record (זכאי_למענק_רבעוני(@חנה,@20250301)) and across some record (not (זכאי_למענק_רבעוני(@חנה,@20250301)))
+define case2()
+  under "The quarterly grant starts with the month of the request and stops with a second pension (2)" if זכאי_למענק_רבעוני(@חנה,@20250301) or not הקצבה_בשל_נזקי_בריאות(@חנה)
+define case3()
+  under "The quarterly grant starts with the month of the request and stops with a second pension (3)" if not (זכאי_למענק_רבעוני(@חנה,@20250228) or זכאי_למענק_רבעוני(@חנה,@20250402))
+define case4()
+  under "The quarterly grant starts with the month of the request and stops with a second pension (4)" if חודש_תשלום_רבעוני(@202504) and not חודש_תשלום_רבעוני(@202503) and טעונה_החלטה(@בקשה4,@20250401) and not טעונה_החלטה(@בקשה4,@20250501)
