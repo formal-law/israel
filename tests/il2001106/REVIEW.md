@@ -12,7 +12,7 @@ Consolidation: https://he.wikisource.org/w/index.php?oldid=3079194 (CC BY-SA 4.0
 
 * Days are `YYYYMMDD`. Amounts are agorot a month. A calculation must list every amount it passes through, including amounts printed in the law. `חסר_סכום_ברשומה` finds an entitled veteran whose amount was not listed.
 * Give each disability rank with the day it took effect. Give updated amounts with the day they start. Without one, the printed amounts apply from 1 January 2024. Earlier amounts are not included.
-* The publication day of the 1954 law must be supplied. `payments.facts` and others use a placeholder.
+* The publication day of the 1954 law must be supplied. `entitlement.facts`, `rates.facts` and `spouses.facts` use a placeholder.
 * Service, applications, payments and decisions are closed records. Causation, inability to earn, sufficient cause and new evidence are open.
 
 ## Reading by section
