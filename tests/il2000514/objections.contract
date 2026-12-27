@@ -1,0 +1,8 @@
+define case1()
+  under "One objection, followed by an appeal and a later order" if הכרעה_מיידית_קודמת(@סמי,@תיק,@2025010100) and הכרעה_מיידית_קודמת(@סמי,@תיק,@2025010101) and not הכרעה_מיידית_קודמת(@סמי,@תיק,@2025010200)
+define case2()
+  under "One objection, followed by an appeal and a later order (2)" if הפסקת_דיון(@עלי,@תיק,@2025010201) and not הפסקת_דיון(@עלי,@תיק,@2025010202)
+define case3()
+  under "One objection, followed by an appeal and a later order (3)" if סמכות_צו_הפסקה(@רן,@עלי,@תיק,@2025010203) and not הפסקת_דיון(@עלי,@תיק,@2025010203) and הפסקת_דיון(@עלי,@תיק,@2025010204) and not הפסקת_דיון(@עלי,@תיק,@2025010205)
+define case4()
+  under "One objection, followed by an appeal and a later order (4)" if פסלות(@סמי,@תיק) and not פסלות(@סמי,@אחר)

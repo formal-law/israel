@@ -1,0 +1,6 @@
+define case1()
+  under "The final day for filing through the estate after a 31 August death" if תובע_לתלויים(@דן,@רן,@גל,@תאונה,@20250228) and not תובע_לתלויים(@דן,@גל,@גל,@תאונה,@20250228)
+define case2()
+  under "The final day for filing through the estate after a 31 August death (2)" if תובע_לתלויים(@דן,@גל,@גל,@תאונה,@20250301)
+define case3()
+  under "The final day for filing through the estate after a 31 August death (3)" if חלוקה_בניכוי_הוצאות_שלא_נגבו(@דן,@גל,@תאונה,@תיק) and not חלוקה_בניכוי_הוצאות_שלא_נגבו(@דן,@רן,@תאונה,@תיק)

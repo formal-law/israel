@@ -1,0 +1,8 @@
+define case1()
+  under "Same asset and holder in the six-year window, year-end status and private use" if פחת_נוסף_ב(@דן,@מכונה,@2008)
+define case2()
+  under "Same asset and holder in the six-year window, year-end status and private use (2)" if not פחת_נוסף_ב(@דן,@רכב,@2008)
+define case3()
+  under "Same asset and holder in the six-year window, year-end status and private use (3)" if not סוף(@דן,@מכונה,@2008)
+define case4()
+  under "Same asset and holder in the six-year window, year-end status and private use (4)" if not חלון(@רות,@מכונה,@2008)

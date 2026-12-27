@@ -1,0 +1,15 @@
+# Written by tools/cases.py from currency.facts. Change that file.
+סוג הוצאה = אין
+סוג הכנסה = אין
+סוג מספר = 90, 91, 30
+סוג נישום = רות
+סוג נכס = אין
+סוג פריט = אין
+סוג צו = אין
+סוג רגע = 0
+סוג שנה = 2008, 2009
+
+# The extended period expires after 2008 and an unproved request stays open
+כן בקשת_מטבע_חוץ_ביום(רות,2008,90)
+כן בקשת_מטבע_חוץ_ביום(רות,2008,91)
+כן בקשת_מטבע_חוץ_ביום(רות,2009,90)

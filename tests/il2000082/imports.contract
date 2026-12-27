@@ -1,0 +1,8 @@
+define case1()
+  under "An ingredient defense does not settle the import charge" if מוסמך_יבוא(@לוי,@יין)
+define case2()
+  under "An ingredient defense does not settle the import charge (2)" if not (מוסמך_יבוא(@כהן,@יין))
+define case3()
+  under "An ingredient defense does not settle the import charge (3)" if הגנת_תום_לב(@כהן,@יין)
+define case4()
+  under "An ingredient defense does not settle the import charge (4)" if מאסר_שנה(@כהן,@יין)

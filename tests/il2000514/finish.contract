@@ -1,0 +1,6 @@
+define case1()
+  under "Evidence before leaving, and the full last day" if סיום_דיון(@דן,@ערר,@2024033100) and סיום_דיון(@דן,@ערר,@2024033199) and not סיום_דיון(@דן,@ערר,@2024040100)
+define case2()
+  under "Evidence before leaving, and the full last day (2)" if not (סיום_דיון(@רן,@ערר,@2024033100) or סיום_דיון(@דן,@אחר,@2024033100) or סיום_דיון(@דן,@מאוחר,@2024033100))
+define case3()
+  under "Evidence before leaving, and the full last day (3)" if סיום_דיון(@יעל,@ערר,@2024033100) and not סיום_דיון(@יעל,@ערר,@2023112900)

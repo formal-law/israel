@@ -1,0 +1,8 @@
+define case1()
+  under "Ministerial notice, meeting and transmission" if חובת_הודעה(@אחד,@2025010101) and חובת_הודעה(@אחד,@2025010102) and not חובת_הודעה(@אחד,@2025010200)
+define case2()
+  under "Ministerial notice, meeting and transmission (2)" if חובת_כינוס(@אחד,@2025010200) and not חובת_כינוס(@אחד,@2025010201)
+define case3()
+  under "Ministerial notice, meeting and transmission (3)" if המלצה(@ועדה,@עלי,@אחד,@2025010201) and not המלצה(@ועדה,@עלי,@שני,@2025010201) and not פעילות(@ועדה,@2025010202)
+define case4()
+  under "Ministerial notice, meeting and transmission (4)" if not מינוי_נשיא_המדינה(@ועדה,@עלי,@אחד,@2025010201) and מינוי_נשיא_המדינה(@ועדה,@עלי,@אחד,@2025010202) and not מינוי_נשיא_המדינה(@ועדה,@עלי,@אחד,@2025010203)

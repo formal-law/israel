@@ -1,0 +1,21 @@
+# Written by tools/cases.py from reports.facts. Change that file.
+סוג אדם = אין
+סוג גוף = דתית
+סוג הטבה = אין
+סוג הליך = אין
+סוג יום = 2027, 20280331, 20280402, 20280101
+סוג מידה = 0
+סוג נושא = אין
+סוג רגע = 2, 4, 1, 3
+סוג תעודה = אין
+סוג תקן = אין
+
+# The chair and minister each owe a report. Late performance preserves lateness
+כן שנת_דוח(2027)
+כן דיווח_לוועדת_הפנים(ראש_הוועדה,2027,20280331)
+כן דיווח_לוועדת_הפנים(השר,2027,20280402)
+
+# One annual recipient receives the local report earlier than the other
+כן מועצה_דתית(דתית)
+כן דוח_כשרות_שנתי(דתית,2027,למועצה,2)
+כן דוח_כשרות_שנתי(דתית,2027,לשר,4)

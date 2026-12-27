@@ -1,0 +1,6 @@
+define case1()
+  under "A separate sale has no certified ingredient and the sale rule survives amendment" if מסלול_מכירה_בעונשין(@כהן,@לחם,@20260718) and מסלול_מכירה_בעונשין(@כהן,@לחם,@20260719)
+define case2()
+  under "A separate sale has no certified ingredient and the sale rule survives amendment (2)" if not מסלול_יבוא_בעונשין(@כהן,@לחם,@20260718) and מסלול_יבוא_בעונשין(@כהן,@לחם,@20260719)
+define case3()
+  under "A producer has no personal certificate and a marked item lacks the classification" if הפרת_ייצור(@כהן,@יין) and הפרת_סימון(@כהן,@יין)
