@@ -1,0 +1,8 @@
+define case1()
+  under "Each battery kind has its own target, an expired plant does not count, and the sum follows the shortage" if עמד_ביעד(@רון,@סוללה_אחרת,@2015)
+define case2()
+  under "Each battery kind has its own target, an expired plant does not count, and the sum follows the shortage (2)" if not (עמד_ביעד(@רון,@עופרת,@2015))
+define case3()
+  under "Each battery kind has its own target, an expired plant does not count, and the sum follows the shortage (3)" if not (עמד_ביעד(@רון,@עופרת,@2021))
+define case4()
+  under "Each battery kind has its own target, an expired plant does not count, and the sum follows the shortage (4)" if עיצום_יעד_סוללות(@רון,@עופרת,@2015,@300) and not עיצום_יעד_סוללות(@רון,@עופרת,@2015,@301) and not עיצום_יעד_סוללות(@רון,@עופרת,@2015,@299)

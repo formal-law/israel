@@ -1,0 +1,4 @@
+define case1()
+  under "A center may pass waste only to a regulated site, and a facility must remove the listed parts" if הפרה(@מע2,@העברה_מן_המרכז) and not הפרה(@מע1,@העברה_מן_המרכז)
+define case2()
+  under "A center may pass waste only to a regulated site, and a facility must remove the listed parts (2)" if הפרה(@מע1,@טיפול_שלא_לפי_התוספת) and not הפרה(@מע2,@טיפול_שלא_לפי_התוספת)

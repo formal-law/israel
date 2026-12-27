@@ -1,0 +1,6 @@
+define case1()
+  under "A reasoned extra month counts only when it was given while the first month ran" if not (הפרת_התקשרות_יצרן(@רון,@צג,@20250215) and נימק(@דח))
+define case2()
+  under "A reasoned extra month counts only when it was given while the first month ran (2)" if הפרת_התקשרות_יצרן(@רון,@צג,@20250215) or נימק(@דח)
+define case3()
+  under "A reasoned extra month counts only when it was given while the first month ran (3)" if הפרת_התקשרות_יצרן(@רון,@צג,@20250216)

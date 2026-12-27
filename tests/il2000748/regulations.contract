@@ -1,0 +1,8 @@
+define case1()
+  under "Each regulation needs its own consents, and a rule on marking binds only once in force" if תקנה_בתוקף(@תק1,@סימון_ציוד,@20240201) and not תקנה_בתוקף(@תק1,@סימון_ציוד,@20240101)
+define case2()
+  under "Each regulation needs its own consents, and a rule on marking binds only once in force (2)" if not (תקנה_בתוקף(@תק2,@הפחתה_במקור,@20240201))
+define case3()
+  under "Each regulation needs its own consents, and a rule on marking binds only once in force (3)" if סימון_חסר(@חנן,@צג,@20240201) and not סימון_חסר(@חנן,@צג,@20240101)
+define case4()
+  under "The director may disclose producer data only for the law or to a public body that needs it" if גילוי_אסור(@דנה,@יד1,@20240201) and not גילוי_אסור(@דנה,@יד1,@20240101)

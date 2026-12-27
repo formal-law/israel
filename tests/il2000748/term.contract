@@ -1,0 +1,6 @@
+define case1()
+  under "An exemption written for more than five years is cut off, not void" if פטור_בתוקף(@נגה,@לא_ביתי,@20281231) and not פטור_בתוקף(@נגה,@לא_ביתי,@20290101)
+define case2()
+  under "The month to contract does not start before the cancellation notice is delivered" if not (פטור_בתוקף(@ליאור,@לא_ביתי,@20281231) or הפרת_התקשרות_יצרן(@ליאור,@צג,@20281231))
+define case3()
+  under "The month to contract does not start before the cancellation notice is delivered (2)" if הפרת_התקשרות_יצרן(@ליאור,@צג,@20290101)

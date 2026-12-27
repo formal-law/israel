@@ -1,18 +1,47 @@
-Gazette pages checked: SH 3572 pp992,1031 §119, 1035–36 §138 exceptions in local gazette https://fs.knesset.gov.il/25/law/25_lsr_14308264.pdf. SH 2372 p558 §§70–72 including omitted §72 restored from https://fs.knesset.gov.il/18/law/18_lsr_301464.pdf PDF page index 29 lines 1925–47. Pinned https://he.wikisource.org/w/index.php?oldid=3098999 CC BY-SA 4.0. Schedule numbers parenthesized. Communications Law title changes only on 28 July 2028.
-Expect other printed board at 10 excluded, above included, mobile independent. Household return requires similar item and amount, hazardous waste exception. No landfill ban before 2021. Same location permit required. Battery targets shift 2019, equipment 2021. Appeal 30 days vs payment 45. Unproved predicates remain open.
+# Environmental treatment of electrical and electronic equipment and batteries · 2000748
 
-First reading. 16 verified contracts. Replacing strict area above 10 cm² with inclusive failed equal. Rates in parts per thousand for targets, ordinary percentages for penalties. Illustrative trial records for same device under alternative measurement scenarios. Hazard, approvals, treatment and status under regulations supplied. YYYYMMDD dates, ordinary commencement per postponement cited at pinned §73 (KT 5774 p677), chapter IX subject to separate regulations. Indexing and comprehensive treatment calculations external. Provisions on duties and sanctions use selected operative branches, not every alternative. Reconstructed §§70–72 apply to original amendments, no independent consolidation of target laws.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the
+refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-## 2026-12-20-3583-0008
+## Sources
 
-SH 3583 §§1–2. Published after the 19 December register. Effective from the 28 July 2026 publication of SH 3572. Intervening acts and reliance require separate review. [Gazette p. 8](https://olaw.org.il/laws/law-3583.pdf#page=2)
+* [Pinned consolidation](https://he.wikisource.org/w/index.php?oldid=3098999), CC BY-SA 4.0. Schedule numbers are parenthesized.
+* SH 2372 p558 §§70–72, including the omitted §72, restored from the [original gazette](https://fs.knesset.gov.il/18/law/18_lsr_301464.pdf).
+* SH 3572 pp992, 1031 §119 and pp1035–36 §138, in the [local gazette](https://fs.knesset.gov.il/25/law/25_lsr_14308264.pdf) and the [July print](https://olaw.org.il/laws/law-3572.pdf#page=41).
+  It would have changed only the title of the Communications Law named in the second schedule, from 28 July 2028.
+* SH 3583 §§1–2, [December print](https://olaw.org.il/laws/law-3583.pdf#page=2) p8, repeals that act from its publication day. Intervening acts and reliance need separate review.
+* Both editions have the same text, so they carry the same rules. The edition of July 2026 has its own record.
+* The old review cites KT 5774 p677 for the postponed commencement. The order itself was not read.
 
-# SH 3583 review · 2000748
+## How to supply records
 
-[July print](https://olaw.org.il/laws/law-3572.pdf#page=41) §119, §138 pp1035–36 and transitions through §149, [December print](https://olaw.org.il/laws/law-3583.pdf#page=2) p8 §§1–2. Checked the rendered amendment and commencement pages and the December facsimile. No exception to the two-year default applies here. On the retrospective reading the repeal published 20 December 2026 operates from 28 July 2026. The scheduled change on 28 July 2028 therefore drops out. No general revival or decision on completed acts, reliance, appointments or other independent instruments. [Earlier consolidation](https://he.wikisource.org/w/index.php?oldid=3098999) CC BY-SA 4.0, with [prior review](../../../../../checks/il2000748/REVIEW.md).
+Dates are `YYYYMMDD`. Registers are closed: what is not listed did not happen. Enter an uncertain fact of a closed
+register as a variable. Evaluations are open. Sold weight, thresholds, longest side, screen area and updated sums must be
+complete. Three checks show gaps: no longest side, no 31 December for a target year, and no updated sum for the year.
+Weights are in kilograms and rates in thousandths. An act (`בוצע`) names a person, a day and its subject. The offence is derived from the duties.
 
-§119, p1031. Schedule 2 item 1(4), linked from §38(b), keeps the Communications Law (Telecommunications and Broadcasting) title. The proposed change shortened only the title. No textual correction or change to the printed-circuit removal criteria. The source model contained a prospective title switch missed in the initial screen. Its timing was correct for the unrepealed July act.
+## Reading by section
 
-Expect the mobile device branch to apply without an area threshold after the former change date. A different device at exactly 10 cm² fails and at 11 succeeds. Test a non-board separately. Preserve the independent landfill and battery dates and hazardous-waste exception.
+* §§2, 63: groups follow the listed family and measured size. Classification under §63(b) is recorded after applying its definitions.
+* §§3–4: totals are compared by multiplication. Reuse leaves the equipment base, and recovery counts up to 5% of it. Each battery kind has its own target.
+* §8: the body carries reports and targets while the contract runs. For a target, the contract in force on 31 December decides.
+* §§9, 14: an exemption beyond five years is cut off. Recognition lasts five years. Conditions of recognition have start and end days.
+* §§5, 12, 21, 39: reports are due 2 or 6 months after the period. A financial year is the calendar year. A late report remains a breach.
+* §§26, 31, 35, 38: requirements are entered as deficiencies with a day of discovery and of repair.
+* §§47–55: silence turns the notice into a demand on the last day of the argument period. Payment, appeal and arrears run from there.
+* §73: commencement is 1 January 2014, or the day set by approved orders.
+* §50(b): a breach is repeated only if the earlier sanction or conviction came by the day of the new breach.
+* §17(a)(2)(b): the division of costs by transferred weight is left to the contract.
+* External: Penal Law fines, interest, levy and fee rates, official updated sums, court procedure and company law tests.
+  Per-ton sums of §46(e) use the amounts printed in the law and not their yearly update.
+* §§70–72 amend three other laws. Only the forum and the enforcement route are stated here. The amendments belong to those titles.
 
-Removed the orphan future reference definition. The unchanged mobile input takes its meaning from the printed Communications Law definition. Evaluate the undated board observations as alternative measurements on 29 July 2028. The handset passes even with an explicit negative area observation, while the casing fails despite handset status. Rebinding mobile status to any item failed equal(). All 17 checks passed. Only rules.law changed among the book files.
+Untested: §§16(ב)–(ג) and 17(ד), assembly deadlines and distributions, the levy and fees, bylaws, §65(ב), refunds, instalments, publication periods, and most links from a duty to its offence.
+
+## Questions for review
+
+1. §8(a): is a producer with a contract also liable for a missed target? The draft puts it on the body alone (`carried.facts`).
+2. §46(e): does “every ton” include part of a ton? A shortage of 150 kg at 2,000 per ton gives 300 here and would give nothing if only whole tons count (`batteries.facts`).
+3. §5(c): does a period of two months from 30 June end on 30 or 31 August? The draft takes 30 August (`reports.facts`).
+4. §12(f): a producer passes the threshold in its first year of sales, with no earlier limited year. The draft gives no month of grace. No record tests this.
+5. §49(d): are 45 days to pay counted from the end of the argument period or from the notice? The draft takes the end (`silence.facts`).
