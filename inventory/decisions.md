@@ -126,6 +126,7 @@ including where they differ from a provisional recommendation. These are languag
 | Reporting and service under successive lists | [Notice across editions](questions/notice.md) |
 | Earlier transactions and concurrent amendments | [Housing and students](questions/continuation.md) |
 | Which version governs an earlier event | [Effective dates](questions/effective.md) |
+| Timing, proof and responsibility for transactions | [Transport and consumers](questions/allocation.md) |
 
 ## Three comparisons with the preceding rules
 
