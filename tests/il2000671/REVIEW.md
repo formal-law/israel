@@ -6,7 +6,7 @@ https://fs.knesset.gov.il/17/law/17_lsr_300869.pdf
 
 Original passed November 5 and published November 16 2008. Text begins at L35 on p.76 after a separate act, ends before signatures at L314 on p.80. No amendments or corrections listed. [Pinned mirror](https://he.wikisource.org/w/index.php?oldid=2934477), CC BY-SA 4.0. Removed editorial markdown, enactment footer and signatures.
 
-Language models wrote this first approximation. Author checks only. No lawyer has checked it. The refrigerator safety example at `1a55bdb5` informed testing conditions at the act. Military rescue there informed separating participants and earlier events. Both had two clean model readings. 57 checks across eight records. Assume commencement on publication. §24 admits earlier filings if hearings had not begun, with uncertainty preserved in [Procedure](procedure.facts).
+Language models wrote this first approximation. Author checks only. No lawyer has checked it. The refrigerator safety example at `1a55bdb5` informed testing conditions at the act. Military rescue there informed separating participants and earlier events. Both had two clean model readings. 58 checks across eight records. Assume commencement on publication. §24 admits earlier filings if hearings had not begun, with uncertainty preserved in [Procedure](procedure.facts).
 
 Use YYYYMMDDnn slots within each day. Identify each claimant's cause separately within the suit and identify each disposition. Give complete lists of dated roles, facts, holdings, restrictions and acts, with varying rows for uncertain events. Use year-month-day dates for service calculations and provide the party and status at the service instant. Open findings include character of commerce, knowledge and judicial assessments.
 

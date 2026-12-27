@@ -41,3 +41,5 @@
 כן דרש_הנאשם_זימון(תיק,גד,4)
 כן מסרו_הודעה(תיק,גד,4)
 כן מועד_עדות(תיק,גד,5)
+
+# Only payment by the buyer at the first event can establish the right then

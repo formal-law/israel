@@ -1,6 +1,6 @@
 # Women's Equal Rights Law, 1951
 
-**First approximation.** Language models drafted these rules and 49 author checks. No lawyer has reviewed them. The refrigerator example at `1a55bdb5` informed the separation of permissions, duties and breaches. The military rescue example there informed participant identity, event timing and separate findings for evidence. Both examples had two clean model readings and no legal review.
+**First approximation.** Language models drafted these rules and 50 author checks. No lawyer has reviewed them. The refrigerator example at `1a55bdb5` informed the separation of permissions, duties and breaches. The military rescue example there informed participant identity, event timing and separate findings for evidence. Both examples had two clean model readings and no legal review.
 
 ## Sources and timing
 
