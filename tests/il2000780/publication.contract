@@ -1,0 +1,6 @@
+define case1()
+  under "The notice of an old appointment does not publish a new one" if not (מינוי_טעון_פרסום(@רות,@20230101))
+define case2()
+  under "The notice of an old appointment does not publish a new one (2)" if מינוי_טעון_פרסום(@רות,@20240101)
+define case3()
+  under "The notice of an old appointment does not publish a new one (3)" if not (מינוי_טעון_פרסום(@יוסי,@20240101))

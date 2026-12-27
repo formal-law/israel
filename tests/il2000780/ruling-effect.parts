@@ -1,0 +1,3 @@
+book il2000780.units/ruling-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000780.units/ruling.law lexicon ../../../hereby/lexicons/he.txt
+record ruling-effect.law lexicon ../../../hereby/lexicons/he.txt

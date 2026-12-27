@@ -1,0 +1,4 @@
+define case1()
+  under "The bars on conflicts of interest are applied to the tourism administration too (question 6)" if not (חבר_קבוע(@חבר_א,@מינהלת_התיירות,@20240301))
+define case2()
+  under "The bars on conflicts of interest are applied to the tourism administration too (question 6) (2)" if חייב_להימנע(@חבר_ב,@הצבעה_א)

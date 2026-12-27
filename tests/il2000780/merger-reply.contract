@@ -1,0 +1,6 @@
+define case1()
+  under "A reply given before the merger request was filed does not answer it, and silence approves after 90 days" if not (ההטבות_עוברות(@מיזוג_א,@20240613))
+define case2()
+  under "A reply given before the merger request was filed does not answer it, and silence approves after 90 days (2)" if ההטבות_עוברות(@מיזוג_א,@20240614)
+define case3()
+  under "A reply given before the merger request was filed does not answer it, and silence approves after 90 days (3)" if not (ההטבות_עוברות(@מיזוג_ב,@20240614))

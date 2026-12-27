@@ -1,0 +1,6 @@
+define case1()
+  under "A plant the tax authority accepted as industrial is approved for a grant only in area A, like any industrial plant" if רשאית_לאשר(@תכנית_א,@20250601)
+define case2()
+  under "A plant the tax authority accepted as industrial is approved for a grant only in area A, like any industrial plant (2)" if not (רשאית_לאשר(@תכנית_א,@20250701))
+define case3()
+  under "A plant with no ruling and not recorded as industrial has no area condition" if רשאית_לאשר(@תכנית_ב,@20250701)

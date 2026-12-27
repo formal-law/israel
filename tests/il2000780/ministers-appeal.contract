@@ -1,0 +1,4 @@
+define case1()
+  under "The ministers decide only on an opinion given after the appeal" if not (השרים_רשאים_להכריע(@דחייה_א,@20250301))
+define case2()
+  under "The ministers decide only on an opinion given after the appeal (2)" if השרים_רשאים_להכריע(@דחייה_ב,@20250301)
