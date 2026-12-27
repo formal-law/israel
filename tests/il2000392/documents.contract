@@ -1,0 +1,8 @@
+define case1()
+  under "33 each recipient must receive the same document" if נותר_למסור(@דן,@פועלים,@מכר,@תשקיף,@מטפל,@19950528) and נותר_למסור(@דן,@פועלים,@מכר,@תשקיף,@מטפל,@19950529) and not נותר_למסור(@דן,@פועלים,@מכר,@תשקיף,@מטפל,@19950530)
+define case2()
+  under "33 legal prohibition for controlled company" if חובת_שיתוף(@בת,@פועלים,@מכר) and not חובת_מסירה(@בת,@פועלים,@מכר,@תשקיף)
+define case3()
+  under "20 the committee chair reports after this election" if נותר_לדווח(@טל,@ועדה,@פועלים,@שנתי,@19950528) and not נותר_לדווח(@טל,@ועדה,@פועלים,@שנתי,@19950529)
+define case4()
+  under "20 transfer of the correct revised list to the other committee" if נותר_להעביר_עדכון(@פועלים,@שנתי,@אחרת,@רשימה,@19950529) and not נותר_להעביר_עדכון(@פועלים,@שנתי,@אחרת,@רשימה,@19950530)

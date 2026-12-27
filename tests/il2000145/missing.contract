@@ -1,0 +1,4 @@
+define case1()
+  under "Only the assigned welfare field remains unknown" if (חסר_בדוח(@רווחה,@מלא,@2024) and not כולל_בשנה(@מלא,@רווחה,@מספר_תסקירים_במשפחה_לפי_החוק,@2024)) or (not חסר_בדוח(@רווחה,@מלא,@2024) and כולל_בשנה(@מלא,@רווחה,@מספר_תסקירים_במשפחה_לפי_החוק,@2024))
+define case2()
+  under "Only the assigned welfare field remains unknown (2)" if across some record (חסר_בדוח(@רווחה,@מלא,@2024)) and across some record (not (חסר_בדוח(@רווחה,@מלא,@2024)))

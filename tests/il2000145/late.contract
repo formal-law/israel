@@ -1,0 +1,2 @@
+define case1()
+  under "A late report can still discharge the remaining obligation" if ממתין_לדוח(@רווחה,@2024,@20250301) and ממתין_לדוח(@רווחה,@2024,@20250302) and not ממתין_לדוח(@רווחה,@2024,@20250303)
