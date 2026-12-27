@@ -9,19 +9,23 @@
 סוג ימים = 0
 סוג כסף = 0
 סוג מידע = אין
+סוג סכום_עיצום = 650, 660, 670, 1320, 1300, 8040, 16080
 סוג עיצום = ע1, ע2, ע3, ע4, ע5, ע6, ע7, ע8, ע9
 סוג צריכה = אין
 סוג קביעה = אין
 סוג קופה = אין
 סוג קופת_חולים = אין
 סוג שיעור = 0
-סוג שנה = 2026
+סוג שנה = 2026, 2027, 2028
 סוג שקל = 0
 סוג שקלים = 0
 סוג תאריך = 20250101, 20270111, 20240101, 20261211, 20261110, 20261111, 20261001, 20280111, 20290111
 סוג תקבול = אין
 
-# Each full month of delay costs 500 until the report arrives, across the new year
+# Each full month of delay costs the updated sum of the notice year until the report arrives
+כן סכום_חודשי_מעודכן(2026,650)
+כן סכום_חודשי_מעודכן(2027,660)
+כן סכום_חודשי_מעודכן(2028,670)
 כן התמנה(רות,מנהל_רשות_המסים,20250101)
 כן פסק_מלכהן(רות,מנהל_רשות_המסים,20270111)
 כן התמנה(תום,מנהל_רשות_המסים,20270111)
@@ -69,7 +73,7 @@
 כן מטיל_העיצום(ע7,תום)
 כן יסוד_סביר_לאי_הגשה(ע7)
 
-# Twelve months after a January deadline cost 6,000. Twenty-four months are flagged and not priced
+# Twelve months after a January deadline cost twelve updated sums. Twenty-four months are flagged and not priced
 כן עיצום_על(ע8,סרבן)
 כן עיצום_בגין_רבעון(ע8,2026,4)
 כן יום_העיצום(ע8,20280111)

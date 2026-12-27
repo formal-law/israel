@@ -1,0 +1,6 @@
+define case1()
+  under "Exactly the maximum of 2027 returns nothing" if חוב_לאוצר(@בנק4,@2027,@20280501)
+define case2()
+  under "Exactly the maximum of 2027 returns nothing (2)" if not (הסכום_המרבי_נחצה(@2027))
+define case3()
+  under "Exactly the maximum of 2027 returns nothing (3)" if not (חוב_החזר(@בנק4,@2027,@20280501))
