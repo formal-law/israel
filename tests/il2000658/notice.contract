@@ -1,0 +1,8 @@
+define case1()
+  under "Item eight survives and notice to one employer does not establish notice to another" if יום_נוסף(@דן,@20260719) and יום_נוסף(@דן,@20260720)
+define case2()
+  under "Item eight survives and notice to one employer does not establish notice to another (2)" if בחירה(@דן,@גל,@2026,@20260719)
+define case3()
+  under "Item eight survives and notice to one employer does not establish notice to another (3)" if not (בחירה(@דן,@גל,@2026,@20260720))
+define case4()
+  under "Item eight survives and notice to one employer does not establish notice to another (4)" if across some record (בחירה(@דן,@רון,@2026,@20260720)) and across some record (not (בחירה(@דן,@רון,@2026,@20260720)))

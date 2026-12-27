@@ -1,8 +1,22 @@
-# First reading
-https://fs.knesset.gov.il/25/law/25_lsr_12958311.pdf
-Gazette pages checked: 3525 pp.544,562–563 title and §§5–6 via browser text and rendered p563. Original https://fs.knesset.gov.il/23/law/23_lsr_575135.pdf pp.159–160,162 §§6,14 via web PDF.
-Mirror https://he.wikisource.org/w/index.php?oldid=3016723 CC BY-SA 4.0. Consolidated reading. Earlier publication history remains open.
-Expected Five leave days suffice Feb 28 and March 1 only, dismissal needs ten. Other claimant history cannot substitute. Unknown residency remains open. March pension 2000 yields 2000.
-One interruption per employment event, dates YYYYMMDD, pension and wages NIS, consecutive days certified. External periods under §38ג and §179כח, highest three insured months and prior entitlement externally determined. §14 original insertion with expired period per mirror. No historical backfill. Both 2000 dates in §§5–6 printed as such. Removed duplicate §6(b)(2) against print.
-Final date in §14 verified in https://fs.knesset.gov.il/24/law/24_lsr_603272.pdf §6(4). Unemployment in tenths of percent. Date input in reduction and cutoff is publication plus 30 days. War days are certified counts after continuity exceptions. Daily rates assume exact arithmetic. Prorating factors returned separately. First payment clock from §6 of amending act.
-COVID and wartime grants, filing and reimbursement. Nine checks. Strict five days failed feb and march. Prior eligibility and wage ranking external.
+# Special grants at 67 and above
+
+This first approximation was written by a language model. Author checks only. No lawyer has reviewed it. At `1a55bdb5` refrigerator safety informed the separation of events from later effects, and military rescue informed the use of prior employment and person-specific evidence. Both examples had two clean model readings and no legal review.
+
+## Sources
+
+[Consolidation](https://he.wikisource.org/w/index.php?oldid=3016723) under CC BY-SA 4.0. Prior checks covered [Gazette 3525, pp. 544, 562–563](https://fs.knesset.gov.il/25/law/25_lsr_12958311.pdf) §§5–6 including rendered p. 563, the [original, pp. 159–160, 162](https://fs.knesset.gov.il/23/law/23_lsr_575135.pdf) §§6, 14, and the [extension, §6(4)](https://fs.knesset.gov.il/24/law/24_lsr_603272.pdf). The amendment prints 2000 twice. Follow the title and Hebrew year for 2020. Prior transcription removed a duplicate §6(b)(2) against print. Only the May 2026 change has a comparison against the immediately preceding wording. Earlier publication history remains incomplete.
+
+## Scope and record
+
+Use YYYYMMDD days, YYYYMM months and YYYYMMDDnn moments with two digits ordering events on each day. Each interruption identifies one employee and job. Use complete event and status records except open residence. Supply valid dates, months, count and amount candidates, including the actual end date (normally 20210630) and all intermediate figures used in calculations. Amounts are exact shekels with no rounding model. Assess established facts, including agreed durations and certified days, after the relevant period.
+
+* **§§1–8A.** Supply the first applicable statistical releases at each threshold in tenths of a percent and their dates plus 30 days, together with employment before the first interruption. The model checks cause by filing date. Prior-month and June entitlement are certified per person. Full-month, return, pension band, early cutoff, reduced payment and continuation factors are separate. Supply month length. Combine factors separately for part-month changes. No rule decides a new claimant's baseline with no pre-publication award.
+* **§§8B–8H.** Use external §38C and §179-28 period membership and the three highest insured months out of six. Supply uninterrupted duration, any second-period span including work and its workday count, and actual unemployment days within each covered month. The first period has a separate unemployment streak. Test entitlement and amount together. The second period tolerates two workdays on leave only. The third period uses the March 2026 employment law and the change on 4 May. The external period's own extensions remain inputs.
+* **§§9–11, 15.** Bundle required details by applicant. Telephone availability refers to the channel for that filing. The office can seek needed evidence after submission. Filing limits use inclusive anniversaries of 30 June 2020, 9 November 2023, 23 July 2025 and 31 March 2026 as in the earlier reading, without holiday adjustments. A claim may cover multiple months. Assume one complete award per person, route and month. Performance and emergency payments count only for their respective months. The 45-day window in amending §6 ends on 18 June 2026 and concerns first payments. External §§303 and 315 remain outside scope.
+* **§§12–15.** Classify a given award for income support and Chapter XI, using certified partial status and causal loss of benefit. Include the labour court's exclusive jurisdiction, the finance minister and each Treasury reimbursement. Apply temporary §14 to expenditure incurred through 2021, allowing earlier emergency expenses from commencement and treating accrued debts as surviving expiry.
+
+## Questions for review
+
+1. **§8G and amending §5(3).** A five-day leave beginning 1 March fails on 3 May and passes on 4 May in `il2142072.facts`. A reading reopening prior refusals could also affect closed claims. The model answers fresh assessments only. Check any applicable finality rule before extending retroactive coverage to past decisions.
+2. **§8E.** A twelve-day span includes two working days in `earlier.facts`. Counting the full span preserves eligibility and pays ten days. Merely pausing the count could require two further days. Check official counting practice before carrying this to similar leave provisions.
+3. **§§8A, 10(a).** A worker becomes eligible for September 2021 after the apparent June filing limit. An existing filing may cover later months here. A separate-application requirement could exclude them. Check any transitional extension and the Institute's filing procedure.

@@ -1,0 +1,8 @@
+define case1()
+  under "Separate registration and pay for two intervals" if רישום(@גל,@קיץ,@20260801) and רישום(@גל,@קיץ,@20260802) and not רישום(@גל,@קיץ,@20260805)
+define case2()
+  under "Separate registration and pay for two intervals (2)" if רישום(@גל,@סתיו,@20260914) and איחור(@גל,@סתיו) and not איחור(@גל,@קיץ)
+define case3()
+  under "Separate registration and pay for two intervals (3)" if מועד_דמים(@דן,@גל,@קיץ,@20260813) and not מועד_דמים(@דן,@גל,@קיץ,@20260814)
+define case4()
+  under "Separate registration and pay for two intervals (4)" if נותר_לשלם(@גל,@דן,@קיץ,@20260813) and נותר_לשלם(@גל,@דן,@קיץ,@20260814) and not נותר_לשלם(@גל,@דן,@קיץ,@20260815)

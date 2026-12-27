@@ -1,0 +1,4 @@
+define case1()
+  under "Four percent of an hourly worker's pay goes to the branch fund" if תשלום_מספיק(@דן,@גל,@2026,@40) and not תשלום_מספיק(@דן,@גל,@2026,@39)
+define case2()
+  under "Four percent of an hourly worker's pay goes to the branch fund (2)" if חוב_בתחילת_חודש_הבא(@דן,@גל,@2026,@נופש)

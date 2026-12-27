@@ -1,0 +1,8 @@
+define case1()
+  under "Full year allowance and a short hourly job" if תמורה(@דן,@גל,@2026) and not תמורה(@טל,@גל,@2026)
+define case2()
+  under "Full year allowance and a short hourly job (2)" if יחס(@199,@16,@200,@15) and not יחס(@199,@16,@200,@16) and יחס(@200,@16,@200,@16)
+define case3()
+  under "Full year allowance and a short hourly job (3)" if ימי_חופשה(@טל,@גל,@2026,@15) and not ימי_חופשה(@דן,@גל,@2026,@15)
+define case4()
+  under "Full year allowance and a short hourly job (4)" if השבה(@נופש,@גל,@דן) and not השבה(@נופש,@גל,@טל) and not הסכם_דמים(@נופש,@גל,@דן)
