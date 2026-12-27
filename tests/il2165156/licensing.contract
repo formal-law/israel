@@ -1,0 +1,4 @@
+define case1()
+  under "Old business licence specifications and relief requests" if מפרט_בתוקף(@אחיד,@20241202) and מפרט_בתוקף(@מאושר,@20241202) and not מפרט_בתוקף(@עירוני,@20241202)
+define case2()
+  under "Old business licence specifications and relief requests (2)" if הקלה_לפי_נוסח_קודם(@בקשה1) and not הקלה_לפי_נוסח_קודם(@בקשה2)

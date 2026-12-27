@@ -1,0 +1,8 @@
+define case1()
+  under "Four payments follow a claim by the end of March" if מועד_תשלום(@תביעה1,@20250715) and מועד_תשלום(@תביעה1,@20260415)
+define case2()
+  under "Four payments follow a claim by the end of March (2)" if חייבים_לשלם(@תביעה1,@20250715,@20250715) and not חייבים_לשלם(@תביעה1,@20250715,@20250720)
+define case3()
+  under "A grant of 950 is paid once on the first date of its group" if מועד_תשלום(@תביעה2,@20251015) and not מועד_תשלום(@תביעה2,@20250715)
+define case4()
+  under "A grant of 950 is paid once on the first date of its group (2)" if not (מועד_תשלום(@תביעה2,@20260415))

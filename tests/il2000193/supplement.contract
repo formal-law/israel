@@ -1,0 +1,4 @@
+define case1()
+  under "A woman born in January 1962 receives the supplement for twelve months from the age of sixty-two" if תוספת_לאישה_מגיל_62(@רות,@20240115) and not תוספת_לאישה_מגיל_62(@רות,@20240114)
+define case2()
+  under "A woman born in January 1962 receives the supplement for twelve months from the age of sixty-two (2)" if תוספת_לאישה_מגיל_62(@רות,@20250114) and not תוספת_לאישה_מגיל_62(@רות,@20250115)

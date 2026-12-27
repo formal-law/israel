@@ -1,0 +1,8 @@
+define case1()
+  under "A single parent of a toddler adds the toddler grant to the enhanced amount" if ממוצעת(@נעה,@2026,@5000)
+define case2()
+  under "A single parent of a toddler adds the toddler grant to the enhanced amount (2)" if פעוט(@עומר,@נעה,@2026) and not פעוט(@אח,@נעה,@2026)
+define case3()
+  under "A single parent of a toddler adds the toddler grant to the enhanced amount (3)" if בסיס_חודשי(@נעה,@2026,@יחיד_עד_שניים,@3900000) and מענק_פעוטות(@נעה,@2026,@5000000)
+define case4()
+  under "A single parent of a toddler adds the toddler grant to the enhanced amount (4)" if מענק_לחודש(@נעה,@2026,@10850000)

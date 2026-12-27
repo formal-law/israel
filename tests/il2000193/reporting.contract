@@ -1,0 +1,6 @@
+define case1()
+  under "A change must be reported within sixty days. The fine also needs the registered notice" if עבירת_אי_דיווח(@דן,@20250501) and not עבירת_אי_דיווח(@דן,@20250430)
+define case2()
+  under "A change must be reported within sixty days. The fine also needs the registered notice (2)" if across some record (איחר_בדיווח(@רות,@20250501)) and across some record (not (איחר_בדיווח(@רות,@20250501)))
+define case3()
+  under "A change must be reported within sixty days. The fine also needs the registered notice (3)" if not (עבירת_אי_דיווח(@רות,@20250501))

@@ -1,0 +1,20 @@
+## A benefit cannot be attached, even for maintenance
+כן נעשתה_פעולה_בגמלה(דן,עיקול_למזונות)
+? yes: פעולה_בטלה(@דן,@עיקול_למזונות)
+## Vehicle regulations need the Finance Minister and the Knesset committee
+כן תקנה_בנושא(ק1,תקנות_9א)
+כן ניתן_לתקנה(ק1,הסכמת_שר_האוצר)
+כן תקנה_בנושא(ק2,תקנות_9א)
+כן ניתן_לתקנה(ק2,הסכמת_שר_האוצר)
+כן ניתן_לתקנה(ק1,אישור_ועדת_העבודה_והרווחה)
+? yes: תקנה_תקפה(@ק1) and not תקנה_תקפה(@ק2)
+## Benefits may be withheld for breaking training instructions without sufficient justification
+כן נהג(רות,הפרת_הוראות_הכשרה_או_שיקום)
+משתנה צידוק_מספיק(רות) = justified
+? open: רשאי_המוסד_לשלול(@רות)
+? yes: רשאי_המוסד_לשלול(@רות) or צידוק_מספיק(@רות)
+## Entering a home by force needs a judge's order
+כן חוקר_מוסמך(גל)
+כן ביקש_להיכנס(גל)
+כן יסוד_להניח_שיש_מידע(גל)
+? yes: רשאי_להיכנס(@גל,@מקום_מגורים_בכוח_ובצו_שופט) and not רשאי_להיכנס(@גל,@מקום_מגורים_בכוח)

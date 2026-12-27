@@ -1,0 +1,8 @@
+define case1()
+  under "Entitlement needs a claim, reports and at least twenty shekels" if ממוצעת(@דוד,@2026,@5000)
+define case2()
+  under "Entitlement needs a claim, reports and at least twenty shekels (2)" if בסיס_חודשי(@דוד,@2026,@רגיל_עד_שניים,@3900000) and זכאי_למענק(@דוד,@תביעה1,@2026,@46800000)
+define case3()
+  under "Entitlement needs a claim, reports and at least twenty shekels (3)" if מענק_שנתי(@אבי,@2026,@1500) and not זכאי_למענק(@אבי,@תביעה2,@2026,@1500)
+define case4()
+  under "Entitlement needs a claim, reports and at least twenty shekels (4)" if not (זכאי_למענק(@דוד,@תביעה2,@2026,@46800000))

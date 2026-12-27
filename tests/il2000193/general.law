@@ -1,0 +1,36 @@
+# Written by tools/cases.py from general.facts. Change that file.
+סוג אדם = דן, רות, גל
+סוג אחוזי_גמלה = 0
+סוג חודשי_גמלה = 0
+סוג ימי_חוץ = 0
+סוג יציאות = 0
+סוג מספר_יום = 45292
+סוג פריט = אין
+סוג רכב = אין
+סוג שנה = 2024
+סוג שנות_מאסר = 0
+סוג שקלים = 0
+סוג תאריך = 20240101
+סוג תקנה = ק1, ק2
+
+# לוח השנה
+כן מספרו_בלוח(20240101,45292)
+
+# A benefit cannot be attached, even for maintenance
+כן נעשתה_פעולה_בגמלה(דן,עיקול_למזונות)
+
+# Vehicle regulations need the Finance Minister and the Knesset committee
+כן תקנה_בנושא(ק1,תקנות_9א)
+כן ניתן_לתקנה(ק1,הסכמת_שר_האוצר)
+כן תקנה_בנושא(ק2,תקנות_9א)
+כן ניתן_לתקנה(ק2,הסכמת_שר_האוצר)
+כן ניתן_לתקנה(ק1,אישור_ועדת_העבודה_והרווחה)
+
+# Benefits may be withheld for breaking training instructions without sufficient justification
+כן נהג(רות,הפרת_הוראות_הכשרה_או_שיקום)
+משתנה צידוק_מספיק(רות) = justified
+
+# Entering a home by force needs a judge's order
+כן חוקר_מוסמך(גל)
+כן ביקש_להיכנס(גל)
+כן יסוד_להניח_שיש_מידע(גל)

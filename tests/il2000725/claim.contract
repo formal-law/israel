@@ -1,0 +1,8 @@
+define case1()
+  under "A claim is timely until 30 November and later only within an extension" if הוגשה_במועד(@רות,@תביעה1,@2024) and not הוגשה_במועד(@דנה,@תביעה2,@2024)
+define case2()
+  under "A claim is timely until 30 November and later only within an extension (2)" if הוגשה_במועד(@נעה,@תביעה3,@2024)
+define case3()
+  under "One employer without a report blocks the claim until the director excuses it" if הדוחות_בסדר(@רות,@תביעה1,@2024) and not הדוחות_בסדר(@דנה,@תביעה2,@2024)
+define case4()
+  under "One employer without a report blocks the claim until the director excuses it (2)" if הדוחות_בסדר(@נעה,@תביעה3,@2024)

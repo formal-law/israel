@@ -1,0 +1,8 @@
+define case1()
+  under "A prisoner released in negotiations stays outside until the end of a ten-year sentence. The spouse receives the couple's rate less 7.5 percent" if זכאי(@רות,@20250301) and ניכוי_בשל_בן_הזוג(@רות,@20250301)
+define case2()
+  under "A prisoner released in negotiations stays outside until the end of a ten-year sentence. The spouse receives the couple's rate less 7.5 percent (2)" if זכאי(@דן,@20250601) and not זכאי(@דן,@20250301)
+define case3()
+  under "A prisoner released in negotiations stays outside until the end of a ten-year sentence. The spouse receives the couple's rate less 7.5 percent (3)" if not (רשאי_לקבל_את_התשלום(@דן,@20250601))
+define case4()
+  under "Nine years do not disqualify" if זכאי(@גל,@20250301)

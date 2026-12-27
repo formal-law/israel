@@ -1,0 +1,6 @@
+define case1()
+  under "Fixed deductions from work depend on age and family" if ניכוי_קבוע(@דן,@ניכוי_מעבודה,@500) and ניכוי_קבוע(@רות,@ניכוי_מעבודה,@1300)
+define case2()
+  under "Fixed deductions from work depend on age and family (2)" if ניכוי_קבוע(@גל,@ניכוי_מעבודה,@2350) and ניכוי_קבוע(@גל,@ניכוי_מקצבה,@1300)
+define case3()
+  under "Fixed deductions from work depend on age and family (3)" if ניכוי_יחסי(@דן,@3000,@20250301) and ניכוי_יחסי(@רות,@4000,@20250301)

@@ -1,0 +1,4 @@
+define case1()
+  under "An eighteen-year-old in sudden distress qualifies alone, for two months only" if זכאי(@דן,@20250331) and not זכאי(@דן,@20250401)
+define case2()
+  under "Living in a rehabilitation programme also needs one of the general conditions" if זכאי(@גל,@20250201) and not זכאי(@רות,@20250201)

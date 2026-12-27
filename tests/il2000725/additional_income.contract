@@ -1,0 +1,8 @@
+define case1()
+  under "A pension shortens the plateau and a high one removes it" if ממוצעת(@דוד,@2026,@5000) and ממוצעת(@אבי,@2026,@4000)
+define case2()
+  under "A pension shortens the plateau and a high one removes it (2)" if נוספת_פחותה(@דוד,@2026,@1420) and not נוספת_פחותה(@אבי,@2026,@1420)
+define case3()
+  under "A pension shortens the plateau and a high one removes it (3)" if מענק_לחודש(@דוד,@2026,@3164000)
+define case4()
+  under "A pension shortens the plateau and a high one removes it (4)" if מענק_לחודש(@אבי,@2026,@2244300)

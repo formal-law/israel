@@ -1,6 +1,41 @@
-First reading, [3073764](https://he.wikisource.org/w/index.php?oldid=3073764) CC BY-SA 4.0, [amendment](https://fs.knesset.gov.il/25/law/25_lsr_6191628.pdf), [original](https://olaw.org.il/laws/law-0991.pdf).
-Gazette pages checked: SH 3404 cover and pp. 504–507, official browser lines and cache §§1–4 (31 March passage, 2 April publication). Original SH 991 pp. 36–37 rendered, incorporated §§28–29 restored. Previous changes consolidated without separate reconstruction. §5(a)(3) restores broken references to rows 7 and 8 by their labels. Schedule tables flattened in column order.
-Expected before drafting. Security conviction with a ten-year sentence stops couple payment to the convict from 1 May 2025, even if not released. Release under negotiations also excludes eligibility until term ends. Income attribution continues for the spouse. Nine years and another person's conviction cannot supply the condition. Unknown release should stay open. Terror murder has no term limit.
+# Income Support Law, 1980
 
-Dates index benefit periods as YYYYMMDD, not dates of decision. A sentence identifies one conviction, term and prisoner. §3ג relates prisoner, sentence and period. §6 choice is ordered payee first. §11 still uses actual spouses. Family composition, one age per person and period, effective choices, regulatory facts and elapsed months are supplied independently. Figures for tables and deductions are basis points. Schedule 1 additional children use the marginal rate. §3ב uses a descriptive heading for the expired provision. Schedule two uses the reader's standard spelling.
-First reading limitations include external definitions, regulations, indexed shekel ceilings, grouped evidence for exceptions and administrative steps. Rate components and bars are separate queries, without a net award engine or historical replay. Twelve checks passed. Changing ten years inclusive to exclusive broke start and released.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
+
+## Sources
+
+* Consolidated text: [pinned revision](https://he.wikisource.org/w/index.php?oldid=3073764), CC BY-SA 4.0.
+* This edition: [SH 3404](https://fs.knesset.gov.il/25/law/25_lsr_6191628.pdf) pp. 504–507, passed 31 March and published 2 April 2025. In 5(א)(3) the broken references to rows 7 and 8 are restored by their labels.
+* Original law: [SH 991](https://olaw.org.il/laws/law-0991.pdf). Sections 28–29, which changed other laws, are restored from pp. 36–37. Earlier changes were not reconstructed separately.
+
+## How to supply records
+
+* Every question is about one day. A record with a day describes the situation on that day, so repeat it for each day you ask about.
+* Couples, children with the claimant, the day of retirement age, residence and the claim are recorded. Age, family composition, column and rate are derived.
+* Rates are in hundredths of a percent of the basic sum: 4214 is 42.14%. Deductions are in hundredths of a percent of the average wage.
+* Record income after the deductions of 12–12ב as one sum. The deduction rules give the percentages but do not calculate that sum.
+* For travel, record the month's situation and the totals of the claimant and spouse together: departures, days in the year, days up to the end of the month.
+* A vehicle of a child who lives with the claimant is recorded as the claimant's.
+* Leave capacity for work, suitability of a job, justification and influence on the benefit unrecorded when they are disputed.
+
+## Reading by section
+
+* **1–2, first schedule**: who qualifies, by age 25, by a listed ground, or earlier by a row of the schedule.
+* **3–4, 9א**: exclusions, refusal of work, terror convictions, the spouse's own qualification, vehicles.
+* **5–8, 30א, second and fourth schedules**: rate by family and column, the higher rate of a couple, supplement for women from 62, limits on the sum paid.
+* **9–12ב, third schedule**: what counts as income or property, and the deductions.
+* **13–14ב**: claims, period of payment, absence from Israel, heating grant.
+* **15–22**: death grant, compensation, information duties and offences.
+* **23–32**: protection of the benefit, courts, regulations, financing, earlier recipients, commencement. The amendments of 28–29 are stated only where they still work as rules.
+
+Not worked out: annual indexation of the basic sum, net income in shekels, the child sum subtracted in columns א and ג (only its application is stated), the contents of the imported sections of the National Insurance Law, and the six-month limit for an orphan kept by relatives in row 1(ב1).
+
+`tools/audit_measurements.py` lists no flags.
+
+## Questions for review
+
+1. **3ג(א) and 6(ה)(2)**. A woman's husband was convicted of a terror offence and is not entitled. One provision says he is not counted as a spouse, the other gives her the couple's rate less 7.5%. The draft ignores him when it tests her entitlement and uses the couple's rate less 7.5%. Record: `terror`.
+2. **3ג(ב)**. A sentence of ten years ends on 1 March. Is the released prisoner still excluded on that day? The draft says yes. Record: `terror`.
+3. **2(א)(5)(ב)**. The six-month limit applies when the parent who does not claim is a registered job seeker. The draft applies it when either parent is registered on the day of the new notice, and an early notice has no effect. Record: `toddler`.
+4. **14א(ג1)(2)**. Retired people were abroad for 80 days in the year. The draft denies only the months in which the total had passed 72 days by the end of the month. Record: `abroad`.
+5. **7(ג)**. One spouse is under 55 and the other is not. The draft exempts the couple from the determining sum because one exempt spouse is enough. No record shows it.

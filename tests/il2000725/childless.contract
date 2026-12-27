@@ -1,0 +1,6 @@
+define case1()
+  under "Without children the age of fifty five in the year is required and nothing is added" if ממוצעת(@דוד,@2026,@5000)
+define case2()
+  under "Without children the age of fifty five in the year is required and nothing is added (2)" if מענק_לחודש(@דוד,@2026,@3900000)
+define case3()
+  under "Without children the age of fifty five in the year is required and nothing is added (3)" if במסלול(@דוד,@2026,@רגיל_עד_שניים) and not במסלול(@אבי,@2026,@רגיל_עד_שניים)

@@ -1,0 +1,8 @@
+define case1()
+  under "A registered job seeker qualifies from the twenty-fifth birthday" if זכאי(@דן,@20250301) and not זכאי(@דן,@20250228)
+define case2()
+  under "Refusing suitable work costs that month and the next one" if across some record (זכאי(@רות,@20250401)) and across some record (not (זכאי(@רות,@20250401)))
+define case3()
+  under "Refusing suitable work costs that month and the next one (2)" if זכאי(@רות,@20250401) or העבודה_מתאימה(@רות,@20250315)
+define case4()
+  under "Refusing suitable work costs that month and the next one (3)" if זכאי(@רות,@20250501)

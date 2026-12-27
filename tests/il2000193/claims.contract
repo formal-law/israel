@@ -1,0 +1,6 @@
+define case1()
+  under "Payment starts with the month of the claim, and goes back twelve months after retirement age" if זכאי(@דן,@20250101) and not זכאי(@דן,@20241231)
+define case2()
+  under "Payment starts with the month of the claim, and goes back twelve months after retirement age (2)" if זכאי(@רות,@20240101) and not זכאי(@רות,@20231231)
+define case3()
+  under "The heating grant needs a benefit in the last quarter" if זכאי_למענק_חימום(@רות,@20241231) and not זכאי_למענק_חימום(@רות,@20250101)

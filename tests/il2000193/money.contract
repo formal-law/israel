@@ -1,0 +1,8 @@
+define case1()
+  under "With a basic sum of 10,000 and income of 500, a single person of thirty may receive 1,500 but no more" if תשלום_ביתר(@רות,@20250301) and not תשלום_ביתר(@דן,@20250301)
+define case2()
+  under "Cash of six basic sums is ignored for a couple and four for a single person" if not (נכס_מניב(@פ1,@גל,@20250301) or נכס_מניב(@פ2,@דן,@20250301))
+define case3()
+  under "Cash of six basic sums is ignored for a couple and four for a single person (2)" if נכס_מניב(@פ3,@רות,@20250301)
+define case4()
+  under "Income of a spouse is counted, but child allowance and unpaid maintenance are not" if נזקף_להכנסתו(@פ4,@גל,@20250301) and not נזקף_להכנסתו(@פ5,@גל,@20250301)

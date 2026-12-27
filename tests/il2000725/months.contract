@@ -1,0 +1,6 @@
+define case1()
+  under "Leave counts as a month of work and unemployment pay does not" if חודשי_הכנסה(@רות,@2026,@7) and ממוצעת(@רות,@2026,@3000)
+define case2()
+  under "Leave counts as a month of work and unemployment pay does not (2)" if not (חודש_עבודה(@רות,@2026,@8))
+define case3()
+  under "A business open all year divides by twelve and one opened midyear by its months" if ממוצעת(@אורי,@2026,@3000) and ממוצעת(@טל,@2026,@3000)

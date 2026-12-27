@@ -1,0 +1,4 @@
+define case1()
+  under "An old-age pensioner may keep one car worth 60,000, but not a dearer one and not two" if זכאי(@דן,@20250201) and שווי_רכב_לניכוי(@דן,@מ1,@20250201)
+define case2()
+  under "An old-age pensioner may keep one car worth 60,000, but not a dearer one and not two (2)" if not (זכאי(@רות,@20250201) or זכאי(@גל,@20250201))

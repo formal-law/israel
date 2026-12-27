@@ -1,0 +1,6 @@
+define case1()
+  under "Parents of a toddler choose who claims. The choice counts from the first of the next month" if הורה_לפעוט(@רות,@20250315) and not הורה_לפעוט(@דן,@20250315)
+define case2()
+  under "Parents of a toddler choose who claims. The choice counts from the first of the next month (2)" if הורה_לפעוט(@דן,@20250401) and not הורה_לפעוט(@רות,@20250401)
+define case3()
+  under "A second change within six months does not count while one of them is a registered job seeker" if הורה_לפעוט(@דן,@20250501) and not הורה_לפעוט(@רות,@20250501)

@@ -1,0 +1,6 @@
+define case1()
+  under "Each spouse must qualify, and the couple receives the higher of the two rates" if זכאי(@דן,@20250301) and not זכאי(@דן,@20250201)
+define case2()
+  under "Each spouse must qualify, and the couple receives the higher of the two rates (2)" if שיעור_הגמלה(@דן,@3750,@20250301) and שיעור_הגמלה(@רות,@3750,@20250301)
+define case3()
+  under "Each spouse must qualify, and the couple receives the higher of the two rates (3)" if not (שיעור_הגמלה(@רות,@2750,@20250301))

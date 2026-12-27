@@ -1,0 +1,6 @@
+define case1()
+  under "The pensioner's rate rises at seventy and eighty" if שיעור_הגמלה(@דן,@4214,@20250228) and שיעור_הגמלה(@דן,@4255,@20250301)
+define case2()
+  under "The pensioner's rate rises at seventy and eighty (2)" if שיעור_הגמלה(@דן,@4296,@20350301)
+define case3()
+  under "A former recipient below fifty-five keeps the fourth schedule" if שיעור_הגמלה(@גל,@2250,@20250301) and not שיעור_הגמלה(@גל,@2000,@20250301)

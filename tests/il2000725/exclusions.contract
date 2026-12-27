@@ -1,0 +1,4 @@
+define case1()
+  under "Shares of the household in one right are added and rights are not mixed" if סייג(@רות,@2026) and not סייג(@נעה,@2026)
+define case2()
+  under "Books that were finally rejected bar a business owner" if סייג(@אורי,@2026) and not סייג(@טל,@2026)

@@ -1,0 +1,2 @@
+define case1()
+  under "A younger job seeker loses the month of departure unless registered all month" if זכאי(@נעם,@20250401) and not זכאי(@גל,@20250401)
