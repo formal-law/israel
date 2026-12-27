@@ -1,0 +1,4 @@
+define case1()
+  under "An unknown response interval with no other measurements" if across some record (השתתפות_ופרישה(@דן,@אחת)) and across some record (not (השתתפות_ופרישה(@דן,@אחת)))
+define case2()
+  under "An unknown response interval with no other measurements (2)" if נותר_להודיע_לשותפים(@דן,@אחרת) and not השתתפות_ופרישה(@דן,@אחרת)

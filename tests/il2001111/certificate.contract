@@ -1,0 +1,8 @@
+define case1()
+  under "Requested certificate without discretionary recommendation and a later retrospective date" if אישור_חובה(@דן,@מכתב,@1951040101) and אישור_חובה(@דן,@מכתב,@1951040201) and not אישור_חובה(@דן,@מכתב,@1951040202)
+define case2()
+  under "Requested certificate without discretionary recommendation and a later retrospective date (2)" if not (תוקף_לגבי_יום(@דן,@מכתב,@19510401,@1951040201) or פקע_בשל_אישור(@דן,@19510401))
+define case3()
+  under "Requested certificate without discretionary recommendation and a later retrospective date (3)" if תוקף_לגבי_יום(@דן,@מכתב,@19510401,@1951040202) and פקע_בשל_אישור(@דן,@19510402)
+define case4()
+  under "Requested certificate without discretionary recommendation and a later retrospective date (4)" if מסירת_מוחזק(@דן,@דן,@שדה,@1951040202) and מסירת_מוחזק(@דן,@דן,@שדה,@1951040203) and not מסירת_מוחזק(@דן,@דן,@שדה,@1951040204)

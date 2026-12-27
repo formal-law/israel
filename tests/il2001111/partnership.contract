@@ -1,0 +1,8 @@
+define case1()
+  under "Seven months for one partnership, six for another" if not (השתתפות_ופרישה(@דן,@אחת))
+define case2()
+  under "Seven months for one partnership, six for another (2)" if השתתפות_ופרישה(@דן,@שנייה)
+define case3()
+  under "Seven months for one partnership, six for another (3)" if across some record (השתתפות_ופרישה(@דן,@שלישית)) and across some record (not (השתתפות_ופרישה(@דן,@שלישית)))
+define case4()
+  under "Seven months for one partnership, six for another (4)" if (השתתפות_ופרישה(@דן,@שלישית) and תשובה_בתוך_חצי_שנה_בהיעדר_מניין(@דן,@שלישית)) or (not השתתפות_ופרישה(@דן,@שלישית) and not תשובה_בתוך_חצי_שנה_בהיעדר_מניין(@דן,@שלישית))

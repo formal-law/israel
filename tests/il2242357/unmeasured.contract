@@ -1,0 +1,6 @@
+define case1()
+  under "Missing intervals stay unresolved even without a recorded short interval" if across some record (כשירות_מימון(@גל,@אחד)) and across some record (not (כשירות_מימון(@גל,@אחד)))
+define case2()
+  under "Missing intervals stay unresolved even without a recorded short interval (2)" if across some record (רוב_מיוחד(@דרום,@אחד)) and across some record (not (רוב_מיוחד(@דרום,@אחד)))
+define case3()
+  under "The registered age has not been supplied" if across some record (חסר_מוגבר(@דן,@גל,@בית,@75)) and across some record (not (חסר_מוגבר(@דן,@גל,@בית,@75)))

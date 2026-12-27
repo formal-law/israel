@@ -1,0 +1,8 @@
+define case1()
+  under "Exact historic assessments and actual sale proceeds for separate assets" if שווי_רשמי(@בית,@1000) and שווי_רשמי(@שדה,@2000) and not שווי_רשמי(@בית,@2000)
+define case2()
+  under "Exact historic assessments and actual sale proceeds for separate assets (2)" if שווי_לשכר(@בית,@1500) and not שווי_לשכר(@בית,@1000) and not שווי_לשכר(@בית,@1600)
+define case3()
+  under "Exact historic assessments and actual sale proceeds for separate assets (3)" if across some record (שווי_רשמי(@מחסן,@1000)) and across some record (not (שווי_רשמי(@מחסן,@1000)))
+define case4()
+  under "Exact historic assessments and actual sale proceeds for separate assets (4)" if across some record (שווי_לשכר(@מחסן,@1500)) and across some record (not (שווי_לשכר(@מחסן,@1500)))

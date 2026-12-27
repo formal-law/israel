@@ -1,0 +1,8 @@
+define case1()
+  under "Parallel delivery and written notice, a missed deadline and a second demand" if נותר_להודיע(@גל,@בית,@1951010199) and מועד_הודעה(@גל,@בית,@1951013100) and not מועד_הודעה(@גל,@בית,@1951020100)
+define case2()
+  under "Parallel delivery and written notice, a missed deadline and a second demand (2)" if נותר_להודיע(@גל,@בית,@1951020100) and not נותר_להודיע(@גל,@בית,@1951020101)
+define case3()
+  under "Parallel delivery and written notice, a missed deadline and a second demand (3)" if חייב_למסור(@גל,@דן,@בית,@1951020101) and not חייב_למסור(@גל,@דן,@בית,@1951020102)
+define case4()
+  under "Parallel delivery and written notice, a missed deadline and a second demand (4)" if דיווח_משלים(@גל,@בית,@אחת,@1951020102) and not דיווח_משלים(@גל,@בית,@אחת,@1951020104) and דיווח_משלים(@גל,@בית,@שנית,@1951020104)

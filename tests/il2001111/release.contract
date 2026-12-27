@@ -1,0 +1,8 @@
+define case1()
+  under "One recommendation concerns the person. Another concerns the asset" if אישור_רשות(@דן,@1951030102) and not אישור_רשות(@דן,@1951030100)
+define case2()
+  under "One recommendation concerns the person. Another concerns the asset (2)" if רשאי_לשחרר(@בית,@19510302) and not רשאי_לשחרר(@בית,@19510301)
+define case3()
+  under "One recommendation concerns the person. Another concerns the asset (3)" if נכס_נפקד_ברגע(@דן,@בית,@1951030300) and not נכס_נפקד_ברגע(@דן,@בית,@1951030301)
+define case4()
+  under "One recommendation concerns the person. Another concerns the asset (4)" if חזרת_זכויות(@גל,@בית,@19510303) and מוחזק(@כסף,@19510303)

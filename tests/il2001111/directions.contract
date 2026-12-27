@@ -1,0 +1,4 @@
+define case1()
+  under "Two assets in one judgment. No named recipient and one unknown origin" if החזרה_חובה_בכפוף_לעסקה(@דן,@בית,@בית,@2024040100) and not החזרה_חובה_בכפוף_לעסקה(@דן,@שדה,@שדה,@2024040100)
+define case2()
+  under "Two assets in one judgment. No named recipient and one unknown origin (2)" if בקשת_הוראות(@שדה,@פסק,@2024040100) and בקשת_הוראות(@שדה,@פסק,@2024040101) and not בקשת_הוראות(@שדה,@פסק,@2024040102)
