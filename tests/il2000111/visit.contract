@@ -1,0 +1,6 @@
+define case1()
+  under "A clinic visit is owed by the fund where the patient is registered, and may not depend on a supplementary plan" if חובת_ביקור(@צפון,@אור,@פנייה3)
+define case2()
+  under "A clinic visit is owed by the fund where the patient is registered, and may not depend on a supplementary plan (2)" if not (חובת_ביקור(@נגב,@אור,@פנייה4))
+define case3()
+  under "A clinic visit is owed by the fund where the patient is registered, and may not depend on a supplementary plan (3)" if התניית_ביקור_אסורה(@צפון,@אור,@פנייה3)

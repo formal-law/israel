@@ -1,0 +1,4 @@
+define case1()
+  under "The dental fee belongs to the child's own visit and to the body where the child is registered" if השתתפות_בעקירה(@שיניים,@אור,@פנייה1,@20)
+define case2()
+  under "The dental fee belongs to the child's own visit and to the body where the child is registered (2)" if not (השתתפות_בעקירה(@צפון,@אור,@פנייה2,@20))

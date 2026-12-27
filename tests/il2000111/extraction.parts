@@ -1,0 +1,3 @@
+book il2000111.units/bridge-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000111.units/bridge.law lexicon ../../../hereby/lexicons/he.txt
+record extraction.law lexicon ../../../hereby/lexicons/he.txt
