@@ -1,0 +1,8 @@
+define case1()
+  under "A controlling shareholder claims on the company's figures, and a second claim is not reduced again" if זכאי_למענק_לבעל_שליטה(@ק1,@20200920) and not זכאי_למענק_לעצמאי(@ק1,@20200920)
+define case2()
+  under "A controlling shareholder claims on the company's figures, and a second claim is not reduced again (2)" if מענק_לתשלום(@ק1,@0,@20200920) and not מענק_לתשלום(@ק1,@7000,@20200920)
+define case3()
+  under "A controlling shareholder claims on the company's figures, and a second claim is not reduced again (3)" if across some record (מענק_לתשלום(@ק2,@7000,@20200920)) and across some record (not (מענק_לתשלום(@ק2,@7000,@20200920)))
+define case4()
+  under "A controlling shareholder claims on the company's figures, and a second claim is not reduced again (4)" if מענק_לתשלום(@ק2,@7000,@20200920) or זכאי_לדמי_אבטלה_מן_החברה(@נועה,@אלפא,@2)

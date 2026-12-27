@@ -1,0 +1,8 @@
+define case1()
+  under "One day is not refunded when the employee went abroad for the employer" if שיעור_השיפוי_ליום(@ז3,@20210303,@100) and שיעור_השיפוי_ליום(@ז3,@20210304,@50)
+define case2()
+  under "One day is not refunded when the employee went abroad for the employer (2)" if not (שיעור_השיפוי_ליום(@ז3,@20210302,@100) or שיעור_השיפוי_ליום(@ז3,@20210302,@50))
+define case3()
+  under "Supported bodies at 25 percent and schools at 40 percent are outside" if הוצא_מן_השיפוי(@ז4) and not הוצא_מן_השיפוי(@ז5)
+define case4()
+  under "Sick pay of October 2020 is refunded, except for a sick employee" if שיפוי_על_דמי_מחלה(@ז6,@20201028) and not שיפוי_על_דמי_מחלה(@ז7,@20201028)

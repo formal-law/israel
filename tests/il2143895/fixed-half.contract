@@ -1,0 +1,4 @@
+define case1()
+  under "In the seventh period the sums are halved" if סכום_מענק_הוצאות_קבועות(@ק7,@2000,@20210801) and not סכום_מענק_הוצאות_קבועות(@ק7,@4000,@20210801)
+define case2()
+  under "In the seventh period the sums are halved (2)" if not (סכום_מענק_הוצאות_קבועות(@ק7,@2000,@20210715))

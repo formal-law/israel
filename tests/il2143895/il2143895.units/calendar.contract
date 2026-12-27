@@ -1,0 +1,6 @@
+define case1()
+  under "Month and day counts across the new year" if חלפו_יותר_מ(@14,@20210101,@20210116)
+define case2()
+  under "Month and day counts across the new year (2)" if not (חלפו_יותר_מ(@14,@20210101,@20210115))
+define case3()
+  under "Month and day counts across the new year (3)" if חלפו_חודשים(@1,@20201201,@20210101)

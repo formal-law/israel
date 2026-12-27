@@ -1,0 +1,8 @@
+define case1()
+  under "The first paid day in full, then 75 or 50 percent by the head count of 1 August 2020" if שיעור_השיפוי_ליום(@ז1,@20210303,@100) and שיעור_השיפוי_ליום(@ז1,@20210304,@75)
+define case2()
+  under "The first paid day in full, then 75 or 50 percent by the head count of 1 August 2020 (2)" if שיעור_השיפוי_ליום(@ז2,@20210304,@50) and not שיעור_השיפוי_ליום(@ז2,@20210304,@75)
+define case3()
+  under "The first paid day in full, then 75 or 50 percent by the head count of 1 August 2020 (3)" if not (שיעור_השיפוי_ליום(@ז1,@20210302,@100))
+define case4()
+  under "The first paid day in full, then 75 or 50 percent by the head count of 1 August 2020 (4)" if שיפוי_ליום(@ז1,@20210303,@39000) and שיפוי_ליום(@ז1,@20210304,@29250)

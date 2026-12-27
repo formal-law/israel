@@ -1,0 +1,8 @@
+define case1()
+  under "A coefficient taken from inputs and saved wages, times the band and the base" if שכר_נחסך_לעובד(@שרון,@3,@25000)
+define case2()
+  under "A coefficient taken from inputs and saved wages, times the band and the base (2)" if מקדם_הוצאות_קבועות(@מסעדה,@3,@525)
+define case3()
+  under "A coefficient taken from inputs and saved wages, times the band and the base (3)" if מקדם_השתתפות(@מסעדה,@3,@300)
+define case4()
+  under "A coefficient taken from inputs and saved wages, times the band and the base (4)" if סכום_מענק_קבועות_מלא(@מסעדה,@3,@42000,@20201201)

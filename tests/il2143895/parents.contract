@@ -1,0 +1,8 @@
+define case1()
+  under "An accompanying parent, a child who reaches sixteen, and the other parent absent on the same day" if הורה_מלווה(@אם,@20210803)
+define case2()
+  under "An accompanying parent, a child who reaches sixteen, and the other parent absent on the same day (2)" if not (הורה_מלווה(@אם,@20210804))
+define case3()
+  under "An accompanying parent, a child who reaches sixteen, and the other parent absent on the same day (3)" if not (הורה_מלווה(@אם,@20210802))
+define case4()
+  under "A foster parent needs the instructor's certificate" if הצהרת_ההורה_תקינה(@אומן2) and not הצהרת_ההורה_תקינה(@אומנת)

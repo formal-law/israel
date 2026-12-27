@@ -1,0 +1,8 @@
+define case1()
+  under "The special advance skips sabbaths and holidays" if across some record (חייבת_הרשות_לשלם_מקדמה_מיוחדת(@ק3,@20201013)) and across some record (not (חייבת_הרשות_לשלם_מקדמה_מיוחדת(@ק3,@20201013)))
+define case2()
+  under "The special advance skips sabbaths and holidays (2)" if חייבת_הרשות_לשלם_מקדמה_מיוחדת(@ק3,@20201013) or not יסוד_סביר_לזכאות(@ק3)
+define case3()
+  under "The special advance skips sabbaths and holidays (3)" if סכום_מקדמה(@ק3,@מיוחדת_50,@4000) and not סכום_מקדמה(@ק3,@מיוחדת_50,@3000)
+define case4()
+  under "The special advance skips sabbaths and holidays (4)" if המקדמה_המיוחדת_באיחור(@ק4,@20201014) and not המקדמה_המיוחדת_באיחור(@ק4,@20201013)

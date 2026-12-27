@@ -1,0 +1,185 @@
+{
+  "parts": [
+    "calendar",
+    "base",
+    "budget",
+    "work67",
+    "senior",
+    "soldier",
+    "self",
+    "selfpay",
+    "fixed",
+    "amount",
+    "new2020",
+    "advance",
+    "long",
+    "general",
+    "isolate",
+    "worker",
+    "reimburse",
+    "info",
+    "selfiso",
+    "misc"
+  ],
+  "assemblies": {
+    "calendar": {
+      "books": [
+        "calendar.law"
+      ],
+      "record": "calendar.cases.law",
+      "contract": "calendar.contract"
+    },
+    "base": {
+      "books": [
+        "base-deps.law",
+        "base.law"
+      ],
+      "record": "base.cases.law",
+      "contract": "base.contract"
+    },
+    "budget": {
+      "books": [
+        "budget-deps.law",
+        "budget.law"
+      ],
+      "record": "budget.cases.law",
+      "contract": "budget.contract"
+    },
+    "work67": {
+      "books": [
+        "work67-deps.law",
+        "work67.law"
+      ],
+      "record": "work67.cases.law",
+      "contract": "work67.contract"
+    },
+    "senior": {
+      "books": [
+        "senior-deps.law",
+        "senior.law"
+      ],
+      "record": "senior.cases.law",
+      "contract": "senior.contract"
+    },
+    "soldier": {
+      "books": [
+        "soldier-deps.law",
+        "soldier.law"
+      ],
+      "record": "soldier.cases.law",
+      "contract": "soldier.contract"
+    },
+    "self": {
+      "books": [
+        "self-deps.law",
+        "self.law"
+      ],
+      "record": "self.cases.law",
+      "contract": "self.contract"
+    },
+    "selfpay": {
+      "books": [
+        "selfpay-deps.law",
+        "selfpay.law"
+      ],
+      "record": "selfpay.cases.law",
+      "contract": "selfpay.contract"
+    },
+    "fixed": {
+      "books": [
+        "fixed-deps.law",
+        "fixed.law"
+      ],
+      "record": "fixed.cases.law",
+      "contract": "fixed.contract"
+    },
+    "amount": {
+      "books": [
+        "amount-deps.law",
+        "amount.law"
+      ],
+      "record": "amount.cases.law",
+      "contract": "amount.contract"
+    },
+    "new2020": {
+      "books": [
+        "new2020-deps.law",
+        "new2020.law"
+      ],
+      "record": "new2020.cases.law",
+      "contract": "new2020.contract"
+    },
+    "advance": {
+      "books": [
+        "advance-deps.law",
+        "advance.law"
+      ],
+      "record": "advance.cases.law",
+      "contract": "advance.contract"
+    },
+    "long": {
+      "books": [
+        "long-deps.law",
+        "long.law"
+      ],
+      "record": "long.cases.law",
+      "contract": "long.contract"
+    },
+    "general": {
+      "books": [
+        "general-deps.law",
+        "general.law"
+      ],
+      "record": "general.cases.law",
+      "contract": "general.contract"
+    },
+    "isolate": {
+      "books": [
+        "isolate-deps.law",
+        "isolate.law"
+      ],
+      "record": "isolate.cases.law",
+      "contract": "isolate.contract"
+    },
+    "worker": {
+      "books": [
+        "worker-deps.law",
+        "worker.law"
+      ],
+      "record": "worker.cases.law",
+      "contract": "worker.contract"
+    },
+    "reimburse": {
+      "books": [
+        "reimburse-deps.law",
+        "reimburse.law"
+      ],
+      "record": "reimburse.cases.law",
+      "contract": "reimburse.contract"
+    },
+    "info": {
+      "books": [
+        "info-deps.law",
+        "info.law"
+      ],
+      "record": "info.cases.law",
+      "contract": "info.contract"
+    },
+    "selfiso": {
+      "books": [
+        "selfiso-deps.law",
+        "selfiso.law"
+      ],
+      "record": "selfiso.cases.law",
+      "contract": "selfiso.contract"
+    },
+    "misc": {
+      "books": [
+        "misc-deps.law",
+        "misc.law"
+      ],
+      "record": "misc.cases.law",
+      "contract": "misc.contract"
+    }
+  }
+}

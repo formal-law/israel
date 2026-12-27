@@ -1,0 +1,6 @@
+define case1()
+  under "A better contractual scheme pays the first day, unless a private employer gave notice" if זכאי_לדמי_בידוד_ביום(@ז2,@20210302) and not זכאי_לדמי_בידוד_ביום(@ז1,@20210302)
+define case2()
+  under "A trip for the employer is paid in full from the first day" if דמי_בידוד_ליום(@ז3,@20210302,@40000) and not זכאי_לדמי_בידוד_ביום(@ז4,@20210303)
+define case3()
+  under "The better of statute and agreement governs" if ההסדר_החל(@ז1,@לפי_הסכם_או_חוזה) and not ההסדר_החל(@ז1,@לפי_החוק)

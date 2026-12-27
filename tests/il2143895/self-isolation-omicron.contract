@@ -1,0 +1,6 @@
+define case1()
+  under "The temporary order allows a fourth day and does not exclude the sick" if זכאי_עצמאי_ביום(@ז3,@20211229) and not זכאי_עצמאי_ביום(@ז3,@20211230)
+define case2()
+  under "The updated daily sum follows the index" if העדכון_נכון(@2022)
+define case3()
+  under "The updated daily sum follows the index (2)" if הסכום_היומי(@20220104,@58140) and הסכום_היומי(@20211230,@57000)

@@ -1,0 +1,2 @@
+define case1()
+  under "With a self-employed parent no day is lost, from July 2021" if זכאי_לדמי_בידוד_ביום(@אם2,@20210802)

@@ -1,0 +1,2 @@
+define case1()
+  under "A late decision does not end the advance that already fell due, payment does" if חייב_המנהל_לשלם_מקדמה(@ק1,@ראשונה_40,@20201121) and not חייב_המנהל_לשלם_מקדמה(@ק1,@ראשונה_40,@20201125)

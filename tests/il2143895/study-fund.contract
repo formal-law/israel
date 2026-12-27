@@ -1,0 +1,8 @@
+define case1()
+  under "Withdrawals of one month add up across funds" if משיכה_פטורה(@מ1) and משיכה_פטורה(@מ2) and not משיכה_פטורה(@מ3)
+define case2()
+  under "Withdrawals of one month add up across funds (2)" if נחשבת_משיכה_בפטור(@מ1,@ניכוי_מסכומים_ששולמו) and not נחשבת_משיכה_בפטור(@מ1,@איחוד_חשבונות_לפי_16א)
+define case3()
+  under "Payment by the seventh business day, or the fourth of the month if it was put off" if חבה_בפיצוי_על_עיכוב(@מ1,@20201006) and not חבה_בפיצוי_על_עיכוב(@מ2,@20201018)
+define case4()
+  under "Payment by the seventh business day, or the fourth of the month if it was put off (2)" if המועד_האחרון_לתשלום(@מ2,@20201006)

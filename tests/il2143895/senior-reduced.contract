@@ -1,0 +1,4 @@
+define case1()
+  under "From January 2021 the grant is ninety percent of the grant paid before publication" if מענק_הסתגלות(@אסתר,@202012,@4000)
+define case2()
+  under "From January 2021 the grant is ninety percent of the grant paid before publication (2)" if מענק_הסתגלות(@אסתר,@202101,@2700) and not מענק_הסתגלות(@אסתר,@202101,@4000)

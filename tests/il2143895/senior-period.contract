@@ -1,0 +1,4 @@
+define case1()
+  under "An early low rate does not end the period before 31 December 2020" if בתקופה_הקובעת_למענק_הסתגלות(@20201215)
+define case2()
+  under "An early low rate does not end the period before 31 December 2020 (2)" if בתקופה_הקובעת_למענק_הסתגלות(@20201231) and not בתקופה_הקובעת_למענק_הסתגלות(@20210101)

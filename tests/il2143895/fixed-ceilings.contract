@@ -1,0 +1,6 @@
+define case1()
+  under "Size ceilings bind outside the third period" if מכפיל_המענק(@רשת,@3,@10,@20201201) and not מכפיל_המענק(@רשת,@5,@10,@20201201)
+define case2()
+  under "Size ceilings bind outside the third period (2)" if not (מכפיל_המענק(@רשת,@2,@20,@20201201))
+define case3()
+  under "Size ceilings bind outside the third period (3)" if חסר_מקדם(@רשת,@3)

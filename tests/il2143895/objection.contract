@@ -1,0 +1,8 @@
+define case1()
+  under "Objection within 45 days, decided by someone authorised that day" if השגה_כדין(@ג1,@ה1) and not השגה_כדין(@ג2,@ה2)
+define case2()
+  under "Objection within 45 days, decided by someone authorised that day (2)" if מוסמך_להכריע_בהשגה(@פקידה,@20210301) and not מוסמך_להכריע_בהשגה(@פקידה,@20210401)
+define case3()
+  under "Objection within 45 days, decided by someone authorised that day (3)" if חייבים_להכריע_בהשגה(@ג1,@20210401)
+define case4()
+  under "Objection within 45 days, decided by someone authorised that day (4)" if ההכרעה_בהשגה_באיחור(@ג1,@20210516) and not ההכרעה_בהשגה_באיחור(@ג1,@20210515)

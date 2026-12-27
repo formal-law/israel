@@ -1,0 +1,8 @@
+define case1()
+  under "A small dealer: fourteen days for decision and payment, and the money is protected" if חייב_המנהל_להחליט(@ק2,@20201015) and not ההחלטה_באיחור(@ק2,@20201015)
+define case2()
+  under "A small dealer: fourteen days for decision and payment, and the money is protected (2)" if ההחלטה_באיחור(@ק2,@20201016) and התשלום_באיחור(@ק2,@20201020)
+define case3()
+  under "A small dealer: fourteen days for decision and payment, and the money is protected (3)" if הפעולה_בטלה(@עיקול1,@20210118) and not הפעולה_בטלה(@עיקול1,@20210119)
+define case4()
+  under "A small dealer: fourteen days for decision and payment, and the money is protected (4)" if not (הפעולה_בטלה(@מזונות1,@20201015))

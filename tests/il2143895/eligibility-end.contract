@@ -1,0 +1,6 @@
+define case1()
+  under "Eligibility ends on 28 February 2022 unless extended by at most six months" if בתקופת_הזכאות_לבידוד(@עובד_שכיר,@20201029) and not בתקופת_הזכאות_לבידוד(@עובד_שכיר,@20201028)
+define case2()
+  under "Eligibility ends on 28 February 2022 unless extended by at most six months (2)" if בתקופת_הזכאות_לבידוד(@עצמאי_מבוטח,@20210701) and not בתקופת_הזכאות_לבידוד(@עצמאי_מבוטח,@20210630)
+define case3()
+  under "Eligibility ends on 28 February 2022 unless extended by at most six months (3)" if בתקופת_הזכאות_לבידוד(@עובד_שכיר,@20220301) and not בתקופת_הזכאות_לבידוד(@עצמאי_מבוטח,@20220301)

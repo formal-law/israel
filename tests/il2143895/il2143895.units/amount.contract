@@ -1,0 +1,6 @@
+define case1()
+  under "The floor, and the fixed sums for small dealers" if סכום_מענק_קבועות_מלא(@סנדלר,@3,@3000,@20201201)
+define case2()
+  under "The floor, and the fixed sums for small dealers (2)" if סכום_מענק_קבועות_מלא(@ספר,@3,@6000,@20201201) and not סכום_מענק_קבועות_מלא(@ספר,@3,@1800,@20201201)
+define case3()
+  under "The floor, and the fixed sums for small dealers (3)" if not (חסר_מקדם(@ספר,@3))

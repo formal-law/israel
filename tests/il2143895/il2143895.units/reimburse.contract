@@ -1,0 +1,8 @@
+define case1()
+  under "The application closes sixty days after the month in which isolation ended" if בקשת_שיפוי_כדין(@ז1,@20210530) and not בקשת_שיפוי_כדין(@ז2,@20210531)
+define case2()
+  under "The application closes sixty days after the month in which isolation ended (2)" if חייב_המוסד_בשיפוי(@ז1,@20210303,@20210531) and not חייב_המוסד_בשיפוי(@ז1,@20210303,@20210620)
+define case3()
+  under "The application closes sixty days after the month in which isolation ended (3)" if not (חסר_תום_חודש(@ז1))
+define case4()
+  under "The Treasury indemnifies the Institute for this scheme only" if חייב_האוצר_לשפות(@הוצ1,@20210531) and not חייב_האוצר_לשפות(@הוצ2,@20210531)

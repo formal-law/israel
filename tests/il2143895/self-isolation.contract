@@ -1,0 +1,4 @@
+define case1()
+  under "Three days at most, 570 shekels or three quarters of it, and half for the merely registered" if דמי_בידוד_לעצמאי(@ז1,@20210802,@42750) and זכאי_עצמאי_ביום(@ז1,@20210804) and not זכאי_עצמאי_ביום(@ז1,@20210805)
+define case2()
+  under "Three days at most, 570 shekels or three quarters of it, and half for the merely registered (2)" if דמי_בידוד_לעצמאי(@ז2,@20210802,@28500) and not דמי_בידוד_לעצמאי(@ז2,@20210802,@57000)

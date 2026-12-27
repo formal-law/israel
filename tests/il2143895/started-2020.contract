@@ -1,0 +1,4 @@
+define case1()
+  under "A dealer who began in February 2020" if סכום_לפי_סעיף_10(@ק1,@4000,@20201001)
+define case2()
+  under "The turnover of the period must be lower than the two-month average" if המחזור_נמוך_מינואר_פברואר(@גלידה,@2) and not המחזור_נמוך_מינואר_פברואר(@פלאפל,@2)

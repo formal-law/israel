@@ -1,56 +1,81 @@
-# COVID-19 economic assistance, temporary measures
+# COVID-19 economic assistance programme (temporary measures)
 
-Gazette pages checked: SH 2987 cover and pp972,981–982 §§19–21, enactment note and signature boundary by official PDF, archive p982 rendering and browser extraction L0–15, L56–57, L449–493. SH 2835 pp298–323 including the original incorporated amendments, see chapter evidence. Amendment 8 enacted 30 June 2022 in a sitting begun 29 June, published 4 July 2022. The printed title in §21 has התוכנית while the original reads התכנית.
-https://fs.knesset.gov.il/24/law/24_lsr_644747.pdf
-https://olaw.org.il/laws/law-2987.pdf
-https://fs.knesset.gov.il/23/law/23_lsr_578653.pdf
-https://olaw.org.il/laws/law-2835.pdf
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military
+rescue examples at `1a55bdb5` through the author brief.
 
-Pinned consolidation https://he.wikisource.org/w/index.php?oldid=2934125 CC BY-SA 4.0, checked against the local candidate. Original act passed 28 July 2020 and published 29 July. Other amendments are reflected in surviving consolidated language. Historical effective times do not imply present entitlements. The destination acts have separate histories. Schedules retain declarations, fields and signatures with templates rendered as text and doubled parentheses around item 3 normalized.
+## Sources
 
-First reading with 77 named checks. Chapters use distinct names and finite domains within one combined verification record. External facts remain open. Intermediate amounts, time offsets, ministry decisions, order evidence and imported statutory tests are scoped to the relevant record. There is no real-world adjudication or reconstructed secondary legislation.
+* Original law, SH 2835 pp. 298–323, passed 28 July 2020, published 29 July 2020:
+  <https://fs.knesset.gov.il/23/law/23_lsr_578653.pdf>, <https://olaw.org.il/laws/law-2835.pdf>.
+* Amendment 8, SH 2987 pp. 972, 981–982 §§19–21, published 4 July 2022:
+  <https://fs.knesset.gov.il/24/law/24_lsr_644747.pdf>, <https://olaw.org.il/laws/law-2987.pdf>.
+* Pinned consolidation, CC BY-SA 4.0: <https://he.wikisource.org/w/index.php?oldid=2934125>.
+* An earlier session compared the consolidation with rendered pages of SH 2859 p. 30, SH 2861 pp. 47–48, SH 2868 pp. 82–89,
+  SH 2896 pp. 274–279, SH 2907 p. 338, SH 2923 pp. 388–394 and SH 2955 pp. 726–735. This pass did not reopen them.
+* Corrections kept in the text: one garbled word in chapter 6A corrected from SH 2923 p. 389, editorial annotations and list marks
+  removed. §21 of SH 2987 prints the title with a spelling that differs from the original law.
+* Historical gaps: the ministerial orders, the extension orders and the laws that this one amends are separate sources. The rules
+  read the wording in force on 4 July 2022. For isolation that began before 5 August 2021, SH 2923 §16 kept earlier conditions
+  that are not reproduced here.
 
-Expected before coding: 1882 basis points in 2020 and 1016 in 2021 pass while the next point fails. Other spending purposes fail. At 7.5 percent the cut branch applies, at 10 it fails. Exactly 30 days after the lower publication remains within the window. Day 31 and July 2021 fail. Missing seven-day registration evidence remains open. Wrong insured person fails. 14 days passes, 13 fails. Check training and outer October endpoint.
+## How to supply records
 
-Gazette pages checked: SH 2835 pp.298–300 §§1–2 through the line before chapter ג. Rendered all three pages and enlarged p.299 §2(2)(ב). [Official](https://fs.knesset.gov.il/23/law/23_lsr_578653.pdf) and [issue inspected](https://olaw.org.il/laws/law-2835.pdf). Enacted 28 July 2020, published 29 July 2020. Candidate has incorporation notices only with no later parent amendments marked. Recovered the original paragraphs including marginal titles, omitting historical footnotes, regularizing dash and whitespace, keeping inserted sections nested. These model the enacted changes to the deficit/expenditure statute and national insurance amendment 216. Later destination-law amendments are outside scope.
+* The law is checked in 20 parts, listed in `il2143895.slices.json`. The first line of a record names its part.
+* Dates are YYYYMMDD and months YYYYMM. Isolation pay is in agorot, other sums in shekels. Rates use the unit named by the type.
+* Closed inputs are registers: an unlisted event did not happen. Findings of fact such as cause, intent, reasonable basis
+  or harm to justice are open and stay unknown when missing.
+* A computed amount or date is found only if the record contains it. List candidate sums and the thirtieth or month-end day that a
+  rule computes. Several parts have a control beginning with the word for “missing” that reports such a gap. List every month
+  of a run in the chapter 3 records.
+* A claim has one claimant, business, chapter and period. An isolation period belongs to one worker or self-employed person and
+  one obligation. The other parent has a separate period, linked to the first.
 
-Ten tests verified. Strict >14 instead of >=14 fails CovidJobDuration. §1 uses basis points of the identified §6א base year and actual increments for exclusion. §2 separates the outer amendment extension from the unemployment period end. Period end includes day 30 after first qualifying release, capped at 30 June 2021. Statistical publication distinct from budget officer notice. Evidence dates YYYYMMDD, published ratios in basis points, actual elapsed days, wages and amounts, engagement cessation, agency satisfaction, original qualifying-period start and underlying entitlement are external. One claim per insured per day. §179ד extends the existing paragraph without reconstructing the targeted paragraph's separate provisions. No assumption that a qualifying publication or entitlement actually occurred.
+## Reading by section
 
-Expected. At 2000 the full grant is 4000. A different claimant cannot supply prior eligibility. The 18-month boundary changes the deposit ceiling, and the August 10 second period looks to the same soldier's earlier receipt. A missing receipt remains open.
-SH 2835 pp. 300–303, rendered pages and text, 29 July 2020. Original §3 amends the special adjustment grant, §4 inserts §18ב, §5 per supplied consolidation. YYYYMMDD dates, YYYYMM periods, completed months at 20 July and tenths of a percentage point. Inputs supply underlying eligibility, first stopping event, survey publication and counted days. Partial formula uses exact products without rounding. Not a later destination-law consolidation. Rebinding receipt to Yael should fail adaptReceipt.
+* **§1.** Limits are in basis points of the base year named by the amended law. Other fiscal data are external.
+* **§2.** The first qualifying publication in each range decides. Registration within seven days may follow the claim.
+  Conditions of the amended insurance law that the text only names are inputs.
+* **§3.** The determining period begins on 1 March 2020, taken from the amended law because this text is silent. Early low
+  unemployment does not end it before 31 December 2020. The reduced rate applies to whole months.
+* **§§4–5.** Withdrawals accumulate against the ceiling. A soldier discharged after 20 July 2020 counts as one for whom eighteen
+  months had not passed.
+* **§6.** 2019 counts only if its return was filed and absorbed in time. The better year is chosen by the resulting grant. Offsets
+  stop at zero. No rounding is applied, since none is stated.
+* **§§6, 7, 11.** Each period has its own opening day, with 90 days to file. One postponement is limited to 30 days and
+  extensions together to 180.
+* **§§7–9.** Percentage thresholds are strict. The special fuel-dealer coefficient prevails over the general one. The seventh
+  period is halved after the floor and ceiling. A specialised coefficient determined outside the law is an input.
+* **§10.** The fixed sums for businesses that began in 2020 are separate from §9 and are not halved.
+* **§§12–14.** An advance falls due when the Director misses the notice day. It remains due after a late decision until paid.
+  Protection from attachment lasts 90 days from payment and does not cover court-ordered maintenance.
+* **§§14A–14D.** The combined turnover includes the listed grants. The filing window closes on 10 May 2021 unless extended.
+* **§§15–26.** Repayment is due from service of the demand, with 90 days before it is late. Set-off under the Omicron
+  law starts on 4 July 2022. Tax, interest rates and indexation amounts are external. The offence follows the listed particulars, so a
+  false statement about the cause of the drop is outside it. An appeal period runs only from delivery with notice of
+  the right to appeal.
+* **§§26A–26G1.** Each day is tested separately. Vaccination grounds use fewer than 30 or 7 days. The other
+  parent's absence on the same day bars that day. Daily sick pay is an input, and the law's percentage is applied to it.
+* **§§26H–26R.** The first day of paid isolation leave is reimbursed in full, later days at 75 or 50 percent. Head count
+  is measured on 1 August 2020.
+* **§§26L, 26W.** Data duties name the person concerned. Security standards are reduced to the duties listed in the text.
+* **§§26S–26CC.** Three days are payable, four under the temporary order. The updated daily sum is an input
+  checked against the index ratio.
+* **§§27–32.** Withdrawals in one month add up across funds. Business days are supplied as a numbered calendar.
+* **Schedules.** The two declaration forms are represented by delivery of the declaration and its particulars. Blank fields and signature lines
+  are not modelled one by one.
+* Extension and exclusion orders are inputs with their dates. No order is assumed to have been made.
 
-Expected before rules. Exactly 25 and 40 percent falls fail under their respective strict gates. Preserve capped formula, seventh-period halving, public sector exclusion and exceptions, new operator start and turnover limits. A partner record cannot satisfy another business’s reports.
+## Questions for review
 
-Consolidated §§7–10 per pinned text. SH 2859 p30 and SH 2896 p274 verified by rendered page, SH 2861 §2 pp47–48. The seven two-month positions are alternative evidence for the tested period. Reported order extensions KT 5781 pp518–519,2792–2793 require external evidence. Ratios use per mille, falls and bracket multipliers use percent. Externally supplied amounts include the reported or adjusted turnover (excluding related transfers), applicable income year, input and payroll ratios, the specialized coefficient and the product before applying the floor, ceiling and seventh-period halving. The ordinary formula combines the two ratios. §§8 and 9 are separate tests where size bands restrict calculation. The 2020 start-up grant has its own rule under §10. Six checks. Including exactly 40% failed fixedhalf, allowing another entity’s reports failed fixedreport.
-
-Expected before rules. Distinguish a 40% decline from a strictly greater decline, 714 from 715, a single qualifying company from control and salary in different companies, and the fifth two-month period from the fourth. Test a 300,000 turnover boundary, an advance blocked by the special payment, the maintenance exception, 90 days on a credited grant, a debt owed by another entity under Omicron, 50% overclaim, a non-negligence defense and an appeal deadline tied to actual service with rights notice. Leave unknown extension evidence open.
-
-SH 2835 pp303–312 §6 seen as rendered pages, reconstructed with positional text extraction and manual corrections. Source includes §§18כד–18לח in chapter ג׳3 of the Work Grant Law. Reconstructed §25 from p320. Consolidated §6 with SH 2859 p30 §1, SH 2896 p274 §1 and SH 2907 p338 §§2–3, all checked on rendered pages. Amendment 2 SH 2861 pp47–48 changes §8 rather than §6. SH 2907 applies from 1 January 2021 to grants for the period starting then. The original wording of §18לח and previous versions are preserved separately in 06.original.txt. The July 2022 Omicron enactment §20 changes the destination Work Grant Law directly. Only its §21 changes the parent here.
-https://olaw.org.il/laws/law-2859.pdf
-https://olaw.org.il/laws/law-2861.pdf
-https://olaw.org.il/laws/law-2896.pdf
-https://olaw.org.il/laws/law-2907.pdf
-
-Current text of the amending act, including expired windows. Assess §6 as a historical two-year reading through 28 July 2022. Each question fixes the applicable claim, period and dates. The seven periods run May 2020 to June 2021. External observations supply adjusted bases, annual tax figures with spousal and company attribution, the applicable monthly average and reports, pre-2020 control and pay through the reference six months. Full-period calculations rely on eligibility figures for that claim. No rounding, actual issuance of discretionary orders, statutory tax rates or inference from absent observations. §§11–14 use elapsed days from the applicable opening and extensions in the record. The reported special extension for first fixed-cost applications comes from the mirror note KT 5781 p793. Test alternatives vary the amount or date supplied per question. §§15–26 keep business, payment, decision, authorized officer and review forum distinct. Appeal time requires communication of rights and deadline. In §16 the distinct incoming claim need not be for the same period. It must belong to the debtor. Court, tax and account data are evidence.
-
-Fourteen checks. Breaking debtor identity failed covidomicron, removing the advance exclusion failed covidadvance and including 50 percent failed covidpenalty.
-
-SH2896 §7 pp275–279, 12 January 2021, visual comparison with consolidated §§14א–ד, including grant ratios, new business exception, application and payment dates. Removed editorial annotation and list marks. Expect a licensed trader at 300000 with 40% loss and 90% combined ratio to receive 65% of 3000. Exactly 25% fails, as does a declaration on another claim. New 2020 traders need two eligible grants and receive no partial reduction. Missing filing evidence remains open.
-
-§14א uses §8(1),(3) after adaptations. עסקחדש is the separate §10(a) finding, replacing historical turnover for Jan–Feb 2020 starts. Reported ratios include relevant grants under Resolution 5015 and first four statutory periods and any director-approved March–December 2019 start adjustments. Aggregate counts, first full VAT period and calendar offsets supplied as evidence. §14ב returns base and percent separately, using observed 60% shares divided by four or five before clipping. §14ג uses calendar months from operative opening and cumulative extensions. §14ד uses actual grant determinations, with a later-of deadline and correction power. Eight checks passed. Changing the 90% inclusive boundary to exclusive failed LongPartial.
-
-SH2868 pp82–85, SH2923 pp388–394 and SH2955 pp726–728,733–735 visually checked with §§26א–ז1 and a1. Removed editorial annotation. Corrected שמתקיימחם to שמתקיימים per SH2923 p389. Expect employer-directed foreign return to yield full sick equivalent even on first day, denied for different employer or actual work. First vaccine proof at 29 days qualifies but 30 alone fails. Temporary overlap changes first-day treatment. Foster declaration omits child particulars.
-
-Current amended predicates target qualifying spells from 5 August 2021. For earlier spells use SH2923 §16 legacy conditions and parent transition evidence as described in the reimbursement reading. §§26יז–יח gate dates (extension orders as evidence), reporting waiver, first-day and deduction changes. a1 combines identification and contact fields, notices of exclusive or alternating care, supporting reports and dated signature. §26ז1 substitutes certificate for child details. Use one day or matched sub-day per role, single designated unpaid full day, cause-specific minimum and continuous interval evidence. Vaccine waiting periods measured at spell start. §§26ב–ג return percentages before sick-pay valuation. Relative allocation, actual debits and favorable comparison are evidence. §26ב(d) leaves delivery less than seven days before payday without explicit resolution. §§26ד–ז trigger related rights without resolving external contracts or cash amounts. Eight checks passed. Allowing day 30 failed EmployeeThreshold.
-
-Compared consolidated text to SH2868 pp85–89, SH2923 pp391–392 and 394, SH2955 pp727–728. Removed markup and editorial dates. Expected 20 staff to yield 75% after full days, 21 to yield 50%. Temporary overlap permits second full reimbursement. Wrong employee report, work for this employer or excluded employment defeats it. Supported body blocked at 25%. Unknown report remains open.
-
-§26ח uses 2019 government percentage. §§26ט–י use 1 August 2020 headcount, net paid full-day order after any day barred by §26ט(b), evidence of paid sick or isolation leave for the precise employer, worker, period and day. Cost is actual pay plus ancillary fraction capped at 30%, subject to first-day value per §26יג. No cash arithmetic. §26יא requires online particulars in grouped fields. SH2923 §16 governs isolation starting before 5 August 2021 and special child applications. §§26יב–טז use recorded messages and case evidence. Security implementation and imported National Insurance procedures are external. §§26יז–יח preserve ordinary, earlier October, foreign return, pre-publication reporting, temporary and December timing separately. External evidence includes extension orders (mirror notes KT 5782 pp2006,3240), employment and employee-side payment conditions, custody and dates, including adapted §26ב schedules. Eight checks passed. Excluding 20 failed RefundTwenty.
-
-SH2955 §§7,9 pp728–735, 1 February 2022 visually compared with consolidated text, including the second schedule. Removed headings markup, publication and secondary order annotations from statute text. Expected illness and fourth-day exceptions on a period touching 14 February only under the reported extension. No fifth day or actual work. Registered-only concurrent employee barred for same spell, other person unaffected. Foster form must omit child's details. Day 180 timely, later barred.
-
-§26יט reads §26א using spell-specific people and daily slices, with statutory cause minima, report offsets, ages, protective certificates and nonoverlap declarations as evidence. a2 combines signature and dated personal details, other parent evidence and alternating days, subject to §26כא foster confidentiality. §26כ returns base amount, qualification percent and status percent separately. No inflation, proration or rounding arithmetic. §26כב uses online application bundles and actual elapsed days. §26כג imports §26יב exchanges for applicant and child and limits access, use and retention. Message contents and operational security remain external. §§26כד–כז distinguish concurrent status, court, Treasury and insurance effects. §§26כח–כט preserve the base statutory dates and condition later dates on order evidence. Extension cutoffs reflect annotations KT 5782 pp2006 and 3240, not independent verification of the orders. The entire spell may qualify by overlap, payment still requires an eligible day. Eleven checks passed. Removing the fourth day failed SelfPayOverlap.
-
-Expected before modeling. Apply the monthly cap across funds, test own or spouse qualifying unemployment and reject evidence from another person, shorter retirement threshold and date endpoint. Day eight can succeed only under the month-opening deferral. Check the special assessment period exception, July pension coverage and 90% support threshold.
-
-SH 2835 pp321–323 §§27–32 checked on rendered pages, compared §§30(b)–32 to pinned consolidation. §27 uses date of draw, account and whole elapsed years, total across funds in that month, and evidence of declarations and family circumstances for that application. §28 derives qualification from §27 for the identified member’s request and uses supplied business-day counts, rates and earnings. §29 tests application date, prior reporting and tax officer assessment. §30 uses YYYYMM pension month separate from reading date YYYYMMDD. Both table and body rates become 50.23%. §31 measures total institutional support relative to same-year costs. No external fiscal data or payment assumed. Eight checks. Substituting claimant for spouse failed fundspouse and extending the ordinary seven-day limit failed funddelay.
+1. **§26B(d), pay day.** The copy of the report is delivered six days before wages are paid. The text settles delivery at
+   least seven days before. The draft moves payment to the next pay day. The other reading keeps the first.
+   See `pay-day.facts`.
+2. **§§13–14, late decision.** The Director misses the notice day, then decides before paying the advance. The draft keeps the
+   advance due until paid. The other reading replaces it with the duty to pay the grant. See `late-decision.facts`.
+3. **§2, registration.** Someone claims on the first day and registers with the employment service on the fifth. The draft accepts registration within
+   seven days. The other reading requires it before the claim. See `unemployment-claims.facts`.
+4. **§9, large dealers.** A dealer with turnover above 100 million has a drop between 40 and 60 percent in an ordinary period. The
+   draft finds entitlement under §8 but no multiplier in §9. The other reading fills the gap with the next band.
+   See `fixed-ceilings.facts`.
+5. **§16(c), commencement.** A debt from 2021 is set off against an Omicron grant paid before 4 July 2022. The draft allows set-off
+   only from publication of amendment 8. The other reading treats it as clarifying. See `overpayment.facts`.

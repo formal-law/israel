@@ -1,0 +1,8 @@
+define case1()
+  under "Absence counts from the first day known, up to the shortest possible end, and late reporting moves the start" if יום_בתקופת_הבידוד(@ז1,@20210301) and יום_בתקופת_הבידוד(@ז1,@20210310) and not יום_בתקופת_הבידוד(@ז1,@20210311)
+define case2()
+  under "Absence counts from the first day known, up to the shortest possible end, and late reporting moves the start (2)" if יום_בתקופת_הבידוד(@ז2,@20210302) and not יום_בתקופת_הבידוד(@ז2,@20210301)
+define case3()
+  under "Vaccination: twenty-nine days after the first dose is still within the ground" if בטעם_אישי_מזכה(@ז1) and not בטעם_אישי_מזכה(@ז2)
+define case4()
+  under "Arrival from abroad excludes an employee, not a self-employed person who went on business" if שוהה_בבידוד(@ז4,@20210802) and not שוהה_בבידוד(@ז3,@20210802)

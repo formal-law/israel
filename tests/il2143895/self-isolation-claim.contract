@@ -1,0 +1,4 @@
+define case1()
+  under "One hundred and eighty days from the month's end, or from publication of amendment 7" if בקשת_עצמאי_כדין(@ז1,@20220227) and not בקשת_עצמאי_כדין(@ז2,@20220228)
+define case2()
+  under "One hundred and eighty days from the month's end, or from publication of amendment 7 (2)" if חייב_המוסד_לשלם_לעצמאי(@ז1,@20210802,@20220228) and not חייב_המוסד_לשלם_לעצמאי(@ז1,@20210802,@20220320)

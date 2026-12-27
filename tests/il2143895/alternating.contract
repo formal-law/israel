@@ -1,0 +1,4 @@
+define case1()
+  under "Two employed parents alternate: only the first absent loses a day, and three sick days are shared" if זכאי_לדמי_בידוד_ביום(@אב,@20210307) and not זכאי_לדמי_בידוד_ביום(@אם,@20210302)
+define case2()
+  under "Two employed parents alternate: only the first absent loses a day, and three sick days are shared (2)" if ניכוי_מתקופת_המחלה(@אם,@225) and ניכוי_מתקופת_המחלה(@אב,@75)

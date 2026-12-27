@@ -1,0 +1,6 @@
+define case1()
+  under "The determining period: the fourth only for a cash-basis dealer who fails the third" if תקופה_קובעת(@מתכת,@4,@20210115) and not תקופה_קובעת(@עץ,@4,@20210115)
+define case2()
+  under "The determining period: the fourth only for a cash-basis dealer who fails the third (2)" if תקופה_קובעת(@עץ,@5,@20210115)
+define case3()
+  under "An order can add the fourth period for everyone" if תקופה_קובעת(@עץ,@4,@20210120)

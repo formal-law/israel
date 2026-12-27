@@ -1,0 +1,6 @@
+define case1()
+  under "Between 21 December 2021 and 31 January 2022 the first day is paid, and not charged to sick leave" if זכאי_לדמי_בידוד_ביום(@ז1,@20211220) and not זכאי_לדמי_בידוד_ביום(@ז2,@20211214)
+define case2()
+  under "Between 21 December 2021 and 31 January 2022 the first day is paid, and not charged to sick leave (2)" if ניכוי_מתקופת_המחלה(@ז1,@200) and ניכוי_מתקופת_המחלה(@ז2,@200)
+define case3()
+  under "Between 21 December 2021 and 31 January 2022 the first day is paid, and not charged to sick leave (3)" if דמי_הבידוד_באיחור(@ז1,@20211221,@20220216) and not דמי_הבידוד_באיחור(@ז1,@20211221,@20220110)

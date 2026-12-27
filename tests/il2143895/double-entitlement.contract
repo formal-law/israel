@@ -1,0 +1,6 @@
+define case1()
+  under "Someone who is also an employee: only the insured self-employed receive both" if זכאי_עצמאי_ביום(@ז1,@20210803) and זכאי_לדמי_בידוד_ביום(@ל1,@20210803)
+define case2()
+  under "Someone who is also an employee: only the insured self-employed receive both (2)" if זכאי_לדמי_בידוד_ביום(@ל2,@20210803) and not זכאי_עצמאי_ביום(@ז2,@20210803)
+define case3()
+  under "Publication of amendment 7 reopens the way for an isolation that had ended" if במועד_הבקשה(@ז1,@20220719) and not במועד_הבקשה(@ז1,@20220720)
