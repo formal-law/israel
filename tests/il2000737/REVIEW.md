@@ -1,6 +1,6 @@
 # Sports Betting (Regulation) Law, 5727-1967 (il2000737)
 
-First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
+First approximation. Language models wrote the rules and author checks. No lawyer has reviewed them. The examples at `1a55bdb5` informed the treatment of successive appointments (refrigerator safety) and participation at the time of a request (military rescue).
 
 ## Sources
 
@@ -47,3 +47,13 @@ Not modelled: contents of delegated rules, the committee's qualitative duties, t
 ## Blind sample
 
 A fresh same-provider model read the text and the rules without the tests or notes. It wrote 19 runnable records and two rejected ones, with 46 questions. Two answers differed before the repair. A second tie at the same meeting let the chair decide, and a member of the old council who had resigned still counted as serving. The chair now needs a tie at an earlier, different meeting (`ties.facts`), and the old council reads the events that end a term (`leaving.facts`). The rejected records could not name who received a resignation, or remove the chief executive without a hearing. Both can now be recorded (`leaving.facts`). With the records unchanged, 18 run and none differs. The nineteenth, the resignation, is now refused because it names no recipient, and it agrees once the recipient is added. No lawyer reviewed it.
+
+## Later blind comparison
+
+A fresh reader supplied three records. The engine accepted all 16 questions and rejected none. A separate replay reproduced all eight differences and eight agreements. After repair the same three files ran unchanged, with 16 agreements, no rejections and no new differences. These are now regression checks.
+
+- Section 4B(c), one difference in three questions. Missing only the last of five meetings allowed removal because the count could start at that meeting. The draft now counts all meetings in the twelve months ending on the decision date. The text leaves the year unspecified. In `annual` the first January absence would suffice under a calendar year to date. It is exactly one third under the trailing year, until the oldest meeting drops out on its anniversary.
+- Sections 5(b1), 4(b), 4D(d) and 10C, five differences in eight questions. Each member's request counts for the first meeting at least seven days later. Three members can renew the same topic. This assumes signatures for different meetings do not accumulate (`requests`). An earlier cessation no longer cancels reappointment. The returning chair owes notice to the minister and the security post is filled (`returning`). A cessation on the appointment date takes precedence.
+- Section 10B(i), two differences in five questions. All three deletion deadlines now require a game subject to identification (`deletion`). The reader stipulated that full identification included guaranteed payment to the same participant and compliance with other law under 10B(k). The input assumes all those conditions together. A covered receipt still has a deadline even without proof of actual encoding (`identity`). Whether anything remains to erase is a separate factual question.
+
+Outside those counts, section 4(a)(1) requires special grounds for the culture ministry director general. With no finding the engine had accepted the appointment outright. It now leaves eligibility open. The author checks in `returning` test both directions.
