@@ -1,0 +1,27 @@
+# slice il2068072.slices.json ins14b
+## Class meetings wait for both the expert's opinion and the findings on past distributions
+סוג תאריך = 20260310, 20260320
+כן חברת_איגרות_חוב(אלון)
+כן החברה_המציעה(ק1,אלון)
+כן שינוי_בסדרה(ק1,דחיית_פירעון)
+כן השינוי_מהותי(ק1)
+לא המומחה_אינו_נדרש(ק1)
+כן נמסר_תוצר(ק1,חוות_דעת_כדאיות,20260310)
+כן נמסר_תוצר(ק1,בחינת_חלוקות_העבר,20260320)
+? yes: אסור_לכנס_אסיפות(@ק1,@20260310) and not אסור_לכנס_אסיפות(@ק1,@20260320)
+? yes: בחינת_החלוקות_באיחור(@ק1)
+## With no trustee for the bonds the company must ask for the expert
+כן מתנהל_משא_ומתן(ק1,20260301)
+? yes: חייב_לבקש_מומחה(@ק1,@אלון,@20260310)
+## An arrangement whose materiality is not settled leaves the answer open
+כן החברה_המציעה(ק2,אלון)
+כן שינוי_בסדרה(ק2,הפחתת_חוב)
+? open: הסדר_חוב_מהותי(@ק2)
+? yes: הסדר_חוב_מהותי(@ק2) or not השינוי_מהותי(@ק2)
+## If the court found that no expert is needed, meetings may be called without an opinion
+כן החברה_המציעה(ק3,אלון)
+כן שינוי_בסדרה(ק3,דחיית_פירעון)
+כן השינוי_מהותי(ק3)
+כן המומחה_אינו_נדרש(ק3)
+כן ביקש_מינוי_מומחה(ק3,20260301)
+? yes: not אסור_לכנס_אסיפות(@ק3,@20260310) and not חייב_למנות_מומחה(@ק3)

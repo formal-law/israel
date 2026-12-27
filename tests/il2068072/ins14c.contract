@@ -1,0 +1,4 @@
+define case1()
+  under "Protection runs six months from the board's approval and does not reach a creditor without notice" if מוגן_מפני(@מ1,@בנק,@בקשה_לצו_פתיחה,@20220801) and not מוגן_מפני(@מ1,@בנק,@בקשה_לצו_פתיחה,@20220802) and not מוגן_מפני(@מ1,@נועה,@בקשה_לצו_פתיחה,@20220801)
+define case2()
+  under "The temporary chapter ended after four years" if רשאי_לפתוח(@מ2,@אלון,@20230914) and not רשאי_לפתוח(@מ3,@אלון,@20230915)

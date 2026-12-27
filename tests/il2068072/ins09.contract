@@ -1,0 +1,4 @@
+define case1()
+  under "Wages take priority up to 25,630, and together with severance pay up to 39,945. The rest is not in this rank" if שכר_בקדימה(@ה1,@נועה,@25630) and סך_קדימה_לעובד(@ה1,@נועה,@39945) and סך_קדימה_לעובד(@ה1,@עדי,@20000)
+define case2()
+  under "An updated cap governs an order made after the update" if שכר_בקדימה(@ה2,@נועה,@26000) and not שכר_בקדימה(@ה2,@נועה,@25630)

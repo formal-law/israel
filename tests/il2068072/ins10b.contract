@@ -1,0 +1,4 @@
+define case1()
+  under "Special powers need a lawyer with five years who was authorised. An outside representative has only the others" if מוסמך_בשם_הממונה(@אורי,@סמכות_מיוחדת_לפי_278ב,@20240401) and not מוסמך_בשם_הממונה(@טל,@סמכות_מיוחדת_לפי_278ב,@20240401)
+define case2()
+  under "Special powers need a lawyer with five years who was authorised. An outside representative has only the others (2)" if מוסמך_בשם_הממונה(@לב,@סמכות_אחרת,@20240401) and not מוסמך_בשם_הממונה(@לב,@סמכות_מיוחדת_לפי_278ב,@20240401) and not פגם_במינוי_הממונה(@רינה,@20240401)

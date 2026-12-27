@@ -1,0 +1,4 @@
+define case1()
+  under "The trustee must hear both the committee and the secured creditors before new credit" if החלטה_חסומה_ללא_שמיעה(@ה1,@אשראי1,@20240510) and not החלטה_חסומה_ללא_שמיעה(@ה1,@אשראי1,@20240520) and not החלטה_חסומה_ללא_שמיעה(@ה1,@תביעה1,@20240510)
+define case2()
+  under "The first meeting is due 30 days after the order" if איחור_באסיפה_ראשונה(@ה1,@20240502) and not איחור_באסיפה_ראשונה(@ה1,@20240501)

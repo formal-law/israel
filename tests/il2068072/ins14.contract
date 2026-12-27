@@ -1,0 +1,6 @@
+define case1()
+  under "A company worth more than its debts that pays everyone in full also needs its members" if הסדר_יובא_לאישור(@ק1,@נושים) and הסדר_יובא_לאישור(@ק1,@חברי_התאגיד)
+define case2()
+  under "A creditor of an individual cannot propose the arrangement. The individual can" if בקשת_הסדר_כשרה(@ק3) and not בקשת_הסדר_כשרה(@ק2)
+define case3()
+  under "A clause that turns the arrangement into a rehabilitation order bars approval" if תנאי_הסדר_אסור(@ק3) and not רשאי_לאשר_הסדר_חוב(@ק3)

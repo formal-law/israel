@@ -1,0 +1,6 @@
+define case1()
+  under "The trustee may ask to cancel a contract until day 90" if בקשת_ביטול_בזמנה(@ה1,@שכירות) and not בקשת_ביטול_בזמנה(@ה1,@אחזקה)
+define case2()
+  under "A supplier's cancellation takes effect after 45 days unless the trustee asked to continue. Employment cannot be continued by force" if אסור_לצד_השני_לבטל(@ה1,@אספקה,@עדי,@20240615) and החוזה_בוטל(@ה1,@אספקה,@20240616)
+define case3()
+  under "A supplier's cancellation takes effect after 45 days unless the trustee asked to continue. Employment cannot be continued by force (2)" if not החוזה_בוטל(@ה1,@ביטוח,@20240616) and החוזה_בוטל(@ה1,@העסקה,@20240616)

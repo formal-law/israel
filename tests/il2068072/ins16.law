@@ -1,0 +1,10 @@
+# Written by tools/cases.py from ins16.facts. Change that file.
+סוג אדם = ארז, אלון
+סוג הליך = אין
+סוג מספר_סעיף = 97, 98, 194, 258
+סוג תאריך = 20240914, 20240915, 20270914, 20270915
+
+# The old winding-up rules survive for an amuta for five years and during a valid extension
+כן עמותה(ארז)
+
+# Only section 97 of the Bankruptcy Ordinance remains

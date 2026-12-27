@@ -1,0 +1,4 @@
+define case1()
+  under "A company's employee needs a winding-up direction unless the order was given in the first three years" if זכאות_לגמלת_עובד(@ה1,@נועה,@20250101) and not זכאות_לגמלת_עובד(@ה2,@עדי,@20250101)
+define case2()
+  under "The Bank of Israel realises its lien as if there were no proceedings. Another lien is not covered" if בנק_ישראל_מממש_כאילו_אין_הליך(@נכס1,@עיכבון) and not בנק_ישראל_מממש_כאילו_אין_הליך(@נכס2,@עיכבון)

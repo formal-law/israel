@@ -1,0 +1,4 @@
+define case1()
+  under "Creditors with exactly a quarter of the claims can require a meeting. A meeting held earlier does not answer them" if חייב_לכנס_אסיפה(@ה1,@דנה,@20240501) and not חייב_לכנס_אסיפה(@ה1,@דנה,@20240601) and not חייב_לכנס_אסיפה(@ה2,@דנה,@20240501)
+define case2()
+  under "Votes count by the value of the claims, and a secured creditor has none" if התקבלה_באסיפה(@ה3,@החלטה3) and not התקבלה_באסיפה(@ה3,@החלטה2)

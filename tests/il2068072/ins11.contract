@@ -1,0 +1,4 @@
+define case1()
+  under "The place of registration is presumed to be the centre of interests until another place is proved" if יש_להכיר(@ז1,@עיקרי) and סיווג_הליך_זר(@ז2,@משני) and not סיווג_הליך_זר(@ז2,@עיקרי)
+define case2()
+  under "The recognition request may be refused if the foreign proceeding was fraudulent" if רשאי_להימנע_מסיוע(@ז3) and not יש_להכיר(@ז3,@עיקרי)

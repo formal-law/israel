@@ -1,0 +1,8 @@
+define case1()
+  under "An essential supplier is bound for 60 days from the order, not from the direction" if ספק_חיוני_חייב_לספק(@ה1,@נועה,@20240531) and not ספק_חיוני_חייב_לספק(@ה1,@נועה,@20240601)
+define case2()
+  under "An essential supplier is bound for 60 days from the order, not from the direction (2)" if ספק_חיוני_חייב_לספק(@ה1,@עדי,@20240730) and not ספק_חיוני_חייב_לספק(@ה1,@עדי,@20240401)
+define case3()
+  under "A utility must go on supplying until the court releases it" if ספק_תשתית_חייב_להמשיך(@ה1,@חשמל,@20240531) and not ספק_תשתית_חייב_להמשיך(@ה1,@חשמל,@20240601)
+define case4()
+  under "A utility must go on supplying until the court releases it (2)" if תמורת_האספקה(@ה1,@חשמל,@הוצאות_ההליכים,@20240501)

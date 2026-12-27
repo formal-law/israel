@@ -1,0 +1,29 @@
+# Written by tools/cases.py from ins14.facts. Change that file.
+סוג אדם = אלון, דן, בנק
+סוג אסיפה = אין
+סוג הליך = ע1, ע2
+סוג חוב = אין
+סוג נכס = אין
+סוג שקל = 900, 800
+סוג תאריך = 20260301
+סוג תכנית = ק1, ק2, ק3
+
+# A company worth more than its debts that pays everyone in full also needs its members
+כן חברה(אלון)
+כן החייב(ע1,אלון)
+כן הסדר_חוב(ק1,ע1)
+כן ביקש_אישור_הסדר(ק1,אלון,20260301)
+כן נכסי_התאגיד_וחובותיו(ע1,900,800)
+כן ההסדר_פורע_כל_נושה_במלואו(ק1)
+לא ההבאה_פוגעת_בהליך(ק1)
+
+# A creditor of an individual cannot propose the arrangement. The individual can
+כן יחיד(דן)
+כן החייב(ע2,דן)
+כן הסדר_חוב(ק2,ע2)
+כן ביקש_אישור_הסדר(ק2,בנק,20260301)
+כן הסדר_חוב(ק3,ע2)
+כן ביקש_אישור_הסדר(ק3,דן,20260301)
+
+# A clause that turns the arrangement into a rehabilitation order bars approval
+כן תנאי_שייחשב_תכנית_או_צו(ק3)

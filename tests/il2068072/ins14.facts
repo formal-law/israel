@@ -1,0 +1,21 @@
+# slice il2068072.slices.json ins14
+## A company worth more than its debts that pays everyone in full also needs its members
+כן חברה(אלון)
+כן החייב(ע1,אלון)
+כן הסדר_חוב(ק1,ע1)
+כן ביקש_אישור_הסדר(ק1,אלון,20260301)
+כן נכסי_התאגיד_וחובותיו(ע1,900,800)
+כן ההסדר_פורע_כל_נושה_במלואו(ק1)
+לא ההבאה_פוגעת_בהליך(ק1)
+? yes: הסדר_יובא_לאישור(@ק1,@נושים) and הסדר_יובא_לאישור(@ק1,@חברי_התאגיד)
+## A creditor of an individual cannot propose the arrangement. The individual can
+כן יחיד(דן)
+כן החייב(ע2,דן)
+כן הסדר_חוב(ק2,ע2)
+כן ביקש_אישור_הסדר(ק2,בנק,20260301)
+כן הסדר_חוב(ק3,ע2)
+כן ביקש_אישור_הסדר(ק3,דן,20260301)
+? yes: בקשת_הסדר_כשרה(@ק3) and not בקשת_הסדר_כשרה(@ק2)
+## A clause that turns the arrangement into a rehabilitation order bars approval
+כן תנאי_שייחשב_תכנית_או_צו(ק3)
+? yes: תנאי_הסדר_אסור(@ק3) and not רשאי_לאשר_הסדר_חוב(@ק3)

@@ -1,0 +1,17 @@
+# Written by tools/cases.py from ins07b.facts. Change that file.
+סוג אדם = דן
+סוג הליך = ה1
+סוג חוב = אין
+סוג שקל = 0
+סוג תאריך = 20240501, 20240601, 20240401, 20240510
+
+# The registrar has the listed court powers. Setting aside a transaction is not one of them
+כן יחיד(דן)
+כן החייב(ה1,דן)
+כן הרשם_נתן_את_הצו(ה1)
+כן ניתן_צו_פתיחה(ה1,20240401)
+לא חובות_מעל_הסף_באופן_משמעותי(ה1)
+
+# A request to set aside a transaction moves the file to the commissioner
+כן הוגשה_בקשה_המעבירה_לממונה(ה1,ביטול_עסקה_הגורעת_מהקופה,20240510)
+כן הועבר_לממונה(ה1,20240601)

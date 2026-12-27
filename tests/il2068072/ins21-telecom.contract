@@ -1,0 +1,4 @@
+define case1()
+  under "A provider licensed under the Communications (Telecommunications and Broadcasts) Law gives a year of charges" if הגורם_והמידע_בתוספת(@פרטי1)
+define case2()
+  under "In this edition the name of that law does not change in July 2028" if ספק_תקשורת_מנוי(@ספק,@20290101)

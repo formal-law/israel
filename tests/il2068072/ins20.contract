@@ -1,0 +1,4 @@
+define case1()
+  under "An old floating charge keeps the old rules if proceedings opened within eighteen months" if שעבוד_צף_לפי_הדין_הישן(@ה1) and not שעבוד_צף_לפי_הדין_הישן(@ה2)
+define case2()
+  under "Without a change in the credit terms the old rules last" if שעבוד_צף_לפי_הדין_הישן(@ה3)

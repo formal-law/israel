@@ -1,0 +1,8 @@
+define case1()
+  under "Two creditors' demands add up. The day count runs separately for each" if חזקת_חדלות(@ה3)
+define case2()
+  under "Two creditors' demands add up. The day count runs separately for each (2)" if תנאי_בקשת_נושה(@ה3) or הוכח_טעם_אחר_לאי_התשלום(@ה3)
+define case3()
+  under "Two creditors' demands add up. The day count runs separately for each (3)" if across some record (תנאי_בקשת_נושה(@ה3)) and across some record (not (תנאי_בקשת_נושה(@ה3)))
+define case4()
+  under "The same demands one day too soon after delivery do not raise the presumption" if not (חזקת_חדלות(@ה4))

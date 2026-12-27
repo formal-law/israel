@@ -1,0 +1,4 @@
+define case1()
+  under "While the business operates a secured creditor needs approval. The court must give it if protection is lacking" if מימוש_או_חזקה_אסורים(@ה1,@בנק,@בית,@20240501) and חייב_לאשר_מימוש(@ה1,@בית,@20240501) and not מימוש_או_חזקה_אסורים(@ה1,@בנק,@בית,@20240601)
+define case2()
+  under "Goods held under retention of title are tied up in the same way until they are paid for" if מימוש_או_חזקה_אסורים(@ה1,@עדי,@מכונה,@20240501) and not מימוש_או_חזקה_אסורים(@ה1,@עדי,@מכונה,@20240601)

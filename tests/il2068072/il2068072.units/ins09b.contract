@@ -1,0 +1,4 @@
+define case1()
+  under "The holder of a floating charge receives at most three quarters of the net proceeds" if not חריגה_מתקרת_השעבוד(@ה1) and חריגה_מתקרת_השעבוד(@ה2) and יתרת_חוב_צף_אינה_מובטחת(@ה1)
+define case2()
+  under "After fourteen days without redemption, a high valuation leaves the sale to the trustee" if מי_מממש(@ה1,@בית,@הנאמן_מממש,@20240516) and not מי_מממש(@ה1,@בית,@הנאמן_מממש,@20240515) and not מי_מממש(@ה1,@בית,@הנושה_מממש,@20240516)

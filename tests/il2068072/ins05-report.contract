@@ -1,0 +1,6 @@
+define case1()
+  under "The findings report is due nine months after the trustee's appointment" if איחור_בדוח_ממצאים(@ה1,@דנה,@20250111) and not איחור_בדוח_ממצאים(@ה1,@דנה,@20250110)
+define case2()
+  under "The findings report is due nine months after the trustee's appointment (2)" if not חייב_דוח_ממצאים(@ה2,@דנה,@20250420)
+define case3()
+  under "The commissioner's proposal follows within 60 days of the report" if איחור_בהצעת_הממונה(@ה2,@20250421) and not איחור_בהצעת_הממונה(@ה2,@20250420) and not הממונה_חייב_הצעה(@ה1,@20250421)

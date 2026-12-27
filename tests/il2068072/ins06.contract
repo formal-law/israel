@@ -1,0 +1,8 @@
+define case1()
+  under "The monthly payment is earning capacity less living costs. With nothing left over the debtor is entitled to discharge at once" if תשלום_חודשי_בסיסי(@ה1,@2000) and זכאי_להפטר_לאלתר(@ה2) and not זכאי_להפטר_לאלתר(@ה1)
+define case2()
+  under "A debtor with another order seven years before needs special circumstances" if across some record (זכאי_להפטר_לאלתר(@ה4)) and across some record (not (זכאי_להפטר_לאלתר(@ה4)))
+define case3()
+  under "A debtor with another order seven years before needs special circumstances (2)" if זכאי_להפטר_לאלתר(@ה4) or not נסיבות_מיוחדות_להפטר_לאלתר(@ה4)
+define case4()
+  under "Uncooperative conduct opens a longer period, but not one without end" if רשאי_לקבוע_תקופה(@ה1,@ארוכה_משלוש_שנים) and not רשאי_לקבוע_תקופה(@ה1,@שאינה_קצובה)

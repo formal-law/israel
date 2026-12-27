@@ -1,0 +1,6 @@
+define case1()
+  under "The registrar has the listed court powers. Setting aside a transaction is not one of them" if סמכות_בית_משפט_אצל_הרשם(@ה1,@דירת_מגורים_229,@20240501) and not סמכות_בית_משפט_אצל_הרשם(@ה1,@ביטול_עסקאות_219_עד_221,@20240501) and not סמכות_ממונה_אצל_הרשם(@ה1,@הנחיות_כלליות,@20240501)
+define case2()
+  under "A request to set aside a transaction moves the file to the commissioner" if הרשם_חייב_להעביר_לממונה(@ה1,@20240601) or not מתנהל_אצל_הרשם(@ה1,@20240601)
+define case3()
+  under "A request to set aside a transaction moves the file to the commissioner (2)" if not הרשם_חייב_להעביר_לממונה(@ה1,@20240501) and not סמכות_בית_משפט_אצל_הרשם(@ה1,@דירת_מגורים_229,@20240601)

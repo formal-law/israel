@@ -1,0 +1,8 @@
+define case1()
+  under "A claim is in time on the day six months after publication. A debt born later has 45 days of its own" if הוגשה_במועד(@תביעה1,@ה1) and not הוגשה_במועד(@תביעה2,@ה1) and הוגשה_במועד(@תביעה3,@ה1)
+define case2()
+  under "A judgment debt can be rejected only with the court's approval and on a ground" if דחייה_חסומה(@תביעה3,@ה1,@20250201)
+define case3()
+  under "A judgment debt can be rejected only with the court's approval and on a ground (2)" if across some record (דחייה_חסומה(@תביעה1,@ה1,@20250201)) and across some record (not (דחייה_חסומה(@תביעה1,@ה1,@20250201)))
+define case4()
+  under "A worker's claim is reduced by the National Insurance payment" if סכום_לאחר_ניכוי_גמלה(@תביעה2,@6000)

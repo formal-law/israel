@@ -1,0 +1,8 @@
+define case1()
+  under "A freeze before the order lasts 30 days and once more 30" if הקפאה(@ה5,@20240331) and not הקפאה(@ה5,@20240401)
+define case2()
+  under "A freeze before the order lasts 30 days and once more 30 (2)" if הקפאה(@ה6,@20240430) and not הקפאה(@ה6,@20240501)
+define case3()
+  under "A freeze before the order lasts 30 days and once more 30 (3)" if חלף_מועד_הדיון_בסעד(@ה5,@איסור_פירעון_והקפאה,@20240331) and not נדרש_דיון_בסעד(@ה6,@איסור_פירעון_והקפאה,@20240331)
+define case4()
+  under "A freeze before the order lasts 30 days and once more 30 (4)" if יום_הצו(@ה5,@20240301)

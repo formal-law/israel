@@ -1,0 +1,12 @@
+# Written by tools/cases.py from ins20-reports.facts. Change that file.
+סוג אדם = אין
+סוג הליך = אין
+סוג חוב = אין
+סוג חודשים_לפני_הצו = 0
+סוג שנה = 2022, 2023
+סוג תאריך = 20220601, 20230601, 20230602
+סוג תקנה = אין
+
+# The minister reports each June. The employee report ended in 2022
+
+# The appointment of trustees without the list ended on January 1, 2022

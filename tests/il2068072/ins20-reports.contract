@@ -1,0 +1,6 @@
+define case1()
+  under "The minister reports each June. The employee report ended in 2022" if מועד_דיווח(@דיווח_השר_על_ההליכים,@20230601) and מועד_דיווח(@דיווח_המוסד_על_העובדים,@20220601) and not מועד_דיווח(@דיווח_המוסד_על_העובדים,@20230601)
+define case2()
+  under "The minister reports each June. The employee report ended in 2022 (2)" if דיווח_באיחור(@דיווח_השר_על_ההליכים,@20230601,@20230602)
+define case3()
+  under "The appointment of trustees without the list ended on January 1, 2022" if not תקופת_מינוי_בלא_רשימה(@20220601)

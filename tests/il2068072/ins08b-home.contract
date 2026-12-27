@@ -1,0 +1,8 @@
+define case1()
+  under "A home is sold only with approval. Enforcing a mortgage follows another chapter" if מכירת_דירה_חסומה(@ה1,@מכירה1,@20240601) and not מכירת_דירה_חסומה(@ה1,@מכירה2,@20240601)
+define case2()
+  under "A home is sold only with approval. Enforcing a mortgage follows another chapter (2)" if across some record (רשאי_לאשר_מכירת_דירה(@ה1,@מכירה1,@20240601)) and across some record (not (רשאי_לאשר_מכירת_דירה(@ה1,@מכירה1,@20240601)))
+define case3()
+  under "A home is sold only with approval. Enforcing a mortgage follows another chapter (3)" if not רשאי_לאשר_מכירת_דירה(@ה1,@מכירה1,@20240601) or יש_מגורים_סבירים_או_סידור_חלופי(@מכירה1)
+define case4()
+  under "Without a finding that the debtor can pay for housing later, the court sets the period and may set it for life" if תקופת_הסידור_החלופי(@ה1,@לפי_קביעת_בית_המשפט_ואף_לכל_החיים) and not תקופת_הסידור_החלופי(@ה1,@ארבע_שנים)

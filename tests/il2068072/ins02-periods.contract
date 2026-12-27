@@ -1,0 +1,4 @@
+define case1()
+  under "Operation lasts nine months unless extended on a ground" if הפעלה_מאושרת(@ה3,@20250101) and not הפעלה_מאושרת(@ה3,@20250102)
+define case2()
+  under "Operation lasts nine months unless extended on a ground (2)" if הפעלה_מאושרת(@ה4,@20250401) and not הפעלה_מאושרת(@ה4,@20250402)

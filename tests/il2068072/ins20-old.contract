@@ -1,0 +1,2 @@
+define case1()
+  under "A receiving order made under the old Ordinance counts for seven years as an earlier opening order" if צו_כינוס_נחשב_צו_קודם(@ה1) and not צו_כינוס_נחשב_צו_קודם(@ה2)

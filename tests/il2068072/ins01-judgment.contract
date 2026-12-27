@@ -1,0 +1,6 @@
+define case1()
+  under "A labour judgment of 10,001 is enough and a civil one is not. The later of the two dates counts" if חזקת_חדלות(@ה6) and not חזקת_חדלות(@ה7) and not חזקת_חדלות(@ה8)
+define case2()
+  under "Connection is tested on the day of the petition" if not (זיקה_לישראל(@ה9))
+define case3()
+  under "An individual gets 45 days to answer a demand where a corporation gets 30" if חזקת_חדלות(@ה11) and not חזקת_חדלות(@ה10)

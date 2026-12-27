@@ -1,0 +1,6 @@
+define case1()
+  under "A decision on the opening order is appealed as of right. Another decision needs leave" if ניתנת_לערעור(@מעשה1,@המחוזי) and not ניתנת_לערעור(@מעשה2,@המחוזי) and ניתנת_לערעור(@מעשה3,@השלום)
+define case2()
+  under "Leave is barred only for a decision given after the minister's order took effect" if ניתנת_לערעור(@מעשה5,@השלום) and not ניתנת_לערעור(@מעשה4,@השלום)
+define case3()
+  under "The base amount applies until the first published update" if סכום_בתוקף(@25000,@20191231,@25000) and סכום_בתוקף(@25000,@20200101,@25100) and not סכום_בתוקף(@25000,@20200101,@25000)

@@ -1,0 +1,4 @@
+define case1()
+  under "An extension of forty-five days counts from the end of a first period that was shorter" if עיכוב_בתוקף(@ע1,@20260515) and not עיכוב_בתוקף(@ע1,@20260516)
+define case2()
+  under "Thirty more days need most creditors by number and value" if not (עיכוב_בתוקף(@ע2,@20260515))

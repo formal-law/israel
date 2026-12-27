@@ -1,0 +1,4 @@
+define case1()
+  under "An absent creditor counts as a supporter only if the invitation said so and service was confirmed" if not הסדר_אושר_באסיפה(@אסיפה1)
+define case2()
+  under "With the confirmation, three quarters of the value and a majority support it" if הסדר_אושר_באסיפה(@אסיפה2) and הסדר_חוב_מחייב(@ק2,@גיל,@20260501)

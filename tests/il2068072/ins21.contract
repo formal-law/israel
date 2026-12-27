@@ -1,0 +1,6 @@
+define case1()
+  under "A bank gives its general data under part A. Account movements only at the commissioner's demand under part B" if הגורם_והמידע_בתוספת(@פרטי1) and not הגורם_והמידע_בתוספת(@פרטי2)
+define case2()
+  under "A period that starts more than a year before the order is outside the schedule" if not (הגורם_והמידע_בתוספת(@פרטי3))
+define case3()
+  under "Hong Kong counts as a foreign state" if שטח_בתוספת_השלישית(@מדינה1) and not שטח_בתוספת_השלישית(@מדינה2)

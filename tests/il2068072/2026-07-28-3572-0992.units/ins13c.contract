@@ -1,0 +1,6 @@
+define case1()
+  under "When the stay lapses after a creditor applied, the insolvency order counts from the day of the stay" if יום_צו_לאחר_עיכוב(@ה1,@20260301) and יום_בקשה_לאחר_עיכוב(@ה1,@20260201) and אסור_למנותו_לנאמן(@טל,@ה1)
+define case2()
+  under "If the request came only after the lapse the days are not carried over" if not (יום_צו_לאחר_עיכוב(@ה2,@20260301))
+define case3()
+  under "The manager's completed pay is at least 9,000 less what was already paid" if שכר_יישום(@ע1,@4500) and not שכר_יישום(@ע1,@5000)

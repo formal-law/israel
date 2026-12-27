@@ -1,0 +1,24 @@
+# Written by tools/cases.py from ins06b.facts. Change that file.
+סוג אדם = דן, יעל, דנה
+סוג הליך = ה1, ה2
+סוג חוב = אין
+סוג שקל = 1500, 2000, 2500
+סוג תאריך = 20240401, 20240501, 20240601
+
+# Maintenance continues at the earlier sum until the commissioner reduces it, and then until the court decides
+כן יחיד(דן)
+כן החייב(ה1,דן)
+כן ניתן_צו_פתיחה(ה1,20240401)
+כן זכאי_למזונות(יעל,דן)
+כן מזונות_ששולמו_לפני_הצו(יעל,דן,2500)
+כן הפחתת_מזונות_בידי_הממונה(ה1,יעל,1500,20240501)
+כן הכריע_במזונות(ה1,יעל,2000,20240601)
+
+# A second order joins the two proceedings from its own day
+כן החייב(ה2,דן)
+כן הוגשה_הבקשה(ה2,20240501)
+כן ניתן_צו_פתיחה(ה2,20240601)
+כן מונה_נאמן(ה1,דנה,20240401)
+
+# A debtor who dies after the order leaves an estate under winding-up rules
+כן נפטר(דן,20240601)

@@ -1,0 +1,2 @@
+define case1()
+  under "With an approved order from September 2024 to September 2027 the old rules go on until that day" if הוראה_קודמת_חלה(@פקודת_החברות,@258,@ארז,@20270915) and not הוראה_קודמת_חלה(@פקודת_החברות,@258,@ארז,@20270916)

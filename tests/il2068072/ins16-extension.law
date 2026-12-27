@@ -1,0 +1,10 @@
+# Written by tools/cases.py from ins16-extension.facts. Change that file.
+סוג אדם = ארז
+סוג הליך = אין
+סוג מספר_סעיף = 258
+סוג תאריך = 20240915, 20270915, 20270916
+
+# With an approved order from September 2024 to September 2027 the old rules go on until that day
+כן עמותה(ארז)
+כן הוארכה_התקופה(20240915,20270915)
+כן אושרה_ההארכה_בוועדת_החוקה(20240915)

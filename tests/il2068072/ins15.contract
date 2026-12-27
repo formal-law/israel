@@ -1,0 +1,8 @@
+define case1()
+  under "Hiding property after the order is an offence without a special purpose. Before the order the purpose decides" if עבירה(@מעשה1,@דן,@ה1,@הסתרה_לאחר_הצו) and עונש_מרבי(@הסתרה_לאחר_הצו,@3)
+define case2()
+  under "Hiding property after the order is an offence without a special purpose. Before the order the purpose decides (2)" if across some record (עבירה(@מעשה2,@דן,@ה1,@הסתרה_לפני_הצו)) and across some record (not (עבירה(@מעשה2,@דן,@ה1,@הסתרה_לפני_הצו)))
+define case3()
+  under "Hiding property after the order is an offence without a special purpose. Before the order the purpose decides (3)" if עבירה(@מעשה2,@דן,@ה1,@הסתרה_לפני_הצו) or not מטרה_להוציא_מהקופה(@מעשה2)
+define case4()
+  under "An investigator needs the police position before the authorisation" if חוקר(@טל,@20240601) and not חוקר(@רון,@20240601)

@@ -1,0 +1,6 @@
+define case1()
+  under "The solvency declaration must come from most directors within ninety days before the meeting" if תצהיר_כושר_פירעון(@ק1) and not תצהיר_כושר_פירעון(@ק2)
+define case2()
+  under "Shareholders are paid after the costs and the approved debts" if מותר_לשלם(@ק3,@חובות_מאושרים,@20240601) and not מותר_לשלם(@ק3,@יתרה_לבעלי_המניות,@20240601)
+define case3()
+  under "A dissolution may be reversed on a request within two years, and later only for exceptional reasons" if רשאי_לבטל_חיסול(@ק4) and not רשאי_לבטל_חיסול(@ק5)

@@ -1,0 +1,4 @@
+define case1()
+  under "The old winding-up rules survive for an amuta for five years and during a valid extension" if הוראה_קודמת_חלה(@פקודת_החברות,@258,@ארז,@20240914) and not הוראה_קודמת_חלה(@פקודת_החברות,@258,@ארז,@20240915) and not הוראה_קודמת_חלה(@פקודת_החברות,@258,@אלון,@20240914)
+define case2()
+  under "Only section 97 of the Bankruptcy Ordinance remains" if הוראה_קודמת_חלה(@פקודת_פשיטת_הרגל,@97,@אלון,@20240914) and not הוראה_קודמת_חלה(@פקודת_פשיטת_הרגל,@98,@אלון,@20240914)

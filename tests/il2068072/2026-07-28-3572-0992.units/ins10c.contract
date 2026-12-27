@@ -1,0 +1,8 @@
+define case1()
+  under "A director who assessed the company's position and negotiated with creditors is presumed to have acted reasonably" if not (רשאי_לחייב_ממלא_תפקיד(@ה1,@אורי,@אחריות_לנזקי_הנושים))
+define case2()
+  under "A director who assessed the company's position and negotiated with creditors is presumed to have acted reasonably (2)" if across some record (רשאי_לחייב_ממלא_תפקיד(@ה1,@טל,@אחריות_לנזקי_הנושים)) and across some record (not (רשאי_לחייב_ממלא_תפקיד(@ה1,@טל,@אחריות_לנזקי_הנושים)))
+define case3()
+  under "A director who assessed the company's position and negotiated with creditors is presumed to have acted reasonably (3)" if רשאי_לחייב_ממלא_תפקיד(@ה1,@טל,@אחריות_לנזקי_הנושים) or הסתמך_בתום_לב_ובסבירות(@טל,@אלון)
+define case4()
+  under "A disqualification may last five years at most, and ends" if אסור_לכהן(@טל,@20290401) and not אסור_לכהן(@טל,@20290402) and not פסילה_ארוכה_מדי(@טל) and פסילה_ארוכה_מדי(@רז)

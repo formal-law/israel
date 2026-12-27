@@ -1,0 +1,8 @@
+define case1()
+  under "A lien holder waits for an order under section 254. An order about one asset does not release another" if חייב_למסור_לנאמן(@ה1,@נועה,@משאית,@20240501) and not איחור_במסירה_לנאמן(@ה1,@נועה,@משאית,@20240510) and איחור_במסירה_לנאמן(@ה1,@נועה,@משאית,@20240511) and not חייב_למסור_לנאמן(@ה1,@נועה,@משאית,@20240601)
+define case2()
+  under "A lien holder waits for an order under section 254. An order about one asset does not release another (2)" if חייב_למסור_לנאמן(@ה1,@עדי,@מנוע,@20240510) and not חייב_למסור_לנאמן(@ה1,@עדי,@מכונה,@20240510) and not חייב_למסור_לנאמן(@ה1,@עדי,@מנוע,@20240501)
+define case3()
+  under "A yearly report is late the day after the anniversary" if איחור_בדוח_תקופתי(@ה1,@דנה,@20250402) and not איחור_בדוח_תקופתי(@ה1,@דנה,@20250401)
+define case4()
+  under "Someone affected by a trustee's act goes to the court, but the individual debtor to the commissioner" if רשאי_לפנות_נגד_הנאמן(@ה2,@רון,@מכירה,@הממונה_על_ההליכים) and not רשאי_לפנות_נגד_הנאמן(@ה2,@רון,@מכירה,@בית_המשפט) and רשאי_לפנות_נגד_הנאמן(@ה2,@נועה,@מכירה,@בית_המשפט)

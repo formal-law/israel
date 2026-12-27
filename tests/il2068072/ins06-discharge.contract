@@ -1,0 +1,6 @@
+define case1()
+  under "Discharge comes at the end of the payment period. A guarantor and a maintenance debt stay outside it" if חייב_מופטר_מחוב(@ה1,@דן,@הלוואה,@20270501) and not חייב_מופטר_מחוב(@ה1,@דן,@הלוואה,@20270430)
+define case2()
+  under "Discharge comes at the end of the payment period. A guarantor and a maintenance debt stay outside it (2)" if not חייב_מופטר_מחוב(@ה1,@ערב,@הלוואה,@20270501) and not חייב_מופטר_מחוב(@ה1,@דן,@מזונות,@20270501)
+define case3()
+  under "A pending request of the commissioner keeps the payments going until the court decides" if תקופת_תשלומים(@ה2,@20270601) and not מופטר_ביום(@ה2,@20270601) and מופטר_ביום(@ה2,@20270701) and יש_להשיב_תשלומי_הארכה(@ה2,@20270701)

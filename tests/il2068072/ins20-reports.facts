@@ -1,0 +1,8 @@
+# slice il2068072.slices.json ins20
+## The minister reports each June. The employee report ended in 2022
+סוג שנה = 2022, 2023
+סוג תאריך = 20220601, 20230601, 20230602
+? yes: מועד_דיווח(@דיווח_השר_על_ההליכים,@20230601) and מועד_דיווח(@דיווח_המוסד_על_העובדים,@20220601) and not מועד_דיווח(@דיווח_המוסד_על_העובדים,@20230601)
+? yes: דיווח_באיחור(@דיווח_השר_על_ההליכים,@20230601,@20230602)
+## The appointment of trustees without the list ended on January 1, 2022
+? yes: not תקופת_מינוי_בלא_רשימה(@20220601)

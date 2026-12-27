@@ -1,0 +1,6 @@
+define case1()
+  under "Maintenance continues at the earlier sum until the commissioner reduces it, and then until the court decides" if הקצבה_למזונות(@ה1,@יעל,@2500,@20240401) and הקצבה_למזונות(@ה1,@יעל,@1500,@20240501) and not הקצבה_למזונות(@ה1,@יעל,@2500,@20240501) and הקצבה_למזונות(@ה1,@יעל,@2000,@20240601) and not הקצבה_למזונות(@ה1,@יעל,@1500,@20240601)
+define case2()
+  under "A second order joins the two proceedings from its own day" if הנאמן_הראשון_נמנע_מפעולה(@ה1,@דנה,@20240501) and not הליכים_מאוחדים(@ה1,@ה2,@20240501) and הליכים_מאוחדים(@ה1,@ה2,@20240601)
+define case3()
+  under "A debtor who dies after the order leaves an estate under winding-up rules" if חלים_כללי_פירוק_על_עיזבון(@ה1,@20240601) and not חלים_כללי_פירוק_על_עיזבון(@ה1,@20240501)

@@ -1,0 +1,4 @@
+define case1()
+  under "The payment period that was set last ends in discharge. A pending request for more time delays it" if חל_הפטר(@ה1,@20260601) and not חל_הפטר(@ה2,@20260601) and הליכי_חדלות_פירעון(@ה1,@20260531) and not הליכי_חדלות_פירעון(@ה1,@20260601)
+define case2()
+  under "A temporary stay moves the day of the order back" if יום_הצו(@ה3,@20260531) and not יום_הצו(@ה3,@20260601)

@@ -1,0 +1,6 @@
+define case1()
+  under "Exactly three quarters is enough. A majority in number is needed too" if אושרה_בכל_האסיפות(@תכנית1) and not אושרה_בכל_האסיפות(@תכנית2)
+define case2()
+  under "A creditor who did not support the plan and would get more in winding up blocks it even if the class agreed" if רשאי_לאשר_תכנית(@תכנית1) and not רשאי_לאשר_תכנית(@תכנית3)
+define case3()
+  under "A plan that is adequate for a floating charge at three quarters of its value" if תמורה_מספקת_למובטח(@תכנית1,@בנק) and not תמורה_מספקת_למובטח(@תכנית1,@עדי)

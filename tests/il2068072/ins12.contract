@@ -1,0 +1,4 @@
+define case1()
+  under "A stay less than a year before bars a new request. A stay of another company does not" if not בקשת_עיכוב_כשרה(@ע2) and בקשת_עיכוב_כשרה(@ע3)
+define case2()
+  under "A creditor is substantial above the lower of 75,000 and a tenth of the unsecured debts" if נושה_מהותי(@ע2,@נועה) and not נושה_מהותי(@ע2,@עדי)

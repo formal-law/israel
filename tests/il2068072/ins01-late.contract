@@ -1,0 +1,2 @@
+define case1()
+  under "A demand delivered more than three months before the petition" if not (חזקת_חדלות(@ה5))

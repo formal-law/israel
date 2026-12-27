@@ -1,0 +1,8 @@
+define case1()
+  under "Selling a fixed-charge asset needs every holder's consent. Consent to another sale does not help" if חסום_בנכס_משועבד(@ה1,@מכירה1,@20240501) and not חסום_בנכס_משועבד(@ה1,@מכירה1,@20240510)
+define case2()
+  under "Stock under a floating charge may be sold in the ordinary course if the holder is protected" if not חסום_בנכס_משועבד(@ה1,@מכירה3,@20240501) or not מובטחת_הגנה_הולמת(@מכירה3,@בנק)
+define case3()
+  under "Stock under a floating charge may be sold in the ordinary course if the holder is protected (2)" if across some record (חסום_בנכס_משועבד(@ה1,@מכירה3,@20240501)) and across some record (not (חסום_בנכס_משועבד(@ה1,@מכירה3,@20240501)))
+define case4()
+  under "Equal-rank security for new credit needs protection of the existing holder" if רשאי_להתיר_אשראי(@ה1,@אשראי2,@20240501) and not רשאי_להתיר_אשראי(@ה1,@אשראי1,@20240501)

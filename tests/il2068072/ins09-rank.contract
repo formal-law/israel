@@ -1,0 +1,6 @@
+define case1()
+  under "VAT principal from the last twelve months comes before an ordinary debt. Older VAT is an ordinary debt" if דרגת_רכיב(@ה1,@מעמ1,@קרן_והצמדה,@דין_קדימה) and דרגת_רכיב(@ה1,@מעמ2,@קרן_והצמדה,@חוב_כללי) and דרגת_רכיב(@ה1,@מעמ1,@ריבית_עד_הצו,@חוב_כללי)
+define case2()
+  under "VAT principal from the last twelve months comes before an ordinary debt. Older VAT is an ordinary debt (2)" if נפרעת_לפני(@דין_קדימה,@חוב_כללי) and not נפרעת_לפני(@חוב_כללי,@הוצאות_הליכים)
+define case3()
+  under "A fine is paid after everything, including later interest" if דרגת_רכיב(@ה1,@קנס,@קרן_והצמדה,@חוב_דחוי) and not דרגת_רכיב(@ה1,@קנס,@קרן_והצמדה,@חוב_כללי) and נפרעת_לפני(@ריבית_נוספת,@חוב_דחוי)

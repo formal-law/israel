@@ -1,0 +1,4 @@
+define case1()
+  under "The meeting takes place within 30 days of the direction, and only a trained registrar may hold the file" if איחור_בקיום_הישיבה(@ה1,@20240502) and not איחור_בקיום_הישיבה(@ה1,@20240501)
+define case2()
+  under "The meeting takes place within 30 days of the direction, and only a trained registrar may hold the file (2)" if רשם_ייעודי(@טל,@20240501) and not רשם_ייעודי(@אורי,@20240501)

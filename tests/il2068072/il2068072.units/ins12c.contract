@@ -1,0 +1,6 @@
+define case1()
+  under "The arrangement manager meets the individual within seven days and calls the meeting seven days ahead" if איחור_בפגישה(@ע1,@20260309) and not איחור_בפגישה(@ע1,@20260308) and not איחור_בישיבת_גיבוש(@ע1,@20260331) and not איחור_בישיבת_גיבוש(@ע1,@20260401)
+define case2()
+  under "The arrangement manager meets the individual within seven days and calls the meeting seven days ahead (2)" if הזמנה_מאוחרת(@ע1) and not הזמנה_מאוחרת(@ע2)
+define case3()
+  under "In a partnership whose general partner is a company, that company's manager reports" if חייב_לדווח_על_שינוי(@ע3,@טל,@20260331) and not חייב_לדווח_על_שינוי(@ע3,@ברוש,@20260331)

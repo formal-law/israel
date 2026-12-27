@@ -1,0 +1,4 @@
+define case1()
+  under "A payment to one creditor three months before the application can be set aside. One day earlier it cannot" if רשאי_לבטל_עסקה(@ה1,@תשלום1,@העדפת_נושה) and not רשאי_לבטל_עסקה(@ה1,@תשלום2,@העדפת_נושה)
+define case2()
+  under "A gift to a controlling owner three years before is within the four years for a relative" if בתקופה_החשודה(@ה1,@מתנה1,@גריעת_נכס) and not בתקופה_החשודה(@ה1,@מתנה2,@גריעת_נכס)

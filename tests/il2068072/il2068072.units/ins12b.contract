@@ -1,0 +1,6 @@
+define case1()
+  under "A company's stay ends on day 45 even if the order named a later day. An individual's may last 90" if עיכוב_בתוקף(@ע1,@20260415) and not עיכוב_בתוקף(@ע1,@20260416)
+define case2()
+  under "A company's stay ends on day 45 even if the order named a later day. An individual's may last 90 (2)" if עיכוב_בתוקף(@ע2,@20260530) and not עיכוב_בתוקף(@ע2,@20260531)
+define case3()
+  under "A creditor cannot open insolvency proceedings unless the stay is challenged too" if מוקפא_בעיכוב(@ע1,@בקשת_נושה_לצו_פתיחה,@20260415) and not מוקפא_בעיכוב(@ע1,@בקשת_נושה_לצו_פתיחה,@20260416)

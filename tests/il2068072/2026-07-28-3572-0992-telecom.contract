@@ -1,0 +1,4 @@
+define case1()
+  under "The schedule names the law with broadcasts until July 27, 2028 and without them from July 28" if ספק_תקשורת_מנוי(@ספק,@20280727) and not ספק_תקשורת_מנוי(@ספק,@20280728)
+define case2()
+  under "The schedule names the law with broadcasts until July 27, 2028 and without them from July 28 (2)" if ספק_תקשורת_מנוי(@ספק2,@20280728) and not ספק_תקשורת_מנוי(@ספק2,@20280727)

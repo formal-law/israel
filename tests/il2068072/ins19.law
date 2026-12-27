@@ -1,0 +1,21 @@
+# Written by tools/cases.py from ins19.facts. Change that file.
+סוג אדם = אלון, נועה, ברוש, עדי
+סוג הליך = ה1, ה2
+סוג מעשה = אין
+סוג נכס = נכס1, נכס2
+סוג תאריך = 20250101, 20220914, 20220915
+
+# A company's employee needs a winding-up direction unless the order was given in the first three years
+כן חברה(אלון)
+כן החייב(ה1,אלון)
+כן ניתן_צו_פתיחה(ה1,20220914)
+כן עובד_של(ה1,נועה)
+כן חברה(ברוש)
+כן החייב(ה2,ברוש)
+כן ניתן_צו_פתיחה(ה2,20220915)
+כן עובד_של(ה2,עדי)
+
+# The Bank of Israel realises its lien as if there were no proceedings. Another lien is not covered
+כן זכות_של_בנק_ישראל(נכס1,עיכבון)
+כן נוצרה_אגב_סמכות_הבנק(נכס1)
+כן זכות_של_בנק_ישראל(נכס2,עיכבון)
