@@ -1,0 +1,8 @@
+define case1()
+  under "Silence of the privacy authority for twenty one days clears that condition" if הפרטיות_אינה_מונעת(@ב1,@20240123) and not הפרטיות_אינה_מונעת(@ב1,@20240122)
+define case2()
+  under "Silence of the privacy authority for twenty one days clears that condition (2)" if across some record (רשאית_לתת_אישור(@ב1,@20240123)) and across some record (not (רשאית_לתת_אישור(@ב1,@20240123)))
+define case3()
+  under "Silence of the privacy authority for twenty one days clears that condition (3)" if רשאית_לתת_אישור(@ב1,@20240123) or not מתקיים_תנאי_אישור(@ב1,@אין_סיכון_או_התנהגות_לא_הולמת_בחמש_שנים)
+define case4()
+  under "False details require cancellation, poor service only permits it, both after a hearing" if ביטול_אישור(@חברה1,@חובה_לבטל) and ביטול_אישור(@חברה2,@רשות_לבטל) and not ביטול_אישור(@חברה3,@חובה_לבטל)

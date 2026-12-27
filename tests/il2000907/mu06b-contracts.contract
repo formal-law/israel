@@ -1,0 +1,4 @@
+define case1()
+  under "A developer holding half the plots may contract without a tender, below half may not" if not התקשרות_בניגוד_למכרז(@ח1) and התקשרות_בניגוד_למכרז(@ח2)
+define case2()
+  under "A subordinate signs a payment for the treasurer only up to the ceiling" if הבנק_רשאי_לפרוע(@ד1) and not הבנק_רשאי_לפרוע(@ד2)

@@ -1,0 +1,6 @@
+define case1()
+  under "A safety strip pays the lower ceiling and an arms plant by its contiguous area" if תעריף_מרווח_חורג(@נ1,@2025)
+define case2()
+  under "A safety strip pays the lower ceiling and an arms plant by its contiguous area (2)" if not תעריף_מפעל_נשק_חורג(@נ2,@2025) and תעריף_מפעל_נשק_חורג(@נ3,@2025)
+define case3()
+  under "Five dunams in a residential zone may be taken out of farming, six may not" if סיווג_נכס(@נ4,@אדמת_בניין) and סיווג_נכס(@נ5,@אדמה_חקלאית) and not סיווג_נכס(@נ4,@אדמה_חקלאית)

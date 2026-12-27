@@ -1,0 +1,6 @@
+define case1()
+  under "Aid outside the city ends with the declared home front situation" if רשאית_לסייע(@צפון,@דרום,@20240131) and not רשאית_לסייע(@צפון,@דרום,@20240201)
+define case2()
+  under "Aid outside the city ends with the declared home front situation (2)" if השר_חייב_להודיע_על_היתר(@ה1) and not רשאית_לסייע(@דרום,@צפון,@20240131)
+define case3()
+  under "Government silence for sixty days counts as consent, a refusal in time does not" if הממשלה_הסכימה(@ש1,@20240302) and not הממשלה_הסכימה(@ש1,@20240301) and not הממשלה_הסכימה(@ש2,@20240302)

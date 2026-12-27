@@ -1,0 +1,6 @@
+define case1()
+  under "An advance over half the estimate is excessive, and becomes an overpayment after a year without paving" if מקדמה_חורגת(@ח2) and not מקדמה_חורגת(@ח1)
+define case2()
+  under "An advance over half the estimate is excessive, and becomes an overpayment after a year without paving (2)" if מקדמה_כתשלום_יתר(@ח1,@20250102) and not מקדמה_כתשלום_יתר(@ח1,@20250101)
+define case3()
+  under "The city may do the work itself only after the stated time and a warning" if חייב_להחזיר_הוצאה(@רות,@ד1,@300) and not חייב_להחזיר_הוצאה(@רות,@ד2,@300)

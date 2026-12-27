@@ -1,0 +1,4 @@
+# slice il2000907.slices.json mu10
+## The statutory name of the communications law does not change in this edition
+סוג תאריך = 20280728
+? yes: שם_החוק_המוזכר(@חוק_התקשורת_בזק_ושידורים,@20280728) and not שם_החוק_המוזכר(@חוק_התקשורת_בזק,@20280728)

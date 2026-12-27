@@ -1,0 +1,8 @@
+define case1()
+  under "The minister's contrary direction suspends a duty until withdrawn" if חובת_טיפול_קיימת(@ע1,@20240101) and not חובת_טיפול_קיימת(@ע1,@20240201) and חובת_טיפול_קיימת(@ע1,@20240301)
+define case2()
+  under "A street name change needs two thirds, a month of notice and every relative who can be found" if across some record (פגם_בהחלטת_שם(@ש1)) and across some record (not (פגם_בהחלטת_שם(@ש1)))
+define case3()
+  under "A street name change needs two thirds, a month of notice and every relative who can be found (2)" if פגם_בהחלטת_שם(@ש1) or not ניתן_לאיתור_במאמץ_סביר(@נכד)
+define case4()
+  under "A street name change needs two thirds, a month of notice and every relative who can be found (3)" if פגם_בהחלטת_שם(@ש2)

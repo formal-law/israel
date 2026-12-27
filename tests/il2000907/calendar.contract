@@ -1,0 +1,4 @@
+define case1()
+  under "Thirty days and one calendar month at a month end" if חלפו_יותר_מ(@30,@20270131,@20270303) and not חלפו_יותר_מ(@30,@20270131,@20270302)
+define case2()
+  under "Thirty days and one calendar month at a month end (2)" if חלפו_חודשים(@1,@20270131,@20270228) and not חלפו_חודשים(@1,@20270131,@20270227)

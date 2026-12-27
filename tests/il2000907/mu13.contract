@@ -1,0 +1,6 @@
+define case1()
+  under "A third of the council can force a meeting within seven days, afterwards the supervisor calls it" if הממונה_יזמן_ישיבה(@ד1,@20240109) and not הממונה_יזמן_ישיבה(@ד1,@20240108) and not הממונה_יזמן_ישיבה(@ד2,@20240109)
+define case2()
+  under "Putting the item first in a regular meeting within two weeks is enough, except for removal from office" if הדרישה_נענתה(@ד3) and not הדרישה_נענתה(@ד4)
+define case3()
+  under "A second extraordinary meeting in the month needs two thirds" if כינוס_נוסף_אסור(@ד5) and not כינוס_נוסף_אסור(@ד6)

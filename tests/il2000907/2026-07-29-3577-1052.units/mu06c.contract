@@ -1,0 +1,6 @@
+define case1()
+  under "A short loan is capped at five percent of expected income" if הלוואה_מותרת(@ל1) and not הלוואה_מותרת(@ל2)
+define case2()
+  under "Guarantees up to three percent alone, up to ten with the minister" if ערבות_מותרת(@ע1) and ערבות_מותרת(@ע2) and not ערבות_מותרת(@ע3)
+define case3()
+  under "A money undertaking needs the treasurer, another paper the secretary" if מחייב_לפי_203(@ח2) and not מחייב_לפי_203(@ח1) and אסור_לגזבר_לחתום(@ח1)

@@ -1,0 +1,8 @@
+define case1()
+  under "A request to cancel keeps the closing order alive, and is timely for thirty days from service" if בקשת_ביטול_צו_במועד(@צ1,@20240209) and not בקשת_ביטול_צו_במועד(@צ2,@20240210)
+define case2()
+  under "A request to cancel keeps the closing order alive, and is timely for thirty days from service (2)" if צו_איסור_בתוקף(@צ1,@20240224) and בית_המשפט_מאחר(@צ1,@20240224) and not בית_המשפט_מאחר(@צ1,@20240223)
+define case3()
+  under "Four charge days six days apart, and the tenth when nothing was chosen" if not הצעת_מועדים_פגומה(@ה1) and הצעת_מועדים_פגומה(@ה2) and not הצעת_מועדים_פגומה(@ה3)
+define case4()
+  under "Four charge days six days apart, and the tenth when nothing was chosen (2)" if יום_החיוב(@ה1,@10) and יום_החיוב(@ה2,@6) and not יום_החיוב(@ה2,@10)

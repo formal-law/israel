@@ -1,0 +1,6 @@
+define case1()
+  under "Only a council of twenty one may elect a chair, by a majority of all members at a single purpose meeting" if יושב_ראש_המועצה(@אורי,@צפון,@20240301) and אסור_לשלם_משכורת(@אורי,@צפון,@20240301)
+define case2()
+  under "Only a council of twenty one may elect a chair, by a majority of all members at a single purpose meeting (2)" if not (יושב_ראש_המועצה(@דן,@צפון,@20240301) or יושב_ראש_המועצה(@יעל,@דרום,@20240301))
+define case3()
+  under "Only a council of twenty one may elect a chair, by a majority of all members at a single purpose meeting (3)" if not (יושב_ראש_המועצה(@אורי,@צפון,@20240501))

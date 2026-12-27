@@ -1,0 +1,6 @@
+define case1()
+  under "A tie defeats a motion and a special majority counts all members" if not החלטה_התקבלה(@ה1) and החלטה_התקבלה(@ה2) and not החלטה_התקבלה(@ה3)
+define case2()
+  under "A single member waits three months to reopen a decision, the mayor does not" if not מותר_דיון_חוזר(@ב1) and מותר_דיון_חוזר(@ב2) and מותר_דיון_חוזר(@ב3)
+define case3()
+  under "An urgent decision outside a meeting needs everyone who could be reached" if החלטה_דחופה_אושרה(@ה4) and not החלטה_דחופה_אושרה(@ה5)

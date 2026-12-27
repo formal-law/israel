@@ -1,0 +1,6 @@
+define case1()
+  under "Three months without a budget end the council's term, six after recent elections" if תמה_כהונה_בלי_תקציב(@צפון,@2024,@20240616) and not תמה_כהונה_בלי_תקציב(@צפון,@2024,@20240615)
+define case2()
+  under "Three months without a budget end the council's term, six after recent elections (2)" if not (תמה_כהונה_בלי_תקציב(@דרום,@2024,@20240616))
+define case3()
+  under "Until approval the city spends one twelfth of the last budget on listed items" if הוצאה_חודשית_מותרת(@ד1) and not הוצאה_חודשית_מותרת(@ד2) and not הוצאה_חודשית_מותרת(@ד3)

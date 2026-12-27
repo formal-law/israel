@@ -1,0 +1,8 @@
+define case1()
+  under "A lease of exactly five years needs no ministerial approval, one day more does" if עסקה_מוסמכת(@ח1) and not עסקה_מוסמכת(@ח2)
+define case2()
+  under "A robust city sells without the minister, but a long permit over thirty dunams still needs consent" if עסקה_מוסמכת(@ח3) and not טעונה_אישור_השר(@ח3)
+define case3()
+  under "A robust city sells without the minister, but a long permit over thirty dunams still needs consent (2)" if across some record (טעונה_אישור_השר(@ח4)) and across some record (not (טעונה_אישור_השר(@ח4)))
+define case4()
+  under "A robust city sells without the minister, but a long permit over thirty dunams still needs consent (3)" if טעונה_אישור_השר(@ח4) or הייעוד_שונה_בשלוש_השנים(@ח4)

@@ -1,0 +1,2 @@
+define case1()
+  under "Protection starts only after an authorised officer's written notice and only in Israel or the area" if פעולת_אבטחה_מותרת(@פ1) and not פעולת_אבטחה_מותרת(@פ2) and not פעולת_אבטחה_מותרת(@פ3)

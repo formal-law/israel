@@ -1,0 +1,8 @@
+define case1()
+  under "Without council approval the supplementary budget goes to the minister after two months, or twenty one days" if המועצה_אינה_נחוצה_עוד(@פ2,@20240123) and not המועצה_אינה_נחוצה_עוד(@פ2,@20240122) and not המועצה_אינה_נחוצה_עוד(@פ1,@20240123)
+define case2()
+  under "Without council approval the supplementary budget goes to the minister after two months, or twenty one days (2)" if המועצה_אינה_נחוצה_עוד(@פ1,@20240302) and not המועצה_אינה_נחוצה_עוד(@פ1,@20240301)
+define case3()
+  under "A quarter end release keeps the share of the remaining quarters" if העברה_מן_הרזרבה_מותרת(@פ3) and not העברה_מן_הרזרבה_מותרת(@פ4)
+define case4()
+  under "Earmarked money used elsewhere is void until the earmarked action ends" if שימוש_בטל_בתקציב_בלתי_רגיל(@ד1) and not שימוש_בטל_בתקציב_בלתי_רגיל(@ד2)

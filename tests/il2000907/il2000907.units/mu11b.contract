@@ -1,0 +1,6 @@
+define case1()
+  under "A renewal request four months ahead keeps the company's approval alive for six months at most" if אישור_בתוקף(@חברה1,@ועדה_ארצית,@צפון,@20250101) and not אישור_בתוקף(@חברה2,@ועדה_ארצית,@צפון,@20250101)
+define case2()
+  under "A renewal request four months ahead keeps the company's approval alive for six months at most (2)" if אישור_בתוקף(@חברה1,@ועדה_ארצית,@צפון,@20250630) and not אישור_בתוקף(@חברה1,@ועדה_ארצית,@צפון,@20250701)
+define case3()
+  under "A renewal request four months ahead keeps the company's approval alive for six months at most (3)" if אישור_בתוקף(@חברה2,@ועדה_ארצית,@צפון,@20241231)

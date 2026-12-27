@@ -1,0 +1,6 @@
+define case1()
+  under "A robust city's council budget needs the treasurer's opinion and no minister" if תקציב_בתוקף(@צפון,@2024,@20240101) and not תקציב_בתוקף(@דרום,@2024,@20240101) and not תקציב_בתוקף(@מזרח,@2024,@20240101)
+define case2()
+  under "Status starts after thirty days and ends seven days after notice of cancellation" if not עירייה_איתנה(@מערב,@20240131) and עירייה_איתנה(@מערב,@20240201)
+define case3()
+  under "Status starts after thirty days and ends seven days after notice of cancellation (2)" if עירייה_איתנה(@מערב,@20240308) and not עירייה_איתנה(@מערב,@20240309)

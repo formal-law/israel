@@ -1,0 +1,16 @@
+# Written by tools/cases.py from mu12c.facts. Change that file.
+סוג אדם = דן
+סוג מסמך = ה1, ה2, ה3, ד1, ד2
+
+# Notice on the door works only for premises it concerns, posted notice depends on the address
+כן הודעה_לפי_הפקודה(ה1,דן)
+כן הודעה_לפי_הפקודה(ה2,דן)
+כן הודעה_לפי_הפקודה(ה3,דן)
+כן נמסרה_בדרך(ה1,הדבקה_בולטת_בחצרים)
+כן ההודעה_מתייחסת_לחצרים(ה1)
+כן נמסרה_בדרך(ה2,הדבקה_בולטת_בחצרים)
+כן נמסרה_בדרך(ה3,דואר_רשום_ומשולם_מראש)
+
+# Regulations on the auditor need the Knesset committee
+כן תקנה_לפי_הפקודה(ד1,ביצוע_הפקודה)
+כן תקנה_לפי_הפקודה(ד2,פעולת_המבקר_או_הדוח)

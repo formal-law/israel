@@ -1,0 +1,2 @@
+define case1()
+  under "The statutory name of the communications law does not change in this edition" if שם_החוק_המוזכר(@חוק_התקשורת_בזק_ושידורים,@20280728) and not שם_החוק_המוזכר(@חוק_התקשורת_בזק,@20280728)

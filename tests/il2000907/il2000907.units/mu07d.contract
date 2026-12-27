@@ -1,0 +1,6 @@
+define case1()
+  under "Own income of exactly 62.5 percent is not enough for a robust city" if הכנסות_עצמיות_מספיקות(@צפון) and not הכנסות_עצמיות_מספיקות(@דרום) and יחס_חוב_מתאים(@צפון)
+define case2()
+  under "Own income of exactly 62.5 percent is not enough for a robust city (2)" if across some record (השר_יכריז_איתנה(@צפון)) and across some record (not (השר_יכריז_איתנה(@צפון)))
+define case3()
+  under "Own income of exactly 62.5 percent is not enough for a robust city (3)" if השר_יכריז_איתנה(@צפון) or זכאית_למענק_איזון(@צפון)

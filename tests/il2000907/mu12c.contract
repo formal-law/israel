@@ -1,0 +1,8 @@
+define case1()
+  under "Notice on the door works only for premises it concerns, posted notice depends on the address" if הודעה_נחשבת_נמסרה(@ה1,@דן) and not הודעה_נחשבת_נמסרה(@ה2,@דן)
+define case2()
+  under "Notice on the door works only for premises it concerns, posted notice depends on the address (2)" if across some record (הודעה_נחשבת_נמסרה(@ה3,@דן)) and across some record (not (הודעה_נחשבת_נמסרה(@ה3,@דן)))
+define case3()
+  under "Notice on the door works only for premises it concerns, posted notice depends on the address (3)" if הודעה_נחשבת_נמסרה(@ה3,@דן) or not נשלחה_למגורים_או_לעסק_ידועים(@ה3)
+define case4()
+  under "Regulations on the auditor need the Knesset committee" if השר_מוסמך_להתקין(@ד1) and not השר_מוסמך_להתקין(@ד2)

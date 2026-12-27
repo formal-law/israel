@@ -1,0 +1,4 @@
+define case1()
+  under "A seller who gave no notice stays liable for what the buyer did not pay" if חייב_בשיעור_ארנונה(@דן,@נ1,@20240301) and חייב_בשיעור_ארנונה(@רות,@נ1,@20240301) and not חייב_בשיעור_ארנונה(@דן,@נ2,@20240301)
+define case2()
+  under "A mortgage is registered without a debt certificate, a transfer is not" if הרשם_רשאי_לרשום(@ה1) and not הרשם_רשאי_לרשום(@ה2)

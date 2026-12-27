@@ -1,0 +1,4 @@
+define case1()
+  under "A ruined building is exempt for thirty six months, then pays the minimum until month ninety six" if not חייב_בשיעור_ארנונה(@דן,@נ1,@20240301) and חייב_בשיעור_ארנונה(@דן,@נ2,@20240301)
+define case2()
+  under "A ruined building is exempt for thirty six months, then pays the minimum until month ninety six (2)" if שלב_330(@דן,@נ2,@20240301,@תעריף_מזערי) and not שלב_330(@דן,@נ3,@20240301,@פטור_אחרון) and חייב_בשיעור_ארנונה(@דן,@נ3,@20240301)

@@ -1,0 +1,4 @@
+define case1()
+  under "Land twenty one metres from an extra high voltage line is exempt, and fifteen for high voltage" if פטור_תשתית_מארנונה(@נ1) and not פטור_תשתית_מארנונה(@נ2) and פטור_תשתית_מארנונה(@נ3) and not פטור_תשתית_מארנונה(@נ4)
+define case2()
+  under "The rate decision is due by the first of July, later after a mayor's election" if החלטת_ארנונה_במועד(@ה1) and not החלטת_ארנונה_במועד(@ה2) and החלטת_ארנונה_במועד(@ה3)

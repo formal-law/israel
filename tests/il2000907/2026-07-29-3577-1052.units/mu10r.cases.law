@@ -1,0 +1,5 @@
+# Written by tools/cases.py from mu10r.facts. Change that file.
+סוג מסמך = ד1
+
+# A document resting on a repealed section
+כן נשען_על_סעיף_בטל(ד1,ס275)

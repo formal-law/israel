@@ -1,0 +1,4 @@
+define case1()
+  under "A collection company may register an attachment on a written decision but may not enter premises" if not פעולה_אסורה_לחברת_גבייה(@פ1) and פעולה_אסורה_לחברת_גבייה(@פ2) and פעולה_אסורה_לחברת_גבייה(@פ3)
+define case2()
+  under "An employee's suspension lapses after two months" if העסקה_בלי_אישור(@דן,@חברה1,@צפון,@20240501) and not העסקה_בלי_אישור(@דן,@חברה1,@צפון,@20240502)

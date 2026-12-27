@@ -1,0 +1,8 @@
+define case1()
+  under "Arrears start fifteen days after a proper notice, and a silent refusal takes seven days" if חוב_בפיגור(@ח1,@20240201) and not חוב_בפיגור(@ח1,@20240131)
+define case2()
+  under "Arrears start fifteen days after a proper notice, and a silent refusal takes seven days (2)" if not (חוב_בפיגור(@ח2,@20240201))
+define case3()
+  under "Seized goods wait fourteen days, perishables are sold at once" if מכירה_מותרת(@ט1,@ח1,@20240215) and not מכירה_מותרת(@ט1,@ח1,@20240214) and מכירה_מותרת(@ט2,@ח1,@20240201)
+define case4()
+  under "Seized goods wait fourteen days, perishables are sold at once (2)" if not (מכירה_מותרת(@ט3,@ח1,@20240215))

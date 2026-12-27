@@ -1,0 +1,8 @@
+define case1()
+  under "The solar exemption covers parking roofs first and other roofs only from June 2026 when the site levies were paid" if פטור_פוטו_וולטאי(@ח1) and not פטור_פוטו_וולטאי(@ח2)
+define case2()
+  under "The solar exemption covers parking roofs first and other roofs only from June 2026 when the site levies were paid (2)" if across some record (פטור_פוטו_וולטאי(@ח3)) and across some record (not (פטור_פוטו_וולטאי(@ח3)))
+define case3()
+  under "The solar exemption covers parking roofs first and other roofs only from June 2026 when the site levies were paid (3)" if פטור_פוטו_וולטאי(@ח3) or not היטלי_השטח_שולמו(@מ3)
+define case4()
+  under "The levy itself needs a bylaw in force and no exemption" if חייב_בחיוב_עזר(@דן,@ח2) and not חייב_בחיוב_עזר(@דן,@ח1)

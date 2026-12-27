@@ -1,0 +1,4 @@
+define case1()
+  under "A soldier stays resident where he lived on enlistment until discharge" if מקום_מגורים(@דן,@צפון,@20231101) and not מקום_מגורים(@דן,@דרום,@20231101)
+define case2()
+  under "A soldier stays resident where he lived on enlistment until discharge (2)" if מקום_מגורים(@דן,@דרום,@20240110)

@@ -1,0 +1,6 @@
+define case1()
+  under "Spending above income is barred in ordinary conditions" if across some record (גירעון_אסור(@ד1)) and across some record (not (גירעון_אסור(@ד1)))
+define case2()
+  under "Spending above income is barred in ordinary conditions (2)" if גירעון_אסור(@ד1) or תנאים_חריגים_לתקציב(@ד1)
+define case3()
+  under "Spending above income is barred in ordinary conditions (3)" if not (גירעון_אסור(@ד2))

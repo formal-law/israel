@@ -1,0 +1,4 @@
+define case1()
+  under "Thirty days end on day thirty" if יותר_מ30_ימים(@20270131,@20270303) and not יותר_מ30_ימים(@20270131,@20270302)
+define case2()
+  under "Three months end on the last day of a shorter month" if מלאו_3_חודשים(@20270131,@20270430) and not יותר_מ3_חודשים(@20270131,@20270430) and יותר_מ3_חודשים(@20270131,@20270501)

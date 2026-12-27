@@ -1,0 +1,17 @@
+# Written by tools/cases.py from mu10-name.facts. Change that file.
+סוג דונם = 0
+סוג החלטה = אין
+סוג מטר = 0
+סוג מטר_רבוע = 0
+סוג מספר_יום = 46962
+סוג נכס = אין
+סוג רבבת_שקל_למטר = 0
+סוג רשות = אין
+סוג שנה = 2028
+סוג שנת_כספים = 0
+סוג תאריך = 20280728
+
+# לוח השנה
+כן מספרו_בלוח(20280728,46962)
+
+# The statutory name of the communications law does not change in this edition

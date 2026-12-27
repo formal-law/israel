@@ -1,0 +1,4 @@
+define case1()
+  under "Three years without enforcement end it on the third anniversary unless exceptional approval is given" if התיישנה_אכיפה(@ח1,@20240201) and not התיישנה_אכיפה(@ח1,@20240131) and not התיישנה_אכיפה(@ח2,@20240201)
+define case2()
+  under "A lawyer's fee on a small debt is capped at the higher of the fixed sum and one tenth" if not שכר_טרחה_מופרז(@ח1) and שכר_טרחה_מופרז(@ח2)

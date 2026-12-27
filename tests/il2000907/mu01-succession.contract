@@ -1,0 +1,4 @@
+define case1()
+  under "One local council passes on its members and documents, two authorities need a ministerial direction" if חבר_במועצה_הראשונה(@אלף,@נעה) and עומד_בתוקפו(@עזר1,@אלף,@20240301) and not עומד_בתוקפו(@עזר1,@אלף,@20240601)
+define case2()
+  under "One local council passes on its members and documents, two authorities need a ministerial direction (2)" if עומד_בתוקפו(@רישיון2,@דלת,@20240110) and not עומד_בתוקפו(@עזר2,@דלת,@20240110) and עומד_בתוקפו(@עזר2,@דלת,@20240301)

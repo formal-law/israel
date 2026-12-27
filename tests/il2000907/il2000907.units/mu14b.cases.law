@@ -1,0 +1,10 @@
+# Written by tools/cases.py from mu14b.facts. Change that file.
+סוג כסף = 1001, 1000
+סוג מסמך = ד1, ד2
+סוג רשות = אין
+
+# Spending above income is barred in ordinary conditions
+כן סך_בתקציב(ד1,סך_ההוצאה,1001)
+כן סך_בתקציב(ד1,סך_ההכנסה,1000)
+כן סך_בתקציב(ד2,סך_ההוצאה,1000)
+כן סך_בתקציב(ד2,סך_ההכנסה,1000)

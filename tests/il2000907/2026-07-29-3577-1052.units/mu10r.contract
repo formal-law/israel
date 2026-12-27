@@ -1,0 +1,2 @@
+define case1()
+  under "A document resting on a repealed section" if הישענות_על_סעיף_בטל(@ד1,@ס275) and not הישענות_על_סעיף_בטל(@ד1,@ס270)

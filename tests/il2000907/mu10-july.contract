@@ -1,0 +1,6 @@
+define case1()
+  under "In the July edition the name of the communications law changes on 28 July 2028 and the exemption does not" if שם_החוק_המוזכר(@חוק_התקשורת_בזק_ושידורים,@20280727) and not שם_החוק_המוזכר(@חוק_התקשורת_בזק,@20280727)
+define case2()
+  under "In the July edition the name of the communications law changes on 28 July 2028 and the exemption does not (2)" if שם_החוק_המוזכר(@חוק_התקשורת_בזק,@20280728) and not שם_החוק_המוזכר(@חוק_התקשורת_בזק_ושידורים,@20280728)
+define case3()
+  under "In the July edition the name of the communications law changes on 28 July 2028 and the exemption does not (3)" if פטור_תשתית_מארנונה(@נ3)

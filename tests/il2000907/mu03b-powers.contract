@@ -1,0 +1,6 @@
+define case1()
+  under "Extra powers lapse after six months even when the minister wrote a longer period" if סמכות_נשללה_מהעירייה(@צפון,@פיטורים,@20240715) and not סמכות_נשללה_מהעירייה(@צפון,@פיטורים,@20240716)
+define case2()
+  under "Extra powers lapse after six months even when the minister wrote a longer period (2)" if not (סמכות_נשללה_מהעירייה(@צפון,@אשראי,@20240715))
+define case3()
+  under "Every party serves each paper filed while an accountant serves" if חייב_להמציא_לחשב(@דן,@כ1,@צפון,@20240716) and not חייב_להמציא_לחשב(@רות,@כ2,@צפון,@20240716)
