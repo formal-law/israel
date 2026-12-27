@@ -1,0 +1,21 @@
+# Written by tools/cases.py from ages.facts. Change that file.
+סוג אדם = נציג, בן, בת, אחר
+סוג גיל = 21, 20
+סוג זכות = אין
+סוג זמן = 0
+סוג חפץ = אין
+סוג מס = אין
+סוג מסמך = אין
+סוג מעצמה = אין
+סוג פעולה = אין
+סוג צו = אין
+סוג רשימה = אין
+סוג שינוי = אין
+
+# Two children on opposite sides of the age limit
+לא בן_זוג(נציג,בן)
+כן ילד_בגיל(נציג,בן,21)
+כן ילד_בגיל(נציג,בת,20)
+
+# A missing age need not be over the limit
+לא בן_זוג(נציג,אחר)

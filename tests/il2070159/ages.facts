@@ -1,0 +1,9 @@
+## Two children on opposite sides of the age limit
+לא בן_זוג(נציג,בן)
+כן ילד_בגיל(נציג,בן,21)
+כן ילד_בגיל(נציג,בת,20)
+? no: משפחה(@נציג,@בן)
+? yes: משפחה(@נציג,@בת)
+## A missing age need not be over the limit
+לא בן_זוג(נציג,אחר)
+? open: משפחה(@נציג,@אחר)

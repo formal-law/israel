@@ -1,0 +1,6 @@
+define case1()
+  under "Acting service includes all proposed months for this qadi" if not (בפועל(@סמי,@ארוך,@2024051201))
+define case2()
+  under "Acting service includes all proposed months for this qadi (2)" if בפועל(@סמי,@שנתי,@2024051201)
+define case3()
+  under "Without the total both outcomes remain possible" if across some record (בפועל(@סמי,@חסר,@2024051201)) and across some record (not (בפועל(@סמי,@חסר,@2024051201)))

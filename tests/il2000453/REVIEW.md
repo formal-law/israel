@@ -20,6 +20,8 @@ The [pinned revision](https://he.wikisource.org/w/index.php?oldid=2996485) is un
 
 Ordinary findings are snapshots for the identified application, act or proceeding. A profession and person identify one contemporaneous credential. Different assessments, notices, changes, objections and information items have separate identities. Dated duties assume complete event logs, ordered as YYYYMMDDnn, one notice episode per issue and continuing service between the recorded points. Dated examination findings are acts of a duly constituted panel, with holder status at referral. The draft does not infer panel composition from the fact of a decision. Undated findings cannot establish later performance. Calendar periods use elapsed days from day zero, with the last filing day included.
 
+In `experience.facts` the representative has four years and a different candidate has five. Adding the second value previously left the first result open. Each person and profession identify one experience measurement at nomination and one transition assessment date. The dated threshold comparisons hold experience fixed. A missing exact measurement leaves the applicable experience band or side of the amendment open. Conditions during a permit or under a postponement may hold on several dates.
+
 ## Questions for review
 
 - §§8, 10 and 45(c). Does a finding of conditional fitness itself bar an application, or require the director to adopt the specified conditions after hearing the holder? The draft reserves the §8 bar for unfitness and matches the direction to the finding. A practice permitting cancellation despite conditional fitness would alter `orders.facts`. Earlier assessments and retroactivity of pending matters remain open outside the paired dates.

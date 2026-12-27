@@ -1,0 +1,6 @@
+define case1()
+  under "Two children on opposite sides of the age limit" if not (משפחה(@נציג,@בן))
+define case2()
+  under "Two children on opposite sides of the age limit (2)" if משפחה(@נציג,@בת)
+define case3()
+  under "A missing age need not be over the limit" if across some record (משפחה(@נציג,@אחר)) and across some record (not (משפחה(@נציג,@אחר)))
