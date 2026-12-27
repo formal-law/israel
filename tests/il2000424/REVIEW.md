@@ -27,13 +27,27 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 * §§25–28b, 42–46, 54–56: seats, replacement, expiry on leaving the police, and composition of panels.
 * §§37, 51, 64(i): fines are compared by multiplied sums.
 * §§64–66: a cap of 70 continuous days cuts only the excess. Partial concurrency is not calculated. Refunds after a rehearing (§75a(c)) are calculated for fines, not for compensation.
-* §§81–101: duties of the Commissioner end only toward the person who received the notice. §85's six-month total is tested for one incapacity.
+* §§81–101: notice duties end only toward the person who received the notice. §85's six-month total is tested for one incapacity.
 * §§102–102h: privilege, permitted recipients, paid policing and its review. No rule allows delivery to an investigating body.
 * External: procedural regulations, police orders, the evidence rules in §77(c), the powers borrowed in §93(d), the wage-protection rate in §71, prices and wage figures, and the wording before 1 April 2006.
 * §§105–111 amend other laws and belong to those titles: Police Ordinance, Discipline (Retrial) Law, Knesset Building Law, State Service (Pensions) Law, Criminal Register Law, Security Service (Border Police Reserve) Law and Criminal Procedure (Interrogation of Suspects) Law. Only their commencement is stated here.
 * No measured evaluation is decided from missing evidence. Closed amounts have at most one value per object.
 
-Untested or nearly so: §§18–24, 27–31, 60–61, 71–73, 76, 93–99, 102ה and most items of the first schedule. The commencement on 1 April 2006 comes from the earlier rules and was not checked in the gazette. The second reading was made from memory of the text.
+## Focused repairs to the first approximation
+
+These are author regressions. No lawyer has reviewed the readings.
+
+* Findings 1 and 3. In `absence_appeal.facts`, §60(a) excuses only the summoned party's absence under §73. Cancellation identifies the dismissal by its date. Another request for that dismissal cannot revive the §60(b) duty.
+* Finding 2. Under §§75a(b) and 76(c), a severe reprimand exceeds a simple one. Since §67 requires detention in a facility, the draft treats immediate detention as harsher than a reprimand, a fine or restriction to the place of service for the same or a shorter time. The test for a harsher kind compares the new sanction with every original sanction. Other comparisons need an assessment. §§37 and 51 give no complete ranking. See `penalty_kind.facts` and `rehearing.facts`. The rules do not compare the combined weight of two packages of sanctions.
+* Findings 4 and 9. In `collection.facts` and `two_fines.facts`, §71 uses the fine's imposition or activation and the judgment date for compensation. Record full collection per fine as completed execution, and per damage kind for compensation. Execution starts with the first deduction. The undated total in §75a is for refunds only. Annulment of the whole judgment ends collection. Partial annulment is outside this model. Fines collected go to the general fund even if compensation goes to the injured person.
+* Finding 5. In `inquiry_end.facts`, stopping the inquiry or issuing a finding ends current §§93–94 duties to hear and assist. Any earlier breach is a separate question. Notice duties under §§95–96 continue.
+* Finding 6. `publication.facts` reads §19(a) by session because §18 permits partial closure and §19(b) allows a separate order for a partly open hearing. Supply each reported session by date. A general proceeding reference alone supports only the separate order. The record cannot split sessions on the same day.
+* Finding 7. `contempt.facts` checks §21 on the day before and the day of the default. Appealability depends on an actual disciplinary tribunal decision to fine.
+* Finding 8. `paid_policing.facts` distinguishes review of an authorized officer's refusal under §102d from a valid allocation and checks the 30-day appeal boundary.
+
+Finding 10 remains open. Section 106 identifies the amended law without the operative amendment. The supplied 2026 update concerns First Schedule item 19(b). The assumed commencement on 1 April 2006 under §112 and the link to the deletion of item 4 in `il2001234` still need the original gazette.
+
+Coverage is thin for §§20, 22–24, 27–31, 61, 72, 97–99, 102e and most items of the First Schedule.
 
 ## Questions for review
 
