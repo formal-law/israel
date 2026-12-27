@@ -128,6 +128,12 @@ including where they differ from a provisional recommendation. These are languag
 | Which version governs an earlier event | [Effective dates](questions/effective.md) |
 | Timing, proof and responsibility for transactions | [Transport and consumers](questions/allocation.md) |
 | Elections, group thresholds and collection | [Minimum corporate tax](questions/corporate.md) |
+| Purchase tax, security and inherited homes | [Real estate taxation](questions/landtax.md) |
+| Recognition, eligibility and responsible bodies | [Families and schools](questions/training.md) |
+| Access to services and continuing claims | [Health and benefits](questions/provision.md) |
+| Procedure, review and performance of official duties | [Courts and administration](questions/process.md) |
+| Conditions on permission and public intervention | [Trade and orders](questions/conditions.md) |
+| Scope, conditions and enforcement | [Land use and conduct](questions/restrictions.md) |
 
 ## Three comparisons with the preceding rules
 
