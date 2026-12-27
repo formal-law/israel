@@ -1,104 +1,169 @@
 # Motor services licensing
 
-First consolidated reading from https://he.wikisource.org/w/index.php?oldid=3085783 (CC BY-SA 4.0). Prior publications are not separate editions here. Original bill 484924 supplied the incorporated amendments in §§241–243. No separate schedule follows §254. Temporary §32 substitutions appear in §254, leaving permanent text under §32. Temporary state procurement language is beside permanent §31(a)(4), with possible ministerial extension subject to committee approval. Indexed sums in editorial notes are distinct from statutory base sums.
+This first approximation uses author checks only. No lawyer has reviewed it. The refrigerator safety example
+at `1a55bdb5` suggested checking which mechanism, part or vehicle an act affects. The soldier rescue example
+at the same revision informed the distinction between a particular incident, knowledge of it and a later
+outcome. For example, a disciplinary finding after a conditional period can concern conduct during the
+period.
 
-Gazette pages checked: 3510 p350 adoption and title by text, pp361 and 369 §§20,36–37 by rendered pages in https://fs.knesset.gov.il/25/law/25_lsr_12846788.pdf and shared event 2026-03-31-3510-0350. Also https://olaw.org.il/laws/law-2562.pdf pp1046–47 §§241–244 and SH3046 p183 §5 in bill 2203821. No duplicate standalone economic plan event intended.
+## Text and time
 
-The new guarantee route starts 2026-09-30, six months after publication per the common chapter VI reading. The prior §56 insurer route differs from the buyer guarantee under §81. Read §§195–203 subject to §§204–217 and §244. Chapter tests use independent snapshots. The joint tests reuse exact predicates and records limited to their scope.
+One consolidated edition, `2026-03-31-3510-0350`, includes the
+[Wikisource transcription](https://he.wikisource.org/w/index.php?oldid=3085783) under CC BY-SA 4.0. There is no separate
+schedule after §254. Earlier publications supply specific readings without furnishing a complete historical
+series. The prior transcription comparisons remain relevant.
 
-Gazette pages checked: SH 2562 p1009 §109(a)(1)–(2) and [SH 2712 pp457–458](https://olaw.org.il/laws/law-2712.pdf) §§5–6 replacing §112(a)(3) and adding (a1), including 1 June 2018 commencement. Rendered pages establish paragraph numbering and correct five transcription errors. Assembly applies the print corrections while retaining the independently checked chapter inputs.
+- Original bill 484924 and [SH 2562](https://olaw.org.il/laws/law-2562.pdf) pp 1046–47 supply the operative
+  amendments and commencement in §§241–244. The earlier checks of pp 1009 and 1018 address the numbering in
+  §109(a)(1)–(2) and the comparator in §143(b). [SH 2712](https://olaw.org.il/laws/law-2712.pdf) pp 457–58
+  §§5–6 replaced §112(a)(3) and added §112(a1) from 1 June 2018. The assembled text retains the five print
+  corrections previously identified.
+- SH 3046 p 183 §5 in bill 2203821 and its §60 supply the procurement change from 1 June 2023.
+  [SH 3510](https://fs.knesset.gov.il/25/law/25_lsr_12846788.pdf) pp 350, 361 and 369 and the shared publication
+  update supply §§20, 36–37. We use 30 September 2026 for the broader guarantee routes, assuming six
+  calendar months from general commencement on publication, 31 March 2026. Section 36 has a local
+  definition. See the first question below.
 
-## Integrated chapter checks
+Chapters can run independently. An action identifies an individual application, sale, defect, request or
+proceeding in its role. Use separate actions for successive demands. Current observations assume the
+relevant chapter is in force unless they test commencement. Supply operative orders, external standards,
+licensed status, full elapsed years, working days and calendar endpoints as indicated. Closed event records
+assume a complete history within their scope. Supply a varying fact for genuinely uncertain participation or
+performance. Several original records compare alternative amounts, dates or counts for one question. Read
+these as separate scenarios.
 
-Each chapter has its own finite test record. Joint tests reuse the relevant declarations and definitions verbatim with common role populations and matching item, year and person identities. External evidence remains local to the stated scenario.
+## Reading and controls
 
-## terms
+**§§1–30.** The purposes and defined roles in §§1–2 guide classification. One agreement concerns a
+particular make. The foreign registration test distinguishes 89 days from 90. Sections 3–19 separate
+eligibility, grant, use, lapse, exemptions, hearings, cure and urgent restrictions. Sections 20–30 relate
+production, marketing, maintenance and safety to the relevant plant and vehicle. [Reports](reports.facts)
+tests the 15-day change and seven-day knowledge periods separately. Performance ends the outstanding report
+while leaving a missed deadline visible. Professional equivalence, statutory standards, regulatory
+publication and the incorporated consumer remedy need external evidence.
 
-Expected before coding. A credit license permits a nonbank guarantee from 30 September 2026, never retroactively. A different issuer's credential cannot qualify the actual issuer. Insurers already qualify under old §56, not old §81. Unknown bank status stays open. Day 89 after foreign registration qualifies, day 90 fails. One-year primary appointment suffices only on direct-import make absent reduction. Remounting on same car defeats used status.
+**§§31–59.** Import routes, vehicle conditions, concessions and refusal grounds in §§31–46 use the
+applicable make or model, authority and period. [Orders](orders.facts) tests procurement, temporary quotas
+and separate extensions. The ordinary procurement route returns on 1 June 2027 absent a valid extension.
+Sections 47–55 cover maintenance, parts, warranty, disclosure and restrictions. [Recall](recall.facts)
+separates a direct importer's duty across the make, the actual importer's invitations, the Director's
+notice, proof of capacity and the outstanding repair. Publicity, written reports to each workshop and
+referrals to registered owners can remain due independently. A recipient's earlier knowledge does not prove
+service in a later office. Sections 56–59 distinguish prompt reporting, the seven-day limit, a possible
+capital cure, customs and trace records. An insurer already qualified for §56 before the change. The former
+independent import check had missed that route. See [capital](capital.facts) and the two demands for
+[documents](documents.facts). Actual repair, diligence, regulatory conditions, periods of ownership and
+business days remain evidence.
 
-SH 3510 pp.361 and 369 and consolidated §2. Issuer credentials are measured on issue date, without a retroactivity assumption. Actor roles can overlap. One make per agency agreement and one shipping observation per vehicle. §1 purposes classify objectives and create no offence. §2 externally defined offices, licences, classes and technical standards require evidence from the identified regimes. Descriptions use the enumerated field group, not an exhaustive trade taxonomy. Other chapter-specific terms are applied by their users. Replacing <90 by <=90 failed termShipping.
+**§§60–95.** Council membership, terms, conflicts and votes in §§60–67 distinguish receipt by the sitting
+chair from subsequent appointment. Disclosure leaves the participation restriction intact. Sections 68–80
+cover brokerage, agreement terms, history, representation, advertising and access to service materials.
+Section 81 uses the indexed threshold and aggregate pre-performance payment including linked trade-ins and
+third parties. More than 20 percent is required. A request, signed waiver, issue, tender, reimbursement and
+return each have their own conditions. [Request](request.facts) compares two sales and a repeat tender.
+[Turnover](turnover.facts) follows both vehicles in one sale under §81(e). Give the order of delivery,
+refund, return and reimbursement within the transaction. A second car's guarantee cannot discharge
+the first. The payment snapshot under §81(a) is separate from later handover.
+Sections 82–95 address vehicle descriptions, instructions, registration, warranty, damage and dealer
+licensing. [Roles](roles.facts) distinguishes registration before handover, the other dealer's six working
+days and capital reporting within seven days. Index figures, prior sales totals, delegated standards and the
+used-car regime remain external.
 
-## license
+**§§96–148.** Sections 96–116 cover product classification, manufacture, import and routes to proving
+conformity. Sections 117–126, including §125A, separate eligibility from trade, warranty, marking, recall
+and exceptions. [Product](product.facts) starts the Director's publications at discovery, checks the
+dealer's role on receipt and follows replacement by item. Technical findings and the contents of delegated
+rules remain evidence. Sections 127–139 cover stationary and mobile workshops, quotations, alternative
+products and qualification. Sections 140–148 cover supervision, safety, absence, substitutes and the
+committee. [Workshop](workshop.facts) tests copies by request and reports by workshop, vehicle and hazard.
+Section 143(b) provisionally bars absence above 60 days, since its operative comparison says over. The
+original 60 and 61 controls remain. The version of a quotation, elapsed time, staffing, approvals and vote
+totals are supplied.
 
-Expect absence of issue to prevent use despite an eligible application. Two full years expire for the small importer. Valid appraisal internship bypasses the ordinary requirement. No ordinary action on a curable breach during day 21. Urgent suspension requires a hearing by day 30. Three full years ends the same-profession bar. Defects discovered by one manufacturer do not impose another's duties. Seven days includes the last prompt report.
+**§§149–194.** Appraisal licensing and independence in §§149–159 include the two correction periods of 21
+and 90 days. [Appraisal](appraisal.facts) follows three separate recipients. Sections 160–173 cover
+appointments, proposals, complaints, powers and access. Attendance can remove a decision notification while
+a copy is still due. Sections 174–190 distinguish recusal, evidence, disciplinary measures, appeal,
+suspension and publicity. [Finding](finding.facts) checks when a conditional measure can take effect.
+Sections 191–194 require inspector authority and distinguish taking a specific item from finding it
+nonconforming. Scope, exceptions, service, judicial discretion and incorporated evidence and criminal
+procedure are supplied. The draft identifies credit for suspension. Calculating the net term remains
+external.
 
-Source license.txt and terms.txt revision 3085783. Current snapshot after ordinary commencement, §247–249 deemed instruments treated as issued and mapped by kind. §7 full elapsed anniversaries, dates measured at act. §§8–10 unsuitability and reasonable suspicion remain evaluative, competition measures incorporate §43(a)(1),(5) and §50ד(a)(1), condition limb of (2) and (3)–(6). Cure through day 21. Professional eligibility, internships and delegated detail on insurance, examinations, standards, reporting and publication are external. §§20–26 each act identifies the plant and model, licensed manufacture derives from issuance and term, independent of new application eligibility. §25 cross-refers to Consumer Protection §32 only. §§9,30 powers distinguished from actual provision-specific exemption evidence, with remaining conditions assumed applicable after partial relief. §29 elapsed days from knowledge. Eleven checks passed. Excluding day seven failed motorReport.
+**§§195–221.** Sections 195–203 select the highest applicable licensing class, bar delegation and identify
+the percentage for each listed violation. Applicability and paragraph-specific exceptions are inputs
+alongside role and conduct. Include all candidate base amounts. Section 198(18A) starts on 1 January 2025
+and now uses the same §56A end date as the reporting duty. That date is 30 June 2025 unless validly
+extended. [Financial](financial.facts) checks an order, issuer and tender. Sections 204–217 cover intent,
+arguments, demands, additions, appeal, payment, publication, competing proceedings and the temporary
+reporting period. [Demand](demand.facts) counts service as day zero. A timely extension can add up to 45
+days. A deemed demand arises at expiry after silence. The appeal alone leaves payment due. Arrears run
+through the late payment day. The rules do not calculate interest, indexation, partial balances or the
+deadline after a stay. [Repeat](repeat.facts) ties continuation to an authorized warning and recurrence to
+the earlier violation. Sections 218–221 distinguish offence tiers, daily additions, corporate multiplication
+and the officer's rebuttable presumption at that act. The conduct inputs include the cited provision's
+conditions. Criminal scales come from the Penal Law. The amount domain includes divisors 20 and 50.
 
-## import
+**§§222–243.** Sections 222–227 distinguish security bodies, operational vehicles, urgent exceptions,
+agreements, notices and inspection settings. [Service contracts](service_contract.facts) tests a notice to a
+future authorized employee, a later valid delivery covering two vehicles, a new agreement and outside
+visits. Sections 228–234 cover entry delay, identification, records, classified samples, seizure and
+clearance. [Disclosure](disclosure.facts) prevents a second officer from bypassing an effective instruction
+to send a particular item only to the Director. Security classifications and the rank of the acting officer
+need evidence. Sections 235–240 cover delegation, laboratory recognition, publication, fees, regulations and
+savings. Section 238 tests the fee date for an otherwise valid instrument. Sections 241–243 model the
+inserted registration, jurisdiction, parts and appraisal provisions within the supplied text. Application of
+the rest of the amended statutes remains external.
 
-Revision 3085783 §§31–59 and terms, change §§244,253–254. SH3046 p183 §5 rendered, §60 general start 20230601, through 20270531 plus separate approved extension. SH3510 pp361,369 §§20,36,37 as GUIDE. Expected before coding. 90 days from foreign registration excluded. 150 km inclusive. Temporary 60 vehicles and two months from 20250819. Third-party guarantee from 20260930 only. Customs expires 20250630 unless valid extension. Wrong vehicle or instrument fails, 45 business days requires diligence.
+**§§244–254.** The working dates from publication on 18 July 2016 are 18 October 2016 generally and 1
+January 2017 for the designated chapters. Chapter XI also needs regulations and evidence of any
+postponement. Sections 245–247 address first regulations, publication and preservation of named orders until
+replacement, repeal or expiry, with actual coverage needed through 17 February 2025. Sections 248–251
+distinguish the service licence's six-month floor from the permit's ceiling, mapped licences, old inspection
+powers pending training, continuing appointments and saved appraisals. Calendar month anniversaries are
+excluded in those comparisons. Sections 252–253 preserve the interim import text, model substitutions
+through 31 December 2016 for non-motorcycles, special classes through 16 August 2024 and production timing
+through 18 August 2025. Section 254 changes the vehicle condition, annual number and machinery rules
+independently from 19 August 2025 through 18 August 2029. Each extension needs an issued order, at most six
+months each and 48 months total per provision. The machinery clause carries over only §253(b)(1), (3) and
+(4).
 
-One licence, actor, vehicle, transaction and effective date per decision. §§31–37 distinguish current grant from entitlement, date-specific §253(a) through 20250818, §253(b) through 20240816, §253(c) through 20161231 from assumed 20161018, §254 independent extensions per provision after 20290818. §37 machine waiver given separate priority for permitted production dates. §253(c) substitution referring to wording now moved in §32(7) applied to the corresponding direct model requirement. Regulatory requirements, foreign registration and special findings are external. §§38–40 lawful authority and adverse grounds require independent written and hearing evidence. §§41–46 actual commercial status includes the terms chapter classification. Undertakings cover all applicable vehicles, with §253(b) and §254 machine scope limited to actual imports. Capital, statutory concessions and competition rules supplied. §§47–52 use the same make/model across seller, vehicle and notice, elapsed whole months and business days for delivery, external obligations for costs and indexing. §§53–55 district count includes controlled companies, warranty coverage and disclosures use the same service. §56 מיבא_ערבות_מותרת(importer, issuer, event, date, guarantee) ties instrument, capital deficiency and permitted source to commencement. §56א extension order is positive evidence only. §§57–59 trace evidence includes reasonably obtainable invoices, statutory shortening and §131 alternatives from garage. Numeric domain is contextual to each argument. Fourteen contracts passed. Excluding 20260930 failed importcredit.
+## Checks and limits
 
-## sell
+The [assembly plan](il2006522.units/split.json) retains twelve chapter records and two joint records, with
+all 134 original contract questions including equivalences and inverse checks. The
+[receipt](il2006522.slices.json) binds their source lines. [Quota](quota.facts) tests a matching make and
+holder against the ordinary 20 and temporary 60. [Delivery](delivery.facts) joins the same instrument and
+issuer to the seller, buyer, car and act in §§2, 81 and 203. Earlier comparisons, including the wrong
+vehicle in `joinedFailure` and the wrong make in `jointMismatch`, belong to the original work. The 19 author
+records contain 202 additional checks. In the second sale, a single price, threshold and total advance
+leave the coverage question open. Its inverse check stays in that record. Handover and refund have
+a separate record. Sections 154 and 173 use ordered moments distinct from elapsed days and committee
+counts. The reader cites all 256 sections.
 
-sell.txt revision 3085783, terms, change and update SH3510 pp361,369, candidate line 1285.
-§§60–67 membership counts ministry/lab/public, women and consumer representative. Appointment and substitutes use same conditions. Term and prior renewals. Unexcused absences consecutive then annual. Conflict observations include indirect interests of entity linked to topic, participation includes handling outside meetings. Tied vote uses chair's extra vote. Subcommittee recommendations require plenary approval. Ministerial procedural orders external.
-§§68–76 exam after Finance consultation, registered employer and manager, professional employment restriction. §70 total includes delivery, excludes all compulsory charges. Tax estimate diligence, licensed service facility, extras, warranty, signature copy and §72 pre-contract written record scoped to one importing transaction. History includes rental activity, mileage, mechanical safety and recall evidence. §33 conditions external. Payment includes noncash. Existing importer duties unaffected.
-§§77–80 producer or delegate acting in statutory capacity. Advertisement public written or visual. Licensed workshops, recognized vocational school or designation. Required technical materials received for marketed make include tools and software. Fees under §52, copyright unaffected.
-§81 מוכר_חובת_מסירת_ערבות seller, buyer, vehicle, transaction. One pre-performance payment snapshot, threshold current for that sale, including indexed 59610 in 2026. Total includes buyer payments, third party and linked trade-in. Request does not require seller to have given notice. Separate informed signed waiver. Issuer qualification attached to exact guarantee, bank or alternative from 20260930. All payments covered. Absolute impediment excludes cancellation alone. Return at handover or refund, buyer pays at return. Reimbursement compares amount against half cost and annualized ceiling (2 percent prorated, months and unit). Below 125 or superseding minimum may demand at least floor. November CPI ratio, nearest ten with half up, annual Jan 1 publication by DG, order evidence external. Test amount alternatives exhaustive only in fixture. Independent request transaction failed sellRequest.
-§§82–87 description identity must be proven, written Hebrew manual or permitted English by model count plus service list, summary by regulation, contract copy at signature, registration before possession. Warranty duration and scope, Hebrew parts certificate, paid add-ons separate. Damage includes repaired damage within delegated reporting categories.
-§§88–95 actual licence distinct from eligibility. Direct/indirect source and first buyer registration, §32(5)/(6), premises including parking, certified equity by type and applicable prior sales count external. Annual audited previous-year certificate by MMDD 731. Seven calendar days after shortfall, other trader earliest registration within six workdays. Used-car statute incorporated externally. Paid transport includes authorization.
+The slices reuse exact lines for linked questions. Other chapter records supply the adjoining findings
+locally. In particular a sale record does not automatically populate all the sanction inputs. Fact dates at
+day resolution cannot distinguish unrecorded changes within that day. Ordered moments in the security and
+repeat records use two final digits for sequence. Calendar dates for the two-year comparison are supplied
+separately and must agree with that chronology.
 
-## parts
+## Questions for review
 
-Expected before rules. Same product and sale required for invoice warranty, consumer after-sales blocks invoice. Five personal items pass where six fail. Dual marking requires European compliance, wrong model or applicant fails, missing recall evidence open. Dealer recall treatment must follow the particular defect notice.
-Consolidated 3085783 and SH2562 p1009 rendered §109(a)(1) includes פועלים לפי התקן כאמור before (2). §112 transcription slips reported. Each act fixes the date, product model and application, sale or defect incident. Snapshot after §244 general commencement 20161018, without outstanding delay. Licence observations include valid §transition equivalents. §§96–108 enacted orders, technical assessments, producer and laboratory credentials external. §§109–116 official and foreign standards and evidence channels are separate. External tyre rules, exclusions and specific grants require a matching product and transaction. §§117–126 actual licence status remains distinct from eligibility. Warranty clock starts at installation where required or otherwise handover and runs until earlier limit subject to longer law, amendment and maker terms. Delegated specifications, identifyability, proof of notice and accepted industry forms remain evidence. Strict five-item mutation failed אבזר_Five.
-
-## garage
-
-Consolidation 3085783 §§127–148. SH2562 p1018 rendered. §143(b) reads העולה במצטבר על 60 ימים לפחות, tested as over 60 because העולה על supplies the comparator. Expected before drafting. 60 days remains outside bar and 61 enters. Five years accepted for a substitute but another manager’s declaration fails. No shoulder tire maintenance. Seven days timely. Vehicle approval cannot transfer. Tie requires chair and all groups.
-
-Current snapshot after commencement. §128 regulation gate is actual installation, distinct from §244 submission. §127–130 operator licence and manager licence are independent grants, including recognized transition equivalents. Workload, staffing and type standards external. §131 references import §§49(c),59(b) and parts §125, via warranty, exception and publication evidence per vehicle and action. Refurbished is a distinct offer category. §§132–135 one customer per service, quote version per instrument, no payer limitation. §136–139 externally recognized curricula, actual ministerial standards and complete required examination domain. §§140–144 one service instant and annual absence total, extension coverage evaluated at that service. §145–148 counts are verified totals distinct from representative witnesses. §§62–66 conflict, termination and validity effects external to sell. Three-present tied vote assumes one abstention. Ten verified contracts, inclusive 60 mutant failed garageAnnual.
-
-## value
-
-Expected correction request accepted at 21 and 90 days, rejected on either excess or wrong vehicle, six-month continuation, open hearing, 15-day appeal and disclosure bar despite waiver.
-
-Pinned 3085783 §§149–173, read with terms and transition §251. The temporary strict 21-day cutoff broke valueTimely. 11 probes. Each application, appraisal, corrective request, appointment, meeting or complaint is one action in its role. Aggregate vote counts are certified inputs. The deadline record probes alternate elapsed days on an otherwise fixed request. Licence issuance is distinct from eligibility. The legacy registration remains valid only on external evidence of the transition.
-
-§§149–153 rely on prescribed fields, approvals, rules and examinations as facts. §§154–159 separate decision, opportunity to respond, conduct and duties. §160 three-year term and its repeats are separate, with §62–66 incorporated conditions external. §§161–162 distinguish the meeting and the applicable proposal. §163 uses outside ethics, adjudication and qualification evidence. §§164–170 assume distinct appointment rounds and one hearing per proceeding, with effective removal, shortening and suspension notices external. §§171–173 apply the external evidence statute, actual filing, privacy and investigation risk findings. A waiver does not override protected status. Service details and performance of administrative publication remain external.
-
-## hearing
-
-Expected before drafting. A party can challenge recusal on day seven but not eight. A merits appeal on day 45 does not itself stay execution. Missing warning defeats compulsion unless supplied. Conditional duration three permitted and four invalid. Nonconformity, unlike damage alone, gives the affected owner a 30 day objection on that product. A different inspector cannot use another officer's authority.
-
-Current regime, pinned 3085783 §§174–194, terms §2 and change §§244,250. Act identifies one hearing segment, decision, procedural request, item inspection or delegated operation, as appropriate to each relation. A day or year argument is a tested elapsed interval in whole units, supplied relative to service, cancellation or the specified decision. Multiple tested filing dates are alternative applications. Minister, committee and director functions attach to the statutory authority. §250 deemed inspectors count as appointed with old-scope or training gate.
-
-§§174–181 external special reasons, seriousness, procedural fairness, classification, vote aggregation, privilege and evidence-law implementation. An excluded conviction judgment removes mandatory publicity. §§182–184 professional restrictions include training or probation. Indexed caps, new violation within the ordered interval and findings external. §§185–187 objections to enforcement and publication separate from merits. External judicial leave, service, finality and safeguards. §§188–190 credit entitlement without net duration calculation. §§191–194 no presumption that eligibility means appointment. Scope, initial authorization, police deadline calculation, inspection results and separate incorporated criminal procedure remain external. §192 nonreturn exception is subject to challenge, subsequent disposal not commanded. Filing windows presume nonnegative elapsed counts. Missing warning or authority remains open. Replacing seven inclusive with strict failed hearingSeven.
-
-## fine
-
-Expected before drafting — 5% of a million is 50,000, the higher applicable classification prevails. §203(7)(d) requires the buyer request and missing compliant guarantee on the same sale, with informed signed waiver excluded. A new provider counts from September 30 2026. Missing waiver signature stays open. Customs information exposure ends June 30 2025.
-
-Source revision 3085783 CC BY-SA 4.0, immutable fine.txt, terms, change, import §56א, sell §81 and SH3510 amendment date in GUIDE. Each act identifies a breach occasion, asset, applicable licensing scope and reporting period. §§195–196 select the maximum among all related actual or required licence classes. The light category is motorcycle, tractor, mobile machine or O1/O2 trailer or semitrailer. Use complete candidate amounts in each numeric domain including every potentially higher applicable class. The test importer can only reach the million ceiling. All six sanctions are discretionary, expressed in base shekels before indexation. Annual November index comparison and nearest-ten amounts require external monetary data under the separate procedure chapter. §197 bars delegation.
-Each חל_סעיף input (actor, act) identifies applicability of the underlying duty and any external exceptions in that exact paragraph of §§198–203. Role and conduct are evaluated separately. §198(18א) uses 20250101–20250630. §198(31) treats approved extensions as changing the limit. §203(8) reuses the §7 alternatives subject to §90. Chapter commencement and any regulation postponement are external evidence. The §203(7)(d) witness uses קנס_חובת_ערבות(seller,buyer,vehicle,act), linked to קנס_עיצום_שבע_ד on those roles. A qualifying nonbank issuer needs dated evidence from 20260930. Indexed §81 threshold, aggregated payments and actual guarantee coverage are supplied facts. Seven tests passed. Substituting any waiver signer failed קנס_בדיקת_סכום and קנס_בדיקת_פתוח.
-
-## process
-
-Predictions. Day 45 passes and 46 fails without extension. Criminal charges block further proceedings. Improper transfer is lower tier. Active officer presumption falls with proof. Wrong act fails and missing proof stays open.
-Evidence process.txt, terms and change §244. Current active proceedings, relative reporting years run from actual chapter commencement after any authorized postponement. §§204–216 one act per offense and fine file. §§198–203 findings, elapsed time, filing, judicial orders and regulatory adjustments external. §209 classification of annual update, not CPI computation. Disclosure exceptions keyed to act with one item in view. §§218–221 named statutory conduct inputs include underlying license status and each cited section’s exceptions. Base penalties from Penal Law, sample 100 normalized monetary units, same scale for additions. Duration and amount share integer domain to permit products, include divisors 20 and 50. Test names Latin stem per verifier. Mutation strict 45 failed Within.
-
-## state
-
-state.txt §§222–243 consolidated 3085783 and terms §2, after §244 general commencement. Expected operational register exemption limited to using body and car, unauthorized officer fails, payment effective same day only onward, publication depends on both links. Action identifies one agreement and provision or inspection, item and order, unique competent officer deciding each request. §§222–227 external security classifications and valid ministerial grants. §223 baseline subject to exceptions. §224 logging and delivery separate duties. §§228–234 individual gates and breaches only within specified inspection context. §231 designated officer test assumes an officer reviewing disclosure. §§235–239 elapsed publication duties and consents external. §238 fee validity only. §240 other laws open. §§241–243 effects in target instruments as enacted, not later consolidation. §241 external proof of import under §224, traffic §9א eligibility and §25(א)(10) offense inclusion. §242 anti-theft §§1 and 3 appraisal references. §243 first schedule 14(z).
-
-Mutation in a temporary copy replacing ת >= נ with ת > נ failed בטחון_יום(). 4 distinguishing checks.
-
-## change
-
-Expect six-month service licence survives short original period, permit does not. Wrong holder fails. Unproved status open. 19 Aug 2025 switches tests. Two months left sufficient, one fails. Four years expire separately by instrument.
-
-Source change.txt revision 3085783 and SH2562 cover 18 July 2016. §§244–246 use corresponding calendar dates, subject to operative orders and filing evidence. §§247–251 instrument keyed by holder plus licence or appointment, individual deadlines inclusive, month anniversaries exclusive. Extension annotation through 17 February 2025 requires actual coverage. §252 transport dates measured by bill of lading. §253 scope restrictions take priority where model substitutions overlap, actual undertakings are inputs. §254 four-year windows end before 19 August, extensions require individual orders. מעבר_תנאי32(רכבכלי,רכבמועד,מעבר_כמות) covers substituted subparagraphs only. Missing order evidence stays open. Strict two-month comparison broke מעבר_שניים. Counts represent alternative snapshots, not simultaneous totals.
-
-## joinQuota
-
-Expected before execution. The temporary extended allowance requires the same active small importer and a vehicle from the contracted make. At the same observation date, 60 passes and 61 fails, a different make cannot borrow the agreement and an unknown counterparty location stays open. This tests the quota only, without granting permission for a specific import. Terms reflect the dated snapshot.
-Relaxing the make requirement to allow an independent importer alternative failed jointMismatch.
-
-## joinSecurity
-
-Expected before coding. A nonbank credit issuer's instrument delivered for car B cannot satisfy the buyer's demand for car A. Delivery for B counts only on the date the new regime applies. Eligibility must belong to the issuing actor. Aggregate price evidence comes from the penalty chapter. The single transaction can cover two cars.
-Allowing a different vehicle to witness delivery failed joinedFailure.
-
-The assembled rule also requires §81(d)'s independent seller duty for the identical seller, buyer, vehicle and act. Both chapters use the same supplied indexed threshold of 59,610 in this synthetic joint record.
+1. **§§2, 56 and 81 with SH 3510 §§20, 36–37.** A qualified credit provider issues on 29 September and the
+   seller tenders that guarantee again on 30 September 2026. [Delivery](delivery.facts) accepts the second
+   tender, testing credentials at issue and the new route on delivery. An issue-date reading would require a
+   fresh instrument. A later inquiry alone leaves an earlier tender unchanged. In the sale slice provider
+   classifications concern the instrument at issue. The joint record checks the named issuer. Check
+   commencement and transitional treatment of pre-existing instruments across the shared guarantee
+   amendments, including the [land tax provision](../il2001072/REVIEW.md).
+2. **§50(d).** The indirect importer proves that it can repair the defect after a direct importer of the
+   make reports it. [Recall](recall.facts) allows the repair and retains the written invitation referring to
+   the direct network. Does proof also replace that referral? The wording of the invitation and any
+   applicable directions could distinguish the two. This appears specific to the import routes.
+3. **§207(b).** The first penalty follows the second act but precedes the second decision.
+   [Repeat](repeat.facts) requires an intervening penalty or conviction before repetition. Testing at the
+   later decision could add half the base amount. The two-year period runs from the first violation, with
+   the supplied last day included. The example uses 28 February 2026 for a 29 February 2024 start. Moving
+   the first violation from rank 00 to rank 99 leaves rank 50 on that final day within time. Check the
+   applicable calendar convention and whether the prior sanction must already exist at the second act across
+   comparable administrative penalty statutes.

@@ -1,0 +1,8 @@
+define case1()
+  under "An existing credit guarantee is tendered before and again at commencement" if not (חיבור_מסירה(@מוכר,@קונה,@רכב,@פעםא,@מלווה,@איגרת,@20260929))
+define case2()
+  under "An existing credit guarantee is tendered before and again at commencement (2)" if חיבור_מסירה(@מוכר,@קונה,@רכב,@פעםב,@מלווה,@איגרת,@20260930)
+define case3()
+  under "A licence acquired only on delivery cannot repair the issue" if not (חיבור_מסירה(@מוכר,@קונה,@רכב,@פעםב,@מוכר,@איגרת_ב,@20260930))
+define case4()
+  under "A licence acquired only on delivery cannot repair the issue (2)" if not (מונח_ערבות_בעת_מסירה(@מוכר,@איגרת_ב,@20260930,@20260929))

@@ -1,0 +1,4 @@
+book il2006522.units/change-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2006522.units/joinQuota-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2006522.units/joinQuota.law lexicon ../../../hereby/lexicons/he.txt
+record quota.law lexicon ../../../hereby/lexicons/he.txt

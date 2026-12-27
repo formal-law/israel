@@ -1,0 +1,8 @@
+define case1()
+  under "Vehicle 21 after the ordinary sunset with only a machinery order" if חיבור_מכסה(@יבואן,@רכב,@יצרן,@20250818,@20)
+define case2()
+  under "Vehicle 21 after the ordinary sunset with only a machinery order (2)" if חיבור_מכסה(@יבואן,@רכב,@יצרן,@20250819,@21)
+define case3()
+  under "Vehicle 21 after the ordinary sunset with only a machinery order (3)" if not (חיבור_מכסה(@יבואן,@רכב,@יצרן,@20290819,@21))
+define case4()
+  under "Vehicle 21 after the ordinary sunset with only a machinery order (4)" if חיבור_מכסה(@יבואן,@רכב,@יצרן,@20290820,@21)

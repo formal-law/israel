@@ -74,6 +74,7 @@
     },
     "fine": {
       "books": [
+        "fine-deps.law",
         "fine.law"
       ],
       "record": "fine.cases.law",
@@ -95,6 +96,7 @@
     },
     "change": {
       "books": [
+        "change-deps.law",
         "change.law"
       ],
       "record": "change.cases.law",
@@ -102,6 +104,7 @@
     },
     "joinQuota": {
       "books": [
+        "change-deps.law",
         "joinQuota-deps.law",
         "joinQuota.law"
       ],
