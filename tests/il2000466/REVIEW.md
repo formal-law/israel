@@ -1,6 +1,6 @@
 # Shipping (Seafarers) Law, 1973
 
-First approximation. Author checks only. No lawyer has reviewed it. The refrigerator safety example at `1a55bdb5` informed the distinction between holding a document and issuing it. The military rescue example at the same revision informed the treatment of later consequences of a specific act.
+First approximation. Author checks and a focused independent comparison. No lawyer has reviewed it. The refrigerator safety example at `1a55bdb5` informed the distinction between holding a document and issuing it. The military rescue example at the same revision informed the treatment of later consequences of a specific act.
 
 ## Sources
 
@@ -12,17 +12,24 @@ Earlier publication gaps (type, LawID, date) —. No reconstruction of earlier s
 
 ## How to supply records
 
-Use YYYYMMDD and the shared calendar. Closed registers must include each relevant act, office, exemption, status and payment. For disputed entries supply variables. Open evaluations include professional fitness and safety. Supply one vessel identifier per voyage or historical snapshot, preserving its registration and crew at the triggering event, including immediately before deletion. Keep distinct people, posts, alleged acts and proceedings. One proceeding identifies one matter or order, panel, relevant voyage, contract, award share and pay date. Proceedings without a vessel argument assume coverage. For undated rules supply a snapshot at the act after commencement. Use separate snapshots for changes of office or role, repeated notices, payments or disciplinary measures.
+Use YYYYMMDD and the calendar. Closed registers list every act, office, status, exemption and payment. Use variables for disputed facts. Supply one vessel per voyage or snapshot and roles at the triggering event. Deletion proves prior registration for §§78–81 only. Give each act, order, award share and complaint a separate identifier. Link mutiny and disciplinary matters to their vessel, implicit only in single-vessel records. Other vessel-free proceedings assume coverage. Supply undated statuses after commencement at the act.
 
-Lengths and tonnage use whole metres and gross tons. For fractional lengths use the threshold finding without a measurement. Supply elapsed days, years, hours and proposed terms where requested. Money uses a common integer unit. Interim pay returns half units. Split partially paid awards into separate shares.
+Use whole metres or the threshold finding for fractional lengths. Supply gross tons, elapsed periods and proposed terms. Money uses integer units, interim pay half units. Split partially paid awards. Link slips to paydays, otherwise a slip covers the latest payment of one payer.
 
 ## Reading by section
 
-* §§1–35, 221–227. Registration, exclusions and the 24-metre exception are separate. Record a fishing order covering the issue. Partial exemptions, fitness regulations, delegation and permit conditions need external findings. Some chapter-wide rules still require separate scope checks. §224 is repealed.
-* §§36–87. The model distinguishes emergency powers, rescue duties and separate notification recipients. Crew rights extend to captains and trainees in selected provisions. §§38, 44, 46–61 and 82–85 remain partial, including equipment purchases, officer rankings, shared performance, document contents, burial destinations and reimbursement. §75 tests a minimum protection period only.
-* §§88–130. Temporary settlements and allocation orders use dated limits. Service prerequisites, objections and representation remain partly external. Disciplinary acts use grouped factual findings. A distinct ground must identify the same offence throughout.
-* §§131–191. Panels, appeals and rehearings model selected conditions. Record one extension with the presiding officer serving when made and the applicable appeal limit. §163D caps principal separately. Outside earnings reduce interim half pay only above full wages, floored at zero. Final reconciliation, collective terms and actual interest rates remain external. The 2023 amendment applies from 2025-01-01. Interest questions reconstruct accrual after adjudication. For old awards supply applicability of the former interest statute and maturity.
-* §§192–220, 228–236. Youth status, subsidiary training standards and organisational roles are external. Penalties, advisory composition and delegated powers are partial. §§232–233 remain here. §§209, 234–235 use publication on 1973-08-24, general commencement a year later and delayed commencement on 1975-04-01 except supervision after two years.
+* §§1–35, 221–227. Supply the fishing order, permit conditions, delegation and fitness findings. Partial and defence exemptions require external checks. §224 is repealed.
+* §§36–87. Emergency powers, crew equivalents, officer ranking, notices and reimbursement remain partial. §75 tests minimum protection only.
+* §§88–130. Dated settlement and allocation limits supplement external findings on service, objections and representation. Grouped disciplinary grounds identify one offence each.
+* §§131–191. Panels and appeals model selected conditions. Record one extension, the presiding officer then serving and appeal limit. §163D caps principal separately. Earnings above full wages reduce interim pay to a minimum of zero. Reconciliation, collective terms and interest rates remain external. For old awards supply applicability of the former interest law and maturity. Reconstruct accrual after adjudication using the 2025-01-01 transition.
+* §§192–220, 228–236. Youth status and subsidiary standards are external. Penalties, advisory composition and delegated powers are partial. §§232–233 remain here. §§209, 234–235 use publication on 1973-08-24, general commencement a year later and delayed commencement on 1975-04-01 except supervision after two years.
+
+## Independent comparison
+
+Claude checked selected wage, interest, vessel and youth provisions. Five unchanged submissions reproduced 10 differences in 22 questions. Seven refused submissions are unscored. Eight differences cleared, two persisted and none appeared. New author records `review-removal`, `review-vessels` and `review-youth` check deletion, vessel links, children already working, non-agent hirers and trainees under supervision. Payslip matching was checked separately.
+
+* §195 and §218 item 14. A return request alone leaves the penalty open pending evidence of delay. The reader expected immediate liability.
+* §201. The draft still requires a separate youth list on a 12-metre vessel because §225 omits §201. The reader would follow the exemption for the underlying §61 list.
 
 ## Questions for review
 

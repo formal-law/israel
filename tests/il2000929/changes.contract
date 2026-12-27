@@ -1,0 +1,8 @@
+define case1()
+  under "Retirement ends a continuing guarantee for later business. Only an uninformed buyer may rely on former membership." if not (פקיעת_ערובה_להבא(@אור,@קודם))
+define case2()
+  under "Retirement ends a continuing guarantee for later business. Only an uninformed buyer may rely on former membership. (2)" if פקיעת_ערובה_להבא(@אור,@מכר)
+define case3()
+  under "Retirement ends a continuing guarantee for later business. Only an uninformed buyer may rely on former membership. (3)" if חיוב_בפעולה_רגילה(@דן,@ספק,@אור,@מכר)
+define case4()
+  under "Retirement ends a continuing guarantee for later business. Only an uninformed buyer may rely on former membership. (4)" if not (חיוב_בפעולה_רגילה(@דן,@קונה,@אור,@מכר))

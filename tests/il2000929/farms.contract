@@ -1,0 +1,8 @@
+define case1()
+  under "Exempt cultivation venture opts in after its first change" if not (חובת_דיווח(@מטע,@צירוף,@20230412))
+define case2()
+  under "Exempt cultivation venture opts in after its first change (2)" if not (קנס_יומי_על_שינוי_חמש_עשרה(@טל,@מטע,@צירוף,@20230412))
+define case3()
+  under "Exempt cultivation venture opts in after its first change (3)" if חובת_דיווח(@מטע,@מען,@20230412)
+define case4()
+  under "Exempt cultivation venture opts in after its first change (4)" if קנס_יומי_על_שינוי_חמש_עשרה(@טל,@מטע,@מען,@20230412)

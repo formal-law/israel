@@ -1,6 +1,6 @@
 # Partnerships Ordinance [New Version], 1975
 
-First approximation. Author checks only. No lawyer has reviewed it. The refrigerator safety example at `1a55bdb5` informed the distinction between a state and an act. Military rescue at the same revision informed changes of participant during an obligation.
+First approximation. Author checks and a focused independent model comparison. No lawyer has reviewed it. The refrigerator safety example at `1a55bdb5` informed the distinction between a state and an act. Military rescue at the same revision informed changes of participant during an obligation.
 
 ## Sources
 
@@ -14,11 +14,19 @@ Dates are YYYYMMDD, inclusive starts and exclusive ends. Use distinct identifier
 
 ## Reading by section
 
-Parentheses after 65 give the numeric value of the Hebrew suffix. §§1–13 distinguish proof from admission and registration. Registration content is grouped. §§14–28 test authority and knowledge at the act and preserve outstanding liability after departure. Supply debts separately from binding acts, since performance may generate no debt. Bankruptcy exceptions and property tracing are partial.
+Parentheses after 65 give the numeric value of the Hebrew suffix. §§1–13 distinguish proof from admission and registration. Registration content is grouped. §§14–28 test authority and knowledge at the act and preserve outstanding liability after departure. Binding transactions generate obligations. Record performance as settlement and use other debts for separate grounds. Bankruptcy exceptions and property tracing are partial.
 
-§§29–65 include notice, default voting and winding-up priorities. Supply actual dissolution, agreements, outstanding classes and effective ownership. Inheritance, accounting amounts, court orders and exceptions to default agreements remain partial. §§66–80 distinguish judgments, domestic and foreign filing, service and deletion stages. Restoration procedure and ancillary remedies are incomplete.
+§§29–65 include notice, default voting and winding-up priorities. Supply other dissolution events beyond §§41–42, agreements, outstanding classes and effective ownership. Inheritance, accounting amounts, court orders and exceptions to default agreements remain partial. §§66–80 distinguish judgments, domestic and foreign filing, service and deletion stages. Restoration procedure and ancillary remedies are incomplete.
 
 Chapter VI1 starts 23 April 2015. Amendment §4 delays specified company duties and existing partnerships' registers to 23 August. Securities amendment 53 commencement for §65(31)(c,d) remains external. §§5–8 cover selected director, pay, renewal and expense transitions. Prior term calculations, imported Companies procedures, regulatory variations, partial class exemptions and non-vacancy sanctions need further work. Vacancy periods start at the first offer or subsequent vacancy. Record clearance days through each inquiry, including zero. Record separate periods after refilling a post.
+
+## Focused comparison
+
+Claude reviewed registration, changes of partners and commencement. Four runnable submissions gave seven differences on 23 questions. Eight other submissions were refused, seven for duplicate evidence and one for size. Replaying the four unchanged cleared all seven with no new differences.
+
+The repairs connect binding contracts to §20, exclude unregistered exempt ventures from §9, end display fines at liquidation and give §73(f) orders retrospective effect. `restoration` distinguishes the register as it stood, the legal position after all recorded orders and an explicit cutoff.
+
+Separate author checks followed seven additional suggestions about apparent membership, bankruptcy, guarantees, supervisor terms, directors, replacement companies and unchanged extensions. A replacement company's appointment date does not establish incorporation. Supply its own prepublication status, otherwise the answer stays open when named. The unnamed company input supports a single company.
 
 ## Questions for review
 
@@ -26,3 +34,4 @@ Chapter VI1 starts 23 April 2015. Amendment §4 delays specified company duties 
 * §65(18) and amendment §4. An old public partnership hires a new general partner company. `passage` applies appointment duties immediately and denies the waiver. Should both transitions follow the partnership?
 * §§60,63. `transfer` gives the assignee rights from publication. Could later publication relate back to the agreed transfer date?
 * §65(29). `threshold` treats late summons as curing the outstanding duty while preserving lateness. Does the alternative convening power also survive?
+* §§15,49. An authorized outside agent signs a new contract after dissolution. This draft limits residual powers of partners. Should the same winding-up restriction extend to outside agents?
