@@ -36,8 +36,8 @@ Files ending in `-july` run the July edition. The others run December.
 
 * **Qualification and bars, §§2–5, 7א** (`qualification`, `bars`). Each year of experience belongs to a person and a field. The eighteen months after service as Attorney General or State Attorney run from the end of that service.
 * **Selection committee, §§6–8, 25** (`committee`, `members`, and the `-july` files). Proposals, votes and members belong to one committee. December needs three proposers, July two.
-* **Presidents, acting judges and retired judges, §§8–16, 22, 28–29** (`presidents`, `emeritus`, `ending`, `president`, `office`). Appointments are limited to one court and to their term.
-* **Discipline, declarations and visits, §§16א–24א** (`discipline`, `declaration`, `visits`). A complaint needs a named judge or registrar and a stated act.
+* **Presidents, acting judges and retired judges, §§8–16, 22, 28–29** (`presidents`, `promotion`, `emeritus`, `ending`, `president`, `office`). Appointments are limited to one court and to their term.
+* **Discipline, declarations and visits, §§16א–24א** (`discipline`, `discipline-panel`, `ethics-opinion`, `declaration`, `visits`). A complaint needs a named judge or registrar and a stated act.
 * **Panels and jurisdiction, §§25–28, 34–58 and schedules one to three** (`panels`, `supreme`, `sitting`, `crime`, `civil`, `economic`, `local`). Offences in the schedules are recorded by schedule part, not item by item.
 * **Appeals, further hearing and retrial, §§30–32, 41, 52, 64, 96** (`appeals`, `retrial`). An appeal by right, an appeal by leave and a barred appeal are separate. Leave written into an interim decision does not help. A registrar's interim decision goes to the same court, and a senior registrar's to the next one.
 * **New courts and transfers, §§33, 43, 49, 78–79** (`newcourt`, `transfer`). A transfer names its section. The bar on a further transfer looks at earlier lawful transfers of the same case.
