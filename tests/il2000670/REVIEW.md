@@ -21,6 +21,16 @@ Use one observation time per record, complete office intervals including the sta
 * §§13A–13B cover paid and voluntary activities, passive interests with conflicts, unpaid party work, the newcomer grace period, elected offices in the five listed bodies and asset declarations. Supply the relevant term's grace and continuity evidence. §§13D–13E separate continuous absence excluding recesses from office-specific session fractions. Former members have a special declaration cutoff. Disciplinary powers depend on committee jurisdiction and majority findings. The model checks individual sanction options and publication duties separately. It leaves cumulative orders, actual payment, appointment restrictions and ethical judgments to external findings. The older-rule and public-interest routes are separate from §13D's express former-member coverage.
 * §§14–14A distinguish official title use, managerial status during a three-year restriction and receipt from a specifically funded body. A deputy's concession must relate to the same ministry and term. The appropriation threshold strictly exceeds a quarter. A generally available service can qualify for the exception. A fine and discretionary restitution after conviction are separate. Other law continues to apply. §16 assigns implementation to the Speaker.
 
+## Anniversary checks
+
+Supply the YYYYMMDD date of each timestamp in the date list. In §§13D(g) and 14(c)–(d),
+the filing deadline and the end of office start separate periods. This draft stops
+jurisdiction over the former member's declaration at the start of the first anniversary
+and the management bar at the start of the third. In [early](term00.facts) and
+[late](term99.facts) records the suffix changes only the order of events on each day.
+Counting the entire anniversary day would extend both results to that day. Check the
+applicable counting rule, including deadlines on 29 February.
+
 ## Questions for review
 
 1. §§14A(c), 15. A nonmember deputy's spouse receives a private benefit. The express family list names members and nonmember ministers. Applying §15 by analogy could include the spouse. benefits.facts leaves coverage open pending an interpretation of the specific list against the general equivalence clause.

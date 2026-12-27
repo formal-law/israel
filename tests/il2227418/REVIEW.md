@@ -12,6 +12,14 @@ Sections 18–23 cover research, education, archive and museum. [Institutions](i
 
 Sections 25–27 separate [funding and annual approval](budgets.facts), the annual state cap in shekels and Income Tax Ordinance §9(2) status. Sections 28–29 group hiring principles and confine public service treatment to listed enactments. Section 30 checks each asset or loan and effective consents. [Assets](assets.facts) uses non-overlapping monthly components including options and earlier periods. Missing proposed terms or loan thresholds require checking the data diagnostics. Sections 31–32 cover regulations and the minister's written annual report on the preceding year. Publication on 19 January 2025 is the assumed start. These controls do not audit actual reports, external law, exercise of discretion or general validity.
 
+## Minutes
+
+Supply the YYYYMMDD date of each timestamp in the date list. Under §§8(d) and 19(c),
+the centre starts retaining the minutes at each meeting. For both bodies this draft
+ends the duty at the start of the seventh anniversary. The [early](minutes00.facts)
+and [late](minutes99.facts) meetings have the same last retention day. A rule including
+the anniversary would add a day. Check that endpoint and the treatment of 29 February.
+
 ## Questions for review
 
 - Under §§8(b), 19(c), may four of seven scientific members including the chair meet? [Institutions](institutions.facts) preserves the express minimum of seven. An adapted majority could allow four. Committee procedure or authority on imported numerical conditions would inform similar incorporations.

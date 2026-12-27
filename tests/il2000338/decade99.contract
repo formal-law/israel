@@ -1,0 +1,8 @@
+define case1()
+  under "The fifth permit was prepared exactly ten years before filing" if היתר_נמנה(@דן,@יסוד,@א)
+define case2()
+  under "The fifth permit was prepared exactly ten years before filing (2)" if היתר_נמנה(@דן,@יסוד,@ה)
+define case3()
+  under "The fifth permit was prepared exactly ten years before filing (3)" if not (היתר_נמנה(@דן,@יסוד,@ו))
+define case4()
+  under "The fifth permit was prepared exactly ten years before filing (4)" if סף_היתרים(@דן,@יסוד)

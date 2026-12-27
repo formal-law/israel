@@ -24,6 +24,12 @@ Use YYYYMMDD. Facts at a decision date describe the state then, including prior 
 
 Date arithmetic for terms assumes ordinary anniversaries. Leap-day appointments, consequences of defective acts beyond §15, transition procedures for substitutes and later invalidation are outside scope.
 
+## Disclosure under §29(b)
+
+Both editions test the conflict and the person's role on the day the risk becomes apparent. Enter each discovery separately. If earlier awareness is unknown, an earlier duty can remain open. Record all notices by person, appointment, body, matter, recipient and date. The draft assumes that the duty survives the discussion and follows the appropriate office until the person reports to its holder. A change of holder after effective notice does not reopen it. The effect of the reporting person's departure before disclosure remains uncertain. The draft retains the accrued duty.
+
+A three-question check found that the draft dropped an undisclosed conflict on the next day. All three answers now match on unchanged facts. `disclosure-2012-04-01.facts` checks the original text and `disclosure.facts` follows a change of director across the correction. The committee case in `conflicts.facts` expressly excludes earlier discovery of the tender conflict.
+
 ## Questions for review
 
 1. Under §§5, 15 and 35, seven lawful members remain on 14 November after vacancies. Does the correction operate from publication of the original law, consistently with the seat list? Thirteen seats protect the decisions, fifteen would require eight. The pinned record uses 15. The corrected record leaves earlier effect open and uses 13 from 15 November. §10A practice or an express commencement provision could settle this across corrections. §17 also distinguishes the readings with nine votes.

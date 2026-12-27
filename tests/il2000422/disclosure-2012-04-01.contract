@@ -1,0 +1,4 @@
+define case1()
+  under "A different person alerts the director first. The employee then reports the conflict" if חובת_דיווח(@שרה,@תפקיד,@מרכז,@ספר,@אורי,@20121003)
+define case2()
+  under "A different person alerts the director first. The employee then reports the conflict (2)" if not (חובת_דיווח(@שרה,@תפקיד,@מרכז,@ספר,@אורי,@20121004))

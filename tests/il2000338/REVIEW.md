@@ -13,6 +13,25 @@ First approximation using [revision 2985996](https://he.wikisource.org/w/index.p
 
 Dates use YYYYMMDD and events use YYYYMMDDnn with a complete calendar of relevant dates and years. Order earlier and later acts even within one day. Supply complete histories for closed records, including legally effective orders, exact ends and any stays. Use distinct instants to ask about authority just before an order and its effect once made. Author checks only, no lawyer review. At 1a55bdb5 the refrigerator example informed the distinction between qualification and actual exercise, and the rescue example the treatment of roles that change during a continuing matter.
 
+## Calendar and removal checks
+
+* §13A(a). A permit application prepared ten years before filing counts through the
+  anniversary day. Both [early](decade00.facts) and [late](decade99.facts) preparation
+  give the fifth qualifying permit. Excluding the date ten years back would leave four.
+* §17(c)–(e). The conditional period begins at notice unless otherwise directed.
+  The draft excludes conduct on the anniversary, even with [early](period00.facts)
+  or [late](period99.facts) notice. It counts conduct on the preceding day despite
+  a later finding. The sequence digits order acts on the same date. Check each
+  anniversary boundary and how 29 February carries into an ordinary year.
+* §16E(b)–(c). Record [permanent inability](member.facts) or other unfitness once
+  at onset. Supply a matching end only for other circumstances. The [hearing](fitness.facts)
+  must address the ground after it arises and precede removal. It leaves the duty to
+  remove in place. [Term expiry](renewal.facts), resignation or written removal ends
+  that duty for the appointment. A new term requires a fresh finding. Section 16C
+  disqualifications remain current findings. Check whether a temporary ground that
+  ends before action still requires removal. The draft treats it as spent and does
+  not specify how soon the minister must act.
+
 ## Questions for review
 
 1. Amendment §63(b). Does opening an investigation suffice to preserve former law? `transition.facts` uses a pending committee hearing begun before the new appointment. Two earlier acts can therefore follow different procedures. A broader reading saves investigations too. Check the former committee's rules on the start of proceedings.

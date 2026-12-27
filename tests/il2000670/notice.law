@@ -7,6 +7,7 @@
 סוג משרד = אין
 סוג פעולה = אין
 סוג פריט = אין
+סוג תאריך = 20230101, 20240101, 20240111, 20250101
 
 # Committee removal takes effect on notification, just before a deadline
 כן בירור(2024011105)

@@ -1,0 +1,8 @@
+define case1()
+  under "Permanent inability arises once. The ethics member still holds office without a hearing" if להעביר_בסמוך_בכתב(@ועדה,@דן,@2023010100)
+define case2()
+  under "Permanent inability arises once. The ethics member still holds office without a hearing (2)" if חבר_פעיל(@ועדה,@דן,@2023010101)
+define case3()
+  under "Permanent inability arises once. The ethics member still holds office without a hearing (3)" if להעביר_בסמוך_בכתב(@ועדה,@דן,@2023010101)
+define case4()
+  under "Permanent inability arises once. The ethics member still holds office without a hearing (4)" if אין_להעביר_ללא_שימוע(@ועדה,@דן,@2023010101)
