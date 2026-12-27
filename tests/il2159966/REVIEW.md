@@ -1,5 +1,17 @@
-Consolidation https://he.wikisource.org/w/index.php?oldid=2935292 (CC BY-SA 4.0). Publication https://fs.knesset.gov.il/13/law/13_lsr_207102.TIF
-Gazette pages checked: rendered https://olaw.org.il/laws/law-1505.pdf issue 1505 pp. 128–130, §3, enacted 1995-02-06, published 1995-02-15.
-Only §3 changes this law. No delayed commencement. Day 90 from 15 February is included, day 91 is outside, and a written request must concern the same work.
-Original https://olaw.org.il/laws/law-1459.pdf rendered p. 123 defines day zero by passage on 16 March 1994. §6(c) instead counts from 15 February 1995. Each work denotes the exact scheduled specification, one record per project and one appeal per decision. Requests identify their own deadlines and may concern distinct projects. The schedule dates are planned completions. First reading treats deed compliance, site surveys, ministerial instruments and recorded findings as open. Detailed membership, procedural steps and reporting remain in the text.
-Excluding the last day from §6(c) fails deadline.
+# Dead Sea concession construction
+
+This first approximation has author checks only. No lawyer reviewed it. The two examples at 1a55bdb5 each received two clean model readings without legal review. Refrigerator safety informed separating the project from the scheduled specification. Military rescue informed matching each appeal, document, recipient and ruling.
+
+[Consolidation](https://he.wikisource.org/w/index.php?oldid=2935292), CC BY-SA 4.0. [Publication](https://fs.knesset.gov.il/13/law/13_lsr_207102.TIF). Earlier work checked [Gazette 1505 pp.128–130](https://olaw.org.il/laws/law-1505.pdf), enacted 6 February 1995 and published 15 February. Only §3 changes this title. The [original p.123](https://olaw.org.il/laws/law-1459.pdf) anchors the count to passage on 16 March 1994.
+
+## Scope
+
+- §§1–5 and schedule. Use one actual project per record key. Supply its exact scheduled specifications and site. Completion targets are plans. Test a start before day 365 and independent deed compliance. The model identifies the acting chair, appeal routes and selected compensation and regulatory consequences. Committee composition, procedures and valuation under imported planning law remain external.
+- §§6–7. Day zero is adoption. The amendment took effect on day 336 without delay. It changes only the written demand window, replacing 30 days from initial receipt with a fixed 90 days from 15 February. Provide each relevant event day and its ordered moment, 100 times the day plus a rank from 00 to 99. Include the event days in the finite day list. End days count in full. One initial receipt per work, one key per further demand and receipt. Use verified delivery to the concessionaire for the written demand date. Each further receipt restarts the 15 days for that information. Supply the legally effective deadline and extension evidence.
+- §§8–10. Distinguish notice, reasons, delivery to each respondent and decision. Test a chair order before the first hearing and an appeals committee order absent a chair order. A pending appeal preserves the right to proceed subject to orders and requirements. The draft tests deviation by breach of orders or overdue further information and the specific proceedings gate for the latter. Initial omission, other deviations, service defects and sanctions under planning law remain partial. A later rejection alone cannot replace expiry of the delivery period.
+- §§11–17. Separate imposition of dike duties, reserve access and mapped extraction, the three annual fund floors, authorization of expenditure, recovery requests, schedule expansion, retrospective map and ministerial powers. Supply the joint approvals, deposit and deed findings. Record each recovery request and its own board decision. The draft leaves implementing instruments, board membership and reports, civil claims and detailed planning directions external.
+
+## Questions for review
+
+- §6(c). Where the earlier demand period expired in 1994, may the committee ask again in March 1995? The draft follows the substituted fixed date, with no saving of the expired window. Evidence limiting the amendment to unfinished filings would reverse the reopening control.
+- §§8(e) and 9. A reasoned seven-day extension for decision leaves an appeal pending on day 31. The draft treats the order as expired because the extension expressly concerns §8. A cross-reference extending the order itself would change appeals.facts.

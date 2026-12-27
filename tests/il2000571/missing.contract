@@ -1,0 +1,4 @@
+define case1()
+  under "A delay with no measured duration" if across some record (עברה_חצי_שעה(@ללא)) and across some record (not (עברה_חצי_שעה(@ללא)))
+define case2()
+  under "A delay with no measured duration (2)" if across some record (מניין_להחלטה(@ללא)) and across some record (not (מניין_להחלטה(@ללא)))

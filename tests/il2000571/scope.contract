@@ -1,0 +1,8 @@
+define case1()
+  under "Later consent reaches one field and no later certificate backdates" if חובת_מעבר_ופרסום(@כיול,@20010101) and חובת_מעבר_ופרסום(@כיול,@20010102) and not חובת_מעבר_ופרסום(@כיול,@20010103)
+define case2()
+  under "Later consent reaches one field and no later certificate backdates (2)" if בתוקף(@כיול,@20011231) and בתוקף(@כיול,@20020101)
+define case3()
+  under "Later consent reaches one field and no later certificate backdates (3)" if מנוע_מאישור(@אחד,@20020102) and not מנוע_מאישור(@שני,@20020102)
+define case4()
+  under "Later consent reaches one field and no later certificate backdates (4)" if מנוע_מאישור(@אחד,@20020103) and not מנוע_מאישור(@אחד,@20011231) and not מנוע_מאישור(@שלישי,@20020103)

@@ -1,0 +1,18 @@
+# Written by tools/cases.py from distance.facts. Change that file.
+סוג אדם = גד
+סוג דרך = צפון
+סוג לירות = 0
+סוג מטר = 0
+סוג עבודה = עץ
+סוג צו = חל
+סוג קרקע = אין
+סוג רגע = 1, 2
+סוג תאריך = 19630815, 19630816
+
+# Unknown distance on its own, preserving the narrower former range
+כן יום(1,19630815)
+כן יום(2,19630816)
+כן לרבים(צפון,1)
+כן לרבים(צפון,2)
+כן שר_העבודה(גד,1)
+כן החלה(גד,חל,צפון,1)

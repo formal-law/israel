@@ -1,0 +1,8 @@
+define case1()
+  under "A later confirmation of the stay does not certify danger from proceedings" if not (שהות_במקלט(@מקלט,@בית,@2018060101))
+define case2()
+  under "A later confirmation of the stay does not certify danger from proceedings (2)" if שהות_במקלט(@מקלט,@בית,@2018060103)
+define case3()
+  under "A later confirmation of the stay does not certify danger from proceedings (3)" if not (הורה_עצמאי(@מקלט,@2018060103))
+define case4()
+  under "A later confirmation of the stay does not certify danger from proceedings (4)" if הורה_עצמאי(@מקלט,@2018060105)

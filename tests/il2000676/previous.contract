@@ -1,0 +1,4 @@
+define case1()
+  under "Previous minimum when the committee selected the three parliamentary members" if מועצה_תקינה(@מלא,@25,@2020110999) and not מועצה_תקינה(@מלא,@24,@2020110999)
+define case2()
+  under "Previous minimum when the committee selected the three parliamentary members (2)" if מועצה_תקינה(@מלא,@24,@2020111000) and מועצה_תקינה(@מלא,@25,@2020111000)

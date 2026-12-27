@@ -1,0 +1,2 @@
+define case1()
+  under "The total has not been measured" if across some record (חיוב_שנתי_חיובי(@2026)) and across some record (not (חיוב_שנתי_חיובי(@2026)))

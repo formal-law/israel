@@ -1,0 +1,4 @@
+define case1()
+  under "A certificate with no elapsed time given" if across some record (אישור_מתאים(@חסר)) and across some record (not (אישור_מתאים(@חסר)))
+define case2()
+  under "A certificate with no elapsed time given (2)" if (אישור_מתאים(@חסר) and אישור_עיתוי_וניקיון_כשחסר_מניין(@חסר)) or (not אישור_מתאים(@חסר) and not אישור_עיתוי_וניקיון_כשחסר_מניין(@חסר))

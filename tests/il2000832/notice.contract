@@ -1,0 +1,8 @@
+define case1()
+  under "A detailed notice reaches the applicant before the supervisor" if דרושה_הודעת_דחיה(@פקיד,@בירור,@חן,@44) and הודעת_דחיה_תקינה(@פקיד,@בירור,@חן,@45)
+define case2()
+  under "A detailed notice reaches the applicant before the supervisor (2)" if יידוע_ממונה_נדרש(@פקיד,@בירור,@חן,@45) and not דרושה_הודעת_דחיה(@פקיד,@בירור,@חן,@45)
+define case3()
+  under "A detailed notice reaches the applicant before the supervisor (3)" if not (יידוע_ממונה_נדרש(@פקיד,@בירור,@חן,@46))
+define case4()
+  under "A detailed notice reaches the applicant before the supervisor (4)" if איחור_בהודעה(@פקיד,@חקירה,@חן,@46) and not סירוב_ללא_הנמקה(@פקיד,@חקירה,@חן)

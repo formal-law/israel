@@ -1,5 +1,17 @@
-https://he.wikisource.org/w/index.php?oldid=2935374 (CC BY-SA 4.0)
+# Scholarship register
 
-https://fs.knesset.gov.il/15/law/15_lsr_300335.pdf
+First approximation by language models. Author checks only, no lawyer review. At `1a55bdb5`, the refrigerator safety example informed matching the institution to its own pupils and the fund it serves. The military rescue example informed separating performance of an earlier order from later annual duties. Both received two clean model readings.
 
-Gazette 1779 pp. 152–153, sections 1–8. The scan places המעניק מלגות in fund paragraph (1), rather than the mirror’s scholarship exclusion. In 2001 the report and notice fell due on 20 August and the first guide on 18 October. Gazette publication 15 March 2001. The regulatory funding threshold, tax treatment and recognition under the higher education legislation are external.
+[SH 1779 pp 152–153](https://fs.knesset.gov.il/15/law/15_lsr_300335.pdf), amendment §§1–8, published 15 March 2001. The print places the award requirement in the first fund definition. The [mirror](https://he.wikisource.org/w/index.php?oldid=2935374), CC BY-SA 4.0, placed it among scholarship exclusions.
+
+Use Hebrew dates YYYYMMDD, Tishri 01, Adar I 06, Adar or Adar II 07, Sivan 10, Tammuz 11, Elul 13. Publication is 20 Adar 5761. Observe at the close of the day. Supply the actual learning year, annual status and arrangement, complete histories of orders, filings and publicity and any weekly fallback. Treat a same-day announcement as following publication. Prior definitions, former registration orders and reporting details are missing. This pass uses the pre-amendment institutional finding for the preserved §2(1) route only.
+
+* §§1,2,2א,5. In `il2001039` test school size and duration for the same institution and year. Figures are unique at that scope. When figures are missing the qualifying finding stays open even on its own, as in `guide`. An application identifies the grade at that point. In `agency` contrast grade seven, service and family employment. Fund status includes the State on the same criteria. The annual regulatory threshold and tax treatment are external. Registration liability triggers duties even before registration. An existing report order remains outstanding through the change in ministerial title. A separate order needs its own response.
+* §3. A registered fund or its administering educational institution submits the annual totals and separate information for applications. Require all listed information including prescribed additions. Amendment §8 extends both deadlines in 5761 through 20 August 2001. Later years use 1 Sivan. Late submission within the year can complete a duty without curing lateness. Cross-year cures and mid-year changes in administration remain outside.
+* §4. In `guide` the first publication serves the 5761 cycle, due 1 Heshvan 5762, 18 October 2001, with sale distribution and display from then. Later years use 15 Tammuz. The record supplies inclusion of all §3 notice particulars, higher education recognition and circulation rank. Check online publicity separately and every language, counting distinct Hebrew dailies. Promptness has no fixed number of days in the text.
+* §§4א,6. Model the new power to request the specified declaration for an application, including applications elsewhere that year and amounts received over a stated period, plus consultation for a particular regulation. Treat one exercise as satisfying that request. Further demands on changed facts and the truth of declarations are outside.
+
+## Questions for review
+
+1. §1. Does a school with ten pupils qualify automatically? `il2001039` applies the size and duration tests to both schools and other institutions, retaining the earlier reading. Authority on the scope of the relative clause could distinguish a separate school category.
+2. §3(b). An institution grants scholarships for two funds. Does the fund’s own filing suffice? `agency` assigns performance to the institution because the provision places the duty on it. Rules accepting filing by a principal could change this result in other delegation provisions too.

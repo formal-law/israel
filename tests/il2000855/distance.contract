@@ -1,0 +1,6 @@
+define case1()
+  under "Unknown distance on its own, preserving the narrower former range" if across some record (בטווח(@עץ,@צפון,@1)) and across some record (not (בטווח(@עץ,@צפון,@1)))
+define case2()
+  under "Unknown distance on its own, preserving the narrower former range (2)" if across some record (בטווח(@עץ,@צפון,@2)) and across some record (not (בטווח(@עץ,@צפון,@2)))
+define case3()
+  under "Unknown distance on its own, preserving the narrower former range (3)" if not בטווח(@עץ,@צפון,@1) or בטווח(@עץ,@צפון,@2)

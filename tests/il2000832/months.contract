@@ -1,0 +1,4 @@
+define case1()
+  under "A reply at day 92 after two different calendar intervals" if סירוב_ללא_הנמקה(@רשם,@קצר,@חן)
+define case2()
+  under "A reply at day 92 after two different calendar intervals (2)" if not (סירוב_ללא_הנמקה(@רשם,@ארוך,@חן))

@@ -1,0 +1,8 @@
+define case1()
+  under "A temporary contract, late consultation on pay and two classes of assets" if חוזה_מיוחד(@דן,@חוזה,@2022010102) and not חוזה_מיוחד(@גל,@חוזה,@2022010102)
+define case2()
+  under "A temporary contract, late consultation on pay and two classes of assets (2)" if ברירת_מחדל_כעובדי_מדינה(@שכר_גמלאות_ותנאים,@חוזה,@2022010104)
+define case3()
+  under "A temporary contract, late consultation on pay and two classes of assets (3)" if פטור_מתשלום(@יד,@עסקה) and not פטור_מתשלום(@חברה,@עסקה)
+define case4()
+  under "A temporary contract, late consultation on pay and two classes of assets (4)" if פטור_מתשלום(@חברה,@בנייה) and not פטור_מתשלום(@אחר,@בנייה)

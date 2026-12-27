@@ -1,0 +1,4 @@
+define case1()
+  under "No evidence of the calendar endpoint on a file with a day 92 reply" if across some record (סירוב_ללא_הנמקה(@רשם,@חסר,@חן)) and across some record (not (סירוב_ללא_הנמקה(@רשם,@חסר,@חן)))
+define case2()
+  under "No evidence of the calendar endpoint on a file with a day 92 reply (2)" if (סירוב_ללא_הנמקה(@רשם,@חסר,@חן) and not בתוך_שלושה_כשחסר_מועד_סיום(@רשם,@חסר,@92)) or (not סירוב_ללא_הנמקה(@רשם,@חסר,@חן) and בתוך_שלושה_כשחסר_מועד_סיום(@רשם,@חסר,@92))

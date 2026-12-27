@@ -1,0 +1,8 @@
+define case1()
+  under "Ninety days and six months of activity in the opened proceeding" if not קדימות_במעון(@א,@2018090100) and קדימות_בהכשרה(@ב,@הכשרה,@2018090100) and not קדימות_במעון(@ג,@2018090100)
+define case2()
+  under "Ninety days and six months of activity in the opened proceeding (2)" if not (מסלול_מקלט(@ג,@2018090100))
+define case3()
+  under "Ninety days and six months of activity in the opened proceeding (3)" if תימוכין_לשהות(@ב,@בית,@2018090100)
+define case4()
+  under "Ninety days and six months of activity in the opened proceeding (4)" if across some record (שהות_במקלט(@ד,@בית,@2018090100)) and across some record (not (שהות_במקלט(@ד,@בית,@2018090100)))

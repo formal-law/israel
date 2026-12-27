@@ -1,0 +1,12 @@
+# Written by tools/cases.py from interval.facts. Change that file.
+סוג אדם = אין
+סוג אירוע = אין
+סוג אתר = אין
+סוג ביקור = אין
+סוג הוראה = אין
+סוג ימים = 0
+סוג פריט = חסר
+סוג רגע = 0
+
+# A certificate with no elapsed time given
+כן תעודת_רשות_מקור_בכתב(חסר)
