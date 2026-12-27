@@ -1,0 +1,8 @@
+define case1()
+  under "Orders on the earlier day cannot shorten two years. A sanction after the new act cannot support this repeat" if בסיס_לחזרה(@גיל,@בוקר,@חדשה)
+define case2()
+  under "Orders on the earlier day cannot shorten two years. A sanction after the new act cannot support this repeat (2)" if בסיס_לחזרה(@גיל,@ערב,@חדשה)
+define case3()
+  under "Orders on the earlier day cannot shorten two years. A sanction after the new act cannot support this repeat (3)" if not (בסיס_לחזרה(@גיל,@אחרת,@חדשה))
+define case4()
+  under "Orders on the earlier day cannot shorten two years. A sanction after the new act cannot support this repeat (4)" if כפל_חוזר(@גיל,@חדשה)
