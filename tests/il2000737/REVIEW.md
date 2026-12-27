@@ -1,14 +1,43 @@
-First reading of [mirror](https://he.wikisource.org/w/index.php?oldid=3026244), CC BY-SA 4.0. [Gazette](https://fs.knesset.gov.il/25/law/25_lsr_3028637.pdf), July 30 adoption and August 3 publication. [Original](https://fs.knesset.gov.il/6/law/6_lsr_211662.PDF) supplies §§12–14 as enacted. No backfill of intermediate versions or separate corrections.
-Gazette pages checked: 3081 pp650–657 amendment §§1–16 by browser extraction and official PDF web text, including transitional council and five-year exception. Original issue 509 p143 §§12–14 by official PDF web text. Deduplicated repeated pages. Removed a stray amendment instruction in §8ד and template markup.
+# Sports Betting (Regulation) Law, 5727-1967 (il2000737)
 
-Expected before drafting
-- A 13:00 general broadcast is barred but a sports broadcast or 19:00 start is outside this bar.
-- A possible win equal to the order threshold does not require identification. A higher one does. A mismatch on another receipt cannot bar this holder. Unknown doubt remains unresolved.
-- At four absences in twelve meetings, the consecutive pattern matters. A tied first vote cannot use the chair's casting vote.
-- Five percent transfer requires no prior use of the special allocation and lapses after five years.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-A council denotes one composition. One decision is a vote in one sitting. Exclude abstainers and use seven of thirteen as majority. A ticket denotes one redeemable combination under one operative order and one issuer record. The presenter may differ from the original participant. Missing evidence remains open, including identity doubt. Use basis points and unscaled shekels, HHMM half-open broadcast hours and YYYYMMDD calendar dates. The §8ג exception runs from publication to the fifth anniversary exclusive. §9ב is historical only. §§8ב and 16 are repealed.
+## Sources
 
-Separate the marginal bands at §8ג and the ordinary advertising ceiling before any permitted transfers. Aggregated annual figures, component sums, rates, declarations, appointments, delegated regulations, police and eligibility findings are external. No current order amount or historical support roster assumed. The incorporated Penal Law clauses are historical directions, not a reconstruction of subsequent penal law.
+- [Mirror](https://he.wikisource.org/w/index.php?oldid=3026244), CC BY-SA 4.0, consolidated after Amendment 15.
+- [Gazette](https://fs.knesset.gov.il/25/law/25_lsr_3028637.pdf), issue 3081, pages 650–657, adopted 30 July 2023 and published 3 August 2023. An earlier reading checked amendment sections 1–16, including the transitional council and the five-year exception.
+- [Original law](https://fs.knesset.gov.il/6/law/6_lsr_211662.PDF), issue 509, page 143, supplies sections 12–14 as enacted.
+- A stray amendment instruction in section 8ד, template markup and repeated pages were removed earlier. Intermediate versions and separate corrections were not backfilled.
 
-Eleven cases passed. Fixing the presenter to Gal in the identity doubt check in a temporary copy failed wrongHolder.
+## How to supply records
+
+- Dates are YYYYMMDD, broadcast times HHMM. Budget amounts are in thousands of shekels, station commission and winnings in shekels.
+- Each term of office has its own identifier. An extension is a new term of the same person.
+- One receipt is one separately redeemable combination of bets. The holder on payment day may differ from the person coded on issue.
+- `פעל_לגבי` records an approval, consent or consultation about one document. A missing approval counts as not given.
+- A budget proposal needs all six components, zero included. Otherwise the floors remain an open finding.
+- Unfitness, conflict, justification for absence, identity match and doubt, and sport content of a broadcast are findings that may stay open.
+- No current order amount for identification, cash limit or broadcast order is assumed.
+
+## Reading by section
+
+- 4–4ב: seven of the thirteen members are its majority. A member continues after three years until replaced, for less than six more months. Removal needs a ground and a hearing. Consultation with the chair is needed only for absence.
+- 5: votes count only at a meeting with a quorum. Abstentions are ignored. The chair may decide only after a second tie.
+- 7, 9: reports are due on fixed calendar days, and each transfer fifteen days after the due day, even if the report came early.
+- 8א: the station cap is cumulative over the three bands.
+- 8א1: broadcasts from 13:00 up to but excluding 19:00 are barred.
+- 8ג: the public share is marginal above NIS 2,600 million. The balance percentage of the highest band reached applies to the whole turnover.
+- 8ג(ג)(4): five percent is available only without prior use of the special allocation, from 3 August 2023 through 2 August 2028.
+- 10ב: a possible win equal to the order amount needs no coding. The issue threshold uses the possible win, and the payment check uses the actual win.
+- 9א, 9ב and 15 are historical. 8ב and 16 are repealed.
+- 11–14 record the Penal Law text of 1964 as this law changed it. Later penal law is not reconstructed.
+
+Not modelled: contents of delegated rules, the committee's qualitative duties, the choice of a member's substitute for a long incapacity (4א(ג)(2)), and support criteria under 9ב. Partial redemption under 10ב(ח) is handled only by one receipt per combination.
+
+## Questions for review
+
+1. Section 8ד(ב). Turnover is NIS 3,500 million and advertising NIS 60 million. Is the 70 million deducted from turnover before taking 1.75 percent, or from the result? The draft deducts it from turnover, so the spending is allowed. Deducting it from the result would make this branch almost never matter. Record: `marketing`.
+2. Section 8ג(ב)(3). Turnover is NIS 3,000 million. Must the balance be 23 percent of the whole turnover, or 20.9 and 23 percent on separate bands? The draft uses the whole turnover, because the proviso refers to the council's turnover. Record: `floors`.
+3. Section 4א(ב). A term ends and nobody is appointed. Does the six-month limit apply to the holdover, or only to a renewed term? The draft limits the holdover, and the member then leaves. Record: `council`.
+4. Section 4ב(ד). A member resigns, or leaves the ministry. Is a hearing needed first, since the subsection also refers to subsection (א)? The draft ends the office without one. Record: `council`.
+5. Section 10ב(ו)(1). A presenter's identity check has been done, but someone raises a doubt that is unresolved. Is payment barred at once? The draft leaves the answer open until the doubt is found to exist or not. Record: `identity`.

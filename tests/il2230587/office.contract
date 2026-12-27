@@ -1,0 +1,6 @@
+define case1()
+  under "An office holder without recuperation pay loses 471.40 from the July salary, by part of year" if חייב_להפחית(@יולי_נועה,@23570) and not חייב_להפחית(@יוני_נועה,@23570)
+define case2()
+  under "An office holder without recuperation pay loses 471.40 from the July salary, by part of year (2)" if חייב_להפחית(@הבראת_טל,@41800) and not חייב_להפחית(@יולי_טל,@41800) and not חייב_להפחית(@יולי_טל,@47140)
+define case3()
+  under "A cancelled updating duty still counts for the employer's payment if cancelled after 1 November 2024" if סכום_ההשתתפות(@הבראת_טל,@43800) and not חלה_חובת_עדכון(@כהונת_טל) and not בסיס_לשנת_2026(@כהונת_טל,@43800)

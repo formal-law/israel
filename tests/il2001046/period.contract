@@ -1,0 +1,6 @@
+define case1()
+  under "No charge under the first schedule for a document signed from 1 January 2006" if התוספת_בתוקף(@ישן)
+define case2()
+  under "No charge under the first schedule for a document signed from 1 January 2006 (2)" if not (התוספת_בתוקף(@חדש))
+define case3()
+  under "No charge under the first schedule for a document signed from 1 January 2006 (3)" if not (התוספת_בתוקף(@זר))

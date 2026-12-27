@@ -1,0 +1,4 @@
+define case1()
+  under "Comments on day sixty, and an interim statement when a year ends without a final report" if חובה_לצרף_הערות(@יפן,@תאונה) and not חובה_לצרף_הערות(@קנדה,@תאונה)
+define case2()
+  under "Comments on day sixty, and an interim statement when a year ends without a final report (2)" if not חסרה_הצהרת_ביניים(@תאונה,@20251231) and חסרה_הצהרת_ביניים(@תאונה,@20260101) and not חסרה_הצהרת_ביניים(@תאונה,@20260110)

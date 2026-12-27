@@ -1,0 +1,8 @@
+define case1()
+  under "A declared end of the emergency ends the wider route into the bar" if חבר_לשכה_מכוח_החוק(@נור,@19700101) and not חבר_לשכה_מכוח_החוק(@נור,@19800101)
+define case2()
+  under "A declared end of the emergency ends the wider route into the bar (2)" if חבר_לשכה_מכוח_החוק(@אמיר,@19800101) and not הוותק_הקודם_נחשב(@אמיר,@19800101)
+define case3()
+  under "Only the attorney general's consent opens an enemy status claim in a civil case" if אין_להיזקק_לטענה(@טענה1,@19700101) and not אין_להיזקק_לטענה(@טענה2,@19700101)
+define case4()
+  under "Notice within a year of 23 August 1968 secures a building permit" if זכאי_להיתר(@אמיר,@בניין1,@19690824) and not זכאי_להיתר(@אמיר,@בניין2,@19690824)

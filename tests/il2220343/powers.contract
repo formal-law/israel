@@ -1,0 +1,8 @@
+define case1()
+  under "Training for the head, and only listed powers for an investigator" if not רשאי_להפעיל(@ראשי,@סעיף_114א1,@תאונה,@20250101) and רשאי_להפעיל(@ראשי,@סעיף_111א,@תאונה,@20250101) and רשאי_להפעיל(@ראשי,@סעיף_114א1,@תאונה,@20250201)
+define case2()
+  under "Training for the head, and only listed powers for an investigator (2)" if not (רשאי_להפעיל(@חוקרת,@סעיף_114א1,@תאונה,@20250201))
+define case3()
+  under "Training for the head, and only listed powers for an investigator (3)" if across some record (רשאי_להפעיל(@חוקרת,@סעיף_111א,@תאונה,@20250201)) and across some record (not (רשאי_להפעיל(@חוקרת,@סעיף_111א,@תאונה,@20250201)))
+define case4()
+  under "Training for the head, and only listed powers for an investigator (4)" if רשאי_להפעיל(@חוקרת,@סעיף_111א,@תאונה,@20250201) or השלכות_משמעותיות_על_תפעול_השדה(@תאונה)

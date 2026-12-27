@@ -1,0 +1,8 @@
+define case1()
+  under "Five percent is a floor. An adult immigrant qualifies until twelve years have passed" if מתחת_לרף_המוגבלות(@יח1) and not מתחת_לרף_המוגבלות(@יח2) and not מתחת_לרף_המוגבלות(@יח3)
+define case2()
+  under "Five percent is a floor. An adult immigrant qualifies until twelve years have passed (2)" if across some record (חסר_ייצוג_הולם(@יח2,@אנשים_עם_מוגבלות)) and across some record (not (חסר_ייצוג_הולם(@יח2,@אנשים_עם_מוגבלות)))
+define case3()
+  under "Five percent is a floor. An adult immigrant qualifies until twelve years have passed (3)" if חסר_ייצוג_הולם(@יח2,@אנשים_עם_מוגבלות) or יש_ביטוי_הולם(@יח2,@אנשים_עם_מוגבלות)
+define case4()
+  under "Five percent is a floor. An adult immigrant qualifies until twelve years have passed (4)" if עולה_חדש(@דן,@20260228) and not עולה_חדש(@דן,@20260301) and not עולה_חדש(@רות,@20260228)

@@ -1,15 +1,38 @@
-First reading, [mirror](https://he.wikisource.org/w/index.php?oldid=2867564) CC BY-SA 4.0. [Official publication](https://fs.knesset.gov.il/25/law/25_lsr_4642867.pdf), passed 1 July and published 4 July 2024. No subsequent amendment or correction in the packet.
-Gazette pages checked: 1000–1013 §§1–14 including §12(1)–(32), browser text L7–617 and official PDF via web for §12 reporting clauses. No local PDF. Restored the incorporated Aviation Law amendment from the publication, normalizing bidirectional numbers, parentheses and English order.
+# Aviation Safety Investigation Authority Law, 2024
 
-Expected before drafting
-- A trained director may use §114(a)(1) but cannot delegate it to an ordinary investigator. Airport impact blocks §111(a) for that serious event only. The deputy route remains separate.
-- At 2250 kg a nonjet does not trigger mass notification. A heavier aircraft does. Missing propulsion stays open. An urgent preliminary report cannot wait thirty days.
-- The outgoing chief continues to term end. An investigation with a published final report falls outside transition. A recommendation received by another body does not start this body's clock.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-Assume publication-day commencement. Persons may hold several offices. Appointments identify instrument and term, and the deputy is paired with a director. The training test concerns exercise, while §8 delegation uses the office's legal powers. The alternative delegation routes are tested independently for the same person. §114(a) numbers use the ordinal power names and §114(b)(2)–(3) uses משנה_שתיים_ושלוש. The airport exception concerns the specific event and power.
+## Sources
 
-Each aircraft can recur across events. Maximum takeoff mass is a single kg value per aircraft. Investigations link to events and transition uses the investigation's stage at commencement. A report or recommendation is an identified version and each recipient has a separate elapsed clock. The Aviation Law director and investigation authority director are distinct offices. Date values use YYYYMMDD. Durations are elapsed days unless expressly identified as hours or years.
+- [Pinned consolidation](https://he.wikisource.org/w/index.php?oldid=2867564), CC BY-SA 4.0, and the [official publication](https://fs.knesset.gov.il/25/law/25_lsr_4642867.pdf), pp. 1000–1013: passed 1 July 2024, published 4 July 2024, §§1–14 including §12(1)–(32).
+- The text of the §12 amendments to the Air Navigation Law was restored from the publication, with bidirectional numbers normalized. No later amendment or correction was found.
+- The law has no commencement clause. Commencement on the day of publication, 4 July 2024, is assumed.
 
-This is the establishing statute only. §12 contains the complete amendment directions, not a consolidated Aviation Law snapshot. Its executable consequences rely on external findings under the surrounding Aviation Law, the Convention, membership, phase-specific duties, consultation, urgency, security review, qualifications and extensions. Renumbering and terminology changes are reflected in references. No procedural simulation or independent interpretation of unamended Aviation Law provisions.
+## How to supply records
 
-13 tests verified. Holding the receiving body constant in a temporary copy caused wrongBody to fail.
+- Dates are YYYYMMDD. `גורם` is a person, body, state or organization. Each event has one date and at most one investigation.
+- Offices, appointments, training, delegations, notices, transfers of documents and decisions are closed registers with a day. Qualifications, safety urgency, effect on airport operations and harm to security or privacy are open findings.
+- Supply the hours between the event (or the landing, if later) and the double notice as a number, since dates have no hours.
+- Maximum take-off mass is in whole kilograms. If it is missing, supply the finding on the relevant threshold (2,250 or 5,700) or the answer stays open.
+- States take part through a role: registry, operator, design, manufacture, or concerned under Annex 13.
+- For an investigation pending at commencement, state for each document whether its stage had already passed.
+
+## Reading by section
+
+- §§1–5 and 7: the Authority is independent; a binding instruction to it about an investigation is reported as a breach. Annex 13 applies except where Israel notified a difference.
+- §§6, 8 and 14(a): the director serves four years with one approved extension of four. The former chief investigator serves to the end of the existing term. Investigation powers under §114(a)(1)–(7) need training. An investigator can receive only the listed powers. Access control at an airport cannot be delegated where the event significantly affects the whole airport.
+- §§9–11: transactions need the director and the accountant, except in land. The budget item itself is not modelled.
+- §12(6) and (29): an involved person notifies orally and in writing; one who was prevented notifies in writing when the obstacle ends. Notice to both directors within 72 hours is separate.
+- §12(9)–(17): each document has a triggering day and a set of recipients, and the duty ends separately for each recipient on delivery. Thresholds are strict.
+- §12(19): each recipient of a recommendation has a separate clock of 45 or 90 days, and progress reports every six months.
+- §12(23)–(27): transfer of an investigation, investigation abroad, information from other states and the police objection.
+- §§12(31) and 13: regulations need the Authority's proposal or consultation.
+- Not modelled: the wider Air Navigation Law, the content of Annex 13, criminal penalties for silence, and the Authority's duty to answer comments on a draft within 60 days.
+
+## Questions for review
+
+1. §12(24), new §128ג(b): Israel is the state of the operator, and the state of registry refuses on day ten. The draft imposes no duty to investigate; silence for 30 days does (`abroad.facts`).
+2. §14(b): the investigation opened before commencement and the draft report was completed after it. The draft applies the new duty to send the draft report, but not the duty to announce the opening, whose stage had passed (`reports.facts`).
+3. §12(6), §106(b): a mechanic was unconscious for three days. Must the later notice be oral as well as written? The draft requires only writing (`notice.facts`).
+4. §8(b): whether an event has "significant implications" for the airport decides if an investigator may restrict access. Must the director decide this in advance? The draft leaves it open (`powers.facts`).
+5. §12(13): the thirty days for a preliminary report run from the event, even if the investigation opened later. The draft follows the text (`reports.facts`).

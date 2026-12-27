@@ -1,0 +1,6 @@
+define case1()
+  under "A publication needs both states' consent to that document" if אסור_לגלות(@הודעה1,@20250601) and not אסור_לגלות(@הודעה1,@20250602) and אסור_לגלות(@הודעה2,@20250602)
+define case2()
+  under "The body is released on request, and goods no longer needed leave again unless consumed" if חייבת_למסור(@קפריסין,@תקרית1,@הגופה,@20250602) and not חייבת_למסור(@קפריסין,@תקרית1,@הגופה,@20250601) and not אחראית_לחיפוש_והצלה(@קפריסין,@תקרית1)
+define case3()
+  under "The body is released on request, and goods no longer needed leave again unless consumed (2)" if חובה_לייצא_מחדש(@אוהלים,@20250602) and not חובה_לייצא_מחדש(@מזון,@20250602)

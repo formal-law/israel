@@ -1,0 +1,4 @@
+define case1()
+  under "Employees at commencement had to declare and to become citizens within a year" if כאילו_נתמנה(@דן,@19591018) and כמתפטר_במעבר(@רות,@19600302) and not כמתפטר_במעבר(@דן,@19600918)
+define case2()
+  under "Employees at commencement had to declare and to become citizens within a year (2)" if כמתפטר_במעבר(@גיל,@19600918) and not כמתפטר_במעבר(@גיל,@19600917)

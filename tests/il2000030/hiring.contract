@@ -1,0 +1,8 @@
+define case1()
+  under "Growth of one worker above the higher quota earns the first added worker an incentive but not the second" if זכאי_לתמריץ(@ק1,@200304) and סכום_התמריץ(@ק1,@200304,@600)
+define case2()
+  under "Growth of one worker above the higher quota earns the first added worker an incentive but not the second (2)" if not (זכאי_לתמריץ(@ק2,@200304))
+define case3()
+  under "Growth of one worker above the higher quota earns the first added worker an incentive but not the second (3)" if עובד_נוסף_בחודש(@ק2,@200304) and נקלט_בתקופה(@ק2) and not נקלט_במסלול_בלי_מכסה(@ק2)
+define case4()
+  under "Growth of one worker above the higher quota earns the first added worker an incentive but not the second (4)" if מעבר_למכסה(@ק1,@200304) and not מעבר_למכסה(@ק2,@200304)

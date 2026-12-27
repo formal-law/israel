@@ -1,0 +1,8 @@
+define case1()
+  under "A temporary assignment runs three months, extensions reach six, and special circumstances are needed beyond" if הטלה_זמנית_בתוקף(@פ1,@20260430) and not הטלה_זמנית_בתוקף(@פ1,@20260501)
+define case2()
+  under "A temporary assignment runs three months, extensions reach six, and special circumstances are needed beyond (2)" if הטלה_זמנית_בתוקף(@פ2,@20260501) and הטלה_זמנית_בתוקף(@פ2,@20260731)
+define case3()
+  under "A temporary assignment runs three months, extensions reach six, and special circumstances are needed beyond (3)" if across some record (הטלה_זמנית_בתוקף(@פ2,@20260801)) and across some record (not (הטלה_זמנית_בתוקף(@פ2,@20260801)))
+define case4()
+  under "A temporary assignment runs three months, extensions reach six, and special circumstances are needed beyond (4)" if הטלה_זמנית_בתוקף(@פ2,@20260801) or not מתקיימות_נסיבות_מיוחדות(@פ2,@20260801)

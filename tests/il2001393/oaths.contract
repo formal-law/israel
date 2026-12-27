@@ -1,0 +1,6 @@
+define case1()
+  under "A head of mission needs both oaths, for this appointment and before the right person" if מותר_למסור_כתב_מינוי(@מ1,@20260201) and not מותר_למסור_כתב_מינוי(@מ2,@20260201)
+define case2()
+  under "A head of mission needs both oaths, for this appointment and before the right person (2)" if מותר_למסור_כתב_מינוי(@מ3,@20230201) and not מותר_למסור_כתב_מינוי(@מ3,@20260201)
+define case3()
+  under "A head of mission needs both oaths, for this appointment and before the right person (3)" if not (מותר_למסור_כתב_מינוי(@מ1,@20260101))

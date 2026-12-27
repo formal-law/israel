@@ -1,9 +1,39 @@
-First reading. Expectations before drafting. A taxable instrument signed abroad needs an Israeli connection. No Schedule A charge on 1 January 2006. A 2005 residential lease is already outside item 2(a). An exemption prevails over conflicting classifications. A series requires at least eleven identical issues. An insurer needs the correct supervisor and a matching purchase confirmation. A different issuer's document cannot supply that confirmation. Missing facts stay open. Test day 30 against day 31 and a criminal proceeding against a civil one.
+# Stamp Duty on Documents Law 1961, first approximation
 
-Gazette pages checked: 2582 pp 1254, 1261 and 1264 §§5, 24–25 via cached text and rendered p1261 from https://fs.knesset.gov.il/20/law/20_lsr_348687.pdf . Enacted 3 August 2016, published 21 August. §25 concerns insurance and provident fund continuity including the incumbent, no independent amendment to this statute. Reused checked §24. Gazette pages checked: 334 p67 §§19–24 rendered from https://fs.knesset.gov.il/4/law/4_lsr_208890.PDF . Restored §23 from original. Current consolidation based on pinned Hebrew Wikisource https://he.wikisource.org/w/index.php?oldid=2935441 CC BY-SA 4.0 and local mirror. Preserved both item 13s in schedule B and the earlier rates of schedule A. Flattened table columns and removed editorial metadata. No claim to reconstruct all earlier rates or amendments.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-Gazette pages checked: rendered ק"ת 6362 pp336–337 §§1–3 https://olaw.org.il/takanot/takanot-6362.pdf and text of ק"ת 6449 p296 §§1–2 https://olaw.org.il/takanot/takanot-6449.pdf . The second order replaces 2008 with 2006, ending the first order’s temporary exclusions at commencement. A/B correspond respectively to reader IDs a1/a2.
+## Sources
 
-One written instrument, its transaction, registration or court proceeding, authorization or inspection act, issuing body, named certifier, payer and recipient remain distinct. Purchase approval is per investor and document. The percentage question concerns a slice of the same bonus share issue. A director and delegate are persons, a corporation issuing or investing is identified separately. An actor in the stamping rules may represent a legal person. Dates are YYYYMMDD. Alternative inputs on a single document (days delayed, signature dates or series size) are boundary probes for the indicated argument, never a chronological sequence. The fixture explicitly inventories the synthetic documents’ classifications, exemptions, certificates, issuer and stamps. Other inputs stay open including the disputed payment. Monetary amounts are as printed in the provision, with integral units in the fixture and no currency conversion. Duration units follow each article.
+[Pinned text](https://he.wikisource.org/w/index.php?oldid=2935441), CC BY-SA 4.0, checked against a local mirror. [S.H. 2582](https://fs.knesset.gov.il/20/law/20_lsr_348687.pdf) pp. 1254, 1261, 1264 §§5, 24–25, adopted 3 August and published 21 August 2016. It changes the supervisor's title from 1 November 2016. [S.H. 334](https://fs.knesset.gov.il/4/law/4_lsr_208890.PDF) p. 67 §§19–24, from which §23 was restored. [K.T. 6362](https://olaw.org.il/takanot/takanot-6362.pdf) pp. 336–337 §§1–3 and [K.T. 6449](https://olaw.org.il/takanot/takanot-6449.pdf) p. 296 §§1–2 end the first schedule for documents signed from 1 January 2006.
 
-Limits. Apply the consolidated historical schedule only to the appropriate vintage. No new charge from 2006. The 2016 office substitutions are tested on certification independently of historical liability. Ancillary exemptions with detailed historic institutional and transaction qualifications are grouped evidence inputs. Partial exemption and rate components must be combined externally, including value adjustments, special caps, mixed securities and replacement instruments. No independent reenactment of extinct rate versions, foreign exchange regulations, later currency reforms or general criminal law. The §10 cure depends on actual restamping and §11 on status at registration. Penal amounts follow the printed provisions. 14 tests passed. In a scratch mutation binding insurer purchase evidence to the other document failed wrongPurchase.
+Both items numbered 13 in the second schedule are kept. Table columns were flattened. Earlier versions of the rates are not reconstructed.
+
+## How to supply records
+
+* A matter is one subject of charge in one document. Under §5, separate subjects or considerations in one document are separate matters.
+* Each matter lists every schedule item it may fit. A separate finding says whether the item's conditions are met. A value includes a value stated in another document to which this one refers.
+* The day of signature controls the schedule. The latest day for stamping comes from the regulations and is recorded for each document.
+* Amounts are whole shekels. When a question asks for a tax amount, ask for the number of started units as well, so that both numbers belong to the record.
+* Late charges take the missing tax as a recorded amount. The minimum charges are in Israeli pounds and apply only if the tax is stated in pounds.
+* Deeds, copies, replacements and purchasers are linked to their own document.
+
+## Reading by section
+
+* **§§2, 21–24.** The law covers documents from 1 April 1961 with a connection to Israel, and also older ones that were not settled under the ordinance.
+* **First schedule.** Rates are kept as shekels for each ten thousand. Any part of a unit is a whole unit. Item 2 yields to every other item. Loans and home leases signed from 1 January 2005, and security for them, are excluded.
+* **§6.** Among special items the highest rate prevails.
+* **Second schedule.** Most exemptions are grouped by item number, and their detailed conditions form one finding. Bond series, institutional investors, bonus shares, restructuring, copies and privatization have their own rules. Four exemptions stop at the tax on a parallel document.
+* **§§10–11.** Stamping is tested on the day of filing or registration. Criminal proceedings are excepted.
+* **§§12–14.** Assessment needs the director or a person authorized for the subject. Late stamping cures the document from that day and leaves criminal liability in place.
+* **§§15–16.** The payer depends on the kind of document. Seized items may be held through the last day of the third month.
+* **§§17–18.** The money penalties remain in pounds as printed.
+
+Not covered as amounts: a value that becomes certain later under item 1(ג), an increase only in the value of security, and a replacement document with a higher consideration.
+
+## Questions for review
+
+1. **§6 and item 2.** A document is both a general agreement and a bearer bond of 250. Item 2 says it applies only when no other item does, while §6 selects the higher rate. The draft removes item 2 first. See `rates.facts`.
+2. **§14(א).** A document is submitted thirty days after the last day for stamping. The words “within 30 days” and “after 30 days” meet there. The draft charges one quarter through day thirty. See `late.facts`.
+3. **Item 5(ט).** A series is sold to one certified insurer and to one buyer without a proper certificate. The draft denies the exemption to the whole series. A reader may exempt the insurer's part. See `series.facts`.
+4. **Item 7(ב)(2).** A State guarantee that cannot be transferred pays one for each hundred, more than an ordinary guarantee at one for each 250. The draft follows the printed rate. It may be an error in the source.
+5. **Item 1(ה).** The security is worth less than the debt but nobody has satisfied the director of that. The draft charges the full debt until that finding is made.

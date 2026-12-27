@@ -1,0 +1,8 @@
+define case1()
+  under "A consenting ninety-day worker gives a face image only, a ninety-one-day extension adds two fingerprints" if נטילה_כדין(@נ_אנה,@תמונת_פנים)
+define case2()
+  under "A consenting ninety-day worker gives a face image only, a ninety-one-day extension adds two fingerprints (2)" if not (נטילה_כדין(@נ_אנה,@שתי_טביעות_אצבעות))
+define case3()
+  under "A consenting ninety-day worker gives a face image only, a ninety-one-day extension adds two fingerprints (3)" if across some record (נטילה_כדין(@נ_בוריס,@שתי_טביעות_אצבעות)) and across some record (not (נטילה_כדין(@נ_בוריס,@שתי_טביעות_אצבעות)))
+define case4()
+  under "A consenting ninety-day worker gives a face image only, a ninety-one-day extension adds two fingerprints (4)" if נטילה_כדין(@נ_בוריס,@שתי_טביעות_אצבעות) or not הסכים(@נ_בוריס)

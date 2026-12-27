@@ -1,0 +1,6 @@
+define case1()
+  under "Forty five days at home, ninety in a member state, each recipient separately" if not איחר_בהחלטה(@המלצה1,@מפעיל,@20250215) and איחר_בהחלטה(@המלצה1,@מפעיל,@20250216)
+define case2()
+  under "Forty five days at home, ninety in a member state, each recipient separately (2)" if not איחר_בהחלטה(@המלצה1,@יצרן_זר,@20250402) and not חייב_להחליט_בהמלצה(@המלצה1,@יצרן_זר,@20250401) and חייב_להחליט_בהמלצה(@המלצה1,@מפעיל,@20250402)
+define case3()
+  under "Forty five days at home, ninety in a member state, each recipient separately (3)" if not חייב_לעדכן_על_יישום(@המלצה1,@יצרן_זר,@20250930) and חייב_לעדכן_על_יישום(@המלצה1,@יצרן_זר,@20251001)

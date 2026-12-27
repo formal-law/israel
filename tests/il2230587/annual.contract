@@ -1,0 +1,8 @@
+define case1()
+  under "Average pay of exactly 6,150 halves the price even where the collective agreement applies" if בהפחתה_חלקית(@העסקת_רות) and not בהפחתה_חלקית(@העסקת_שרה)
+define case2()
+  under "Average pay of exactly 6,150 halves the price even where the collective agreement applies (2)" if חייב_להפחית(@שכר_אפריל,@20900) and סכום_ההשתתפות(@שכר_אפריל,@21900)
+define case3()
+  under "Average pay of exactly 6,150 halves the price even where the collective agreement applies (3)" if not חייב_להעביר_השתתפות(@שכר_אפריל,@20250630) and חייב_להעביר_השתתפות(@שכר_אפריל,@20250701)
+define case4()
+  under "Average pay of exactly 6,150 halves the price even where the collective agreement applies (4)" if not חייב_להפחית(@הבראת_שרה,@41800) and סכום_ההשתתפות(@הבראת_שרה,@41800)

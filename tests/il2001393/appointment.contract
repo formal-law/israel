@@ -1,0 +1,6 @@
+define case1()
+  under "Every condition belongs to one candidate and one post. A missing medical finding blocks only its own candidate" if מותר_למנות(@מ1,@20260301) and not מותר_למנות(@מ2,@20260301) and מותר_למנות(@מ3,@20260301)
+define case2()
+  under "Every condition belongs to one candidate and one post. A missing medical finding blocks only its own candidate (2)" if תנאי_חסר(@מ2,@20260301,@רפואי) and not תנאי_חסר(@מ2,@20260301,@מכרז)
+define case3()
+  under "Every condition belongs to one candidate and one post. A missing medical finding blocks only its own candidate (3)" if נתמנה_כדין(@מ1,@20260320) and not נתמנה_כדין(@מ1,@20260301) and not נתמנה_כדין(@מ3,@20260320)

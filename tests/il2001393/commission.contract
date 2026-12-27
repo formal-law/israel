@@ -1,0 +1,8 @@
+define case1()
+  under "The government can intervene through day sixty, for the future only" if הממשלה_רשאית_להתערב(@ה1,@20260302) and not הממשלה_רשאית_להתערב(@ה1,@20260303)
+define case2()
+  under "The government can intervene through day sixty, for the future only (2)" if הנציב_מבצע_את_ההחלטה(@ה1,@20260101) and not הנציב_מבצע_את_ההחלטה(@ה1,@20260304) and הנציב_מבצע_את_ההחלטה(@ה2,@20260304)
+define case3()
+  under "Subcommittee balance and two vacancies in the full commission" if הרכב_תקין(@הר1) and not הרכב_תקין(@הר2)
+define case4()
+  under "Subcommittee balance and two vacancies in the full commission (2)" if רשאית_לפעול_בחסר(@הר3) and not רשאית_לפעול_בחסר(@הר4)

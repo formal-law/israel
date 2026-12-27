@@ -1,0 +1,6 @@
+define case1()
+  under "A home lease signed in 2005 and its guarantee are outside the schedule. An earlier lease is inside" if פרט_חל(@דירה1,@הסכם_2א)
+define case2()
+  under "A home lease signed in 2005 and its guarantee are outside the schedule. An earlier lease is inside (2)" if not (פרט_חל(@דירה2,@הסכם_2א))
+define case3()
+  under "A home lease signed in 2005 and its guarantee are outside the schedule. An earlier lease is inside (3)" if not (פרט_חל(@בטוחה,@התחייבות_7א2))

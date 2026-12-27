@@ -1,0 +1,6 @@
+define case1()
+  under "The law starts with the second note, leaves out article 9 and ends six months after notice" if תוקף_של_חוק(@10,@20180730) and not תוקף_של_חוק(@9,@20180730) and not תוקף_של_חוק(@10,@20180729)
+define case2()
+  under "The law starts with the second note, leaves out article 9 and ends six months after notice (2)" if תוקף_של_חוק(@10,@20240714) and not תוקף_של_חוק(@10,@20240715) and שר_החוץ_חייב_לפרסם(@על_מועד_הסיום,@20240714)
+define case3()
+  under "Regulations need the Minister of Justice's consent" if across some record (התקנה_בסמכות(@תקנות1)) and across some record (not (התקנה_בסמכות(@תקנות1)))

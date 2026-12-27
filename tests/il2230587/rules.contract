@@ -1,0 +1,8 @@
+define case1()
+  under "A benefit in kind is priced by its value per day, between 418 and 471.40" if מחיר_יום_הבראה(@העסקת_אבי,@45000) and מחיר_יום_הבראה(@העסקת_חן,@47140)
+define case2()
+  under "Postponement, consultation and quarterly reports" if הוראת_דחייה_בטלה(@סעיף_א) and not הוראת_דחייה_בטלה(@סעיף_ב)
+define case3()
+  under "Postponement, consultation and quarterly reports (2)" if across some record (שר_האוצר_רשאי_להתקין(@תקנות1)) and across some record (not (שר_האוצר_רשאי_להתקין(@תקנות1)))
+define case4()
+  under "Postponement, consultation and quarterly reports (3)" if not חסר_דיווח(@סכומים_שנגבו,@20250701,@20250930) and חסר_דיווח(@סכומים_שנגבו,@20251001,@20260101) and חסר_דיווח(@הטבות_ותנאי_זכאות,@20250701,@20250930)

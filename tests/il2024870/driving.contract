@@ -1,0 +1,4 @@
+define case1()
+  under "Exactly three months abroad does not start a new driving year" if רשאי_לנהוג(@רישיון1,@דן,@קפריסין,@20250301) and not רישיון_מוכר(@רישיון1,@דן,@קפריסין,@20250302)
+define case2()
+  under "Exactly three months abroad does not start a new driving year (2)" if רישיון_מוכר(@רישיון2,@גל,@קפריסין,@20250302) and not רשאי_לנהוג(@רישיון2,@גל,@קפריסין,@20250302)

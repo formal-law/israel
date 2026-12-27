@@ -1,0 +1,8 @@
+define case1()
+  under "Six programmes double the base amount, and an overcharge is multiplied by the children present" if עיצום_קבוע(@תיק1,@45000) and not עיצום_קבוע(@תיק1,@1500)
+define case2()
+  under "Six programmes double the base amount, and an overcharge is multiplied by the children present (2)" if עיצום_קבוע(@תיק2,@18000) and not עיצום_קבוע(@תיק2,@9000)
+define case3()
+  under "Each day of a continuing breach adds a fiftieth, and a repeat within two years adds the whole sum" if תוספת_הימשכות(@תיק3,@60) and תוספת_חזרה(@תיק3,@3000)
+define case4()
+  under "Each day of a continuing breach adds a fiftieth, and a repeat within two years adds the whole sum (2)" if הפרה_חוזרת(@תיק3) and not הפרה_חוזרת(@תיק4)

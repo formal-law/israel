@@ -1,0 +1,8 @@
+define case1()
+  under "The first reduction also covers the instalments paid since January" if חייב_להפחית(@אפריל,@15712) and חייב_להפחית(@מאי,@3928) and not חייב_להפחית(@מרס,@3928)
+define case2()
+  under "The first reduction also covers the instalments paid since January (2)" if חלות_סמכויות_חוק_יסודות_התקציב(@אפריל) and not חלות_סמכויות_חוק_יסודות_התקציב(@מאי) and אסור_להשיב_לעובד(@אפריל)
+define case3()
+  under "Hours over full time never raise the price, and half time halves the pay test too" if across some record (מחיר_יום_הבראה(@העסקת_גל,@3928)) and across some record (not (מחיר_יום_הבראה(@העסקת_גל,@3928)))
+define case4()
+  under "Hours over full time never raise the price, and half time halves the pay test too (2)" if מחיר_יום_הבראה(@העסקת_גל,@3928) or המעסיק_יחיד_שלא_בעסק(@העסקת_גל)

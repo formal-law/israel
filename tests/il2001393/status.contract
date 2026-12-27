@@ -1,0 +1,6 @@
+define case1()
+  under "A permanent resident can fill an ordinary post but not one the government approves" if תנאי_מעמד(@מ1,@20260301) and not תנאי_מעמד(@מ2,@20260301)
+define case2()
+  under "A permanent resident can fill an ordinary post but not one the government approves (2)" if מותר_למנות(@מ1,@20260301) and not מותר_למנות(@מ2,@20260301)
+define case3()
+  under "A permanent resident can fill an ordinary post but not one the government approves (3)" if כמתפטר_בשל_מעמד(@רות,@20260401) and not כמתפטר_בשל_מעמד(@רות,@20260301) and not כמתפטר_בשל_מעמד(@דן,@20260401)

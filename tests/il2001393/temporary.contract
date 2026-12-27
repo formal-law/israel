@@ -1,0 +1,4 @@
+define case1()
+  under "Provisional work ends thirty days after the medical result. Whoever hired unlawfully repays the wages" if העסקה_זמנית_מותרת(@מ1,@20260303) and not העסקה_זמנית_מותרת(@מ1,@20260304)
+define case2()
+  under "Provisional work ends thirty days after the medical result. Whoever hired unlawfully repays the wages (2)" if חייב_להחזיר_שכר(@אבי,@מ2,@20260201) and not חייב_להחזיר_שכר(@אבי,@מ1,@20260201)

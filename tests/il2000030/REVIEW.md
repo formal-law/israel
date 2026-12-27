@@ -1,42 +1,40 @@
-First consolidated reading [revision 2934317](https://he.wikisource.org/w/index.php?oldid=2934317), CC BY-SA 4.0. [Original issue](https://olaw.org.il/laws/law-1850.pdf) and [Water Law amendment 27](https://fs.knesset.gov.il/20/law/20_lsr_369440.pdf). Latest event passed January 30 2017 and published February 13. Earlier enactment and intervening editions used to recover clauses, separate histories remain outstanding. Destination changes read at the parent act, not as current standalone destination statutes.
+# Emergency Economic Plan Law, 2002 (il2000030)
 
-SH 1850 pp428–430 §§1–6 rendered, OCR checked against print (notably §3 ends in 2003). SH 1892 pp493–494 §99(a)(1),(b) rendered. Deleted column C and both 2003 mentions in §5, effective July 1 2003, subject to §40(c)(1)–(3) of that act. Those transitional consequences kept separate from §5. Each person, legal provision, locality and year distinct. One previous statutory rate per person and provision. Residence in Sderot overrides the table within an otherwise qualifying case. §4's narrower definition of a benefit law is separate from its benefit definition. Test inclusivity June 30 vs July 1, third-period wage date, benefit 13 to 12 but Sderot 8, another provision lacks entitlement, and no current column for 2003. Missing evidence stays open.
-Mutation excluding June 30 failed c01dates. Period questions describe the amended text, §39 governs commencement. §5 previously eligible rate supplied per provision.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-SH 1850 pp 430–433 §7(1)–(12), original 16 June 2002, https://fs.knesset.gov.il/15/law/15_lsr_300504.pdf . Checked images PDF 3–6 including both tables. No later direct change identified in the supplied amendment map. Destination law history and effective dates in §39 separate.
-Expect 300 insured days sufficient for daily pay only, not transferable across claimants. Service of spouse counts, service by unrelated person does not. Exactly 28 days required despite shorter immigrant order. First two children use 85 hundredths through Dec 2003, 96 after if qualifying. Missing daily-pay evidence stays open.
-One snapshot per benefit date and family. Countable durations and rolling 540-day counts supplied per service and claimant/claim. New immigrant duration uses the special test. D rows interpreted as children 3,4,5,6,7+ in order. Points and percentages are integer hundredths. Y numeric items 1–10, total 11. Dash cells have no rate, 0.25 excluded from total. Rows 6,7 for employees only. Rates model components rather than payroll rounding or payment execution. Statutory cross-references depend on destination evidence. Open domains must include queried numeric values. Unknown test varies the qualifying date with daily pay known. Strict >28 mutation failed c07Threshold and c07Spouse.
+## Sources
 
-Gazette pages checked: SH 1850 pp434–436 §§8–10, SH 1882 p195 §51, 1892 pp493–494 §99(a)(2)–(5), 1997 p359 §12, 2061 p371 §§4–5, 2077 p54 §7 rendered from cached PDFs. Confirmed §170(ו) by enlargement. July 2002 to June 2003 inclusive for §9. Deleted §8 definition, retained §§9א and 10 independent periods. Prior §10(b1) old age deduction 1.5% from May 2005 until July 2006 repeal. 
-Expect cap removed on June 30 but restored outside temporary scope July 1. Surplus must match same person and company, strict five-times threshold. Old age 4%, then 1.5%, then exempt. Chapter X exempt in 2007. Derived benefit from reduced parent escapes duplicate reduction. Late grant reduction only past 12 months. Missing assessor confirmation unresolved.
+Consolidated reading: [Wikisource revision 2934317](https://he.wikisource.org/w/index.php?oldid=2934317), CC BY-SA 4.0. Original issue: [SH 1850](https://olaw.org.il/laws/law-1850.pdf) pp. 428–445 ([second copy](https://fs.knesset.gov.il/15/law/15_lsr_300504.pdf)). Amendments: [SH 1882](https://olaw.org.il/laws/law-1882.pdf) pp. 195–196 §51, SH 1892 pp. 391–393 §§9–13 and pp. 493–494 §99, SH 1997 p. 359 §12, SH 2061 p. 371 §§4–5, SH 2077 p. 54 §7, and [SH 2604](https://fs.knesset.gov.il/20/law/20_lsr_369440.pdf) p. 408 §§37–38 (passed 30 January 2017, published 13 February). An earlier author compared these pages. This pass worked from the consolidated text and the earlier rules.
 
-Dates are YYYYMMDD covered days. Read general commencement under SH 1882 §59, 1892 §109 and 2077 §53. Use entitlement date for grant window and delay regime. Old payment calculations remain subject to historical review. Model grant months and late threshold, not monetary arithmetic. Use cutover between reduced monthly amount through period end and original amount thereafter, 43 or 36 months less elapsed months for the remaining component. Assume one-level derived benefits for same beneficiary and day. A distribution identifier fixes one assessor decision. Synthetic negatives exclude competing recipients, alternative base benefits and unrelated exceptions for the tested observations. Substituting Gil as recipient broke c08other.
+The wording and amounts of §§23–24, repealed in 2017, come from the original issue. Other intervening versions were not reconstructed.
 
-SH 1850 pp436–440 §§11–19 (Bill 173299, PDF 9–13, rendered 9 and OCR) https://fs.knesset.gov.il/15/law/15_lsr_300504.pdf . Compared surviving candidate to SH 1882 pp195–196 §51(2)–(5) rendered https://olaw.org.il/laws/law-1882.pdf . Five definitions deleted, new sectors and benefit condition, income support exception, uniform sum and amended hiring windows.
-Expect claim at three months timely but not four. Payment on day 45 without interest, day 46 with interest. Cross-employer evidence does not carry. Income ceiling 500 inclusive. Thirty percent public funding excludes. Missing proof open.
-Claims bind employer, quarter, application and transfer. One hiring per worker/employer per snapshot. Dates YYYYMMDD, durations nonnegative, ordinal months start at one. Quarterly grouping, rolling counts including contractor workers excluding foreigners, statutory wage, rounded three percent threshold, transfer history, actual orders, court findings, indexation and interest amounts external. §15 gross monthly entitlement precedes offsets. §17 tests transfer timing conditional on a valid application and transfer, not underlying entitlement. Strict day 45 mutation failed c11Pay.
+## How to supply records
 
-Gazette pages checked: SH 1850 pp440–441 §§20–25 rendered from Bill 173299 pages 13–14. SH 2604 p408 §§37–38 rendered from Bill 575299 PDF p16. Both levies repealed together, despite different mirror annotations. Earlier text for historical rules follows.
+- Dates are YYYYMMDD and months YYYYMM. A benefit or contribution is judged by the day it covers, not the day it is paid.
+- Name separately each benefit, service period, unemployment claim, employment, incentive claim and water supply.
+- Record a measured number once. If it was not measured, leave it out and use the matching finding. That finding is ignored once a number exists.
+- List every rate, amount, day or month you ask about as a value of its type, even if no fact mentions it.
+- Child points are hundredths of a point. Deductions are hundredths of a percent. Water tariffs are thousandths of a shekel and levies hundredths of an agora.
+- For the previous period give the total of the three monthly headcounts, not their average.
 
-23. על אף האמור בתקנה 2 לתקנות המים (היטלי הפקה), התש"ס-2000, החל ביום כ"א בתמוז התשס"ב (1 ביולי 2002), מפיקי מים שפירים מכל האקוויפרים לצריכה ביתית ולתעשיה ישלמו היטל הפקה של 62 אגורות למ"ק.
+## Reading by section
 
-24. החל ביום כ"א בתמוז התשס"ב (1 ביולי 2002), מפיקי מים שפירים ממקורות מים עיליים לצריכה ביתית ולתעשיה ישלמו היטל הפקה של 49.35 אגורות למ"ק.
+- §§1–6: the reduced rate follows the same person's earlier rate for the same provision, in 2002 only. Sderot residents get 8% if they already had a benefit. A rate missing from column A is reported and not converted.
+- §7: service of a spouse or child can raise the child points. The new unemployment rules follow the determining date of each claim.
+- §§8–9: caps are lifted from July 2002 through June 2003.
+- §10: old age moves from 4% to 1.5% in May 2005 and to nothing in July 2006. Nursing benefits are exempt from 2007. A benefit derived from a reduced one is not reduced again.
+- §§13–19: the growth quota is the higher of the average plus one and the average plus 3%. Each added worker has a place in the monthly growth. The duty to pay starts with a timely claim and lasts until transfer, and interest starts on day 46.
+- §§21–25: the tariffs stop on 1 June 2003 or at an earlier change. The levies stop on 30 April 2017.
+- §§26–30: a rise above 5% ends the frozen amount from that January. The later amount is not calculated. The royalty duty survives a missed 1 July and ends when the full sum is paid.
+- §§31–38: new loan amounts depend on each buyer's contract or loan request. Section 60A starts in two stages.
+- §39: special commencement dates are applied where they belong. Anything else starts on 1 July 2002 unless a record says another date was set.
 
-Expect Eilat domestic eighth unit 2.45 and ninth 3.60. Different delivery cannot supply the discount. Missing location unresolved. Original aquifer clause names 62 agorot through April 29 2017, neither levy April 30. §25 update base excludes §24 and ends on relevant replacement.
+The amended laws themselves are not restated. Index amounts, interest, rounding of payments and the grant formula are left to calculation outside these rules.
 
-One supply identifies a source, customer unit, purpose and billing period. Use marginal cubic metre ordinal (per dunam and year in public gardens), not total consumption. Tariff units are thousandths of NIS/m³, levy units hundredths of an agora/m³. Use general rate where Eilat column is blank. External classifications for listed residual uses and subsequent Water Law changes. Original amounts are not present-day invoices. In 13 tests substitution of producer broke c20producer.
+## Questions for review
 
-SH 1892 pp391–393 §§9–13 rendered from volume pages 7–9. Independent overrides from June 1 2003 cut off the earlier base calculations. The original levy query tracks wording until formal repeal and is not a net charge. Later rates belong to the overriding act.
-
-SH 1850 pp.441–442 original §§26–30 and SH 1892 p.494 §99(a)(6)–(9), compared with rendered images and the pinned consolidation. Section 30 ends on p.442. The July commencement in §99(b) concerns §5. Consolidation replaces the 2003 endpoint, inserts §§27א and 29א, and adds benefits to §28.
-Expect a 5% CPI change to leave the freeze intact, 6% to yield one percentage point, June 2003 to include benefits, no cross-beneficiary entitlement, and July 1 to count as timely only in the year owed.
-
-A benefit links a recipient and underlying payment under the same enumerated statute. Year and MMDD identify each assessment. Assume one annual CPI movement in basis points, and a single full transfer per obligation. Section 28 maintains separate deemed updates. No derivation of the underlying index publications, rounding or compounding of past exceptional uplifts. Excluding July 1 failed c26_transfer. Five tests passed.
-
-Gazette pages checked: SH 1850 pp443–445, PDF 16–18, §§31–38 including magnified §38. No later direct edits identified. Expect a borrower signing July 1 2002 to use new figures, June 30 and other borrower fail. Missing homelessness stays open. Discharge exactly June 1 outside freeze. §60א(ז) effective a year before (ח). Deficit target cut of 0.5 points inclusive.
-
-Deficit bounds in basis points read as permissible range of ceilings, with separate year-on-year test through 1%. Housing route externally classified per buyer and home, no automatic loan approval. §36 says commencement of service, §37 discharge. Monthly bases YYYYMM from January 2004 mean the additional CPI component, retaining the earlier increase, not independent recalculation. Preserve printed §36 reference to (1). No monetary CPI calculation. Substituting Dani as signer failed c31other and c31unknown.
-
-Gazette pages checked: SH 1850 p445 §39 rendered PDF p18, all seven paragraphs. §39(f) still points to deleted §8 definition. Use §9's express substituted range in SH 1892 §99(a)(2)–(3) as current reading. Do not rewrite the dangling reference in the statute. Test June 30 against July 1 2002, last day of June 2003 and a different buyer's contract. Missing override evidence stays unresolved.
-
-A payment can cover several days. Date refers to covered day, not issue date. Use YYYYMMDD inclusive and bind buyer to dwelling and either transaction on the same day. Priority of special commencement is external to the default query. These tests address temporal scope separately from merits. Substituting the other buyer broke c39buyer among 10 checks.
+1. §39(f) still refers to the definition in §8, which was deleted. Is July 2002 through June 2003, as set in §9, the right period?
+2. §13: does "rounded up" apply to the whole quota or only to the 3% added to the average? The rules round the whole quota. This matters when the average is not a whole number.
+3. §5: what happens to an earlier rate that column A does not list?
+4. §17: is a late claim lost completely? The rules create no duty to pay it.
+5. §31: is the range a ceiling that the government may choose within, with a separate test for the yearly cut of half a percent?

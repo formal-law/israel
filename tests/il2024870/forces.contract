@@ -1,0 +1,8 @@
+define case1()
+  under "Details sent fifteen days before arrival are in time, fourteen are not" if הודעה_מוקדמת_כנדרש(@תרגיל1) and not הודעה_מוקדמת_כנדרש(@תרגיל2)
+define case2()
+  under "Arms only for military personnel, and a resident of the host is not accompanying staff" if רשאי_לשאת_נשק(@דן,@רובה,@תרגיל1,@20250610) and not רשאי_לשאת_נשק(@רות,@רובה,@תרגיל1,@20250610) and not רשאי_לשאת_נשק(@דן,@רובה,@תרגיל1,@20250517)
+define case3()
+  under "Arms only for military personnel, and a resident of the host is not accompanying staff (2)" if סגל_השולחת(@רות,@תרגיל1,@ישראל,@קפריסין) and not סגל_השולחת(@ניקוס,@תרגיל1,@ישראל,@קפריסין)
+define case4()
+  under "Removal becomes a duty only after the request is confirmed" if not השולחת_חייבת_לסלק(@דן,@תרגיל1,@20250603) and השולחת_חייבת_לסלק(@דן,@תרגיל1,@20250604) and not השולחת_חייבת_לסלק(@דן,@תרגיל1,@20250606)
