@@ -14,11 +14,13 @@
     "cp12",
     "joinedService",
     "joinedTerm",
-    "joinedCall"
+    "joinedCall",
+    "joinedPrice"
   ],
   "assemblies": {
     "cp01": {
       "books": [
+        "cp01-deps.law",
         "cp01.law"
       ],
       "record": "cp01.cases.law",
@@ -26,6 +28,7 @@
     },
     "cp02": {
       "books": [
+        "cp02-deps.law",
         "cp02.law"
       ],
       "record": "cp02.cases.law",
@@ -33,6 +36,7 @@
     },
     "cp03": {
       "books": [
+        "cp03-deps.law",
         "cp03.law"
       ],
       "record": "cp03.cases.law",
@@ -40,6 +44,7 @@
     },
     "cp04": {
       "books": [
+        "cp04-deps.law",
         "cp04.law"
       ],
       "record": "cp04.cases.law",
@@ -47,6 +52,7 @@
     },
     "cp05": {
       "books": [
+        "cp05-deps.law",
         "cp05.law"
       ],
       "record": "cp05.cases.law",
@@ -61,6 +67,7 @@
     },
     "cp07": {
       "books": [
+        "cp07-deps.law",
         "cp07.law"
       ],
       "record": "cp07.cases.law",
@@ -124,6 +131,14 @@
       ],
       "record": "joinedCall.cases.law",
       "contract": "joinedCall.contract"
+    },
+    "joinedPrice": {
+      "books": [
+        "joinedPrice-deps.law",
+        "joinedPrice.law"
+      ],
+      "record": "joinedPrice.cases.law",
+      "contract": "joinedPrice.contract"
     }
   }
 }

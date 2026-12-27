@@ -1,0 +1,20 @@
+## A demand deposit becomes dormant after ten months and needs investment two months later
+כן בנקאי(A)
+כן בעל_פיקדון(Lee,A,Call)
+כן לפי_דרישה(A,Call)
+כן התקבלה_הוראה(Lee,A,Call,20250601)
+כן יתרת_פיקדון(A,Call,101)
+כן השקיע_לזכותו_כקבוע(Lee,A,Call,20260602)
+? no: ניסיון_קשר(@Lee,@A,@Call,@20260331)
+? yes: ניסיון_קשר(@Lee,@A,@Call,@20260401) and ניסיון_קשר(@Lee,@A,@Call,@20260531)
+? no: חובת_השקעה(@Lee,@A,@Call,@20260531)
+? yes: חובת_השקעה(@Lee,@A,@Call,@20260601)
+? no: חובת_השקעה(@Lee,@A,@Call,@20260602)
+
+## A later instruction from this owner restarts only this deposit
+כן בעל_פיקדון(Lee,A,Other)
+כן לפי_דרישה(A,Other)
+כן התקבלה_הוראה(Lee,A,Other,20250601)
+כן התקבלה_הוראה(Lee,A,Other,20260331)
+כן יתרת_פיקדון(A,Other,101)
+? no: ללא_תנועה(@Lee,@A,@Other,@20260601)

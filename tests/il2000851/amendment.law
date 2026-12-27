@@ -1,0 +1,51 @@
+# Written by tools/cases.py from amendment.facts. Change that file.
+סוג אדם = Home, Trade
+סוג אסיפה = אין
+סוג הודעה = אין
+סוג הצבעה = אין
+סוג ועדת_מינוי = אין
+סוג מושב = אין
+סוג מינוי_דירקטור = אין
+סוג מנגנון = אין
+סוג מניין = 0
+סוג מספר_יום = 46022, 46111, 46112
+סוג מספרי = 0
+סוג פריט = Name, Line, Claim
+סוג קולות = 0
+סוג שנה = 2025, 2026
+סוג שעה = 0
+סוג תאגיד = A
+סוג תאריך = 20251231, 20260330, 20260331
+
+# לוח השנה
+כן מספרו_בלוח(20251231,46022)
+כן מספרו_בלוח(20260330,46111)
+כן מספרו_בלוח(20260331,46112)
+
+# The specialized bank loses the naming exception while the ordinary bank retains it
+כן בנק_למשכנתאות(Home)
+לא בנק_או_בנק_חוץ(Home)
+כן בנק_או_בנק_חוץ(Trade)
+כן שם_כולל_בנק_או_נגזרת(Home,Name)
+כן שם_כולל_בנק_או_נגזרת(Trade,Name)
+לא הסכמת_נגיד_לשם(Home,Name,20260330)
+לא הסכמת_נגיד_לשם(Home,Name,20260331)
+כן השתמש_בשם(Home,Name,20260331)
+
+# A pre-existing credit line and serious risk without a reasonable recovery forecast
+כן בנקאי(A)
+כן ניתן_אשראי_יציבות(A,Line,20260330)
+כן שעבוד_כערובה_לבנק_ישראל(A,Line)
+לא שעבוד_כספים_או_ניירות_או_זכות_בהם_או_חשבון_ניירות(A,Line)
+כן חשש_ממשי(A)
+לא צפי_סביר_להתאוששות(A)
+לא אינו_יכול_לשלם(A)
+לא אי_השבת_נכס_עקב_סטייה(A)
+לא סיכון_ניהולי_מצד_מנהלים(A)
+כן דחיפות_לטובת_הציבור(A,Line)
+כן ייעוץ_מפקח(A,Line)
+
+# Old insolvency wording is unavailable but earlier presentation can start the new clock
+כן נושה_או_בעל_מניה_מבקש(Home,A,Claim)
+לא נאמן_אגח_מבקש(Home,A,Claim)
+כן מסר_בקשה_לנגיד(Home,A,Claim,20251231)

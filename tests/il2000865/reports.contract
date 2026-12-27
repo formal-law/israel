@@ -1,0 +1,8 @@
+define case1()
+  under "The grower and dealer each report a weighed but undelivered lot" if נותר_דיווח(@דן,@א,@יבול,@20061120) and נותר_דיווח(@דן,@א,@יבול,@20061126) and not נותר_דיווח(@דן,@א,@יבול,@20061220)
+define case2()
+  under "The grower and dealer each report a weighed but undelivered lot (2)" if נותר_דיווח(@רות,@א,@יבול,@20061220) and not נותר_דיווח(@רות,@א,@יבול,@20061221) and not נותר_דיווח(@גל,@א,@יבול,@20061126)
+define case3()
+  under "The grower and dealer each report a weighed but undelivered lot (3)" if דיווח_תוך_שלושים(@דן,@א,@יבול,@20061220) and not דיווח_תוך_שלושים(@רות,@א,@יבול,@20061221)
+define case4()
+  under "Surrender to the excise officer has its own stated date" if נותר_להחזיר_היתר(@א,@20061123) and נותר_להחזיר_היתר(@א,@20061125) and not נותר_להחזיר_היתר(@א,@20061126)

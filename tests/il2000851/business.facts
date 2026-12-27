@@ -1,0 +1,30 @@
+## A stoppage postpones performance without turning indexation into interest
+כן בנקאי(A)
+כן שביתה_משבשת_ניהול_כאן_או_באחר(A)
+כן האטה_או_הפרעה_מאורגנת(A,Cheque)
+כן שירות_כלול(A,Cheque)
+כן רשומות_וארבעה_יומונים(A,Cheque)
+כן מועד_בתקופת_הפסקה_עד_ביטול(A,Cheque)
+כן הסכם(A,Cheque)
+כן צמוד_ערך(A,Cheque)
+לא ריבית_לפני_ההפסקה(A,Cheque)
+כן שיק_או_הוראה_כתובה_לפני_הפסקה(A,Cheque)
+כן ימי_עסקים_מביטול_עד_תשלום(A,Cheque,3)
+כן ימי_עסקים_מביטול_עד_תשלום(A,Cheque,4)
+? yes: הצמדה_כמוסכם(@A,@Cheque) and נפרע_במועד(@A,@Cheque,@3)
+? no: ריבית_בשיעור_הקודם(@A,@Cheque) or נפרע_במועד(@A,@Cheque,@4)
+
+## A brokered bill remains covered through its anniversary
+כן תיווך_לקונה(Dana,A,Bill)
+לא שטר_מדינה_סוכנות_או_מוסד_נקוב(Bill)
+לא העברה_רצונית_מהקונה(Dana,Bill)
+לא הסכם_סותר(Dana,A,Bill)
+כן פירעון_השטר(Bill,20260401)
+? yes: ערבות_שטר(@Dana,@A,@Bill,@20270401)
+? no: ערבות_שטר(@Dana,@A,@Bill,@20270402)
+
+## A branch fee paid after its due date leaves no later daily fine
+כן מועד_אגרת_סניף(A,Branch,20260401)
+כן שילם_אגרה(A,Branch,20270402)
+? yes: אגרה_לאוצר(@A,@Branch,@20260401) and קנס_חמש_מאות_ליום(@A,@Branch,@20270401)
+? no: קנס_חמש_מאות_ליום(@A,@Branch,@20270402)

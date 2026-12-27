@@ -1,0 +1,4 @@
+define case1()
+  under "Cancellation after 90 days still covers a later maturity for another 30 days" if ביטול_ערבות(@A,@Guarantee,@20260701) and תביעה_לפי_ערבות(@A,@Guarantee,@Debt,@20260804)
+define case2()
+  under "Cancellation after 90 days still covers a later maturity for another 30 days (2)" if not (תביעה_לפי_ערבות(@A,@Guarantee,@Debt,@20260805))

@@ -1,0 +1,49 @@
+# Written by tools/cases.py from tenure.facts. Change that file.
+סוג אדם = Dana, Yael
+סוג אסיפה = אין
+סוג הודעה = אין
+סוג הצבעה = אין
+סוג ועדת_מינוי = אין
+סוג מושב = אין
+סוג מינוי_דירקטור = אין
+סוג מנגנון = אין
+סוג מניין = 0
+סוג מספר_יום = 46204, 46205
+סוג מספרי = 36, 72, 73, 1, 3, 2
+סוג פריט = Last, Extra
+סוג קולות = 0
+סוג שנה = 2026
+סוג שעה = 0
+סוג תאגיד = A
+סוג תאריך = 20260701, 20260702
+
+# לוח השנה
+כן מספרו_בלוח(20260701,46204)
+כן מספרו_בלוח(20260702,46205)
+
+# Section 11E uses different external director tests for ordinary and continued service
+כן בנקאי(A)
+כן כל_המחזיקים_פטורים(A)
+לא חיצוני_לפי_רישוי(Dana,A)
+כן חודשי_כהונה(Dana,A,Last,36)
+כן חודשים_קודמים_במצטבר(Dana,A,Last,72)
+כן חודשי_כהונה(Dana,A,Extra,36)
+כן חודשים_קודמים_במצטבר(Dana,A,Extra,73)
+כן כיהן_ערב_המעבר(Dana,A,Extra)
+כן לפני_סיום_האסיפה_השנתית_הקרובה(Dana,A,Extra,20260701)
+לא לפני_סיום_האסיפה_השנתית_הקרובה(Dana,A,Extra,20260702)
+כן חיצוני_לפי_חברות(Dana,A)
+כן חסר_או_הרכב_פגום_עדיין(A)
+כן סיום_כהונה_מזוהה(Dana,A,Last,1)
+כן אישור_מפקח_להמשך_כהונה(Dana,A,Last,1)
+
+# Continuation permission alone is insufficient for notice and the section 35A consequence
+לא חיצוני_לפי_חברות(Yael,A)
+כן סיום_כהונה_מזוהה(Yael,A,Last,1)
+כן אישור_מפקח_להמשך_כהונה(Yael,A,Last,1)
+כן החליט_להמשיך(Yael,A,Last,1)
+כן סיום_כהונה_מזוהה(Yael,A,Extra,1)
+כן אישור_מפקח_להמשך_כהונה(Yael,A,Extra,1)
+
+# The notice duty remains pending into the next month
+כן הודיע_לבנק_על_המשך(Yael,A,Last,3)

@@ -1,0 +1,8 @@
+define case1()
+  under "A coalition has exactly 250 basis points at dispatch but one member slips to 100" if קבוצה_מציעה(@A,@Joint)
+define case2()
+  under "A coalition has exactly 250 basis points at dispatch but one member slips to 100 (2)" if not (העלאת_הצעה(@A,@Joint))
+define case3()
+  under "A single holder has to exceed 250 at both times" if העלאת_הצעה(@A,@Solo)
+define case4()
+  under "A single holder has to exceed 250 at both times (2)" if not (קבוצה_מציעה(@A,@Solo))

@@ -1,0 +1,58 @@
+# Written by tools/cases.py from rotation.facts. Change that file.
+סוג אדם = Lee, Ron, Tal, Gil, Dan
+סוג אסיפה = Meeting, Later, Odd
+סוג הודעה = אין
+סוג הצבעה = אין
+סוג ועדת_מינוי = אין
+סוג מושב = אין
+סוג מינוי_דירקטור = אין
+סוג מנגנון = אין
+סוג מניין = 0
+סוג מספר_יום = 45292
+סוג מספרי = 108, 72, 36
+סוג פריט = אין
+סוג קולות = 0
+סוג שנה = 2024
+סוג שעה = 0
+סוג תאגיד = A
+סוג תאריך = 20240101
+
+# לוח השנה
+כן מספרו_בלוח(20240101,45292)
+
+# Three of four have reached term limits and two tie for second longest service
+כן בנקאי(A)
+כן כל_המחזיקים_פטורים(A)
+כן כיהן_לאחר_השנתית(Lee,A,Meeting)
+כן כיהן_לאחר_השנתית(Ron,A,Meeting)
+כן כיהן_לאחר_השנתית(Tal,A,Meeting)
+כן כיהן_לאחר_השנתית(Gil,A,Meeting)
+כן הוחלף_בכינוס(Lee,A,Meeting)
+כן הוחלף_בכינוס(Ron,A,Meeting)
+כן הוחלף_בכינוס(Tal,A,Meeting)
+כן נדרש_לפרוש_בשל_מגבלת_כהונה(Lee,A,Meeting)
+כן נדרש_לפרוש_בשל_מגבלת_כהונה(Ron,A,Meeting)
+כן נדרש_לפרוש_בשל_מגבלת_כהונה(Tal,A,Meeting)
+כן ותק_לפרישה(Lee,A,Meeting,108)
+כן ותק_לפרישה(Ron,A,Meeting,72)
+כן ותק_לפרישה(Tal,A,Meeting,72)
+כן נבחר_לפרישה_בשוויון(Ron,A,Meeting)
+לא נבחר_לפרישה_בשוויון(Tal,A,Meeting)
+
+# Replacing precisely half of the directors does not require approval
+כן כיהן_לאחר_השנתית(Ron,A,Later)
+כן כיהן_לאחר_השנתית(Tal,A,Later)
+כן הוחלף_בכינוס(Ron,A,Later)
+
+# Five starting directors and three expiring terms leave the third longest for the next annual meeting
+כן כיהן_לאחר_השנתית(Lee,A,Odd)
+כן כיהן_לאחר_השנתית(Tal,A,Odd)
+כן כיהן_לאחר_השנתית(Ron,A,Odd)
+כן כיהן_לאחר_השנתית(Gil,A,Odd)
+כן כיהן_לאחר_השנתית(Dan,A,Odd)
+כן נדרש_לפרוש_בשל_מגבלת_כהונה(Lee,A,Odd)
+כן נדרש_לפרוש_בשל_מגבלת_כהונה(Tal,A,Odd)
+כן נדרש_לפרוש_בשל_מגבלת_כהונה(Ron,A,Odd)
+כן ותק_לפרישה(Lee,A,Odd,108)
+כן ותק_לפרישה(Tal,A,Odd,72)
+כן ותק_לפרישה(Ron,A,Odd,36)

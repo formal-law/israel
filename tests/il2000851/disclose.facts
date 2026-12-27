@@ -1,0 +1,19 @@
+## The supervisory exception follows the sender, document and authorized recipient
+כן מפקח_בעל_הידיעה(Supervisor,Doc)
+לא מפקח_בעל_הידיעה(Clerk,Doc)
+כן חומר_פקודה_או_רישוי(Clerk,Doc)
+כן מקור_פקודה_שהוא_מסמך(Clerk,Doc)
+לא התקבל_מהתאגיד(Clerk,A,Doc)
+כן עובד_בנק_ישראל_או_רשות_מנויה(Authority)
+כן צורך_בתפקיד(Authority,Doc)
+כן גילוי(Clerk,Authority,Doc)
+? yes: מסירה_בישראל(@Supervisor,@Authority,@Doc)
+? no: מסירה_בישראל(@Clerk,@Authority,@Doc)
+? yes: שנה_או_עשרת_אלפים(@Clerk,@Authority,@Doc)
+
+## Disclosure onward is forbidden independently of a committee confidence
+כן התקבל_במסירה_בישראל(Authority,Doc)
+לא חומר_פקודה_או_רישוי(Authority,Doc)
+לא מידע_ועדה_או_משנה(Authority,Doc)
+כן גילוי(Authority,Clerk,Doc)
+? yes: איסור_העברה_הלאה(@Authority,@Clerk,@Doc) and שנה_או_עשרת_אלפים(@Authority,@Clerk,@Doc)

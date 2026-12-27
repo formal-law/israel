@@ -1,0 +1,54 @@
+# Written by tools/cases.py from officer.facts. Change that file.
+סוג אדם = Dana
+סוג אסיפה = אין
+סוג הודעה = אין
+סוג הצבעה = אין
+סוג ועדת_מינוי = אין
+סוג מושב = אין
+סוג מינוי_דירקטור = אין
+סוג מנגנון = אין
+סוג מניין = 0
+סוג מספר_יום = 46113, 46172, 46173
+סוג מספרי = 101, 100
+סוג פריט = Chair, Audit, Loss, Equal, Unknown
+סוג קולות = 0
+סוג שנה = 2026
+סוג שעה = 0
+סוג תאגיד = A
+סוג תאריך = 20260401, 20260530, 20260531
+
+# לוח השנה
+כן מספרו_בלוח(20260401,46113)
+כן מספרו_בלוח(20260530,46172)
+כן מספרו_בלוח(20260531,46173)
+
+# The notice for one office and consent to another cannot be combined
+כן בנקאי(A)
+כן דירקטור_או_יושב_ראש(A,Chair)
+כן מנכל_מבקר_או_יועץ_משפטי(A,Audit)
+כן נמסרה_הודעת_מינוי(Dana,A,Chair,20260401)
+כן נמסרה_הודעת_מינוי(Dana,A,Audit,20260401)
+כן הסכים_למינוי(Dana,A,Audit,20260530)
+
+# A director may continue in a sale but cannot rely on that to accept a new appointment
+כן פיננסי_משמעותי(A)
+כן שולט_או_קשור_לשולט_בריאלי_משמעותי(Dana)
+כן אישור_המשך_במכירה(Dana,A)
+
+# A misappropriation report must reach both recipients and exceed the threshold
+כן עובד_או_נושא_משרה(Dana,A)
+כן חשש_סביר_ידוע_למעילה_בנכסים_מנויים(Dana,A,Loss)
+כן סכום(Loss,101)
+כן סף_מפקח(Loss,100)
+כן נודע_חשש(A,Loss,20260401)
+כן דווח_למבקר_הפנימי(A,Loss,20260530)
+כן נמסר_דיווח_למפקח_כנדרש(A,Loss,20260531)
+
+# Equality fails the strict amount test and a missing threshold leaves the answer open
+כן חשש_סביר_ידוע_למעילה_בנכסים_מנויים(Dana,A,Equal)
+כן סכום(Equal,100)
+כן סף_מפקח(Equal,100)
+כן נודע_חשש(A,Equal,20260401)
+כן חשש_סביר_ידוע_למעילה_בנכסים_מנויים(Dana,A,Unknown)
+כן סכום(Unknown,100)
+כן נודע_חשש(A,Unknown,20260401)

@@ -1,0 +1,20 @@
+## A repeat targets the same addressee and same provision within two years
+כן בנקאי(A)
+כן יסוד_להפרת_הוראת_תיקון_מפקח(A,New)
+כן זהות_התאגיד_המפר(A,A,New)
+כן אירוע_הפרה(A,New,20280601)
+כן הפרת_הוראה_מסוימת(A,New,Order)
+כן אירוע_הפרה(A,Prior,20260601)
+כן הפרת_הוראה_מסוימת(A,Prior,Order)
+כן הוטל_עיצום(A,Prior,20260701)
+כן הפרה_נמשכת(A,New,20280602)
+? yes: בסיס_עיצום(@A,@New,@1000000) and תוספת_חוזרת(@A,@New,@500000)
+? yes: תוספת_יומית(@A,@New,@20280602,@20000)
+? no: תוספת_יומית(@A,@New,@20280601,@20000) or הפרה_קודמת(@A,@Prior,@20280602)
+
+## The director incurs a different base and an earlier sanction against A does not follow her
+כן יסוד_להפרת_כללי_ללא_גרעין(Lee,A,Office)
+כן אירוע_הפרה(Lee,Office,20280601)
+כן הפרת_הוראה_מסוימת(Lee,Office,Order)
+? yes: בסיס_עיצום(@Lee,@Office,@60000)
+? no: תוספת_חוזרת(@Lee,@Office,@30000)

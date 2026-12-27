@@ -1,0 +1,37 @@
+# Written by tools/cases.py from disclose.facts. Change that file.
+סוג אדם = Supervisor, Clerk, Authority
+סוג אסיפה = אין
+סוג הודעה = אין
+סוג הצבעה = אין
+סוג ועדת_מינוי = אין
+סוג מושב = אין
+סוג מינוי_דירקטור = אין
+סוג מנגנון = אין
+סוג מניין = 0
+סוג מספר_יום = 45292
+סוג מספרי = 0
+סוג פריט = Doc
+סוג קולות = 0
+סוג שנה = 2024
+סוג שעה = 0
+סוג תאגיד = A
+סוג תאריך = 20240101
+
+# לוח השנה
+כן מספרו_בלוח(20240101,45292)
+
+# The supervisory exception follows the sender, document and authorized recipient
+כן מפקח_בעל_הידיעה(Supervisor,Doc)
+לא מפקח_בעל_הידיעה(Clerk,Doc)
+כן חומר_פקודה_או_רישוי(Clerk,Doc)
+כן מקור_פקודה_שהוא_מסמך(Clerk,Doc)
+לא התקבל_מהתאגיד(Clerk,A,Doc)
+כן עובד_בנק_ישראל_או_רשות_מנויה(Authority)
+כן צורך_בתפקיד(Authority,Doc)
+כן גילוי(Clerk,Authority,Doc)
+
+# Disclosure onward is forbidden independently of a committee confidence
+כן התקבל_במסירה_בישראל(Authority,Doc)
+לא חומר_פקודה_או_רישוי(Authority,Doc)
+לא מידע_ועדה_או_משנה(Authority,Doc)
+כן גילוי(Authority,Clerk,Doc)

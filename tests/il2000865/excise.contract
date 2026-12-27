@@ -1,0 +1,8 @@
+define case1()
+  under "Payment must precede release to the outsider" if not מסירה_אסורה(@דן,@גל,@א,@2006112601) and מסירה_אסורה(@דן,@גל,@ב,@2006112601)
+define case2()
+  under "Payment must precede release to the outsider (2)" if צד_למסירה_אסורה(@דן,@ב) and צד_למסירה_אסורה(@גל,@ב) and not צד_למסירה_אסורה(@רות,@ב)
+define case3()
+  under "A later possessor and a rounded kilogram" if להחרים_טבק(@ב) and קנס_למחזיק(@רות,@ב,@30) and not קנס_למחזיק(@רות,@ב,@27) and מאסר_חצי_שנה_אפשרי(@רות,@ב)
+define case4()
+  under "Bands for paid excise cannot be credited to a different delivery" if יתרה_בחבקים(@דן,@א,@30,@2006112600) and יתרה_בחבקים(@דן,@א,@30,@2006112601) and not יתרה_בחבקים(@דן,@א,@30,@2006112602)

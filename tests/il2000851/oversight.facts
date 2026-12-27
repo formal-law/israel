@@ -1,0 +1,32 @@
+## Authority precedes a demand and refusal is separate
+כן בנקאי(B)
+כן תאגיד_דירקטור_עובד_או_רואה_חשבון(Lee,B)
+כן מחזיק_במידע_עסקי_כולל_נשלט(Lee,B,Docs)
+לא דרישת_מפקח_או_שלוחו(Lee,B,Docs)
+כן מחזיק_במידע_עסקי_כולל_נשלט(Lee,B,Records)
+כן דרישת_מפקח_או_שלוחו(Lee,B,Records)
+כן סירוב(Lee,B,Records)
+? yes: סמכות_דרישת_מסמכים(@Lee,@B,@Docs) and שנת_מאסר(@Lee,@B,@Records)
+? no: שנת_מאסר(@Lee,@B,@Docs)
+
+## The objection deadline includes its final day and the decision precedes notice
+כן הודיע_בכתב_ופירט_פגמים(B,Docs,20260401)
+כן קץ_תקופת_השגות(B,Docs,20260402)
+כן קץ_לתיקון(B,Docs,20260403)
+כן הוגשה_השגה(B,Docs,20260402)
+כן פסק_בהשגה(B,Docs,20260403)
+כן מסר_הכרעה_לבנק(B,Docs,20260404)
+כן ייעוץ_רישיונות(B,Docs)
+לא שימוע(B,Docs)
+כן לדעתו_נותר_פגם_או_לא_נמנעה_פגיעתו(B,Docs,20260404)
+? yes: החלטה_בהשגות_בהקדם(@B,@Docs,@20260402)
+? no: החלטה_בהשגות_בהקדם(@B,@Docs,@20260403) or מניעה(@B,@Docs,@20260403)
+? yes: חובה_להודיע_על_ההכרעה(@B,@Docs,@20260403) and מניעה(@B,@Docs,@20260404)
+? no: חובה_להודיע_על_ההכרעה(@B,@Docs,@20260404)
+
+## Annual reporting remains outstanding until the matching report is published
+כן תום_שנת_דוח(B,Records,20260401)
+כן פרסם_דוח_מבוקר_או_תמצית_כנדרש(B,Docs,20260402)
+כן פרסם_דוח_מבוקר_או_תמצית_כנדרש(B,Records,20260404)
+? yes: פרסום_שנתי(@B,@Records,@20260401) and פרסום_שנתי(@B,@Records,@20260403)
+? no: פרסום_שנתי(@B,@Records,@20260404)

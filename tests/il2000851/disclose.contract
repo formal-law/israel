@@ -1,0 +1,8 @@
+define case1()
+  under "The supervisory exception follows the sender, document and authorized recipient" if מסירה_בישראל(@Supervisor,@Authority,@Doc)
+define case2()
+  under "The supervisory exception follows the sender, document and authorized recipient (2)" if not (מסירה_בישראל(@Clerk,@Authority,@Doc))
+define case3()
+  under "The supervisory exception follows the sender, document and authorized recipient (3)" if שנה_או_עשרת_אלפים(@Clerk,@Authority,@Doc)
+define case4()
+  under "Disclosure onward is forbidden independently of a committee confidence" if איסור_העברה_הלאה(@Authority,@Clerk,@Doc) and שנה_או_עשרת_אלפים(@Authority,@Clerk,@Doc)

@@ -1,0 +1,44 @@
+# Written by tools/cases.py from loan.facts. Change that file.
+סוג אדם = Lee, Tal, Dan
+סוג אסיפה = אין
+סוג הודעה = אין
+סוג הצבעה = אין
+סוג ועדת_מינוי = אין
+סוג מושב = אין
+סוג מינוי_דירקטור = אין
+סוג מנגנון = אין
+סוג מניין = 0
+סוג מספר_יום = 46174, 46175
+סוג מספרי = 1000, 1100, 110, 109
+סוג פריט = Mortgage, Account
+סוג קולות = 0
+סוג שנה = 2026
+סוג שעה = 0
+סוג תאגיד = A, B
+סוג תאריך = 20260601, 20260602
+
+# לוח השנה
+כן מספרו_בלוח(20260601,46174)
+כן מספרו_בלוח(20260602,46175)
+
+# A nonbank assignee takes a residential loan with the prepayment right
+כן בנקאי(A)
+לא בנקאי(B)
+כן לווה(Lee,A,Mortgage)
+כן מימון_רכישת_דירה(A,Mortgage)
+כן הומחתה_ההלוואה(A,B,Mortgage)
+לא הסדר_למניעת_פגיעה_ממשית_בשירות(A,Mortgage)
+כן קרן_ההלוואה(A,Mortgage,1000)
+כן יתרה_כוללת(A,Mortgage,1100)
+לא הותנה_בעמלה_כדין(A,Mortgage)
+כן מועד_פירעון(A,Mortgage,20260602)
+כן יתרה_לתשלום_ביום(A,Mortgage,20260601)
+כן יתרה_לתשלום_ביום(A,Mortgage,20260602)
+
+# Death leaves the surviving joint owner and her agent with authority against the bank
+כן נכסים_בחשבון_משותף(A,Account)
+כן תניית_היוותרות(A,Account)
+כן בעלים_משותף(Lee,A,Account)
+כן בעלים_משותף(Tal,A,Account)
+כן נפטר_שותף(Tal,20260602)
+כן פועל_כדין_מכוחו(Dan,Lee,Account)

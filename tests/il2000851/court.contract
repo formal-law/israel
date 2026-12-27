@@ -1,0 +1,6 @@
+define case1()
+  under "Ninety days run from actual notice and only for this bond" if not (חובת_נאמן_למשפט(@Dana,@A,@Bond,@20260708))
+define case2()
+  under "Ninety days run from actual notice and only for this bond (2)" if חובת_נאמן_למשפט(@Dana,@A,@Bond,@20260709) and חובת_נאמן_למשפט(@Dana,@A,@Bond,@20260710)
+define case3()
+  under "Ninety days run from actual notice and only for this bond (3)" if not (חובת_נאמן_למשפט(@Dana,@A,@Bond,@20260711) or חובת_נאמן_למשפט(@Dana,@A,@Other,@20260711))
