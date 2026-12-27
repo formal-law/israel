@@ -134,6 +134,8 @@ including where they differ from a provisional recommendation. These are languag
 | Procedure, review and performance of official duties | [Courts and administration](questions/process.md) |
 | Conditions on permission and public intervention | [Trade and orders](questions/conditions.md) |
 | Scope, conditions and enforcement | [Land use and conduct](questions/restrictions.md) |
+| Authority, interval limits and redemption | [Joint investment trusts](questions/investment.md) |
+| Scope of entitlements and charges | [Rights and taxation](questions/reach.md) |
 
 ## Three comparisons with the preceding rules
 
