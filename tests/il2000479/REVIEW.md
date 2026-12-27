@@ -16,7 +16,7 @@ Historical gaps: 6002 / 2002251, binding 45066, [issue 864 p. 226](https://fs.kn
 
 The law is sliced into a calendar and sixteen parts. Every facts file names its part. A person comes first, then the act, then the victim, thing or place. Days are `YYYYMMDD`. Enter births, the day of each act and the day a proceeding was filed once, and ages and periods follow. Sums are in new shekels, one per thing or act. Punishments are in months, in `מאסר_בהוראה_*` and `תקרת_*`, with life and death in separate definitions.
 
-Conduct, dates, offices, relationships and measurements are closed registers. Findings on intent, reasonableness, honesty, danger, consent and special reasons are open. A missing finding leaves the result open, so record a negative finding when one was made. Procedures that depend on a conviction need the conviction itself. A punishment result states the section's own maximum and is not a sentence.
+Conduct, dates, offices, relationships and measurements are closed registers. Findings on intent, reasonableness, honesty, danger, consent and special reasons are open. A missing finding leaves the result open, so record a negative finding when one was made. For a group attack under §335 also record whom each member did not injure. Otherwise the open findings can exceed the engine's limit of 16. Procedures that depend on a conviction need the conviction itself. A punishment result states the section's own maximum and is not a sentence.
 
 ## Reading by section
 
@@ -24,10 +24,10 @@ Conduct, dates, offices, relationships and measurements are closed registers. Fi
 * **§§18–34כד.** Every finding belongs to one person and one act. Defences attach to the person who had them. Twelve years are counted from birth. See `liability.facts`, `parties.facts`.
 * **§§35–90ב.** Ranges, concurrent terms, community service, conditional imprisonment, fines and compensation. Windows of temporary rules are tested on both sides. See `sentencing.facts`, `service.facts`, `suspended.facts`, `money.facts`.
 * **§§91–132.** State security. The five years of §117(ד)(2) and the year of §129(ב) run by date. See `security.facts`, `disclosure.facts`.
-* **§§133–183.** Sedition has a year and an oath under duress fourteen days. The weapon minimum of §144(ז) applies to acts inside either temporary period only. See `order.facts`, `assembly.facts`, `marriage.facts`.
+* **§§133–183.** Sedition has a year and an oath under duress fourteen days. The weapon minimum of §144(ז) applies to acts inside either temporary period only. Preaching under §146 covers every aim listed in §145, including Nazi principles. See `order.facts`, `assembly.facts`, `marriage.facts`.
 * **§§184–235.** Knives, alcohol, gambling, prostitution and nuisances. Ages follow birth and act dates. The offer to a minor in §205ד has five years. See `knives.facts`, `gambling.facts`, `alcohol.facts`.
-* **§§236–297.** Administration of justice, public service and bribery. The minimum of §275 is two weeks. The bribery fine is the higher of tariff and benefit. See `justice.facts`, `police.facts`, `bribery.facts`, `influence.facts`.
-* **§§298–344.** Homicide, termination of pregnancy and injury. Reports and times run by date. See `homicide.facts`, `abortion.facts`, `injury.facts`.
+* **§§236–297.** Administration of justice, public service and bribery. The minimum of §275 is two weeks. The bribery fine is the higher of tariff and benefit. Under §249א everyone recorded as present and joined bears the raised term once one of them induced or harassed. In a contest under §292 a taker who received or was offered the bribe depends on the giver's intent, and one who asked, even in vain, on their own. See `justice.facts`, `witness.facts`, `police.facts`, `bribery.facts`, `influence.facts`.
+* **§§298–344.** Homicide, termination of pregnancy and injury. Reports and times run by date. The doubled term of §335(א)(2) reaches each of those present who joined, whoever struck. See `homicide.facts`, `abortion.facts`, `injury.facts`.
 * **§§345–382.** Sexual offences, limitation under §354 before and after amendment 155, children and assault. See `limitation.facts`, `eve.facts`, `children.facts`, `assault.facts`.
 * **§§383–413יג.** Theft, robbery, burglary and vehicles. The values in §§384א, 390 and 391 are compared strictly. An unmeasured value stays open. See `theft.facts`, `breakin.facts`.
 * **§§414–460.** Fraud, extortion, cheques, creditors, arson and damage. Cheque periods run by date and the fine is the higher of the §61 fine and four times the cheque. The presumption in §428א(ב) proves knowledge only, and the draft still asks whether the payment came from the distress. The residual term of §452 gives way to §§451 and 453–455. See `cheque.facts`, `protection.facts`, `damage.facts`.
@@ -37,6 +37,8 @@ Conduct, dates, offices, relationships and measurements are closed registers. Fi
 External: other enactments, prosecution policy, procedure, evidence, the conduct standard behind each open finding, and updates to fines by order under §64.
 
 The measurement audit reports no remaining candidate, so no flag needs a justification.
+
+A second same-provider model compared the penalties, ages and time limits of all sections and the elements of the offences in chapters 7–11 with the text by reading; it found no wrong penalty and four mismatches in elements (§§146, 249א, 292 with 294, 335), now repaired; no lawyer reviewed it.
 
 ## Questions for review
 
