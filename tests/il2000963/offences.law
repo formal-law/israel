@@ -33,7 +33,7 @@
 כן לפי_פסקה(ד4,העלמת_נכסים)
 כן בפנקסי_חשבון(ד3)
 
-# The defence of no intent to defraud covers concealment of assets, not smuggling them
+# The defence of no intent to defraud covers concealment of assets, not smuggling them, where fraud must be proved
 כן עשה(דן,ד5,20190301)
 כן עשה(דן,ד6,20190301)
 כן לפי_עבירה(ד5,מעשה_מרמה_216)
@@ -46,3 +46,4 @@
 כן לפי_פסקה(ד6,הברחת_נכסים_216)
 כן הוכיח_שלא_התכוון_לרמות(ד5)
 כן הוכיח_שלא_התכוון_לרמות(ד6)
+משתנה יסוד_נפשי(ד6) = fraud

@@ -24,13 +24,17 @@ Updated amounts under §§78(1) and 241 are entered with their first day. Withou
 - **§§20–32, 56–60A.** Stay, temporary order (45 days, one extension of 30), reports, examinations, arrest grounds and information orders. Duties last until performed to the holder of the office.
 - **§§33–41, 52–55.** Votes are weighed by value and number among those present and voting. Exactly three quarters suffices. Later payments and sales survive cancellation.
 - **§§61–70.** Late notice blocks the hearing. Each fact in §63(b) is separate, and time limits in (9) and (11) are computed. A discharge does not release guarantors or excepted debts.
-- **§§71–90.** Provable debts, set-off, priority classes, relation back, protected property and a second bankruptcy.
-- **§§91–102.** Incomplete execution, gifts within two and ten years, unregistered assignments right by right, preferences within three months, and protected dealings.
+- **§§71–90.** Provable debts, set-off, priority classes, a spouse's business loan that waits for creditors who gave value (§83), relation back, protected property and a second bankruptcy.
+- **§§91–102.** Knowledge of the petition and knowledge of an act of bankruptcy are separate facts. Section 99 reads only the second, §100 only the first, §91 both. Incomplete execution, gifts within two and ten years, unregistered assignments right by right, preferences within three months, and protected dealings.
 - **§§103–171.** Vesting follows the trustee in office. A committee's consent covers one act. Disclaimer ends 28 days after a written demand. Money held over ten days and above the limit has consequences.
 - **§§172–211.** Forum, leave to appeal, 45 days for appeals from the receiver, partners, small cases, deceased debtors and unclaimed money.
-- **§§212–229.** The offences have the printed maximum terms and the three-year limit. The physical elements of each paragraph are one finding per act, since they restate the text. Status, period, mental element and defence are separate.
+- **§§212–229.** The offences have the printed maximum terms and the three-year limit. The physical elements of each paragraph are one finding per act, since they restate the text. Status, period, mental element and defence are separate. In §216(5), (10), (12) and (15) fraud is part of the offence and is read from the mental element.
 - **Repealed headings.** §§31, 110, 117, 121, 145, 146, 153, 161, 180, 203 and 233 have no operative text and are listed as repealed.
 - **Left outside.** Forms, regulations, fees, index figures and rates, the tariff update formula, the bank named by the minister, and the general criminal and company law. Arithmetic of actual dividends and the split of a payment between principal and interest (§134(b)) are described but not computed. Court powers without conditions in the text (§§177, 181, 185–187, 190) are stated together for the court seised.
+
+## Reading audit
+
+A second model of the same provider read the law beside the rules without the engine and reported seven mismatches. All seven are repaired, in §§35, 83, 91, 93, 94, 99, 100, 216 and 224; the points it marked as arguable, chiefly in §§22, 37, 42, 51, 54, 55, 62, 64, 67, 78, 92, 100 and 219, remain open. No lawyer reviewed it.
 
 ## Questions for review
 
