@@ -439,8 +439,11 @@ for(const book of index.books)for(const edition of book.editions){
       assert.equal(wording.split('data-call=').length-1,calls.length);
       const operators=[];
       function collect(node){
-        if(node[0]==='compare')operators.push(node[1]);
-        for(const child of node)if(Array.isArray(child))collect(child);
+        // The page prints a comparison between its two sides.
+        node.forEach((child,i)=>{
+          if(node[0]==='compare'&&i===3)operators.push(node[1]);
+          if(Array.isArray(child))collect(child);
+        });
       }
       collect(r.clauses[0].body);
       const actual=Array.from(wording.matchAll(/data-comparison="([^"]+)"/g),m=>
