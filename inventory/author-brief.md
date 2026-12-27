@@ -64,6 +64,10 @@ Leave judicial and professional evaluations (“reasonable”, “special reason
 subject. Give amounts, rates, periods and quorums that the text states as rules. Do not transcribe long tariffs or
 lists item by item unless a rule depends on the item. Say in `REVIEW.md` what is left to external evidence.
 
+**Laws that amend other laws.** An amendment belongs to the title of the law it changes, so old rules that repeat it here may go. First find that title in
+`inventory/mapping.json` and confirm that its latest `rules.law` holds the provision, or that a later amendment replaced it. Keep here whatever no
+other title holds, and list both groups in `REVIEW.md`. No test shows such a loss. In two of the first four laws of this kind provisions had vanished.
+
 ## The language in one page
 
 ```text
