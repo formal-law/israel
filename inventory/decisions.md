@@ -143,6 +143,7 @@ including where they differ from a provisional recommendation. These are languag
 | Evidence, liability and entitlement | [Individual rights and tax](questions/accounts.md) |
 | Service and eligibility conditions | [Families and education](questions/dependants.md) |
 | Conditions on authority and payments | [Transport and transactions](questions/coverage.md) |
+| Qualifying dates, overlapping payments and evidence of loss | [Disengagement and compensation](questions/longform.md) |
 
 ## Three comparisons with the preceding rules
 
