@@ -1,0 +1,4 @@
+define case1()
+  under "The 2010 cut takes a quarter of all 2006 outpatient accounts when that is higher, and each fund bears its own share" if סכום_השירותים_2010(@10120) and הפחתה_כוללת_2010(@12000)
+define case2()
+  under "The 2010 cut takes a quarter of all 2006 outpatient accounts when that is higher, and each fund bears its own share (2)" if הפחתה_לקופה_בבית_חולים(@ברושים,@כרמל,@2010,@6000)

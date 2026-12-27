@@ -1,0 +1,8 @@
+define case1()
+  under "Compensation claimed after December 9 is paid in two halves, and the second waits for both the anniversary and 2009" if פיצוי_בשני_תשלומים(@אורי) and not פיצוי_בשני_תשלומים(@ברכה)
+define case2()
+  under "Compensation claimed after December 9 is paid in two halves, and the second waits for both the anniversary and 2009 (2)" if חייבים_מחצית_ראשונה(@אורי,@20080105) and not חייבים_מחצית_ראשונה(@אורי,@20080115)
+define case3()
+  under "Compensation claimed after December 9 is paid in two halves, and the second waits for both the anniversary and 2009 (3)" if חייבים_מחצית_שנייה(@אורי,@20090110) and not חייבים_מחצית_שנייה(@אורי,@20090109) and not חייבים_מחצית_שנייה(@אורי,@20090201)
+define case4()
+  under "Compensation claimed after December 9 is paid in two halves, and the second waits for both the anniversary and 2009 (4)" if סכום_מחצית_שנייה(@אורי,@20090110,@52500) and סכום_מחצית_שנייה(@אורי,@20090201,@50000)

@@ -1,0 +1,8 @@
+define case1()
+  under "Secrecy needs agreement or the Prime Minister, and a withdrawn item is neither shown nor used" if רשאי_לעיין(@זרה,@מ3) and not רשאי_לעיין(@זרה,@מ1) and not רשאי_לעיין(@זרה,@מ2)
+define case2()
+  under "Secrecy needs agreement or the Prime Minister, and a withdrawn item is neither shown nor used (2)" if מותר_לבסס_החלטה_על(@מ1) and not מותר_לבסס_החלטה_על(@מ2)
+define case3()
+  under "Secrecy needs agreement or the Prime Minister, and a withdrawn item is neither shown nor used (3)" if חובה_להודיע_על_הסתמכות(@ב1,@מ1)
+define case4()
+  under "Secrecy needs agreement or the Prime Minister, and a withdrawn item is neither shown nor used (4)" if חובה_למסור_מידע(@ד1,@20150102) and not חובה_למסור_מידע(@ד2,@20150102)

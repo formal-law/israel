@@ -1,0 +1,8 @@
+define case1()
+  under "The wage before the injury counts only when it is higher and only for days from 2008" if שכר_יומי_לאבטלה(@ג1,@300) and not שכר_יומי_לאבטלה(@ג1,@200) and שכר_יומי_לאבטלה(@ג2,@200)
+define case2()
+  under "The wage before the injury counts only when it is higher and only for days from 2008 (2)" if בסיס_יומי_למילואים(@ג4,@250) and not עדיפה_הכנסה_שלפני_הפגיעה(@ג4)
+define case3()
+  under "The wage before the injury counts only when it is higher and only for days from 2008 (3)" if הכנסה_חייבת_בדמי_ביטוח(@ג3,@500) and יש_לנכות_דמי_ביטוח(@ג3)
+define case4()
+  under "The wage before the injury counts only when it is higher and only for days from 2008 (4)" if התקבול_אינו_נכלל(@ת2) and not התקבול_אינו_נכלל(@ת1)

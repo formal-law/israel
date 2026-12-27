@@ -1,0 +1,8 @@
+define case1()
+  under "Each objection has its own clock from publication, recommendation and decision" if בקשה_תקינה(@ב1) and not בקשה_תקינה(@ב2)
+define case2()
+  under "Each objection has its own clock from publication, recommendation and decision (2)" if ההמלצה_באיחור(@ב1,@20150417) and not ההמלצה_באיחור(@ב1,@20150416)
+define case3()
+  under "Each objection has its own clock from publication, recommendation and decision (3)" if חובה_לשלוח_המלצה_גלויה(@ב1,@20150420) and not המשלוח_באיחור(@ב1,@20150427)
+define case4()
+  under "Each objection has its own clock from publication, recommendation and decision (4)" if ההחלטה_באיחור(@ב1,@20150521) and not ההחלטה_באיחור(@ב1,@20150520)

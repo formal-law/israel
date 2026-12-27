@@ -1,43 +1,40 @@
-# 2008 budget arrangements, first reading
+# Economic Arrangements Law for 2008 (il2000276)
 
-Gazette pages checked: 2125 pp104–122 §§1–23 using rendered Knesset PDF, including original changes incorporated in other acts.
-https://fs.knesset.gov.il/17/law/17_lsr_300816.pdf
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-Consolidation reference adapted under CC BY-SA 4.0 from https://he.wikisource.org/w/index.php?oldid=2933996.
-One original publication. These rules model the instructions enacted here and their express temporal limits. They do not reconstruct the full independent history of each target act.
-Joint assembly passed 69 tests. Separate numerical domains for the Nazareth amounts and cumulative reduction keep the joint run below the grounding limit. Cross-checks against pp112–117 restored printed references to §12ג(א), Hebrew dates and nested paragraph numbers. The calculation inputs in each part of §9 are independent snapshots, without cross-part aggregation.
+## Sources
 
-### §§1–4. Municipal services
+[SH 2125](https://fs.knesset.gov.il/17/law/17_lsr_300816.pdf) pp. 104–122, the only publication of this law. Consolidated reading: [Wikisource revision 2933996](https://he.wikisource.org/w/index.php?oldid=2933996), CC BY-SA 4.0. An earlier author compared the printed pages. This pass worked from the consolidated text and the earlier rules.
 
-Checked printed pp104–108 against rendered PDF pages 2–6. Transcribed pp104–107 and §3 on p108 and compared §§1 and 4 with the pinned candidate. The 2008 fiscal purpose does not end every change in the act at year end.
+The rules state what this law changed, for whom and from when. They do not give the present text of the amended laws.
 
-Expect a last-day directive to continue into 2009, but a new 2009 directive to fail. A hearing for a different local authority cannot support the order. Strike alone fails. A pending §146א application permits an extension beyond twelve cumulative months. Unknown ministerial consent leaves the price open. Test appropriation ceiling and an unpaid performance by a different contractor.
+## How to supply records
 
-Each direction pair is one instrument version for one task and two local authorities. The order facts give issue date and current term separately. Hearing is of the specified authority head for that instrument. Apply parallel powers to local councils under §3. Month counts are cumulative including the requested interval. Ministerial findings on cost, capacity and sufficiency remain evidence. Test scope is a single assessment date per snapshot. A worker approval identifies the person, function and share of time. Payment duties use that share. An attachment claim concerns a single contracted operation or wage debt. Existing rights, other legislation and state setoff remain independent. The combined disbursement ceiling is read conservatively as the cost of the assigned function. The separate mandatory payment stream funds a shortfall.
+- Dates are YYYYMMDD and wage months YYYYMM. A benefit is judged by the day it covers.
+- Name separately each minister's order, transaction, attachment, plan, purchase, document and benefit.
+- A minister's order stops one role in one authority. Months already used for the same role count toward twelve.
+- Rates are hundredths of a percent, except in §9(4) and §9(5), where they are percent. A bank group's capital is in millions of shekels.
+- List every amount, date and share you ask about as a value of its type. Amounts must come out whole, because the law gives no rounding rule.
+- For a drug with no waiting period, record no period.
+- Split a hospital purchase that crosses a payment level into parts. Give the running total with that part included.
 
-Fourteen local tests include the assigned supervisor, retained pension service and pro-rata remuneration for one pay period. Substituting the original head for the receiving authority head fails localHearing.
+## Reading by section
 
-Issue 2125 pp108–110, PDF pages 6–8 visually checked. §8 and §6 also compared with the consolidated candidate. §23 default start 1 January 2008.
-Expected outcomes before coding. Filing December 9 fails, December 10 succeeds if unpaid. A January 2009 second half uses both prepayment indices. A two-year order at the actual 2007 floor qualifies. Prior plan survives for a February entrant booking March 31 but not April 1. April 1 is the final additional day for the late December drug cohort. A prescription preserves treatment only for that patient, plan and drug. Evidence of a prescription for another drug leaves the correct one open unless expressly denied.
+- §§2–4: orders can be given only in 2008, but an order given then runs to the end of its own term. The money follows the order, up to its cost. Older pledges, state set-off, unpaid contractors and seconded workers keep their claims.
+- §§5–6: the split payment covers claims after 9 December 2007 that were unpaid when the law began. The second half waits for twelve months and for 2009.
+- §§7–8: old plan terms end on 1 January or 1 March 2008. Members keep rights by their own joining date, surgery date and prescription.
+- §9: deductions are built from each service's quantity and price. The 2010 cut is the higher of two sums, limited by all 2006 outpatient accounts. Documents need both ministers and usually a date up to 1 March. The duty to publish survives a missed date.
+- §§10–11: pay before an injury counts only if it is higher. Contributions apply only to income above the benefit.
+- §§12–13: a pension adviser may take a distribution fee from any linked institution with that client's advance consent. The town schedule is written out in full.
+- §§14–22: repeal of the employers tax follows the wage month. School orders from 5769 need three months before their own school year.
+- §23: 1 January 2008 unless a section sets another date.
 
-One compensation claim per claimant. §6 unpaid status at commencement. §5 models the amount on actual second payment from the anniversary, preserving nominal value if CPI falls (interpretive assumption on עליית). Dates are YYYYMMDD, calendar offsets supplied, positive indices, exact units with no rounding. Fund/year totals for private and public general hospital inpatient care supplied separately, one version per order, basis points with denominator 10000 in the domain. Government hospitals include corporation activity. Membership is one enrolment per plan, surgeries separate, prior plan terms and drug-specific eligibility, waiting period and calendar anniversary evidence external. Final dates inclusive. December 23 joiners fall into neither explicit end-date branch and need interpretation. Continuation asks for an existing prescription even after expiration. The surgery test uses a December entrant, also before March. All 14 checks pass. Independent surgery witness fails healthExpired().
+Other parts of the amended laws are outside these rules. Among them are the duties of a bank adviser under §52(c)(2) and the special rule for heirs under §41(c).
 
-SH 2125 pp110–112 §9(1)–(2) through inserted §12ג rendered. §12ד starts on p113. Expect specialist excluded even with price cut. Ordinary outpatient cut exactly on 1 Feb 2009 counts, one day later does not. Test prior-year quantities, precise price date, different service, 0.6 and 1.2 percent, both addition components, 25 percent floor before cumulative cap, joint order and publication on March 1 with mismatched instruments failing. One row per annual service aggregate and pricing snapshot, complete dated price change per service in fixture. National aggregate totals and earlier deductions are supplied upstream. Test arithmetic uses exact scaled integers, no rounding.
-Pipeline parameters carry the two separately computed 2008 amounts into their sum, the higher 2010 candidate into the cumulative ceiling step, and pricing quantities into externally aggregated totals. March deadlines use the assigned reporting year. Replacing Finance with Health on the same order failed c09aOrder and excluding Feb 1 failed c09aCut.
+## Questions for review
 
-Issue 2125 pp.113–116, rendered Knesset PDF pages 11–14. Outer §9 inserts §§12ד–12ה. Expect same fund and hospital, 90:10 weighted mix, Nazareth overrides ordinary method, reduced-price deduction 1000 becomes 1006 in 2009 and ordinary ambulatory 1012 in 2010. March 1 inclusive, exceeding overall cap bars adjustment. Wrong hospital fails.
-Use one snapshot per year and one complete aggregate for each statutory service basket, with prices and purchase year in the input names. Products use exact ratios and positive denominators. Shares in percent. District counts and hospital sizes refer to the same ministerially defined district. Corresponding downward redistribution is externally allocated because no distribution key is specified. Annual basic caps, §13 orders, total sums and the base used for the government supplement are upstream figures. The Nazareth exception uses 2005 and 2007 only for the local numerator. Follow the explicit adjustment powers in (ה) while preserving the printed reference to (ד). Appointment of ministers is not modelled. Assume determinations in the relevant calendar year and inclusive deadlines. Changing the hospital in the accounts lookup to a fixed hospital failed indcapother.
-
-SH 2125 pp116–118 §9(3)–(8) visually checked. Test 113% exactly vs above, 30 vs 31 continuous days, after 48 vs 72 hours and timely appeal on the same notice only. Test 14ב approval tied to order and 15 hearing of both institutions. Acquisitions represent one fund, hospital and year and one patient's stay if applicable. Notices identify the same parties and stay. Input amounts use one unit per comparison. Statutory service classifications, totals, and price updates are upstream. Distinguish purchase-year exclusions from billing bands. §16 and §17(a)(3) only remove year labels.
-Mutation changing >30 to ≥30 failed c09cStay. Reversing the appeal exception failed c09cAppeal and c09cAbove. Duration comparison strict after elapsed 48 or 72. Ratio denominators use applicable signed adjustment, the output is percentage of reference. Arithmetic subcalculations assume a numeric scale constant 100 present, with values sampled for the billing tests. Individual pricing rows and annual aggregation supplied separately. Destination definitions and pre-existing exceptions external.
-
-Issue 2125 pp119–121, rendered PDF pages 17–19. Compared §11 with consolidated candidate and the schedule with LawID 2000504. For the amended context see LawIDs 2000198 §§28ב,97,351, 2000504 §§19,28,38,52 and 2000503 §41. Printed issue 1892 §74א(ה) insertion and 2024 §24(ב)(3) insertion and §52(ג) checked in volume text to avoid importing later repeals. First reading of the 2008 changes only.
-Expected. Injury entitled on the preceding day raises the unemployment comparator only when the 75-day average is higher. Reserve payment uses the higher quarter divided by 90. Excess contribution threshold starts on benefit day January 1 even if paid later. At exactly ten billion group equity the January date applies everywhere. Above that threshold an unlisted location waits until April and prior satisfaction of all four requirements is necessary. A commission consent from a different client fails.
-
-One award per beneficiary, risk event and claim. Calendar dates YYYYMMDD. For §170 the supplied insured wage aggregate covers the 75 preceding days, assuming daily normalization by 75. §274 comparator supplied as quarter equivalent before division. §351 excess is separate from source deductions. Each transaction identifies one product, institution and adviser, consent keyed by beneficiary and transaction. Group capital in NIS, one bank snapshot per group, external first date for §11 conditions and location matching against the reproduced statutory list. §24 deletion removes the former payer-only restriction, §41 application does not imply blanket commission permission. No independent reconstruction of the referenced schedules, caps or other regulations.
-10 tests passed. Substituting an independent consenting party failed insuranceConsent().
-
-SH 2125 pp.121–122 §§14–23 transcribed directly from both rendered pages, including the §20 continuation and nested coordinates. No later changes recorded.
-Expect the January salary month to count even where payment date is later. A December salary paid in January remains outside. Exactly one half percent passes, a larger addition fails. Consent for a different education order fails. Exactly three months passes from 5769 and the first year has no such deadline. The old textbook year 5771 maps independently of the new year 5771.
-
-Each salary item has a single YYYYMM service month. Years are Gregorian for state budgets and Hebrew for schools. Dates are YYYYMMDD. One order fixes its own target, annual portion and school year. §17 takes §6א indexed expenditure and proposed extra shekels as observations. §19 uses the underlying statutory computation in shekels. Sections 15(1), 18 and 21–22 model the extensions or year replacements in their specific provisions without deciding substantive eligibility under destination statutes. §23 supplies default commencement. Seven tests passed. Replacing the treasury consent witness by any order failed misc14_consent.
+1. §8(3): a member who joined exactly on 23 December 2007 fits none of the three periods. The rules give no additional period.
+2. §9, §12ה(א): is the ratio of the fund's shares applied to the whole ceiling or only to the 0.6% increase? The rules apply it to the whole ceiling.
+3. §9, §12ד(ג)(2): the 2.2% for a government hospital is taken from the ceiling before the deduction. Is that the right base?
+4. §2, §146ב(ב): may a stop that was extended during a pending application continue after the final judgment? The rules test the application on the day of the order.
+5. §5(2): if the index falls, does the second half stay at its nominal amount? The rules say yes.

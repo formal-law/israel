@@ -1,0 +1,8 @@
+define case1()
+  under "Suspicion within six months of a finished deal must be reported until a full report, and one act carries one financial sanction" if חובת_דיווח(@גפן,@מכירה,@20150720) and not חובת_דיווח(@גפן,@מכירה,@20150801)
+define case2()
+  under "Suspicion within six months of a finished deal must be reported until a full report, and one act carries one financial sanction (2)" if not (חובת_דיווח(@ארד,@ייעוץ,@20150801))
+define case3()
+  under "Suspicion within six months of a finished deal must be reported until a full report, and one act carries one financial sanction (3)" if רשאית_להטיל_עיצום(@הפרה2,@20150720) and not רשאית_להטיל_עיצום(@הפרה1,@20150720)
+define case4()
+  under "Suspicion within six months of a finished deal must be reported until a full report, and one act carries one financial sanction (4)" if אין_להגיש_אישום_על_אי_דיווח(@הפרה1,@20150801) and not אין_להגיש_אישום_על_אי_דיווח(@הפרה1,@20150720)

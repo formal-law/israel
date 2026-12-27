@@ -1,0 +1,8 @@
+define case1()
+  under "Limits reach companies in the same control group, and a sale or project counts only within twelve months" if פעולת_רשות_אסורה(@מכרז1) and not פעולת_רשות_אסורה(@רישיון1)
+define case2()
+  under "Limits reach companies in the same control group, and a sale or project counts only within twelve months (2)" if פעולת_רשות_אסורה(@מענק1) and not פעולת_רשות_אסורה(@מענק2)
+define case3()
+  under "Limits reach companies in the same control group, and a sale or project counts only within twelve months (3)" if חסום_לפעולות_רשות(@משקיע,@20150201) and not חסום_לפעולות_רשות(@ספנות,@20150201)
+define case4()
+  under "Limits reach companies in the same control group, and a sale or project counts only within twelve months (4)" if קשר_עסקי_מהותי(@ספנות) and not קשר_עסקי_מהותי(@כימיה)

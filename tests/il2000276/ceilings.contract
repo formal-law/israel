@@ -1,0 +1,4 @@
+define case1()
+  under "A government hospital's 2008 ceiling mixes accounts and insured members and then changes by the two adjustments" if הפחתה_לקופה_בבית_חולים(@ארזים,@כרמל,@2008,@1006)
+define case2()
+  under "A government hospital's 2008 ceiling mixes accounts and insured members and then changes by the two adjustments (2)" if תקרה_חלקית_2008(@ארזים,@כרמל,@100000) and תקרה_פרטנית_2008(@ארזים,@כרמל,@101194)

@@ -1,0 +1,8 @@
+define case1()
+  under "Payment falls to thirty percent above the ceiling and sixty five above thirteen percent more, except after a timely transfer notice" if תשלום_מרבי_באחוזים(@ר1,@100) and תשלום_מרבי_באחוזים(@ר2,@30)
+define case2()
+  under "Payment falls to thirty percent above the ceiling and sixty five above thirteen percent more, except after a timely transfer notice (2)" if תשלום_מרבי_באחוזים(@ר3,@65) and not תשלום_מרבי_באחוזים(@ר3,@100)
+define case3()
+  under "Payment falls to thirty percent above the ceiling and sixty five above thirteen percent more, except after a timely transfer notice (3)" if across some record (תשלום_מרבי_באחוזים(@ר4,@100)) and across some record (not (תשלום_מרבי_באחוזים(@ר4,@100)))
+define case4()
+  under "Payment falls to thirty percent above the ceiling and sixty five above thirteen percent more, except after a timely transfer notice (4)" if מטופל_המיועד_להעברה(@ר4) and not מטופל_המיועד_להעברה(@ר3)

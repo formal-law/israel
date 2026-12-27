@@ -1,0 +1,8 @@
+define case1()
+  under "Consent must come from the client of that transaction, and a large bank waits until April outside the listed towns" if רשאי_יועץ_לקבל_עמלת_הפצה(@נוי,@ע1) and not רשאי_יועץ_לקבל_עמלת_הפצה(@נוי,@ע2)
+define case2()
+  under "Consent must come from the client of that transaction, and a large bank waits until April outside the listed towns (2)" if קבלת_עסקים_בלי_הסדר(@מבטחת,@ע1)
+define case3()
+  under "Consent must come from the client of that transaction, and a large bank waits until April outside the listed towns (3)" if הבנק_מוגבל_בייעוץ(@קטן,@מרכז,@20081231) and not הבנק_מוגבל_בייעוץ(@קטן,@מרכז,@20090101)
+define case4()
+  under "Consent must come from the client of that transaction, and a large bank waits until April outside the listed towns (4)" if הבנק_מוגבל_בייעוץ(@גדול,@מרכז,@20090331) and not הבנק_מוגבל_בייעוץ(@גדול,@מרכז,@20090401) and not הבנק_מוגבל_בייעוץ(@גדול,@צפון,@20090101)
