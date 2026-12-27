@@ -1,0 +1,4 @@
+define case1()
+  under "Two convictions in one judgment count as additional entries for each other" if not (התיישן(@ח1,@20270601))
+define case2()
+  under "Two convictions in one judgment count as additional entries for each other (2)" if התיישן(@ח1,@20270602) and התיישן(@ח2,@20270602)

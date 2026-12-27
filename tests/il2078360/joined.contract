@@ -1,0 +1,4 @@
+define case1()
+  under "A conviction in the deletion period of one entry joins an entry that is still in limitation" if טרם_נמחק(@צ1,@20510601) and טרם_נמחק(@צ2,@20510601)
+define case2()
+  under "A conviction in the deletion period of one entry joins an entry that is still in limitation (2)" if נמחק(@צ1,@20510602) and נמחק(@צ3,@20510602)

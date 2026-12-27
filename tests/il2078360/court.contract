@@ -1,0 +1,2 @@
+define case1()
+  under "A court gets a closed file in a civil case or an arrest hearing, not in a criminal trial" if ניתן_למסירה(@ק4,@פ2,@20240601) and not ניתן_למסירה(@ק3,@פ2,@20240601)
