@@ -290,22 +290,24 @@ def main():
         try:
             (parts if path.name.endswith(".slices.json") else whole)(path, place)
         except (OSError, ValueError, KeyError, subprocess.TimeoutExpired) as error:
-            return f"{path.relative_to(ROOT / 'tests')}: {error}"
+            print(f"{path.relative_to(ROOT / 'tests')}: {error}", flush=True)
+            return error
+        # Save at once, so that an interrupted run keeps its passes. Nothing may have changed since the job began.
+        if path in pending:
+            marker, before = pending[path]
+            if job_snapshot(path, place, context[0]) == before and engine() == context:
+                with NamedTemporaryFile(dir=args.cache, delete=False) as temp:
+                    temp.write(before[0].encode())
+                Path(temp.name).replace(marker)
 
     with ThreadPoolExecutor(int(os.environ.get("JOBS", 4))) as pool:
         failures = [(path, error) for path, error in zip(jobs, pool.map(one, jobs)) if error]
     if args.cache:
+        print(f"{len(hits)} reused, {len(jobs) - len(hits)} run")
         if (any(job_snapshot(path, place, context[0]) != before for path, (_, before) in pending.items())
                 or selected(args.names) != jobs or latest() != laws or engine() != context):
-            sys.exit("Inputs changed during verification. No results saved. Run again.")
-        failed = {path for path, _ in failures}
-        for path, (marker, before) in pending.items():
-            if path not in hits and path not in failed:
-                with NamedTemporaryFile(dir=args.cache, delete=False) as temp:
-                    temp.write(before[0].encode())
-                Path(temp.name).replace(marker)
-        print(f"{len(hits)} reused, {len(jobs) - len(hits)} run")
-    print(*(error for _, error in failures), f"{len(jobs) - len(failures)} of {len(jobs)} passed", sep="\n")
+            sys.exit("Inputs changed during verification. Only unchanged jobs were saved. Run again.")
+    print(f"{len(jobs) - len(failures)} of {len(jobs)} passed")
     sys.exit(bool(failures))
 
 

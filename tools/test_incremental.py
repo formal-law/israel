@@ -165,11 +165,30 @@ class Incremental(unittest.TestCase):
             replacement.replace(self.record)
 
         self.law.side_effect = replace_record
-        self.cli(*self.args, status="Inputs changed during verification. No results saved. Run again.")
+        self.cli(*self.args, status="Inputs changed during verification. Only unchanged jobs were saved. Run again.")
         self.assertFalse(list(self.cache.iterdir()))
         self.law.side_effect = None
         self.check()
         self.check(hits=1)
+
+    def test_interrupted_run_keeps_the_jobs_that_finished(self):
+        other = self.folder.parent / "second"
+        other.mkdir()
+        job = other / "later.parts"
+        job.write_text(f"record {self.record}\n")
+        job.with_suffix(".contract").touch()
+
+        def interrupt(*args):
+            if "later" in str(args):
+                raise KeyboardInterrupt
+            return "verified property on 1 tuples"
+
+        self.law.side_effect = interrupt
+        with patch.dict(os.environ, JOBS="1"), patch.object(sys, "argv", ["test.py", *self.args]):
+            with self.assertRaises(KeyboardInterrupt):
+                test.main()
+            self.law.side_effect = None
+            self.assertIn("1 reused, 1 run", self.cli(*self.args))
 
     def test_slice_checks_all_inputs_even_when_missing_from_receipt(self):
         self.job.unlink()
