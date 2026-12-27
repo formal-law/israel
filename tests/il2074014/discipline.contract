@@ -1,0 +1,6 @@
+define case1()
+  under "Disciplinary limits, then separate service on two parties" if התליה(@גל,@בירור,@3) and התליה(@גל,@בירור,@60) and not התליה(@גל,@בירור,@2) and not התליה(@גל,@בירור,@61)
+define case2()
+  under "Disciplinary limits, then separate service on two parties (2)" if ערעור_מחוזי(@גל,@בירור,@2025031800) and not ערעור_מחוזי(@גל,@בירור,@2025031900)
+define case3()
+  under "Disciplinary limits, then separate service on two parties (3)" if ערעור_מחוזי(@דן,@בירור,@2025031900)

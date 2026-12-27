@@ -1,0 +1,6 @@
+define case1()
+  under "Two ranks on the first violation day. Prior decisions and a later appointment" if הכפלה(@מרכז,@שנייה,@2025020150) and הכפלה(@אחר,@שנייה,@2025020150)
+define case2()
+  under "Two ranks on the first violation day. Prior decisions and a later appointment (2)" if not (הכפלה(@מרכז,@שלישית,@2025020200) or הכפלה(@מרכז,@נפרדת,@2025020150))
+define case3()
+  under "Two ranks on the first violation day. Prior decisions and a later appointment (3)" if מפקח_פעיל(@גל,@שלישית) and not מפקח_פעיל(@גל,@שנייה)
