@@ -1,0 +1,4 @@
+define case1()
+  under "A plan may depart from the overall plan by sixty percent, by more only with district approval" if תח_סטיית_מגורים(@תכנית1,@כוללנית1,@מגרש1)
+define case2()
+  under "A plan may depart from the overall plan by sixty percent, by more only with district approval (2)" if not (תח_סטיית_מגורים(@תכנית2,@כוללנית1,@מגרש1))

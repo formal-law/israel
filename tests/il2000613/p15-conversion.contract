@@ -1,0 +1,4 @@
+define case1()
+  under "Homes may take exactly thirty percent of the area left after later employment additions" if תטו_הרחבה_מעורבת(@תכנית,@מגרש,@המרה_א) and not תטו_הרחבה_מעורבת(@תכנית,@מגרש,@המרה_ב)
+define case2()
+  under "A tenant objects to a rental conversion within thirty days" if תטו_התנגדות_שכירות(@רות,@המרה_א) and not תטו_התנגדות_שכירות(@דן,@המרה_א)

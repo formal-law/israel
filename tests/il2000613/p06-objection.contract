@@ -1,0 +1,6 @@
+define case1()
+  under "An objection counts within fifteen days, and only against rejection or changes" if תו_השגה_במועד(@ועדה1_2,@מחוזית1_2,@דן_2,@תכנית1_2)
+define case2()
+  under "An objection counts within fifteen days, and only against rejection or changes (2)" if not (תו_השגה_במועד(@ועדה1_2,@מחוזית1_2,@דן_2,@תכנית2))
+define case3()
+  under "An objection counts within fifteen days, and only against rejection or changes (3)" if not (תו_השגה_במועד(@ועדה1_2,@מחוזית1_2,@דן_2,@תכנית3))

@@ -1,0 +1,6 @@
+define case1()
+  under "A senior officer may put off an inspector's entry during hostile action" if תכב_עיכוב_כניסה_בכתב_ומועד_חדש_בהקדם(@צבא,@סגן_אלוף,@בסיס,@ביקור) and not תכב_עיכוב_כניסה_בכתב_ומועד_חדש_בהקדם(@צבא,@סמל,@בסיס,@ביקור)
+define case2()
+  under "First procedures are due in eight months, eleven when the Attorney General settles the dispute" if תכב_נוהל_ראשון_בזמן(@נוהל_א)
+define case3()
+  under "First procedures are due in eight months, eleven when the Attorney General settles the dispute (2)" if across some record (תכב_נוהל_ראשון_בזמן(@נוהל_ב)) and across some record (not (תכב_נוהל_ראשון_בזמן(@נוהל_ב)))

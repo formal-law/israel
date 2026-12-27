@@ -1,0 +1,8 @@
+define case1()
+  under "Eighty homes may move to the national body after six months, or nine when another body must approve" if not תיח_מסלול_ארצי(@ארצית,@שכונה,@20260630) and תיח_מסלול_ארצי(@ארצית,@שכונה,@20260701)
+define case2()
+  under "Eighty homes may move to the national body after six months, or nine when another body must approve (2)" if not תיח_מסלול_ארצי(@ארצית,@מגדל,@20260701) and תיח_מסלול_ארצי(@ארצית,@מגדל,@20261001)
+define case3()
+  under "Eighty homes may move to the national body after six months, or nine when another body must approve (3)" if not (תיח_מסלול_ארצי(@ארצית,@בניין_קטן,@20261001))
+define case4()
+  under "A minister's order opens the national route for its area while it lasts" if תיח_מסלול_ארצי(@ארצית,@רובע,@20270115) and not תיח_הסמכה_בתוקף(@עירייה,@20280601) and not תיח_הסמכה_בתוקף(@עירייה_ב,@20270115)

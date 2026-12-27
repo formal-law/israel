@@ -1,5 +1,6 @@
 {
   "parts": [
+    "calendar",
     "p01",
     "p02current",
     "p03",
@@ -37,8 +38,16 @@
     "principal"
   ],
   "assemblies": {
+    "calendar": {
+      "books": [
+        "calendar.law"
+      ],
+      "record": "calendar.cases.law",
+      "contract": "calendar.contract"
+    },
     "p01": {
       "books": [
+        "p01-deps.law",
         "p01.law"
       ],
       "record": "p01.cases.law",
@@ -46,6 +55,7 @@
     },
     "p02current": {
       "books": [
+        "p02current-deps.law",
         "p02current.law"
       ],
       "record": "p02current.cases.law",
@@ -53,6 +63,7 @@
     },
     "p03": {
       "books": [
+        "p03-deps.law",
         "p03.law"
       ],
       "record": "p03.cases.law",
@@ -60,6 +71,7 @@
     },
     "p04": {
       "books": [
+        "p04-deps.law",
         "p04.law"
       ],
       "record": "p04.cases.law",
@@ -67,6 +79,7 @@
     },
     "p05": {
       "books": [
+        "p05-deps.law",
         "p05.law"
       ],
       "record": "p05.cases.law",
@@ -74,6 +87,7 @@
     },
     "p06": {
       "books": [
+        "p06-deps.law",
         "p06.law"
       ],
       "record": "p06.cases.law",
@@ -81,6 +95,7 @@
     },
     "p07": {
       "books": [
+        "p07-deps.law",
         "p07.law"
       ],
       "record": "p07.cases.law",
@@ -88,6 +103,7 @@
     },
     "p08": {
       "books": [
+        "p08-deps.law",
         "p08.law"
       ],
       "record": "p08.cases.law",
@@ -95,6 +111,7 @@
     },
     "p09": {
       "books": [
+        "p09-deps.law",
         "p09.law"
       ],
       "record": "p09.cases.law",
@@ -102,6 +119,7 @@
     },
     "p10": {
       "books": [
+        "p10-deps.law",
         "p10.law"
       ],
       "record": "p10.cases.law",
@@ -109,6 +127,7 @@
     },
     "p11": {
       "books": [
+        "p11-deps.law",
         "p11.law"
       ],
       "record": "p11.cases.law",
@@ -116,6 +135,7 @@
     },
     "p12": {
       "books": [
+        "calendar.law",
         "p12.law"
       ],
       "record": "p12.cases.law",
@@ -123,6 +143,7 @@
     },
     "p13": {
       "books": [
+        "calendar.law",
         "p13.law"
       ],
       "record": "p13.cases.law",
@@ -130,6 +151,7 @@
     },
     "p14": {
       "books": [
+        "calendar.law",
         "p14.law"
       ],
       "record": "p14.cases.law",
@@ -137,6 +159,7 @@
     },
     "p15": {
       "books": [
+        "calendar.law",
         "p15.law"
       ],
       "record": "p15.cases.law",
@@ -144,6 +167,7 @@
     },
     "p16": {
       "books": [
+        "calendar.law",
         "p16.law"
       ],
       "record": "p16.cases.law",
@@ -151,6 +175,7 @@
     },
     "p17": {
       "books": [
+        "calendar.law",
         "p17.law"
       ],
       "record": "p17.cases.law",
@@ -158,6 +183,7 @@
     },
     "p18": {
       "books": [
+        "calendar.law",
         "p18.law"
       ],
       "record": "p18.cases.law",
@@ -165,6 +191,7 @@
     },
     "p19": {
       "books": [
+        "calendar.law",
         "p19.law"
       ],
       "record": "p19.cases.law",
@@ -180,6 +207,7 @@
     },
     "p21": {
       "books": [
+        "calendar.law",
         "p21.law"
       ],
       "record": "p21.cases.law",
@@ -187,6 +215,7 @@
     },
     "p22": {
       "books": [
+        "calendar.law",
         "p22.law"
       ],
       "record": "p22.cases.law",
@@ -194,6 +223,7 @@
     },
     "p23": {
       "books": [
+        "calendar.law",
         "p23.law"
       ],
       "record": "p23.cases.law",
@@ -201,6 +231,7 @@
     },
     "p24": {
       "books": [
+        "calendar.law",
         "p24.law"
       ],
       "record": "p24.cases.law",
@@ -208,6 +239,7 @@
     },
     "p25": {
       "books": [
+        "calendar.law",
         "p25.law"
       ],
       "record": "p25.cases.law",
@@ -215,6 +247,7 @@
     },
     "p26": {
       "books": [
+        "calendar.law",
         "p26.law"
       ],
       "record": "p26.cases.law",
@@ -222,6 +255,7 @@
     },
     "p27": {
       "books": [
+        "calendar.law",
         "p27.law"
       ],
       "record": "p27.cases.law",
@@ -229,6 +263,7 @@
     },
     "p28current": {
       "books": [
+        "calendar.law",
         "p28current.law"
       ],
       "record": "p28current.cases.law",
@@ -258,6 +293,7 @@
     },
     "p32": {
       "books": [
+        "calendar.law",
         "p32.law"
       ],
       "record": "p32.cases.law",

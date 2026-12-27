@@ -1,0 +1,4 @@
+define case1()
+  under "Three of nine members can demand a transcript, two cannot" if תה_הכנת_תמליל_ומסירה_לדורשים(@מוסד1_3,@ישיבה1)
+define case2()
+  under "Three of nine members can demand a transcript, two cannot (2)" if not (תה_הכנת_תמליל_ומסירה_לדורשים(@מוסד1_3,@ישיבה2))

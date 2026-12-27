@@ -1,0 +1,8 @@
+define case1()
+  under "A lone ordinary member cannot force a plenary debate, two can. Ten days for dispatch run for each addressee" if not (תד_דיון_קרוב(@ועדה1,@החלטה1,@20260319))
+define case2()
+  under "A lone ordinary member cannot force a plenary debate, two can. Ten days for dispatch run for each addressee (2)" if תד_דיון_קרוב(@ועדה1,@החלטה1,@20260321)
+define case3()
+  under "A lone ordinary member cannot force a plenary debate, two can. Ten days for dispatch run for each addressee (3)" if תד_שליחה_באיחור(@ועדה1,@רות,@החלטה1,@20260312) and תד_חובת_שליחה(@ועדה1,@רות,@החלטה1,@20260321)
+define case4()
+  under "A lone ordinary member cannot force a plenary debate, two can. Ten days for dispatch run for each addressee (4)" if not (תד_שליחה_באיחור(@ועדה1,@דן,@החלטה1,@20260312))

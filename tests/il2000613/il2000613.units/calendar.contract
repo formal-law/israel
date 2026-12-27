@@ -1,0 +1,6 @@
+define calendarMonth()
+  under "calendarMonth" if חלפו_חודשים(@1,@20240131,@20240229) and not חלפו_חודשים(@2,@20240131,@20240301)
+define calendarDays()
+  under "calendarDays" if not חלפו_יותר_מ(@30,@20240131,@20240301)
+define calendarDaysLater()
+  under "calendarDaysLater" if חלפו_יותר_מ(@21,@20240131,@20240229)

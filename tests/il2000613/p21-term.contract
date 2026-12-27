@@ -1,0 +1,4 @@
+define case1()
+  under "A listed appraiser serves ten years or until seventy, whichever comes first" if תכא_כהונה(@נועה,@20291231) and not תכא_כהונה(@נועה,@20300101)
+define case2()
+  under "A listed appraiser serves ten years or until seventy, whichever comes first (2)" if תכא_כהונה(@גיל,@20260614) and not תכא_כהונה(@גיל,@20260615)

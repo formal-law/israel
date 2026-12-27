@@ -1,0 +1,8 @@
+define case1()
+  under "A temporary order without the other side, then a hearing" if תכד_עיכוב_צד_אחד_בתוקף(@פז,@עניין3,@20260903)
+define case2()
+  under "A temporary order without the other side, then a hearing (2)" if not (תכד_עיכוב_צד_אחד_בתוקף(@פז,@עניין3,@20260905))
+define case3()
+  under "A temporary order without the other side, then a hearing (3)" if תכד_עיכוב_צד_אחד_בתוקף(@קרן,@עניין4,@20260908)
+define case4()
+  under "A temporary order without the other side, then a hearing (4)" if not (תכד_עיכוב_צד_אחד_בתוקף(@קרן,@עניין4,@20260909))

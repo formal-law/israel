@@ -1,0 +1,8 @@
+define case1()
+  under "A building put up after the deposit notice is not paid for; an older one on the same land is" if תכא_זכאות(@ועדה,@רות,@תכנית,@מגרש)
+define case2()
+  under "A building put up after the deposit notice is not paid for; an older one on the same land is (2)" if תכא_פיצוי_בעד(@רות,@תכנית,@מגרש,@בית) and not תכא_פיצוי_בעד(@רות,@תכנית,@מגרש,@מחסן)
+define case3()
+  under "A shelter plan that hardens an older national plan is exempt only within thirty months and with approval" if תכא_פטור_מיגון(@תכנית_מיגון_א)
+define case4()
+  under "A shelter plan that hardens an older national plan is exempt only within thirty months and with approval (2)" if not (תכא_פטור_מיגון(@תכנית_מיגון_ב))

@@ -1,0 +1,8 @@
+define case1()
+  under "Special powers end five years after accreditation without an overall plan, and return when one is submitted" if not (תח_סמכות_נשמרת(@ועדה1,@תכנית1,@מגרש1,@20260201))
+define case2()
+  under "Special powers end five years after accreditation without an overall plan, and return when one is submitted (2)" if תח_סמכות_נשמרת(@ועדה1,@תכנית2,@מגרש1,@20260201)
+define case3()
+  under "Special powers end five years after accreditation without an overall plan, and return when one is submitted (3)" if תח_סמכות_נשמרת(@ועדה1,@תכנית1,@מגרש1,@20260301)
+define case4()
+  under "Special powers end five years after accreditation without an overall plan, and return when one is submitted (4)" if תח_פקיעה_לפרסום(@ועדה1,@תכנית1,@מגרש1,@20260901)

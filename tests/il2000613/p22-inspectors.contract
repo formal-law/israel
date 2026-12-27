@@ -1,0 +1,8 @@
+define case1()
+  under "An inspector needs the employer's consent and a police answer within three months" if תכב_תנאי_הסמכה(@ועדה,@דן,@ביקור) and not תכב_תנאי_הסמכה(@ועדה,@יעל,@ביקור)
+define case2()
+  under "Entry to a home needs a warned adult holder's consent at a reasonable hour, or a warrant" if across some record (תכב_כניסה_לפיקוח(@ועדה,@דן,@בית,@ביקור)) and across some record (not (תכב_כניסה_לפיקוח(@ועדה,@דן,@בית,@ביקור)))
+define case3()
+  under "Entry to a home needs a warned adult holder's consent at a reasonable hour, or a warrant (2)" if תכב_כניסה_לפיקוח(@ועדה,@דן,@בית,@ביקור) or not תכב_הודיע_זכות_סירוב(@דן,@רות,@ביקור)
+define case4()
+  under "Entry to a home needs a warned adult holder's consent at a reasonable hour, or a warrant (3)" if not (תכב_כניסה_בחשד_וכוח_סביר_כלפי_רכוש(@ועדה,@דן,@בית,@ביקור))

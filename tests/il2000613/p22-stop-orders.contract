@@ -1,0 +1,8 @@
+define case1()
+  under "A stop-work order comes before any charge, and work done after its service may be pulled down for a year" if תכב_הפסקה_מיידית(@ועדה,@מהנדס,@רות,@מגרש,@יציקה,@צו_א)
+define case2()
+  under "A stop-work order comes before any charge, and work done after its service may be pulled down for a year (2)" if תכב_הריסת_התוספת_בלבד(@ועדה,@מהנדס,@רות,@מגרש,@צו_ב,@צו_א) and not תכב_הריסת_התוספת_בלבד(@ועדה,@מהנדס,@רות,@מגרש,@צו_ג,@צו_א)
+define case3()
+  under "The authority may act in the owner's place after twenty-one days" if not תכב_ביצוע_חלופי_בידי_רשות(@ועדה,@מגרש,@צו_ב,@20260326) and תכב_ביצוע_חלופי_בידי_רשות(@ועדה,@מגרש,@צו_ב,@20260327)
+define case4()
+  under "An urgent provisional order lasts five days at most" if תכב_ארעי_בתוקף(@רות,@מגרש,@חפירה,@20260306) and not תכב_ארעי_בתוקף(@רות,@מגרש,@חפירה,@20260307)

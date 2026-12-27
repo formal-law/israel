@@ -1,0 +1,6 @@
+define case1()
+  under "Rebuilding may add up to the existing floor area, within the cap for the town" if תז_אישור_הגדלה13ב(@ועדה1,@תכנית1,@מגרש1,@20260301)
+define case2()
+  under "Rebuilding may add up to the existing floor area, within the cap for the town (2)" if not (תז_אישור_הגדלה13ב(@ועדה1,@תכנית2,@מגרש1,@20260301))
+define case3()
+  under "Rebuilding may add up to the existing floor area, within the cap for the town (3)" if not (תז_אישור_הגדלה13ב(@ועדה1,@תכנית1,@מגרש1,@20260228))

@@ -1,0 +1,8 @@
+define case1()
+  under "A privatised site stays a security site seven years unless a plan is deposited and then approved" if תיח_מתקן(@מפעל,@20251231) and not תיח_מתקן(@מפעל,@20260101)
+define case2()
+  under "A privatised site stays a security site seven years unless a plan is deposited and then approved (2)" if תיח_תקופת_מעבר(@מספנה,@20260228) and not תיח_תקופת_מעבר(@מספנה,@20260301)
+define case3()
+  under "A privatised site stays a security site seven years unless a plan is deposited and then approved (3)" if not (תיח_מפרט_שאינו_תכנית_פוגעת(@מחסן_ישן))
+define case4()
+  under "Extra building needs at most fifteen percent and must be built in time" if תיח_רשות_היתר_נוסף(@אולם,@מספנה,@20251231) and not תיח_רשות_היתר_נוסף(@האנגר,@מספנה,@20251231)

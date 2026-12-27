@@ -1,0 +1,6 @@
+define case1()
+  under "A home is entered without consent only by day after three days' written notice" if across some record (תיח_כניסה(@פקח,@בית,@20260303)) and across some record (not (תיח_כניסה(@פקח,@בית,@20260303)))
+define case2()
+  under "A home is entered without consent only by day after three days' written notice (2)" if תיח_כניסה(@פקח,@בית,@20260304)
+define case3()
+  under "A change direction takes effect only after the ten and fifteen day periods or a final decision" if not תיח_תוקף_ללא_סימן_ט(@תכנית,@מספנה,@20260320) and תיח_תוקף_ללא_סימן_ט(@תכנית,@מספנה,@20260321)

@@ -1,0 +1,8 @@
+define case1()
+  under "A committee that let its building survey lapse" if not (תכד_החמיצה_סקר_או_עדכון(@ותיקה,@20190601))
+define case2()
+  under "A committee that let its building survey lapse (2)" if not (תכד_רשות_ביצוע_וחיוב_כפל(@ותיקה,@מנהלת,@20240520))
+define case3()
+  under "A committee that let its building survey lapse (3)" if תכד_רשות_ביצוע_וחיוב_כפל(@ותיקה,@מנהלת,@20240521)
+define case4()
+  under "A committee that let its building survey lapse (4)" if not (תכד_רשות_ביצוע_וחיוב_כפל(@חרוצה,@מנהלת,@20240521))
