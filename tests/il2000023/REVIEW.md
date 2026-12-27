@@ -15,6 +15,8 @@ One assessment month per record. Use complete lists for dated actions, measured 
 
 The 14 earlier checks retain the 24/25% comparison, direction of family evidence and open medical travel approval. The prior review recorded sensitivity to reversing the family link. `transition.facts` checks both agreement references, prior recognition and three distinct duties pending across the amendment. `amounts.facts` checks household and deduction caps.
 
+[Measurements](measure.facts) compare two recipients under §15. An age of 54 on the second record leaves the first recipient at 55. Use one age per person at each assessment. Record months separately for each person and arrest under §1, release under §15 and period of income support immediately before the claim under §17C. Use a fresh event for a new claim and a new snapshot for a later assessment. [Missing measurements](unmeasured.facts) leave the corresponding thresholds open unless established independently.
+
 ## Questions for review
 
 Section 15(b) continues family payments for six months from immigration. If immigration occurs one month after release, does payment end at month seven or continue to month twelve? The model uses the immigration window once it applies. Guidance on a minimum twelve-month entitlement would change that reading. This appears specific to the release and immigration provisions.

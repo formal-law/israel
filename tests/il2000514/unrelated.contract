@@ -1,0 +1,4 @@
+define case1()
+  under "A different proposal supplies only an excessive total" if across some record (בפועל(@סמי,@חסר,@2024051201)) and across some record (not (בפועל(@סמי,@חסר,@2024051201)))
+define case2()
+  under "A different proposal supplies only an excessive total (2)" if not (בפועל(@סמי,@ארוך,@2024051201))

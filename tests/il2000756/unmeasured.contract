@@ -1,0 +1,6 @@
+define case1()
+  under "Unknown duration and child age at a single decision" if across some record (דיון_בביטול_נשק(@דן,@צו)) and across some record (not (דיון_בביטול_נשק(@דן,@צו)))
+define case2()
+  under "Unknown duration and child age at a single decision (2)" if across some record (פיקוח_להגנת_קטין(@דן,@ילד,@צו)) and across some record (not (פיקוח_להגנת_קטין(@דן,@ילד,@צו)))
+define case3()
+  under "Unknown duration and child age at a single decision (3)" if (פיקוח_להגנת_קטין(@דן,@ילד,@צו) and טרם_ארבע_עשרה(@ילד,@צו)) or (not פיקוח_להגנת_קטין(@דן,@ילד,@צו) and not טרם_ארבע_עשרה(@ילד,@צו))

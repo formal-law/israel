@@ -1,0 +1,8 @@
+define case1()
+  under "Different notices can give the same stamp different lead times" if not (החלפה_בהודעה_מספקת(@ראשונה))
+define case2()
+  under "Different notices can give the same stamp different lead times (2)" if הודעה_מספקת_לבול(@נוספת,@ירוק)
+define case3()
+  under "Different notices can give the same stamp different lead times (3)" if הודעה_מספקת_לבול(@אחרת,@כחול)
+define case4()
+  under "Different notices can give the same stamp different lead times (4)" if not (הודעה_מספקת_לבול(@אחרת,@ירוק))

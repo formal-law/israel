@@ -1,0 +1,8 @@
+define case1()
+  under "Each interval is absent" if across some record (מחיקת_פירוט(@מכתב,@פרטא)) and across some record (not (מחיקת_פירוט(@מכתב,@פרטא)))
+define case2()
+  under "Each interval is absent (2)" if across some record (מועד_שערים(@שערים)) and across some record (not (מועד_שערים(@שערים)))
+define case3()
+  under "Each interval is absent (3)" if across some record (מועד_תקנות_סמוכים(@תקנות)) and across some record (not (מועד_תקנות_סמוכים(@תקנות)))
+define case4()
+  under "Each interval is absent (4)" if across some record (סמכות_חריגה_לשעות_וסכומים(@א)) and across some record (not (סמכות_חריגה_לשעות_וסכומים(@א)))

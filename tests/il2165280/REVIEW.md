@@ -14,6 +14,8 @@ Sections 53–54 give the capped transport allocation and implementation powers.
 
 The earlier record reported ten successful checks and a failed substitution of a different notice for the stay. The migrated controls retain these distinctions.
 
+[Storage and commencement](measurements.facts) uses one elapsed period per stored item at the observation in §40. A hold depends separately on continuing need. Each dated action has its own count of full years from the operative day for §12(b), or months before that day for §§57 and 58(1). Supply each known value once, using the shifted day when applicable. With [no measurement](unmeasured.facts), the relevant threshold stays open. Fifteen months of lead time necessarily exceeds six. These checks do not derive elapsed periods from calendar dates.
+
 ## Questions for review
 
 - Under §§34–36 an official needs to inspect a notice to investigate a request before warning the recipient. Does the missing warning block permission or breach an independent duty? The draft separates the two duties and ends this route to viewing once examination finishes. Vary the warning time in viewing.facts. Guidance on consent or sequencing would distinguish the readings in other disclosure laws too.

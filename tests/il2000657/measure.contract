@@ -1,0 +1,8 @@
+define case1()
+  under "One request concerns a seven-year-old item and another concerns an eight-year-old item" if not (עילת_דחייה(@ראשונה,@משרד,@דוח))
+define case2()
+  under "One request concerns a seven-year-old item and another concerns an eight-year-old item (2)" if עילת_דחייה(@שנייה,@משרד,@תקציב)
+define case3()
+  under "Creation and receipt may have different ages at the same request" if עילת_דחייה(@ראשונה,@משרד,@טיוטה)
+define case4()
+  under "A third request lacks an age despite known ages on the other requests" if across some record (עילת_דחייה(@שלישית,@משרד,@דוח)) and across some record (not (עילת_דחייה(@שלישית,@משרד,@דוח)))

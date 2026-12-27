@@ -1,0 +1,2 @@
+define case1()
+  under "Both consents without a service total" if across some record (בפועל(@סמי,@חסר,@2024051201)) and across some record (not (בפועל(@סמי,@חסר,@2024051201)))

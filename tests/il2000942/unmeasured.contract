@@ -1,0 +1,2 @@
+define case1()
+  under "Notice identified but interval unknown" if across some record (הודעה_מספקת_לבול(@ראשונה,@ירוק)) and across some record (not (הודעה_מספקת_לבול(@ראשונה,@ירוק)))

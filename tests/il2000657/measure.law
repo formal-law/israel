@@ -1,0 +1,28 @@
+# Written by tools/cases.py from measure.facts. Change that file.
+סוג אדם = אין
+סוג בקשה = ראשונה, שנייה, שלישית
+סוג גוף = משרד
+סוג מועד = 0
+סוג מסמך = דוח, תקציב, טיוטה
+סוג משך = 7, 8
+סוג עתירה = אין
+סוג פעולה = אין
+סוג שנה = 0
+סוג תאריך = 20240101
+
+# One request concerns a seven-year-old item and another concerns an eight-year-old item
+לא משאבים_בלתי_סבירים(ראשונה)
+כן שנים_מאז_יצירה_או_קבלה(ראשונה,משרד,דוח,7)
+כן קושי_ממשי(משרד,דוח)
+לא לא_אותר_או_נעדר(משרד,דוח)
+לא פורסם_וזמין(דוח)
+כן שנים_מאז_יצירה_או_קבלה(שנייה,משרד,תקציב,8)
+כן קושי_ממשי(משרד,תקציב)
+
+# Creation and receipt may have different ages at the same request
+כן שנים_מאז_יצירה_או_קבלה(ראשונה,משרד,טיוטה,8)
+כן שנים_מאז_קבלה_בנוסף_ליצירה(ראשונה,משרד,טיוטה,7)
+כן קושי_ממשי(משרד,טיוטה)
+
+# A third request lacks an age despite known ages on the other requests
+לא משאבים_בלתי_סבירים(שלישית)

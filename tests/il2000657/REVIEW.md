@@ -12,6 +12,8 @@
 
 Use YYYYMMDD for dates, YYYYMMDDnn or ordered instants for events and complete lists for closed registers. Refrigerator safety informed matching exceptions to records. Military rescue informed preserving earlier events through a change of authority. Both examples had two clean model readings at `1a55bdb5`. Author checks and a focused blind sample only. No lawyer reviewed this work.
 
+Both editions measure age under §8(2) for each request, authority and item. Supply one elapsed period for a single relevant event. If both events matter, give creation first and enter receipt in the additional field. Flag a relevant second date whose age is unknown. [The age checks](measure.facts) combine real retrieval difficulty with more than seven years since either event. Seven years on one request stays seven when another item is eight years old. [Missing age evidence](unmeasured.facts) leaves this threshold open. Replaying the same 19 submissions after this change preserved all 62 answers.
+
 ## Questions for review
 
 - §14(a)(17) and [2016 §6(b)–(c)](../../publications/2016-08-16-2579-1219/update.he.txt). A listed unit has direction but no confirmed transfer after July 2017. The draft requires transfer evidence. The deadline alone might instead switch supervision. An order naming another unit leaves the answer open. Check individual commencement orders in analogous laws.

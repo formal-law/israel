@@ -1,0 +1,4 @@
+define case1()
+  under "Substantial retrieval difficulty and no age evidence" if across some record (עילת_דחייה(@ראשונה,@משרד,@דוח)) and across some record (not (עילת_דחייה(@ראשונה,@משרד,@דוח)))
+define case2()
+  under "Substantial retrieval difficulty and no age evidence (2)" if (עילת_דחייה(@ראשונה,@משרד,@דוח) and מעל_שבע_ללא_מניין(@ראשונה,@משרד,@דוח)) or (not עילת_דחייה(@ראשונה,@משרד,@דוח) and not מעל_שבע_ללא_מניין(@ראשונה,@משרד,@דוח))
