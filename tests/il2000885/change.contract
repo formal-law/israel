@@ -1,0 +1,6 @@
+define case1()
+  under "Identical trade across amendment" if עבירת_מסחר(@דן,@עסק,@2012080499) and עבירת_מסחר(@דן,@עסק,@2012080500)
+define case2()
+  under "Identical trade across amendment (2)" if שבע_שנים_או_קנס_או_שניהם(@דן,@קודם,@2012090100) and not עשר_שנים_או_פי_חמש(@דן,@קודם,@2012090100)
+define case3()
+  under "Identical trade across amendment (3)" if עשר_שנים_או_פי_חמש(@דן,@חדש,@2012090100) and not עשר_שנים_או_פי_חמש(@דן,@חדש,@2012080500)

@@ -1,0 +1,8 @@
+define case1()
+  under "An express retrospective date and a default date" if בטלות_עסקה(@דן,@קרן,@ישן,@2015030100,@2015030300) and not בטלות_עסקה(@דן,@קרן,@ישן,@2015030100,@2015030100)
+define case2()
+  under "An express retrospective date and a default date (2)" if not (בטלות_עסקה(@דן,@קרן,@רגיל,@2015030100,@2015030300))
+define case3()
+  under "An express retrospective date and a default date (3)" if across some record (בטלות_ועונש_שישה_או_מאה(@דן,@קרן,@ישן,@2015030100,@2015030300)) and across some record (not (בטלות_ועונש_שישה_או_מאה(@דן,@קרן,@ישן,@2015030100,@2015030300)))
+define case4()
+  under "An express retrospective date and a default date (4)" if הקניה(@רון,@קרן,@2015030200) and not הקניה(@רון,@קרן,@2015030300)

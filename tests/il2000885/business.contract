@@ -1,0 +1,8 @@
+define case1()
+  under "Different roles in two banks" if הדרכה_ופיקוח(@דן,@א,@זיהוי,@2025010100) and not הדרכה_ופיקוח(@דן,@ב,@זיהוי,@2025010100)
+define case2()
+  under "Different roles in two banks (2)" if סמכות_עיצום(@א,@ראשון,@2025010100) and not סמכות_עיצום(@א,@ראשון,@2025010200)
+define case3()
+  under "Different roles in two banks (3)" if not (חסם_אישום(@א,@ראשון,@2025010200))
+define case4()
+  under "Different roles in two banks (4)" if אחריות_נלווית(@גל,@א,@ראשון,@2025010100) and not אחריות_נלווית(@דן,@א,@ראשון,@2025010100)

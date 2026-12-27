@@ -1,0 +1,4 @@
+define case1()
+  under "Loss of half of earning capacity and the subsistence ceiling" if בגבול_הכנסה_לאבדן(@גל,@אביב,@18000) and not בגבול_הכנסה_לאבדן(@גל,@אביב,@18001)
+define case2()
+  under "Loss of half of earning capacity and the subsistence ceiling (2)" if הכנסת_מחיה_לתכוף(@גל,@אביב,@36000) and not הכנסת_מחיה_לתכוף(@גל,@אביב,@40000)

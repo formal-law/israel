@@ -1,0 +1,8 @@
+define case1()
+  under "One chain involves a negotiable instrument" if העברה_חסרת_תוקף(@שטר,@ג,@2015030101) and not העברה_חסרת_תוקף(@תלוש,@ד,@2015030101)
+define case2()
+  under "One chain involves a negotiable instrument (2)" if העברה_חסרת_תוקף(@תלוש,@ב,@2015030200) and not העברה_חסרת_תוקף(@שטר,@ג,@2015030200)
+define case3()
+  under "One chain involves a negotiable instrument (3)" if אין_זכויות(@מניה,@ה,@2015030100) and not אין_זכויות(@מניה,@ה,@2015030101)
+define case4()
+  under "One chain involves a negotiable instrument (4)" if איסור_הכרה(@מניה,@ה,@2015030101)

@@ -1,0 +1,8 @@
+define case1()
+  under "A later appointment and a second demand" if חובת_מסירה(@רון,@גל,@ב,@מכתב,@2020030101) and not חובת_מסירה(@רון,@גל,@א,@מכתב,@2020030101)
+define case2()
+  under "A later appointment and a second demand (2)" if חובת_מסירה(@רון,@גל,@ב,@מכתב,@2020030200) and not עשר_ליום(@רון,@גל,@ב,@מכתב,@2020030200)
+define case3()
+  under "A later appointment and a second demand (3)" if עשר_ליום(@רון,@גל,@ב,@טופס,@2020030300) and not חובת_מסירה(@רון,@גל,@ב,@מכתב,@2020030300)
+define case4()
+  under "A later appointment and a second demand (4)" if קביל_גם_נגדו(@רון,@גל,@ב,@מכתב,@2020030400) and חובת_מסירה(@רון,@גל,@ג,@מכתב,@2020030400)
