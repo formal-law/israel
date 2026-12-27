@@ -1,0 +1,4 @@
+define case1()
+  under "64 An active manager answers unless everything possible was done" if הפר_חובת_פיקוח(@מנהלת,@הפעלה1)
+define case2()
+  under "64 An active manager answers unless everything possible was done (2)" if not (הפר_חובת_פיקוח(@סגן,@הפעלה1))

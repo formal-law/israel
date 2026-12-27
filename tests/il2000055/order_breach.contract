@@ -1,0 +1,8 @@
+define case1()
+  under "63(א)(7), 47(ב) Use against a stop order is a breach but not while the order is suspended" if הפרת_צו(@חברה,@הפעלה1)
+define case2()
+  under "63(א)(7), 47(ב) Use against a stop order is a breach but not while the order is suspended (2)" if not (הפרת_צו(@חברה,@הפעלה2))
+define case3()
+  under "47(ב) A suspension granted without the other side is heard within seven days" if not (איחור_בדיון_בצדדים(@צו1,@20250211))
+define case4()
+  under "47(ב) A suspension granted without the other side is heard within seven days (2)" if איחור_בדיון_בצדדים(@צו1,@20250213)

@@ -1,0 +1,8 @@
+define case1()
+  under "23(ה) The planning body waits ninety days for the officer's opinion" if חסם_תכנוני(@תכנית1,@הפקדה_או_העברה,@20250401)
+define case2()
+  under "23(ה) The planning body waits ninety days for the officer's opinion (2)" if not (חסם_תכנוני(@תכנית1,@הפקדה_או_העברה,@20250402))
+define case3()
+  under "23(ו) A plan is not approved after the permit was refused unless reasons are recorded" if חסם_תכנוני(@תכנית1,@אישור,@20250402)
+define case4()
+  under "23(ו) A plan is not approved after the permit was refused unless reasons are recorded (2)" if not (חסם_תכנוני(@תכנית2,@אישור,@20250402))

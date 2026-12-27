@@ -1,0 +1,6 @@
+define case1()
+  under "58 Shekel interest and arrears fees from 1 January 2025" if תוספת_פיגור(@דנה,@הפעלה1,@הפרשי_הצמדה_וריבית,@20241231)
+define case2()
+  under "58 Shekel interest and arrears fees from 1 January 2025 (2)" if תוספת_פיגור(@דנה,@הפעלה1,@ריבית_שקלית_ודמי_פיגורים,@20250101)
+define case3()
+  under "58 Shekel interest and arrears fees from 1 January 2025 (3)" if not (תוספת_פיגור(@דנה,@הפעלה1,@הפרשי_הצמדה_וריבית,@20250101))

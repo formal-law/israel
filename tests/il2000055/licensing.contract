@@ -1,0 +1,6 @@
+define case1()
+  under "33 A stricter condition binds only for recorded reasons or a continuing exceedance" if not (תנאי_תקף_לעסק(@תנאי1,@מכבסה,@20250201))
+define case2()
+  under "33 A stricter condition binds only for recorded reasons or a continuing exceedance (2)" if תנאי_תקף_לעסק(@תנאי2,@מכבסה,@20250201)
+define case3()
+  under "30(א) Fee regulations need both consents" if not (תקנות_תשלום_כדין(@אגרה,@20250201))

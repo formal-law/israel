@@ -1,0 +1,3 @@
+book il2000055.units/orders-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000055.units/orders.law lexicon ../../../hereby/lexicons/he.txt
+record order_breach.law lexicon ../../../hereby/lexicons/he.txt

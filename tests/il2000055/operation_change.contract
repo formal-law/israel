@@ -1,0 +1,4 @@
+define case1()
+  under "27(א) A significant change needs written approval before it is made" if הפרת_איסור_שינוי(@חברה,@שינוי1)
+define case2()
+  under "27(א) A significant change needs written approval before it is made (2)" if not (הפרת_איסור_שינוי(@חברה,@שינוי2))

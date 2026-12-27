@@ -1,0 +1,22 @@
+# Written by tools/cases.py from plan.facts. Change that file.
+סוג אדם = משרד_התחבורה, שרה, מיכל
+סוג מזהם = חומר_חדש, אוזון
+סוג שנה = 2022, 2026, 2027, 2028
+סוג תאריך = 20220401, 20270401, 20270402, 20270701, 20270331, 20280501
+
+# 5(ד) The national plan needs an update once five years have passed
+כן אושרה_או_עודכנה_תכנית_לאומית(20220401)
+
+# 5(ב)-(ג) Ministries report by 31 March and the minister by 30 June
+כן חייב_בדוח(משרד_התחבורה,פעולות_משרדי_הממשלה,2026)
+כן חייב_בדוח(שרה,יישום_התכנית,2026)
+כן הוגש_דוח(שרה,יישום_התכנית,2026,20270701)
+
+# 22ו(ב) The first report on objections covers the year of the appointed day
+כן חייב_בדוח(שרה,השגות,2026)
+כן חייב_בדוח(שרה,השגות,2027)
+
+# 6 The minister sets values for listed pollutants and the officer sets reference values for others
+כן החל_לכהן(שרה,שר_הסביבה,20220401)
+כן החל_לכהן(מיכל,ממונה,20220401)
+כן מנוי_בתוספת_הראשונה(אוזון)

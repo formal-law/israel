@@ -1,79 +1,55 @@
-First consolidated reading. Expected before drafting
+# Clean Air Law, 2008 (il2000055)
 
-One facility may be below a capacity limit while a second exceeds it. Preserve the filing deadline on its last day, reject late filings, and distinguish the official deciding from the official signing. Missing ownership must stay open. Examine the exception for a recent permit and the short remaining-term exclusion.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-[Mirror](https://he.wikisource.org/w/index.php?oldid=3088468), CC BY-SA 4.0. [Official gazette](https://fs.knesset.gov.il/25/law/25_lsr_4328606.pdf) https://olaw.org.il/laws/law-3208.pdf
-Gazette pages checked: SH 3208, cover and pp.798–821 §1(1)–(41) via position-ordered printed text, common §§6–8 checked with shared transcript. Adopted 2024-04-03, published 2024-04-16.
-Earlier publication gaps (type, LawID, date) —. No reconstruction of earlier snapshots.
+## Sources
 
-Gazette pages checked: SH 2174 pp.783–785 §§82–92 and commencement via rendered [original](https://olaw.org.il/laws/law-2174.pdf). Restored original amendments in place of incorporation notes, retaining the printed §86 reference to §70. Direct complaint rules are in §69. The mirror labels §91 תשע״א without supplying a replacement. The [Knesset consolidated comparison](https://fs.knesset.gov.il/25/committees/25_cs_bg_4240140.pdf#page=48) still reproduces the enactment text. Consequential provisions describe the originating change only. Consult each current target independently.
-Checked [SH 2290 §34](https://fs.knesset.gov.il/18/law/18_lsr_301171.pdf) for inspectors and [SH 2362 p.450 §§1–2](https://olaw.org.il/laws/law-2362.pdf) for the public comment period and the expired temporary exception through 31 May 2013. [SH 3046 §§55,57 and transition pp.301–302](https://olaw.org.il/laws/law-3046.pdf) puts the special electricity provisions into effect 1 September 2023. Interim risk documentation, procedure and initial reporting remain separate from the ordinary deadlines. SH 3117 p.178 §83 changes §§58,59,61, effective [1 January 2025 by order](https://www.gov.il/BlobFolder/legalinfo/standards_law/he/laws_standards-law_law11484.pdf#page=2). These are consolidated changes, not separate historical editions here.
+- Text: [Hebrew Wikisource](https://he.wikisource.org/w/index.php?oldid=3088468), CC BY-SA 4.0.
+- 2024 reform: SH 3208 pp. 798–821, [Knesset](https://fs.knesset.gov.il/25/law/25_lsr_4328606.pdf), [copy](https://olaw.org.il/laws/law-3208.pdf). Adopted 3 April 2024, published 16 April 2024. Its §§6–8 set the commencement dates.
+- Original amendments of other laws: [SH 2174 pp. 783–785](https://olaw.org.il/laws/law-2174.pdf), restored in place of incorporation notes. The printed §86 refers to §70 and is kept. The mirror labels §91 תשע״א. The [Knesset comparison](https://fs.knesset.gov.il/25/committees/25_cs_bg_4240140.pdf#page=48) reproduces the enactment text.
+- Inspectors: [SH 2290 §34](https://fs.knesset.gov.il/18/law/18_lsr_301171.pdf). Comment period: [SH 2362 p. 450](https://olaw.org.il/laws/law-2362.pdf), whose temporary exception ended on 31 May 2013.
+- Electricity, from 1 September 2023: [SH 3046 §§55, 57 and pp. 301–302](https://olaw.org.il/laws/law-3046.pdf).
+- Interest in §§58, 59 and 61: SH 3117 p. 178 §83, from 1 January 2025 by [order](https://www.gov.il/BlobFolder/legalinfo/standards_law/he/laws_standards-law_law11484.pdf#page=2).
+- Correction: [SH 3246 p. 1070](https://olaw.org.il/laws/law-3246.pdf), [Knesset](https://fs.knesset.gov.il/25/law/25_lsr_4690532.pdf).
+- Deferral orders: [KT 12481 p. 2448](https://olaw.org.il/takanot/takanot-12481.pdf).
 
-The base text represents SH 3208 before the correction. Its §1(14)(a) substitution fails to match the old heading literally, so the old heading remains until the correction. Its §1(28) changes only the initial actor. Section 8(a) takes effect in September 2024, with §8(b) reserved under §6(b). Both §25 regimes share one index key. Appointed-day markers show the date applicable in each edition. Schedule 1 keeps the bilingual names and symbols, with wiki formatting removed. No later inflation figures are projected backward. Verify computed amounts, permit-specific eligibility, and sector orders separately.
+Publications before April 2024 are not reconstructed. The current consolidated text is applied to earlier acts except where the rules state an earlier wording.
 
-Each application, owner, official, event, source, permit and date is bound separately. Dates are YYYYMMDD. Counts and capacities are in the named units. The last date parameter for an extension is its filing date. Schedule 3 classification, earliest activity across multiple installations, officer findings, external regulatory predicates, net time intervals and statutory deadlines relative to permit age are open evidence. The numbered cohorts correspond to §99(b)(1)–(7), with the nine-year cap and the alternative six-year rule. The ordinary routes assume no special transition unless explicitly queried. No closed-world inference from a missing observation.
+| Edition | Appointed day | Cohorts 2–6 of §99(b) | Particulars of a §50 notice |
+|---|---|---|---|
+| 2024-04-16 | 1 January 2027 | 1 January 2028–2032 | the officer |
+| 2024-07-16 | 1 January 2027 | 1 January 2028–2032 | the sender |
+| 2026-07-20, first order | 1 January 2027 | 1 May 2028–2032 | the sender |
+| 2026-07-20, second order | 5 September 2027 | 1 May 2028–2032 | the sender |
 
-36 checks per edition include actor changes, explicit adverse and unknown facts, maximum capacity, prior-permit continuity, short remaining term, non-transferable authorization, residual §26 authority, public and applicant dates, two waste deadlines, penalty and civil defenses. Independent temporary changes to ownership, population threshold, two filing cutoffs, comment term, payment term, the conjunctive defense and short-term exclusion must respectively break WrongOwner, Population, Transition, Landfill, Comment, Payment, Defense and ShortTerm. Check and verify run independently for each corrected edition.
+## How to supply records
 
-## 2024-07-16-3246-1070
+Dates are YYYYMMDD. Offices, ownership, activities, orders and suspensions have a first and a last dated event. On the recorded last day the status has ended. An event is one act or omission, on one day, at one source. An act that breaches two provisions is recorded as two linked events. An omission names the duty and, where relevant, the year, area or data deadline. The rules then compute whether the deadline passed.
 
-First consolidated reading. Expected before drafting
+Record capacity in the unit named in the third schedule, and for item 2.2 in kilograms an hour. An unrecorded capacity, population, concentration, weight or fleet size becomes an open finding. Hours in §25א count from one chosen zero point. If a request for particulars stopped the decision period, also list the day after the ordinary period ends. Otherwise the delay is reported later than it arose.
 
-One facility may be below a capacity limit while a second exceeds it. Preserve the filing deadline on its last day, reject late filings, and distinguish the official deciding from the official signing. Missing ownership must stay open. Examine the exception for a recent permit and the short remaining-term exclusion.
+Statements that a technique is best available, that pollution is strong or that conditions were kept remain open findings.
 
-[Mirror](https://he.wikisource.org/w/index.php?oldid=3088468), CC BY-SA 4.0. [Official gazette](https://fs.knesset.gov.il/25/law/25_lsr_4328606.pdf) https://olaw.org.il/laws/law-3208.pdf
-Gazette pages checked: SH 3208, cover and pp.798–821 §1(1)–(41) via position-ordered printed text, common §§6–8 checked with shared transcript. Adopted 2024-04-03, published 2024-04-16.
-Earlier publication gaps (type, LawID, date) —. No reconstruction of earlier snapshots.
+## Reading by section
 
-Gazette pages checked: SH 2174 pp.783–785 §§82–92 and commencement via rendered [original](https://olaw.org.il/laws/law-2174.pdf). Restored original amendments in place of incorporation notes, retaining the printed §86 reference to §70. Direct complaint rules are in §69. The mirror labels §91 תשע״א without supplying a replacement. The [Knesset consolidated comparison](https://fs.knesset.gov.il/25/committees/25_cs_bg_4240140.pdf#page=48) still reproduces the enactment text. Consequential provisions describe the originating change only. Consult each current target independently.
-Checked [SH 2290 §34](https://fs.knesset.gov.il/18/law/18_lsr_301171.pdf) for inspectors and [SH 2362 p.450 §§1–2](https://olaw.org.il/laws/law-2362.pdf) for the public comment period and the expired temporary exception through 31 May 2013. [SH 3046 §§55,57 and transition pp.301–302](https://olaw.org.il/laws/law-3046.pdf) puts the special electricity provisions into effect 1 September 2023. Interim risk documentation, procedure and initial reporting remain separate from the ordinary deadlines. SH 3117 p.178 §83 changes §§58,59,61, effective [1 January 2025 by order](https://www.gov.il/BlobFolder/legalinfo/standards_law/he/laws_standards-law_law11484.pdf#page=2). These are consolidated changes, not separate historical editions here.
+- **2, 50–52.** Powers that moved from the officer to the director are tested on the date of the act.
+- **3–12.** The six-month plan period includes its last day.
+- **13–14, 35, 39.** A breach needs regulations that apply to the act.
+- **17, 25, 28, 31, 99.** A permit is in force through its term, a renewal extension, a pending objection or the 2024 transition. Lawful cancellation or suspension or an unpaid levy ends each route.
+- **18–22א.** Decision periods, tolling, comments and hearings are separate from the merits.
+- **25א.** A limited unit is excused only for operating time. A malfunction demand covers all conditions.
+- **45–49.** An order binds only if lawful when made. Suspension and cancellation are dated.
+- **53–61א.** Base amounts are those printed in §53. The updated amount is not calculated.
+- **63.** Fines are counted in halves of the fine in §61(a)(4) of the Penal Law.
+- **82–92.** Only the originating change is stated. The amended laws must be consulted.
+- **104.** An order may move an item only to another of the listed dates.
 
-The base text represents SH 3208 before the correction. Its §1(14)(a) substitution fails to match the old heading literally, so the old heading remains until the correction. Its §1(28) changes only the initial actor. Section 8(a) takes effect in September 2024, with §8(b) reserved under §6(b). Both §25 regimes share one index key. Appointed-day markers show the date applicable in each edition. Schedule 1 keeps the bilingual names and symbols, with wiki formatting removed. No later inflation figures are projected backward. Verify computed amounts, permit-specific eligibility, and sector orders separately.
+The parts are drafted by chapter. Earlier editions are tested against their whole text.
 
-Each application, owner, official, event, source, permit and date is bound separately. Dates are YYYYMMDD. Counts and capacities are in the named units. The last date parameter for an extension is its filing date. Schedule 3 classification, earliest activity across multiple installations, officer findings, external regulatory predicates, net time intervals and statutory deadlines relative to permit age are open evidence. The numbered cohorts correspond to §99(b)(1)–(7), with the nine-year cap and the alternative six-year rule. The ordinary routes assume no special transition unless explicitly queried. No closed-world inference from a missing observation.
+## Questions for review
 
-36 checks per edition include actor changes, explicit adverse and unknown facts, maximum capacity, prior-permit continuity, short remaining term, non-transferable authorization, residual §26 authority, public and applicant dates, two waste deadlines, penalty and civil defenses. Independent temporary changes to ownership, population threshold, two filing cutoffs, comment term, payment term, the conjunctive defense and short-term exclusion must respectively break WrongOwner, Population, Transition, Landfill, Comment, Payment, Defense and ShortTerm. Check and verify run independently for each corrected edition.
-
-Gazette pages checked: SH 3246 p.1070 §1(1) corrects the prospective marginal heading and transfers the second §50 task as well as the first. https://olaw.org.il/laws/law-3246.pdf https://fs.knesset.gov.il/25/law/25_lsr_4690532.pdf
-
-## 2026-07-20-12481-2448
-
-First consolidated reading. Expected before drafting
-
-One facility may be below a capacity limit while a second exceeds it. Preserve the filing deadline on its last day, reject late filings, and distinguish the official deciding from the official signing. Missing ownership must stay open. Examine the exception for a recent permit and the short remaining-term exclusion.
-
-[Mirror](https://he.wikisource.org/w/index.php?oldid=3088468), CC BY-SA 4.0. [Official gazette](https://fs.knesset.gov.il/25/law/25_lsr_4328606.pdf) https://olaw.org.il/laws/law-3208.pdf
-Gazette pages checked: SH 3208, cover and pp.798–821 §1(1)–(41) via position-ordered printed text, common §§6–8 checked with shared transcript. Adopted 2024-04-03, published 2024-04-16.
-Earlier publication gaps (type, LawID, date) —. No reconstruction of earlier snapshots.
-
-Gazette pages checked: SH 2174 pp.783–785 §§82–92 and commencement via rendered [original](https://olaw.org.il/laws/law-2174.pdf). Restored original amendments in place of incorporation notes, retaining the printed §86 reference to §70. Direct complaint rules are in §69. The mirror labels §91 תשע״א without supplying a replacement. The [Knesset consolidated comparison](https://fs.knesset.gov.il/25/committees/25_cs_bg_4240140.pdf#page=48) still reproduces the enactment text. Consequential provisions describe the originating change only. Consult each current target independently.
-Checked [SH 2290 §34](https://fs.knesset.gov.il/18/law/18_lsr_301171.pdf) for inspectors and [SH 2362 p.450 §§1–2](https://olaw.org.il/laws/law-2362.pdf) for the public comment period and the expired temporary exception through 31 May 2013. [SH 3046 §§55,57 and transition pp.301–302](https://olaw.org.il/laws/law-3046.pdf) puts the special electricity provisions into effect 1 September 2023. Interim risk documentation, procedure and initial reporting remain separate from the ordinary deadlines. SH 3117 p.178 §83 changes §§58,59,61, effective [1 January 2025 by order](https://www.gov.il/BlobFolder/legalinfo/standards_law/he/laws_standards-law_law11484.pdf#page=2). These are consolidated changes, not separate historical editions here.
-
-The base text represents SH 3208 before the correction. Its §1(14)(a) substitution fails to match the old heading literally, so the old heading remains until the correction. Its §1(28) changes only the initial actor. Section 8(a) takes effect in September 2024, with §8(b) reserved under §6(b). Both §25 regimes share one index key. Appointed-day markers show the date applicable in each edition. Schedule 1 keeps the bilingual names and symbols, with wiki formatting removed. No later inflation figures are projected backward. Verify computed amounts, permit-specific eligibility, and sector orders separately.
-
-Each application, owner, official, event, source, permit and date is bound separately. Dates are YYYYMMDD. Counts and capacities are in the named units. The last date parameter for an extension is its filing date. Schedule 3 classification, earliest activity across multiple installations, officer findings, external regulatory predicates, net time intervals and statutory deadlines relative to permit age are open evidence. The numbered cohorts correspond to §99(b)(1)–(7), with the nine-year cap and the alternative six-year rule. The ordinary routes assume no special transition unless explicitly queried. No closed-world inference from a missing observation.
-
-36 checks per edition include actor changes, explicit adverse and unknown facts, maximum capacity, prior-permit continuity, short remaining term, non-transferable authorization, residual §26 authority, public and applicant dates, two waste deadlines, penalty and civil defenses. Independent temporary changes to ownership, population threshold, two filing cutoffs, comment term, payment term, the conjunctive defense and short-term exclusion must respectively break WrongOwner, Population, Transition, Landfill, Comment, Payment, Defense and ShortTerm. Check and verify run independently for each corrected edition.
-
-Gazette pages checked: KT 12481 p.2448 first order §1(a)–(b) changes the five intermediate dates and the two waste dates to 1 May. The common appointed day remains 1 January 2027 at this stage. https://olaw.org.il/takanot/takanot-12481.pdf
-
-## 2026-07-20-12481-2448b
-
-First consolidated reading. Expected before drafting
-
-One facility may be below a capacity limit while a second exceeds it. Preserve the filing deadline on its last day, reject late filings, and distinguish the official deciding from the official signing. Missing ownership must stay open. Examine the exception for a recent permit and the short remaining-term exclusion.
-
-[Mirror](https://he.wikisource.org/w/index.php?oldid=3088468), CC BY-SA 4.0. [Official gazette](https://fs.knesset.gov.il/25/law/25_lsr_4328606.pdf) https://olaw.org.il/laws/law-3208.pdf
-Gazette pages checked: SH 3208, cover and pp.798–821 §1(1)–(41) via position-ordered printed text, common §§6–8 checked with shared transcript. Adopted 2024-04-03, published 2024-04-16.
-Earlier publication gaps (type, LawID, date) —. No reconstruction of earlier snapshots.
-
-Gazette pages checked: SH 2174 pp.783–785 §§82–92 and commencement via rendered [original](https://olaw.org.il/laws/law-2174.pdf). Restored original amendments in place of incorporation notes, retaining the printed §86 reference to §70. Direct complaint rules are in §69. The mirror labels §91 תשע״א without supplying a replacement. The [Knesset consolidated comparison](https://fs.knesset.gov.il/25/committees/25_cs_bg_4240140.pdf#page=48) still reproduces the enactment text. Consequential provisions describe the originating change only. Consult each current target independently.
-Checked [SH 2290 §34](https://fs.knesset.gov.il/18/law/18_lsr_301171.pdf) for inspectors and [SH 2362 p.450 §§1–2](https://olaw.org.il/laws/law-2362.pdf) for the public comment period and the expired temporary exception through 31 May 2013. [SH 3046 §§55,57 and transition pp.301–302](https://olaw.org.il/laws/law-3046.pdf) puts the special electricity provisions into effect 1 September 2023. Interim risk documentation, procedure and initial reporting remain separate from the ordinary deadlines. SH 3117 p.178 §83 changes §§58,59,61, effective [1 January 2025 by order](https://www.gov.il/BlobFolder/legalinfo/standards_law/he/laws_standards-law_law11484.pdf#page=2). These are consolidated changes, not separate historical editions here.
-
-The base text represents SH 3208 before the correction. Its §1(14)(a) substitution fails to match the old heading literally, so the old heading remains until the correction. Its §1(28) changes only the initial actor. Section 8(a) takes effect in September 2024, with §8(b) reserved under §6(b). Both §25 regimes share one index key. Appointed-day markers show the date applicable in each edition. Schedule 1 keeps the bilingual names and symbols, with wiki formatting removed. No later inflation figures are projected backward. Verify computed amounts, permit-specific eligibility, and sector orders separately.
-
-Each application, owner, official, event, source, permit and date is bound separately. Dates are YYYYMMDD. Counts and capacities are in the named units. The last date parameter for an extension is its filing date. Schedule 3 classification, earliest activity across multiple installations, officer findings, external regulatory predicates, net time intervals and statutory deadlines relative to permit age are open evidence. The numbered cohorts correspond to §99(b)(1)–(7), with the nine-year cap and the alternative six-year rule. The ordinary routes assume no special transition unless explicitly queried. No closed-world inference from a missing observation.
-
-36 checks per edition include actor changes, explicit adverse and unknown facts, maximum capacity, prior-permit continuity, short remaining term, non-transferable authorization, residual §26 authority, public and applicant dates, two waste deadlines, penalty and civil defenses. Independent temporary changes to ownership, population threshold, two filing cutoffs, comment term, payment term, the conjunctive defense and short-term exclusion must respectively break WrongOwner, Population, Transition, Landfill, Comment, Payment, Defense and ShortTerm. Check and verify run independently for each corrected edition.
-
-Gazette pages checked: KT 12481 p.2448 first order §1(a)–(b) changes the five intermediate dates and the two waste dates to 1 May. Second order §1 additionally moves the appointed day to 5 September 2027. https://olaw.org.il/takanot/takanot-12481.pdf
+1. **§8(a).** On 1 October 2024 no forecast is published. The amendment names the director, but the definition of director begins only on the appointed day. Who is in breach, the officer or the director? The draft says the director. `alert.facts` shows the change of duty.
+2. **§103(b).** A company with a unified permit for one plant obtains its first unified permit for a second plant. Is the term seven or ten years? The draft counts first permits for each applicant and source, so seven. `permits.facts` shows a renewal and a second plant.
+3. **§99(a)–(b).** A permit's seven years end before its cohort date and no application has been filed yet. May the plant run until that date? The draft says yes, and coverage lapses after it without an application. `transition.facts` shows the last day.
+4. **§12(b).** A town of 20,000 outside the affected area is found to contribute to its pollution. Must it prepare a plan? The draft applies the 30,000 threshold to it. `local.facts` shows such a town.
+5. **§50, first edition.** After the appointed day the director sends the notice, but the uncorrected text still has the officer state its contents. Is a notice completed by the director valid? The draft says no for that edition only. `2024-04-16-3208-0798.facts` shows the officer's version.

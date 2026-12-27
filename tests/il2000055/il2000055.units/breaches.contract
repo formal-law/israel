@@ -1,0 +1,4 @@
+define case1()
+  under "53(ה)(3) A late report by the system operator, and no breach when the report is in time" if הפרה(@נגה,@מחדל1,@דיווח_חשמל)
+define case2()
+  under "53(ה)(3) A late report by the system operator, and no breach when the report is in time (2)" if not (הפרה(@נגה,@מחדל2,@דיווח_חשמל))

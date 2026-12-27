@@ -1,0 +1,8 @@
+define case1()
+  under "99 An existing plant of the first cohort files by the appointed day" if מפעל_קיים(@חברה,@מפעל,@היתר1)
+define case2()
+  under "99 An existing plant of the first cohort files by the appointed day (2)" if הארכת_מעבר(@היתר1,@20270905)
+define case3()
+  under "99 An existing plant of the first cohort files by the appointed day (3)" if not (הארכת_מעבר(@היתר1,@20270906))
+define case4()
+  under "99(ב)(2) The second cohort files by 1 May 2028 and stays covered while the application is pending" if הארכת_מעבר(@היתר2,@20280501) and הארכת_מעבר(@היתר2,@20290401)

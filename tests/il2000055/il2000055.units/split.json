@@ -1,0 +1,312 @@
+{
+ "parts": [
+  "base",
+  "harm",
+  "plan",
+  "alert",
+  "local",
+  "stationary",
+  "information",
+  "policy",
+  "activities",
+  "permits",
+  "applications",
+  "drafts",
+  "conditions",
+  "objections",
+  "renewal",
+  "transition",
+  "force",
+  "waste",
+  "breach",
+  "electricity",
+  "changes",
+  "unified",
+  "planning",
+  "licensing",
+  "mobile",
+  "directions",
+  "breaches",
+  "inspectors",
+  "orders",
+  "sanctions",
+  "crimes",
+  "officers",
+  "torts",
+  "misc"
+ ],
+ "assemblies": {
+  "base": {
+   "books": [
+    "base-deps.law",
+    "base.law"
+   ],
+   "record": "base.cases.law",
+   "contract": "base.contract"
+  },
+  "harm": {
+   "books": [
+    "harm-deps.law",
+    "harm.law"
+   ],
+   "record": "harm.cases.law",
+   "contract": "harm.contract"
+  },
+  "plan": {
+   "books": [
+    "plan-deps.law",
+    "plan.law"
+   ],
+   "record": "plan.cases.law",
+   "contract": "plan.contract"
+  },
+  "alert": {
+   "books": [
+    "alert-deps.law",
+    "alert.law"
+   ],
+   "record": "alert.cases.law",
+   "contract": "alert.contract"
+  },
+  "local": {
+   "books": [
+    "local-deps.law",
+    "local.law"
+   ],
+   "record": "local.cases.law",
+   "contract": "local.contract"
+  },
+  "stationary": {
+   "books": [
+    "stationary-deps.law",
+    "stationary.law"
+   ],
+   "record": "stationary.cases.law",
+   "contract": "stationary.contract"
+  },
+  "information": {
+   "books": [
+    "information-deps.law",
+    "information.law"
+   ],
+   "record": "information.cases.law",
+   "contract": "information.contract"
+  },
+  "policy": {
+   "books": [
+    "policy-deps.law",
+    "policy.law"
+   ],
+   "record": "policy.cases.law",
+   "contract": "policy.contract"
+  },
+  "activities": {
+   "books": [
+    "activities-deps.law",
+    "activities.law"
+   ],
+   "record": "activities.cases.law",
+   "contract": "activities.contract"
+  },
+  "permits": {
+   "books": [
+    "permits-deps.law",
+    "permits.law"
+   ],
+   "record": "permits.cases.law",
+   "contract": "permits.contract"
+  },
+  "applications": {
+   "books": [
+    "applications-deps.law",
+    "applications.law"
+   ],
+   "record": "applications.cases.law",
+   "contract": "applications.contract"
+  },
+  "drafts": {
+   "books": [
+    "drafts-deps.law",
+    "drafts.law"
+   ],
+   "record": "drafts.cases.law",
+   "contract": "drafts.contract"
+  },
+  "conditions": {
+   "books": [
+    "conditions-deps.law",
+    "conditions.law"
+   ],
+   "record": "conditions.cases.law",
+   "contract": "conditions.contract"
+  },
+  "objections": {
+   "books": [
+    "objections-deps.law",
+    "objections.law"
+   ],
+   "record": "objections.cases.law",
+   "contract": "objections.contract"
+  },
+  "renewal": {
+   "books": [
+    "renewal-deps.law",
+    "renewal.law"
+   ],
+   "record": "renewal.cases.law",
+   "contract": "renewal.contract"
+  },
+  "transition": {
+   "books": [
+    "transition-deps.law",
+    "transition.law"
+   ],
+   "record": "transition.cases.law",
+   "contract": "transition.contract"
+  },
+  "force": {
+   "books": [
+    "force-deps.law",
+    "force.law"
+   ],
+   "record": "force.cases.law",
+   "contract": "force.contract"
+  },
+  "waste": {
+   "books": [
+    "waste-deps.law",
+    "waste.law"
+   ],
+   "record": "waste.cases.law",
+   "contract": "waste.contract"
+  },
+  "breach": {
+   "books": [
+    "breach-deps.law",
+    "breach.law"
+   ],
+   "record": "breach.cases.law",
+   "contract": "breach.contract"
+  },
+  "electricity": {
+   "books": [
+    "electricity-deps.law",
+    "electricity.law"
+   ],
+   "record": "electricity.cases.law",
+   "contract": "electricity.contract"
+  },
+  "changes": {
+   "books": [
+    "changes-deps.law",
+    "changes.law"
+   ],
+   "record": "changes.cases.law",
+   "contract": "changes.contract"
+  },
+  "unified": {
+   "books": [
+    "unified-deps.law",
+    "unified.law"
+   ],
+   "record": "unified.cases.law",
+   "contract": "unified.contract"
+  },
+  "planning": {
+   "books": [
+    "planning-deps.law",
+    "planning.law"
+   ],
+   "record": "planning.cases.law",
+   "contract": "planning.contract"
+  },
+  "licensing": {
+   "books": [
+    "licensing-deps.law",
+    "licensing.law"
+   ],
+   "record": "licensing.cases.law",
+   "contract": "licensing.contract"
+  },
+  "mobile": {
+   "books": [
+    "mobile-deps.law",
+    "mobile.law"
+   ],
+   "record": "mobile.cases.law",
+   "contract": "mobile.contract"
+  },
+  "directions": {
+   "books": [
+    "directions-deps.law",
+    "directions.law"
+   ],
+   "record": "directions.cases.law",
+   "contract": "directions.contract"
+  },
+  "breaches": {
+   "books": [
+    "breaches-deps.law",
+    "breaches.law"
+   ],
+   "record": "breaches.cases.law",
+   "contract": "breaches.contract"
+  },
+  "inspectors": {
+   "books": [
+    "inspectors-deps.law",
+    "inspectors.law"
+   ],
+   "record": "inspectors.cases.law",
+   "contract": "inspectors.contract"
+  },
+  "orders": {
+   "books": [
+    "orders-deps.law",
+    "orders.law"
+   ],
+   "record": "orders.cases.law",
+   "contract": "orders.contract"
+  },
+  "sanctions": {
+   "books": [
+    "sanctions-deps.law",
+    "sanctions.law"
+   ],
+   "record": "sanctions.cases.law",
+   "contract": "sanctions.contract"
+  },
+  "crimes": {
+   "books": [
+    "crimes-deps.law",
+    "crimes.law"
+   ],
+   "record": "crimes.cases.law",
+   "contract": "crimes.contract"
+  },
+  "officers": {
+   "books": [
+    "officers-deps.law",
+    "officers.law"
+   ],
+   "record": "officers.cases.law",
+   "contract": "officers.contract"
+  },
+  "torts": {
+   "books": [
+    "torts-deps.law",
+    "torts.law"
+   ],
+   "record": "torts.cases.law",
+   "contract": "torts.contract"
+  },
+  "misc": {
+   "books": [
+    "misc-deps.law",
+    "misc.law"
+   ],
+   "record": "misc.cases.law",
+   "contract": "misc.contract"
+  }
+ }
+}

@@ -1,0 +1,3 @@
+book il2000055.units/electricity-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000055.units/electricity.law lexicon ../../../hereby/lexicons/he.txt
+record electricity.law lexicon ../../../hereby/lexicons/he.txt

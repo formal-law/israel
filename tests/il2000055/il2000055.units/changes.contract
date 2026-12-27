@@ -1,0 +1,8 @@
+define case1()
+  under "27א A change from the appointed day needs notice forty-five days ahead" if הודעה_מספקת(@שינוי1,@20271101)
+define case2()
+  under "27א A change from the appointed day needs notice forty-five days ahead (2)" if not (הודעה_מספקת(@שינוי2,@20271101))
+define case3()
+  under "26(ב) An own-initiative change after the appointed day needs one of the listed grounds" if not (שינוי_תנאים_כדין(@תיקון1,@היתר1,@20271101))
+define case4()
+  under "26(ב) An own-initiative change after the appointed day needs one of the listed grounds (2)" if שינוי_תנאים_כדין(@תיקון2,@היתר1,@20271101)

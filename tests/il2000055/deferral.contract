@@ -1,0 +1,6 @@
+define case1()
+  under "104 An order may move an item only to another listed date" if מועד_הפרט_טרם_עבר(@פרט_1_3,@20290501)
+define case2()
+  under "104 An order may move an item only to another listed date (2)" if not (מועד_הפרט_טרם_עבר(@פרט_5_1,@20290501))
+define case3()
+  under "104 An order may move an item only to another listed date (3)" if not (מועד_הפרט_טרם_עבר(@פרט_1_3,@20290601))

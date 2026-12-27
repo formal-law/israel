@@ -1,0 +1,4 @@
+define case1()
+  under "72 The defence needs both proofs" if אחראי_לעוולת_תאגיד(@מנהלת,@חברה,@הפעלה1)
+define case2()
+  under "72 The defence needs both proofs (2)" if not (אחראי_לעוולת_תאגיד(@סגן,@חברה,@הפעלה1))

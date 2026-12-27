@@ -1,0 +1,8 @@
+define case1()
+  under "99(ה) A permit with less than a year left on 1 September 2024 is outside the extension" if מוחרג_ממעבר(@היתר1)
+define case2()
+  under "99(ה) A permit with less than a year left on 1 September 2024 is outside the extension (2)" if not (מוחרג_ממעבר(@היתר2))
+define case3()
+  under "99(ה) A permit with less than a year left on 1 September 2024 is outside the extension (3)" if not (הארכת_מעבר(@היתר1,@20260101))
+define case4()
+  under "99(ה) A permit with less than a year left on 1 September 2024 is outside the extension (4)" if הארכת_מעבר(@היתר2,@20260101)

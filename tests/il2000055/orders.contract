@@ -1,0 +1,8 @@
+define case1()
+  under "46(ג) A stop order for a source without a permit lasts thirty days unless extended" if צו_הפסקה_בתוקף(@צו1,@20250303)
+define case2()
+  under "46(ג) A stop order for a source without a permit lasts thirty days unless extended (2)" if not (צו_הפסקה_בתוקף(@צו1,@20250304))
+define case3()
+  under "46(ג) An extension adds thirty days" if צו_הפסקה_בתוקף(@צו2,@20250304) and צו_הפסקה_בתוקף(@צו2,@20250402)
+define case4()
+  under "46(ג) An extension adds thirty days (2)" if not (צו_הפסקה_בתוקף(@צו2,@20250403))

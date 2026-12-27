@@ -1,0 +1,4 @@
+define case1()
+  under "99(ב)(2) The second cohort's date in this edition" if הארכת_מעבר(@היתר1,@20280101)
+define case2()
+  under "99(ב)(2) The second cohort's date in this edition (2)" if not (הארכת_מעבר(@היתר1,@20280102))

@@ -1,0 +1,4 @@
+define case1()
+  under "38(ה)(1) The disclosure takes at least seven percent of a printed advertisement" if הפרת_גילוי_בפרסומת(@סוכנות,@מודעה1)
+define case2()
+  under "38(ה)(1) The disclosure takes at least seven percent of a printed advertisement (2)" if not (הפרת_גילוי_בפרסומת(@סוכנות,@מודעה2))

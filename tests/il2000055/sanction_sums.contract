@@ -1,0 +1,6 @@
+define case1()
+  under "53(א), 55 A corporation operating without a permit is charged 800,000 and one twentieth a day" if סכום_יסוד(@חברה,@הפעלה1,@800000)
+define case2()
+  under "53(א), 55 A corporation operating without a permit is charged 800,000 and one twentieth a day (2)" if not (סכום_יסוד(@חברה,@הפעלה1,@400000))
+define case3()
+  under "53(א), 55 A corporation operating without a permit is charged 800,000 and one twentieth a day (3)" if תוספת_יומית(@חברה,@הפעלה1,@40000)

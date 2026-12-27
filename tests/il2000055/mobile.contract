@@ -1,0 +1,4 @@
+define case1()
+  under "36(ב) A private sale of a vehicle is outside the prohibition" if not (הפרה_במקור_נייד(@דנה,@מכירה1,@סחר_נייד))
+define case2()
+  under "36(ב) A private sale of a vehicle is outside the prohibition (2)" if הפרה_במקור_נייד(@סוכנות,@מכירה2,@סחר_נייד)

@@ -1,0 +1,4 @@
+define case1()
+  under "69(ב) A private complaint waits sixty days after notice to the minister" if not (רשאי_להגיש_קובלנה(@שכנה,@הפעלה1,@20250311))
+define case2()
+  under "69(ב) A private complaint waits sixty days after notice to the minister (2)" if רשאי_להגיש_קובלנה(@שכנה,@הפעלה1,@20250312)

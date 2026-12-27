@@ -1,0 +1,8 @@
+define case1()
+  under "2 The director replaces the officer on the appointed day" if מוסמך_מתחלף(@מיכל,@עיצומים,@20270904) and not מוסמך_מתחלף(@אורי,@עיצומים,@20270904)
+define case2()
+  under "2 The director replaces the officer on the appointed day (2)" if מוסמך_מתחלף(@אורי,@עיצומים,@20270905) and not מוסמך_מתחלף(@מיכל,@עיצומים,@20270905)
+define case3()
+  under "80 A security order exempts for at most one year" if פטור_לפי_80(@בסיס1,@20260131)
+define case4()
+  under "80 A security order exempts for at most one year (2)" if not (פטור_לפי_80(@בסיס1,@20260201))

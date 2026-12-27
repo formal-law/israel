@@ -1,0 +1,6 @@
+define case1()
+  under "63(ב)(6), (ג)(1) Undelivered data and monitoring that was never done are different offences" if מאסר_מרבי(@דנה,@מחדל1,@12)
+define case2()
+  under "63(ב)(6), (ג)(1) Undelivered data and monitoring that was never done are different offences (2)" if מאסר_מרבי(@דנה,@מחדל2,@6)
+define case3()
+  under "63(ב)(6), (ג)(1) Undelivered data and monitoring that was never done are different offences (3)" if not (מאסר_מרבי(@דנה,@מחדל2,@12) or אחריות_קפידה(@דנה,@מחדל1))

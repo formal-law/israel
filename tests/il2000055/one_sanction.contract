@@ -1,0 +1,4 @@
+define case1()
+  under "61א One sanction for one act applies from 1 September 2024" if not (אין_לחייב_בעיצום(@דנה,@הפעלה1,@20240831))
+define case2()
+  under "61א One sanction for one act applies from 1 September 2024 (2)" if אין_לחייב_בעיצום(@דנה,@הפעלה1,@20240901)

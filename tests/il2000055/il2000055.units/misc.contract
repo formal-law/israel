@@ -1,0 +1,8 @@
+define case1()
+  under "96 Old regulations stay in force until replaced" if תקנות_שנשמרו(@שמן_משומש,@סעיף_39,@20250101)
+define case2()
+  under "96 Old regulations stay in force until replaced (2)" if not (תקנות_שנשמרו(@שמן_משומש,@סעיף_39,@20250301))
+define case3()
+  under "75 A fine goes to the treasury and double execution costs go to the cleaning fund" if יעד_הכסף(@קנס,@אוצר_המדינה,@20250201) and יעד_הכסף(@כפל_הוצאות,@קרן_הניקיון,@20250201)
+define case4()
+  under "75 A fine goes to the treasury and double execution costs go to the cleaning fund (2)" if not (יעד_הכסף(@קנס,@קרן_הניקיון,@20250201))

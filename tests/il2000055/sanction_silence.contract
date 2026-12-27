@@ -1,0 +1,8 @@
+define case1()
+  under "52(ג) Without arguments the notice becomes a demand after thirty days" if not (קיימת_דרישה(@חברה,@הפעלה1,@20250208))
+define case2()
+  under "52(ג) Without arguments the notice becomes a demand after thirty days (2)" if קיימת_דרישה(@חברה,@הפעלה1,@20250209)
+define case3()
+  under "56 Payment is late after thirty more days" if not (בפיגור(@חברה,@הפעלה1,@20250311))
+define case4()
+  under "56 Payment is late after thirty more days (2)" if בפיגור(@חברה,@הפעלה1,@20250312)

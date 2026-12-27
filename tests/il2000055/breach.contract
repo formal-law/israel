@@ -1,0 +1,8 @@
+define case1()
+  under "17(א) Operating without a permit is a breach, and with a permit of the owner it is not" if הפרת_חובת_היתר(@חברה,@הפעלה1)
+define case2()
+  under "17(א) Operating without a permit is a breach, and with a permit of the owner it is not (2)" if not (הפרת_חובת_היתר(@חברה,@הפעלה2))
+define case3()
+  under "17(א) A stranger to the permit is not covered by it" if הפרת_חובת_היתר(@זר,@הפעלה3)
+define case4()
+  under "17(א) Compliance with the conditions is an evaluation" if across some record (הפרת_חובת_היתר(@חברה,@הפעלה4)) and across some record (not (הפרת_חובת_היתר(@חברה,@הפעלה4)))

@@ -1,0 +1,4 @@
+define case1()
+  under "61(ב) An indictment bars the sanction and returns what was paid" if not (אין_לחייב_בעיצום(@חברה,@הפעלה1,@20250301))
+define case2()
+  under "61(ב) An indictment bars the sanction and returns what was paid (2)" if אין_לחייב_בעיצום(@חברה,@הפעלה1,@20250401) and זכאי_להשבה(@חברה,@הפעלה1,@20250401)

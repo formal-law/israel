@@ -1,0 +1,6 @@
+define case1()
+  under "102(א)(1) A landfill lawful on the eve of 1 September 2024 may run until 1 May 2030" if מותר_במעבר(@תאגיד_פסולת,@מטמנה,@20300101) and מותר_במעבר(@תאגיד_פסולת,@מטמנה,@20300501)
+define case2()
+  under "102(א)(1) A landfill lawful on the eve of 1 September 2024 may run until 1 May 2030 (2)" if not (מותר_במעבר(@תאגיד_פסולת,@מטמנה,@20300502))
+define case3()
+  under "102(א) A cancelled business licence ends the permission" if not (מותר_במעבר(@תאגיד_פסולת,@מטמנה2,@20300101))

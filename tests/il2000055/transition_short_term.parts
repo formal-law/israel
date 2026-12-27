@@ -1,0 +1,3 @@
+book il2000055.units/transition-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000055.units/transition.law lexicon ../../../hereby/lexicons/he.txt
+record transition_short_term.law lexicon ../../../hereby/lexicons/he.txt
