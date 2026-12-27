@@ -114,6 +114,8 @@ including where they differ from a provisional recommendation. These are languag
 | Changed procedures and the effect of prior acts | [Reliance across editions](questions/reliance.md) |
 | Evidence of need and continuing eligibility | [Health services and support](questions/entitlement.md) |
 | Who qualifies and who must provide the service | [Families and education](questions/education.md) |
+| Dates of delivery, permits and performance | [Transport and transactions](questions/vehicles.md) |
+| Individual rights and public charges | [Rights and revenue](questions/charges.md) |
 
 ## Three comparisons with the preceding rules
 
