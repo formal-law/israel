@@ -35,6 +35,8 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 
 Left out: committee observers, invitations and procedure (§25ד(ב), (ו), (ח)), notice and secret reasons of the confidentiality decision (§25י(ג), (ז)), and the topics of regulations in §§36ט and 39(1)–(3), (5).
 
+Not modelled: committee observers, invitations and procedure (§25ד(ב), (ו), (ח)), notice and secret reasons of the confidentiality decision (§25י(ג), (ז)), the regulation topics of §36ט and §39(1)–(3), (5), the start dates of later penalty amendments, and the single substances of the schedules. Repealed §§29 and 30 are cited only through the label of §31(1).
+
 ## Questions for review
 
 1. **§25ג(א).** The officer recommends against an applicant. May the manager still grant the licence? The draft says yes. The other reading requires a finding of no objection. `cannabis-advice.facts` records only that a recommendation was delivered, not what it says.
