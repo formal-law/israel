@@ -1,6 +1,6 @@
 # State education
 
-This first approximation has author checks only. No lawyer has reviewed it. At revision 1a55bdb5 the refrigerator safety example informed matching approval and replacement to a specific textbook. The military rescue example informed distinguishing pupils, parents, decision makers and affected employees.
+This first approximation has author checks and a targeted blind model comparison. No lawyer has reviewed it. At revision 1a55bdb5 the refrigerator safety example informed matching approval and replacement to a specific textbook. The military rescue example informed distinguishing pupils, parents, decision makers and affected employees.
 
 The [pinned text](https://he.wikisource.org/w/index.php?oldid=2992506) is credited under CC BY-SA 4.0. Earlier notes record checking [SH 3490 pp. 258–260](https://fs.knesset.gov.il/25/law/25_lsr_11055116.pdf), enacted 21 January and published 26 January 2026, and [SH 131 pp. 137 and 140](https://olaw.org.il/laws/law-0131.pdf). Section 27 was restored as enacted. Other historical amendments are outside scope. The original six checks remain, including the principal case that caught an early start.
 
@@ -16,6 +16,20 @@ The [pinned text](https://he.wikisource.org/w/index.php?oldid=2992506) is credit
 
 Use YYYYMMDD, one dated role per decision and one registration year per school record. Keep qualifications fixed across comparisons and change the record for different circumstances. Supply complete decision and performance records. Include the Gregorian year for a leap-day hiring decision. The second anniversary counts through the day, using 28 February after a 29 February decision. External delegations, regulations, professional findings and historical changes require evidence.
 
+## Targeted comparison
+
+The engine reproduced 13 differences in 45 answers across 27 runnable submissions. Five other submissions were refused for negative day counts or malformed date queries. Replaying the same 27 records unchanged after corrections resolved eight differences, left five and introduced none. This sample gives limited evidence about the provisions tested.
+
+* §18B(c)–(d). A positive decision lifts the restriction only in the Director General’s own procedure for this applicant and decision. Use נבחן_לפי_ג for that procedure and another decision for an ordinary local approval. The disputed prospective bar on refusing without a hearing remains true even when employment is approved. A separate finding now tests whether a refusal actually occurred without an opportunity to be heard. See hiring.facts. Qualifications are assessed at the decision. Later acquisition or departure requires separate evidence. The draft does not resolve the effect of leaving employment before the certificate deadline.
+* §§20–24 and 27. A recognised unofficial destination displaces the usual route. For grades 9–12 the draft looks to the prescribed procedure even at a nearby school. Supply any specific §21 exception. For §20 use pupils within the referenced compulsory registration duty. Use one registration per pupil per year and complete lists of grades, intended destinations and completed acts. The authority route remains identifiable after registration. Either parent can complete registration, but §23 requires the registering parent to declare a choice at the time. Use the named parent records for that question. See destinations.facts.
+* §§25–26. A pupil whose notice led to opening an official school attends that school in place of the former one, subject to the quota safeguards. Supply all notices used. An unrelated pupil keeps the original registration. See registration.facts.
+* §34. The listed matters are examples. Other regulations implementing this Act qualify. Identify all openings under §§23–24 so that the integrated school safeguards apply even when another ground also holds. See destinations.facts.
+* §4(c). The remaining textbook answer is open. A five-year fact for one school did not rule out a shorter value in the same record. Explicitly excluding the shorter value gave the expected result. See hiring.facts.
+
 ## Questions for review
 
 Under amendment §4(a), does an incumbent who also completed the qualifying study need the certificate condition in a new appointment? The text applies the condition to a person within paragraph (2). The draft requires it for that new decision while leaving continuing employment alone. Exemption solely under paragraph (1) could dispense with the condition. See teachers.facts. Guidance on renewals and on overlap with the distinct management route could clarify both.
+
+A second §4(a)(2) question concerns a graduate already holding an Israeli teaching certificate. The draft requires the condition in the new decision because the paragraph gives no express exception. Completed studies leave no additional study outstanding. A reading limited to those still needing training would dispense with the condition. Appointment guidance for graduates would distinguish the readings. See teachers.facts.
+
+Under amendment §6, is a report already late on 1 December 2026 if none was filed? The draft takes the year preceding the reporting date to include the implementation period since February 2026. Requiring a completed year could put the first deadline in 2027 instead. The committee’s reporting schedule could clarify the period. See reports.facts.
