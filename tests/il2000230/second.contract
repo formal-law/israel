@@ -1,0 +1,8 @@
+define case1()
+  under "A second succession in a flat goes to a child who stayed there, not to one who left afterwards" if דייר(@רות,@ש1,@20100601)
+define case2()
+  under "A second succession in a flat goes to a child who stayed there, not to one who left afterwards (2)" if not (דייר(@דן,@ש1,@20100601))
+define case3()
+  under "A second succession in a flat goes to a child who stayed there, not to one who left afterwards (3)" if דייר(@דן,@ש1,@20200601)
+define case4()
+  under "A second succession in a flat goes to a child who stayed there, not to one who left afterwards (4)" if דייר(@דן,@ש1,@20200601) and not דייר(@רות,@ש1,@20200601)

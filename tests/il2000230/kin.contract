@@ -1,0 +1,4 @@
+define case1()
+  under "A living child who had moved out bars the brother who stayed. A brother of a childless tenant succeeds" if not (דייר(@אח1,@ש1,@20200601))
+define case2()
+  under "A living child who had moved out bars the brother who stayed. A brother of a childless tenant succeeds (2)" if דייר(@אח2,@ש2,@20200601)

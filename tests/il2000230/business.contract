@@ -1,0 +1,4 @@
+define case1()
+  under "The spouse of a dead shopkeeper stays tenant only while running the shop" if דייר(@רות,@ש1,@20200601)
+define case2()
+  under "The spouse of a dead shopkeeper stays tenant only while running the shop (2)" if not (דייר(@רות,@ש1,@20210101))

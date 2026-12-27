@@ -1,0 +1,6 @@
+define case1()
+  under "An answer on the thirty-first day is no answer" if not (תשובה_תקפה(@ה1,@20240201))
+define case2()
+  under "An answer on the thirty-first day is no answer (2)" if הצהרה_יחידה_תקפה(@ה1)
+define case3()
+  under "A declaration that names a day too early" if not (הצהרה_יחידה_תקפה(@ה2))

@@ -1,0 +1,6 @@
+define case1()
+  under "Silence for thirty days opens fifteen days for the request" if not (בקשת_רשות_במועד(@ה1,@20240131))
+define case2()
+  under "Silence for thirty days opens fifteen days for the request (2)" if רשאי_להרשות_כניסה(@ה1,@20240215)
+define case3()
+  under "Silence for thirty days opens fifteen days for the request (3)" if not (בקשת_רשות_במועד(@ה1,@20240216))

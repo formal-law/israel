@@ -1,0 +1,8 @@
+define case1()
+  under "The landlord disputes the sum. After the judgment both owe, and the grace of fifteen days follows the later date" if רשאי_לפסוק_על_דמי_המפתח(@ה1)
+define case2()
+  under "The landlord disputes the sum. After the judgment both owe, and the grace of fifteen days follows the later date (2)" if חייב_לשלם_ליוצא(@בעלים,@ה1,@20240501) and חייב_לפנות(@אבי,@ה1,@20240501)
+define case3()
+  under "The landlord disputes the sum. After the judgment both owe, and the grace of fifteen days follows the later date (3)" if not (איחר_בתשלום_ליוצא(@בעלים,@ה1,@20240516))
+define case4()
+  under "The landlord disputes the sum. After the judgment both owe, and the grace of fifteen days follows the later date (4)" if איחר_בתשלום_ליוצא(@בעלים,@ה1,@20240517)

@@ -1,7 +1,40 @@
-First reading of [pinned text](https://he.wikisource.org/w/index.php?oldid=2970724), CC BY-SA 4.0. [Gazette](https://fs.knesset.gov.il/25/law/25_lsr_1783627.pdf), enacted 2023-02-07, published 2023-02-09. No linked correction seen.
-Gazette pages checked: SH3016 pp16,21 adoption and §49, PDF text and image. [SH668](https://olaw.org.il/laws/law-0668.pdf) PDF pp6,32 §14(a) and printed p204 schedule, restored omitted building extension and demand form. 
-Earlier publications remain historical gaps. Type 6002 LawID 2002226 dated 1972-08-13, links 43486.
-Expect Committee on Internal Affairs approval for the same §68 regulations, not another instrument. A dependent unit retains protection when every linked unit is protected. Loss of rent payment defence only after notice and grace period. Form warning must allow 30 days.
+# Tenants' Protection Law [Consolidated Version], 1972
 
-Assumptions and limits. One lease, relevant disputed item and proceeding per unit. Time uses months unless statutory days (responses, applications, possession after judgment, objections and arrears) or years (long leases, reductions and registration). Payment time starts with written agreement, judgment in presence or service. Share durations include attributed family periods. Thresholds expressed as eligibility bands. Sums, historic adjustments, valuations, factual findings, detailed alternatives and discretionary orders require review. Repeals flag reliance only.
-10 checks pass. Temporary substitution of אישור_ועדת_הפנים_והגנת_הסביבה(@כלל) for אישור_ועדת_הפנים_והגנת_הסביבה(ת) breaks wrongInstrument.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
+
+## Sources
+
+[Pinned text](https://he.wikisource.org/w/index.php?oldid=2970724), CC BY-SA 4.0. [Gazette](https://fs.knesset.gov.il/25/law/25_lsr_1783627.pdf), enacted 2023-02-07, published 2023-02-09, SH 3016 pp. 16 and 21 (section 49 replaces the committee named in section 68(a)). No linked correction seen. [SH 668](https://olaw.org.il/laws/law-0668.pdf) PDF pp. 6 and 32 were checked earlier for section 14(a) and the schedule. Type 6002, LawID 2002226, dated 1972-08-13. Earlier publications remain historical gaps.
+
+## How to supply records
+
+* Every lease, main or sub, is its own record with landlord, tenant, property, day, kind and use. A mixed property is two leases, one per part.
+* Days are `YYYYMMDD`. Who, what and when are closed registers. Evaluations are open, so deny those a record settles. For a flat, settle whether it was let to an employee. For a lease made after 20 August 1968, settle whether the property was vacant on that day.
+* Starts and ends of marriage, cohabitation and residence alternate. A person who leaves and rents again gets a new lease.
+* Consideration, payments, charges, declarations, claims and repairs each have a name and small facts. Consideration that is rent is marked as such. Deposit in a person's favour is a payment to that person.
+* When a subtenant becomes the landlord's tenant (30), record the landlord as successor in the sublease from that day. An owner who becomes a tenant (33) likewise gets a lease record for the later chapters.
+* Amounts use one unit throughout. Statutory increases are entered as sums already calculated.
+* Record a business service agreement (62(c)) only if it covers the duty in question.
+
+## Reading by section
+
+* 2-18: exclusions are computed at the day asked. A property that left the law returns when it is let for key money. Sections 8 and 16 exclude only the tenure and eviction chapters. The law is applied from 9 October 1972. Prior law is not modelled.
+* 19-32: contractual tenant, first successor and second successor under 27(1) and (2). A third succession is not modelled. Lawful entry under 98 ends the earlier tenancy.
+* 42-61: the ceiling is compared in sixths because of the reduction by one third. Section 61 regulations and the 1962 and 1966 rent regulations are external. Sections 59 and 60 give only whether the reduction applies.
+* 52A: yearly rises are compared by index without division. Index values are external.
+* 62-73: repairs named in regulations need the approval of the committee competent on the approval day.
+* 74-82: shares are in 1,200ths. Goodwill and basic improvements are taken out before the division.
+* 85-105: every answer, payment and entry is tied to one declaration. Money duties and leaving are separate.
+* 106-109, 129: a false statement is recorded as a fact. The mental element is left to general criminal law.
+* 131: conduct grounds are tested on the day the claim is filed, the need grounds on the day asked. A former tenant's debt or breach does not count against a successor.
+* 138-161: composition, transfer between courts, experts and ministers' powers. Section 159 status is not carried into the other chapters. Discretion over costs, compensation and conditions is stated only as a power.
+
+Untested: §§21, 22, 24, 27(3), 28, 31–32, 36–40, 44, 47–49, 51, 54–61 except the reduction by a third, 65–67, 69–73, 90, 95(ב), 97, 100, 105–106, 111–119, 135–136, 150, 153–155, 158–159 and the ministers' powers.
+
+## Questions for review
+
+1. Sections 20(b), 22(b), 23(b): if the tenant left a living child who does not qualify, do other relatives succeed? The draft says no, because the text says "in the absence of children". See `kin.facts`.
+2. Section 131(1): does rent paid after the claim was filed remove the ground? The draft says no and leaves relief to 132. See `eviction.facts`.
+3. Section 11: a property returned while the key money dispute is pending. The draft keeps it inside the law until the tribunal rules, though section 10 might already apply. No record tests this yet.
+4. Section 77 with 81: is goodwill removed from the total also when the tenant's share is nil or small, and does it then belong wholly to the tenant? The draft only takes it out of the shared sum. See `nokey.facts`.
+5. Sections 75-77: possession that began on 14 August 1958 itself is neither before nor after that date. The draft gives no share. No record tests this yet.

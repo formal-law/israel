@@ -1,0 +1,8 @@
+define case1()
+  under "A long lease with a written exclusion, and one of exactly seven years" if not (החוק_חל(@ש1,@19730101))
+define case2()
+  under "A long lease with a written exclusion, and one of exactly seven years (2)" if החוק_חל(@ש2,@19730101)
+define case3()
+  under "A flat vacated after 1968 stays outside until it is let for key money" if not (החוק_חל(@ש3,@19900101))
+define case4()
+  under "A flat vacated after 1968 stays outside until it is let for key money (2)" if החוק_חל(@ש4,@20000101)

@@ -1,0 +1,8 @@
+define case1()
+  under "No key money: nothing after one year, and goodwill is taken out before the division" if חלק_היוצא(@ה1,@0)
+define case2()
+  under "No key money: nothing after one year, and goodwill is taken out before the division (2)" if דרישת_היוצא_מעל_חלקו(@ה1)
+define case3()
+  under "No key money: nothing after one year, and goodwill is taken out before the division (3)" if דרישת_היוצא_מעל_חלקו(@ה2) or not ימשיך_באותו_עסק_או_מקצוע(@ה2)
+define case4()
+  under "No key money: nothing after one year, and goodwill is taken out before the division (4)" if not (דרישת_היוצא_מעל_חלקו(@ה2) and not ימשיך_באותו_עסק_או_מקצוע(@ה2))

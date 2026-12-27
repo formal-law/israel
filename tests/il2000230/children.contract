@@ -1,0 +1,8 @@
+define case1()
+  under "A child living in the flat succeeds only if there is no other flat, and a second child who moved out does not" if across some record (דייר(@דן,@ש1,@20200601)) and across some record (not (דייר(@דן,@ש1,@20200601)))
+define case2()
+  under "A child living in the flat succeeds only if there is no other flat, and a second child who moved out does not (2)" if דייר(@דן,@ש1,@20200601) or דירה_אחרת_למגוריו(@דן,@20200601)
+define case3()
+  under "A child living in the flat succeeds only if there is no other flat, and a second child who moved out does not (3)" if not (דייר(@דן,@ש1,@20200601) and דירה_אחרת_למגוריו(@דן,@20200601))
+define case4()
+  under "A child living in the flat succeeds only if there is no other flat, and a second child who moved out does not (4)" if not (דייר(@טל,@ש1,@20200601))
