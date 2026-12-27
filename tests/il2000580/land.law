@@ -11,6 +11,7 @@
 סוג שנה = 0
 סוג שנים = 10, 17
 סוג תאגיד = אין
+סוג תאריך = 20240101
 סוג תיק = אין
 
 # The separate transition changes while the recommendation survives

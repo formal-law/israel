@@ -13,7 +13,18 @@ At revision `1a55bdb5`, refrigerator safety informed object-specific duties and 
 - Sections 17–20 and 23–25 cover [meeting pay and expenses](meetings.facts), listed public-service laws, subcommittees, [audit access and conflict notices](audit.facts), work plans and reports. External pay instructions supply type, cap and comparator amount. Outsider adaptations use the ordinary four-year term and hearing safeguards. The scope of renewals, adapted appointing authorities and separate subcommittee quorum directions need review. Internal auditors have standing access. Financial auditors receive notices for relevant meetings.
 - Sections 21–22 separate [director](director.facts) selection, renewal, resignation to both recipients, termination by vote or conviction followed by approved written removal, and suspension. A vote count assumes a procedurally constituted meeting. Annual and supervisory tasks are grouped by office. Activity and employment histories, decisions and procedural events are complete for the assessment. Open findings can change the answer.
 - Sections 26–31 cover site choice, public entry, separate museum activities and [archive](archive.facts) preservation, public copies and appointment. Exhibits, accessibility and preservation standards need separate substantive assessment. Sections 32–37 address [budget](budget.facts) routing, funding, support, Income Tax Ordinance §9(2), land, March reports, other ceremonies and regulations. The external submission deadline and adjusted §3A compliance are inputs. The model does not award grants or validate report contents.
-- Sections 38–40 use YYYYMMDD and two ordering digits, with matching calendar dates for day or month calculations and ordinary anniversaries for terms. [Postponement](defer.facts) assumes a complete inventory of timely orders specifying a new start at midnight. The default is 23 January 2027 after six months from 22 July 2026. First appointments and convening may precede general operation. [Reports](reports.facts) tests May 2028 as the first May after one year, discussion frequency from publication and the local shelter decision duty. The five subjects of the authority's implementation report and precise scheduling of each committee debate remain external.
+- Sections 38–40 use YYYYMMDD and two ordering digits, with calendar dates for day or month calculations and the start date of each fixed term. [Postponement](defer.facts) assumes a complete inventory of timely orders specifying a new start at midnight. The default is 23 January 2027 after six months from 22 July 2026. First appointments and convening may precede general operation. [Reports](reports.facts) tests May 2028 as the first May after one year, discussion frequency from publication and the local shelter decision duty. The five subjects of the authority's implementation report and precise scheduling of each committee debate remain external.
+
+## Anniversary checks
+
+Under §§12, 19(c) and 22(a), council and outside subcommittee members leave at the start
+of the fourth anniversary and directors at the start of the fifth, absent renewal.
+Changing the original event order from [first](tenure00.facts) to [last](tenure99.facts)
+leaves that boundary unchanged. A resignation then creates no early vacancy under §14(e).
+The §15(d) notice still follows the current office within the same term. An earlier
+[predecessor limit](order.facts) keeps its exact sequence, and this calculation assigns
+no fixed duration to an employee or acting director. Check inclusion of the anniversary
+and the treatment of 29 February.
 
 ## Questions for review
 

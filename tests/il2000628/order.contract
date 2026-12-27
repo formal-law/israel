@@ -1,0 +1,8 @@
+define case1()
+  under "Appointment and written resignation on the same day" if not (חבר_מועצה(@דנה,@2025010149))
+define case2()
+  under "Appointment and written resignation on the same day (2)" if חבר_מועצה(@דנה,@2025010150)
+define case3()
+  under "Appointment and written resignation on the same day (3)" if חבר_מועצה(@דנה,@2025010151)
+define case4()
+  under "Appointment and written resignation on the same day (4)" if not (חבר_מועצה(@דנה,@2025010152))
