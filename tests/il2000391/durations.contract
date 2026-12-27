@@ -1,0 +1,8 @@
+define case1()
+  under "A second candidate and an earlier appointment for the same officer" if not (איסור_מינוי_בצינון(@דן,@חדש,@ראש))
+define case2()
+  under "A second candidate and an earlier appointment for the same officer (2)" if איסור_מינוי_בצינון(@דן,@קודם,@ראש) and איסור_מינוי_בצינון(@טל,@אחר,@בכיר)
+define case3()
+  under "The committee found only the offence with a two month maximum" if not (ממצא_ועדה(@הליך,@צו,@דן))
+define case4()
+  under "The committee found only the offence with a two month maximum (2)" if סף_עונש(@שנייה) and not סף_עונש(@ראשונה)

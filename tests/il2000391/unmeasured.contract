@@ -1,0 +1,6 @@
+define case1()
+  under "A former official and an offence without either duration" if across some record (איסור_מינוי_בצינון(@דן,@חדש,@ראש)) and across some record (not (איסור_מינוי_בצינון(@דן,@חדש,@ראש)))
+define case2()
+  under "A former official and an offence without either duration (2)" if across some record (ממצא_ועדה(@הליך,@צו,@דן)) and across some record (not (ממצא_ועדה(@הליך,@צו,@דן)))
+define case3()
+  under "A former official and an offence without either duration (3)" if (ממצא_ועדה(@הליך,@צו,@דן) and סף_עונש(@ראשונה)) or (not ממצא_ועדה(@הליך,@צו,@דן) and not סף_עונש(@ראשונה))

@@ -1,0 +1,2 @@
+define case1()
+  under "An unrecorded age stays open without another measurement" if across some record (חומרה_אזרח_ותיק(@A,@X)) and across some record (not (חומרה_אזרח_ותיק(@A,@X)))

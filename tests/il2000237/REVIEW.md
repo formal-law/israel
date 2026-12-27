@@ -31,6 +31,20 @@ The twelve chapter records combine local hypotheses. Repeated names across examp
 * **cp11, schedules 1–3.** Tourist displays, freight terms and applicable exchange rates are evidence. In `joinedService` compare cable, satellite, paid-only and internet providers on 27 and 28 July 2028, personal and commercial users, and an excluded provider. §18B telephone availability precedes inquiry. Status is assessed on the relevant day. One active continuous medical agreement counts at supplier level here.
 * **cp12, schedules 4–9.** Vacation and gym rights precede written exercise. Supply contractual thirds, end dates, value used and index data on one money scale. Proof of disability is separate from the right. Consent and withdrawal attach to the particular contact. Aggravation and turnover use the relevant breach, advertising exception and estimated bands. The recording list uses the marketing history through the call. Outside licensing and accessory links need evidence.
 
+The [age](age.facts) and [pool season](season.facts) records, their unknown-only checks and
+their July counterparts add 11 questions per edition. Section 22 kaf-zayin imports the §14C1(a)
+threshold of 65. The age of one customer at the selected transaction cannot change when another
+customer turns 65. An older control without an exact age retains its finding that the first
+customer is below 65. Schedule 4 item 2 distinguishes a pool open for five months from one open
+for six. Each supplier, customer and transaction identifies one pool and relevant annual period.
+Use a separate observation for another period. Both rules use a separate open threshold finding
+only when the exact measurement is missing.
+
+The numerical screen still flags certificate ages and the two marketing-consent periods.
+A customer may have more than one document or approval. The present inputs do not identify
+individual certificates, consents and renewals. Their treatment needs a separate review before
+assuming one duration per transaction or call.
+
 ## Questions for review
 
 * **§16D and schedule 9 item 1.** A requested callback about nonfood goods is followed by unsolicited marketing and another requested call. Does the exception cover each callback or only prevent a callback from qualifying the sale? `cp12CallOrder` and `cpCallLaterRequested` apply the duty from the unsolicited approach onward because the operative clause covers every call about that transaction. Guidance on the scope of the transaction would distinguish the readings.

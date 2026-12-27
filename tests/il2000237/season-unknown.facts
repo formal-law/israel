@@ -1,0 +1,10 @@
+# slice il2000237.slices.json cp12
+## An unrecorded pool season stays open without another measurement
+סוג צרכ_שיחה = 1
+סוג צרכ_יום = 20261219
+סוג נספח_מחזור = 10000000
+סוג נספח_עיצום = 500000
+סוג נספח_מסמך = נספח_אישור
+סוג נספח_סכום = 20
+סוג נספח_משך = 6
+? open: נספח_עונה_קצרה(@S,@A,@X)

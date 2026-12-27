@@ -18,6 +18,10 @@ Removed the misplaced §4א(ד1). [SH 2511](https://olaw.org.il/laws/law-2511.pd
 
 The fourteen earlier comparisons remain, with the guardian example in a separate record. An earlier change excluding appeal day 60 failed the appeal and uncertainty checks. These are selected controls. Neither a complete award calculation nor historical or institutional compliance has been verified.
 
+## One age at assessment
+
+Sections 7(h), 7D1 and 7D2 use one observation per person in this snapshot. Supply known ages in completed years, completed months or both consistently. Use a fresh snapshot for a later assessment. [Ages](ages.facts) compares different people at 24 and 25 and either side of infant thresholds. Missing ages leave the [age windows](unmeasured.facts) open. The adult windows may overlap, but neither can coincide with the young child supplement. Zero completed years alone leaves the first three months uncertain.
+
 ## Questions for review
 
 - Section 4(c) and incorporated §44C(a). The family check with 34% head injury and combined 35% fails. A reading using overall disability once any head injury contributes could allow it.

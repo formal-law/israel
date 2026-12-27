@@ -1,0 +1,2 @@
+define case1()
+  under "An unrecorded pool season stays open without another measurement" if across some record (נספח_עונה_קצרה(@S,@A,@X)) and across some record (not (נספח_עונה_קצרה(@S,@A,@X)))

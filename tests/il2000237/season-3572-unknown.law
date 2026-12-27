@@ -1,0 +1,12 @@
+# Written by tools/cases.py from season-3572-unknown.facts. Change that file.
+סוג נספח_מחזור = 10000000
+סוג נספח_מסמך = נספח_אישור
+סוג נספח_משך = 6
+סוג נספח_סכום = 20
+סוג נספח_עיצום = 500000
+סוג צרכ_יום = 20261219
+סוג צרכ_עסקה = X
+סוג צרכ_צד = S, A
+סוג צרכ_שיחה = 1
+
+# An unrecorded pool season stays open without another measurement

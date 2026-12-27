@@ -1,0 +1,8 @@
+define case1()
+  under "A missing age cannot put a child in both an infant and an adult band" if across some record (גילליווי(@דן)) and across some record (not (גילליווי(@דן)))
+define case2()
+  under "A missing age cannot put a child in both an infant and an adult band (2)" if across some record (קצבתהורהאחד(@דן)) and across some record (not (קצבתהורהאחד(@דן)))
+define case3()
+  under "A missing age cannot put a child in both an infant and an adult band (3)" if across some record (טרם_שלושה_חודשים(@דן)) and across some record (not (טרם_שלושה_חודשים(@דן)))
+define case4()
+  under "A missing age cannot put a child in both an infant and an adult band (4)" if not (טרם_שלושה_חודשים(@דן) and (גילליווי(@דן) or קצבתהורהאחד(@דן)))

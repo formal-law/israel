@@ -1,0 +1,6 @@
+define case1()
+  under "A six-month pool season and a different five-month pool season" if not (not נספח_מכון(@S,@A,@X))
+define case2()
+  under "A six-month pool season and a different five-month pool season (2)" if not (נספח_מכון(@T,@B,@Y))
+define case3()
+  under "A six-month pool season and a different five-month pool season (3)" if across some record (נספח_עונה_קצרה(@T,@A,@X)) and across some record (not (נספח_עונה_קצרה(@T,@A,@X)))
