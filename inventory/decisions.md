@@ -92,6 +92,14 @@ including where they differ from a provisional recommendation. These are languag
 | Overlapping claims, review dates and separate decision makers | [Work, property and compensation](questions/payroll.md) |
 | Licences, exemptions and sunset dates | [Commerce and temporary measures](questions/commerce.md) |
 | Declarations, emergency powers and continuing obligations | [Civil defence](questions/shelter.md) |
+| Corrected wording, open orders and transition | [The effect of another edition](questions/duration.md) |
+| Who receives a payment and how long it lasts | [Income and family support](questions/earners.md) |
+| Eligibility, required services and exceptions | [Schools and health services](questions/schooling.md) |
+| Continuing protection and changes of circumstances | [Assistance and access](questions/protection.md) |
+| Matching a right to the person or transaction | [Rights and transactions](questions/beneficiaries.md) |
+| Authority, exceptions and assessment periods | [Revenue and administration](questions/revenue.md) |
+| Notice, representation and procedural limits | [Local government and procedure](questions/municipal.md) |
+| Commencement, sanctions and overlapping enforcement | [Land and enforcement](questions/enforcement.md) |
 
 ## Three comparisons with the preceding rules
 
@@ -304,6 +312,58 @@ left January 1993 approvals open but preserved the document exemption from a Dec
 In a [local election](../tests/il2001038/rate.facts), the adult rate changed from 25 to
 18 percent at payment on 16 July 2026. Youth treatment continued. The amendment’s reach
 beyond the Knesset election remains a question for review.
+
+### Keeping a duty open after its trigger
+
+A further screen traced 430 dated duties in 118 drafts. It flagged 33 rules in 19 titles.
+Readers prioritized 13 leads and tested provisions in seven titles.
+Nine of 23 questions gave unexpected answers. All 23 matched on replay after changes.
+No lawyer reviewed the sample. Some rules already had a separate way to ask what remained
+due. For example, the [information request](../tests/il2001133/information.facts) distinguishes
+the demand from delivery by the date of inquiry.
+
+* Keep the deadline tied to the [original application](../tests/il2000983/pending.facts).
+  A late response can leave a missed deadline. For [medical referral](../tests/il2000478/referral.facts)
+  distinguish the duty on suspension from the question of whether referral is still outstanding.
+* Check who still needs notice. [Two disclosures](../tests/il2245279/disclosure.facts) can be due at once.
+  [Learning of a risk](../tests/il2000422/disclosure.facts) once may suffice while the role and matter continue.
+* Ask for [acknowledgment](../tests/il2000474/acknowledgment.facts) after receipt of a particular edition
+  and an [attendance response](../tests/il2001259/attendance.facts) after one lawful demand.
+  Keep a later refusal distinct from a missing response.
+* Check whether a [ground for removal](../tests/il2000338/fitness.facts) can cease.
+  A hearing safeguard can remain relevant after onset, while the same term continues.
+
+### Calendar anniversaries and order within a day
+
+The [gym comparison](#four-checks-against-the-preceding-rules) exposed an error that can survive
+a test on the day before and another on the day after the anniversary. When the final two digits
+only order events on a given day, a 99 on one date has no timing relationship to a 50 on another.
+
+A screen of 443 latest drafts found 64 expressions in 23 titles worth reading. It looked for
+offsets of whole years in dates encoded as YYYYMMDD followed by two digits. The count is a
+snapshot taken during revisions. It includes false positives and misses indirect computations.
+Reviewers checked the underlying dates, tried different positions within a day, and checked
+other terms in the same titles. No lawyer reviewed the cases or the conventions for leap days.
+
+| Selected question | Initial unexpected answers | Replay |
+| --- | ---: | ---: |
+| [Registration](../tests/il2000880/anniversary.facts) and [two](../tests/il2000761/anniversary.facts) [police certificates](../tests/il2209849/anniversary.facts) | 3 of 14 | 0 of 14 |
+| [Temporary permit end](../tests/il2000880/licensing.facts) | 3 of 10 | 0 of 10 |
+| [Meeting absences](../tests/il2000982/within-year.facts), [another absence provision](../tests/il2000420/REVIEW.md) and [support payments](../tests/il2228204/REVIEW.md) | 4 of 20 | 0 of 20 |
+| [Extension](../tests/il2000358/anniversary.facts), [committee membership](../tests/il2020919/REVIEW.md), [council terms](../tests/il2000419/anniversary.facts) and [bank licences](../tests/il2002364/anniversary.facts) | 11 of 40 | 0 of 40 |
+| [Declarations](../tests/il2000670/term00.facts), [retention of minutes](../tests/il2227418/minutes00.facts) and [permit dates](../tests/il2000338/period00.facts) | 9 of 44 | 0 of 44 |
+| [Renewal](../tests/il2000580/renewal00.facts), [tenure](../tests/il2245279/REVIEW.md) and [extension authority](../tests/il2000628/extension00.facts) | 18 of 68 | 0 of 68 |
+
+For a five-year appointment on 1 March, keep the day fixed and move the appointment and its
+supporting facts from position 00 to 99. Ask about the office at position 50 five years later.
+Then check position 50 on the appointment day itself. Changing the order can matter on the
+first day. The anniversary comparison should be stable under that change. Record separately
+whether the anniversary counts, which date starts the period and how a 29 February start works.
+
+Some drafts now require the record to enumerate relevant calendar days alongside events.
+Check the [review of the individual title](../tests/il2227418/REVIEW.md) for the input convention.
+In the [remuneration review](../tests/il2002364/REVIEW.md) the anniversary repair left all
+97 answers in the earlier blind sample unchanged, including its 12 disagreements.
 
 ## What the blind samples changed
 
