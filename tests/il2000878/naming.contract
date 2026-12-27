@@ -1,0 +1,6 @@
+define case1()
+  under "The government may still answer on day sixty. Silence is consent from day sixty-one" if not (אישור_לשם_מיוחד(@כרמל,@ששים,@60))
+define case2()
+  under "The government may still answer on day sixty. Silence is consent from day sixty-one (2)" if אישור_לשם_מיוחד(@כרמל,@אחרי,@61)
+define case3()
+  under "The government may still answer on day sixty. Silence is consent from day sixty-one (3)" if not (אישור_לשם_מיוחד(@כרמל,@סירוב,@61))
