@@ -27,9 +27,10 @@ old structure cannot carry the distinction. Do not polish wording.
    performs it, survives a late or misdirected act, and ends only on performance to the right person for the right
    item. Repeating the trigger does not reopen a completed duty.
 4. **A conclusion of the law taken as an input**, or several conditions fused into one input name. Split them.
-5. **Missing evidence decided silently.** See the table. A threshold on an open number needs care: give each
-   measured thing one value, `הנחה` at most one per object and act, and let only an unmeasured case stay open.
-   Another person's number must not reopen the first one's answer.
+5. **Missing evidence decided silently.** Who, what and when are usually closed registers. Evaluations are open.
+   A measured number is a **closed** input with `הנחה` at most one value per object and act, plus a separate **open**
+   finding (“over the limit though unmeasured”) read only when no number is recorded. Another person's number
+   must not reopen the first one's answer. Never put `הנחה` over an open input: each unlisted cell becomes an unknown.
 6. **An exception attached to one ground** while other grounds escape it, or an exception wider than its words.
 7. **Authority.** Test whether the office was held when the act was done. Earlier valid acts survive a change of
    holder. Permission, the act itself and its effect are three different things.
@@ -63,11 +64,13 @@ lists item by item unless a rule depends on the item. Say in `REVIEW.md` what is
   הגדרה כאשר לפי עבור אם וגם או אינו קיים כל מספר סכום גודל הנחה חל תיעוד עם מין תפקיד יחידה נקודה קטגוריה הרחבה.
 * A role type that no input or definition uses, or a numeric comparison across units, is an error. The number types
   of a rule are filled from the record, so a constant only in a rule comparison is fine.
-* **Size.** The engine multiplies whole types. Keep definitions to the fields they need, at most about four `עבור`
-  variables per clause. Put `קיים` around the part that uses it. Split days-heavy steps into their own definition.
+* **Size.** The engine multiplies whole types: at most 32,768 heads per definition, 131,072 applications per clause
+  (head fields times `עבור` fields) and 524,288 quantifier branches. Keep heads to four fields. First project an event
+  to its own small definition, then ask “by day T” with `קיים`. Split people and dates over several facts files. Put `קיים` around the part that uses it. Split days-heavy steps into their own definition.
 * **Dates.** Days are `YYYYMMDD`. A year later is `+ 10000`. For counts of days or months copy `tools/calendar.law`
-  unchanged to the top, and add `סוג ימים = 7, 14` with the periods you use. Use `חלפו_יותר_מ(ימים,א,ב)` and
-  `חלפו_חודשים(ח,א,ב)`. Only if order within a day matters use moments with a day for each.
+  unchanged to the top, and add `סוג ימים = 7, 14` with the periods you use. Then `חלפו_יותר_מ(@14,א,ב)` and
+  `חלפו_חודשים(@12,א,ב)`. A literal argument needs `@`. In a comparison write the number bare. The calendar costs
+  heads for every pair of days, so leave it out when whole years suffice. Only if order within a day matters use moments with a day for each.
 
 ## Records
 
@@ -85,7 +88,8 @@ Write `tests/ID/NAME.facts`. Run `python3 -B tools/cases.py LAW tests/ID/NAME.fa
 ```
 
 Facts use bare names. Questions use Hebrew predicates, English `and or not` and `@` before every constant.
-All situations of a file share one world. At most 16 open findings may be reached by a contract.
+All situations of a file share one world. At most 16 open findings may be reached by a contract, so close the
+facts a record settles with `לא`. Use `<= 1` and not `= 1` in assumptions, since a type may be empty in a record.
 
 * Aim at the central conclusions: each holds once and fails once, on its nearest contrast. Prefer one record with
   two people, two items or two dates to two single ones. Budget: 2–4 files and 10–25 questions for a law under
