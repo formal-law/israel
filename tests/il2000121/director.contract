@@ -1,0 +1,8 @@
+define case1()
+  under "Four and five years for otherwise qualified candidates at the same assessment" if not (כשיר_לנהל(@דן,@2025010100))
+define case2()
+  under "Four and five years for otherwise qualified candidates at the same assessment (2)" if כשיר_לנהל(@גל,@2025010100)
+define case3()
+  under "Four and five years for otherwise qualified candidates at the same assessment (3)" if across some record (כשיר_לנהל(@שרה,@2025010100)) and across some record (not (כשיר_לנהל(@שרה,@2025010100)))
+define case4()
+  under "A fresh assessment for the same person can use a different exact duration" if כשיר_לנהל(@דן,@2026010100)

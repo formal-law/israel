@@ -12,6 +12,8 @@ The previous review records a failed mutation excluding the first day of the new
 
 ## Scope and controls
 
+In `durations`, §§5, 9 and 64 share one age per person and act. Age at the claim is separate. §48 uses one uninterrupted number of years per claimant, property and interference. Each log records at most one known value. With no measurement, the relevant threshold remains open even when another person has a known value.
+
 Each מעשה identifies conduct and a particular head of loss. Use distinct entries for property damage and personal pain from one incident. The normal order is claimant, actor, asset and incident. Use YYYYMMDD for days and append two order digits for same-day litigation events. Occurrence histories are complete. Supply dated roles at the queried time, incident facts as they stood at the act and undated litigation or death findings for the stage being assessed.
 
 - §§1–6. Interpretation, kinship, assets, possession, employment, financial loss, triviality, consent to risk and statutory authority feed separate liability and remedy tests. Supply context, ordinary reasonableness and applicable law.

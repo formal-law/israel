@@ -1,0 +1,6 @@
+define case1()
+  under "A different job at 174 hours cannot supply this partner's missing hour" if not (שעת_הורות_לבן_זוג(@דן,@נתי,@בוקר,@20260428))
+define case2()
+  under "A different job at 174 hours cannot supply this partner's missing hour (2)" if היקף_לשעת_הורות(@גד,@רות) and not היקף_לשעת_הורות(@דן,@נתי)
+define case3()
+  under "A different job at 174 hours cannot supply this partner's missing hour (3)" if across some record (היקף_לשעת_הורות(@גד,@נתי)) and across some record (not (היקף_לשעת_הורות(@גד,@נתי)))

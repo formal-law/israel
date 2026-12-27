@@ -24,6 +24,10 @@ Use Hebrew academic years except for tax, Gregorian YYYYMMDD dates and two extra
 
 The two original contracts retain all 23 checks, including the direction of the dependence on parentage and, in the later print, classroom evidence. All new shared records were replayed against the earlier print. The two track records are pinned to their respective stages.
 
+## Checking recorded durations
+
+[Duration](duration.facts) compares 30 with 31 emergency days, 41 with 42 days before registration and 29 with 30 combat days, plus a child turning thirteen. Previously, a second reservist's 31 days could make the first reservist's 30 days inconclusive. Supply one cumulative total per serving person in the §19A assessment, per serving person and cutoff day in §19A1, and per serving spouse, applicant, institution, academic year and registration time in §9B. The assessments also take one age per child or child and instant, one interval since discharge per applicant and year, and one set of course durations and hours per arts institution or programme. An exact record supplies the comparison. Without it the threshold finding remains open. The totals still come from service records supplied as evidence.
+
 ## Questions for review
 
 1. In §19A1(e) an event occurs after significant military operations end but while the special declaration still applies. The definition mentioning the declaration survives deletion of the local definition of the declaration itself. `priority` uses the surviving parallel §9A reference and the later endpoint. Reading the remaining operations date alone would exclude this case. The amending history of that cross-reference could settle it.
