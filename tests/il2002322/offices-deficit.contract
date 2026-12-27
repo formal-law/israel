@@ -1,0 +1,4 @@
+define case1()
+  under "A deficit balanced within two quarters is excused only if the year before had none" if מנהל_בפועל(@אורית,@20220401)
+define case2()
+  under "A deficit balanced within two quarters is excused only if the year before had none (2)" if not (מנהל_בפועל(@אורית,@20230401))

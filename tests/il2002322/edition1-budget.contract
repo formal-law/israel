@@ -1,0 +1,6 @@
+define case1()
+  under "In the July 2026 wording the yearly total falls to 637 million on 1 July 2027" if הסכום_הכולל_הוא(@20270630,@662000)
+define case2()
+  under "In the July 2026 wording the yearly total falls to 637 million on 1 July 2027 (2)" if הסכום_הכולל_הוא(@20270701,@637000) and הסכום_הכולל_הוא(@20290701,@637000)
+define case3()
+  under "In the July 2026 wording the yearly total falls to 637 million on 1 July 2027 (3)" if not (הסכום_הכולל_הוא(@20270701,@662000))

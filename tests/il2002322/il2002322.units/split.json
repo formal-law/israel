@@ -1,0 +1,150 @@
+{
+  "parts": [
+    "calendar",
+    "base",
+    "search",
+    "council",
+    "sessions",
+    "members",
+    "offices",
+    "staff",
+    "content",
+    "money",
+    "ads",
+    "budget",
+    "emergency",
+    "start",
+    "winding",
+    "edu"
+  ],
+  "assemblies": {
+    "calendar": {
+      "books": [
+        "calendar.law",
+        "base.law"
+      ],
+      "record": "calendar.cases.law",
+      "contract": "calendar.contract"
+    },
+    "base": {
+      "books": [
+        "calendar.law",
+        "base.law"
+      ],
+      "record": "base.cases.law",
+      "contract": "base.contract"
+    },
+    "search": {
+      "books": [
+        "search-deps.law",
+        "search.law"
+      ],
+      "record": "search.cases.law",
+      "contract": "search.contract"
+    },
+    "council": {
+      "books": [
+        "council-deps.law",
+        "council.law"
+      ],
+      "record": "council.cases.law",
+      "contract": "council.contract"
+    },
+    "sessions": {
+      "books": [
+        "sessions-deps.law",
+        "sessions.law"
+      ],
+      "record": "sessions.cases.law",
+      "contract": "sessions.contract"
+    },
+    "members": {
+      "books": [
+        "members-deps.law",
+        "members.law"
+      ],
+      "record": "members.cases.law",
+      "contract": "members.contract"
+    },
+    "offices": {
+      "books": [
+        "offices-deps.law",
+        "offices.law"
+      ],
+      "record": "offices.cases.law",
+      "contract": "offices.contract"
+    },
+    "staff": {
+      "books": [
+        "staff-deps.law",
+        "staff.law"
+      ],
+      "record": "staff.cases.law",
+      "contract": "staff.contract"
+    },
+    "content": {
+      "books": [
+        "content-deps.law",
+        "content.law"
+      ],
+      "record": "content.cases.law",
+      "contract": "content.contract"
+    },
+    "money": {
+      "books": [
+        "money-deps.law",
+        "money.law"
+      ],
+      "record": "money.cases.law",
+      "contract": "money.contract"
+    },
+    "ads": {
+      "books": [
+        "ads-deps.law",
+        "ads.law"
+      ],
+      "record": "ads.cases.law",
+      "contract": "ads.contract"
+    },
+    "budget": {
+      "books": [
+        "budget-deps.law",
+        "budget.law"
+      ],
+      "record": "budget.cases.law",
+      "contract": "budget.contract"
+    },
+    "emergency": {
+      "books": [
+        "emergency-deps.law",
+        "emergency.law"
+      ],
+      "record": "emergency.cases.law",
+      "contract": "emergency.contract"
+    },
+    "start": {
+      "books": [
+        "start-deps.law",
+        "start.law"
+      ],
+      "record": "start.cases.law",
+      "contract": "start.contract"
+    },
+    "winding": {
+      "books": [
+        "winding-deps.law",
+        "winding.law"
+      ],
+      "record": "winding.cases.law",
+      "contract": "winding.contract"
+    },
+    "edu": {
+      "books": [
+        "edu-deps.law",
+        "edu.law"
+      ],
+      "record": "edu.cases.law",
+      "contract": "edu.contract"
+    }
+  }
+}

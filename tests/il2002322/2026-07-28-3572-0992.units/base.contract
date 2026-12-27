@@ -1,0 +1,8 @@
+define case1()
+  under "Political activity that ended exactly five years before the candidacy still counts, and a demonstration never does" if זיקה_פוסלת(@עמית,@חבר_מועצה,@20200110)
+define case2()
+  under "Political activity that ended exactly five years before the candidacy still counts, and a demonstration never does (2)" if not (זיקה_פוסלת(@גלית,@חבר_מועצה,@20200110))
+define case3()
+  under "Political activity that ended exactly five years before the candidacy still counts, and a demonstration never does (3)" if across some record (זיקה_פוסלת(@יעל,@חבר_מועצה,@20200110)) and across some record (not (זיקה_פוסלת(@יעל,@חבר_מועצה,@20200110)))
+define case4()
+  under "Political activity that ended exactly five years before the candidacy still counts, and a demonstration never does (4)" if not (זיקה_פוסלת(@יעל,@חבר_מועצה,@20200110) and not זיקה_לשר(@יעל,@20200110))

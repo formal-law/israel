@@ -1,0 +1,8 @@
+define case1()
+  under "The interim manager runs the corporation until two years after commencement and signs with the first finance officer" if מנהל_בפועל(@זמנית,@20190514) and not מנהל_בפועל(@זמנית,@20190515)
+define case2()
+  under "The interim manager runs the corporation until two years after commencement and signs with the first finance officer (2)" if not (מנהל_בפועל(@זמנית,@20160101))
+define case3()
+  under "The interim manager runs the corporation until two years after commencement and signs with the first finance officer (3)" if עסקה_מחייבת(@עסקה1,@20190514) and not עסקה_מחייבת(@עסקה1,@20180101)
+define case4()
+  under "The interim manager runs the corporation until two years after commencement and signs with the first finance officer (4)" if not (עסקה_מחייבת(@עסקה2,@20190514))

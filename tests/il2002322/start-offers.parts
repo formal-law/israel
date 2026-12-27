@@ -1,0 +1,3 @@
+book il2002322.units/start-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2002322.units/start.law lexicon ../../../hereby/lexicons/he.txt
+record start-offers.law lexicon ../../../hereby/lexicons/he.txt

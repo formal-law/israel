@@ -1,0 +1,8 @@
+define case1()
+  under "The liquidator reports each quarter, settles only with consent, and hands over what remains" if איחור_בדוח_רבעוני(@דוד,@20180216) and not איחור_בדוח_רבעוני(@דוד,@20180215)
+define case2()
+  under "The liquidator reports each quarter, settles only with consent, and hands over what remains (2)" if פשרה_בלי_סמכות(@פש2) and not פשרה_בלי_סמכות(@פש1)
+define case3()
+  under "The liquidator reports each quarter, settles only with consent, and hands over what remains (3)" if חייב_המפרק_להעביר_יתרה(@דוד,@20180215) and not חייב_המפרק_להעביר_יתרה(@דוד,@20180216)
+define case4()
+  under "The liquidator reports each quarter, settles only with consent, and hands over what remains (4)" if איחור_בפינוי_רוממה(@20171116) and not איחור_בפינוי_רוממה(@20171115)

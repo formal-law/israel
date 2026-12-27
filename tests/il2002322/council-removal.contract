@@ -1,0 +1,4 @@
+define case1()
+  under "Removal for poor performance needs two search committee members, one of them its chair" if חבר_המועצה(@גדי,@20210101)
+define case2()
+  under "Removal for poor performance needs two search committee members, one of them its chair (2)" if not (חבר_המועצה(@דליה,@20210101))

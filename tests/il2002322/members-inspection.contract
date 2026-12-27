@@ -1,0 +1,8 @@
+define case1()
+  under "A serving member may inspect a document needed for the work until it is delivered, and a person acting without appointment is liable as a member" if זכאי_לעיון(@רון,@חוזים,@20210110) and not זכאי_לעיון(@רון,@חוזים,@20210210)
+define case2()
+  under "A serving member may inspect a document needed for the work until it is delivered, and a person acting without appointment is liable as a member (2)" if across some record (זכאי_לעיון(@רון,@שכר,@20210210)) and across some record (not (זכאי_לעיון(@רון,@שכר,@20210210)))
+define case3()
+  under "A serving member may inspect a document needed for the work until it is delivered, and a person acting without appointment is liable as a member (3)" if not (זכאי_לעיון(@רון,@שכר,@20210301))
+define case4()
+  under "A serving member may inspect a document needed for the work until it is delivered, and a person acting without appointment is liable as a member (4)" if חב_כחבר_מועצה(@רון,@20210301) and not חב_כחבר_מועצה(@רון,@20210210)

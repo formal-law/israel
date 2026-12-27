@@ -1,0 +1,8 @@
+define case1()
+  under "The news manager needs journalistic experience and no political tie, whatever body chose the candidate" if מינוי_כדין(@ליאור,@מנהל_חדשות,@20180101)
+define case2()
+  under "The news manager needs journalistic experience and no political tie, whatever body chose the candidate (2)" if not (מינוי_כדין(@מור,@מנהל_חדשות,@20180101))
+define case3()
+  under "The news manager needs journalistic experience and no political tie, whatever body chose the candidate (3)" if בתקופת_המשרה(@ליאור,@מנהל_חדשות,@20191231) and not בתקופת_המשרה(@ליאור,@מנהל_חדשות,@20200101)
+define case4()
+  under "The news manager needs journalistic experience and no political tie, whatever body chose the candidate (4)" if בתקופת_המשרה(@מור,@מנהל_חדשות,@20200101)

@@ -1,0 +1,8 @@
+define case1()
+  under "For two years the news division may buy current affairs, never news, and not from connected media" if רשאית_חטיבת_החדשות_לרכוש(@א1,@20190514)
+define case2()
+  under "For two years the news division may buy current affairs, never news, and not from connected media (2)" if not (רשאית_חטיבת_החדשות_לרכוש(@א2,@20190515))
+define case3()
+  under "For two years the news division may buy current affairs, never news, and not from connected media (3)" if not (רשאית_חטיבת_החדשות_לרכוש(@א3,@20190514))
+define case4()
+  under "For two years the news division may buy current affairs, never news, and not from connected media (4)" if not (רשאית_חטיבת_החדשות_לרכוש(@א4,@20190514))

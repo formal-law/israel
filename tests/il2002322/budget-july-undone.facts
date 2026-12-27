@@ -1,0 +1,7 @@
+# slice il2002322.slices.json budget
+## After the repeal the yearly total stays at 662 million on 1 July 2027 and on the outer deferral date
+סוג תאריך = 20170515, 20270630, 20270701, 20290701
+סוג שקלים = 662000, 637000
+? yes: הסכום_הכולל_הוא(@20270630,@662000)
+? yes: הסכום_הכולל_הוא(@20270701,@662000) and הסכום_הכולל_הוא(@20290701,@662000)
+? no: הסכום_הכולל_הוא(@20270701,@637000)

@@ -1,0 +1,6 @@
+define case1()
+  under "Three unexcused absences in a row are a ground, and an excuse for one of them breaks the run" if עילת_היעדרות(@נעדרת,@20210310) and not עילת_היעדרות(@נעדרת,@20210210)
+define case2()
+  under "Three unexcused absences in a row are a ground, and an excuse for one of them breaks the run (2)" if across some record (עילת_היעדרות(@חולה,@20210310)) and across some record (not (עילת_היעדרות(@חולה,@20210310)))
+define case3()
+  under "Three unexcused absences in a row are a ground, and an excuse for one of them breaks the run (3)" if not (עילת_היעדרות(@חולה,@20210310) and סיבה_סבירה_להיעדרות(@חולה,@י2))

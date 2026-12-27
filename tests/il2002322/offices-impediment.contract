@@ -1,0 +1,8 @@
+define case1()
+  under "A stand-in for an impeded manager stops when the manager returns or when another manager is appointed" if מנהל_בפועל(@תמר,@20210110) and not מנהל_בפועל(@נועם,@20210110)
+define case2()
+  under "A stand-in for an impeded manager stops when the manager returns or when another manager is appointed (2)" if מנהל_בפועל(@נועם,@20210301) and not מנהל_בפועל(@תמר,@20210301)
+define case3()
+  under "A stand-in for an impeded manager stops when the manager returns or when another manager is appointed (3)" if מנהל_בפועל(@תמר,@20210630) and not מנהל_בפועל(@תמר,@20210701)
+define case4()
+  under "A stand-in for an impeded manager stops when the manager returns or when another manager is appointed (4)" if מנהל_בפועל(@אורית,@20210701)

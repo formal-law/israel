@@ -1,0 +1,6 @@
+define case1()
+  under "Development loans need eight votes, and outstanding loans above twenty million need the minister of finance" if הלוואה_כדין(@ל2)
+define case2()
+  under "Development loans need eight votes, and outstanding loans above twenty million need the minister of finance (2)" if not (הלוואה_כדין(@ל3))
+define case3()
+  under "Development loans need eight votes, and outstanding loans above twenty million need the minister of finance (3)" if הלוואה_כדין(@ל4)

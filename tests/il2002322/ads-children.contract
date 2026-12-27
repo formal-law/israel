@@ -1,0 +1,8 @@
+define case1()
+  under "Prizes from a business stop on the transition day, and a stop order binds from its day" if פרס_אסור_לילדים(@חנות,@20180815) and not פרס_אסור_לילדים(@חנות,@20180814)
+define case2()
+  under "Prizes from a business stop on the transition day, and a stop order binds from its day (2)" if not (פרס_אסור_לילדים(@עירייה,@20180815))
+define case3()
+  under "Prizes from a business stop on the transition day, and a stop order binds from its day (3)" if חובה_להפסיק_שידור(@חסות1,@20180815) and not חובה_להפסיק_שידור(@חסות1,@20180814)
+define case4()
+  under "Prizes from a business stop on the transition day, and a stop order binds from its day (4)" if not (חובה_להפסיק_שידור(@קדימון1,@20180815))

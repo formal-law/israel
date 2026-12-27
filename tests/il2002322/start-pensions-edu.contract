@@ -1,0 +1,6 @@
+define case1()
+  under "Educational television retirees qualify until the day the Minister of Finance set, not only on the start day" if זכאי_להגדלת_קצבה(@אורה)
+define case2()
+  under "Educational television retirees qualify until the day the Minister of Finance set, not only on the start day (2)" if not (זכאי_להגדלת_קצבה(@בני))
+define case3()
+  under "Educational television retirees qualify until the day the Minister of Finance set, not only on the start day (3)" if not (זכאי_להגדלת_קצבה(@גילה))

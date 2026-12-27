@@ -1,0 +1,8 @@
+define case1()
+  under "The auditor owes each of three addressees a report, and the chair must then call a meeting" if חייב_רואה_חשבון_לדווח(@ליקוי1,@השר,@20210210) and not חייב_רואה_חשבון_לדווח(@ליקוי1,@יושב_ראש_המועצה_כנמען,@20210210)
+define case2()
+  under "The auditor owes each of three addressees a report, and the chair must then call a meeting (2)" if not (חייב_רואה_חשבון_לדווח(@ליקוי2,@השר,@20210201))
+define case3()
+  under "The auditor owes each of three addressees a report, and the chair must then call a meeting (3)" if חייב_לזמן_בשל_ליקוי(@ראש,@ליקוי1,@20210210) and not חייב_לזמן_בשל_ליקוי(@ראש,@ליקוי1,@20210220)
+define case4()
+  under "The auditor owes each of three addressees a report, and the chair must then call a meeting (4)" if חל_דין_עובדי_המדינה(@ראש,@מתנות,@20210101) and not חל_דין_עובדי_המדינה(@ראש,@משמעת,@20210101)

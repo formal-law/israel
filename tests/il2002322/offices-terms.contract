@@ -1,0 +1,6 @@
+define case1()
+  under "The legal adviser leaves early only with the Attorney General's consent" if בתקופת_המשרה(@יעל,@יועץ_משפטי,@20241231) and not בתקופת_המשרה(@יעל,@יועץ_משפטי,@20250101)
+define case2()
+  under "The legal adviser leaves early only with the Attorney General's consent (2)" if not (בתקופת_המשרה(@זאב,@יועץ_משפטי,@20190601))
+define case3()
+  under "The legal adviser leaves early only with the Attorney General's consent (3)" if בתקופת_המשרה(@חנה,@מנהל_חדשות,@20251231) and not בתקופת_המשרה(@חנה,@מנהל_חדשות,@20260101)

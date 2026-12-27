@@ -1,0 +1,6 @@
+define case1()
+  under "A television channel may be dropped only if three remain and the minister approves, a radio network without the minister" if שינוי_מערך_בתוקף(@שלושה,@20210201) and not שינוי_מערך_בתוקף(@שלושה,@20210101)
+define case2()
+  under "A television channel may be dropped only if three remain and the minister approves, a radio network without the minister (2)" if not (שינוי_מערך_בתוקף(@שניים,@20210201))
+define case3()
+  under "A television channel may be dropped only if three remain and the minister approves, a radio network without the minister (3)" if שינוי_מערך_בתוקף(@רדיו1,@20210101) and not שינוי_מערך_בתוקף(@רדיו2,@20210201)

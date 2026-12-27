@@ -1,0 +1,8 @@
+define case1()
+  under "Without a valid order the law starts on 15 May 2017 and the transition day is 15 August 2018" if not (הגיע_יום_התחילה(@20170514))
+define case2()
+  under "Without a valid order the law starts on 15 May 2017 and the transition day is 15 August 2018 (2)" if הגיע_יום_התחילה(@20170515)
+define case3()
+  under "Without a valid order the law starts on 15 May 2017 and the transition day is 15 August 2018 (3)" if הגיע_יום_המעבר(@20180815) and not הגיע_יום_המעבר(@20180814)
+define case4()
+  under "Without a valid order the law starts on 15 May 2017 and the transition day is 15 August 2018 (4)" if בתוך_שנתיים_מהתחילה(@20190514)

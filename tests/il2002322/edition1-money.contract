@@ -1,0 +1,8 @@
+define case1()
+  under "In the July 2026 wording local purchases need 165 million from 2028, and only important events lift sport above 25 million" if not (חריגה_ממרכיבי_ההוצאה(@2028,@קנויות_וספורט) or חריגה_ממרכיבי_ההוצאה(@2028,@קנויות_בלבד) or חריגה_ממרכיבי_ההוצאה(@2028,@תכניות_ספורט))
+define case2()
+  under "In the July 2026 wording local purchases need 165 million from 2028, and only important events lift sport above 25 million (2)" if חריגה_ממרכיבי_ההוצאה(@2029,@קנויות_בלבד) and חריגה_ממרכיבי_ההוצאה(@2029,@תכניות_ספורט)
+define case3()
+  under "In the July 2026 wording local purchases need 165 million from 2028, and only important events lift sport above 25 million (3)" if חריגה_ממרכיבי_ההוצאה(@2026,@קנויות_וספורט)
+define case4()
+  under "In the July 2026 wording local purchases need 165 million from 2028, and only important events lift sport above 25 million (4)" if across some record (חריגה_ממרכיבי_ההוצאה(@2027,@קנויות_וספורט)) and across some record (not (חריגה_ממרכיבי_ההוצאה(@2027,@קנויות_וספורט)))

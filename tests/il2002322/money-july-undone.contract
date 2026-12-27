@@ -1,0 +1,4 @@
+define case1()
+  under "After the July 2026 law was repealed the 180 million block and the 15 million sports cap continue in 2028" if חריגה_ממרכיבי_ההוצאה(@2028,@קנויות_וספורט)
+define case2()
+  under "After the July 2026 law was repealed the 180 million block and the 15 million sports cap continue in 2028 (2)" if חריגה_ממרכיבי_ההוצאה(@2028,@תכניות_ספורט)
