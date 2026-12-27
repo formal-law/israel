@@ -1,0 +1,6 @@
+define case1()
+  under "The same purpose before commencement and on either side of the new day limits" if not (מסלול_רגיל(@דן,@א))
+define case2()
+  under "The same purpose before commencement and on either side of the new day limits (2)" if מסלול_רגיל(@דן,@ג) and שירות_חובה_לגמלאות_קבע(@דן,@ד)
+define case3()
+  under "The same purpose before commencement and on either side of the new day limits (3)" if not (מסלול_רגיל(@דן,@ה))

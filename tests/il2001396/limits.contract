@@ -1,0 +1,4 @@
+define case1()
+  under "The numeric roster contains no statutory ceiling" if מסגרת_ימים(@רן,@א)
+define case2()
+  under "The numeric roster contains no statutory ceiling (2)" if not (מסגרת_ימים(@רן,@ב) or מסגרת_ימים(@דן,@א))

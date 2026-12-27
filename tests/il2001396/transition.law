@@ -29,3 +29,8 @@
 כן יום_תחילת_תקופה(ג,20080801)
 כן שבועות_רצופים_מלאים(ג,1)
 כן ימי_יתרה(ג,6)
+
+# Cross references require service under the law and can cover current service
+כן בשירות_פעיל(דן,ב)
+כן בשירות_פעיל(דן,ג)
+לא שירות_שבוצע(דן,ג)
