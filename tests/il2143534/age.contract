@@ -1,0 +1,4 @@
+define case1()
+  under "Two people and the same qualifying drop in turnover" if not (גיל_וירידה(@רן,@עסק))
+define case2()
+  under "Two people and the same qualifying drop in turnover (2)" if גיל_וירידה(@גל,@עסק)
