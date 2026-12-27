@@ -1,0 +1,6 @@
+define case1()
+  under "Direction disputed" if חובת_הכרעה_חוזרת(@רות,@יעל,@תיק,@2013010101) and חובת_הכרעה_חוזרת(@רות,@יעל,@תיק,@2013010200)
+define case2()
+  under "Direction disputed (2)" if ניתן_להכריע_מחדש(@רות,@יעל,@תיק,@2013010200) and not ניתן_להכריע_מחדש(@רות,@יעל,@תיק,@2013010101)
+define case3()
+  under "Direction disputed (3)" if not (חובת_הכרעה_חוזרת(@רות,@יעל,@תיק,@2013010300))

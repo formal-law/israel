@@ -1,0 +1,6 @@
+define case1()
+  under "Two extensions involving different detainees" if שר_רשאי_לחתום(@שר,@המשך,@דן,@1982043001) and not צו_שר_גם_בהעדר(@שר,@המשך,@דן,@1982043001)
+define case2()
+  under "Two extensions involving different detainees (2)" if צו_שר_גם_בהעדר(@שר,@המשך,@דן,@1982043002) and not צו_שר_גם_בהעדר(@שר,@אחר,@רות,@1982043002)
+define case3()
+  under "Two extensions involving different detainees (3)" if שר_מבטל_גם_אחרי_אישור(@שר,@המשך,@1982043003) and not שר_רשאי_לחתום(@שר,@המשך,@דן,@1982043003)

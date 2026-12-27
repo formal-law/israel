@@ -1,0 +1,8 @@
+define case1()
+  under "A board failure leads to dissolution of the council" if לשלוח_התראה(@התראה,@1) and not לשלוח_התראה(@התראה,@2)
+define case2()
+  under "A board failure leads to dissolution of the council (2)" if פיזור_מותר(@התראה,@דן,@3) and not פיזור_מותר(@התראה,@דן,@2)
+define case3()
+  under "A board failure leads to dissolution of the council (3)" if לכונן_מועצה(@התראה,@3) and לכונן_מועצה(@התראה,@4) and not לכונן_מועצה(@התראה,@5)
+define case4()
+  under "A board failure leads to dissolution of the council (4)" if הפרת_שישים(@התראה,@5) and not הפרת_שישים(@התראה,@4)

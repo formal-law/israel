@@ -1,0 +1,6 @@
+define case1()
+  under "The hospital placement is still needed" if טיפול_בכפייה(@תיק,@2013010101)
+define case2()
+  under "The hospital placement is still needed (2)" if להורות_על_העברה(@תיק,@2013010101) and להורות_על_העברה(@תיק,@2013010200)
+define case3()
+  under "The hospital placement is still needed (3)" if not (להורות_על_העברה(@תיק,@2013010300))

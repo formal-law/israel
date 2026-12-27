@@ -1,0 +1,2 @@
+define case1()
+  under "Approval for one placement" if החזקה_מחוץ_לרשות(@אחר,@דן,@2010121699) and not החזקה_מחוץ_לרשות(@אחר,@דן,@2010121700)

@@ -1,0 +1,6 @@
+define case1()
+  under "Thirty military hours plus 42 hours under the Minister less a 24 hour rest day" if חובת_הבאה(@צו,@דן,@בדיקה,@1981010100) and חובת_הבאה(@צו,@דן,@בדיקה,@1981010299)
+define case2()
+  under "Thirty military hours plus 42 hours under the Minister less a 24 hour rest day (2)" if שעות_נספרות(@צו,@דן,@בדיקה,@1981010299,@48) and שעות_נספרות(@צו,@דן,@בדיקה,@1981010301,@55)
+define case3()
+  under "Thirty military hours plus 42 hours under the Minister less a 24 hour rest day (3)" if not (חובת_הבאה(@צו,@דן,@בדיקה,@1981010301) or שחרור_ראשוני(@צו,@דן,@בדיקה,@1981010301))

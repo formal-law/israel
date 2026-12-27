@@ -1,0 +1,6 @@
+define case1()
+  under "A sister manages the prospective supplier without remuneration" if הימנעות_מדיון_הצבעה_וטיפול(@דן,@מועצה,@הזמנה,@1) and not הודעה(@דן,@מועצה,@הזמנה,@1)
+define case2()
+  under "A sister manages the prospective supplier without remuneration (2)" if הודעה(@דן,@מועצה,@הזמנה,@2) and הודעה(@דן,@מועצה,@הזמנה,@3) and not הודעה(@דן,@מועצה,@הזמנה,@4)
+define case3()
+  under "A sister manages the prospective supplier without remuneration (3)" if הימנעות_מדיון_הצבעה_וטיפול(@דן,@מועצה,@הזמנה,@4)

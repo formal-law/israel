@@ -1,0 +1,4 @@
+define case1()
+  under "Later approval of a different budget and a change of director" if להביא_לאישור_שר(@מתוקן,@2) and not להביא_לאישור_שר(@מתוקן,@3)
+define case2()
+  under "Later approval of a different budget and a change of director (2)" if תקציב_למימון(@מתוקן,@4) and not תקציב_למימון(@מתוקן,@3)

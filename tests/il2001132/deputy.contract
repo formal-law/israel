@@ -1,0 +1,8 @@
+define case1()
+  under "First review outside the arrest district on either side of amendment" if מוסמך_כנשיא(@לוי,@ביקורתא,@1980061300) and not מוסמך_כנשיא(@לוי,@ביקורתא,@1980061299)
+define case2()
+  under "First review outside the arrest district on either side of amendment (2)" if מוסמך_כנשיא(@כהן,@ביקורתא,@1980061301) and not מוסמך_כנשיא(@לוי,@ביקורתא,@1980061301) and not מוסמך_כנשיא(@אחר,@ביקורתא,@1980061301)
+define case3()
+  under "First review outside the arrest district on either side of amendment (3)" if ייצוג(@אחר,@ביקורתא,@1980061300) and not ייצוג(@אחר,@ביקורתא,@1980061299)
+define case4()
+  under "First review outside the arrest district on either side of amendment (4)" if דלתיים_סגורות(@ביקורתא) and חל_במועד(@1980061299) and חל_במועד(@1980061300)

@@ -1,11 +1,22 @@
-First consolidated reading, not a full legal review. No earlier snapshots.
-Pinned consolidation https://he.wikisource.org/w/index.php?oldid=2993099 (CC BY-SA 4.0)
-Latest gazette https://fs.knesset.gov.il/9/law/9_lsr_206403.TIF
-Gazette pages checked: rendered ספר החוקים issue/page 930/76–78 973/139. §§1–3 changing §§4,8,10, enacted 1980-06-03. No separate commencement in amendment, use publication 1980-06-13.
-https://olaw.org.il/laws/law-0930.pdf
-https://olaw.org.il/laws/law-0973.pdf
+# Emergency powers of detention
 
-Expect 48 hours inclusive from prior military detention, no extension by chief, release absent other grounds and substitution only within court. Missing grounds remain open. Restored §12 repeals directly from p.77. Retained printed Interior Minister in §3 for the statutory version, excluding subsequent transfer gloss.
-One order per detention episode and one review cycle at a time. Review and evidence are separate identities. Court membership is relative to the president. Hours since ministerial arrest plus contiguous military custody minus applicable rest hours. Read §4(a) conjunctively for release. Periods in calendar months, shorter judicial deadline externally dated. Order validity evaluated under §1 and §15, procedural queries presuppose proceedings within the Act. Transition dates relative to 11 June 1979. The judicial powers on appeal follow §7 by reference. External security findings, privileges and other detention grounds stay open.
+This first approximation was written by a language model. Author checks only. No lawyer has reviewed it. At `1a55bdb5`, refrigerator safety informed the distinction between a duty and its deadline. Military rescue informed checks of individual officeholders and prior events. Both examples had two clean model readings and no legal review.
 
-Temporary mutation check passed. Omitting contiguous military hours broke prior. The old §12 text repeals regulations 85(י) and 111 through 112ב, without purporting to consolidate later versions of those regulations.
+## Sources
+
+[Consolidation](https://he.wikisource.org/w/index.php?oldid=2993099) under CC BY-SA 4.0, [amending publication](https://fs.knesset.gov.il/9/law/9_lsr_206403.TIF), [Gazette 930 pp. 76–78](https://olaw.org.il/laws/law-0930.pdf) and [973 p. 139](https://olaw.org.il/laws/law-0973.pdf). The prior transcription checked the rendered pages, restored §12 from p. 77 and retained the printed Interior Minister in §3, excluding the transfer gloss. Amendment §§1–3 changed §§4, 8, 10. Enacted 3 June 1980, applied from publication on 13 June absent separate commencement. No other earlier snapshots reconstructed.
+
+## Scope and record
+
+Use YYYYMMDD dates, YYYYMMDDnn moments and a separate count of actual custody hours. The last two digits order events within one day. Supply complete recorded acts and current roles at each query. Emergency status, independent detention grounds and prior deputy authority can remain open. Affirm substantive findings and applicable external classifications. The first and third custody counts in the legacy boundary example are alternative records for comparison. The model assumes lawful judicial proceedings when checking procedural incidents.
+
+* **§§1–3, 11, 15.** Apply the declared emergency gate from 11 June 1979. Separate authority, personal signature, extension, live order status and execution. Supply the preceding valid ministerial order and its current expiry eve. Use whole months or whole military hours. The model assumes one operative place designation and externally established regulations and validity at custody.
+* **§§4–5, 10.** Use a distinct order and detainee per arrest. At each event and inquiry supply elapsed hours since ministerial arrest, continuous preceding military hours or zero, and excluded hours under the applicable president's rest days. Include the resulting counted hours in the domain. Appearance and opening require a competent judge. A proven improper ground requires cancellation. The express ministerial savings predicate covers the new wording only. Each approval or later decision creates a new review ID, with its date, ordered moment, any shorter deadline and all calendar years entered separately. Include the entire three-month anniversary or last day of a shorter month. A late opening leaves the release question intact.
+* **§§6–9.** Keep departures from evidence rules and reasons separate. A confidential item need not exclude attendance for another item. Record authorized exclusions separately. Privileges remain external. Appeal requires a prior decision and carries no automatic stay. A single Supreme Court judge exercises the review powers. Appearance, representation and closed doors are distinct.
+* **§§12–15.** Repeal covers regulation 85(10) and 111 through 112B. Prior place instructions last until §3 rules, while separation continues. Treat transitional detention as approved, limited by the original expiry or six months. Supply that approval explicitly to start a review cycle. Justice Ministry procedure rules need committee approval.
+
+## Questions for review
+
+1. **§4(a).** With 24 counted military hours and 24 further hours, both the last timely opportunity and the release test hold at the endpoint in `il2001132.facts`. A hearing begun in time without timely appearance prevents this release under the conjunctive wording in `custody.facts`. Verify whether a strict post-deadline test or either omission alone should instead trigger release. Preserve the independent-ground exception.
+2. **§§4, 10.** A deputy may replace an unavailable president in the same court under the amendment. The former territorial restriction on initial review is recoverable, but the replacement clause omits the earlier deputy text. Leave the older deputy rule open pending the original wording. See `deputy.facts`.
+3. **§5.** Where review starts after the deadline, the draft retains the release consequence absent an independent basis. If a subsequent ruling itself supplies such a basis, record it from that ruling onward. Check the effect of late review before applying this treatment to other custody statutes.

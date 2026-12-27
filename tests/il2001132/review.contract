@@ -1,0 +1,8 @@
+define case1()
+  under "Both ranks on November 30 give the whole of February 29 for review" if חובת_עיון(@א,@לוי,@עיון,@1983113000) and חובת_עיון(@א,@לוי,@עיון,@1984022950) and not חובת_עיון(@א,@לוי,@עיון,@1984022999)
+define case2()
+  under "Both ranks on November 30 give the whole of February 29 for review (2)" if not (עבר_מועד_עיון(@עיון,@1984022950) or עבר_מועד_עיון(@נוסף,@1984022950))
+define case3()
+  under "Both ranks on November 30 give the whole of February 29 for review (3)" if עבר_מועד_עיון(@עיון,@1984030100) and עבר_מועד_עיון(@נוסף,@1984030100)
+define case4()
+  under "Both ranks on November 30 give the whole of February 29 for review (4)" if שחרור_תקופתי(@ב,@כהן,@נוסף,@1984030102) and not שחרור_תקופתי(@א,@לוי,@עיון,@1984030102)
