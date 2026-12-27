@@ -1,0 +1,4 @@
+define case1()
+  under "Neither starting point has an elapsed time on record" if across some record (מינהל_זמן(@חדשה,@שנה)) and across some record (not (מינהל_זמן(@חדשה,@שנה)))
+define case2()
+  under "Neither starting point has an elapsed time on record (2)" if across some record (מינהל_זמן(@ותיקה,@שנה)) and across some record (not (מינהל_זמן(@ותיקה,@שנה)))

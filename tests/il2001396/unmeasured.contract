@@ -1,0 +1,8 @@
+define case1()
+  under "Neither total nor an objection interval is known" if across some record (מסגרת_ימים(@רן,@א)) and across some record (not (מסגרת_ימים(@רן,@א)))
+define case2()
+  under "Neither total nor an objection interval is known (2)" if across some record (מגבלות_קריאות(@רן,@א)) and across some record (not (מגבלות_קריאות(@רן,@א)))
+define case3()
+  under "Neither total nor an objection interval is known (3)" if across some record (חזרה_לצבא(@רן,@ב)) and across some record (not (חזרה_לצבא(@רן,@ב)))
+define case4()
+  under "Neither total nor an objection interval is known (4)" if not (מסגרת_ימים(@רן,@ב))

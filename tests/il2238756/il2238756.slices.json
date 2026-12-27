@@ -1,6 +1,6 @@
 {
   "book": "../../../lawbook-israel/חוק-מס-חברות-מזערי-בקבוצה-רב-לאומית/rules.law",
-  "rules": "b8170330a92debcd63accb759b44316e3207555193bed79810ffc3eb75853cea",
+  "rules": "9e08ffb959d50c753a20a3d1e8a4fd42207f41d011d96ebf479d53e6db626ffa",
   "spec": "b0eedfb6e55061a0fb9e5469b4f0c107a6b3c8573de180493f47d5fffadc1739",
   "files": {
     "body.law": "85a7dcb089e4c037e1577f92d4f8d810ae3d3d2c353c77641f57d5ccc6fa6162",
@@ -33,7 +33,7 @@
     "neutral.law": "fd06cff5653ef495063fc08944af789b7ff2627f1a0b508fc1d055591fc818fa",
     "neutral.cases.law": "6661426b29e18ac2788c3066d67894c76397e98b8bc416bf01980db0b190d66f",
     "neutral.contract": "188436497ffbb8d1fdea5c9693b958516a575da900f3276eb565903f446accb2",
-    "admin.law": "c645132bca8e66395048850de017515ceda9cd93ed5e0d4d4f83a50d69017aec",
+    "admin.law": "3af1e442e3c063d3fe50013cd02f32f4f46f18dc306164145805b684bf8f9bb3",
     "admin.cases.law": "4be6842465af2e9f4ae61c9cb95d6965c1c55745c20e96abc94ac7cd2a907614",
     "admin.contract": "a5ed5f5b1465a9103403caa30f977bf8d7f711584c359e36445317628eeb426b",
     "termsA.law": "32e9af7604886a5462a154aaba83e5ab6b564cbf7652ff80b550958af590a1f7",

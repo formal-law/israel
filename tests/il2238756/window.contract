@@ -1,0 +1,8 @@
+define case1()
+  under "Different groups in the same fiscal year start at first coverage" if not (מינהל_זמן(@ראשונה,@שנה))
+define case2()
+  under "Different groups in the same fiscal year start at first coverage (2)" if מינהל_זמן(@שנייה,@שנה) and מינהל_זמן(@ראשונה,@קודמת)
+define case3()
+  under "Groups already covered use the effective date of the UTPR" if not (מינהל_זמן(@ותיקה,@שנה))
+define case4()
+  under "Groups already covered use the effective date of the UTPR (2)" if מינהל_זמן(@ותיקה,@קודמת)
