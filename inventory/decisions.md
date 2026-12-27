@@ -526,6 +526,123 @@ a §36 order can continue across several dates. The notice rule describes when
 the duty applies. It does not record publication on the website and delivery
 to an individual shop separately. No lawyer checked these examples.
 
+## Which document, tenancy, disclosure or sanction changed?
+
+A model chose four scenarios from the supplied Hebrew texts before reading the rules.
+All four comparisons used independent `law ask` records. The rules at `a2be0ddc`
+answered 36 queries, sometimes in separate snapshots. All 68 draft answers matched
+expectations. Links identify related regression checks. The independent records
+cover additional questions about identity and timing. No lawyer reviewed these examples.
+
+- **Association documents §§2, 4–5.** A director and an accountant signed two copies.
+  The accountant handled only the first original. Both versions recognize only the
+  first [certification](../tests/il2000107/certification.facts). The earlier rules
+  still show both demands triggered after delivery. The draft ends the first duty
+  on delivery, gives the copy prima facie weight on acceptance and allows a penalty
+  on 4 May 1950 only for the outstanding demand.
+- **Public institution tenancies §10.** One tenant rented two halls from the same
+  owner. Both versions carry an existing damage claim with the northern tenancy.
+  The draft ties the [transfer](../tests/il2000228/tenant.facts) to the declaration
+  on 2 April 1965. The southern debt stays with the tenant and the tribunal can
+  still decide the southern application.
+- **Mental health treatment §42(a)(1).** With other grounds excluded, both versions
+  restore confidentiality only for the item whose written consent was withdrawn.
+  The draft follows consent on 5 August, withdrawal on 7 August and renewed consent
+  on 8 August in one record. A [separate item](../tests/il2000747/consent.facts)
+  represents disclosure to another recipient. It stays protected throughout the checks.
+- **Natural resource profits §§31, 35–38.** The earlier query kept interest collection
+  active after indictment. Inspection found only a successful appeal refund rule.
+  In the draft, [Dan’s indictment](../tests/il2001037/indictment.facts) requires
+  a refund with indexation and interest for only one of his two paid sanctions.
+  Collection against Gal continues until Gal’s own indictment later that day.
+  The checks cover the duties without calculating amounts.
+
+### Earlier events across editions
+
+A language model varied the linked examples in two first approximations. The final
+sample passed 522 checks in 50 records across eight editions. No lawyer reviewed it.
+
+- **Animal Diseases Ordinance §§4–5.** A veterinarian forwarded a report, then learned of
+  the same occurrence from a second source. All four drafts reopened the completed
+  duty. This happened whether [independent knowledge](../tests/il2000938/2023-08-02-3078-0634.facts)
+  or the [keeper’s report](../tests/il2000938/2023-10-17-10827-0126.facts) came first.
+  The corrected editions count one duty per [official](../tests/il2000938/2025-05-29-11871-1778.facts)
+  and [occurrence](../tests/il2000938/il2000938.facts). All 242 original checks passed
+  on replay. A keeper’s outstanding notice from 7 June 2026 survived the next day’s
+  [change to the list](../tests/il2000938/scope.facts) until delivery to the proper recipient.
+- **Income tax amendments §§4, 9, 11.** The [first printing](../tests/il2001060/march-first.facts)
+  and [second enactment](../tests/il2001060/cutoffs.facts) of 6 March 1992 differed
+  on the three-year rental condition and the April or November start of §9.
+  Only the April and August editions include §53B(c)(4). Both applied the
+  [half-percent rate](../tests/il2001060/waiver.facts) to a March sale once the
+  builder’s written waiver took effect. Notice of sale given at the sale itself
+  failed the advance notice test. The correction’s effect on earlier sales needs review.
+
+### Earlier decisions, service and borrowing
+
+A language model varied the linked records across six editions of three first
+approximations. All 96 checks in 12 records passed. No lawyer reviewed them.
+
+- **Administrative Courts, Schedule I.** A petition filed on 21 December challenged
+  a decision of 28 July 2026. In [July’s edition](../tests/il2000141/july-dates.facts)
+  item 69 applied with a readiness notice that day. A notice the next day left the
+  route open to question. [December’s repeal](../tests/il2000141/dates.facts) removed
+  item 69 retrospectively. The planning and penalty routes survived.
+- **Collection of fines §§3, 5, 6.** On 28 July 2028 [July’s projection](../tests/il2000418/2026-07-28-3572-0992.facts)
+  dropped a cable-only address source. A second fixed-line licence preserved the
+  route. [December](../tests/il2000418/il2000418.facts) retained both sources.
+  Registered dispatch to the debtor the day before still supported collection.
+  A letter to another person did not.
+- **Airports Authority §§40A1, 41.** In both editions [borrowing](../tests/il2001212/finance.facts)
+  on 27 October 2020 supported a 2023 deduction only with prior approval of the terms.
+  Only 100 of 200 repaid fit under the remaining ceiling. The [December order](../tests/il2001212/il2001212.facts)
+  removed Eilat from the schedule. Ramon’s manager remained responsible.
+
+### Which approval still needs publication?
+
+The editor and reviewer checked 18 recorded answers and 18 further variations.
+Under §3 of the Mortgage Guarantees Law, the first draft lost the publication duty immediately after approval. In the unchanged [approval record](../tests/il2001153/approval.facts), approval at 3 now leaves publication due at 4 and 5, even after the approval lapses. The [notice record](../tests/il2001153/notice.facts) matches each Gazette notice to both lender and approval. Publication for another lender at 4 leaves the first lender’s duty in place. Publication at 7 closes the first approval alone. The second stays pending at 8 and closes at 9. In a separate check the second approval was published first at 9. The first stayed pending at 10, closed at 11 and stayed closed at 12.
+
+Three other flags concerned different rules. The [Knesset pay waiver](../tests/il2000325/waiver.facts) ends at the first instant of the next calendar year regardless of the order of events on the notice day. [Section 4 for terminally ill patients](../tests/il2000296/REVIEW.md) supplies a presumption at each decision. [Section 6 on removal of the commissioner](../tests/il2007161/REVIEW.md) gives a discretionary power. No lawyer reviewed these checks.
+
+### Unrelated measurements near a threshold
+
+A targeted screen of 94 first approximations (106 editions) looked for open numeric inputs used in comparisons with fixed thresholds. It selected duration-related names with a trailing numeric argument, a quantified value and no visible assumption naming the input. Excluding the investment trust example below, this produced 100 distinct title/input pairs in 25 titles. One example per title was examined against the local text. This method misses indirect calculations, other argument positions, and inputs with unrelated assumptions. It can also select repeated events or a percentage with a time condition in its name.
+
+Two fresh examples reproduced an unrelated record changing a determined answer. In [the reserve service sample](../tests/il2001396/duration.facts) under §7(c)(1), a 26-day call with no prior operational service exceeded the 25-day limit. In [the budget sample](../tests/il2001211/budget.facts) under §13(a), a budget offered 29 days before the fiscal year fell short of 30 days. Both initially returned No, then Open after adding a separate call of 25 days or a separate budget submitted 30 days ahead. Denying that second value for the first record restored No.
+
+After the editors revised both titles, all six replay checks returned No. The corrected rules separate one reported value per occurrence from the case of an unknown duration. The replay tested the three stated records per title. Repeated filings, notices or milestones may legitimately supply several values, so any uniqueness condition needs to identify the measurement and its occasion. No lawyer reviewed this sample.
+
+The editors then checked examples from the flagged titles. In one [acting appointment](../tests/il2000514/acting.facts),
+the proposed term brought the three-year total to thirteen months. A different proposal brought it
+to twelve. The first now stays over the limit. A proposal without a measured total leaves the
+answer open. In the [faculty example](../tests/il2000346/faculty.facts), two independent percentages
+matter. The controls vary each one while holding the other at the threshold. These tests address
+specific provisions. They do not establish that all numeric inputs are independent.
+
+### Minimum corporate tax, il2238756
+
+An independent sample compared the supplied text with three draft assemblies. Replaying 38 checks on the same five records changed seven answers. The sample assumes one representative at each instant. No lawyer reviewed it.
+
+- **§§4–5 and 10.** An incumbent filed a complete group return in month two. Adding only the [replacement notice](../tests/il2238756/handover.facts) on day 90 originally reopened a third member’s return, removed its share determination and triggered a [missed filing](../tests/il2238756/successor.facts) after the deadline. The revised draft tests authority at delivery, preserves the share determination and finds no missed filing.
+- **§8.** The same incumbent paid in full. The [payment rules](../tests/il2238756/il2238756.units/filing.law) originally showed no balance pending yet reinstated the member’s annual obligation and dropped credit for its transfer. Replay kept the payment and credit effective after replacement.
+- **§26 and Schedule §1.1.** With one qualifying year, €375 million over six months supplied a [second qualifying year](../tests/il2238756/il2238756.units/split-deps.law). Another group’s €374 million fell short. A tax year starting 31 December 2025 remained outside the domestic start even with two qualifying years. All four controls were unchanged.
+
+### Investment trusts, il2000601
+
+This provisional sample compared the supplied text with three checked assemblies. No lawyer reviewed it. All 40 original answers held before and after repair.
+
+- **§47(a)(3).** In [directions](../tests/il2000601/directions.facts), adding another fund’s one-month redemption interval made two answers uncertain. A fourteen-year offer without a covering direction lost its negative answer on 2 February 2027. Its dependence on direction evidence also became uncertain on 4 February. The extra number allowed a possible one-year gap. Explicitly excluding it restored both answers. After the author limited each interval to one length per unit, the unchanged variation passed without that exclusion.
+- **§78(f).** Across two funds, [reporting a defect](../tests/il2000601/defects.facts) for one left the other duty pending until the second manager’s reply accompanied the notice.
+- **§129C1(a)(10).** Reversing the [purpose](../tests/il2000601/policies.facts), a direction hedged exposure without implementing policy. From commencement it passed for the nontraded asset policy alone and failed where both policies applied. Whether either purpose should suffice remains open.
+
+### Shared guarantee amendment
+
+This limited sample follows the drafts’ reading of [SH 3510 §§19–20](../publications/2026-03-31-3510-0350/update.he.txt#L244) and [§§36–37](../publications/2026-03-31-3510-0350/update.he.txt#L455). It assumes 30 September 2026, tests issuer credentials at issue and applies the change at tender. The date and treatment of older instruments remain provisional. No lawyer reviewed these checks.
+
+- **Land tax, il2001072 §16(a)(2) and (a1).** Six questions combined the [group purchase](../tests/il2001072/guarantee.facts) and [prior sale](../tests/il2001072/register.facts) scenarios. A payment provider’s guarantee covered 240 after 60 paid on a price of 1,500. The 29 September tender still failed on 30 September. A new tender that day passed. Only the buyer with the Director’s confirmation cleared the earlier sale.
+- **Motor licensing, il2006522 §§2, 56, 81 and 203(7)(d).** Ten questions compared [capital security](../tests/il2006522/capital.facts) with [delivery to the buyer](../tests/il2006522/delivery.facts). On 29 September the draft accepted the insurer for capital security and rejected the payment provider. The provider passed on 30 September only with the matching issuer. For three advances of 17,001 on prices of 85,000, the draft flagged the insurer’s guarantee delivered on 29 September and one delivered to the wrong person on 30 September. Delivery to the buyer on 30 September cleared that flag.
+
 ## What the blind samples changed
 
 Claude received the supplied text, the draft rules, relevant amendment material and access to the engine.
