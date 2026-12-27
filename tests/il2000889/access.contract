@@ -1,0 +1,6 @@
+define case1()
+  under "The same request to inspect two recordings on the same day" if not (בדיקת_שימוש_במקטע(@בוקר,@עוון))
+define case2()
+  under "The same request to inspect two recordings on the same day (2)" if בדיקת_שימוש_במקטע(@ערב,@עוון)
+define case3()
+  under "The same request to inspect two recordings on the same day (3)" if בדיקת_שימוש_במקטע(@בוקר,@חמורה)

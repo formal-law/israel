@@ -1,20 +1,33 @@
-First reading. Compared https://he.wikisource.org/w/index.php?oldid=3099018 (CC BY-SA 4.0) with candidate. https://fs.knesset.gov.il/25/law/25_lsr_14308264.pdf
-Earlier publication gaps by type/LawID 6002/2001806
-Gazette pages checked: SH3572 pp.992,1034–36, enactment note, §132 rendered p.1034 and §138 exceptions. No exception covers §132. Keep current name in §90ג(ג) until 28 July 2028. Earlier gap is the original new version, publication series 6072 no.17 p.390, 11 March 1971, not replayed. Kept comparison table after schedules. HCJ 8987/22 annulment of §8ד marked separately from enacted text (Knesset legal adviser 2025-15796).
-Snapshot per officer and decision, identified event, camera and recording, disciplinary warrant, allegation, registry of approvals and position. Time elapsed from each statutory trigger, durations as proposed totals. Status of repealed provisions blocks reliance on them alone. Current and prospective branches distinguished. External offences, orders, procedural findings, individual equipment compensation and exceptions to administrative authority need review.
-Expect short-term camera approval only up to three months with matching issuer, separation before deletion, absence threshold at 48 hours, half salary floor, distinct notice jurisdiction, and emergency notice expiry at hour 48.
-27 tests. Changing >=48 to >48 failed absence and expiry. Distinct elapsed values are alternative observations for threshold tests.
+# Police Ordinance (New Version), 1971
 
-The second schedule is marked (בוטלה). Two further tests distinguish sole reliance on the repealed schedule from a separate ground requiring its own examination. No permission is inferred from a reference to another ground.
+First approximation by language models. Author checks only. No lawyer has reviewed it. The refrigerator safety example at `1a55bdb5` informed separate permission, performance and persistence checks. Military rescue at the same revision informed changes of participants and the treatment of later harm.
 
-## 2026-12-20-3583-0008
+## Sources
 
-SH 3583 §§1–2. Published after the 19 December register. Effective from the 28 July 2026 publication of SH 3572. Intervening acts and reliance require separate review. [Gazette p. 8](https://olaw.org.il/laws/law-3583.pdf#page=2)
+[Wikisource revision 3099018](https://he.wikisource.org/w/index.php?oldid=3099018), CC BY-SA 4.0. The prior comparison checked the [Knesset copy](https://fs.knesset.gov.il/25/law/25_lsr_14308264.pdf), [SH 3572](https://olaw.org.il/laws/law-3572.pdf) pp. 992, 1034–36, enactment note and §§138–149, and [SH 3583 p. 8](https://olaw.org.il/laws/law-3583.pdf#page=2) §§1–2, published after the 19 December register. This pass uses the local texts, updates and earlier source notes. Gap 6002/2001806 covers the original new version, series 6072 no. 17 p. 390, 11 March 1971. Section 96 specifies 27 March 1971. Earlier editions have not been replayed. The comparison table is historical. Section 8D is marked annulled separately from its words (HCJ 8987/22, Knesset legal adviser 2025-15796).
 
-# Retrospective reading at 20 December 2026
+SH 3572 §132 changes only the Communications Law title in §90C(c). Section 138 gives two years from publication, with no applicable exception identified. July projects the shorter name from 28 July 2028. December's retrospective repeal from 28 July 2026 removes that switch. Both contracts hold the public broadcasting and Second Authority references fixed. No general validation of intervening acts or resolution of accrued rights is inferred.
 
-Checked the rendered [SH 3572](https://olaw.org.il/laws/law-3572.pdf) amendment, extracted §§138–149 and [SH 3583 p. 8](https://olaw.org.il/laws/law-3583.pdf) §§1–2 in the rendered check image. The default two-year period ran from publication on 28 July 2026. No exception, transition or savings provision individually advances or preserves this amendment. The retrospective projection displaces it from 28 July 2026 and therefore removes the switch expected on 28 July 2028. No general revival, validation or disposition of intervening acts, reliance or accrued rights is inferred.
+The earlier author reported that moving the 48-hour boundaries broke the absence and expiry checks and that the July rules failed the later broadcast controls. Current author records retain those contrasts and the council-publication equivalence.
 
-SH 3572 §132 p. 1034 would have shortened the cited title in §90ג(ג). Expect a §90ב declaration to retain the Communications Law (בזק ושידורים) notice route under §§6כב and 6נז before, on and after 28 July 2028. A declaration for another event or day cannot supply this status. The public and Second Authority references and §90ג expiry and extension rules are independent.
+## How to supply records
 
-The original text correctly retains the longer title and the July rule had switched names on the correct future date. No original July error found. Removed the cutover guard and shorter-title branch. Declaration evidence identifies the §90ב event and date. It establishes the notice reference, not a new determination of duration, validity or historical enforcement. All 30 checks passed. Running the unmodified July rule against the revised record failed broadcast and otherDeclaration.
+Use YYYYMMDD, ordered moments for licence actions and elapsed hours from operative emergency notice. List all closed events, including prior service, returns and cancellations. Each equipment item identifies one requisition. Each warrant identifies a subject, application and execution. Give each deployment, inspection item, proposed term and encounter its own identifier. Supply one current snapshot for undated ranks, findings, decisions and completed acts. Use separate records if these change. Day-level acts on one date count together. Licence actions use strict order. Month periods end on the corresponding day or month end. A one-year warrant cap includes the anniversary, through February 28 after leap day. Numeric threshold questions allow alternative observations. Recorded totals are unique where used to infer a threshold. Include explicit zero amounts in agorot. Unmeasured evaluations can remain open.
+
+## Reading by section
+
+* §§1–10 distinguish requests, impediments, proof of signature and website effectiveness. External powers, supervision and personnel procedures remain partial.
+* §§10A–10X and schedules 4–6 separate placement, use and retention. Supply consistent approval lengths, end dates and cumulative operation. Technical standards, reporting details and exceptions for investigations, facilities and other authorities are partial.
+* §§11–49 and schedule 3 cover renewal, discharge, equipment, vetting, short terms and appointments. Supply statutory role classes. Committee substitutions, confidential transfers, village assessments and special pay arrangements remain partial.
+* §§49A–49K and schedule 1 distinguish service routes, endings, penalties and investigative exceptions. Local budgets and delegated authority are partial.
+* §77H distinguishes warrant duration, custody and review. Supply procedural findings. Forms, force, hearing outcomes and detention conditions are partial. §77K uses one suspension per officer.
+* §§78–90 use supplied notice scope and licence conditions. Recording follows the use date. Evidence access remains subject to other laws.
+* §§90A–96 use one aggregate ministerial extension followed by one government extension. Supply the relevant command, delegation and area. Drills, regulations, offence elements, military discipline and compensation rates remain partial. Repealed provisions and schedule 2 supply no independent authority.
+
+## Questions for review
+
+* §10L. If separation is overdue, may a routine search still proceed? `access` applies the stricter test once separation is due. A literal requirement of actual separation might permit it.
+* §49H1. Does a 31 August 2026 entrant keep powers next day? `expiry` reads “before” strictly. Counting the entire final day changes this.
+* §77K. Does dismissal defeat even a fully acquitted officer's supplement? `station` applies the bar generally. Limiting it to partial cases changes this.
+* §87. May a successor cancel a predecessor's licence? `assembly` treats the grant as institutional. Personal authority would preserve it.
+* §90F. Is damaged police-only equipment compensable? `equipment` applies the exclusivity clause but reads subsection (a) as limited to rescue bodies. Extending it to police changes the award.

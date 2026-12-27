@@ -1,0 +1,8 @@
+define case1()
+  under "Missing prison term with no other measurement" if across some record (חובת_מחש(@יובל,@הפרה)) and across some record (not (חובת_מחש(@יובל,@הפרה)))
+define case2()
+  under "Missing prison term with no other measurement (2)" if חובת_מחש(@יובל,@הפרה) or not מעל_שנה_ללא_נתון(@הפרה)
+define case3()
+  under "Missing prison term with no other measurement (3)" if not (חובת_מחש(@יובל,@הפרה) and not מעל_שנה_ללא_נתון(@הפרה))
+define case4()
+  under "Missing prison term with no other measurement (4)" if חמור(@הפרה)
