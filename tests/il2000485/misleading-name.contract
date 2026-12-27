@@ -1,0 +1,4 @@
+define case1()
+  under "The registrar changes a misleading name after four months, with the Attorney General's consent" if not (רשאי_הרשם_לשנות_שם(@מעלה,@20250515))
+define case2()
+  under "The registrar changes a misleading name after four months, with the Attorney General's consent (2)" if רשאי_הרשם_לשנות_שם(@מעלה,@20250516)

@@ -1,0 +1,2 @@
+define case1()
+  under "A new accountant needs a member's proposal and copies seven days ahead" if מינוי_רואה_חשבון_כדין(@מ1) and not מינוי_רואה_חשבון_כדין(@מ2)

@@ -43,7 +43,17 @@ The text file uses the reader's numbered paragraphs. Part and subdivision headin
 * **Seizure.** A month plus at most 15 days for terror-related property. An excessive extension helps only for 15 days.
 * **Left to evidence or not modelled.** Content of the repealed 1936–1940 regulations and of the Ordinances applied by reference (3, 16, 18, 33א), the presumption in 86 that a document is meant for publication, continuing separate trials from the same point (38), refunds of licence fees (122א(3)), execution details (52(3)), seizure of a firearm whose licence was cancelled (137(1)(ג)), instructions on ship handling item by item (138א(II)). Modern constitutional, appeal, youth and detention law is outside this text.
 
-Untested or nearly so: the court rules in regulations 20, 25, 35–38, 46א–46ב and 53, and regulations 89–90, 98, 100–101, 119(2), 136–140 and 145.
+Regulations 20, 25, 35–38, 46A, 89–90, 98, 100–101, 119(2), 136–138, 139–140 and 145 remain untested or nearly so.
+
+## Focused repairs
+
+All eight findings were checked against this edition. The new records are author regressions. This remains a first approximation without legal review.
+
+* Findings 1 and 6. In `trial.facts`, a confirmed life sentence counts for custody credit (§47). The ordinary prison default applies until an approved transfer (§53). Record the signer and day of the copy, and who succeeded the president of that court on that day (§51). A later appointment cannot validate an earlier signature.
+* Findings 2 and 8. Record the actual transfer demand and, for a representative, whose name they used. `procedure.facts` checks the principal's office on the demand day and performance of the transfer (§18). The same record and `jurisdiction.facts` contrast military and civil courts for witness powers, disruption and trial duties (§§26–28, 40–42).
+* Finding 3. Under §46B(2), two distinct government doctors' dated testimony and the Minister's satisfaction trigger a duty to direct trial. `fitness.facts` separates that duty from its performance and the special verdict under paragraph 1. I assume the detention for unfitness lasts until an actual direction or release. The text does not specify the precise endpoint.
+* Findings 4 and 5. `detention.facts` checks searches of people leaving different places without individual suspicion (§§75–76) and the same soldier on and off duty (§132). Supply presence or departure and duty status on the relevant day.
+* Finding 7. `harbour.facts` records the actor's role on the vessel for each act. Under §138A(III) a master or person in charge can breach an entry ban or direction. A worker can breach a direction only. A passenger without such a role incurs neither offence.
 
 ## Questions for review
 

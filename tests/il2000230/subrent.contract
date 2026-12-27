@@ -1,0 +1,6 @@
+define case1()
+  under "Agreement on rent for half the shop and the special construction exception" if דמים_מוסכמים_מחייבים(@חצי,@5000,@20000101)
+define case2()
+  under "Agreement on rent for half the shop and the special construction exception (2)" if דמי_משנה_מופרזים(@חצי,@20000101) or הוצאות_בלתי_רגילות_בשל_ייחוד_הבנין(@נכס1)
+define case3()
+  under "Agreement on rent for half the shop and the special construction exception (3)" if not (דמי_משנה_מופרזים(@חצי,@20000101) and הוצאות_בלתי_רגילות_בשל_ייחוד_הבנין(@נכס1))

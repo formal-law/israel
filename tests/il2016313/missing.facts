@@ -1,0 +1,7 @@
+## No amount or duration domain. The results are still questions.
+סוג אדם = גל
+סוג תאריך = 20250805
+סוג גוף = יחד
+? open: גיל_מותר(@גל,@20250805)
+? open: שבעה_לפחות(@יחד)
+? open: תקופה_בגבולות(@גל)

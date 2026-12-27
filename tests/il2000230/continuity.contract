@@ -1,0 +1,8 @@
+define case1()
+  under "Whether the widow ever carried on the shop determines her new spouse's right" if דייר(@רות,@ש1,@20100101) or not מוסיף_לנהל_את_העסק(@רות,@ש1,@20100101)
+define case2()
+  under "Whether the widow ever carried on the shop determines her new spouse's right (2)" if not (דייר(@רות,@ש1,@20100101) and not מוסיף_לנהל_את_העסק(@רות,@ש1,@20100101))
+define case3()
+  under "Whether the widow ever carried on the shop determines her new spouse's right (3)" if דייר(@דן,@ש1,@20200101) or not מוסיף_לנהל_את_העסק(@רות,@ש1,@20100101)
+define case4()
+  under "Whether the widow ever carried on the shop determines her new spouse's right (4)" if not (דייר(@דן,@ש1,@20200101) and not מוסיף_לנהל_את_העסק(@רות,@ש1,@20100101))

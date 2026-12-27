@@ -29,7 +29,14 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 * 131: conduct grounds are tested on the day the claim is filed, the need grounds on the day asked. A former tenant's debt or breach does not count against a successor.
 * 138-161: composition, transfer between courts, experts and ministers' powers. Section 159 status is not carried into the other chapters. Discretion over costs, compensation and conditions is stated only as a power.
 
-Untested: §§21, 22, 24, 27(3), 28, 31–32, 36–40, 44, 47–49, 51, 54–61 except the reduction by a third, 65–67, 69–73, 90, 95(ב), 97, 100, 105–106, 111–119, 135–136, 150, 153–155, 158–159 and the ministers' powers.
+Untested provisions include §§22, 28(a), 31–32, 36–40, 44, 47–48, 49(a), 51, 56–61 except the reduction by a third, 65–67, 69–73, 90, 95(b), 97, 100, 105–106, 111–119, 135–136, 150, 153–155, 158–159 and the ministers' powers.
+
+## Findings repaired
+
+* 1–3. Record everyone chosen together on the decision day. Only successors of the same tenant compete. A business predecessor must have qualified on a recorded day before leaving. Settle continuation on each relevant day. I read “those sections” in §27(1–2) as excluding divorce under §§21 and 24. A dependent minor can still seek an order under §27(3). See `choice`, `continuity` and `separation`.
+* 4–5. Section 124 restarts only the §75 period. The original start determines §76 and counts under §77. A middle successor’s key money also counts under §80. See `control`, `earlier` and `middle`.
+* 6. Record possession separately from lease length and date any surrender, including business premises. See `lessee` for direct and family claims.
+* 7–8. The §49 addition follows continued subtenancy. Section 53 omits §54 from its overrides. Section 55 still allows special construction costs. See `holdover` and `subrent`.
 
 ## Questions for review
 

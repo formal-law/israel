@@ -1,0 +1,6 @@
+define case1()
+  under "No amount or duration domain. The results are still questions." if across some record (גיל_מותר(@גל,@20250805)) and across some record (not (גיל_מותר(@גל,@20250805)))
+define case2()
+  under "No amount or duration domain. The results are still questions. (2)" if across some record (שבעה_לפחות(@יחד)) and across some record (not (שבעה_לפחות(@יחד)))
+define case3()
+  under "No amount or duration domain. The results are still questions. (3)" if across some record (תקופה_בגבולות(@גל)) and across some record (not (תקופה_בגבולות(@גל)))

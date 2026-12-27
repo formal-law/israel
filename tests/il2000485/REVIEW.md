@@ -13,7 +13,7 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 
 * Days are `YYYYMMDD`. Events of the closed registers that are not listed did not happen. Evaluations are open.
 * Associations, public-benefit companies and other bodies are one type. A member that is a corporation is also a person with `הוא_תאגיד`.
-* Every appointment has its own identity, with office, day and manner. List all of them: without any committee appointment the founders serve. A stand-in whose colleague returned is recorded as removed.
+* Every appointment has its own identity, with office, day and manner. Record every appointment. Mark at least one appointment from each election of a whole board or audit committee. Leave the mark off individual replacements and additions. For a founder serving without an appointment, record an effective resignation or removal separately. A stand-in whose colleague returned is recorded as removed.
 * Every version of the bylaws lists the matters it regulates. A missing or flawed matter falls to the first schedule.
 * Record receipts by calendar year. A date in the following year must appear. Where receipts or the published threshold are missing, an open finding decides. The threshold of §19(c) is recorded in tens of shekels.
 * Two repayments of the same sum on the same day need one combined entry.
@@ -35,10 +35,21 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 
 Untested: about fifty minor definitions, mostly simple powers, publication duties and copies to the registrar. Sections 39א–39ו, 40 and 54 were read quickly.
 
+## Focused repairs
+
+These are author regressions. The draft remains a first approximation without legal review.
+
+* Findings 1, 7 and 12 in `authority` cover a registrar acting without an appointee, a filing open with only the protected address detail omitted, and §62 deletion of an ordinary Ottoman society alongside an exempt union.
+* Findings 2 and 8 in `examiner` distinguish the approved firm from an employee performing checks for it. Give each addressee a separate demand and mark a demand addressed directly to the association. The duty ends on delivery.
+* Findings 3, 4, 6 and 10 in `organs` and `turnover` distinguish whole elections from adding a member. Death ends a founder’s service. Provisional registration starts membership and the filed bylaws once. Conversion to permanent registration during that year does not restart them.
+* Finding 9 in `authority` and `examiner` treats the second anniversary of §39F commencement as the last timely day for the first report. Subsequent intervals run from actual reports. The supplied amendment does not date §39F. Supply commencement separately. The test date is hypothetical and the answer for a missing start and no report remains open.
+* Finding 11 in `signatories` checks board resolutions on signing authority, including revocation. Link a filing to its board resolution. The tests distinguish day fourteen, late filing, a failed vote and the §64A consequence.
+
 ## Questions for review
 
 1. **§20(a)**: meetings on 1 January 2024 and 31 December 2025. The draft reads “once a year” by calendar year, so none is missed. A rolling year would find a gap. See `quorum`.
 2. **§20(b1)**: the committee sent invitations on day 20 for a meeting on day 30. The draft asks whether the meeting was held by day 21. See `meetings`.
-3. **§31C(a)**: it refers to §31A(2), the first accountant, although its content fits any annual replacement. The draft requires a member's proposal for every new accountant at an annual meeting, except the first when none was appointed before. See `audit`.
+3. **§31C(a)**: it refers to §31A(2), the first accountant, although its content fits any annual replacement. The draft requires a member's proposal for every new accountant at an annual meeting, except the first when none was appointed before. See `accountant-proposal`.
 4. **§36A(b)(1)**: donations of exactly 20,000. The draft requires the statement “did not receive” when the total is not above the sum. See `donations`.
 5. **§43(c), §44**: the affidavit is filed after the invitations but before the meeting. The draft accepts it, though “shall not be convened” may refer to the invitation. See `dissolution`.
+6. **§22(b) and §49(6), finding 5.** In `purposes` all members sign a written resolution for court winding up under bylaws allowing this procedure. Section 22(b) omits §49(6) from the exceptions. The draft still requires a meeting because §49(6) also specifies 21 days’ notice and a two-thirds vote at that meeting. Whether the unanimous writing can satisfy those requirements remains open. The negative answer records the current reading only.
