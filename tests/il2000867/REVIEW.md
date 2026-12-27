@@ -29,12 +29,23 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 * **§4יט, §5.** Exemptions never reach §5ד. The dealer's exemption covers trade only.
 * **§§5ה–5יד.** The decision, the permission to allocate and the allocation are separate. An early allocation is the committee's breach, not the user's. The quorum is five of eight, even when seats are vacant.
 * **§§5טו–5טז.** Each order has its own authority, hearing, term and breach.
-* **Chapter 7.** The Director's reasonable basis allows a notice. Whether the records make out the breach is a separate conclusion. Silence becomes a demand when the time to argue ends, and payment and appeal periods run from there. Sums are compared by multiplication.
+* **Chapter 7.** The Director's reasonable basis allows a notice. Whether the records make out the breach is a separate conclusion. An unanswered notice of intent becomes a demand when the time to argue ends, and payment and appeal periods run from there. Sums are compared by multiplication.
 * **Chapter 8.** Maximum penalties as stated. Fines without a sum, and daily fines under §8, belong to the general law.
 * **§§11א–11ה.** Delegation under §12א does not reach these powers.
 * **§13(ג).** Fee credits are counted in quarters, assuming the yearly fee divides equally.
 
 External: the regulations, the aviation law on delegation and inspectors, the freedom of information limits, interest, indexation, the powers in §11ב(א)(1) and (4), court applications under §§11ד(ו) and 11ה(ד), fee regulations under §13(א)(1), (3) and (4), and international rules. Part B of the first schedule is empty in the source, and no row of part A matches the rules under §4טו(ג).
+
+## Focused checks in both editions
+
+This remains a first approximation by language models. No lawyer has checked it.
+
+* Findings 1–2. Timely objections to a demand after a warning suspend the running of the deadlines. The decision to impose starts 45 days for payment and appeal. A decision against imposition ends the debt. Record the deciding demand on a later day than the objections. Aggravation raises only the maximum. The minimum still includes mandatory increments. See `finality.facts` and `reductions.facts`.
+* Findings 3–4. Record type approval and cancellation separately for individual units and whole models. One officer needs authority over every item requested. See `applications.facts`.
+* Findings 5 and 7. Supply whether production under each approval is commercial. Mark a conformity application fee separately. The draft reads §13(a)(1) as covering applications even where §4יז exempts later trade, including imports. The import reading is less certain than the manufacturing example in `makers.facts`.
+* Findings 6 and 8. The expert displaces the deputy. The aviation head can approve orders confined to aircraft stations. The draft leaves the ministry Director's parallel power in place. Record one examination per device name, its owner, custodian and service date for each recipient. See `officers.facts` and `premises.facts`.
+* Findings 9 and 12. For §8 use emergency, implementation or fee regulations. Mark any additional §13 basis for special regulations. Transport regulations cannot support this offence. Schedule rows 1–4 require regulations in force, rows 14–15 an applicable licence condition outside §4ו(a)(1)–(8). Record any overlap with those eight subjects. See `grounds.facts`.
+* Findings 10–11. Corporate control follows the defined citizenship term through successive controllers. Trading a complete station includes the radios supplied with it. Use a separate act for each station. The suggestion to infer manufacture of its radios from assembling the station goes beyond §4א(a)–(b). An installer can use purchased radios. Record manufacture of a radio separately. See `sea.facts` and `station.facts`.
 
 ## Questions for review
 
@@ -42,4 +53,4 @@ External: the regulations, the aviation law on delegation and inspectors, the fr
 2. **§5י(א).** A decision of 1 June may be allocated "at the end of 21 days". The draft allows it from 23 June, not on 22 June (`frequency.facts`).
 3. **§6י.** An aggravated breach is repeated. The draft adds 100% of the fixed sum, not of the increased one, and does the same for the daily fiftieth (`amounts.facts`).
 4. **§6ה(א)(6), §4ט(ג).** A person imports one device for personal use without approval. The draft finds a breach but no financial sanction and no licence offence (`breaches.facts`).
-5. **§6יח(א).** After a warning the Director demands payment at once, and the offender argues in time. The draft keeps the debt payable while the Director must decide (`procedure.facts`).
+5. **§6יח(א).** After a warning the Director demands payment at once, and the offender argues in time. The draft keeps the debt payable while the Director must decide, without arrears pending that decision (`procedure.facts`, `finality.facts`).
