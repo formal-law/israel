@@ -1,0 +1,8 @@
+define case1()
+  under "No measurement in the entire record" if across some record (סיב(@אבק)) and across some record (not (סיב(@אבק)))
+define case2()
+  under "No measurement in the entire record (2)" if across some record (מוסד_לימוד(@כיתה)) and across some record (not (מוסד_לימוד(@כיתה)))
+define case3()
+  under "No measurement in the entire record (3)" if across some record (שתי_כמויות(@אבק,@כיתה) or מעל_שליש(@אבק,@כיתה)) and across some record (not (שתי_כמויות(@אבק,@כיתה) or מעל_שליש(@אבק,@כיתה)))
+define case4()
+  under "No measurement in the entire record (4)" if across some record (בתוך_חמישה_עשר_קילומטר(@כיתה)) and across some record (not (בתוך_חמישה_עשר_קילומטר(@כיתה)))
