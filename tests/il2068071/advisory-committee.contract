@@ -1,0 +1,8 @@
+define case1()
+  under "Five seats are filled on time. The sixth is filled a day late by the minister then in office" if not (הוועדה_המייעצת_הוקמה(@20180521) or המינוי_איחר(@נציג_הציבור,@20180521))
+define case2()
+  under "Five seats are filled on time. The sixth is filled a day late by the minister then in office (2)" if הוועדה_המייעצת_הוקמה(@20180522)
+define case3()
+  under "Five seats are filled on time. The sixth is filled a day late by the minister then in office (3)" if חייב_למנות(@אריה,@נציג_הציבור,@20180521) and not חייב_למנות(@משה,@נציג_הציבור,@20180521) and not חייב_למנות(@אריה,@נציג_הציבור,@20180522)
+define case4()
+  under "Five seats are filled on time. The sixth is filled a day late by the minister then in office (4)" if המינוי_איחר(@נציג_הציבור,@20180523) and not המינוי_איחר(@עובד_משרד_האוצר,@20180523)

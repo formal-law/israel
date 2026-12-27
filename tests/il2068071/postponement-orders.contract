@@ -1,0 +1,6 @@
+define case1()
+  under "The standards order is cut at four months" if התיקון_בתוקף(@ייבוא_אישי_לפי_חוק_התקנים,@20181101) and not התיקון_בתוקף(@ייבוא_אישי_לפי_חוק_התקנים,@20181031)
+define case2()
+  under "An order made on the starting day is too late, and one by the wrong minister does nothing" if התיקון_בתוקף(@אישורי_התאמה,@20180801) and התיקון_בתוקף(@פיקוח_לעניין_מערכת_הביטחון,@20180922)
+define case3()
+  under "A decision without a new day is reported" if חסר_רישום_הדחייה(@בלי_מועד) and not חסר_רישום_הדחייה(@צו_תקנים)

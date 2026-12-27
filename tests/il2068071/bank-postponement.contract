@@ -1,0 +1,8 @@
+define case1()
+  under "Two postponements. The second runs six months from the end of the first, across New Year, although it names a later day" if not (התיקון_בתוקף(@העברת_פעילות_פיננסית,@20210821) or התיקון_בתוקף(@העברת_פעילות_פיננסית,@20210822) or התיקון_בתוקף(@העברת_פעילות_פיננסית,@20211231) or התיקון_בתוקף(@העברת_פעילות_פיננסית,@20220221))
+define case2()
+  under "Two postponements. The second runs six months from the end of the first, across New Year, although it names a later day (2)" if התיקון_בתוקף(@העברת_פעילות_פיננסית,@20220222)
+define case3()
+  under "Two postponements. The second runs six months from the end of the first, across New Year, although it names a later day (3)" if not (נוסף_לסעיף_10_1(@סעיף_5ב1,@20220221))
+define case4()
+  under "A third decision adds nothing" if קדמה_לדחייה(@דחייה_ב,@דחייה_ג) and not דחייה_שנייה_אחרי(@דחייה_ג,@20210822)

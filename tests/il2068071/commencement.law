@@ -1,0 +1,32 @@
+# Written by tools/cases.py from commencement.facts. Change that file.
+סוג אדם = אין
+סוג אכרזה = אין
+סוג בנק = אין
+סוג בקשה = אין
+סוג גוף = אין
+סוג דחייה = אין
+סוג הוראה_באישור = אין
+סוג הוראות = אין
+סוג הטבה = אין
+סוג חברה = אין
+סוג מטר_רבוע = 0
+סוג מיתקן = אין
+סוג מכשיר = אין
+סוג מסמך = אין
+סוג מסמך_חברה = אין
+סוג מצרך = אין
+סוג פרט = אין
+סוג צו = אין
+סוג שנה = 0
+סוג תאריך = 20180321, 20180322, 20180420, 20180421, 20180422, 20180520, 20180521, 20180531, 20180601, 20180630, 20180701, 20180731, 20180801, 20180921, 20180922, 20210321, 20210322, 20210323, 20220321, 20220322
+סוג תוכן = אין
+
+# Each amendment starts on its own day when nobody postpones it
+
+# Bank transfers start after three years and sanctions after four. Section 10(1) grows in two steps
+
+# The Second Authority group waits for section 83(c). Its day is not recorded here
+
+# The permit exemption for replacing a cellular installation lasts three years
+
+# The five purposes

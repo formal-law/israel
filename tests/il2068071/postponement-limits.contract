@@ -1,0 +1,4 @@
+define case1()
+  under "One banking postponement of eight months works for six" if התיקון_בתוקף(@העברת_פעילות_פיננסית,@20210922) and not התיקון_בתוקף(@העברת_פעילות_פיננסית,@20210921)
+define case2()
+  under "A former minister cannot postpone again" if not (דחייה_כדין(@של_שר_לשעבר,@פרק_הבנקאות,@20210613))

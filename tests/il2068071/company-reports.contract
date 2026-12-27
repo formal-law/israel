@@ -1,0 +1,8 @@
+define case1()
+  under "An annual report goes by its year, even if it was filed before April 21, 2018" if סעיף_34א_חל_על_המסמך(@דוח_2017,@20180421) and not סעיף_34א_חל_על_המסמך(@דוח_2017,@20180420)
+define case2()
+  under "An annual report goes by its year, even if it was filed before April 21, 2018 (2)" if not (סעיף_34א_חל_על_המסמך(@דוח_2016,@20180421))
+define case3()
+  under "Another report goes by its filing day" if סעיף_34א_חל_על_המסמך(@רבעון_מאוחר,@20180421) and not סעיף_34א_חל_על_המסמך(@רבעון_מוקדם,@20180421)
+define case4()
+  under "A report without its year is flagged" if חסרה_שנת_הדוח(@בלי_שנה) and not חסרה_שנת_הדוח(@דוח_2016)

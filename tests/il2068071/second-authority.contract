@@ -1,0 +1,4 @@
+define case1()
+  under "With a recorded start of section 83(c) the three provisions start on that day" if התיקון_בתוקף(@תוכן_פרסומי_ומועצת_הרשות_השנייה,@20180901) and not התיקון_בתוקף(@תוכן_פרסומי_ומועצת_הרשות_השנייה,@20180831)
+define case2()
+  under "With a recorded start of section 83(c) the three provisions start on that day (2)" if התיקון_בתוקף(@הרשות_השנייה,@20180831)
