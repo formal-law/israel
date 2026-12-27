@@ -86,6 +86,9 @@ lists item by item unless a rule depends on the item. Say in `REVIEW.md` what is
 Write `tests/ID/NAME.facts`. Run `python3 -B tools/cases.py LAW tests/ID/NAME.facts` to generate the `.law`,
 `.parts` and `.contract`. LAW is the publication folder name of the law.
 
+`cases.py` checks what the questions reach. `test.py` adds up the whole law, so it can hit a limit where `cases.py`
+passed. `python3 -B tools/estimate.py ID NAME` shows each total against its limit and the costliest rules.
+
 ```text
 ## Only the timely request binds the office
 סוג תאריך = 20240131
