@@ -1,0 +1,6 @@
+define case1()
+  under "Resident lawyers on the old roll became members on 13 March 1962" if חבר_הלשכה(@דן,@19620313) and not חבר_הלשכה(@דן,@19620312)
+define case2()
+  under "Resident lawyers on the old roll became members on 13 March 1962 (2)" if not (חבר_הלשכה(@רות,@19620313) or חבר_הלשכה(@גל,@19620313))
+define case3()
+  under "Resident lawyers on the old roll became members on 13 March 1962 (3)" if ותק_לפחות(@דן,@8,@19640313) and not ותק_לפחות(@דן,@8,@19640312)

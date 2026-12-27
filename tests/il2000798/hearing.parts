@@ -1,0 +1,3 @@
+book il2000798.units/hearing-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000798.units/hearing.law lexicon ../../../hereby/lexicons/he.txt
+record hearing.law lexicon ../../../hereby/lexicons/he.txt

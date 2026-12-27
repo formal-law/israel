@@ -1,0 +1,294 @@
+{
+ "parts": [
+  "base",
+  "offices",
+  "elections",
+  "meetings",
+  "council",
+  "oversight",
+  "campaign",
+  "districts",
+  "tribunals",
+  "ethicsbodies",
+  "officers",
+  "practice",
+  "education",
+  "trainers",
+  "training",
+  "trainees",
+  "admission",
+  "conduct",
+  "company",
+  "jurisdiction",
+  "hearing",
+  "sanctions",
+  "appeals",
+  "criminal",
+  "fees",
+  "substitute",
+  "records",
+  "money",
+  "foreign",
+  "branches",
+  "offences",
+  "transition"
+ ],
+ "assemblies": {
+  "base": {
+   "books": [
+    "base-deps.law",
+    "base.law"
+   ],
+   "record": "base.cases.law",
+   "contract": "base.contract"
+  },
+  "offices": {
+   "books": [
+    "offices-deps.law",
+    "offices.law"
+   ],
+   "record": "offices.cases.law",
+   "contract": "offices.contract"
+  },
+  "elections": {
+   "books": [
+    "elections-deps.law",
+    "elections.law"
+   ],
+   "record": "elections.cases.law",
+   "contract": "elections.contract"
+  },
+  "meetings": {
+   "books": [
+    "meetings-deps.law",
+    "meetings.law"
+   ],
+   "record": "meetings.cases.law",
+   "contract": "meetings.contract"
+  },
+  "council": {
+   "books": [
+    "council-deps.law",
+    "council.law"
+   ],
+   "record": "council.cases.law",
+   "contract": "council.contract"
+  },
+  "oversight": {
+   "books": [
+    "oversight-deps.law",
+    "oversight.law"
+   ],
+   "record": "oversight.cases.law",
+   "contract": "oversight.contract"
+  },
+  "campaign": {
+   "books": [
+    "campaign-deps.law",
+    "campaign.law"
+   ],
+   "record": "campaign.cases.law",
+   "contract": "campaign.contract"
+  },
+  "districts": {
+   "books": [
+    "districts-deps.law",
+    "districts.law"
+   ],
+   "record": "districts.cases.law",
+   "contract": "districts.contract"
+  },
+  "tribunals": {
+   "books": [
+    "tribunals-deps.law",
+    "tribunals.law"
+   ],
+   "record": "tribunals.cases.law",
+   "contract": "tribunals.contract"
+  },
+  "ethicsbodies": {
+   "books": [
+    "ethicsbodies-deps.law",
+    "ethicsbodies.law"
+   ],
+   "record": "ethicsbodies.cases.law",
+   "contract": "ethicsbodies.contract"
+  },
+  "officers": {
+   "books": [
+    "officers-deps.law",
+    "officers.law"
+   ],
+   "record": "officers.cases.law",
+   "contract": "officers.contract"
+  },
+  "practice": {
+   "books": [
+    "practice-deps.law",
+    "practice.law"
+   ],
+   "record": "practice.cases.law",
+   "contract": "practice.contract"
+  },
+  "education": {
+   "books": [
+    "education-deps.law",
+    "education.law"
+   ],
+   "record": "education.cases.law",
+   "contract": "education.contract"
+  },
+  "trainers": {
+   "books": [
+    "trainers-deps.law",
+    "trainers.law"
+   ],
+   "record": "trainers.cases.law",
+   "contract": "trainers.contract"
+  },
+  "training": {
+   "books": [
+    "training-deps.law",
+    "training.law"
+   ],
+   "record": "training.cases.law",
+   "contract": "training.contract"
+  },
+  "trainees": {
+   "books": [
+    "trainees-deps.law",
+    "trainees.law"
+   ],
+   "record": "trainees.cases.law",
+   "contract": "trainees.contract"
+  },
+  "admission": {
+   "books": [
+    "admission-deps.law",
+    "admission.law"
+   ],
+   "record": "admission.cases.law",
+   "contract": "admission.contract"
+  },
+  "conduct": {
+   "books": [
+    "conduct-deps.law",
+    "conduct.law"
+   ],
+   "record": "conduct.cases.law",
+   "contract": "conduct.contract"
+  },
+  "company": {
+   "books": [
+    "company-deps.law",
+    "company.law"
+   ],
+   "record": "company.cases.law",
+   "contract": "company.contract"
+  },
+  "jurisdiction": {
+   "books": [
+    "jurisdiction-deps.law",
+    "jurisdiction.law"
+   ],
+   "record": "jurisdiction.cases.law",
+   "contract": "jurisdiction.contract"
+  },
+  "hearing": {
+   "books": [
+    "hearing-deps.law",
+    "hearing.law"
+   ],
+   "record": "hearing.cases.law",
+   "contract": "hearing.contract"
+  },
+  "sanctions": {
+   "books": [
+    "sanctions-deps.law",
+    "sanctions.law"
+   ],
+   "record": "sanctions.cases.law",
+   "contract": "sanctions.contract"
+  },
+  "appeals": {
+   "books": [
+    "appeals-deps.law",
+    "appeals.law"
+   ],
+   "record": "appeals.cases.law",
+   "contract": "appeals.contract"
+  },
+  "criminal": {
+   "books": [
+    "criminal-deps.law",
+    "criminal.law"
+   ],
+   "record": "criminal.cases.law",
+   "contract": "criminal.contract"
+  },
+  "fees": {
+   "books": [
+    "fees-deps.law",
+    "fees.law"
+   ],
+   "record": "fees.cases.law",
+   "contract": "fees.contract"
+  },
+  "substitute": {
+   "books": [
+    "substitute-deps.law",
+    "substitute.law"
+   ],
+   "record": "substitute.cases.law",
+   "contract": "substitute.contract"
+  },
+  "records": {
+   "books": [
+    "records-deps.law",
+    "records.law"
+   ],
+   "record": "records.cases.law",
+   "contract": "records.contract"
+  },
+  "money": {
+   "books": [
+    "money-deps.law",
+    "money.law"
+   ],
+   "record": "money.cases.law",
+   "contract": "money.contract"
+  },
+  "foreign": {
+   "books": [
+    "foreign-deps.law",
+    "foreign.law"
+   ],
+   "record": "foreign.cases.law",
+   "contract": "foreign.contract"
+  },
+  "branches": {
+   "books": [
+    "branches-deps.law",
+    "branches.law"
+   ],
+   "record": "branches.cases.law",
+   "contract": "branches.contract"
+  },
+  "offences": {
+   "books": [
+    "offences-deps.law",
+    "offences.law"
+   ],
+   "record": "offences.cases.law",
+   "contract": "offences.contract"
+  },
+  "transition": {
+   "books": [
+    "transition-deps.law",
+    "transition.law"
+   ],
+   "record": "transition.cases.law",
+   "contract": "transition.contract"
+  }
+ }
+}

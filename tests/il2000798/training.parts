@@ -1,0 +1,3 @@
+book il2000798.units/training-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000798.units/training.law lexicon ../../../hereby/lexicons/he.txt
+record training.law lexicon ../../../hereby/lexicons/he.txt

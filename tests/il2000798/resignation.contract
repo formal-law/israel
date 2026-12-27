@@ -1,0 +1,4 @@
+define case1()
+  under "A member who resigned may not finish the case" if not (רשאי_לסיים_דיון(@כ7,@ת7,@20200101))
+define case2()
+  under "The same member may finish it when a successor ends the term" if רשאי_לסיים_דיון(@כ8,@ת8,@20200101)
