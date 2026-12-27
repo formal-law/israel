@@ -1,0 +1,22 @@
+# Written by tools/cases.py from july_data.facts. Change that file.
+סוג אדם = אין
+סוג גורם = כבלים, עירייה, ספק
+סוג לשכה = אין
+סוג מספר_יום = 46961, 46962
+סוג סכום_כסף = 0
+סוג פסק = אין
+סוג צו = אין
+סוג שנה = 2028
+סוג תאריך = 20280727, 20280728
+סוג תיק = אין
+
+# לוח השנה
+כן מספרו_בלוח(20280727,46961)
+כן מספרו_בלוח(20280728,46962)
+
+# A cable licensee is an address source until 28 July 2028, while a municipality stays one
+כן מינו_של_גורם(כבלים,שידורי_כבלים_או_לוויין)
+כן מינו_של_גורם(עירייה,רשות_מקומית)
+
+# Part A information about electricity comes from the supplier only
+כן מינו_של_גורם(ספק,ספק_חשמל)

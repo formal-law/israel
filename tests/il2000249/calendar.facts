@@ -1,0 +1,9 @@
+# slice il2000249.slices.json calendar
+## Thirty days end on the thirtieth day, and more than thirty begins the day after
+סוג תאריך = 20250201, 20250303, 20250304
+? no: חלפו_יותר_מ(@30,@20250201,@20250303)
+? yes: חלפו_יותר_מ(@30,@20250201,@20250304)
+## One month from 31 January ends on 28 February, and the period has passed only on a later day
+סוג תאריך = 20250131, 20250227, 20250228, 20250301
+? no: חלפו_חודשים(@1,@20250131,@20250227)
+? yes: חלפו_חודשים(@1,@20250131,@20250228)

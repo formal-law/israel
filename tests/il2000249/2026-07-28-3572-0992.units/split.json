@@ -1,26 +1,36 @@
 {
   "parts": [
+    "calendar",
     "office",
     "service",
     "data",
     "costs",
+    "tracks",
     "goods",
     "land",
     "relief",
+    "limits",
     "payments",
+    "recognition",
     "discharge",
     "warrants",
+    "arrest",
     "combine",
     "estate",
-    "process",
-    "annex",
-    "home",
-    "address",
-    "finance"
+    "trader",
+    "process"
   ],
   "assemblies": {
+    "calendar": {
+      "books": [
+        "calendar.law"
+      ],
+      "record": "calendar.cases.law",
+      "contract": "calendar.contract"
+    },
     "office": {
       "books": [
+        "office-deps.law",
         "office.law"
       ],
       "record": "office.cases.law",
@@ -28,6 +38,7 @@
     },
     "service": {
       "books": [
+        "service-deps.law",
         "service.law"
       ],
       "record": "service.cases.law",
@@ -35,6 +46,7 @@
     },
     "data": {
       "books": [
+        "data-deps.law",
         "data.law"
       ],
       "record": "data.cases.law",
@@ -42,13 +54,23 @@
     },
     "costs": {
       "books": [
+        "costs-deps.law",
         "costs.law"
       ],
       "record": "costs.cases.law",
       "contract": "costs.contract"
     },
+    "tracks": {
+      "books": [
+        "tracks-deps.law",
+        "tracks.law"
+      ],
+      "record": "tracks.cases.law",
+      "contract": "tracks.contract"
+    },
     "goods": {
       "books": [
+        "goods-deps.law",
         "goods.law"
       ],
       "record": "goods.cases.law",
@@ -56,6 +78,7 @@
     },
     "land": {
       "books": [
+        "land-deps.law",
         "land.law"
       ],
       "record": "land.cases.law",
@@ -63,20 +86,39 @@
     },
     "relief": {
       "books": [
+        "relief-deps.law",
         "relief.law"
       ],
       "record": "relief.cases.law",
       "contract": "relief.contract"
     },
+    "limits": {
+      "books": [
+        "limits-deps.law",
+        "limits.law"
+      ],
+      "record": "limits.cases.law",
+      "contract": "limits.contract"
+    },
     "payments": {
       "books": [
+        "payments-deps.law",
         "payments.law"
       ],
       "record": "payments.cases.law",
       "contract": "payments.contract"
     },
+    "recognition": {
+      "books": [
+        "recognition-deps.law",
+        "recognition.law"
+      ],
+      "record": "recognition.cases.law",
+      "contract": "recognition.contract"
+    },
     "discharge": {
       "books": [
+        "discharge-deps.law",
         "discharge.law"
       ],
       "record": "discharge.cases.law",
@@ -84,13 +126,23 @@
     },
     "warrants": {
       "books": [
+        "warrants-deps.law",
         "warrants.law"
       ],
       "record": "warrants.cases.law",
       "contract": "warrants.contract"
     },
+    "arrest": {
+      "books": [
+        "arrest-deps.law",
+        "arrest.law"
+      ],
+      "record": "arrest.cases.law",
+      "contract": "arrest.contract"
+    },
     "combine": {
       "books": [
+        "combine-deps.law",
         "combine.law"
       ],
       "record": "combine.cases.law",
@@ -98,48 +150,27 @@
     },
     "estate": {
       "books": [
+        "estate-deps.law",
         "estate.law"
       ],
       "record": "estate.cases.law",
       "contract": "estate.contract"
     },
+    "trader": {
+      "books": [
+        "trader-deps.law",
+        "trader.law"
+      ],
+      "record": "trader.cases.law",
+      "contract": "trader.contract"
+    },
     "process": {
       "books": [
+        "process-deps.law",
         "process.law"
       ],
       "record": "process.cases.law",
       "contract": "process.contract"
-    },
-    "annex": {
-      "books": [
-        "annex.law"
-      ],
-      "record": "annex.cases.law",
-      "contract": "annex.contract"
-    },
-    "home": {
-      "books": [
-        "home-deps.law",
-        "home.law"
-      ],
-      "record": "home-joint.cases.law",
-      "contract": "home.contract"
-    },
-    "address": {
-      "books": [
-        "address-deps.law",
-        "address.law"
-      ],
-      "record": "address-joint.cases.law",
-      "contract": "address.contract"
-    },
-    "finance": {
-      "books": [
-        "finance-deps.law",
-        "finance.law"
-      ],
-      "record": "finance-joint.cases.law",
-      "contract": "finance.contract"
     }
   }
 }

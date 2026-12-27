@@ -1,0 +1,11 @@
+# slice 2026-07-28-3572-0992.slices.json data
+## A cable licensee is an address source until 28 July 2028, while a municipality stays one
+כן מינו_של_גורם(כבלים,שידורי_כבלים_או_לוויין)
+כן מינו_של_גורם(עירייה,רשות_מקומית)
+? yes: גורם_מען(@כבלים,@20280727)
+? no: גורם_מען(@כבלים,@20280728)
+? yes: גורם_מען(@עירייה,@20280728)
+## Part A information about electricity comes from the supplier only
+כן מינו_של_גורם(ספק,ספק_חשמל)
+? yes: מידע_בחלק_א(@ספק,@הוצאות_חשמל_בשנה)
+? no: מידע_בחלק_א(@עירייה,@הוצאות_חשמל_בשנה)

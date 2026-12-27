@@ -1,0 +1,17 @@
+# Written by tools/cases.py from calendar.facts. Change that file.
+סוג מספר_יום = 45688, 45689, 45715, 45716, 45717, 45719, 45720
+סוג שנה = 2025
+סוג תאריך = 20250131, 20250201, 20250227, 20250228, 20250301, 20250303, 20250304
+
+# לוח השנה
+כן מספרו_בלוח(20250131,45688)
+כן מספרו_בלוח(20250201,45689)
+כן מספרו_בלוח(20250227,45715)
+כן מספרו_בלוח(20250228,45716)
+כן מספרו_בלוח(20250301,45717)
+כן מספרו_בלוח(20250303,45719)
+כן מספרו_בלוח(20250304,45720)
+
+# Thirty days end on the thirtieth day, and more than thirty begins the day after
+
+# One month from 31 January ends on 28 February, and the period has passed only on a later day

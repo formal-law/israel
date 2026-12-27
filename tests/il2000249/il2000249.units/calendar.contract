@@ -1,0 +1,8 @@
+define case1()
+  under "Thirty days end on the thirtieth day, and more than thirty begins the day after" if not (חלפו_יותר_מ(@30,@20250201,@20250303))
+define case2()
+  under "Thirty days end on the thirtieth day, and more than thirty begins the day after (2)" if חלפו_יותר_מ(@30,@20250201,@20250304)
+define case3()
+  under "One month from 31 January ends on 28 February, and the period has passed only on a later day" if not (חלפו_חודשים(@1,@20250131,@20250227))
+define case4()
+  under "One month from 31 January ends on 28 February, and the period has passed only on a later day (2)" if חלפו_חודשים(@1,@20250131,@20250228)

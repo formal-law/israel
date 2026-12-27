@@ -1,6 +1,0 @@
-define homeChosen()
-  under "home chosen" if not חיבור_מסנני_עיקול_בית(@חיבור_תיק,@חיבור_חייב,@חיבור_זוכה,@חיבור_רדיו,@35001)
-define homeOther()
-  under "home different asset" if חיבור_מסנני_עיקול_בית(@חיבור_תיק,@חיבור_חייב,@חיבור_זוכה,@חיבור_מסך,@35001)
-define homeExact()
-  under "home threshold" if not חיבור_מסנני_עיקול_בית(@חיבור_תיק,@חיבור_חייב,@חיבור_זוכה,@חיבור_מסך,@35000)

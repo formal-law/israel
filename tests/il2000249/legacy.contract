@@ -1,0 +1,8 @@
+define case1()
+  under "A creditor may apply against estate money a full year after death" if not (תנאי_בקשה_לעיזבון(@תיק_א,@זוכה_א,@חייב_א,@20260302))
+define case2()
+  under "A creditor may apply against estate money a full year after death (2)" if תנאי_בקשה_לעיזבון(@תיק_א,@זוכה_א,@חייב_א,@20260303)
+define case3()
+  under "A creditor may apply against estate money a full year after death (3)" if not (מותר_להמשיך_נגד_העיזבון(@תיק_א,@חייב_א,@יורשת,@20250302))
+define case4()
+  under "A creditor may apply against estate money a full year after death (4)" if מותר_להמשיך_נגד_העיזבון(@תיק_א,@חייב_א,@יורשת,@20250303)
