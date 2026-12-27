@@ -1,0 +1,6 @@
+define case1()
+  under "Three paid fines in two years close the expedited track for a branch of a ten-branch chain, a chain of eleven needs six" if סייג_הפרות_חוזרות(@בק1)
+define case2()
+  under "Three paid fines in two years close the expedited track for a branch of a ten-branch chain, a chain of eleven needs six (2)" if not (סייג_הפרות_חוזרות(@בק2))
+define case3()
+  under "A fine a day more than two years old is not counted" if not (סייג_הפרות_חוזרות(@בק3))

@@ -1,0 +1,8 @@
+define case1()
+  under "A supported youth body is exempt from the day the amendment was published, if its coordinator works half time" if טעון_רישוי(@קיטנה,@20250201)
+define case2()
+  under "A supported youth body is exempt from the day the amendment was published, if its coordinator works half time (2)" if not (טעון_רישוי(@קיטנה,@20250202))
+define case3()
+  under "A coordinator at 49 percent, and one camp building outside the list, defeat the exemption" if טעון_רישוי(@קיטנה2,@20250202)
+define case4()
+  under "A coordinator at 49 percent, and one camp building outside the list, defeat the exemption (2)" if טעון_רישוי(@קיטנה3,@20250202)

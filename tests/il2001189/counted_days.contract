@@ -1,0 +1,6 @@
+define case1()
+  under "A recorded rest day lengthens a counted period by one day, and leaves plain calendar periods alone" if not (חלפו_נמנים(@14,@20250601,@20250616))
+define case2()
+  under "A recorded rest day lengthens a counted period by one day, and leaves plain calendar periods alone (2)" if חלפו_נמנים(@14,@20250601,@20250617)
+define case3()
+  under "A recorded rest day lengthens a counted period by one day, and leaves plain calendar periods alone (3)" if חלפו_יותר_מ(@14,@20250601,@20250616)

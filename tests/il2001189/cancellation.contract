@@ -1,0 +1,6 @@
+define case1()
+  under "A cancellation after hearing and consultation takes effect after 30 days, one without consulting the approver of the ground never does" if not (עיסוק_בלא_רישוי(@אבי,@קפה,@20250710))
+define case2()
+  under "A cancellation after hearing and consultation takes effect after 30 days, one without consulting the approver of the ground never does (2)" if עיסוק_בלא_רישוי(@אבי,@קפה,@20250711)
+define case3()
+  under "A cancellation after hearing and consultation takes effect after 30 days, one without consulting the approver of the ground never does (3)" if not (עיסוק_בלא_רישוי(@אבי,@בר,@20250711))

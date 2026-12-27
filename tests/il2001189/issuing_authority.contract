@@ -1,0 +1,4 @@
+define case1()
+  under "A licence issued on the day the head of the authority left office is the successor's to issue" if עיסוק_בלא_רישוי(@גדי,@מאפייה,@20240601)
+define case2()
+  under "A licence issued on the day the head of the authority left office is the successor's to issue (2)" if not (עיסוק_בלא_רישוי(@גדי,@מזנון,@20240601))

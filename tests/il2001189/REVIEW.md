@@ -1,8 +1,45 @@
-Current first reading. Earlier changes consolidated only. [Pinned revision](https://he.wikisource.org/w/index.php?oldid=3107514) CC BY-SA 4.0. [Official text](https://fs.knesset.gov.il/25/law/25_lsr_5630587.pdf) [print archive](https://fs.knesset.gov.il/25/law/25_lsr_5630587.pdf).
-Gazette pages checked: SH ספר החוקים 3366, עמ׳ 288 pp288–289 §1 changing §2ג(b) and adding (b1) and (b2) via printed issue and rendered pages. Enacted 2025-01-29, published 2025-02-02.
-Gazette pages checked: SH3366 pp288–289 compared official browserText L0–85 and [printed duplicate](https://olaw.org.il/laws/law-3366.pdf) including both rendered pages. §1 operates upon publication, separate from §44 of the original law. Same text inserted as the current §§2ג(b1)–(b2). [SH2735 p816](https://olaw.org.il/laws/law-2735.pdf) §§42–44 rendered table confirms both empty schedules, and later-of commencement for public-event safety. Restored embedded §7ג1 heading. Current §11 uses postal branches and §88א pending the future Postal Law trigger, not the alternate subsidiary text. Original §3א, §8א1 reference numbers retained without editor's suggested emendations.
+# Business Licensing Law, 1968 (il2001189)
 
-Expected before coding: supported youth organizer with a trained half-time coordinator qualifies. 49% or credentials of another organizer fail. A supported tour club can qualify without that employment. Same educational audience without identical names is sufficient. A valid order can remove only that organizer's exemption. At 23:00, wine with 300 other purchases in a qualifying store is excepted, 299 or 02:00 is not. Under-16 lobe piercing outside prohibition. A chain of 11 branches needs six combined payments or three levies, ten branches ordinary threshold. Wrong premises, different inspection demand and open files must stay distinct.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-Scope and verification. People and organizations share a legal actor domain. Match employment and support to the organizer and continuity to the same camp. Match the operator, business and premises through one licence. Inspection, authority and uncured demand concern the same deficiency and business. The two empty statutory tables alone are closed. Other missing evidence remains open. Valid local HHMM readings use the qualifying evening for the following early hours. The NIS 300 basket includes VAT and excludes wine. Repeated count and time measurements are alternative boundary probes. Supply adjusted periods including §41א, qualifying aggregate histories, professional and planning judgments, delegated orders and external-law classifications. Monetary figures are statutory bases subject to §29כ adjustment. This reading samples operative branches, leaving detailed administrative procedure, delegated contents, complete offense combinations and actual indexed sums for further modeling. §3 event operation remains conditional under SH2735 §44. Recheck postal commencement when the deferred transition occurs.
-All 15 contracts verified. Making half-time strict fails halfTime. Replacing the premises link by licence compliance fails premises. Both mutations discarded.
+## Sources
+
+* Wording: [pinned revision](https://he.wikisource.org/w/index.php?oldid=3107514), CC BY-SA 4.0. Official text: [Knesset file](https://fs.knesset.gov.il/25/law/25_lsr_5630587.pdf).
+* SH 3366 pp. 288–289, §1 (enacted 2025-01-29, published 2025-02-02) changed §2ג(b) and added (b1) and (b2). It was compared with the [printed issue](https://olaw.org.il/laws/law-3366.pdf). It applies from publication.
+* [SH 2735 p. 816](https://olaw.org.il/laws/law-2735.pdf), §§42–44, shows that the Second and Third Schedules are empty and that the rule on public-event safety starts on the later of two events.
+* The heading of §7ג1 was restored. §11 refers to postal branches and §88א until the Postal Law change takes effect. The reference numbers printed in §§3א and 8א1 were kept.
+* Earlier amendments are consolidated only. Their own commencement dates are not modelled.
+
+## How to supply records
+
+* Record each act once with its person and date: application, approval, licence, condition, notice, inspection, order. Authority is computed from who held the office on that day.
+* State whether a business is in a permanent structure. Otherwise the question whether it is peddling stays open, and with it the premises a licence covers.
+* Acts, dates and measurements are closed: an unlisted one did not happen. Write `משתנה` for one that is in doubt. Evaluations are open, for example reasonable grounds, danger, compliance with a condition or a false affidavit.
+* List as `יום_לא_נמנה` every day that §41א leaves out. List the Thursday before a sale after midnight.
+* Record the date when the expedited tracks and the public-event rule took effect. Without it they do not apply.
+* The end of the time for argument under §29טז is recorded as a date.
+* Keep a record to about five people and six dates. The whole law is loaded, and larger worlds pass the engine limits.
+* Amounts are those printed in the law. Indexed amounts under §29כ are not computed.
+
+## Reading by section
+
+* **§§1–3, 32–33, 41–42.** Which businesses need a licence, night sales of alcohol, tattoos and piercing, and exempt summer camps.
+* **§§4–7א1, 30, 34, 36.** Licence, holder, premises and authority must match. Approvals are checked against the person's office on the day. Conditions added later take effect on their own dates.
+* **§§6א1–6א3.** Both expedited tracks and the licence on an affidavit, with the reasons that close them.
+* **§§7ב–7ג6.** Temporary and expedited permits, silence, cancellation, suspension, and uniform and local specifications.
+* **§§8–8ד.** Planning, accessibility, police and event safety, then inspection reports and demands.
+* **§§9–13.** Regulations are checked for minister, approval, consultation and cost procedure. Their contents are outside this law. The regulation committee is modelled for quorum, vote, review and conflict of interest.
+* **§§14–27ד.** Offences, officers, court orders, administrative stop orders, closure and seizure from peddlers.
+* **§§28–29יא1.** Inspectors and defence plants.
+* **§§29יב–29כח.** Financial sanctions. With both schedules empty only the NIS 1,000 sanction of §29יד can arise.
+* **Simplified.** Conditions of a licence given under the pre-1968 ordinances are not carried over as licence conditions (§42(ב)). The force of a regulation committee decision despite a defective appointment (§12ב(ב)(6)), §27א(ב) and the notice before an individual's name is published (§29טו(ב)(5)) are not modelled. The committee's composition and publication duties, the details of a stop order's location, feeding of animals (§26(2)) and the exact interest are not modelled. Repeated violations are followed per business and not per violator.
+
+The measurement audit lists nothing to justify.
+
+## Questions for review
+
+1. **§14(ג).** A friend manages a cafe for a week, unpaid. §14(ב)(3) covers a manager "with or without pay", but §14(ג) exempts whoever worked "without taking a share in the profits". The draft reads (ג) as speaking of partners, so the manager is liable. `offences.facts`, first situation, shows the manager and the partner.
+2. **§6א1(ז1).** The authority receives an affidavit and never forwards it to the approver. The draft says that the 49 days never start, so no deemed permit arises and the applicant depends on the authority. The other reading counts from the day it should have been sent. `expedited_b.facts`, last situation.
+3. **§41א.** Are Saturdays among the "rest days set by an enactment"? A 14-day period from 1 June 2025 ends one day later for each Saturday left out. The draft leaves the list to the record. `counted_days.facts`.
+4. **§36.** A municipality runs a cafe in its own area. The draft needs no licence and only applies the approvers' conditions and the regulations. The other reading adds these duties to an ordinary licence. `licence.facts`, last situation.
+5. **§2(א1)(2)(ג)(2).** Wine is sold at 01:59 on a Friday. The draft treats this as the night that began on Thursday, so the sale may be allowed. If each date stands alone, the hours before 02:00 on Thursday itself would qualify instead. `alcohol.facts`, first situation.

@@ -1,0 +1,8 @@
+define case1()
+  under "With everything filed and the authority silent, the applicant counts as a permit holder from the day after the 21 days" if not (רואים_כבעל_רישוי(@אבי,@קפה,@20250622))
+define case2()
+  under "With everything filed and the authority silent, the applicant counts as a permit holder from the day after the 21 days (2)" if רואים_כבעל_רישוי(@אבי,@קפה,@20250623)
+define case3()
+  under "With everything filed and the authority silent, the applicant counts as a permit holder from the day after the 21 days (3)" if not (איחור_במתן_מיד(@בק1,@20250628))
+define case4()
+  under "With everything filed and the authority silent, the applicant counts as a permit holder from the day after the 21 days (4)" if איחור_במתן_מיד(@בק1,@20250629)

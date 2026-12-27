@@ -1,0 +1,4 @@
+define case1()
+  under "A permit cancelled three years before the application closes the track, one cancelled a day earlier does not" if not (מסלול_פתוח(@בק2,@למזורז_א))
+define case2()
+  under "A permit cancelled three years before the application closes the track, one cancelled a day earlier does not (2)" if מסלול_פתוח(@בק3,@למזורז_א)

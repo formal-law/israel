@@ -1,0 +1,6 @@
+define case1()
+  under "An order of the education minister removes the exemption only from the body it names" if טעון_רישוי(@קיטנה,@20250601)
+define case2()
+  under "An order of the education minister removes the exemption only from the body it names (2)" if הפטור_נשלל(@קיטנה,@תנועה,@20250601)
+define case3()
+  under "An order of the education minister removes the exemption only from the body it names (3)" if not (טעון_רישוי(@קיטנה4,@20250601))

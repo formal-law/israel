@@ -1,0 +1,8 @@
+define case1()
+  under "The business must stop after the fifteenth day, and the order runs for 30 days" if not (חובה_להפסיק(@צה1,@קפה,@20250316))
+define case2()
+  under "The business must stop after the fifteenth day, and the order runs for 30 days (2)" if חובה_להפסיק(@צה1,@קפה,@20250317)
+define case3()
+  under "The business must stop after the fifteenth day, and the order runs for 30 days (3)" if צו_הפסקה_בתוקף(@צה1,@קפה,@20250331)
+define case4()
+  under "The business must stop after the fifteenth day, and the order runs for 30 days (4)" if not (צו_הפסקה_בתוקף(@צה1,@קפה,@20250401))

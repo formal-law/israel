@@ -1,0 +1,6 @@
+define case1()
+  under "Over 30 percent of irregular building is no obstacle to a tenant whose own part was built lawfully" if not (חסם_תכנון(@קפה,@20250601))
+define case2()
+  under "Over 30 percent of irregular building is no obstacle to a tenant whose own part was built lawfully (2)" if חסם_תכנון(@בר,@20250601)
+define case3()
+  under "Over 30 percent of irregular building is no obstacle to a tenant whose own part was built lawfully (3)" if not (חסם_תכנון(@מוסך,@20250601))
