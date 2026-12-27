@@ -58,6 +58,22 @@ const common={
 // Similar spelling in another book or another segment has no effect.
 const segments=names=>names.split(' ').map(id=>id+'_');
 const terms = {
+  il2000322:{nouns:{עיזבון:'m'},frames:{
+    'עיזבון':{words:{
+      חל_החוק_על_הירושה:{pattern:'חוק הירושה חל על {1:definite}'},
+      חל_הדין_הקודם:{pattern:'הדין הקודם חל על {1:definite}'},
+      נמשך_לפי_הדין_הקודם:{pattern:'הליך הירושה בעניין {1:definite} נמשך לפי הדין הקודם'}
+    }},
+    'עיזבון,תאריך':{words:{
+      הליך_ירושה_התחיל:{event:true,contextEvent:'ההליך החל',pattern:'הליך הירושה בעניין {1:definite} החל {2:at}'},
+      פטירה:{event:true,contextEvent:'המוריש נפטר',pattern:'בעל {1:definite} נפטר {2:at}',
+        negativePattern:'בעל {1:definite} לא נפטר {2:at}'},
+      חולק_העיזבון:{event:true,pattern:'{1:definite} חולק {2:at}',negativePattern:'{1:definite} לא חולק {2:at}'}
+    }},
+    'עיזבון,אדם':{words:{
+      עזבונו_של:{pattern:'{1:definite} הוא עיזבונו של {2:definite}',negativePattern:'{1:definite} אינו עיזבונו של {2:definite}'}
+    }}
+  }},
   il2000791:{frames:{
     'אדם,מועד':{words:{
       מינה_החקלאות_לבדיקה:{event:true,pattern:'שר החקלאות מינה {1:את} למבקר {2:at}',

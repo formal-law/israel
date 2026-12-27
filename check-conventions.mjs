@@ -130,3 +130,32 @@ const proceedings=latest('il2000963');
 assert.match(read(proceedings,proceedings.relations.find(r=>r.name==='מתנהל')),
   /ההליך לא הסתיים עד יום הייחוס \(כולל\)/);
 console.log('Appointing and licensing authorities, annual deadlines and event cutoffs passed.');
+
+// A death on commencement day belongs to the positive ground. The
+// opposite ground negates commencement alone, never the death.
+const succession=latest('il2000322');
+const successionLex=lexicon(succession,vocabularyFor(succession),cardinality);
+for(const [name,expected,negative] of [
+  ['חל_החוק_על_הירושה','חוק הירושה חל על העיזבון אם המוריש נפטר ביום תחילת החוק או לאחריו',false],
+  ['חל_הדין_הקודם','הדין הקודם חל על העיזבון אם המוריש נפטר לפני יום תחילת החוק',true]
+]){
+  const rule=succession.relations.find(r=>r.name===name);
+  const calls=[];
+  const result=definition(rule,successionLex,(node,env,origin)=>calls.push([node[1],origin]),
+    undefined,{conclusions:true,topics:true});
+  const heading=result.conclusion.parts.map(p=>p.text??p).join(result.conclusion.separator);
+  assert.equal(heading+' '+result.text.replace(/<[^>]+>/g,''),expected);
+  assert.deepEqual(calls.map(([id,o])=>[id,o.negative]),[['פטירה',false],['תחילה',negative]]);
+  assert.deepEqual(calls[1][1].describedBy,[{key:1,position:1}]);
+}
+const commencement=succession.relations.find(r=>r.name==='תחילה');
+const base=commencement.clauses[0].body;
+for(const body of [
+  ['compare','>',...base.slice(2)],['compare','≥',base[2],['value','20230229']],
+  ['and',base,base]
+]){
+  const changed={...commencement,clauses:[{...commencement.clauses[0],body}]};
+  const doc={...succession,relations:succession.relations.map(r=>r===commencement?changed:r)};
+  assert.equal(lexicon(doc,vocabularyFor(doc)).word('תחילה').when,undefined);
+}
+console.log('Inheritance before and from commencement, including links to both predicates, passed.');

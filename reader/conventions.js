@@ -1,9 +1,11 @@
 import {hebrewTerms} from './hebrew-terms.js';
+import {dateLiteral} from './measurements.js';
 
 // Wording for the multi-field declarations used by the current register.
 // The renderer binds every placeholder against the ordered signature.
 // No entry supplies a condition, duration, threshold or conclusion of its own.
 const say=(pattern,negativePattern)=>({pattern,negativePattern});
+const occurrence=(...args)=>({event:true,...say(...args)});
 const frames={};
 const add=(signature,words)=>{
   const frame=frames[signature]??={words:{}};
@@ -46,9 +48,10 @@ for(const time of ['מועד','תאריך','רגע','עת','זמן','יום']){
     [key,say('{1:definite} הוא '+name+' '+at,'{1:definite} אינו '+name+' '+at)]));
   add('אדם,'+time,{
     ...dated,
-    תאריך_לידה:say('{1:definite} נולד '+at,'{1:definite} לא נולד '+at),
-    נולד:say('{1:definite} נולד '+at,'{1:definite} לא נולד '+at),
-    נפטר:say('{1:definite} נפטר '+at,'{1:definite} לא נפטר '+at),
+    ...Object.fromEntries(['תאריך_לידה','נולד','נפטר','מת'].map(id=>{
+      const verb=['נפטר','מת'].includes(id)?'נפטר':'נולד';
+      return [id,occurrence('{1:definite} '+verb+' '+at,'{1:definite} לא '+verb+' '+at)];
+    })),
     בחיים:say('{1:definite} בחיים '+at,'{1:definite} אינו בחיים '+at),
     רשום:say('{1:definite} רשום '+at,'{1:definite} אינו רשום '+at),
     החוק_חל_על_האדם:say('החוק חל {1:על} '+at,'החוק אינו חל {1:על} '+at)
@@ -62,18 +65,18 @@ for(const time of ['מועד','תאריך','רגע','עת','זמן','יום']){
   for(const item of ['הוראה','החלטה','בקשה','תקנה','תעודה','הודעה','הצעה']){
     add(item+','+time,{
       בתוקף:say('{1:definite} בתוקף {2:at}','{1:definite} אינה בתוקף {2:at}'),
-      הוגשה:say('{1:definite} הוגשה {2:at}','{1:definite} לא הוגשה {2:at}'),
-      התקבלה:say('{1:definite} התקבלה {2:at}','{1:definite} לא התקבלה {2:at}'),
-      ניתנה:say('{1:definite} ניתנה {2:at}','{1:definite} לא ניתנה {2:at}'),
-      בוטלה:say('{1:definite} בוטלה {2:at}','{1:definite} לא בוטלה {2:at}')
+      הוגשה:occurrence('{1:definite} הוגשה {2:at}','{1:definite} לא הוגשה {2:at}'),
+      התקבלה:occurrence('{1:definite} התקבלה {2:at}','{1:definite} לא התקבלה {2:at}'),
+      ניתנה:occurrence('{1:definite} ניתנה {2:at}','{1:definite} לא ניתנה {2:at}'),
+      בוטלה:occurrence('{1:definite} בוטלה {2:at}','{1:definite} לא בוטלה {2:at}')
     });
   }
   for(const item of ['רישיון','צו','חוק','מסמך','הסכם','חוזה']){
     add(item+','+time,{
       בתוקף:say('{1:definite} בתוקף {2:at}','{1:definite} אינו בתוקף {2:at}'),
-      ניתן:say('{1:definite} ניתן {2:at}','{1:definite} לא ניתן {2:at}'),
-      בוטל:say('{1:definite} בוטל {2:at}','{1:definite} לא בוטל {2:at}'),
-      נחתם:say('{1:definite} נחתם {2:at}','{1:definite} לא נחתם {2:at}')
+      ניתן:occurrence('{1:definite} ניתן {2:at}','{1:definite} לא ניתן {2:at}'),
+      בוטל:occurrence('{1:definite} בוטל {2:at}','{1:definite} לא בוטל {2:at}'),
+      נחתם:occurrence('{1:definite} נחתם {2:at}','{1:definite} לא נחתם {2:at}')
     });
   }
   add('רשות,'+time,{ממונה_על_הביצוע:say('{1:definite} ממונה על הביצוע {2:at}','{1:definite} אינה ממונה על הביצוע {2:at}')});
@@ -81,7 +84,7 @@ for(const time of ['מועד','תאריך','רגע','עת','זמן','יום']){
     add('אדם,'+item+','+time,{חבר:say('{1:definite} חבר {2:ב} {3:at}','{1:definite} אינו חבר {2:ב} {3:at}')});
   }
   if(time!=='תאריך'){
-    const day=say('{1:definite} חל {2:ב}','{1:definite} אינו חל {2:ב}');
+    const day=occurrence('{1:definite} חל {2:at}','{1:definite} אינו חל {2:at}');
     add(time+',תאריך',{ביום:day,יום:day,יום_המועד:day,יום_האירוע:day});
   }
 }
@@ -107,6 +110,23 @@ export const conventions={
 export function calendarWords(relations){
   const library=new Set(relations.filter(r=>r.library==='calendar').map(r=>r.name));
   const frames={};
+  // Only a single inclusive lower bound allows the two complementary
+  // adverbs. A heading named "commencement" may also have exceptions.
+  for(const r of relations){
+    if(r.name!=='תחילה'||r.coverage||r.roles.length!==1||r.clauses?.length!==1)continue;
+    const [[variable,sort]]=r.roles,[clause]=r.clauses;
+    const [kind,op,left,right]=clause.body;
+    if(!['תאריך','יום','מועד','רגע','זמן','עת'].includes(sort)||clause.witnesses.length||
+       kind!=='compare'||op!=='≥'||left[0]!=='role'||left[1]!==variable||
+       right[0]!=='value')continue;
+    const value=right[1];
+    if(!dateLiteral(value)&&!(conventions.orderedDays.includes(sort)&&/^\d{8}00$/.test(value)&&
+       dateLiteral(value.slice(0,8))))continue;
+    frames[sort]={words:{תחילה:{
+      ...say('{1:at} כבר נכנס החוק לתוקף','{1:at} טרם נכנס החוק לתוקף'),
+      when:'ביום תחילת החוק או לאחריו',negativeWhen:'לפני יום תחילת החוק'
+    }}};
+  }
   for(const id of ['חלפו_יותר_מ','אחרי_יותר_מ']){
     if(!library.has(id))continue;
     const frame=frames['ימים,תאריך,תאריך']??={words:{}};
