@@ -392,6 +392,121 @@ Check the [review of the individual title](../tests/il2227418/REVIEW.md) for the
 In the [remuneration review](../tests/il2002364/REVIEW.md) the anniversary repair left all
 97 answers in the earlier blind sample unchanged, including its 12 disagreements.
 
+## Age cutoffs, repeated requests and separate authorities
+
+A model read selected Hebrew provisions and ran `law ask` on the rules at `d8ff8c3d`,
+the first approximations and three subsequent repairs. The records varied where the
+drafts introduced dates or identified additional parties. No lawyer reviewed these examples.
+
+- **Day care for toddlers at risk §§1, 3B–3C.** Two children were 35 and 36 months
+  old on 1 September. Both versions excluded the older child from the definition
+  yet required a second hearing for both after the wrong committee heard their cases.
+  The [age check](../tests/il2001169/original.facts) now limits that duty and the
+  protection of the original decision to the younger child. A [later hearing](../tests/il2001169/placement.facts)
+  closes only the matching case.
+- **Attorney General §15(c).** Both versions direct a requested report involving a
+  conflict risk to the commissioner. The initial draft allowed an earlier delivery
+  to answer a new request by the incoming minister. [Repeated requests](../tests/il2245275/reports.facts)
+  now need a response at or after the request on both reporting routes. Outstanding
+  requests are assumed to survive a change of minister.
+- **Environmental enforcement §7.** An inspector appointed by two councils acted
+  only for South. Both versions assigned the fine to both treasuries despite limiting
+  inspection powers to South. The [replay](../tests/il2000528/il2000528.facts) ties
+  the inspector's fine to South and a court fine from a separate intervention to North.
+- **Wolf Foundation charter §§8, 11, 14.** Both versions require a trustee substituting
+  for the director to obtain a second trustee's signature. Both recognize two trustees'
+  reasonable expenses on one transaction. Adding a second trustee to the draft's
+  [expense record](../tests/il2001181/offices.facts) shows that reimbursing one
+  leaves the other's claim outstanding. After the founders' deaths, a unanimous
+  protected amendment avoids dissolution. A change without unanimity
+  triggers [separate transfers](../tests/il2001181/charter.facts) of assets and income.
+
+### Earlier acts across editions
+
+A language model varied the linked examples in these first approximations. The final
+sample passed 684 checks in 68 records across 20 editions of 8 titles.
+No lawyer reviewed the sample.
+
+- **Labour disputes §§5A, 35, 37A–C.** Serving the future chief on 13 July 2028
+  left the [strike notice](../tests/il2000687/2026-07-28-3572-0992.facts) late for
+  28 July despite proper delivery on 14 July. The regional court route remained
+  available at six months. A signed [award copy](../tests/il2000687/arbitration.facts)
+  sent before appointment initially cleared the duty on succession. Both editions
+  now require service on the incumbent at delivery.
+- **Website orders §§7, 12.** Both editions now distinguish authority and
+  [publication by amendment](../tests/il2020878/addresses.facts). Authorization
+  on 4 August left a filing on 3 August insufficient. Publishing one amendment left
+  the other outstanding. Whether each needs separate publication merits review.
+- **Searches §25.** When one officer found a document and another seized it on
+  30 June 2026, the duty to [bring it before a judge](../tests/il2000952/officers.facts)
+  disappeared. Both editions now retain it through the [July gap](../tests/il2000952/gap.facts)
+  until performance. Survival after expiry needs review.
+- **Pledges §§17, 19.** The 2005, 2008 and 2017 amendments each opened a
+  [new route to realization](../tests/pledge/institutions.facts) without undoing
+  priority. Earlier [notice](../tests/pledge/notices.facts) counted only for
+  the matching step. Whether notice before qualification suffices needs review.
+- **Asset declarations §3.** A [copy](../tests/il2009636/anniversary.facts) delivered
+  just after six years initially erased the renewal. Both editions now require a
+  current filing on receipt without an earlier breach. Whether the appointment
+  filing should instead remain outstanding merits review.
+- **Budget §§3, 9, 12.** The [May correction](../tests/il2000263/1994-05-12.facts)
+  reached 1 January. The [later correction](../tests/il2000263/il2000263.facts)
+  raised the rate on the second 1994 band from 30 to 35 percent. A valid
+  [frequency allocation](../tests/il2000263/orders.facts) survived a change of office.
+
+The [bank-share correction](../tests/il2000392/costs.facts) narrowed the civil
+defense. Reimbursement of costs stayed open without evidence of other coverage. In both
+[Knesset Channel](../tests/il2001228/2026-07-28-3572-0992.facts) editions a grant to
+a different winner left the licensing duty pending across the projected switch.
+
+### Checking three long laws in parts
+
+An independent model read the local texts and amendments and tested six points across
+three large laws. Each set of questions ran against the relevant parts of the full rules.
+The checks included confirmation that those parts matched the current drafts.
+One of 86 answers across 12 records differed from the initial expectation. The same
+86 questions matched after the correction. No lawyer reviewed these readings.
+
+- [Prisons](../tests/il2000845/REVIEW.md), 24 questions. Under §§19K–19KA, delivering
+  the minister’s report and misdirecting the commissioner’s leaves the second report due.
+  For §36 leave, check the scope of the delegation, the balance at departure and
+  what continues after the temporary provision expires.
+- [Equal rights](../tests/il2001218/REVIEW.md), 26 questions. Under §19F1(h), moving a
+  successful competency test from 30 to 31 December originally left the duty to issue
+  a certificate in place on the 30th. The [date check](../tests/il2001218/certificate.facts)
+  now requires a completed test by that center. A duty arising on the 31st can continue
+  into January. The waiver of the duty to carry the certificate has its own expiry.
+- [Criminal procedure](../tests/il2001122/REVIEW.md), 36 questions. Consultation
+  on one proposed extension and approval of another leave item 74 unchanged.
+  The [video checks](../tests/il2001122/video.facts) distinguish permission for another
+  participant to attend remotely from permission for an accused person giving testimony.
+
+### Preserving the evidence for an open answer
+
+An open result can hide a reversal. In the [remote hearing example](../tests/il2214780/il2214780.facts),
+varying the presence of a reasoned order lets permission to mute the participant vary too.
+The open query would also pass if permission followed the *absence* of the order. The
+restored check tests which way the permission depends on that fact. A separate
+[consent example](../tests/il2016069/2026-07-28-3572-0992.facts) tests an inverse relation.
+
+A comparison with revision `0fb850e8` traced 341 earlier formulas of this kind across
+477 titles. In 41 cases the named conclusion appeared only in open tests. Editors checked
+the revised arguments, restored all 41 relations across 33 titles and kept the open
+questions. The updated records passed on the engine. The screen looks for a specific
+form of equivalence or its inverse. It can miss renamed conclusions and dependencies
+that are tested in one situation and lost in another. No lawyer reviewed the comparisons.
+
+### Checking dates and ongoing duties
+
+Two anniversary calculations prompted a closer look. In the [transplant example](../tests/il2001095/anniversary.facts),
+six independent questions confirmed that moving a transplant within the day does
+not shift the next year’s deadline. In [il2002362](../tests/il2002362/REVIEW.md),
+eleven further questions covered the second anniversary, including the assumed
+28 February anniversary of a leap day, and a notice under §8(d). Coverage under
+a §36 order can continue across several dates. The notice rule describes when
+the duty applies. It does not record publication on the website and delivery
+to an individual shop separately. No lawyer checked these examples.
+
 ## What the blind samples changed
 
 Claude received the supplied text, the draft rules, relevant amendment material and access to the engine.
