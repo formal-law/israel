@@ -101,11 +101,13 @@ All situations of a file share one world. At most 16 open findings may be reache
 
 `tests/ID/ID.units/PART.law` are the source. Edit the parts, then run `python3 -B tools/reslice.py ID --sync` to
 rebuild `rules.law`, the shared extracts and the receipt. Use `python3 -B tools/chapter_plan.py ID` for the plan. Write
-new records as `.facts` starting with `# slice ID PART`, which loads only that assembly. Work through the text one
+new records as `.facts` starting with `# slice ID.slices.json PART`, which loads only that assembly. Work through the text one
 part at a time: read its text, repair, reslice with `--check PART`, note questions, go on. Preserve the existing
 sound rules: they are usually worth repairing in place. When several authors share a title, edit only your parts,
 prefix new labels and names with your part, and run every command that reads the receipt as `flock tests/ID/ID.units …`.
 On a digest error another author was writing. Retry.
+Put `tools/calendar.law` with one `סוג ימים` list in a single part named `calendar`, first in `split.json`, and add
+`calendar.law` to the books of each assembly that needs dates. Never paste it into a second part.
 
 ## Speed
 
