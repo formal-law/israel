@@ -815,7 +815,10 @@ These targeted examples cannot estimate accuracy across the lawbook.
 | [AIDS tests for minors](../tests/il2000721/REVIEW.md) | 15 | 0 | 35 | 2 | 1 |
 | [Settlement regulation](../tests/il2015037/REVIEW.md) | 15 | 0 | 46 | 3 | 0 |
 | [Integrity in public service](../tests/il2000782/REVIEW.md) | 12 | 0 | 33 | 2 | 0 |
-| **Total** | **847** | **161** | **1932** | **623** | **202** |
+| [Flight compensation](../tests/il2001417/REVIEW.md) | 12 | 0 | 40 | 2 | 0 |
+| [Capital investments, 1950](../tests/il2000779/REVIEW.md) | 12 | 1 | 36 | 1 | 1 |
+| [Notaries](../tests/il2000433/REVIEW.md) | 12 | 0 | 40 | 3 | 0 |
+| **Total** | **883** | **162** | **2048** | **629** | **203** |
 
 From laboratory accreditation through absentees’ property, editors replayed
 106 unchanged records with 216 questions. The 42 rejected submissions
