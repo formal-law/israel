@@ -144,6 +144,7 @@ including where they differ from a provisional recommendation. These are languag
 | Service and eligibility conditions | [Families and education](questions/dependants.md) |
 | Conditions on authority and payments | [Transport and transactions](questions/coverage.md) |
 | Qualifying dates, overlapping payments and evidence of loss | [Disengagement and compensation](questions/longform.md) |
+| Earlier decisions under amended provisions | [Release and budget arrangements](questions/versionscope.md) |
 
 ## Three comparisons with the preceding rules
 
