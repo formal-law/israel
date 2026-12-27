@@ -1,0 +1,6 @@
+define case1()
+  under "No day count at all" if across some record (תקרת_צו(@דן,@א)) and across some record (not (תקרת_צו(@דן,@א)))
+define case2()
+  under "No day count at all (2)" if תקרת_צו(@דן,@א) or not תקרת_צו_סף_ללא_מדידה(@דן,@א)
+define case3()
+  under "No day count at all (3)" if not (תקרת_צו(@דן,@א) and not תקרת_צו_סף_ללא_מדידה(@דן,@א))

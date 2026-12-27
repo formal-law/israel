@@ -1,0 +1,8 @@
+define case1()
+  under "Earlier representation in this affair precludes the second suspect" if מניעת_ייצוג_כפול(@רות,@יעל,@ב) and שהות_להחלפה(@רות,@יעל,@ב)
+define case2()
+  under "Earlier representation in this affair precludes the second suspect (2)" if not (חובה_להזמין_סנגור(@רות,@יעל,@ב))
+define case3()
+  under "The district approval for this interview suffices" if ייצג_אחר_בפרשה(@רות,@יעל,@ג) and not מניעת_ייצוג_כפול(@רות,@יעל,@ג)
+define case4()
+  under "The district approval for this interview suffices (2)" if חובה_להזמין_סנגור(@רות,@יעל,@ג)

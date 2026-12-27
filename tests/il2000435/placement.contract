@@ -1,0 +1,8 @@
+define case1()
+  under "Parent charge and hearing" if חיוב_הורה_לאחר_הרשעה(@דן,@יעל,@א) and not חיוב_הורה_לאחר_הרשעה(@דן,@רות,@א)
+define case2()
+  under "Parent charge and hearing (2)" if תשלום_מיידי(@דן,@יעל,@א)
+define case3()
+  under "At age twenty the placement must end" if הארכת_מעון(@דן,@ב) and not הארכת_מעון(@דן,@ג)
+define case4()
+  under "Shared cell for an older prisoner" if תא_עם_בגיר(@יעל,@רות,@א) and not תא_עם_בגיר(@יעל,@דן,@א)
