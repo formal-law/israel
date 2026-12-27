@@ -1,0 +1,8 @@
+define case1()
+  under "Delivery before a change of office counts only for the employer then represented" if נותר_להודיע_לממונה(@א,@בנק,@20280728) and not נותר_להודיע_לממונה(@ב,@חברה,@20280728)
+define case2()
+  under "Delivery before a change of office counts only for the employer then represented (2)" if נותר_להודיע_לממונה(@א,@בנק,@20280729) and not נותר_להודיע_לממונה(@א,@בנק,@20280730)
+define case3()
+  under "Filling a temporary vacancy leaves the permanent recruitment duty outstanding" if חובת_זמני(@פסילה,@בנק,@20280728) and not חובת_זמני(@פסילה,@בנק,@20280729)
+define case4()
+  under "Filling a temporary vacancy leaves the permanent recruitment duty outstanding (2)" if פעולה_מיידית_לקבוע(@פסילה,@בנק,@20280729) and not פעולה_מיידית_לקבוע(@פסילה,@בנק,@20280730)
