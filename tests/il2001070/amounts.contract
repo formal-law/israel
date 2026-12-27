@@ -1,0 +1,4 @@
+define case1()
+  under "Fixed costs at 11 percent plus the wage share, employees with a leave day stay out" if מקדם_לפי_החוק(@ת1,@1100) and הוצאות_השכר(@ת1,@18750)
+define case2()
+  under "Fixed costs at 11 percent plus the wage share, employees with a leave day stay out (2)" if פיצוי_לפי_הוצאות(@ת1,@119375)

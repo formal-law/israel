@@ -1,0 +1,2 @@
+define case1()
+  under "The 2026 wage cap counts one monthly average for each employee who was paid" if עובד_מזכה(@ת1,@עובד2) and הוצאות_השכר(@ת1,@16250) and not הוצאות_השכר(@ת1,@32500)

@@ -1,0 +1,4 @@
+book il2001070.units/calendar.law lexicon ../../../hereby/lexicons/he.txt
+book il2001070.units/assess-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2001070.units/assess.law lexicon ../../../hereby/lexicons/he.txt
+record assess-correct.law lexicon ../../../hereby/lexicons/he.txt

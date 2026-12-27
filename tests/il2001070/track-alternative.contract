@@ -1,0 +1,6 @@
+define case1()
+  under "Seven days of reserve duty in the compared month replace it by the rest of the previous year, six do not" if ירידה_מעל(@ת1,@250) and not ירידה_מעל(@ת1,@300)
+define case2()
+  under "Seven days of reserve duty in the compared month replace it by the rest of the previous year, six do not (2)" if not (ירידה_מעל(@ת2,@125))
+define case3()
+  under "The 2026 text doubles the alternative turnover once more" if ירידה_מעל(@ת3,@400) and not ירידה_מעל(@ת3,@600)

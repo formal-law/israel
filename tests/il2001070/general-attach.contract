@@ -1,0 +1,6 @@
+define case1()
+  under "Compensation for damage in the 2026 period cannot be attached for 90 days after a bank payment, except for the entitled person's own maintenance judgment" if המימוש_אסור(@עיקול1,@20260510) and המימוש_אסור(@עיקול1,@20260830) and not המימוש_אסור(@עיקול1,@20260831)
+define case2()
+  under "Compensation for damage in the 2026 period cannot be attached for 90 days after a bank payment, except for the entitled person's own maintenance judgment (2)" if המימוש_אסור(@עיקול3,@20260830) and not המימוש_אסור(@עיקול2,@20260830)
+define case3()
+  under "Damage on 1 May 2026 is outside the protected period" if not (המימוש_אסור(@עיקול4,@20260830))

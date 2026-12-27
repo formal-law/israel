@@ -1,0 +1,8 @@
+define case1()
+  under "An objection on day 30 is in time and silence for a year accepts it, one on day 31 is not" if השגה_כדין(@ה1,@דן,@20260131) and not השגה_כדין(@ה2,@דן,@20260201)
+define case2()
+  under "An objection on day 30 is in time and silence for a year accepts it, one on day 31 is not (2)" if חייב_להחליט_בהשגה(@ה1,@20270131) and not ההשגה_נתקבלה_בשתיקה(@ה1,@20270131)
+define case3()
+  under "An objection on day 30 is in time and silence for a year accepts it, one on day 31 is not (3)" if ההשגה_נתקבלה_בשתיקה(@ה1,@20270201) and not ההשגה_נתקבלה_בשתיקה(@ה2,@20270201)
+define case4()
+  under "Confirmation of the documents near the end of the year leaves one more month" if חייב_להחליט_בהשגה(@ה3,@20270220) and ההשגה_נתקבלה_בשתיקה(@ה3,@20270221)

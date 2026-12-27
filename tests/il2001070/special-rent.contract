@@ -1,0 +1,8 @@
+define case1()
+  under "A private owner whose let flat is unusable for a month recovers the last rent, a dealer does not" if פיצוי_שכר_דירה(@דן,@נ1,@15000)
+define case2()
+  under "A private owner whose let flat is unusable for a month recovers the last rent, a dealer does not (2)" if not (זכאי_לאובדן_שכר_דירה(@רות,@נ2) or זכאי_לאובדן_שכר_דירה(@גיל,@נ3) or תביעת_שכר_דירה_במועד(@נ3,@20260611))
+define case3()
+  under "A rise of the index from 1,000 to 1,025 updates 1,864 to 1,911, a fall changes nothing" if סכום_מעודכן(@1864,@2027,@1911) and not סכום_מעודכן(@1864,@2027,@1910)
+define case4()
+  under "An order needs the committee and emergency provisions, and cannot be made after 2030" if הצו_תקף(@צו1) and not הצו_תקף(@צו2)

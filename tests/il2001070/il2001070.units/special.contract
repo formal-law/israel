@@ -1,0 +1,8 @@
+define case1()
+  under "Premises unusable until 31 July 2025 open the additional periods, the second one needs 15 more days" if זכאי_לתקופה_נוספת(@ת1,@יולי_אוגוסט_2025) and not זכאי_לתקופה_נוספת(@ת1,@ספטמבר_אוקטובר_2025)
+define case2()
+  under "Premises unusable until 31 July 2025 open the additional periods, the second one needs 15 more days (2)" if not (זכאי_לתקופה_נוספת(@ת2,@יולי_אוגוסט_2025))
+define case3()
+  under "Premises unusable until 31 July 2025 open the additional periods, the second one needs 15 more days (3)" if הפיצוי_הנוסף_ליחיד(@ת1,@יולי_אוגוסט_2025,@10000)
+define case4()
+  under "Premises unusable until 31 July 2025 open the additional periods, the second one needs 15 more days (4)" if הפיצוי_הנוסף_ליחיד(@ת3,@נובמבר_דצמבר_2025,@15000)

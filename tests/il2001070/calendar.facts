@@ -1,0 +1,7 @@
+# slice il2001070.slices.json calendar
+## Three months end on the matching day, also across New Year, and an 8 month period ends after its last day
+סוג תאריך = 20251130, 20260228, 20260301, 20260115, 20260915, 20260916
+? no: אחרי_חודשים(@3,@20251130,@20260228)
+? yes: אחרי_חודשים(@3,@20251130,@20260301)
+? no: אחרי_חודשים(@8,@20260115,@20260915)
+? yes: אחרי_חודשים(@8,@20260115,@20260916)

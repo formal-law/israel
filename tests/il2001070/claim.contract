@@ -1,0 +1,6 @@
+define case1()
+  under "The June window closes on 14 October 2025 and an individual extension cannot pass 180 days" if תביעה_כדין(@ת1,@20251014) and not תביעה_כדין(@ת2,@20251015)
+define case2()
+  under "The June window closes on 14 October 2025 and an individual extension cannot pass 180 days (2)" if תביעה_כדין(@ת3,@20260412) and not תביעה_כדין(@ת4,@20260413)
+define case3()
+  under "In the 2026 track special reasons allow up to 18 months, and the window of March and April opens on 16 May" if תביעה_כדין(@ת5,@20271001) and תביעה_כדין(@ת7,@20260814) and not תביעה_כדין(@ת6,@20260515)

@@ -1,0 +1,8 @@
+define case1()
+  under "Three months end on the matching day, also across New Year, and an 8 month period ends after its last day" if not (אחרי_חודשים(@3,@20251130,@20260228))
+define case2()
+  under "Three months end on the matching day, also across New Year, and an 8 month period ends after its last day (2)" if אחרי_חודשים(@3,@20251130,@20260301)
+define case3()
+  under "Three months end on the matching day, also across New Year, and an 8 month period ends after its last day (3)" if not (אחרי_חודשים(@8,@20260115,@20260915))
+define case4()
+  under "Three months end on the matching day, also across New Year, and an 8 month period ends after its last day (4)" if אחרי_חודשים(@8,@20260115,@20260916)

@@ -1,0 +1,4 @@
+book il2001070.units/calendar.law lexicon ../../../hereby/lexicons/he.txt
+book il2001070.units/review-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2001070.units/review.law lexicon ../../../hereby/lexicons/he.txt
+record review-objection.law lexicon ../../../hereby/lexicons/he.txt

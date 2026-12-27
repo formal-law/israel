@@ -1,0 +1,4 @@
+book il2001070.units/calendar.law lexicon ../../../hereby/lexicons/he.txt
+book il2001070.units/claim-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2001070.units/claim.law lexicon ../../../hereby/lexicons/he.txt
+record claim-postponed.law lexicon ../../../hereby/lexicons/he.txt

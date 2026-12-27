@@ -1,0 +1,8 @@
+define case1()
+  under "A business opened in May 2025 qualifies by its May turnover if it reports monthly, not if it reports every two months" if עומד_בתנאי_המסלול(@ת1) and not נפתח_ודווח_במועד(@ת2)
+define case2()
+  under "A newer business is compared with the monthly average of January to May 2025" if not (ירידה_מעל(@ת3,@125))
+define case3()
+  under "A contractor is measured in July 2025 and long projects do not exclude it" if ירידה_מעל(@ת4,@250) and not ירידה_מעל(@ת4,@300) and עומד_בתנאי_המסלול(@ת4)
+define case4()
+  under "A contractor is measured in July 2025 and long projects do not exclude it (2)" if חל_סייג(@ת3,@עבודות_ממושכות)

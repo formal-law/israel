@@ -1,0 +1,6 @@
+define case1()
+  under "Only sections 6 to 13 of the 1938 exemption ordinance are repealed" if הוראה_קודמת_בטלה(@ה1) and הוראה_קודמת_בטלה(@ה3) and not הוראה_קודמת_בטלה(@ה2)
+define case2()
+  under "Secrecy does not cover ownership of land, a demand under a repealed section has no basis unless it arose earlier" if צפוי_לשנת_מאסר_על_גילוי(@דן,@ידיעה1) and not צפוי_לשנת_מאסר_על_גילוי(@דן,@ידיעה2)
+define case3()
+  under "Secrecy does not cover ownership of land, a demand under a repealed section has no basis unless it arose earlier (2)" if הדרישה_חסרת_בסיס(@ד1) and not הדרישה_חסרת_בסיס(@ד2)

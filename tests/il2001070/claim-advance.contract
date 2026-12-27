@@ -1,0 +1,8 @@
+define case1()
+  under "After 21 days without a decision 60 percent is advanced, after 150 days another 10 percent, waiting for details delays only the first" if חייב_לשלם_לתובע(@ת1,@מקדמה_60_אחוזים,@20260623) and not חייב_לשלם_לתובע(@ת1,@מקדמה_60_אחוזים,@20260622)
+define case2()
+  under "After 21 days without a decision 60 percent is advanced, after 150 days another 10 percent, waiting for details delays only the first (2)" if not (חייב_לשלם_לתובע(@ת1,@מקדמה_60_אחוזים,@20261029) or חייב_לשלם_לתובע(@ת2,@מקדמה_60_אחוזים,@20261029))
+define case3()
+  under "After 21 days without a decision 60 percent is advanced, after 150 days another 10 percent, waiting for details delays only the first (3)" if חייב_לשלם_לתובע(@ת2,@מקדמה_10_אחוזים,@20261030) and not חייב_לשלם_לתובע(@ת2,@מקדמה_10_אחוזים,@20261029)
+define case4()
+  under "Before filing, only the 2026 track allows an advance and only up to half" if רשאי_לשלם_מקדמה_מוקדמת(@ת3,@50,@20260601) and not רשאי_לשלם_מקדמה_מוקדמת(@ת3,@51,@20260601) and not רשאי_לשלם_מקדמה_מוקדמת(@ת4,@50,@20260601)

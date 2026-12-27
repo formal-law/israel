@@ -1,0 +1,6 @@
+define case1()
+  under "In the 2026 track both reporting methods need more than 25 percent over two months of 2025, an evacuated area business looks at 2023" if עומד_בתנאי_המסלול(@ת1) and not עומד_בתנאי_המסלול(@ת2)
+define case2()
+  under "In the 2026 track both reporting methods need more than 25 percent over two months of 2025, an evacuated area business looks at 2023 (2)" if עומד_בתנאי_המסלול(@ת3)
+define case3()
+  under "In the 2026 track both reporting methods need more than 25 percent over two months of 2025, an evacuated area business looks at 2023 (3)" if יום_נזק_מכוסה(@ת1,@20260430) and not יום_נזק_מכוסה(@ת1,@20260501)

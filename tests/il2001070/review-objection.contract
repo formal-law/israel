@@ -1,0 +1,8 @@
+define case1()
+  under "An objection within 60 days is accepted after eight silent months unless the director extended up to a year" if השגה_על_פיצוי_כדין(@ה1,@20260302) and not השגה_על_פיצוי_כדין(@ה2,@20260303)
+define case2()
+  under "An objection within 60 days is accepted after eight silent months unless the director extended up to a year (2)" if השגת_הפיצוי_התקבלה_בשתיקה(@ה1,@20261103) and not השגת_הפיצוי_התקבלה_בשתיקה(@ה1,@20261102)
+define case3()
+  under "An objection within 60 days is accepted after eight silent months unless the director extended up to a year (3)" if השגת_הפיצוי_התקבלה_בשתיקה(@ה3,@20270303) and not השגת_הפיצוי_התקבלה_בשתיקה(@ה3,@20270302)
+define case4()
+  under "An appeal goes to the committee of the 2020 assistance law within 60 days of a decision that states the right to appeal" if הוועדה_רשאית_לדון_בערר(@ה5,@ועדה1,@20260302) and not הוועדה_רשאית_לדון_בערר(@ה4,@ועדה1,@20260303)

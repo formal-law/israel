@@ -1,0 +1,2 @@
+define case1()
+  under "A window postponed by 15 days runs 90 days from its new opening" if תביעה_כדין(@ת1,@20251029) and not תביעה_כדין(@ת2,@20251030) and not תביעה_כדין(@ת3,@20250730)

@@ -1,0 +1,2 @@
+define case1()
+  under "A small June business gets the tariff times the damage factor, a turnover of 120,000 takes no factor" if פיצוי_בסכום_קבוע(@ת1,@83280) and פיצוי_בסכום_קבוע(@ת2,@44000)

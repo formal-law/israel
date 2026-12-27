@@ -1,0 +1,139 @@
+{
+  "parts": [
+    "calendar",
+    "land",
+    "value",
+    "assess",
+    "objection",
+    "collect",
+    "dealings",
+    "general",
+    "track",
+    "amounts",
+    "claim",
+    "review",
+    "special",
+    "admin"
+  ],
+  "assemblies": {
+    "calendar": {
+      "books": [
+        "calendar.law"
+      ],
+      "record": "calendar.cases.law",
+      "contract": "calendar.contract"
+    },
+    "land": {
+      "books": [
+        "calendar.law",
+        "land.law"
+      ],
+      "record": "land.cases.law",
+      "contract": "land.contract"
+    },
+    "value": {
+      "books": [
+        "value-deps.law",
+        "value.law"
+      ],
+      "record": "value.cases.law",
+      "contract": "value.contract"
+    },
+    "assess": {
+      "books": [
+        "calendar.law",
+        "assess-deps.law",
+        "assess.law"
+      ],
+      "record": "assess.cases.law",
+      "contract": "assess.contract"
+    },
+    "objection": {
+      "books": [
+        "calendar.law",
+        "objection-deps.law",
+        "objection.law"
+      ],
+      "record": "objection.cases.law",
+      "contract": "objection.contract"
+    },
+    "collect": {
+      "books": [
+        "calendar.law",
+        "collect-deps.law",
+        "collect.law"
+      ],
+      "record": "collect.cases.law",
+      "contract": "collect.contract"
+    },
+    "dealings": {
+      "books": [
+        "calendar.law",
+        "dealings-deps.law",
+        "dealings.law"
+      ],
+      "record": "dealings.cases.law",
+      "contract": "dealings.contract"
+    },
+    "general": {
+      "books": [
+        "calendar.law",
+        "general.law"
+      ],
+      "record": "general.cases.law",
+      "contract": "general.contract"
+    },
+    "track": {
+      "books": [
+        "track-deps.law",
+        "track.law"
+      ],
+      "record": "track.cases.law",
+      "contract": "track.contract"
+    },
+    "amounts": {
+      "books": [
+        "amounts-deps.law",
+        "amounts.law"
+      ],
+      "record": "amounts.cases.law",
+      "contract": "amounts.contract"
+    },
+    "claim": {
+      "books": [
+        "calendar.law",
+        "claim-deps.law",
+        "claim.law"
+      ],
+      "record": "claim.cases.law",
+      "contract": "claim.contract"
+    },
+    "review": {
+      "books": [
+        "calendar.law",
+        "review-deps.law",
+        "review.law"
+      ],
+      "record": "review.cases.law",
+      "contract": "review.contract"
+    },
+    "special": {
+      "books": [
+        "calendar.law",
+        "special-deps.law",
+        "special.law"
+      ],
+      "record": "special.cases.law",
+      "contract": "special.contract"
+    },
+    "admin": {
+      "books": [
+        "calendar.law",
+        "admin-deps.law",
+        "admin.law"
+      ],
+      "record": "admin.cases.law",
+      "contract": "admin.contract"
+    }
+  }
+}

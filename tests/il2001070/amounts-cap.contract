@@ -1,0 +1,4 @@
+define case1()
+  under "Expenses stop at the ceiling, which grows by 0.3 percent of turnover above 100 million" if פיצוי_לפי_הוצאות(@ת1,@900000)
+define case2()
+  under "Expenses stop at the ceiling, which grows by 0.3 percent of turnover above 100 million (2)" if פיצוי_בסכום_קבוע(@ת2,@146910) and not פיצוי_לפי_הוצאות(@ת2,@110)

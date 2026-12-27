@@ -1,0 +1,8 @@
+define case1()
+  under "A sale needs a certificate that also covers instalments not yet due, a mortgage does not" if אסור_לרשום_את_הפעולה(@מכירה,@20260301) and not אסור_לרשום_את_הפעולה(@משכון,@20260301)
+define case2()
+  under "The certificate is not needed in a locality with 80 percent non-Jewish residents" if אסור_לרשום_את_הפעולה(@מכירה3,@20260301) and not אסור_לרשום_את_הפעולה(@מכירה2,@20260301)
+define case3()
+  under "The certificate is not needed in a locality with 80 percent non-Jewish residents (2)" if על_הרשם_לרשום_שעבוד(@גורן,@20260301) and not על_הרשם_לרשום_שעבוד(@גורן,@20260401)
+define case4()
+  under "A guarantee helps only for a sum under appeal" if אסור_לרשום_את_הפעולה(@מכירה,@20260401) and not אסור_לרשום_את_הפעולה(@מכירה4,@20260401)

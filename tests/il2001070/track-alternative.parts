@@ -1,0 +1,3 @@
+book il2001070.units/track-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2001070.units/track.law lexicon ../../../hereby/lexicons/he.txt
+record track-alternative.law lexicon ../../../hereby/lexicons/he.txt
