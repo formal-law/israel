@@ -1,0 +1,8 @@
+define case1()
+  under "Ninety days after a bank payment. The maintenance exception names one right" if איסור_העברה_שעבוד_ועיקול(@נכס,@חוב,@20240331,@2024033199) and not איסור_העברה_שעבוד_ועיקול(@נכס,@חוב,@20240401,@2024040100)
+define case2()
+  under "Ninety days after a bank payment. The maintenance exception names one right (2)" if not (איסור_העברה_שעבוד_ועיקול(@נכס,@מזונות,@20240331,@2024033199))
+define case3()
+  under "Ninety days after a bank payment. The maintenance exception names one right (3)" if נדרשת_החלטת_מנהל(@תיק,@2024071699) and קבלה_בהעדר_החלטה(@תיק,@2024071700)
+define case4()
+  under "Ninety days after a bank payment. The maintenance exception names one right (4)" if חייבים_לשלם_בתוספת_הצמדה_וריבית_מהגשה(@תיק,@2024071700) and not חייבים_לשלם_בתוספת_הצמדה_וריבית_מהגשה(@תיק,@2024071800)

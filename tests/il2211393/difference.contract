@@ -1,0 +1,6 @@
+define case1()
+  under "The higher rate needs a difference above 15,000 as well as more than half" if קנס_לגבייה_כמס(@רגיל,@3750) and not קנס_מוגדל(@רגיל)
+define case2()
+  under "The higher rate needs a difference above 15,000 as well as more than half (2)" if קנס_לגבייה_כמס(@מוגדל,@8000) and not קנס_לגבייה_כמס(@מוגדל,@5000)
+define case3()
+  under "The higher rate needs a difference above 15,000 as well as more than half (3)" if חסר_בתוספת_הצמדה_וריבית_מהגשה(@רגיל,@15000) and יתר_כולל_מקדמות(@מוגדל,@20000)

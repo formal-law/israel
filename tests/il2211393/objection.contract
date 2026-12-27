@@ -1,0 +1,6 @@
+define case1()
+  under "Objection, missing documents, and an appeal notice for a different taxpayer" if השגה_במועד(@ראשונה,@חן,@20240301) and על_העובד_המוסמך_להחליט(@ראשונה,@חן,@20241114)
+define case2()
+  under "Objection, missing documents, and an appeal notice for a different taxpayer (2)" if השגה_שהתקבלה_בשתיקה(@ראשונה,@חן,@20241115) and not השגה_שהתקבלה_בשתיקה(@ראשונה,@חן,@20241114)
+define case3()
+  under "Objection, missing documents, and an appeal notice for a different taxpayer (3)" if ערר_לוועדה_לפי_סעיף_עשרים_ואחד(@אחרת,@דן,@20241231) and not ערר_לוועדה_לפי_סעיף_עשרים_ואחד(@אחרת,@חן,@20241231)

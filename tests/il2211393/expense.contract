@@ -1,0 +1,8 @@
+define case1()
+  under "Expense route cannot fall below the top small-business bracket" if מקדם_הוצאות_במאה_אלפיות(@גדול,@7000) and הוצאות_קבועות(@גדול,@70)
+define case2()
+  under "Expense route cannot fall below the top small-business bracket (2)" if הוצאות_שכר_רגילות(@גדול,@1500) and חלק_שכר_מזכה(@גדול,@600)
+define case3()
+  under "Expense route cannot fall below the top small-business bracket (3)" if תקרת_הוצאות(@גדול,@600000) and פיצוי_לפי_הוצאות(@גדול,@2023113000,@11220)
+define case4()
+  under "Expense route cannot fall below the top small-business bracket (4)" if not (פיצוי_לפי_הוצאות(@גדול,@2023113000,@670) or פיצוי_לעסק_קטן(@גדול,@2023113000,@11220))
