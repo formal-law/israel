@@ -123,6 +123,7 @@ including where they differ from a provisional recommendation. These are languag
 | Authority to decide and the effective date | [Public and local administration](questions/authority.md) |
 | Service, accrual and payment conditions | [Work and earnings](questions/earnings.md) |
 | Commencement, transfer and authority to spend | [Institutional changes](questions/exceptions.md) |
+| Reporting and service under successive lists | [Notice across editions](questions/notice.md) |
 
 ## Three comparisons with the preceding rules
 
