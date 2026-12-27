@@ -12,9 +12,15 @@ The [consolidated source](https://he.wikisource.org/w/index.php?oldid=3098664) i
 
 ## Reading the checks
 
-The 13 split assemblies retain all 117 earlier contract checks. The new records ask 137 questions. The split receipt binds the exact ordered extracts and the complete concatenation. Integrated checks share the same persons, places, animals, providers and incidents across chapters. A chapter alone takes other chapters' findings as evidence. Unless a rule carries a date or elapsed interval, the incident fixes one assessment, duty, adjustment, application, order proceeding or transaction. Use a separate incident after a change in those facts. Undated compliance tests concern the specified completed period. The dated questions distinguish a live obligation from final compliance.
+The 13 split assemblies retain all 117 earlier contract checks. The new records ask 149 questions. The split receipt binds the exact ordered extracts and the complete concatenation. Integrated checks share the same persons, places, animals, providers and incidents across chapters. A chapter alone takes other chapters' findings as evidence. Unless a rule carries a date or elapsed interval, the incident fixes one assessment, duty, adjustment, application, order proceeding or transaction. Use a separate incident after a change in those facts. Undated compliance tests concern the specified completed period. The dated questions distinguish a live obligation from final compliance.
 
 Dates are Gregorian YYYYMMDD unless a field counts completed periods or records month and day within an annual file. Closed occurrence lists require a complete history for the matters tested. Open inputs leave missing qualifications, ordering and other evidence unresolved. An earlier completion qualifies only for the same subject. Use separate applications for repeated training or tests. Except for explicit sequencing inputs, day-level checks presume the recorded order of dependent acts and do not resolve collisions within one day. No reconstruction of outside regulations, index series, holiday adjustments or external penalties is attempted.
+
+### Certificate test dates
+
+In the earlier `eq03.cases.law` scenario the first center (`גוףראשוןשו`) had a successful test for the first animal (`חיהראשונהשו`) with no date. The active record now places that test on 31 December 2024 (`20241231`), the earlier comparison day, so the same center has already tested the dog when the training rule changes on 1 January 2025. This is a scenario assumption. The `eq03Issue` expectation requires a successful test by the issuing center on or before the decision day.
+
+A timing check exposed that §19ו1(ח) previously allowed a later test to establish an earlier issuance duty. [Certificate](certificate.facts) compares two centers testing the same dog on 30 and 31 December 2027. Both the duty to issue and the outstanding duty now require that center to have completed a successful test on or before the trigger date. A third center's undated success supplies no timely test under the closed date register. These checks assume a complete register of test dates in the period examined.
 
 ## Scope by assembly
 

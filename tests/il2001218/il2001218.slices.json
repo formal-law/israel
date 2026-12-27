@@ -1,6 +1,6 @@
 {
   "book": "../../../lawbook-israel/חוק-שוויון-זכויות-לאנשים-עם-מוגבלות/rules.law",
-  "rules": "1c21cfebc93327a1099bb1e74956999d1554562b32c1e6cb7e23af73ac64e9db",
+  "rules": "b67be183f11b6c407a392bc02aa50ce8f3db4abc7cc6d15c3ed69cae4ca0a11a",
   "spec": "317a9a5a98bb6f199339d91b29651bfb89b2fed2bd538ab650af8e1f930b8822",
   "files": {
     "eq01.law": "debee8bcf3562307b6e8670296f8020e7a91c664210c4a2e40df3d4162464b79",
@@ -9,8 +9,8 @@
     "eq02.law": "fffcdc059b4070a664f5d32d781f769205516353302e98e1da54afd527c42000",
     "eq02.cases.law": "f0de60b0d600e5e75838586c823c37eb48aac83028c0e25c32c94d26fcbfbef2",
     "eq02.contract": "6c1c4845bf07198b0cb8de7131f56625151c0a04b2d0c26f87989bda4a85d80e",
-    "eq03.law": "7c62b3f91d571f240cd560b23a7f24eb5e3b538ffbcb234c76d976ce0ee1ccff",
-    "eq03.cases.law": "78df3d5aaf71dec3ccfcea092595f3673790351cdf16eb47d13f77054eb9ace0",
+    "eq03.law": "245c7cd7c696402aabb57d1a343199dea16824dd4d9d4da9a544c97045c4f1d9",
+    "eq03.cases.law": "e201bfef71cbcc3504e824c7ab6864dc2cd4efebce345acf2deb485ccbfe7fc9",
     "eq03.contract": "cb99fe36c2589b7523c9c222eed9bfb03da5f8e71a46db18c4262eb6ea986fa0",
     "eq04.law": "0b1d23282db2c10c53717207c95b4c00714e63ae3cf6082209c196c6253b4cb9",
     "eq04.cases.law": "881d4d0bcdbe48a0ee690acf1876fe03783dbe38f70d28a01be7c917740235f3",
