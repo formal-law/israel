@@ -1,0 +1,12 @@
+# Written by tools/cases.py from calendar.facts. Change that file.
+סוג אירוע = אין
+סוג מספר_יום = 45351, 45715, 45716
+סוג שנה = 2024, 2025
+סוג תאריך = 20240229, 20250227, 20250228
+
+# לוח השנה
+כן מספרו_בלוח(20240229,45351)
+כן מספרו_בלוח(20250227,45715)
+כן מספרו_בלוח(20250228,45716)
+
+# A year has passed on the anniversary and not a day before

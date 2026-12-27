@@ -1,0 +1,264 @@
+{
+ "parts": [
+  "calendar",
+  "base",
+  "status",
+  "volunteers",
+  "admin",
+  "powers",
+  "response",
+  "equipment",
+  "teams",
+  "paid",
+  "safety",
+  "inspect",
+  "closure",
+  "investigate",
+  "debrief",
+  "offences",
+  "security",
+  "assets",
+  "payments",
+  "transition",
+  "general",
+  "guidelines",
+  "standards",
+  "amend",
+  "lapse"
+ ],
+ "assemblies": {
+  "calendar": {
+   "books": [
+    "calendar.law",
+    "base.law"
+   ],
+   "record": "calendar.cases.law",
+   "contract": "calendar.contract"
+  },
+  "base": {
+   "books": [
+    "calendar.law",
+    "base.law"
+   ],
+   "record": "base.cases.law",
+   "contract": "base.contract"
+  },
+  "status": {
+   "books": [
+    "calendar.law",
+    "base.law",
+    "status.law"
+   ],
+   "record": "status.cases.law",
+   "contract": "status.contract"
+  },
+  "volunteers": {
+   "books": [
+    "calendar.law",
+    "base.law",
+    "volunteers-deps.law",
+    "volunteers.law"
+   ],
+   "record": "volunteers.cases.law",
+   "contract": "volunteers.contract"
+  },
+  "admin": {
+   "books": [
+    "calendar.law",
+    "base.law",
+    "admin-deps.law",
+    "admin.law"
+   ],
+   "record": "admin.cases.law",
+   "contract": "admin.contract"
+  },
+  "powers": {
+   "books": [
+    "calendar.law",
+    "base.law",
+    "powers.law"
+   ],
+   "record": "powers.cases.law",
+   "contract": "powers.contract"
+  },
+  "response": {
+   "books": [
+    "calendar.law",
+    "base.law",
+    "response-deps.law",
+    "response.law"
+   ],
+   "record": "response.cases.law",
+   "contract": "response.contract"
+  },
+  "equipment": {
+   "books": [
+    "calendar.law",
+    "base.law",
+    "equipment-deps.law",
+    "equipment.law"
+   ],
+   "record": "equipment.cases.law",
+   "contract": "equipment.contract"
+  },
+  "teams": {
+   "books": [
+    "calendar.law",
+    "base.law",
+    "teams-deps.law",
+    "teams.law"
+   ],
+   "record": "teams.cases.law",
+   "contract": "teams.contract"
+  },
+  "paid": {
+   "books": [
+    "calendar.law",
+    "base.law",
+    "paid-deps.law",
+    "paid.law"
+   ],
+   "record": "paid.cases.law",
+   "contract": "paid.contract"
+  },
+  "safety": {
+   "books": [
+    "calendar.law",
+    "base.law",
+    "safety-deps.law",
+    "safety.law"
+   ],
+   "record": "safety.cases.law",
+   "contract": "safety.contract"
+  },
+  "inspect": {
+   "books": [
+    "calendar.law",
+    "base.law",
+    "inspect-deps.law",
+    "inspect.law"
+   ],
+   "record": "inspect.cases.law",
+   "contract": "inspect.contract"
+  },
+  "closure": {
+   "books": [
+    "calendar.law",
+    "base.law",
+    "closure-deps.law",
+    "closure.law"
+   ],
+   "record": "closure.cases.law",
+   "contract": "closure.contract"
+  },
+  "investigate": {
+   "books": [
+    "calendar.law",
+    "base.law",
+    "investigate-deps.law",
+    "investigate.law"
+   ],
+   "record": "investigate.cases.law",
+   "contract": "investigate.contract"
+  },
+  "debrief": {
+   "books": [
+    "calendar.law",
+    "base.law",
+    "debrief.law"
+   ],
+   "record": "debrief.cases.law",
+   "contract": "debrief.contract"
+  },
+  "offences": {
+   "books": [
+    "calendar.law",
+    "base.law",
+    "offences.law"
+   ],
+   "record": "offences.cases.law",
+   "contract": "offences.contract"
+  },
+  "security": {
+   "books": [
+    "calendar.law",
+    "base.law",
+    "security.law"
+   ],
+   "record": "security.cases.law",
+   "contract": "security.contract"
+  },
+  "assets": {
+   "books": [
+    "calendar.law",
+    "base.law",
+    "assets.law"
+   ],
+   "record": "assets.cases.law",
+   "contract": "assets.contract"
+  },
+  "payments": {
+   "books": [
+    "calendar.law",
+    "base.law",
+    "payments.law"
+   ],
+   "record": "payments.cases.law",
+   "contract": "payments.contract"
+  },
+  "transition": {
+   "books": [
+    "calendar.law",
+    "base.law",
+    "transition.law"
+   ],
+   "record": "transition.cases.law",
+   "contract": "transition.contract"
+  },
+  "general": {
+   "books": [
+    "calendar.law",
+    "base.law",
+    "general.law"
+   ],
+   "record": "general.cases.law",
+   "contract": "general.contract"
+  },
+  "guidelines": {
+   "books": [
+    "calendar.law",
+    "base.law",
+    "guidelines.law"
+   ],
+   "record": "guidelines.cases.law",
+   "contract": "guidelines.contract"
+  },
+  "standards": {
+   "books": [
+    "calendar.law",
+    "base.law",
+    "standards.law"
+   ],
+   "record": "standards.cases.law",
+   "contract": "standards.contract"
+  },
+  "amend": {
+   "books": [
+    "calendar.law",
+    "base.law",
+    "amend.law"
+   ],
+   "record": "amend.cases.law",
+   "contract": "amend.contract"
+  },
+  "lapse": {
+   "books": [
+    "calendar.law",
+    "base.law",
+    "lapse.law"
+   ],
+   "record": "lapse.cases.law",
+   "contract": "lapse.contract"
+  }
+ }
+}

@@ -1,0 +1,6 @@
+define case1()
+  under "Attachment is limited to support and state loans, up to half of the benefit" if עיקול_מותר(@מזונות) and not עיקול_מותר(@ספק)
+define case2()
+  under "The authority's decision may be challenged for sixty days, with thirty more by extension" if רשאי_להשיג(@החלטה1,@ערר_לוועדת_עררים,@20240430) and not רשאי_להשיג(@החלטה1,@ערר_לוועדת_עררים,@20240501)
+define case3()
+  under "The authority's decision may be challenged for sixty days, with thirty more by extension (2)" if רשאי_להשיג(@החלטה2,@ערר_לוועדת_עררים,@20240530) and not רשאי_להשיג(@החלטה2,@ערר_לוועדת_עררים,@20240531)

@@ -1,0 +1,5 @@
+# slice il2000568.slices.json calendar
+## A year has passed on the anniversary and not a day before
+סוג תאריך = 20240229, 20250227, 20250228
+? yes: חלפו_חודשים(@12,@20240229,@20250228)
+? no: חלפו_חודשים(@12,@20240229,@20250227)

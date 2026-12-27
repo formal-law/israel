@@ -1,0 +1,4 @@
+define case1()
+  under "A year has passed on the anniversary and not a day before" if חלפו_חודשים(@12,@20240229,@20250228)
+define case2()
+  under "A year has passed on the anniversary and not a day before (2)" if not (חלפו_חודשים(@12,@20240229,@20250227))

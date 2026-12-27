@@ -1,0 +1,5 @@
+book il2000568.units/calendar.law lexicon ../../../hereby/lexicons/he.txt
+book il2000568.units/base.law lexicon ../../../hereby/lexicons/he.txt
+book il2000568.units/safety-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000568.units/safety.law lexicon ../../../hereby/lexicons/he.txt
+record orders.law lexicon ../../../hereby/lexicons/he.txt

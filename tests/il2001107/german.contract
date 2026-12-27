@@ -1,0 +1,6 @@
+define case1()
+  under "German compensation ends the periodic benefits, but a lump sum only for the past" if not (זכאי_לתגמולים(@דן,@20130101))
+define case2()
+  under "German compensation ends the periodic benefits, but a lump sum only for the past (2)" if across some record (זכאי_להפרש_מפיצוי(@דן,@20130101)) and across some record (not (זכאי_להפרש_מפיצוי(@דן,@20130101)))
+define case3()
+  under "German compensation ends the periodic benefits, but a lump sum only for the past (3)" if זכאי_לתגמולים(@רות,@20130101) and not זכאי_לתגמולים(@רות,@20121231)

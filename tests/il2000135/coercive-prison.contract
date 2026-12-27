@@ -1,0 +1,8 @@
+define case1()
+  under "Coercive imprisonment lasts five years, and up to ten when extended" if מאסר_כפייה_מותר(@פסק1,@אבי,@20310228)
+define case2()
+  under "Coercive imprisonment lasts five years, and up to ten when extended (2)" if across some record (מאסר_כפייה_מותר(@פסק1,@אבי,@20310301)) and across some record (not (מאסר_כפייה_מותר(@פסק1,@אבי,@20310301)))
+define case3()
+  under "Coercive imprisonment lasts five years, and up to ten when extended (3)" if מאסר_כפייה_מותר(@פסק1,@אבי,@20360229) or not ההארכה_דרושה_לקיום(@פסק1)
+define case4()
+  under "Coercive imprisonment lasts five years, and up to ten when extended (4)" if not (מאסר_כפייה_מותר(@פסק1,@אבי,@20360301))

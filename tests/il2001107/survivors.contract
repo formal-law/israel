@@ -1,0 +1,8 @@
+define case1()
+  under "A spouse receives the full benefit for 36 months from the end of the month of death" if זכאי_כשאיר(@רות,@דן,@תגמול_הנכה,@20230131)
+define case2()
+  under "A spouse receives the full benefit for 36 months from the end of the month of death (2)" if זכאי_כשאיר(@רות,@דן,@קצבה_חודשית_קבועה,@20230201) and not זכאי_כשאיר(@רות,@דן,@תגמול_הנכה,@20230201)
+define case3()
+  under "A spouse receives the full benefit for 36 months from the end of the month of death (3)" if not (זכאי_כשאיר(@רות,@דן,@קצבה_חודשית_קבועה,@20230301))
+define case4()
+  under "A spouse receives the full benefit for 36 months from the end of the month of death (4)" if זכאי_כשאיר(@בת,@גד,@תגמול_הנכה,@20210131) and not זכאי_כשאיר(@בת,@גד,@תגמול_הנכה,@20210201)
