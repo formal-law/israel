@@ -1,0 +1,8 @@
+define case1()
+  under "3 additional 90 days permitted" if הארכה(@ראשונה,@בטחון_פנים,@20180502,@20180928) and not הארכה(@ראשונה,@בטחון_פנים,@20180502,@20180929)
+define case2()
+  under "3 independent extension and obligation" if מועד_רגיל(@ראשונה,@20180630) and נותר_להגיש(@ראשונה,@20180928) and not הפרה(@ראשונה,@20180928) and הפרה(@ראשונה,@20180929)
+define case3()
+  under "4 reminder one day too late even for extended date" if not (הודעה_שישים_מראש(@ראשונה))
+define case4()
+  under "3 leap day anniversary" if שש_שנים(@20200229,@20260228) and not לפני_שש(@20200229,@20260228)

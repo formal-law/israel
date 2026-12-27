@@ -1,0 +1,8 @@
+define case1()
+  under "Failed negotiations on days 60 and 61, a second request after three months" if not בוררות(@פשר,@20110302) and בוררות(@פשר,@20110303)
+define case2()
+  under "Failed negotiations on days 60 and 61, a second request after three months (2)" if not (מינוי_משלים_בידי_מזכיר_בית_הדין(@פשר,@20110603))
+define case3()
+  under "Failed negotiations on days 60 and 61, a second request after three months (3)" if מינוי_משלים_בידי_מזכיר_בית_הדין(@פשר,@20110604)
+define case4()
+  under "Failed negotiations on days 60 and 61, a second request after three months (4)" if not (מינוי_משלים_בידי_מזכיר_בית_הדין(@פשר,@20110605))

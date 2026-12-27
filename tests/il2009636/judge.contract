@@ -1,0 +1,8 @@
+define case1()
+  under "19 appointment and severance are different events" if הודעת_משאבים_בקליטה(@שיפוט,@20190401) and not נותר_להגיש(@גילוי,@20190401) and נותר_להגיש(@גילוי,@20190422)
+define case2()
+  under "19 court supervisor" if not (נותר_להגיש(@גילוי,@20190423))
+define case3()
+  under "14 Qadi appointment starts the period immediately" if נותר_להגיש(@מינוי,@20190401) and not תשעים_מסיום_ניתוק_כספי(@שרעי)
+define case4()
+  under "3 a different appointee cannot erase the old duty" if תשעים_מסיום(@גזברות)
