@@ -142,6 +142,7 @@ including where they differ from a provisional recommendation. These are languag
 | Changing guarantors and import restrictions | [Vehicle licensing](questions/motors.md) |
 | Evidence, liability and entitlement | [Individual rights and tax](questions/accounts.md) |
 | Service and eligibility conditions | [Families and education](questions/dependants.md) |
+| Conditions on authority and payments | [Transport and transactions](questions/coverage.md) |
 
 ## Three comparisons with the preceding rules
 
