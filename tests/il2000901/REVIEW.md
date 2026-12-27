@@ -1,43 +1,44 @@
-Expected. Exact personal-use quantity does not trigger the presumption. At 16 the outsider school penalty applies. A licence for another actor cannot excuse production. Transit by mail excludes the transit inspection route. An administrative shutdown needs both breach and linked danger, judicial relief may follow either. The correct joint ministers change in November 2023. Unproved approvals remain open.
+# Dangerous Drugs Ordinance, new version, 1973
 
-[Revision](https://he.wikisource.org/w/index.php?oldid=2987323) adapted under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [Official](https://fs.knesset.gov.il/25/law/25_lsr_3506195.pdf), [issue 3104](https://olaw.org.il/laws/law-3104.pdf), [issue 2770](https://olaw.org.il/laws/law-2770.pdf).
-Gazette pages checked: 3104 p.62 §§7–9 and passage 6 November 2023 by browser extraction and print text. §8 alone affects this ordinance. 2770 pp.129–130 §25ז(ז)(2)–(3) from print extraction restores facts, duration and restrictions in place of the mirror’s duplicated inspection clauses.
-Earlier historical publications still to reconstruct
-[{"LawTypeID": 6002, "LawID": 2002282, "bindings": [{"id": 48069, "role": "החוק המקורי", "page": "526"}], "date": "1973-07-10", "series": 6072, "issue": "27", "page": "526", "urls": ["https://fs.knesset.gov.il/7/law/7_lsr_vn_525756.PDF", "https://fs.knesset.gov.il/7/SecondaryLaw/7_scl_ei_546714.pdf"]}, {"LawTypeID": 6000, "LawID": 2145108, "bindings": [{"id": 65646, "role": "מתקן", "page": "124"}], "date": "2020-10-12", "series": 370, "issue": "8816", "page": "124", "urls": []}]
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-First reading of 2023 wording. Later [11879](https://olaw.org.il/takanot/takanot-11879.pdf) pp.1819–1820 and [11896](https://olaw.org.il/takanot/takanot-11896.pdf) p.1876 were checked by print extraction and applied separately under corrections/il2000901 by date. Schedule I here reverses the seven additions and chemical-group expansion. No former criminal liability is inferred from current wording. The comparison before §8 concerns only the immediately preceding ministerial assignment. New version commencement is 90 days from July 10, 1973.
+## Sources
 
-One proceeding denotes a specific transaction, alleged offence or application. A material denotes the actual lot. Chemical classification, omitted preparations, derivative analysis, professional authorizations, evidence quality, statutory discretion, valuations and elapsed periods remain open. Schedule II quantities are milligrams with designated net basis, except LSD in trade units. Sanction maxima are alternatives, not imposed sentences. Historical repeals 29 and 30 carry descriptive captions. First reading covers principal effects and groups subsidiary details including posting, review and forfeiture procedure.
-17 verified contracts. Inclusive cannabis threshold mutation failed exact.
+- The text is adapted from [Hebrew Wikisource, version 2987323](https://he.wikisource.org/w/index.php?oldid=2987323) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- 2023 edition: [Sefer HaChukim 3104](https://olaw.org.il/laws/law-3104.pdf), page 62, §8 ([official PDF](https://fs.knesset.gov.il/25/law/25_lsr_3506195.pdf)). It changes only the second minister in §36ח(ב).
+- §25ז(ז)(2)–(3) follows [Sefer HaChukim 2770](https://olaw.org.il/laws/law-2770.pdf), pages 129–130, instead of the mirror's repeated inspection clauses.
+- June 2025 editions: [Kovetz HaTakanot 11879](https://olaw.org.il/takanot/takanot-11879.pdf), pages 1819–1820 (seven new items, wider chemical groups), and the correction of one word in [11896](https://olaw.org.il/takanot/takanot-11896.pdf), page 1876.
+- Gaps: the original text of 10 July 1973 (series 6072, issue 27, page 526) and the amendment of 12 October 2020 (series 370, issue 8816, page 124) are not reconstructed, nor are other earlier versions. There is no conclusion on acts before 8 October 1973, and the start of later penalty amendments is not modelled.
 
-## 2025-06-08-11879-1819
+## How to supply records
 
-Expected. Exact personal-use quantity does not trigger the presumption. At 16 the outsider school penalty applies. A licence for another actor cannot excuse production. Transit by mail excludes the transit inspection route. An administrative shutdown needs both breach and linked danger, judicial relief may follow either. The correct joint ministers change in November 2023. Unproved approvals remain open.
+- Dates are YYYYMMDD. One act (`מעשה`) is one operation on one day. Possession and use are two acts.
+- Closed lists are complete: what is missing did not happen. Licences, permits and proofs that the law puts on the accused or a claimant are recorded only when shown (§31(1)).
+- Evaluations such as purpose, danger, urgency and reasonable suspicion are open.
+- A lot (`חומר`) contains active components. The expert's identification supplies the schedule part, the relation to the item and any exclusion. An unidentified component stays open.
+- Amounts under the second schedule are milligrams, or trade units for LSD. Doses are micrograms and concentrations are thousandths of a percent.
+- Give birth dates for minors, schools and a trafficker's children.
+- Two records named after the earlier editions test them. They have no `.facts` file because `cases.py` reads only the latest rules.
 
-[Revision](https://he.wikisource.org/w/index.php?oldid=2987323) adapted under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [Official](https://fs.knesset.gov.il/25/law/25_lsr_3506195.pdf), [issue 3104](https://olaw.org.il/laws/law-3104.pdf), [issue 2770](https://olaw.org.il/laws/law-2770.pdf).
-Gazette pages checked: 3104 p.62 §§7–9 and passage 6 November 2023 by browser extraction and print text. §8 alone affects this ordinance. 2770 pp.129–130 §25ז(ז)(2)–(3) from print extraction restores facts, duration and restrictions in place of the mirror’s duplicated inspection clauses.
-Earlier historical publications still to reconstruct
-[{"LawTypeID": 6002, "LawID": 2002282, "bindings": [{"id": 48069, "role": "החוק המקורי", "page": "526"}], "date": "1973-07-10", "series": 6072, "issue": "27", "page": "526", "urls": ["https://fs.knesset.gov.il/7/law/7_lsr_vn_525756.PDF", "https://fs.knesset.gov.il/7/SecondaryLaw/7_scl_ei_546714.pdf"]}, {"LawTypeID": 6000, "LawID": 2145108, "bindings": [{"id": 65646, "role": "מתקן", "page": "124"}], "date": "2020-10-12", "series": 370, "issue": "8816", "page": "124", "urls": []}]
+## Reading by section
 
-First reading of 2023 wording. Later [11879](https://olaw.org.il/takanot/takanot-11879.pdf) pp.1819–1820 and [11896](https://olaw.org.il/takanot/takanot-11896.pdf) p.1876 were checked by print extraction and applied separately under corrections/il2000901 by date. Schedule I here reverses the seven additions and chemical-group expansion. No former criminal liability is inferred from current wording. The comparison before §8 concerns only the immediately preceding ministerial assignment. New version commencement is 90 days from July 10, 1973.
+- **§1, schedules.** Isomers, esters and ethers count in every division except the first of part A. Derivatives count only where the item says so and by a listed group. Only the 2025 additions are listed one by one, from 8 June 2025.
+- **§§2–5, 13–20.** A permit needs every listed detail, the right person, goods and day. The 1971 convention replaces that of 1961 for the divisions the schedule names. Only the customs director licenses removal, while an authorized clerk may demand permits.
+- **§§6–12.** One lot unlawfully held is enough. The permission in §11 covers part B only. §12 covers both parts.
+- **§§25א–25ד.** The way to a licence opens by a recommendation, a timely notice that none is needed, or the committee's route. A negative recommendation also opens it, since the decision is the manager's.
+- **§§25ה–25יב.** Cancellation takes effect on delivery to the licence holder. The commander's order is cut off on day 30. A request made in time adds seven days, until the court decides.
+- **§§25יג, 34.** Failure to supervise is concluded only where a breach occurred.
+- **§§26–28.** Obstruction requires a lawful inspection.
+- **§§31–33.** Proof of ignorance removes liability for drug offences. Other mental elements, attempt, parties and the fine amounts belong to the Penal Law and are supplied.
+- **§§35–36י.** Property only intended for an offence can be forfeited after conviction, not in the civil route. The condition of a copy and an opportunity to answer covers drugs, not utensils.
+- **§§37–38.** The two-year disqualification follows only repeated offences under the end of §7(ג).
 
-One proceeding denotes a specific transaction, alleged offence or application. A material denotes the actual lot. Chemical classification, omitted preparations, derivative analysis, professional authorizations, evidence quality, statutory discretion, valuations and elapsed periods remain open. Schedule II quantities are milligrams with designated net basis, except LSD in trade units. Sanction maxima are alternatives, not imposed sentences. Historical repeals 29 and 30 carry descriptive captions. First reading covers principal effects and groups subsidiary details including posting, review and forfeiture procedure.
-17 verified contracts. Inclusive cannabis threshold mutation failed exact.
+Left out: committee observers, invitations and procedure (§25ד(ב), (ו), (ח)), notice and secret reasons of the confidentiality decision (§25י(ג), (ז)), and the topics of regulations in §§36ט and 39(1)–(3), (5).
 
-This copy applies changes through 2025-06-08. Gazette pages checked: KT 11879 pp.1819–1820 §1 and KT 11896 p.1876 correction, printed extractions. Notice signed May 27. Unsigned erratum dated by publication. Two additional tests distinguish notice and correction periods. The synthetic lot is used independently for the classification test.
+## Questions for review
 
-## 2025-06-16-11896-1876
-
-Expected. Exact personal-use quantity does not trigger the presumption. At 16 the outsider school penalty applies. A licence for another actor cannot excuse production. Transit by mail excludes the transit inspection route. An administrative shutdown needs both breach and linked danger, judicial relief may follow either. The correct joint ministers change in November 2023. Unproved approvals remain open.
-
-[Revision](https://he.wikisource.org/w/index.php?oldid=2987323) adapted under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [Official](https://fs.knesset.gov.il/25/law/25_lsr_3506195.pdf), [issue 3104](https://olaw.org.il/laws/law-3104.pdf), [issue 2770](https://olaw.org.il/laws/law-2770.pdf).
-Gazette pages checked: 3104 p.62 §§7–9 and passage 6 November 2023 by browser extraction and print text. §8 alone affects this ordinance. 2770 pp.129–130 §25ז(ז)(2)–(3) from print extraction restores facts, duration and restrictions in place of the mirror’s duplicated inspection clauses.
-Earlier historical publications still to reconstruct
-[{"LawTypeID": 6002, "LawID": 2002282, "bindings": [{"id": 48069, "role": "החוק המקורי", "page": "526"}], "date": "1973-07-10", "series": 6072, "issue": "27", "page": "526", "urls": ["https://fs.knesset.gov.il/7/law/7_lsr_vn_525756.PDF", "https://fs.knesset.gov.il/7/SecondaryLaw/7_scl_ei_546714.pdf"]}, {"LawTypeID": 6000, "LawID": 2145108, "bindings": [{"id": 65646, "role": "מתקן", "page": "124"}], "date": "2020-10-12", "series": 370, "issue": "8816", "page": "124", "urls": []}]
-
-First reading of 2023 wording. Later [11879](https://olaw.org.il/takanot/takanot-11879.pdf) pp.1819–1820 and [11896](https://olaw.org.il/takanot/takanot-11896.pdf) p.1876 were checked by print extraction and applied separately under corrections/il2000901 by date. Schedule I here reverses the seven additions and chemical-group expansion. No former criminal liability is inferred from current wording. The comparison before §8 concerns only the immediately preceding ministerial assignment. New version commencement is 90 days from July 10, 1973.
-
-One proceeding denotes a specific transaction, alleged offence or application. A material denotes the actual lot. Chemical classification, omitted preparations, derivative analysis, professional authorizations, evidence quality, statutory discretion, valuations and elapsed periods remain open. Schedule II quantities are milligrams with designated net basis, except LSD in trade units. Sanction maxima are alternatives, not imposed sentences. Historical repeals 29 and 30 carry descriptive captions. First reading covers principal effects and groups subsidiary details including posting, review and forfeiture procedure.
-17 verified contracts. Inclusive cannabis threshold mutation failed exact.
-
-This copy applies changes through 2025-06-16. Gazette pages checked: KT 11879 pp.1819–1820 §1 and KT 11896 p.1876 correction, printed extractions. Notice signed May 27. Unsigned erratum dated by publication. Two additional tests distinguish notice and correction periods. The synthetic lot is used independently for the classification test.
+1. **§25ג(א).** The officer recommends against an applicant. May the manager still grant the licence? The draft says yes. The other reading requires a finding of no objection. `cannabis-advice.facts` records only that a recommendation was delivered, not what it says.
+2. **§36ו(ב).** An order is given before proceedings, and a civil forfeiture request follows ten days later without an indictment. Does the order lapse after ninety days? The draft follows the words and says yes. See `civil-forfeiture.facts`.
+3. **§31(3).** A person holds two lots of cannabis, of 15 grams and one gram, at once. The draft adds them and presumes that the possession was not for personal use. The other reading weighs each lot. See `possession.facts`.
+4. **First schedule, June 2025.** Between 8 and 16 June the list printed a misspelt name for methylenedioxy. Was a derivative by that group a drug then? The latest edition says yes, reading the correction back. The 8 June edition leaves it open. See `additions.facts` and `2025-06-08-11879-1819.law`.
+5. **§25ז(ח), 25יב(א).** A licence holder who has not been served breaks a stop order. The draft finds no offence before service. The text does not say so. See `stop-orders.facts`.
