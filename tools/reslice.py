@@ -44,8 +44,9 @@ def blocks(text):
 
 
 def used(lines):
-    """Identifiers outside labels."""
-    return set(WORD.findall(re.sub(r'"(?:[^"]|"")*"', " ", " ".join(lines))))
+    """Identifiers outside labels and comment lines."""
+    rules = " ".join(line for line in " ".join(lines).splitlines() if not line.lstrip().startswith("#"))
+    return set(WORD.findall(re.sub(r'"(?:[^"]|"")*"', " ", rules)))
 
 
 def extract(rules, own, before):
