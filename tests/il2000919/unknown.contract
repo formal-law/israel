@@ -1,0 +1,8 @@
+define case1()
+  under "No measurements have been supplied" if across some record (חכירה_חקלאית_ארוכה(@מערב)) and across some record (not (חכירה_חקלאית_ארוכה(@מערב)))
+define case2()
+  under "No measurements have been supplied (2)" if across some record (החזקה_חקלאית_ממושכת(@דן,@מערב)) and across some record (not (החזקה_חקלאית_ממושכת(@דן,@מערב)))
+define case3()
+  under "No measurements have been supplied (3)" if across some record (זכאות_כספית(@דן,@מערב)) and across some record (not (זכאות_כספית(@דן,@מערב)))
+define case4()
+  under "No measurements have been supplied (4)" if across some record (קבוצת_רכישה_מספקת(@שדה)) and across some record (not (קבוצת_רכישה_מספקת(@שדה)))

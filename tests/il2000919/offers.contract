@@ -1,0 +1,8 @@
+define case1()
+  under "The same parcel has two offers and two challengers" if השגה_במועד(@יעל,@שדה,@א,@20250401) and not השגה_במועד(@יעל,@שדה,@א,@20250402)
+define case2()
+  under "The same parcel has two offers and two challengers (2)" if השגה_במועד(@גל,@שדה,@ב,@20250402) and not השגה_במועד(@גל,@שדה,@א,@20250402)
+define case3()
+  under "The same parcel has two offers and two challengers (3)" if ועדה_בלבד(@שדה,@20250331) and not השגה_במועד(@גל,@שדה,@ב,@20250331)
+define case4()
+  under "The same parcel has two offers and two challengers (4)" if not (השגה_במועד(@יעל,@שדה,@א,@20250331))

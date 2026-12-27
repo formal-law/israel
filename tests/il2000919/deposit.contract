@@ -1,0 +1,8 @@
+define case1()
+  under "A later vesting declaration can reach back only to possession" if מועד_הקניה(@שדה,@20240301,@20240131) and not מועד_הקניה(@שדה,@20240301,@20240130)
+define case2()
+  under "A later vesting declaration can reach back only to possession (2)" if תביעת_פיקדון(@יעל,@א,@20250228) and not תביעת_פיקדון(@יעל,@א,@20250301)
+define case3()
+  under "A later vesting declaration can reach back only to possession (3)" if תביעת_פיקדון(@יעל,@א,@20270228) and not תביעת_פיקדון(@יעל,@א,@20270301)
+define case4()
+  under "A later vesting declaration can reach back only to possession (4)" if תקרת_דמי_חכירה_שנתיים(@100,@8,@6) and not תקרת_דמי_חכירה_שנתיים(@100,@8,@8)
