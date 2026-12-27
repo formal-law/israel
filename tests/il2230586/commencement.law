@@ -1,0 +1,18 @@
+# Written by tools/cases.py from commencement.facts. Change that file.
+סוג אדם = אין
+סוג גוף = אין
+סוג דוח = אין
+סוג הסדר = אין
+סוג חשבונית = אין
+סוג עילה = אין
+סוג שינוי_מבנה = אין
+סוג שכר = אין
+סוג שנה = 2023, 2024, 2025, 2026, 2027
+סוג שקל = 0
+סוג תאריך = 20250327, 20250501, 20250731, 20250801, 20250831, 20250901, 20251231, 20260101, 20260327, 20260328
+סוג תשלום = אין
+
+# Chapter A waits for the regulations. The other amendments start on their own dates
+כן נכנסו_לתוקף_תקנות_הזדהות(20250831)
+
+# The corrected section 6 also adds 2024 to the benefit period
