@@ -136,6 +136,9 @@ including where they differ from a provisional recommendation. These are languag
 | Scope, conditions and enforcement | [Land use and conduct](questions/restrictions.md) |
 | Authority, interval limits and redemption | [Joint investment trusts](questions/investment.md) |
 | Scope of entitlements and charges | [Rights and taxation](questions/reach.md) |
+| Service conditions and the amount payable | [Employment and payment](questions/payment.md) |
+| Terms of office and limits on decisions | [Central and local government](questions/administration.md) |
+| The scope of authority and its exceptions | [Institutions and territory](questions/boundaries.md) |
 
 ## Three comparisons with the preceding rules
 
