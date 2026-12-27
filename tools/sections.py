@@ -5,6 +5,25 @@ from history import require
 
 CALENDAR = Path(__file__).with_name("calendar.law").read_text().splitlines()
 
+def calendar_tokens(heading, clause):
+    """Preserve the signature and expression, ignoring spacing and the citation."""
+    code = re.sub(r'^\s*לפי "[^"]+"', '', clause)
+    return tuple(re.findall(r'\w+|[^\w\s]', heading + ' ' + code))
+
+
+# Some books include only part of the shared calendar, with a local citation.
+# Match the implementation, never the name or the absence of a section number.
+CALENDAR_RULES = {calendar_tokens(line, CALENDAR[i+1]) for i, line in enumerate(CALENDAR)
+                  if line.startswith('הגדרה ')}
+
+
+def calendar_rule(lines, row, relation):
+    i = row['line'] - 1
+    return (not relation.get('coverage') and len(relation['clauses']) == 1
+            and i+1 < len(lines) and lines[i+1].lstrip().startswith('לפי "')
+            and calendar_tokens(lines[i], lines[i+1]) in CALENDAR_RULES)
+
+
 # Stable addresses survive replay, renumbering of the catalogue and later insertions.
 TITLES = {
     "חוק-החזקת-תעודת-זהות-והצגתה": ("identity", "Carrying and Presenting Identification", "public"),

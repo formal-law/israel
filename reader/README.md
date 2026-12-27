@@ -12,6 +12,7 @@ With the sibling engine, reader, register tools and legislative checkout availab
 (cd ../hereby && lake build law)
 python3 -B tools/publish.py ../dist/reading
 python3 -B tools/test_terms.py
+node check-conventions.mjs ../dist/reading
 node check-reader.mjs ../dist/reading
 node check-planned.mjs ../dist/reading
 ```
@@ -271,3 +272,9 @@ reference to the Minister of Justice. Select the minister in the rule
 `il2000283` declares the unit of תעריף as money per duration. The reader
 uses declarations supplied by Hereby. It assigns no default legal force,
 date convention or conversion rate to those labels.
+
+## Timed claims and shared calculations
+
+The live vocabulary includes `conventions.js` for declarations that name a person, event or other participant and a time. Each phrase binds the arguments in the declaration. The older single-case forms under `examples/` apply to the frozen examples only. With the production register, `node check-conventions.mjs SITE_ROOT` checks both signs of the citizenship predicate and the wording of a day count.
+
+The publisher marks a calculation with `library: "calendar"` when the definition and its one clause match the shared calendar, including the argument order and comparison. Some publications use a local source label on an otherwise identical operation. The public reader can therefore leave the calculation in Code while reading its uses as elapsed days or months. The clause labels, source lines and executable rules are unchanged.

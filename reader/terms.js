@@ -1,3 +1,4 @@
+import {conventions,calendarWords} from './conventions.js';
 import {hebrewTerms} from './hebrew-terms.js';
 import {composeVocabulary,statements} from './vocabulary.js';
 import {assertions} from './assertions.js';
@@ -54,6 +55,66 @@ const common={
 // Similar spelling in another book or another segment has no effect.
 const segments=names=>names.split(' ').map(id=>id+'_');
 const terms = {
+  // Local senses are scoped to their book. In particular the person
+  // and the instant of a status must remain visible in both alternatives.
+  nation:{frames:{
+    'אדם,אירוע,מועד':{words:{
+      עילת_הגנה:{pattern:'יש עילה להגן על {1:definite} בעקבות {2:definite} {3:at}'},
+      חובת_המדינה_לשקוד_על_הבטחת_שלומו:{
+        pattern:'על המדינה לשקוד {3:ב} על הבטחת שלומו של {1:definite} בעקבות {2:definite}'}
+    }},
+    'אדם,אירוע':{words:{
+      בשל_יהדותו:{pattern:'{2:definite} נבע מיהדותו של {1:definite}'},
+      בשל_אזרחותו:{pattern:'{2:definite} נבע מאזרחותו של {1:definite}'}
+    }},
+    'מועד':{words:{
+      המדינה_פתוחה_לעלייה_יהודית:{pattern:'{1:ב} המדינה פתוחה לעלייה יהודית'},
+      המדינה_פתוחה_לקיבוץ_גלויות:{pattern:'{1:ב} המדינה פתוחה לקיבוץ גלויות'},
+      עברית_שפת_המדינה:{pattern:'{1:ב} עברית היא שפת המדינה'},
+      מעמד_מיוחד_לערבית:{pattern:'{1:ב} לשפה הערבית מעמד מיוחד'},
+      התקווה_המנון_המדינה:{pattern:'{1:ב} ״התקווה״ היא המנון המדינה'},
+      שם_המדינה_ישראל:{pattern:'{1:ב} שם המדינה הוא ״ישראל״'},
+      ישראל_מדינת_הלאום_של_העם_היהודי:{pattern:'{1:ב} ישראל היא מדינת הלאום של העם היהודי'},
+      ירושלים_השלמה_והמאוחדת_בירת_ישראל:{pattern:'{1:ב} ירושלים השלמה והמאוחדת היא בירת ישראל'}
+    }}
+  }},
+  return:{frames:{
+    'אדם,מועד':{words:{
+      זיקת_עקירה:{pattern:'{1:ל} יש זיקה לעקירה {2:at}'},
+      פליט_מכוח_עצמו:{pattern:'{1:definite} נחשב לפליט מכוח עצמו {2:at}'},
+      פליט:{pattern:'{1:definite} נחשב לפליט {2:ב}'},
+      חל_חוק_השבות:{pattern:'חוק השבות חל {1:על} {2:ב}',negativePattern:'חוק השבות אינו חל {1:על} {2:ב}'},
+      יצא_מגבולות_ישראל:{pattern:'{1:definite} יצא מגבולות ישראל {2:ב}'},
+      היציאה_בעטיה_של_מלחמה:{pattern:'יציאתו של {1:definite} {2:ב} הייתה בעטיה של מלחמה'}
+    }},
+    אדם:{words:{עקור_1967:{classNoun:'עקור משנת 1967'},פליט_1948:{classNoun:'פליט משנת 1948'}}}
+  }},
+  il2000037:{frames:{
+    'כנסת,מניין':{words:{
+      בית_הנבחרים_בירושלים:{fields:{מ:'מספר חברי הכנסת'},pattern:'הכלל בדבר מושב {1:definite} בירושלים ובדבר {2} חל'}
+    }},
+    כנסת:{words:{נבחרה:{pattern:'{1:definite} נבחרה'}}},
+    בחירות:{words:{
+      שיטת_בחירה:{pattern:'{1:definite} עומדות בדרישות שיטת הבחירה'},
+      כללית_ארצית_וישירה:{pattern:'{1:definite} כלליות ארציות וישירות'},
+      שווה_חשאית_ויחסית:{pattern:'{1:definite} שוות חשאיות ויחסיות'}
+    }},
+    'אדם,בחירות,מניין':{words:{
+      זכות_בחירה:{fields:{מ:'הגיל הנבדק'},pattern:'{1:ל} זכות לבחור {2:ב} לפי {3}'},
+      גיל_לפי_חוק_הבחירות:{pattern:'{3:definite} הוא גילו של {1:definite} {2:ב} לפי חוק הבחירות'}
+    }},
+    'אדם,בחירות':{words:{
+      שלילה_שיפוטית_לבחור:{pattern:'בית המשפט שלל {1:מ} את הזכות לבחור {2:ב}',
+        negativePattern:'בית המשפט לא שלל {1:מ} את הזכות לבחור {2:ב}'},
+      הוכיח_אחרת:{pattern:'{1:definite} הוכיח אחרת לעניין {2:definite}',negativePattern:'{1:definite} לא הוכיח אחרת לעניין {2:definite}'},
+      מועמד_בבחירות:{pattern:'{1:definite} מועמד {2:ב}'}
+    }},
+    'רשימה,בחירות':{words:{
+      הגשה_בידי_מפלגה:{pattern:'{1:definite} הוגשה כדין {2:ל} בידי מפלגה'},
+      הגישה_מפלגה:{pattern:'מפלגה הגישה את {1:definite} {2:ל}'},
+      תנאי_רישום_והגשה:{pattern:'{1:definite} עומדת בתנאי הרישום וההגשה {2:ל}'}
+    }}
+  }},
   il2000330:{
     nouns:{תכנית:'f'},
     frames:{'אדם,תכנית':{words:{
@@ -224,7 +285,8 @@ const terms = {
 // An entry scoped to a book can replace a shared lexical entry. A new
 // clause can never enter through this layer.
 export function vocabularyFor({id,edition,relations},{sharedOnly=false}={}){
-  const layers=[['shared',hebrewTerms],['shared',common]];
+  const layers=[['shared',hebrewTerms],['shared',conventions],['shared',common],
+    ['shared',calendarWords(relations)]];
   if(sharedOnly)return composeVocabulary(...layers);
   const book=Object.hasOwn(assertions.books,id)&&assertions.books[id];
   if(book&&Object.hasOwn(book.versions,edition)){

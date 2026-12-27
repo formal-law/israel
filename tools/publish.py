@@ -11,7 +11,7 @@ from tempfile import TemporaryDirectory
 
 from history import BOOK, PIN, ROOT, publications, require
 from register_adapter import verified_history
-from sections import TITLES, sections, definitions, references
+from sections import TITLES, sections, definitions, references, calendar_rule
 from compile_terms import compile_terms
 
 ENGINE = ROOT.parent/'hereby'
@@ -35,10 +35,13 @@ def edition(job, law, lexicon, dest):
         require(not result.returncode, result.stderr.decode()[:300] or result.stdout.decode()[:300])
         doc = json.loads(result.stdout)
         require(doc['format']=='hereby.structure/1','Unexpected document version')
+        lines = source.splitlines()
         rows = definitions(source,keys)
         require([r['name'] for r in rows]==[r['name'] for r in doc['relations']], 'Heading mismatch')
         for rel,row in zip(doc['relations'],rows):
             rel['line'] = row['line']
+            if calendar_rule(lines, row, rel):
+                rel['library'] = 'calendar'
             for clause in rel['clauses']:
                 label = clause['label']
                 clause['sections'] = [] if label == row.get('calendar') else references(label.split()[0], keys)
