@@ -1,0 +1,4 @@
+define case1()
+  under "A proposed sixth selection cannot rely on the first five places" if (מלא(@מפיץ,@ערוץא) and not מחמשת_הערוצים(@מועצה,@ערוץו)) or (not מלא(@מפיץ,@ערוץא) and מחמשת_הערוצים(@מועצה,@ערוץו))
+define case2()
+  under "A broadcaster in the five needs the special finding for any channel" if not (מלא(@מפיץ,@ערוץא) and נטל(@מועצה,@מפיץ,@כתוביות))

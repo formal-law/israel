@@ -1,0 +1,6 @@
+define case1()
+  under "The applicant is distinct from the affected third party" if הודעה_בכתב(@בקשהא,@דן,@מכתב,@2) and not הודעה_בכתב(@בקשהא,@אבי,@מכתב,@2)
+define case2()
+  under "A full refusal ends consideration of one item" if הודעה_בכתב(@בקשהא,@דן,@דוח,@4) and not הודעה_בכתב(@בקשהא,@דן,@מכתב,@4)
+define case3()
+  under "An opportunity to speak for one item does not cover another" if מחסום(@הליך,@דוח) and not מחסום(@הליך,@מכתב)

@@ -1,0 +1,4 @@
+define case1()
+  under "The sports schedule excludes ordinary news even during the main bulletin" if not (מרכזית_יומית_לכל_ערוץ(@הוט,@ערוץ_ספורט,@2010))
+define case2()
+  under "A scheduled sports bulletin is different" if מרכזית_יומית_לכל_ערוץ(@הוט,@ספורטב,@2010)

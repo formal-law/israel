@@ -1,0 +1,6 @@
+define case1()
+  under "The same incremental duty applies on the third anniversary but not the preceding day" if כתוביות_לכל_חדשות(@א,@ערוץ_א,@אחת,@2020)
+define case2()
+  under "The same incremental duty applies on the third anniversary but not the preceding day (2)" if not (כתוביות_לכל_חדשות(@ב,@ערוץ_ב,@שתיים,@2020))
+define case3()
+  under "A pre-existing duty for advertisements survives the deferral" if כתוביות_לתשדיר(@ב,@מסר)

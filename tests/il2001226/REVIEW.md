@@ -1,6 +1,6 @@
 # Television captions and sign language
 
-First approximation by a language model with author checks only. No lawyer reviewed it. At `1a55bdb5` refrigerator safety informed distinguishing the act of transmission from the duty and military rescue informed linking each programme, guide and recipient. Both examples had two clean model readings without legal review.
+First approximation by a language model with author checks and a limited blind comparison of the December edition. No lawyer reviewed it. At `1a55bdb5` refrigerator safety informed distinguishing the act of transmission from the duty and military rescue informed linking each programme, guide and recipient. Both examples had two clean model readings without legal review.
 
 [Consolidation, CC BY-SA 4.0](https://he.wikisource.org/w/index.php?oldid=3099021). §§18–20 and schedule layout follow [Gazette 2026, pp. 963–64](https://fs.knesset.gov.il/16/law/16_lsr_303797.pdf). No earlier publication sequence reconstructed. No linked correction found. The transcription omits editorial notices and signatures.
 
@@ -11,6 +11,26 @@ First approximation by a language model with author checks only. No lawyer revie
 §§9–11. A qualifying emergency message needs both forms of access to replace a referral. Supply programme classifications and reasonable compliance separately. The overnight interval is 01:00 to before 06:00. Test undue burden and discretionary exemptions per decision. The private delay ends on the third calendar anniversary, using month end for leap dates. The annual report changes scope in 2015. `notice.facts` follows each guide entry and the supervisor's report through performance.
 
 §§12–21. The Equality Law powers and adaptations, state parity, preserved powers, old obligations and consequential amendments are modelled by reference. Consultation and approvals concern the given instrument and competent route. The Act starts in 2006 and the older law is repealed from 2015. External rules and later administrative actions remain separate.
+
+## Follow-up on both editions
+
+- §§1–2, 7(d), 10(i). Supply complete lists of advertisements and public service spots. They remain separate from programmes. A news bulletin counts as a programme for the overnight and guide tests. A [signed film](bulletins.facts) gets the signing exception even if the completion interval is missing. In that case supply a finding on whether production ended more than twelve hours before transmission or leave recording status open. [Peak hours](channels.facts) require a supervisor responsible for the channel. Use a separate channel key if the responsible council changes.
+- §§3–6. The every-bulletin duty uses full-rate coverage. A residual channel still has its reduced quota. On a residual [sports channel](sports.facts) a qualifying main bulletin must itself fall within the schedule. The 2007 and 2008 outputs describe successive stages before the daily per-channel requirement. The interpretation that later requirements absorb the earlier ones needs confirmation. [Selection checks](selections.facts) limit each broadcaster's two lists to five and three. Supply the three categories in the designation finding. An oversized list does not identify which selections are effective. The draft gives no automatic full-rate credit through that list. Separate extensions still count.
+- §10(a)–(f). Give each order, renewal or rule its own identifier. Record the decision itself, the recipient, its start and its fixed duration in whole years up to three. Test effectiveness on the assessment day. The anniversary is the first day outside the period. A bare decision with no recipient or start leaves personal coverage open. [Individual relief](relief.facts) requires proof for the broadcaster. [General relief](general.facts) requires an adopted rule, the case covered and a finding for the class. Both routes retain the exclusions in §10(f). The draft tests eligibility at the assessment date and assumes a consistent supervisor. Changes of supervisor during an order and fractional years need further work.
+- §10(g)–(i). Use the obligation category to connect a [pre-existing duty](delay.facts) to its subject. The draft assumes a complete list of those duties. The private delay applies to added duties. For a total exemption on one airing identify the instrument, broadcaster, item and obligation category. The individual news and advertising outputs use that scope. A partial reduction leaves the precise amount for separate assessment. Annual tables and the earlier coordinated stages still describe baseline requirements. A night advertisement remains subject to §3(e). Signing alone does not excuse an emergency referral.
+- §11. Use one guide key per issue. Advance delivery for the same broadcaster, programme and issue counts when the listing becomes due. The publisher's task is separate. The guide examples state programme status for the emergency broadcasts. [Reports](reports.facts) cover the broadcaster from launch. Where no start appears, the record assumes activity during the stated supervisory period. A filing before launch does not discharge the later task.
+
+## Blind comparison of the December edition
+
+Claude read the texts and rules without these notes. Five of 25 attempts were refused while preparing records. The other 20 ran 56 questions. The first replay reproduced 18 differences across 15 records. The same records after repair cleared 14 differences. Four persisted and one was new, leaving five across three records.
+
+- Record 010 names two applicants with identical evidence but gives no recipient or start for the decision. Both answers are now open. The original positive answer accounts for the new difference.
+- Record 012 expects the §3(d) half rate in the §6 channel multiplier. The public channel factor remains 100% and the separate half-rate answer remains yes. Two differences persist.
+- Record 015 establishes consultation and approval but gives no adopted rule, class finding or case coverage. No effective exemption follows. This difference persists.
+
+Separate runs supplied the omitted decision details in 010 and the adopted rule and scope in 015. All four related questions then matched. These were supplementary checks. The original replay counts are unchanged.
+
+The sample checked selected rate, classification, news, relief, guide and emergency questions. The reviewer read §§12–20 without running them apart from the §16 procedure. There was no independent engine sample of the July projection. Author checks in both editions retain the change in cable coverage and the unchanged Second Authority route around 28 July 2028.
 
 ## Questions for review
 
