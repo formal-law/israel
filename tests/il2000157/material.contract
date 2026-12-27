@@ -1,0 +1,8 @@
+define case1()
+  under "The Archivist's direction binds institutions and not private holders" if across some record (חייב_להעביר(@ספריה,@ח1,@מקור,@20110102)) and across some record (not (חייב_להעביר(@ספריה,@ח1,@מקור,@20110102)))
+define case2()
+  under "The Archivist's direction binds institutions and not private holders (2)" if חייב_להעביר(@ספריה,@ח1,@מקור,@20110102) or ברשות_הפרט(@ח1)
+define case3()
+  under "The Archivist's direction binds institutions and not private holders (3)" if not (חייב_להעביר(@ספריה,@ח1,@מקור,@20110103) or חייב_להעביר(@דן,@ח2,@מקור,@20110101) or חייב_להעביר(@ספריה,@ח1,@מקור,@20100303))
+define case4()
+  under "The Archivist's direction binds institutions and not private holders (4)" if בעלות_בחומר(@ח3,@המדינה_כבעלים,@20100303) and בעלות_בחומר(@ח3,@החברה_להפצה_כבעלים,@20100302) and not בעלות_בחומר(@ח3,@המדינה_כבעלים,@20100302)

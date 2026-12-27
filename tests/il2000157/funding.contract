@@ -1,0 +1,8 @@
+define case1()
+  under "Management replaced development on 3 March 2010" if השלמת_המדינה(@המכון_למורשת,@2009,@60) and not השלמת_המדינה(@המכון_למורשת,@2009,@110)
+define case2()
+  under "Management replaced development on 3 March 2010 (2)" if across some record (השלמת_המדינה(@המכון_למורשת,@2011,@110)) and across some record (not (השלמת_המדינה(@המכון_למורשת,@2011,@110)))
+define case3()
+  under "Management replaced development on 3 March 2010 (3)" if השלמת_המדינה(@המכון_למורשת,@2011,@110) or not הוצאה_דרושה(@פ4)
+define case4()
+  under "Management replaced development on 3 March 2010 (4)" if not (השלמת_המדינה(@המכון_לחקר_המדבר,@2011,@100))

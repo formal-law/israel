@@ -1,0 +1,8 @@
+define case1()
+  under "An earlier licence protects until it expires and never beyond nine months, a lawful unlicensed holder for ninety days" if not אסור_להחזיק(@דן,@רקס,@20050801) and אסור_להחזיק(@דן,@רקס,@20050802) and אסור_להחזיק(@דן,@טל,@20050801)
+define case2()
+  under "An earlier licence protects until it expires and never beyond nine months, a lawful unlicensed holder for ninety days (2)" if not אסור_להחזיק(@אור,@לני,@20050130) and אסור_להחזיק(@אור,@לני,@20050131)
+define case3()
+  under "An earlier licence protects until it expires and never beyond nine months, a lawful unlicensed holder for ninety days (3)" if not (אסור_להחזיק(@גיל,@רקס,@20041031))
+define case4()
+  under "Defence bodies stay outside until their regulations, and a police officer outside them does not" if not אסור_להחזיק(@צהל,@רקס,@20050131) and אסור_להחזיק(@צהל,@רקס,@20050801) and אסור_להחזיק(@גיל,@רקס,@20050131)

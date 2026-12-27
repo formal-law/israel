@@ -1,0 +1,8 @@
+define case1()
+  under "An old and a new series share the paid capital" if הכנסה_מזכה(@1980,@800,@19801231) and not הכנסה_מזכה(@1980,@1000,@19801231)
+define case2()
+  under "An old and a new series share the paid capital (2)" if הכנסה_מזכה(@1981,@300,@19811231) and not הכנסה_מזכה(@1981,@800,@19811231)
+define case3()
+  under "An old and a new series share the paid capital (3)" if תקופת_ההטבות_טרם_תמה(@ראשונה,@1980) and not תקופת_ההטבות_טרם_תמה(@ראשונה,@1981)
+define case4()
+  under "An old and a new series share the paid capital (4)" if שיעור_מרבי_של_מס_חברות(@1981,@28,@19811231) and not שיעור_מרבי_של_מס_חברות(@1981,@29,@19811231)

@@ -1,0 +1,8 @@
+define case1()
+  under "Three calendar years, age 70 and a fresh notice" if חידוש_אוטומטי(@אורי,@דירה1,@20241231)
+define case2()
+  under "Three calendar years, age 70 and a fresh notice (2)" if not (חידוש_אוטומטי(@אורי,@דירה1,@20250101))
+define case3()
+  under "Three calendar years, age 70 and a fresh notice (3)" if חידוש_אוטומטי(@בתיה,@דירה2,@20250101)
+define case4()
+  under "Three calendar years, age 70 and a fresh notice (4)" if חידוש_אוטומטי(@גלעד,@דירה3,@20250101)

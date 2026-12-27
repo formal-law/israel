@@ -1,0 +1,4 @@
+define case1()
+  under "Ten members with a physician among the rabbis make a full committee" if הרכב_מלא(@20200101)
+define case2()
+  under "Ten members with a physician among the rabbis make a full committee (2)" if not (הרכב_מלא(@20220101))

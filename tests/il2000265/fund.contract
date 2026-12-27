@@ -1,0 +1,6 @@
+define case1()
+  under "Six years to the day, three years for an older holder or for study" if משיכה_פטורה(@משיכה2) and not משיכה_פטורה(@משיכה1) and נחשב_הכנסה(@דן,@משיכה1,@800)
+define case2()
+  under "Six years to the day, three years for an older holder or for study (2)" if משיכה_פטורה(@משיכה3)
+define case3()
+  under "An heir is exempt only from the death onward" if משיכה_פטורה(@משיכה4) and not משיכה_פטורה(@משיכה5)

@@ -1,0 +1,8 @@
+define case1()
+  under "An offence on the last day of the order counts, one on the day after does not" if רשאי_להזמין(@שני,@צו_נועם,@מכה,@20240501) and not רשאי_להזמין(@שני,@צו_נועם,@איום,@20240501)
+define case2()
+  under "An offence on the last day of the order counts, one on the day after does not (2)" if not (רשאי_להזמין(@שני,@צו_נועם,@מכה,@20240430))
+define case3()
+  under "An offence on the last day of the order counts, one on the day after does not (3)" if רשאי_לעצור(@מור,@צו_נועם,@מכה,@20240501) and not רשאי_לעצור(@שני,@צו_נועם,@מכה,@20240501) and רשאי_לעצור(@שני,@צו_נועם,@מכה,@20240510)
+define case4()
+  under "An offence on the last day of the order counts, one on the day after does not (4)" if חייב_לשלוח_תעודה(@שני,@שלום_יפו,@צו_נועם,@מכה,@20240503) and not חייב_לשלוח_תעודה(@שני,@שלום_יפו,@צו_נועם,@מכה,@20240505)

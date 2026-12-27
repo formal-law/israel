@@ -1,0 +1,8 @@
+define case1()
+  under "Memorial day moves from Friday and Saturday to Sunday" if יום_הזיכרון(@20171126) and not יום_הזיכרון(@20171124) and יום_הזיכרון(@20201122) and יום_הזיכרון(@20181114)
+define case2()
+  under "Memorial day moves from Friday and Saturday to Sunday (2)" if across some record (פטור_מחיוב(@ארנונה1)) and across some record (not (פטור_מחיוב(@ארנונה1)))
+define case3()
+  under "Memorial day moves from Friday and Saturday to Sunday (3)" if not (פטור_מחיוב(@ארנונה2) or פטור_מחיוב(@דמי_ניהול))
+define case4()
+  under "Memorial day moves from Friday and Saturday to Sunday (4)" if המדינה_מחזיקה_בקבר(@20141128) and not המדינה_מחזיקה_בקבר(@20171126) and המדינה_מחזיקה_בקבר(@20181114)

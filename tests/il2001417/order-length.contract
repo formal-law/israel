@@ -1,0 +1,6 @@
+define case1()
+  under "A forty-sixth day defeats a denial of compensation but not the order itself, and revocation ends the period" if הצו_חל(@צו1,@כרטיס_דנה,@20250701) and not שלילת_פיצוי_בצו(@כרטיס_דנה,@20250701)
+define case2()
+  under "A forty-sixth day defeats a denial of compensation but not the order itself, and revocation ends the period (2)" if not (הצו_חל(@צו1,@כרטיס_רון,@20250728))
+define case3()
+  under "A forty-sixth day defeats a denial of compensation but not the order itself, and revocation ends the period (3)" if חייב_לפרסם_סיום(@המנהל,@צו1,@20250720)

@@ -1,0 +1,4 @@
+define case1()
+  under "A verdict before 12 August 2004 leaves combined punishment to the earlier law" if across some record (רשאי_לצרף(@צו_ישן,@קנס)) and across some record (not (רשאי_לצרף(@צו_ישן,@קנס)))
+define case2()
+  under "A verdict before 12 August 2004 leaves combined punishment to the earlier law (2)" if רשאי_לצרף(@צו_חדש,@קנס) and not חל_תיקון_2004(@צו_ישן)

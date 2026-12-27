@@ -1,0 +1,8 @@
+define case1()
+  under "The day the dog turns three months a bite makes it dangerous, but the licence duty starts the next day" if כלב_מסוכן(@רקס,@20240415) and not אסור_להחזיק(@דן,@רקס,@20240415)
+define case2()
+  under "The day the dog turns three months a bite makes it dangerous, but the licence duty starts the next day (2)" if עבר_עבירה(@דן,@החזקה_בלי_רישיון,@20240416) and עונש_מרבי(@דן,@החזקה_בלי_רישיון,@20240416,@6)
+define case3()
+  under "A licence covers one owner and one dog for one year and dies on a heard revocation only" if יש_רישיון_בר_תוקף(@אור,@לני,@20250109) and not יש_רישיון_בר_תוקף(@אור,@לני,@20250110)
+define case4()
+  under "A licence covers one owner and one dog for one year and dies on a heard revocation only (2)" if not אסור_להחזיק(@אור,@לני,@20240601) and אסור_להחזיק(@אור,@טל,@20240601) and אסור_להחזיק(@גיל,@לני,@20240601)

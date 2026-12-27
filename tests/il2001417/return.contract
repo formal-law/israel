@@ -1,0 +1,6 @@
+define case1()
+  under "An outbound failure returns the whole price and a homebound failure returns half" if היקף_ההשבה(@הלוך_דנה,@מלוא_התמורה,@20230608) and not היקף_ההשבה(@הלוך_דנה,@מחצית_התמורה,@20230608)
+define case2()
+  under "An outbound failure returns the whole price and a homebound failure returns half (2)" if היקף_ההשבה(@חזור_דנה,@מחצית_התמורה,@20230608) and not היקף_ההשבה(@חזור_דנה,@מלוא_התמורה,@20230608)
+define case3()
+  under "An outbound failure returns the whole price and a homebound failure returns half (3)" if not (זכאי_לכרטיס_חזרה(@הלוך_דנה,@20230602))

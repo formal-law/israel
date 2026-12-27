@@ -1,0 +1,8 @@
+define case1()
+  under "More than eight hours early gives compensation, exactly eight gives a choice only, and Sabbath observance is no exemption here" if זכאי_לפיצוי(@כרטיס_דנה,@הקדמה,@20230519) and זכאי_להשבה(@כרטיס_דנה,@20230519)
+define case2()
+  under "More than eight hours early gives compensation, exactly eight gives a choice only, and Sabbath observance is no exemption here (2)" if not (זכאי_לפיצוי(@כרטיס_רון,@הקדמה,@20230519))
+define case3()
+  under "More than eight hours early gives compensation, exactly eight gives a choice only, and Sabbath observance is no exemption here (3)" if זכאי_לחלופי(@כרטיס_רון,@20230519)
+define case4()
+  under "More than eight hours early gives compensation, exactly eight gives a choice only, and Sabbath observance is no exemption here (4)" if not (עילה_מזכה(@כרטיס_מאיה,@הקדמה,@20230519))

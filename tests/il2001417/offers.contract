@@ -1,0 +1,8 @@
+define case1()
+  under "A timely replacement offer exempts the carrier unless the passenger's companion was left out, and an accepted offer halves the sum" if not (זכאי_לפיצוי(@כרטיס_נועה,@ביטול,@20230415))
+define case2()
+  under "A timely replacement offer exempts the carrier unless the passenger's companion was left out, and an accepted offer halves the sum (2)" if זכאי_לפיצוי(@כרטיס_אבי,@ביטול,@20230415)
+define case3()
+  under "A timely replacement offer exempts the carrier unless the passenger's companion was left out, and an accepted offer halves the sum (3)" if סכום_מופחת(@כרטיס_שיר,@ביטול,@1000,@20230415)
+define case4()
+  under "A timely replacement offer exempts the carrier unless the passenger's companion was left out, and an accepted offer halves the sum (4)" if not (רשאי_להפחית_מחצית(@כרטיס_אבי,@ביטול,@20230415))

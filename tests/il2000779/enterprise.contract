@@ -1,0 +1,6 @@
+define case1()
+  under "An approved enterprise's building gets five more years and five years free of rates from completion" if פטור_ממס_רכוש(@אולם,@מס_על_נכס_הבית,@19650331) and not פטור_ממס_רכוש(@אולם,@מס_על_נכס_הבית,@19680401)
+define case2()
+  under "An approved enterprise's building gets five more years and five years free of rates from completion (2)" if פטור_מארנונה(@אולם,@עירייה,@19610531) and not פטור_מארנונה(@אולם,@עירייה,@19610601)
+define case3()
+  under "The same building with no approved enterprise loses the additional years" if not (פטור_ממס_רכוש(@רגיל,@מס_על_נכס_הבית,@19650331))

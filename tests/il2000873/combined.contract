@@ -1,0 +1,4 @@
+define case1()
+  under "A sentence imposed together with probation is no replacement, and one before 12 August 2004 is left open" if בתוקף(@צו_משולב,@20230401) and הרשעה_מובאת_בחשבון(@צו_משולב,@20230401)
+define case2()
+  under "A sentence imposed together with probation is no replacement, and one before 12 August 2004 is left open (2)" if across some record (בתוקף(@צו_קודם,@20040901)) and across some record (not (בתוקף(@צו_קודם,@20040901)))

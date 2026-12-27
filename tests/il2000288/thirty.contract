@@ -1,0 +1,2 @@
+define case1()
+  under "The thirtieth tax year is the last" if פטור_ממס_הכנסה_ורווח_הון(@2000,@20011231) and not פטור_ממס_הכנסה_ורווח_הון(@2001,@20011231)

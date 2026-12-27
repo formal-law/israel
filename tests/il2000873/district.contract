@@ -1,0 +1,8 @@
+define case1()
+  under "The issuing court needs the conviction proved, the convicting district court has its own power" if רשאי_להגיב_על_עבירה(@מחוזי_תא,@צו_הדס,@שוחד,@עונש_במקום_הצו,@20240601) and not רשאי_להגיב_על_עבירה(@מחוזי_תא,@צו_הדס,@שוחד,@הרשעה_ועונש,@20240601)
+define case2()
+  under "The issuing court needs the conviction proved, the convicting district court has its own power (2)" if across some record (רשאי_להגיב_על_עבירה(@שלום_יפו,@צו_הדס,@שוחד,@עונש_במקום_הצו,@20240601)) and across some record (not (רשאי_להגיב_על_עבירה(@שלום_יפו,@צו_הדס,@שוחד,@עונש_במקום_הצו,@20240601)))
+define case3()
+  under "The issuing court needs the conviction proved, the convicting district court has its own power (3)" if רשאי_להגיב_על_עבירה(@שלום_יפו,@צו_הדס,@שוחד,@עונש_במקום_הצו,@20240601) or not הוכחה_הרשעה_נוספת(@שלום_יפו,@צו_הדס,@שוחד)
+define case4()
+  under "The issuing court needs the conviction proved, the convicting district court has its own power (4)" if עונש_בגדר_הסמכות(@מחוזי_תא,@צו_הדס,@מאסר_קל,@20240601) and not עונש_בגדר_הסמכות(@מחוזי_תא,@צו_הדס,@מאסר_כבד,@20240601)

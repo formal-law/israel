@@ -1,0 +1,8 @@
+define case1()
+  under "Transitional rates on the same base, and the income cap" if ניכוי_לקרן(@עסק,@1996,@1752) and ניכוי_לקרן(@עסק,@1997,@1300) and ניכוי_לקרן(@עסק,@1998,@4500)
+define case2()
+  under "Transitional rates on the same base, and the income cap (2)" if not (ניכוי_לקרן(@עסק,@1998,@9000) or ניכוי_לקרן(@עסק,@1996,@3000))
+define case3()
+  under "A member who turns 70 during the year does not raise the kibbutz base" if הכנסה_קובעת(@גבעה,@1998,@156000)
+define case4()
+  under "A member who turns 70 during the year does not raise the kibbutz base (2)" if not (חבר_לקרן(@שרה,@גבעה,@1998))

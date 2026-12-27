@@ -1,10 +1,36 @@
-First consolidated reading. Expected before drafting
+# Encouragement of Capital Investments Law, 1950 (as amended by No. 5, 1965)
 
-Capital gain needs the same approved plan and an open relief period. Late approval or another asset fails. A building receives a 7 percent rather than 10 percent annual currency limit. Missing authorization remains open. Appeal on day 60 qualifies.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-[Mirror](https://he.wikisource.org/w/index.php?oldid=2935462), CC BY-SA 4.0. [Official gazette](https://fs.knesset.gov.il/5/law/5_lsr_205123.TIF) https://olaw.org.il/laws/law-0442.pdf
-Gazette pages checked: SH 442, cover by text, p.38 entire amendment §§1–2 rendered. Adopted 1965-01-05, published 1965-01-10.
-Earlier publication gaps (type, LawID, date) —. No reconstruction of earlier snapshots.
+## Sources
 
-Printed amendment No. 5 corrects the index title. The year in the folder distinguishes the successor. [1959 successor](https://olaw.org.il/laws/law-0293.pdf), original §§83–85 and 89–93 checked by archive text. Treat this reading as legacy approvals only, subject to applicable transition choices. The later consolidated successor marks §93 repealed, so no current eligibility inference follows. Benefits are tested locally assuming relevant preserved approval terms and conditions unless explicitly tested. Each approval identifies a plan and its terms. An asset sale can include two assets. Attribution of earnings to an approval year, net profits, valuations, late notice deductions and external tax rules are evidence. Fiscal year positions start at one. Elapsed durations start at zero. Dates YYYYMMDD.
-Sections 1–41. Six contracts, fixed plan asset fails otherAsset. Historical eligibility and amounts depend on external findings.
+[Mirror](https://he.wikisource.org/w/index.php?oldid=2935462), CC BY-SA 4.0. [Official gazette](https://fs.knesset.gov.il/5/law/5_lsr_205123.TIF), also https://olaw.org.il/laws/law-0442.pdf. SH 442 p. 38, amendment §§1–2, was compared with the printed page in the earlier reading. Adopted 1965-01-05, published 1965-01-10. The printed notice is amendment No. 5 and corrects the index title. The [1959 successor](https://olaw.org.il/laws/law-0293.pdf) has the same name and is a different law. Its §§83–85 and 89–93 govern the transition, so this text is read as covering old approvals only. No earlier wording is reconstructed.
+
+## How to supply records
+
+Dates are YYYYMMDD. Record every appointment and its end, every approval, cancellation, order and notice. Closed registers treat what is missing as not having happened. One property item has one completion or planting date and one first notice. A building and a later addition are two items. `נכנס_לתוקף_לפני` says whether the Law was already in force on the planting day, since the text gives no date. Amounts in a currency request are one per kind. If one is missing, `בגבול_לפי_ראיות_אחרות` stays open for that limit alone. The same holds for the average tax rate. A tax year used in a question needs some date in that year.
+
+The property tax answer is for the tax day. A timely notice also covers earlier days of the same period, so the record should hold what is known when the question is asked.
+
+## Reading by section
+
+* **1, 26, 35, 38.** An approval needs the director in office on that day and an earlier Centre decision. A later change of director does not affect it. It ends on a cancellation with a ground or a written choice of the 1959 law. A general approval gives every benefit except §21. A building approval gives only what its certificate states.
+* **2–6.** Fiscal years start on 1 April. The five years are the fiscal years after the one in which building ended, and never end before 31 March 1955. Late notice removes the same number of days from the end of the period. It is deducted once, from the first period and not from the §5 years. Sowing under §4(c)(4) needs a licence only, since §6(b) speaks of building and planting.
+* **7.** The by-law exemption and the approved enterprise's exemption are separate. The second runs five years from the completion day.
+* **9–11.** Tax excludes capital gains tax. The ceiling is the lower of 25 percent and the recorded average. A dividend keeps its source through several companies.
+* **11A.** Applies to sales from publication day. An earlier sale uses an open finding on the prior law. The start of Income Tax Amendment No. 6 is not in the text and is an open finding on the approval. For an approved building the period is seven years from its approval.
+* **17–18, 35A(b).** Fees are deferred, not waived. They fall due after five years or once thirty days have passed from a cancellation for breach of a condition.
+* **20, 24.** Permit, import, exemption and later use are separate. Use with permission before the taxes are paid is forbidden but does not double the tax.
+* **21.** Four routes. Seven percent replaces ten for a building and the export route for capital is closed there. The Minister may allow more than the profits, which is a permission and not a right.
+* **27–34.** Quorum counts members present on the day. The monthly meeting is tested on the last day of a calendar month.
+* **36–41.** Publication duty and allocation of powers only.
+
+Left to outside evidence: the imported meanings of the tax ordinances, depreciation quotas, customs procedure under §25(b), the share of benefit fixed for an expansion, computation of profit and added value, and the reimbursement rates.
+
+## Questions for review
+
+1. **§6(b).** Notice is 31 days late. The draft takes the last 31 days of the five years. Another reading starts the exemption 31 days late. See `property.facts`, second situation.
+2. **§11(c).** Approval in 1955. The draft counts 1955 as the first of seven years, so income of 1 January 1962 is outside. If the count starts the year after, it is inside. See `income.facts`, first situation.
+3. **§38.** A misleading statement was made innocently. The draft requires knowledge for misleading statements and not for false ones. "Knowingly" may qualify both. See `approval.facts`, last situation.
+4. **§24(b)–(c).** A crane is used elsewhere with permission but before tax is paid. The draft forbids the use without doubling the tax. See `currency.facts`, exempt goods.
+5. **§35A(b).** The fee is treated as due on day 31 after cancellation. "At the end of thirty days" may mean day 30. See `currency.facts`, last situation.

@@ -1,0 +1,6 @@
+define case1()
+  under "Three years from the first issue the unmeasured capital leaves everything open" if הטבה_בתוקף(@דיבידנד,@19720531,@19720531)
+define case2()
+  under "Three years from the first issue the unmeasured capital leaves everything open (2)" if across some record (הטבה_בתוקף(@דיבידנד,@19720531,@19720601)) and across some record (not (הטבה_בתוקף(@דיבידנד,@19720531,@19720601)))
+define case3()
+  under "Three years from the first issue the unmeasured capital leaves everything open (3)" if not (הטבה_בתוקף(@דיבידנד,@19720531,@19720601) and not ההון_הגיע_לשלושים_מיליון_לפי_ראיה_אחרת(@19720601))

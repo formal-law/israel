@@ -1,0 +1,8 @@
+define case1()
+  under "Each copy and the notice about the institution have their own recipient" if חייב_למסור_עותק_צו(@שלום_חיפה,@צו_מגורים,@רז,@20240131) and not חייב_למסור_עותק_צו(@שלום_חיפה,@צו_מגורים,@רז,@20240201)
+define case2()
+  under "Each copy and the notice about the institution have their own recipient (2)" if חייב_למסור_עותק_צו(@שלום_חיפה,@צו_מגורים,@קרן,@20240205)
+define case3()
+  under "Each copy and the notice about the institution have their own recipient (3)" if חייב_להודיע_על_המוסד(@שלום_חיפה,@מנכל_ב,@צו_מגורים,@מעון,@20240203) and not חייב_להודיע_על_המוסד(@שלום_חיפה,@מנכל_ב,@צו_מגורים,@מעון,@20240205)
+define case4()
+  under "Each copy and the notice about the institution have their own recipient (4)" if רשאי_להורות_על_מוסד(@שלום_חיפה,@צו_מגורים,@מעון,@20250131,@20240131) and not רשאי_להורות_על_מוסד(@שלום_חיפה,@צו_מגורים,@מעון,@20250201,@20240131)

@@ -1,0 +1,6 @@
+define case1()
+  under "Exactly eighty percent to foreign residents is enough" if not (רשאי_שר_האוצר_לבטל(@19700101))
+define case2()
+  under "Exactly eighty percent to foreign residents is enough (2)" if רשאי_שר_האוצר_לבטל(@19700102)
+define case3()
+  under "Exactly eighty percent to foreign residents is enough (3)" if not (רשאי_שר_האוצר_לבטל(@19700103))

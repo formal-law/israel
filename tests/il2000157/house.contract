@@ -1,0 +1,8 @@
+define case1()
+  under "A vacancy among the seven is filled by those who remain" if רשאי_למנות(@מועצת_הבית,@נקובי_הצוואה,@20110101) and not רשאי_למנות(@מועצת_הבית,@נקובי_הצוואה,@20100401)
+define case2()
+  under "A vacancy among the seven is filled by those who remain (2)" if רשאי_למנות(@מועצת_הבית,@הממשלה,@20100401)
+define case3()
+  under "A vacancy among the seven is filled by those who remain (3)" if not (רשאי_השר_להשלים_מינוי(@מועצת_הבית,@הממשלה,@20100401))
+define case4()
+  under "A vacancy among the seven is filled by those who remain (4)" if הועד_המנהל_מאוזן(@20100401) and not הועד_המנהל_מאוזן(@20110101)

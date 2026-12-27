@@ -1,0 +1,4 @@
+define case1()
+  under "Service of a supervisor permits a transfer, and private use by the recipient breaches secrecy" if not (הפר_סודיות(@גלי,@י1,@20250101))
+define case2()
+  under "Service of a supervisor permits a transfer, and private use by the recipient breaches secrecy (2)" if הפר_סודיות(@רות,@י1,@20250201) and הפר_סודיות(@גלי,@י2,@20250101)

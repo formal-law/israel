@@ -1,13 +1,31 @@
-Expected from §§7–9 and 16 before modelling — a 29 February decision can take effect 1 January even when publication is late, and an unrelated publication cannot discharge the duty. The temporary pairs in basis points are 80/150 in 1996 and 170/300 in 1997, then 250/450. Exactly a quarter qualifies for spouse selection, strictly below permits reassignment. Poultry repeal starts 1 July. The 1997 defence property rate remains 30%.
+# Economic Arrangements (Budget Amendments) Law, 5756–1995
 
-Checked SH 1554 pp.22–28 https://fs.knesset.gov.il/13/law/13_lsr_211272.PDF against the consolidation https://he.wikisource.org/w/index.php?oldid=2959416 (CC BY-SA 4.0). Original enacted 29 December 1995, published 8 January 1996. The mirror’s 30 October date is the bill publication. SH 1559 p.55 https://fs.knesset.gov.il/13/law/13_lsr_211266.PDF enacted 25 and published 31 January 1996 changes §7 and inserts §15א.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-SH 1600 p.386 item 2 https://fs.knesset.gov.il/14/law/14_lsr_ec_317855.pdf and https://fs.knesset.gov.il/14/law/14_lsr_ec_317856.PDF expressly cite the 1994 act (SH 5754 p.42, il2000263), §3(8), replacing 30% with 35% in Income Tax Ordinance §121(a)(2). Here §3 has only three paragraphs concerning municipal tax. §8 amends the Ordinance directly (amendment 108), including §120א but never §121. Neither a cross-reference nor an operative paragraph imports this correction. No item in the September sheets supplies a second amendment of §8. Treat the mirror date and marker as an unsupported association and retain the last verified publication, January 1996.
+## Sources
 
-The text restores the operative substitutions and insertions from the printed pages with normalized layout, punctuation and headings. The printed §8(9) reads 64(ב), despite its further internal references to (ב) and (ד). Preserve that numbering pending separate review of the destination. The mirror’s editorial references are replaced by the verified amending language. The January text controls §7(b)–(c) and §15א.
+Checked SH 1554 pp.22–28 https://fs.knesset.gov.il/13/law/13_lsr_211272.PDF against the consolidation https://he.wikisource.org/w/index.php?oldid=2959416 (CC BY-SA 4.0). Enacted 29 December 1995, published 8 January 1996. The mirror’s 30 October date is the bill publication. SH 1559 p.55 https://fs.knesset.gov.il/13/law/13_lsr_211266.PDF, enacted 25 and published 31 January 1996, changes §7 and inserts §15א.
 
-This is the post-January reading, not a reconstruction of all destination statutes. Date inputs use YYYYMMDD. §16 is the default for the original provisions and §9 controls the tax transitions. Test §7 against candidates in the 1996 levy cycle, including earlier council decisions. A decision identifies a single version and council, adoption has one date and the changed decision points to that council’s own earlier decision. Publication remains open by decision and date. Excluding 29 February in a temporary copy failed council and unknownPublication. A regulation and its service must share the same approval. §15א is tested after amendment only.
+SH 1600 p.386 item 2 https://fs.knesset.gov.il/14/law/14_lsr_ec_317855.pdf and https://fs.knesset.gov.il/14/law/14_lsr_ec_317856.PDF cite the 1994 act (il2000263), §3(8), not this one, so the mirror’s later date is treated as an unsupported association. The printed §8(9) reads 64(ב) although it then refers to (ב) and (ד). That numbering is kept. The text restores the operative substitutions from the printed pages with normalized layout. The amended statutes themselves are not reconstructed.
 
-Assume complete extracts for listed proposals, adoptions, property holdings, classifications, family pairs, account histories and quantified amounts. Property classes are exclusive per year and already within the destination provision. Annual update factors, ministerial vacancy period, Ordinance eligibility and income after excluding dependent sources are external. The previous year tests the notice threshold, the current year tests reassignment authority. Fund queries assume covered accounts and an eligible withdrawal event from 1996 onward. Dates and ages are completed years for each account or relevant tax year. The deduction calculator takes qualifying payments and a supplied capped base, with exact arithmetic. The individual nominal limit precedes indexation. The child calculation assumes an eligible credit route.
+## How to supply records
 
-Remaining limits include committee composition and tabling performance, indexed amounts, destination tax accounting, kibbutz aggregation, the separate §32 salary ceiling, administrative rulemaking and underlying telecom rates. These provisions are retained in Hebrew. The rules test selected domestic effects and transitions only. No full legal review.
+Dates are YYYYMMDD. Decisions, withdrawals, committee compositions and regulations each have their own identifier. Registers marked closed must be complete. Record an uncertain event as a variable. For a withdrawal record the disallowed deposits it contains, including zero. For spouses list income by source and confirm that the list is complete. For a committee list every faction with its votes and all members of the composition.
+
+## Reading by section
+
+* §§1–2, 10–16: purpose, postponements and extensions by day or year. What applied before 1 January 1996 depends on the earlier text of the amended laws and is not answered here.
+* §3: holder comes before use, so a military clinic takes the defence rate. Whether §7(א) of the amended law covers the property is supplied. The yearly update factor is external.
+* §4(1): discount ceilings, laying a decision before the council and the three council seats. Other seats under §149ד(ב) and ministerial periods are external. The tabling duty lasts until the decision reaches its own council.
+* §§4(2), 5: railways as streets in municipalities and local councils. The text names nobody who must amend the orders, so the draft only reports that an order still needs amendment.
+* §7: lateness alone is no defect in 1996 regulations. A decision taken by 29 February applies from 1 January. Publishing late is a breach but does not remove that effect.
+* §8: withdrawals, deductions, credits and spouse registration. Calculations are exact and before indexation. Rates for 1996 and 1997 follow §9(ג). The ordinance’s other conditions, the Commissioner’s rules, §9(16א)(ב)–(ד) and the definition amended by §8(11) are external.
+* §15א: both ministers must hold office when they act and the committee must approve the same regulations.
+
+## Questions for review
+
+1. §7(ב): may a council adopt a wholly new levy decision in January 1996, or only what is needed for conformity? The draft applies “as required” only to amending decisions. See `arnona`.
+2. §4(1): is the minister’s period for an empty new building a ceiling or a minimum time empty? The draft gives the discount during the period and stops at first use. See `discount`.
+3. §4(1)(ב): when all factions sit in the management, does the outsider replace the opposition councillor or join three councillors? The draft accepts two councillors and one outsider. No record tests this branch.
+4. §3(2): does a clinic held by the army pay 30% or 45% in 1997? The draft says 30%. See `arnona`.
+5. §8(8): is a member who turns 70 on 31 December excluded for that whole year? The draft says yes. See `deduction`.

@@ -1,0 +1,4 @@
+define case1()
+  under "The fifth state employee among the seven exceeds the limit" if not (חריגה_מן_המכסה(@מועצת_המכון,@שר_החינוך_והתרבות,@20100401))
+define case2()
+  under "The fifth state employee among the seven exceeds the limit (2)" if חריגה_מן_המכסה(@מועצת_המכון,@שר_החינוך_והתרבות,@20110101)
