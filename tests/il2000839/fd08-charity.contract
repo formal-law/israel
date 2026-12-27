@@ -1,0 +1,6 @@
+define case1()
+  under "A registered charity may distribute after the recommended date when the manufacturer approved it beforehand" if תזונהח_חלוקה_אחרי_התאריך_מותרת(@עמותה,@אורז,@20250310)
+define case2()
+  under "A registered charity may distribute after the recommended date when the manufacturer approved it beforehand (2)" if not (תזונהח_חלוקה_אחרי_התאריך_מותרת(@עמותה,@פסטה,@20250310))
+define case3()
+  under "A corporation that supplies the charity shares its exemption without registering on the site" if תזונהח_ארגון_לחלוקת_מזון(@בנק_מזון,@20250310) and not תזונהח_ארגון_ישיר(@בנק_מזון,@20250310)

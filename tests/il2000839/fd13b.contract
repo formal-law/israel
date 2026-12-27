@@ -1,0 +1,8 @@
+define case1()
+  under "Turnover of exactly 100 million is the lower grade; an official's estimate counts only without proof; items of section 262 cost half as much again" if תזונהמ_הפרה_ברת_עיצום(@213,@מפעל,@ייצור_בלא_רישיון)
+define case2()
+  under "Turnover of exactly 100 million is the lower grade; an official's estimate counts only without proof; items of section 262 cost half as much again (2)" if תזונהמ_עיצום_רגיל(@מפעל,@ייצור_בלא_רישיון,@2025,@60000)
+define case3()
+  under "Turnover of exactly 100 million is the lower grade; an official's estimate counts only without proof; items of section 262 cost half as much again (3)" if not (תזונהמ_עיצום_רגיל(@מפעל,@ייצור_בלא_רישיון,@2025,@120000))
+define case4()
+  under "Turnover of exactly 100 million is the lower grade; an official's estimate counts only without proof; items of section 262 cost half as much again (4)" if not (תזונהמ_עיצום_רגיל(@מפעל,@ייצור_בלא_רישיון,@2026,@60000))

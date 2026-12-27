@@ -1,0 +1,8 @@
+define case1()
+  under "Transfer records are kept a year after the shelf life, but only six months for meat with a veterinary certificate" if תזונהז_חסר_תיעוד(@מפעל,@העברה1,@תעודת_משלוח_עם_פרטי_המקבל,@20270110) and not תזונהז_חסר_תיעוד(@מפעל,@העברה1,@תעודת_משלוח_עם_פרטי_המקבל,@20270111)
+define case2()
+  under "Transfer records are kept a year after the shelf life, but only six months for meat with a veterinary certificate (2)" if תזונהז_חסר_תיעוד(@משחטה,@העברה2,@זיהוי_המזון,@20250910) and not תזונהז_חסר_תיעוד(@משחטה,@העברה2,@זיהוי_המזון,@20250911)
+define case3()
+  under "Transfer records are kept a year after the shelf life, but only six months for meat with a veterinary certificate (3)" if תזונהז_חסר_תיעוד(@חנות,@העברה1,@שם_מען_ופרטי_המעביר,@20250310)
+define case4()
+  under "Handing food to a carrier is not a transfer" if not (תזונהז_חובת_תיעוד(@מפעל,@העברה3,@זיהוי_המזון))

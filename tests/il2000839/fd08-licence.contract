@@ -1,0 +1,2 @@
+define case1()
+  under "An objection about a licence is late after thirty days" if תזונהח_הכרעה_באיחור(@השגה3,@20250401) and not תזונהח_הכרעה_באיחור(@השגה3,@20250331)

@@ -1,0 +1,13 @@
+# Written by tools/cases.py from fd15b.facts. Change that file.
+סוג מוצרמזון = אין
+סוג צדמזון = אין
+סוג תאריך = 20181231, 20200229, 20200301, 20210531, 20190601, 20210601, 20190101
+סוג תזונהס_צו = אין
+סוג תיקמזון = אגרה, אישור
+
+# Export fees pass to the Health Minister for a meat plant when the transition ends, and an earlier export approval lasts until it expires
+כן תזונהס_אישרה_ועדת_העבודה_הרווחה_והבריאות(אגרה)
+כן תזונהס_מפעל_בשר_או_תוצרת_המייצא(אגרה)
+כן תזונהס_ניתן(אישור,אישור_ייצוא,20190601)
+כן תזונהס_פקע(אישור,20210601)
+כן תזונהס_מועד_מוקדם_בצו(20190101)

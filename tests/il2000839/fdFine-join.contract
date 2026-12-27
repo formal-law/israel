@@ -1,0 +1,8 @@
+define case1()
+  under "A shop sells yoghurt the day after its last use date, does not argue in time, and the notice becomes a demand" if גשרמזון_מכירה_אחרי_התאריך(@חנות,@יוגורט,@תיק1)
+define case2()
+  under "A shop sells yoghurt the day after its last use date, does not argue in time, and the notice becomes a demand (2)" if not (גשרמזון_מכירה_אחרי_התאריך(@חנות,@גבינה,@תיק1))
+define case3()
+  under "A shop sells yoghurt the day after its last use date, does not argue in time, and the notice becomes a demand (3)" if not (גשרמזון_דרישה_בעניין_תאריך(@חנות,@יוגורט,@תיק1,@20260117))
+define case4()
+  under "A shop sells yoghurt the day after its last use date, does not argue in time, and the notice becomes a demand (4)" if גשרמזון_דרישה_בעניין_תאריך(@חנות,@יוגורט,@תיק1,@20260118)

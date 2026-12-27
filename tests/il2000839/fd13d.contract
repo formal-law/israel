@@ -1,0 +1,8 @@
+define case1()
+  under "The delegate acts from the day of delegation, given by the director in office, until it is revoked" if תזונהמ_ממונה(@סגן,@20260531)
+define case2()
+  under "The delegate acts from the day of delegation, given by the director in office, until it is revoked (2)" if not (תזונהמ_ממונה(@סגן,@20251231))
+define case3()
+  under "The delegate acts from the day of delegation, given by the director in office, until it is revoked (3)" if not (תזונהמ_ממונה(@סגן,@20260601))
+define case4()
+  under "The delegate acts from the day of delegation, given by the director in office, until it is revoked (4)" if not (תזונהמ_ממונה(@מפקח,@20260531))

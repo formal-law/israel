@@ -1,0 +1,6 @@
+define case1()
+  under "A repeat violation within two years counts, a day later it does not, and another offender's sanction does not count" if תזונהנ_הפרה_חוזרת(@מפעל,@חדש,@קודם)
+define case2()
+  under "A repeat violation within two years counts, a day later it does not, and another offender's sanction does not count (2)" if not (תזונהנ_הפרה_חוזרת(@מפעל,@מאוחר,@קודם))
+define case3()
+  under "A repeat violation within two years counts, a day later it does not, and another offender's sanction does not count (3)" if not (תזונהנ_הפרה_חוזרת(@מאפייה,@חדש,@קודם))

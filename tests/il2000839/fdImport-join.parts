@@ -1,0 +1,3 @@
+book il2000839.units/fdImport-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000839.units/fdImport.law lexicon ../../../hereby/lexicons/he.txt
+record fdImport-join.law lexicon ../../../hereby/lexicons/he.txt

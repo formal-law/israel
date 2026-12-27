@@ -1,0 +1,8 @@
+define case1()
+  under "A registered seller with an exit permit may bring ordinary food, and sensitive food needs a special approval" if not (תזונהז_הבאה_אסורה(@סוחר,@ירקות,@20250310))
+define case2()
+  under "A registered seller with an exit permit may bring ordinary food, and sensitive food needs a special approval (2)" if תזונהז_הבאה_אסורה(@סוחר,@גבינה,@20250310)
+define case3()
+  under "Food made by an Israeli licence holder is outside the chapter" if not (תזונהז_הבאה_אסורה(@אורי,@ופלים,@20250310))
+define case4()
+  under "Food made by an Israeli licence holder is outside the chapter (2)" if תזונהז_הבאה_אסורה(@אורי,@ירקות,@20250310)

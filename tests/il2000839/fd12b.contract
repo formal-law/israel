@@ -1,0 +1,4 @@
+define case1()
+  under "Items that end or begin on a date" if תזונהל_עבירה(@205,@מפעל,@רטבים,@לפני_מחיקה)
+define case2()
+  under "Items that end or begin on a date (2)" if not (תזונהל_עבירה(@205,@מפעל,@רטבים,@אחרי_מחיקה))

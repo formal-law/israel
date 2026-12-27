@@ -1,0 +1,6 @@
+define case1()
+  under "No veterinary certificate while the monthly fee is unpaid after fourteen days" if not (תזונהי_אסור_להנפיק_תעודה(@וטרינרית,@בעלים,@20170214))
+define case2()
+  under "No veterinary certificate while the monthly fee is unpaid after fourteen days (2)" if תזונהי_אסור_להנפיק_תעודה(@וטרינרית,@בעלים,@20170215)
+define case3()
+  under "No veterinary certificate while the monthly fee is unpaid after fourteen days (3)" if not (תזונהי_אסור_להנפיק_תעודה(@וטרינרית,@בעלים,@20170216))

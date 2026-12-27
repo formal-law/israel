@@ -1,0 +1,8 @@
+define case1()
+  under "An undertaking with a deposit in thirty days bars the sanction, one filed a day late does not" if תזונהנ_מניעה_לעיצום(@התחייבות_ועירבון,@מפעל,@תיק1,@20260304)
+define case2()
+  under "An undertaking with a deposit in thirty days bars the sanction, one filed a day late does not (2)" if not (תזונהנ_מניעה_לעיצום(@התחייבות_ועירבון,@מאפייה,@תיק2,@20260304))
+define case3()
+  under "An undertaking with a deposit in thirty days bars the sanction, one filed a day late does not (3)" if תזונהנ_חייב_למסור_הודעת_כוונה(@מאפייה,@תיק2,@20260304)
+define case4()
+  under "An undertaking with a deposit in thirty days bars the sanction, one filed a day late does not (4)" if not (תזונהנ_חייב_למסור_הודעת_כוונה(@מפעל,@תיק1,@20260304))

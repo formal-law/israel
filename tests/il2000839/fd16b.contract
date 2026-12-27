@@ -1,0 +1,8 @@
+define case1()
+  under "After an adverse recommendation the government has 21 days plus the extension, capped at 42 more. A withdrawal in time stops the deemed approval" if not (תזונהע_אושרה_בממשלה(@פנייה1,@20260222))
+define case2()
+  under "After an adverse recommendation the government has 21 days plus the extension, capped at 42 more. A withdrawal in time stops the deemed approval (2)" if תזונהע_אושרה_בממשלה(@פנייה1,@20260223)
+define case3()
+  under "After an adverse recommendation the government has 21 days plus the extension, capped at 42 more. A withdrawal in time stops the deemed approval (3)" if not (תזונהע_אושרה_בממשלה(@פנייה2,@20260223))
+define case4()
+  under "After an adverse recommendation the government has 21 days plus the extension, capped at 42 more. A withdrawal in time stops the deemed approval (4)" if not (תזונהע_המליצה_בעד(@פנייה1,@20260223))

@@ -1,0 +1,8 @@
+define case1()
+  under "A shipment leaves with a dispatch certificate, and with a signed veterinary certificate when one is required" if not (תזונהט_הוצאה_אסורה(@מפעל,@ש1,@20250310))
+define case2()
+  under "A shipment leaves with a dispatch certificate, and with a signed veterinary certificate when one is required (2)" if תזונהט_הוצאה_אסורה(@מפעל,@ש2,@20250310)
+define case3()
+  under "A shipment leaves with a dispatch certificate, and with a signed veterinary certificate when one is required (3)" if תזונהט_חייב_להעביר_למערכת(@מפעל,@ש1,@20250310)
+define case4()
+  under "The certificate must be at most twenty-four hours old on arrival" if not (תזונהט_קבלה_אסורה(@משחטה,@ש1,@20250310))

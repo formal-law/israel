@@ -1,2 +1,2 @@
-define fdFine()
-  under "fdFine" if גשרמזון_דרישה_בעניין_תאריך(@צדאלף,@מזוןאלף,@תיקאלף) and not גשרמזון_דרישה_בעניין_תאריך(@צדאלף,@מזוןבית,@תיקאלף)
+define case1()
+  under "Lead over the maximum: a breach that can be fined only for an act from 1 January 2025" if גשרמזון_הפרת_הוראה_מאומצת(@1,@המפעל,@רוטב,@המעשה)

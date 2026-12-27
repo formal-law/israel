@@ -1,0 +1,4 @@
+define case1()
+  under "Buying from an unlicensed manufacturer binds the buyer who bought from that manufacturer" if תזונהל_עבירה(@233,@חנות,@עוגות,@קנייה)
+define case2()
+  under "Buying from an unlicensed manufacturer binds the buyer who bought from that manufacturer (2)" if not (תזונהל_עבירה(@233,@מכולת,@עוגות,@קנייה))

@@ -1,0 +1,2 @@
+define case1()
+  under "Results sent on the twenty-first day are admissible, and a day later they are not" if תזונהח_תעודה_קבילה(@בדיקה1) and not תזונהח_תעודה_קבילה(@בדיקה2)

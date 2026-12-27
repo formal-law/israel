@@ -1,5 +1,6 @@
 {
   "parts": [
+    "fdCal",
     "fd01",
     "fd02",
     "fd03",
@@ -25,8 +26,16 @@
     "fdFine"
   ],
   "assemblies": {
+    "fdCal": {
+      "books": [
+        "fdCal.law"
+      ],
+      "record": "fdCal.cases.law",
+      "contract": "fdCal.contract"
+    },
     "fd01": {
       "books": [
+        "fdCal.law",
         "fd01.law"
       ],
       "record": "fd01.cases.law",
@@ -34,6 +43,7 @@
     },
     "fd02": {
       "books": [
+        "fdCal.law",
         "fd02.law"
       ],
       "record": "fd02.cases.law",
@@ -41,6 +51,7 @@
     },
     "fd03": {
       "books": [
+        "fdCal.law",
         "fd03.law"
       ],
       "record": "fd03.cases.law",
@@ -48,6 +59,7 @@
     },
     "fd04": {
       "books": [
+        "fdCal.law",
         "fd04.law"
       ],
       "record": "fd04.cases.law",
@@ -55,6 +67,7 @@
     },
     "fd05": {
       "books": [
+        "fdCal.law",
         "fd05.law"
       ],
       "record": "fd05.cases.law",
@@ -62,6 +75,7 @@
     },
     "fd06": {
       "books": [
+        "fdCal.law",
         "fd06.law"
       ],
       "record": "fd06.cases.law",
@@ -69,6 +83,7 @@
     },
     "fd07": {
       "books": [
+        "fdCal.law",
         "fd07.law"
       ],
       "record": "fd07.cases.law",
@@ -76,6 +91,7 @@
     },
     "fd08": {
       "books": [
+        "fdCal.law",
         "fd08.law"
       ],
       "record": "fd08.cases.law",
@@ -83,6 +99,7 @@
     },
     "fd09": {
       "books": [
+        "fdCal.law",
         "fd09.law"
       ],
       "record": "fd09.cases.law",
@@ -90,6 +107,7 @@
     },
     "fd10": {
       "books": [
+        "fdCal.law",
         "fd10.law"
       ],
       "record": "fd10.cases.law",
@@ -97,6 +115,7 @@
     },
     "fd11": {
       "books": [
+        "fdCal.law",
         "fd11.law"
       ],
       "record": "fd11.cases.law",
@@ -104,6 +123,7 @@
     },
     "fd12": {
       "books": [
+        "fdCal.law",
         "fd12.law"
       ],
       "record": "fd12.cases.law",
@@ -111,6 +131,7 @@
     },
     "fd13": {
       "books": [
+        "fd13-deps.law",
         "fd13.law"
       ],
       "record": "fd13.cases.law",
@@ -118,6 +139,7 @@
     },
     "fd14": {
       "books": [
+        "fd14-deps.law",
         "fd14.law"
       ],
       "record": "fd14.cases.law",
@@ -125,6 +147,7 @@
     },
     "fd15": {
       "books": [
+        "fd15-deps.law",
         "fd15.law"
       ],
       "record": "fd15.cases.law",
@@ -132,6 +155,7 @@
     },
     "fd16": {
       "books": [
+        "fd16-deps.law",
         "fd16.law"
       ],
       "record": "fd16.cases.law",
@@ -139,6 +163,7 @@
     },
     "fd17": {
       "books": [
+        "fd17-deps.law",
         "fd17.law"
       ],
       "record": "fd17.cases.law",
@@ -146,6 +171,7 @@
     },
     "fd18": {
       "books": [
+        "fd18-deps.law",
         "fd18.law"
       ],
       "record": "fd18.cases.law",
@@ -153,6 +179,7 @@
     },
     "fd19": {
       "books": [
+        "fd19-deps.law",
         "fd19.law"
       ],
       "record": "fd19.cases.law",

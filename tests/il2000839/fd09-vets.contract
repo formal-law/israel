@@ -1,0 +1,8 @@
+define case1()
+  under "A town hands its market inspection to the corporation four months after its notice at the earliest" if תזונהט_הפיקוח_עבר_לתאגיד(@חולון,@20250510) and not תזונהט_הפיקוח_עבר_לתאגיד(@חולון,@20250509)
+define case2()
+  under "A town hands its market inspection to the corporation four months after its notice at the earliest (2)" if not (תזונהט_הפיקוח_עבר_לתאגיד(@בתים,@20250510))
+define case3()
+  under "An immediate cancellation takes effect at once and the hearing is late from the eighth day" if תזונהט_מוסמך_במפעל(@רופאה,@20250105) and not תזונהט_מוסמך_במפעל(@רופאה,@20250110)
+define case4()
+  under "An immediate cancellation takes effect at once and the hearing is late from the eighth day (2)" if תזונהט_שימוע_דחוף_באיחור(@הסמכה1,@20250118) and not תזונהט_שימוע_דחוף_באיחור(@הסמכה1,@20250117)

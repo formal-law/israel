@@ -1,0 +1,4 @@
+define case1()
+  under "A suspension after a serious event ends forty-five days after the inquiry, and in any case after a year" if תזונהח_מותלה_בשל_אירוע(@רישיון1,@20240516) and not תזונהח_מותלה_בשל_אירוע(@רישיון1,@20240517)
+define case2()
+  under "A suspension after a serious event ends forty-five days after the inquiry, and in any case after a year (2)" if תזונהח_מותלה_בשל_אירוע(@רישיון2,@20250309) and not תזונהח_מותלה_בשל_אירוע(@רישיון2,@20250310)

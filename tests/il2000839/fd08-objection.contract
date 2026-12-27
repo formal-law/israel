@@ -1,0 +1,6 @@
+define case1()
+  under "A release objection is late after fifteen days, or thirty when extended" if תזונהח_הכרעה_באיחור(@השגה1,@20250317) and not תזונהח_הכרעה_באיחור(@השגה1,@20250316)
+define case2()
+  under "A release objection is late after fifteen days, or thirty when extended (2)" if תזונהח_הכרעה_באיחור(@השגה2,@20250401) and not תזונהח_הכרעה_באיחור(@השגה2,@20250331)
+define case3()
+  under "Filing an objection does not hold the decision up" if not (תזונהח_ההחלטה_מעוכבת(@החלטה1,@20250310))

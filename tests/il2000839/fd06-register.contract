@@ -1,0 +1,4 @@
+define case1()
+  under "A renewal filed with its documents ninety days ahead keeps the certificate alive, and a day less does not" if תזונהו_רשום(@אורי,@20250111) and not תזונהו_רשום(@אורי,@20250302)
+define case2()
+  under "A renewal filed with its documents ninety days ahead keeps the certificate alive, and a day less does not (2)" if תזונהו_רשום(@נטע,@20250110) and not תזונהו_רשום(@נטע,@20250111)

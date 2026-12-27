@@ -1,0 +1,6 @@
+define case1()
+  under "A delivery note issued exactly 24 hours before arrival is timely, and a note for another consignment is no help" if not (תזונהי_מכירה_או_החזקה_אסורה(@חנות,@משלוח1,@20170111))
+define case2()
+  under "A delivery note issued exactly 24 hours before arrival is timely, and a note for another consignment is no help (2)" if תזונהי_מכירה_או_החזקה_אסורה(@חנות,@משלוח2,@20170111)
+define case3()
+  under "The fourth vehicle requirement starts after six months unless postponed" if not תזונהי_נדרש_183_4(@20160831) and תזונהי_נדרש_183_4(@20160901)

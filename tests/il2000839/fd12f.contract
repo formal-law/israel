@@ -1,0 +1,6 @@
+define case1()
+  under "The duty to hold an approval under the new wording begins on 1 August 2026, and earlier acts are tested under the former wording" if תזונהל_עבירה(@223,@יבואנית,@חטיפים,@אוגוסט)
+define case2()
+  under "The duty to hold an approval under the new wording begins on 1 August 2026, and earlier acts are tested under the former wording (2)" if across some record (תזונהל_עבירה(@223,@יבואנית,@חטיפים,@לפני_אוגוסט)) and across some record (not (תזונהל_עבירה(@223,@יבואנית,@חטיפים,@לפני_אוגוסט)))
+define case3()
+  under "The duty to hold an approval under the new wording begins on 1 August 2026, and earlier acts are tested under the former wording (3)" if תזונהל_עבירה(@223,@יבואנית,@חטיפים,@לפני_אוגוסט) or not תזונהל_עבירה_לפי_הנוסח_הקודם(@223,@יבואנית,@חטיפים,@לפני_אוגוסט)

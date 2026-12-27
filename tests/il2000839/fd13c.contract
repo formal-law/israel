@@ -1,0 +1,8 @@
+define case1()
+  under "Adopted provisions: item 12 of schedule 2B binds from 2026; a marketer whose supplier was located is spared" if not (תזונהמ_הפרה_מאומצת(@יבואן,@חטיף,@מידע_2025))
+define case2()
+  under "Adopted provisions: item 12 of schedule 2B binds from 2026; a marketer whose supplier was located is spared (2)" if תזונהמ_הפרה_מאומצת(@יבואן,@חטיף,@מידע_2026)
+define case3()
+  under "Adopted provisions: item 12 of schedule 2B binds from 2026; a marketer whose supplier was located is spared (3)" if across some record (תזונהמ_הפרה_מאומצת(@מכולת,@חטיף,@מידע_2026)) and across some record (not (תזונהמ_הפרה_מאומצת(@מכולת,@חטיף,@מידע_2026)))
+define case4()
+  under "Adopted provisions: item 12 of schedule 2B binds from 2026; a marketer whose supplier was located is spared (4)" if תזונהמ_הפרה_מאומצת(@מכולת,@חטיף,@מידע_2026) or תזונהמ_אותר_הספק(@מכולת,@חטיף,@מידע_2026)

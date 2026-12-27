@@ -1,0 +1,6 @@
+define case1()
+  under "Lead over the maximum: a breach that can be fined only for an act from 1 January 2025" if גשרמזון_הפרת_הוראה_מאומצת(@1,@המפעל,@רוטב,@המעשה)
+define case2()
+  under "Lead over the maximum: a breach that can be fined only for an act from 1 January 2025 (2)" if not (גשרמזון_הפרת_הוראה_מאומצת(@1,@המפעל,@רוטב,@המוקדם))
+define case3()
+  under "Lead over the maximum: a breach that can be fined only for an act from 1 January 2025 (3)" if not (גשרמזון_הפרת_הוראה_מאומצת(@4,@המפעל,@רוטב,@המעשה))

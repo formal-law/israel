@@ -1,0 +1,4 @@
+define case1()
+  under "A suspension on suspicion runs for one month" if תזונהג_מותלה(@רישיון3,@20250410)
+define case2()
+  under "A suspension on suspicion runs for one month (2)" if not (תזונהג_מותלה(@רישיון3,@20250411))

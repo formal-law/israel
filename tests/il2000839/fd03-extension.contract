@@ -1,0 +1,4 @@
+define case1()
+  under "The director may extend a suspension by up to three more months" if תזונהג_מותלה(@רישיון2,@20250910)
+define case2()
+  under "The director may extend a suspension by up to three more months (2)" if not (תזונהג_מותלה(@רישיון2,@20250911))

@@ -1,0 +1,6 @@
+define case1()
+  under "Extensions carry the order up to a year beyond its first six months, whatever later day they name" if תזונהח_הוראת_סכנה_מחייבת(@הוראה1,@טחינה,@20260210)
+define case2()
+  under "Extensions carry the order up to a year beyond its first six months, whatever later day they name (2)" if תזונהח_הוראת_סכנה_מחייבת(@הוראה1,@טחינה,@20260710)
+define case3()
+  under "Extensions carry the order up to a year beyond its first six months, whatever later day they name (3)" if not (תזונהח_הוראת_סכנה_מחייבת(@הוראה1,@טחינה,@20260711))

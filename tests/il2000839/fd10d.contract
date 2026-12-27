@@ -1,0 +1,6 @@
+define case1()
+  under "A higher actual wage is made up only in the two years after the transition" if תזונהי_תוספת_לרשות(@עירייה,@פברואר,@1500)
+define case2()
+  under "A higher actual wage is made up only in the two years after the transition (2)" if not (תזונהי_תוספת_לרשות(@עירייה,@מרץ,@1500))
+define case3()
+  under "A higher actual wage is made up only in the two years after the transition (3)" if not (תזונהי_הפחתה_לרשות(@עירייה,@פברואר,@1500))

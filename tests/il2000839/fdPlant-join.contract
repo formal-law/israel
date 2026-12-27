@@ -1,0 +1,6 @@
+define case1()
+  under "A licence and a safety undertaking for the same site cover ordinary food, but not food of the eleventh schedule" if גשרמזון_ייצור_מכוסה_במסלול_מלא(@אלון,@ריבה,@מפעל,@20260801)
+define case2()
+  under "A licence and a safety undertaking for the same site cover ordinary food, but not food of the eleventh schedule (2)" if not (גשרמזון_ייצור_מכוסה_במסלול_מלא(@אלון,@נקניק,@מפעל,@20260801))
+define case3()
+  under "A licence and a safety undertaking for the same site cover ordinary food, but not food of the eleventh schedule (3)" if not (גשרמזון_ייצור_מכוסה_במסלול_מלא(@אלון,@ריבה,@מחסן,@20260801))

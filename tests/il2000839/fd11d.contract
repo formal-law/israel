@@ -1,0 +1,4 @@
+define case1()
+  under "A suspicious result goes to both the district physician and the director" if תזונהכחייב_להמציא_תוצאה(@נעם,@בדיקה,@20250610) or תזונהכעובד_משרד_הבריאות(@נעם,@20250110)
+define case2()
+  under "A suspicious result goes to both the district physician and the director (2)" if not (תזונהכחייב_להמציא_תוצאה(@נעם,@בדיקה,@20250616))

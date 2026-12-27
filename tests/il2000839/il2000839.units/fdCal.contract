@@ -1,0 +1,4 @@
+define fdCalMonth()
+  under "fdCalMonth" if חלפו_חודשים(@1,@20240131,@20240229)
+define fdCalDays()
+  under "fdCalDays" if not חלפו_יותר_מ(@30,@20240131,@20240301) and חלפו_יותר_מ(@21,@20240131,@20240229)

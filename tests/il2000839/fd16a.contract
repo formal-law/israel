@@ -1,0 +1,8 @@
+define case1()
+  under "Committee silence after 60 days counts as a favourable recommendation, and the shelf-life rule needs no Knesset committee" if not (תזונהע_רשאי_לקבוע_את_הפעולות(@השר,@מדף,@20260302))
+define case2()
+  under "Committee silence after 60 days counts as a favourable recommendation, and the shelf-life rule needs no Knesset committee (2)" if תזונהע_רשאי_לקבוע_את_הפעולות(@השר,@מדף,@20260303)
+define case3()
+  under "Committee silence after 60 days counts as a favourable recommendation, and the shelf-life rule needs no Knesset committee (3)" if תזונהע_המליצה_בעד(@נספח,@20260303)
+define case4()
+  under "Committee silence after 60 days counts as a favourable recommendation, and the shelf-life rule needs no Knesset committee (4)" if not (תזונהע_רשאי_לקבוע_את_הפעולות(@השר,@נספח,@20260303))
