@@ -1,0 +1,8 @@
+define case1()
+  under "Grade three after a grade two licence and the temporary experience route" if ניסיון_זמני(@רחלי,@קודמת) and not ניסיון_זמני(@רחלי,@חדשה)
+define case2()
+  under "Grade three after a grade two licence and the temporary experience route (2)" if הכשרה_שלישית(@רחלי,@חדשה) and מתן_רגיל(@רחלי,@חדשה) and not מתן_רגיל(@רות,@חדשה)
+define case3()
+  under "Renewal need not prove the same training" if חידוש_רגיל(@רחלי,@המשך,@ישן) and not מתן_רגיל(@רחלי,@המשך)
+define case4()
+  under "A foreign expert needs capacity over seventy" if מומחה_זר_לשלוש(@רות,@זמני,@שני,@12) and not מומחה_זר_לשלוש(@רות,@זמני,@אחד,@12)

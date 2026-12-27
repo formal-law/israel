@@ -1,0 +1,6 @@
+define case1()
+  under "A class exemption and the operator's separate restriction" if not חובת_רישוי(@דן,@שירות,@קטנה,@2027011600) and הפעלה_אסורה(@חברה,@דן,@שירות,@קטנה,@2027011600)
+define case2()
+  under "A class exemption and the operator's separate restriction (2)" if סכום_בסיס(@חברה,@מוקדם,@40000) and not הפעלה_בדרגה_שגויה(@חברה,@מוקדם)
+define case3()
+  under "A class exemption and the operator's separate restriction (3)" if סמכות_עיצום_לפי_התוספת(@רות,@חברה,@מוקדם,@2027011600) and not סמכות_עיצום_לפי_התוספת(@רות,@חברה,@מוקדם,@2027011601)

@@ -1,0 +1,8 @@
+define case1()
+  under "Missing instalment four accelerates the entire unpaid balance" if פריסה_מותרת(@דן,@תיק,@12,@2027021600) and not פריסה_מותרת(@דן,@תיק,@13,@2027021600) and not פריסה_פעילה(@דן,@תיק,@2027021600)
+define case2()
+  under "Missing instalment four accelerates the entire unpaid balance (2)" if פריסה_פעילה(@דן,@תיק,@2027052899) and not ריבית_ופיגורים(@דן,@תיק,@2027052899)
+define case3()
+  under "Missing instalment four accelerates the entire unpaid balance (3)" if ביטול_פריסה_ופירעון_מיידי_עם_ריבית(@דן,@תיק,@2027052900) and ריבית_ופיגורים(@דן,@תיק,@2027052901) and not פריסה_פעילה(@דן,@תיק,@2027052901)
+define case4()
+  under "Missing instalment four accelerates the entire unpaid balance (4)" if פריסה_בטלה(@דן,@תיק,@2027052902) and not נותר_לתשלום(@דן,@תיק,@2027052902)

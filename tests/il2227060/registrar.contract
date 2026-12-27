@@ -1,0 +1,8 @@
+define case1()
+  under "A demand survives succession, a premature delivery does not" if רשות_לדרוש_דיווח(@רות,@אישי,@מסמכים,@2026010100) and not רשות_לדרוש_דיווח(@אבי,@אישי,@מסמכים,@2026010100)
+define case2()
+  under "A demand survives succession, a premature delivery does not (2)" if דיווח_לרשם(@דן,@אישי,@מסמכים,@2026010101) and דיווח_לרשם(@דן,@אישי,@מסמכים,@2026010200) and דיווח_לרשם(@דן,@אישי,@מסמכים,@2026010300) and not דיווח_לרשם(@דן,@אישי,@מסמכים,@2026010301)
+define case3()
+  under "Two changes and a late update" if חובת_עדכון(@דן,@שם,@2026013199) and not איחור_בעדכון(@דן,@שם,@2026013199) and איחור_בעדכון(@דן,@שם,@2026020100)
+define case4()
+  under "Two changes and a late update (2)" if not חובת_עדכון(@דן,@שם,@2026020101) and איחור_בעדכון(@דן,@שם,@2026020101) and not איחור_בעדכון(@דן,@מען,@2026020101)

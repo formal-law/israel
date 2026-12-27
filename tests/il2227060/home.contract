@@ -1,0 +1,4 @@
+define case1()
+  under "The same residence and separate safeguards" if כניסת_מפקח(@רות,@הרצה,@בית,@2027012001) and בדיקת_עזר(@דן,@היתר,@רות,@הרצה,@2027012001) and not כניסת_בודק(@דן,@היתר,@רות,@רות,@הרצה,@בית,@2027012001)
+define case2()
+  under "A curable defect needs a demand" if ביטול_או_התליה(@דן,@היתר,@2027012001) and not ביטול_או_התליה(@רות,@היתר,@2027012001)

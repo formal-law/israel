@@ -1,0 +1,8 @@
+define case1()
+  under "Custody, transfer of information, destruction and notice" if אבטחת_מידע(@דן,@אחד,@2028010100) and not העברה_למפקח_בכיר(@דן,@אחד,@2028010100) and העברה_למפקח_בכיר(@דן,@אחד,@2028010101)
+define case2()
+  under "Custody, transfer of information, destruction and notice (2)" if העברה_למפקח_בכיר(@דן,@אחד,@2028010200) and not העברה_למפקח_בכיר(@דן,@אחד,@2028010300) and העברה_למפקח_בכיר(@דן,@שני,@2028010300)
+define case3()
+  under "Custody, transfer of information, destruction and notice (3)" if חובת_השמדה(@דן,@אחד,@2028010300) and not חובת_השמדה(@דן,@אחד,@2028010301)
+define case4()
+  under "Custody, transfer of information, destruction and notice (4)" if not הודעה_על_השמדה(@דן,@אחד,@2028010300) and הודעה_על_השמדה(@דן,@אחד,@2028010301) and not הודעה_על_השמדה(@דן,@אחד,@2028010302)

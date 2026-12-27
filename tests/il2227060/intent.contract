@@ -1,0 +1,6 @@
+define case1()
+  under "A future officer cannot give notice early" if כוונת_חיוב_בכתב(@רות,@דן,@תיק,@2027011601) and כוונת_חיוב_בכתב(@רות,@דן,@תיק,@2027011700) and not כוונת_חיוב_בכתב(@רות,@דן,@תיק,@2027011701)
+define case2()
+  under "A future officer cannot give notice early (2)" if not זכות_טיעון(@דן,@תיק,@2027011700) and זכות_טיעון(@דן,@תיק,@2027021799)
+define case3()
+  under "A future officer cannot give notice early (3)" if not דרישה_מכוח_שתיקה(@דן,@תיק,@2027021799) and דרישה_מכוח_שתיקה(@דן,@תיק,@2027021800)

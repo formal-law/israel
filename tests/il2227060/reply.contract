@@ -1,0 +1,6 @@
+define case1()
+  under "Thirty days for reasons and forty five for an appeal" if טיעון_בזמן(@דן,@מאוחר,@2027021500) and not טיעון_בזמן(@דן,@מאוחר,@2027021600)
+define case2()
+  under "Thirty days for reasons and forty five for an appeal (2)" if ערעור_לשלום_מושב_הנשיא(@דן,@מאוחר,@2027040200) and not ערעור_לשלום_מושב_הנשיא(@דן,@מאוחר,@2027040300)
+define case3()
+  under "Thirty days for reasons and forty five for an appeal (3)" if not (ערעור_לשלום_מושב_הנשיא(@רות,@מוקדם,@2027040300))

@@ -1,0 +1,8 @@
+define case1()
+  under "The current chair and a separate conflict" if איסור_טיפול(@אור,@מינוי,@2028010100) and הודעה_ליושב_ראש(@אור,@מינוי,@2028010100) and הודעה_ליושב_ראש(@אור,@מינוי,@2028010200)
+define case2()
+  under "The current chair and a separate conflict (2)" if not הודעה_ליושב_ראש(@אור,@מינוי,@2028010300) and הודעה_ליושב_ראש(@אור,@הכרה,@2028010300)
+define case3()
+  under "The current chair and a separate conflict (3)" if הודעה_לשר(@ניל,@הכרה,@2028010300) and not הודעה_לשר(@ניל,@הכרה,@2028010301)
+define case4()
+  under "The current chair and a separate conflict (4)" if שרידות_חרף_פגם(@ניל,@2028010300) and דיון_חסר(@ניל,@ישיבה,@2028010300) and not התקבלה(@ניל,@ישיבה,@מינוי,@1,@0,@2028010300)

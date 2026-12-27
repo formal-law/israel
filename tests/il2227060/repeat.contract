@@ -1,0 +1,4 @@
+define case1()
+  under "Sanctions for the same conduct and the later repeat" if תוספת_בגובה_העיצום(@דן,@נוסף,@קודם) and not תוספת_בגובה_העיצום(@גל,@נוסף,@קודם)
+define case2()
+  under "Sanctions for the same conduct and the later repeat (2)" if not מניעת_כפל(@דן,@נוסף,@מקביל,@2030010100) and מניעת_כפל(@דן,@נוסף,@מקביל,@2030010101) and not מניעת_כפל(@גל,@נוסף,@מקביל,@2030010101)

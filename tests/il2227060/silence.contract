@@ -1,0 +1,8 @@
+define case1()
+  under "Silence makes the notice a demand at the end of the response period" if זכות_טיעון(@דן,@תיק,@2027021599) and not דרישה_מכוח_שתיקה(@דן,@תיק,@2027021599)
+define case2()
+  under "Silence makes the notice a demand at the end of the response period (2)" if דרישה_מכוח_שתיקה(@דן,@תיק,@2027021600) and מועד_דרישה(@דן,@תיק,@20270215,@2027021600) and מועד_ערך(@דן,@תיק,@2027011601,@2027021600)
+define case3()
+  under "Silence makes the notice a demand at the end of the response period (3)" if נותר_לתשלום(@דן,@תיק,@2027031799) and not ריבית_ופיגורים(@דן,@תיק,@2027031799) and ריבית_ופיגורים(@דן,@תיק,@2027031800)
+define case4()
+  under "Silence makes the notice a demand at the end of the response period (4)" if גבייה_לאוצר_במרכז(@דן,@תיק,@2027031800) and not נותר_לתשלום(@דן,@תיק,@2027031801) and not ריבית_ופיגורים(@דן,@תיק,@2027031801)

@@ -1,0 +1,6 @@
+define case1()
+  under "Early fee regulations cannot move commencement before three months" if not תחולה(@מזגן,@2025041399) and תחולה(@מזגן,@2025041400)
+define case2()
+  under "Early fee regulations cannot move commencement before three months (2)" if not תחולה(@מתקן,@2026101399) and תחולה(@מתקן,@2026101400)
+define case3()
+  under "Early fee regulations cannot move commencement before three months (3)" if not אכיפה_מינהלית(@אתמול) and not אכיפה_מינהלית(@בוקר) and אכיפה_מינהלית(@ערב)
