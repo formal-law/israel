@@ -103,6 +103,8 @@ including where they differ from a provisional recommendation. These are languag
 | Disclosure, governance and reporting in banks | [Banking supervision](questions/depositors.md) |
 | The supplier, the customer, notice and remedies | [Consumer protection](questions/buyers.md) |
 | Service periods, performance and formal authority | [Institutions and service periods](questions/serviceperiods.md) |
+| The scope of a permit and the correct party | [International rules and trade](questions/border.md) |
+| The date of service and earlier conditions | [Service and historical changes](questions/transitions.md) |
 
 ## Three comparisons with the preceding rules
 
@@ -396,7 +398,27 @@ These targeted examples cannot estimate accuracy across the lawbook.
 | [Condominium earthquake strengthening](../tests/il2000415/REVIEW.md) | 22 | 7 | 52 | 20 | 3 |
 | [Emergency regulations on jurisdiction and legal assistance](../tests/il2157502/REVIEW.md) | 23 | 2 | 37 | 15 | 3 |
 | [Taxes (Collection) Ordinance](../tests/il2000886/REVIEW.md) | 33 | 5 | 58 | 21 | 9 |
-| **Total** | **351** | **59** | **778** | **264** | **89** |
+| [Police disability and survivor benefits](../tests/il2000426/REVIEW.md) | 18 | 2 | 43 | 13 | 6 |
+| [State economy arrangements, 1992](../tests/il2000260/REVIEW.md) | 21 | 4 | 86 | 25 | 14 |
+| [Religious court arbitration](../tests/il2242222/REVIEW.md) | 22 | 1 | 56 | 15 | 8 |
+| [Supplier payments](../tests/il2016309/REVIEW.md) | 24 | 3 | 59 | 16 | 6 |
+| [Prisoner transfers and foreign sentences](../tests/il2000476/REVIEW.md) | 19 | 3 | 41 | 17 | 4 |
+| **Total** | **455** | **72** | **1063** | **350** | **127** |
+
+Across the last five rows, 51 initial differences cleared, 35 persisted and three appeared.
+The editors replayed 104 runnable submissions without changing the questions. Missing dates,
+links or evidence can leave several answers open in one record.
+
+* In police benefits an earlier application can matter after commencement. The draft now
+  asks which death and which claimant an exclusion concerns. One previously settled answer
+  became open when that link was missing. Two readings of ministerial authority remain disputed.
+* In the 1992 arrangements, one payer's permission no longer decides another's charge.
+  Two answers became open for payments without matching indices. The other differences
+  include the effect of a partial permission and the timing of refunds.
+* Arbitration and supplier payments depend on separate dates for refusal, delivery, correction
+  and payment. The same physical delivery may have a disputed legal effect.
+* On transfer of a prisoner, an order and actual custody are distinct. The four remaining
+  questions turn on actual service, recognition of an earlier pardon, a listing and a refusal.
 
 In tax collection, 14 differences cleared and seven persisted. Two new answers stayed
 open because a record did not say which category of asset was held. Supplying that fact
