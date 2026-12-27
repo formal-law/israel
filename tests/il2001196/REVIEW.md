@@ -29,7 +29,8 @@ reviewed them.
   registration, subscriptions paid, bylaw approval, remuneration, joining,
   departure and [the temporary board](board.facts). Provide current balances,
   membership before departure and applicable bylaw findings. The board clock
-  starts when both registration and decision exist. A finding of no further
+  starts when both registration and decision exist. Its two years include the
+  matching last day (Interpretation Law §10(b)). A finding of no further
   need for supervision alone does not shorten it.
 - §§10–11 preserve external aid and distinguish ministerial responsibility
   from joint regulatory power. Record complete events and dated snapshots,

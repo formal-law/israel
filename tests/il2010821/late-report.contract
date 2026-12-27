@@ -1,0 +1,6 @@
+define case1()
+  under "A report on 5 November ends the duty and does not turn into a report made in time" if not (הדיווח_באיחור(@דן,@גן,@תשפו,@20251101))
+define case2()
+  under "A report on 5 November ends the duty and does not turn into a report made in time (2)" if חייב_לדווח_לממונה(@דן,@גן,@תשפו,@20251102) and הדיווח_באיחור(@דן,@גן,@תשפו,@20251102)
+define case3()
+  under "A report on 5 November ends the duty and does not turn into a report made in time (3)" if הדיווח_באיחור(@דן,@גן,@תשפו,@20251106) and not חייב_לדווח_לממונה(@דן,@גן,@תשפו,@20251106)

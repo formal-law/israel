@@ -1,0 +1,6 @@
+define case1()
+  under "A temporary adoption runs through the last day of the fourth month, clipped to a short month" if אימוץ_זמני(@א,@1)
+define case2()
+  under "A temporary adoption runs through the last day of the fourth month, clipped to a short month (2)" if אימוץ_זמני(@א,@2) and מוכרז(@חדש,@2)
+define case3()
+  under "A temporary adoption runs through the last day of the fourth month, clipped to a short month (3)" if not (אימוץ_זמני(@א,@3) or מוכרז(@חדש,@3))

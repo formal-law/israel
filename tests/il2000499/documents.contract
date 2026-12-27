@@ -1,0 +1,6 @@
+define case1()
+  under "A trader keeps an invoice through the last day of the sixth month, across New Year and a short February" if חייב_לשמור_מסמך(@מאפיות,@מכירה,@20200831)
+define case2()
+  under "A trader keeps an invoice through the last day of the sixth month, across New Year and a short February (2)" if חייב_לשמור_מסמך(@מאפיות,@מכירה,@20210228)
+define case3()
+  under "A trader keeps an invoice through the last day of the sixth month, across New Year and a short February (3)" if not (חייב_לשמור_מסמך(@מאפיות,@מכירה,@20210301))

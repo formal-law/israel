@@ -22,7 +22,7 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 * **§§14–16.** Court leave protects only disclosures made after it. Each disciplinary ground is separate.
 * **§§17–20.** Terms last three years. One further term needs a recommendation, and another appointment needs a three-year break. A member may finish a started case after the term, but not after resigning or being removed.
 * **§§22–24.** Five years run from the first day the council knew. After cancellation or suspension, one year is an additional limit.
-* **§§29–32, 37.** Sanctions bind from the decision unless stayed. An appeal alone changes nothing. Interim suspension lapses on completion of three months unless extended in time.
+* **§§29–32, 37.** Sanctions bind from the decision unless stayed. An appeal alone changes nothing. Interim suspension covers the last day of the three months and lapses the next day unless extended by then.
 * **§38.** Shekel interest accrues from 1 January 2025, and the former interest and linkage before that. Rates and the principal rules of §117 of the 2023 law are external.
 * **External.** Expenses (§2(ב)), publication of appointments, criminal procedure and penal amounts, content of regulations, and the text of the amendments in §§42–46 beyond who counts as an adviser.
 

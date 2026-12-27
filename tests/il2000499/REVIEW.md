@@ -19,7 +19,7 @@ The start and end of the state of emergency are listed. The end is the first day
 * **11A.** Proceedings brought while the company order applies are barred. A special manager serves up to three years.
 * **14, 18, 36.** The appeal period runs from knowledge of the order. The duty to obey runs from delivery, or two days after registered posting. Costs are not collected while an appeal is possible or pending.
 * **16J.** A temporary stop order ends after 30 days unless charges were filed by then.
-* **20–29.** Prohibitions look at the item and the control on the day of the act. Invoices, receipts and their retention are separate duties.
+* **20–29.** Prohibitions look at the item and the control on the day of the act. Invoices, receipts and their retention are separate duties. Retention includes the last day of the sixth month, see [documents](documents.facts).
 * **30–33.** Homes need a warrant. A seized thing is returned after 90 days without charges. Sale money is forfeited after another 90.
 * **39–39F, 40A.** Three classes of offence. Managers and employers carry the burden of proving both parts of the defence. An employee has a separate defence.
 * **41–46.** Prosecution, delegation, older orders and priority over other laws.
