@@ -1,17 +1,45 @@
-Gazette pages checked: SH 3572 p992 enactment, p1034 §131 visual, pp1035–36 §138 extracted. https://fs.knesset.gov.il/25/law/25_lsr_14308264.pdf
-Pinned https://he.wikisource.org/w/index.php?oldid=3099027 CC BY-SA 4.0. Preserved present Communications Law references because no §138 exception advances §131 from 28 July 2028. Consolidated both schedules with 2026 amounts in first, omitting editorial notes, amendment labels and signature. Earlier type 6002 LawID 2002275 (new version 25 p506) and type 6000 LawID 2106254 (3066 p58) remain unverified historical links.
-Expected day 14 covered but 15 excluded during inquiry. Personal import cannot rely on declaration. Unrelated approval cannot help. Immediate stop exception limited to sale or import, never recall. Unknown approval remains open. Reconsideration must involve same decision. Test 30-day mitigation, extension and turnover cap.
+# Wireless Telegraph Ordinance [New Version], 5732–1972 (il2000867)
 
-First reading. Numbered schedule II paragraphs parenthesized for reader. Status repeated as heading and body for expired/repealed units without printed captions. No new powers from those units. Facts open, dates YYYYMMDD, periods counted from specified trigger, days nonnegative, 11ה in working days, appointment and danger findings supplied. Model distinguishes ordinary and aircraft officers, pre-hearing stop from recall, day limits from hearing duties. Each actor/device pair represents one action and related permit in one scenario. §§6ה–6כב branch examples use statutory base sums before indexing, annual indexed amounts external, first schedule keyed by row. No general penalty computation or exhaustive implementing regulations. Missing approvals stay unknown. 17 contracts verified. Changing 4יב to less than 14 failed limit.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-## 2026-12-20-3583-0008
+## Sources
 
-SH 3583 §§1–2. Published after the 19 December register. Effective from the 28 July 2026 publication of SH 3572. Intervening acts and reliance require separate review. [Gazette p. 8](https://olaw.org.il/laws/law-3583.pdf#page=2)
+* Text pinned to https://he.wikisource.org/w/index.php?oldid=3099027 (CC BY-SA 4.0).
+* July 2026 edition: [SH 3572](https://fs.knesset.gov.il/25/law/25_lsr_14308264.pdf) p. 992, §131 on p. 1034 and §138 on pp. 1035–36. §131 would have changed the name of the Communications Law in §§1, 5 and 5ו(6) from 28 July 2028. Only the July rules carry that date.
+* December 2026 edition: [SH 3583 p. 8](https://olaw.org.il/laws/law-3583.pdf#page=2) §§1–2 repeals SH 3572 from its publication, so the change never takes effect. Acts and reliance in between are not decided.
+* The two consolidated texts are identical. The rules differ only in that date.
+* Earlier: type 6002 LawID 2002275 (new version 25 p. 506) and type 6000 LawID 2106254 (SH 3066 p. 58) remain unverified historical links.
+* The text prints §13(a)(1א) twice, once exempting the security forces and once charging them. The rules follow the second.
 
-# Retrospective reading at 20 December 2026
+## How to supply records
 
-Checked the rendered [SH 3572](https://olaw.org.il/laws/law-3572.pdf) amendment, extracted §§138–149 and [SH 3583 p. 8](https://olaw.org.il/laws/law-3583.pdf) §§1–2 in the rendered check image. The default two-year period ran from publication on 28 July 2026. No exception, transition or savings provision individually advances or preserves this amendment. The retrospective projection displaces it from 28 July 2026 and therefore removes the switch expected on 28 July 2028. No general revival, validation or disposition of intervening acts, reliance or accrued rights is inferred.
+* Days are `YYYYMMDD`. An end day is the first day on which the state no longer exists. The last day of a permit is still in force.
+* One act has one day. Record continuing possession as an act on each day examined.
+* Licences and conformity approvals are both permits. A renewal, repeated order or new committee term gets a new name.
+* Who, what and when are closed registers. Grounds, danger, purpose and similar evaluations are open.
+* One breach has one offender, day and ground. An imposed sum needs both statutory sums of its ground in the record (`סוג שקלים = …`), or the updated sum from the Gazette. Otherwise the record stops.
+* The end of two working days, the updated sums and the number of days of a continuing breach are supplied.
+* Record a delegation only if it covers the power used.
 
-SH 3572 §131 p. 1034 would have changed the law name in §1 including the control and security definitions, §5 terminal equipment and §5ו(6) frequency criteria. Expect the existing Communications Law reference and dealer exemption to continue across the scheduled date. Registration and reporting must match that dealer and device. Meeting ministerial conditions alone is insufficient.
+## Reading by section
 
-No textual replacement needed. The July text correctly contains all four existing references and the definition. Its standalone future name switch tracked §138(a) correctly at publication, without changing the dealer test. Removed that switch and replaced its obsolete date probes with dated transactions under §5. The dealer-device facts represent stable status over these three dates. The legal equipment classification remains external under the existing Communications Law, as do the §1 control, security and §5ו(6) cross-law criteria. No change inferred to the separate communications order in the schedule. No original July error found. All 17 checks passed. Accepting reporting by any dealer in a scratch copy failed differentDealer.
+* **§§1–4.** Security equipment is outside everything except §5ד and the fee rules, while the forces hold it.
+* **§§4א–4ח.** The act needs a licence that covers its kind and equipment, held by the actor and in force that day. Revocation, suspension and restriction need authority, a prior hearing and a ground. An aircraft station belongs to the aviation authority.
+* **§§4ט–4יח.** Equipment in the approval track needs conformity approval for import and production, and nothing for use or trade. A declaration does not serve personal imports, or anyone during an order under §4יב.
+* **§4יט, §5.** Exemptions never reach §5ד. The dealer's exemption covers trade only.
+* **§§5ה–5יד.** The decision, the permission to allocate and the allocation are separate. An early allocation is the committee's breach, not the user's. The quorum is five of eight, even when seats are vacant.
+* **§§5טו–5טז.** Each order has its own authority, hearing, term and breach.
+* **Chapter 7.** The Director's reasonable basis allows a notice. Whether the records make out the breach is a separate conclusion. Silence becomes a demand when the time to argue ends, and payment and appeal periods run from there. Sums are compared by multiplication.
+* **Chapter 8.** Maximum penalties as stated. Fines without a sum, and daily fines under §8, belong to the general law.
+* **§§11א–11ה.** Delegation under §12א does not reach these powers.
+* **§13(ג).** Fee credits are counted in quarters, assuming the yearly fee divides equally.
+
+External: the regulations, the aviation law on delegation and inspectors, the freedom of information limits, interest, indexation, the powers in §11ב(א)(1) and (4), court applications under §§11ד(ו) and 11ה(ד), fee regulations under §13(א)(1), (3) and (4), and international rules. Part B of the first schedule is empty in the source, and no row of part A matches the rules under §4טו(ג).
+
+## Questions for review
+
+1. **§5טו(ב).** The Director gives no final decision within 30 days. Does the temporary stop lapse? The draft keeps it in force and marks the Director late (`directives.facts`).
+2. **§5י(א).** A decision of 1 June may be allocated "at the end of 21 days". The draft allows it from 23 June, not on 22 June (`frequency.facts`).
+3. **§6י.** An aggravated breach is repeated. The draft adds 100% of the fixed sum, not of the increased one, and does the same for the daily fiftieth (`amounts.facts`).
+4. **§6ה(א)(6), §4ט(ג).** A person imports one device for personal use without approval. The draft finds a breach but no financial sanction and no licence offence (`breaches.facts`).
+5. **§6יח(א).** After a warning the Director demands payment at once, and the offender argues in time. The draft keeps the debt payable while the Director must decide (`procedure.facts`).
