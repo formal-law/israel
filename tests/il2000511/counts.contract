@@ -1,0 +1,8 @@
+define case1()
+  under "No observed totals at any site" if across some record (אתר_לפי_פרט_ט(@מכון,@2025050100)) and across some record (not (אתר_לפי_פרט_ט(@מכון,@2025050100)))
+define case2()
+  under "No observed totals at any site (2)" if across some record (אתר_לפי_פרט_ו(@תחנה,@2025050100)) and across some record (not (אתר_לפי_פרט_ו(@תחנה,@2025050100)))
+define case3()
+  under "No observed totals at any site (3)" if across some record (מלון_ציבורי(@מלון,@2025050100)) and across some record (not (מלון_ציבורי(@מלון,@2025050100)))
+define case4()
+  under "No observed totals at any site (4)" if across some record (אתר_לפי_פרט_ד(@מטוס,@2025050100)) and across some record (not (אתר_לפי_פרט_ד(@מטוס,@2025050100)))
