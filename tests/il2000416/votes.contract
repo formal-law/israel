@@ -1,0 +1,4 @@
+define case1()
+  under "Exactly three quarters of apartments still require two thirds of the shares" if סף_רגיל(@הר,@ראשונה) and not סף_רגיל(@הר,@שנייה)
+define case2()
+  under "Exactly three quarters of apartments still require two thirds of the shares (2)" if across some record (סף_רגיל(@הר,@שלישית)) and across some record (not (סף_רגיל(@הר,@שלישית)))

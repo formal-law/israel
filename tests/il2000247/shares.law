@@ -1,0 +1,19 @@
+# Written by tools/cases.py from shares.facts. Change that file.
+סוג אדם = אור
+סוג מספר_יום = 46023
+סוג מספרי = 0
+סוג עניין = עסק
+סוג קבלה = אין
+סוג רגע = 1
+סוג שנה = 2026
+סוג תאריך = 20260101
+
+# לוח השנה
+כן מספרו_בלוח(20260101,46023)
+
+# No numeric measurements supplied
+כן יום_המועד(1,20260101)
+כן חברות_רוכשת_ונרכשת(עסק)
+
+# Missing intervals without supplying candidates
+כן פנייה_לייעוץ(אור,עסק)

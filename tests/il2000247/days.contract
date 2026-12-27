@@ -1,0 +1,8 @@
+define case1()
+  under "Consultation is specific to the body, measured in working days" if נשלמה_היוועצות_ללא_מענה(@מועצה,@לול) and not נשלמה_היוועצות_ללא_מענה(@ממונה,@לול)
+define case2()
+  under "Consultation is specific to the body, measured in working days (2)" if across some record (נשלמה_היוועצות_ללא_מענה(@ממונה,@אחר)) and across some record (not (נשלמה_היוועצות_ללא_מענה(@ממונה,@אחר)))
+define case3()
+  under "The interval before seeking a change to each agreed order" if הודעה_מוקדמת_לצו(@שני) and not הודעה_מוקדמת_לצו(@צו)
+define case4()
+  under "The interval before seeking a change to each agreed order (2)" if across some record (הודעה_מוקדמת_לצו(@אחר)) and across some record (not (הודעה_מוקדמת_לצו(@אחר)))
