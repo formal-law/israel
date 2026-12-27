@@ -420,9 +420,33 @@ These targeted examples cannot estimate accuracy across the lawbook.
 | [Religious court arbitration](../tests/il2242222/REVIEW.md) | 22 | 1 | 56 | 15 | 8 |
 | [Supplier payments](../tests/il2016309/REVIEW.md) | 24 | 3 | 59 | 16 | 6 |
 | [Prisoner transfers and foreign sentences](../tests/il2000476/REVIEW.md) | 19 | 3 | 41 | 17 | 4 |
-| **Total** | **455** | **72** | **1063** | **350** | **127** |
+| [Freedom of information, latest edition](../tests/il2000657/REVIEW.md) | 19 | 8 | 62 | 21 | 4 |
+| [Television accessibility, December edition](../tests/il2001226/REVIEW.md) | 20 | 5 | 56 | 18 | 5 |
+| [Tekuma rehabilitation](../tests/il2230735/REVIEW.md) | 26 | 2 | 60 | 16 | 3 |
+| [State education](../tests/il2000665/REVIEW.md) | 27 | 5 | 45 | 13 | 5 |
+| [Defence export controls](../tests/il2000495/REVIEW.md) | 26 | 7 | 47 | 18 | 8 |
+| **Total** | **573** | **99** | **1333** | **436** | **152** |
 
-Across the last five rows, 51 initial differences cleared, 35 persisted and three appeared.
+For the five titles from freedom of information through defence export controls, editors replayed
+118 runnable records unchanged. Of 86 initial differences, 62 cleared and 24 persisted.
+One new difference appeared. The 27 rejected submissions contributed no answers.
+
+* In freedom of information, two remaining differences involve missing evidence of the
+  extent of a refusal or the petitioner’s role. Two concern a transfer order and the effect
+  of a separate prohibition on disclosure.
+* For television accessibility, a channel factor and a programme rate have different
+  meanings. Identifying the recipient of a grant and the rules actually adopted
+  resolves otherwise open questions in separate controls.
+* The Tekuma examples ask whether a report remains overdue after late delivery and
+  what can be inferred without evidence of the filer’s authority or the tax base.
+* In state education, registration by one parent and a declaration by that parent are
+  separate questions. Four differences concern interpretations. In the fifth, a textbook
+  record gave five years without excluding a shorter period for the same school.
+* In defence export controls, the remaining differences include a record expecting
+  opposite answers to the same question, missing evidence of the actor’s status,
+  expired licences and the distinction between a payment regime and an actual surcharge.
+
+From police benefits through prisoner transfers, 51 initial differences cleared, 35 persisted and three appeared.
 The editors replayed 104 runnable submissions without changing the questions. Missing dates,
 links or evidence can leave several answers open in one record.
 
