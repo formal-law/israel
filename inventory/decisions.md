@@ -145,6 +145,7 @@ including where they differ from a provisional recommendation. These are languag
 | Conditions on authority and payments | [Transport and transactions](questions/coverage.md) |
 | Qualifying dates, overlapping payments and evidence of loss | [Disengagement and compensation](questions/longform.md) |
 | Earlier decisions under amended provisions | [Release and budget arrangements](questions/versionscope.md) |
+| Who decides and when the decision binds | [Public administration](questions/officials.md) |
 
 ## Three comparisons with the preceding rules
 
