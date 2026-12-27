@@ -115,47 +115,50 @@ assert.equal(landLex.term('קרקע_בישראל_מסא'),'קרקע בישראל
 assert.equal(landLex.sort('זכות_נדלן'),'זכות');
 console.log('Book-specific abbreviations, collisions and unchanged external names passed.');
 
-// The official in these entries is not the unnamed person argument.
-const inspectors=latest('il2000791');
-const inspector=read(inspectors,inspectors.relations.find(r=>r.name==='מבקר'));
-assert.match(inspector,/שר החקלאות מינה את האדם למבקר/);
-assert.doesNotMatch(inspector,/האדם מינה/);
-const permits=latest('il2000865');
-const request=read(permits,permits.relations.find(r=>r.name==='בקשת_נטיעה_במועד'));
-assert.match(request,/לא יאוחר מ־31 בינואר באותה שנה/);
-const permit=read(permits,permits.relations.find(r=>r.name==='נותר_לפקיד_לתת_רשיון'));
-assert.match(permit,/המנהל אישר את בקשת האדם/);
-assert.match(permit,/לא ניתן לאדם רישיון .* החל מ־.* ועד יום הייחוס \(כולל\)/);
-const proceedings=latest('il2000963');
-assert.match(read(proceedings,proceedings.relations.find(r=>r.name==='מתנהל')),
-  /ההליך לא הסתיים עד יום הייחוס \(כולל\)/);
-console.log('Appointing and licensing authorities, annual deadlines and event cutoffs passed.');
-
-// A death on commencement day belongs to the positive ground. The
-// opposite ground negates commencement alone, never the death.
-const succession=latest('il2000322');
-const successionLex=lexicon(succession,vocabularyFor(succession),cardinality);
-for(const [name,expected,negative] of [
-  ['חל_החוק_על_הירושה','חוק הירושה חל על העיזבון אם המוריש נפטר ביום תחילת החוק או לאחריו',false],
-  ['חל_הדין_הקודם','הדין הקודם חל על העיזבון אם המוריש נפטר לפני יום תחילת החוק',true]
-]){
-  const rule=succession.relations.find(r=>r.name===name);
-  const calls=[];
-  const result=definition(rule,successionLex,(node,env,origin)=>calls.push([node[1],origin]),
-    undefined,{conclusions:true,topics:true});
-  const heading=result.conclusion.parts.map(p=>p.text??p).join(result.conclusion.separator);
-  assert.equal(heading+' '+result.text.replace(/<[^>]+>/g,''),expected);
-  assert.deepEqual(calls.map(([id,o])=>[id,o.negative]),[['פטירה',false],['תחילה',negative]]);
-  assert.deepEqual(calls[1][1].describedBy,[{key:1,position:1}]);
+// Vary the names and argument positions independently. In particular
+// neither lookup alone determines the result of the joined definition.
+function joined({label='הזמנה',filter='cutoff',reverse=false,negate=false,
+                 op='≥',value='20320229',keys=2,alter=x=>x}={}){
+  const owner=['key','מסמך'],middle=['via','בקשה'],out=['result','תאריך'];
+  const pair=(x,y)=>reverse?[y,x]:[x,y];
+  const call=(id,fields)=>['call',id,fields.map(([v])=>['role',v])];
+  const lookup=(id,x,y)=>call(id,pair(x,y));
+  const upper=(id,x,y)=>['every',...x,['compare','≤',['count',...y,lookup(id,x,y)],['value','1']]];
+  const source=alter({name:label,roles:pair(owner,out),clauses:[{witnesses:[middle],body:[
+    'and',lookup('next',middle,out),lookup('start',owner,middle)
+  ]}]});
+  const test=call(filter,[out]);
+  const rule={name:'question',roles:[owner],clauses:[{witnesses:[out],
+    body:['and',lookup(label,owner,out),negate?['not',test]:test]}]};
+  const doc={format:'hereby.structure/1',id:'generated',
+    inputs:[{name:'known',roles:[owner,out]},{name:'start',roles:pair(owner,middle)},{name:'next',roles:pair(middle,out)}],
+    assumptions:[upper('start',owner,middle),upper('next',middle,out)].slice(0,keys),
+    relations:[source,{name:filter,roles:[out],clauses:[{witnesses:[],body:[
+      'compare',op,['role',out[0]],['value',value]
+    ]}]},rule]};
+  const lex=lexicon(doc,vocabularyFor(doc),cardinality);
+  const links=[];
+  const result=definition(rule,lex,(node,_,origin)=>links.push({id:node[1],...origin}));
+  assert.deepEqual(links.map(t=>t.id),[label,filter]);
+  assert.deepEqual(links.map(t=>t.negative),[false,negate]);
+  assert.equal(lex.unique(label,reverse?0:1),undefined);
+  return {links,text:result.text.replace(/<[^>]+>/g,'')};
 }
-const commencement=succession.relations.find(r=>r.name==='תחילה');
-const base=commencement.clauses[0].body;
-for(const body of [
-  ['compare','>',...base.slice(2)],['compare','≥',base[2],['value','20230229']],
-  ['and',base,base]
-]){
-  const changed={...commencement,clauses:[{...commencement.clauses[0],body}]};
-  const doc={...succession,relations:succession.relations.map(r=>r===commencement?changed:r)};
-  assert.equal(lexicon(doc,vocabularyFor(doc)).word('תחילה').when,undefined);
+for(const reverse of [false,true])for(const label of ['הזמנה','מסירה','field']){
+  const filter=reverse?'window':'limit';
+  const {links,text}=joined({label,reverse,filter});
+  assert.equal(links[0].wording.kind,'field');
+  assert.deepEqual(links[1].describedBy,[{key:1,position:reverse?0:1}]);
+  assert.match(text,/ב־29 בפברואר 2032 או לאחר מכן/);
+  assert.match(joined({label,reverse,filter,negate:true}).text,/לפני 29 בפברואר 2032/);
+  assert.match(joined({label,reverse,filter,op:'>',value:'20320301'}).text,/אחרי 1 במרץ 2032/);
 }
-console.log('Inheritance before and from commencement, including links to both predicates, passed.');
+for(const options of [
+  {keys:0},{keys:1},{value:'20310229'},{negate:true,op:'='},
+  {alter:r=>({...r,coverage:['call','known',[['role','key'],['role','result']]]})},
+  {alter:r=>({...r,clauses:[...r.clauses,...r.clauses]})},
+  {alter:r=>{r.clauses[0].body[0]='or';return r}},
+  {alter:r=>{const a=r.clauses[0].body;a[1]=['not',a[1]];return r}},
+  {alter:r=>{r.clauses[0].witnesses=[];r.clauses[0].body=['call',r.name,[['role','key'],['role','result']]];return r}}
+])assert.notEqual(joined(options).links[0].wording.kind,'field');
+console.log('Composed partial keys, renamed fields, reversed signatures, polarity and conservative fallbacks passed.');

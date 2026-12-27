@@ -1,5 +1,4 @@
 import {hebrewTerms} from './hebrew-terms.js';
-import {dateLiteral} from './measurements.js';
 
 // Wording for the multi-field declarations used by the current register.
 // The renderer binds every placeholder against the ordered signature.
@@ -110,23 +109,6 @@ export const conventions={
 export function calendarWords(relations){
   const library=new Set(relations.filter(r=>r.library==='calendar').map(r=>r.name));
   const frames={};
-  // Only a single inclusive lower bound allows the two complementary
-  // adverbs. A heading named "commencement" may also have exceptions.
-  for(const r of relations){
-    if(r.name!=='תחילה'||r.coverage||r.roles.length!==1||r.clauses?.length!==1)continue;
-    const [[variable,sort]]=r.roles,[clause]=r.clauses;
-    const [kind,op,left,right]=clause.body;
-    if(!['תאריך','יום','מועד','רגע','זמן','עת'].includes(sort)||clause.witnesses.length||
-       kind!=='compare'||op!=='≥'||left[0]!=='role'||left[1]!==variable||
-       right[0]!=='value')continue;
-    const value=right[1];
-    if(!dateLiteral(value)&&!(conventions.orderedDays.includes(sort)&&/^\d{8}00$/.test(value)&&
-       dateLiteral(value.slice(0,8))))continue;
-    frames[sort]={words:{תחילה:{
-      ...say('{1:at} כבר נכנס החוק לתוקף','{1:at} טרם נכנס החוק לתוקף'),
-      when:'ביום תחילת החוק או לאחריו',negativeWhen:'לפני יום תחילת החוק'
-    }}};
-  }
   for(const id of ['חלפו_יותר_מ','אחרי_יותר_מ']){
     if(!library.has(id))continue;
     const frame=frames['ימים,תאריך,תאריך']??={words:{}};

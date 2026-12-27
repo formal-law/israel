@@ -58,50 +58,6 @@ const common={
 // Similar spelling in another book or another segment has no effect.
 const segments=names=>names.split(' ').map(id=>id+'_');
 const terms = {
-  il2000322:{nouns:{עיזבון:'m'},frames:{
-    'עיזבון':{words:{
-      חל_החוק_על_הירושה:{pattern:'חוק הירושה חל על {1:definite}'},
-      חל_הדין_הקודם:{pattern:'הדין הקודם חל על {1:definite}'},
-      נמשך_לפי_הדין_הקודם:{pattern:'הליך הירושה בעניין {1:definite} נמשך לפי הדין הקודם'}
-    }},
-    'עיזבון,תאריך':{words:{
-      הליך_ירושה_התחיל:{event:true,contextEvent:'ההליך החל',pattern:'הליך הירושה בעניין {1:definite} החל {2:at}'},
-      פטירה:{event:true,contextEvent:'המוריש נפטר',pattern:'בעל {1:definite} נפטר {2:at}',
-        negativePattern:'בעל {1:definite} לא נפטר {2:at}'},
-      חולק_העיזבון:{event:true,pattern:'{1:definite} חולק {2:at}',negativePattern:'{1:definite} לא חולק {2:at}'}
-    }},
-    'עיזבון,אדם':{words:{
-      עזבונו_של:{pattern:'{1:definite} הוא עיזבונו של {2:definite}',negativePattern:'{1:definite} אינו עיזבונו של {2:definite}'}
-    }}
-  }},
-  il2000791:{frames:{
-    'אדם,מועד':{words:{
-      מינה_החקלאות_לבדיקה:{event:true,pattern:'שר החקלאות מינה {1:את} למבקר {2:at}',
-        negativePattern:'שר החקלאות לא מינה {1:את} למבקר {2:at}'},
-      חדל_לבדוק:{event:true,pattern:'{1:definite} חדל לשמש מבקר {2:at}',negativePattern:'{1:definite} לא חדל לשמש מבקר {2:at}'},
-      מבקר:{pattern:'{1:definite} משמש מבקר {2:at}',negativePattern:'{1:definite} אינו משמש מבקר {2:at}'}
-    }},
-    'אדם,מינוי,מועד':{words:{
-      מינה_החקלאות_למנהל:{pattern:'שר החקלאות מינה {1:את} למנהל במסגרת {2:definite} {3:at}'}
-    }}
-  }},
-  il2000865:{frames:{
-    'אדם,מקום,תאריך':{words:{
-      אישר_מנהל_בקשה:{pattern:'המנהל אישר את בקשת {1:definite} לנטוע טבק {2:ב} {3:at}'},
-      ניתן_רשיון_נטיעה:{event:true,pattern:'ניתן {1:ל} רישיון לנטוע טבק {2:ב} {3:at}',
-        negativePattern:'לא ניתן {1:ל} רישיון לנטוע טבק {2:ב} {3:at}'},
-      בקשת_נטיעה_במועד:{pattern:'הגשת הבקשה של {1:definite} לנטוע טבק {2:ב} {3:at} עומדת בדרישת המועד'},
-      נותר_לפקיד_לתת_רשיון:{pattern:'על הפקיד לתת {1:ל} רישיון לנטוע טבק {2:ב} {3:at}'},
-      רשאי_לתת_באיחור:{pattern:'הפקיד רשאי לתת {1:ל} רישיון לנטוע טבק {2:ב} גם באיחור {3:at}'}
-    }},
-    'אדם,מקום':{words:{
-      טופס_שטח_באזור:{pattern:'{1:definite} פירט בטופס את שטח החלקה {2:ב} והגיש אותו לפקיד באזור'},
-      רשאי_להגביל_שטח:{pattern:'המנהל רשאי להגביל את שטח הנטיעה {2:ב} ברישיון של {1:definite}'}
-    }},
-    'אדם,מקום,תאריך,שנה':{words:{
-      ביקש_רשיון_נטיעה:{pattern:'{1:definite} ביקש {3:at} רישיון לנטוע טבק {2:ב} באותה {4}'}
-    }}
-  }},
   // The register uses different internal names in each of these books.
   // Restrict the stem and its position to the local naming convention.
   // The reader reserves the original labels and resolves collisions before
