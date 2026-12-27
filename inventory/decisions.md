@@ -105,6 +105,7 @@ including where they differ from a provisional recommendation. These are languag
 | Service periods, performance and formal authority | [Institutions and service periods](questions/serviceperiods.md) |
 | The scope of a permit and the correct party | [International rules and trade](questions/border.md) |
 | The date of service and earlier conditions | [Service and historical changes](questions/transitions.md) |
+| Linked claims, negotiation and sale | [Contracts, sale and remedies](questions/agreements.md) |
 
 ## Three comparisons with the preceding rules
 
@@ -337,6 +338,12 @@ the demand from delivery by the date of inquiry.
   Keep a later refusal distinct from a missing response.
 * Check whether a [ground for removal](../tests/il2000338/fitness.facts) can cease.
   A hearing safeguard can remain relevant after onset, while the same term continues.
+
+Screening 626 dated definitions in the next 150 drafts yielded two leads. In
+[consumer protection §4C](../tests/il2000237/REVIEW.md), opening a package limits an exception
+for reproducible goods. The notice requirement is separate. In the [council rule in §14](../tests/il2000575/REVIEW.md),
+permanent incapacity supports a discretionary power of removal. Neither lead identified an
+unperformed duty. The screen can miss indirect triggers and cannot estimate error rates.
 
 ### Calendar anniversaries and order within a day
 
