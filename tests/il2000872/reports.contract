@@ -1,0 +1,6 @@
+define case1()
+  under "Separate reporting occasions, cancellation and performance" if חובת_דיווח_לנותן(@דנה,@א,@ראשונה,@נותן,@21) and not חובת_דיווח_לנותן(@דנה,@א,@ראשונה,@נותן,@23) and חובת_דיווח_לנותן(@דנה,@א,@שנייה,@נותן,@23)
+define case2()
+  under "Separate reporting occasions, cancellation and performance (2)" if ביטול_מיידי(@נותן,@א,@23) and not ביטול_מיידי(@נותן,@א,@25)
+define case3()
+  under "Separate reporting occasions, cancellation and performance (3)" if not העברה_מיידית_למאורה(@דנה,@מיצי,@א,@23) and העברה_מיידית_למאורה(@דנה,@מיצי,@א,@25) and העברה_מיידית_למאורה(@דנה,@מיצי,@א,@26) and not העברה_מיידית_למאורה(@דנה,@מיצי,@א,@27)

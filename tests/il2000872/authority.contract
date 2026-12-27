@@ -1,0 +1,8 @@
+define case1()
+  under "Late performance and separate local authority accounts" if חובה_במאורה(@בעל,@קוף,@10) and not חובה_במאורה(@בעל,@קוף,@1450) and הבאה_במועד(@בעל,@קוף,@1450)
+define case2()
+  under "Late performance and separate local authority accounts (2)" if הודעה_לקרוב_תוך_יממה(@בעל,@קוף,@1450) and not הודעה_לקרוב_תוך_יממה(@בעל,@קוף,@1451) and not הודעה_במועד(@בעל,@קוף,@1451)
+define case3()
+  under "Late performance and separate local authority accounts (3)" if השבה_למשלם(@עיר,@בעל,@קוף,@7) and not השבה_למשלם(@כפר,@בעל,@קוף,@7) and not לתשלום_לרשות(@בעל,@קוף,@עיר)
+define case4()
+  under "Late performance and separate local authority accounts (4)" if חובת_פנקסים_ודיווח(@עיר,@רשימות,@12) and not חובת_פנקסים_ודיווח(@עיר,@רשימות,@15) and חובת_פנקסים_ודיווח(@עיר,@מידע,@15)

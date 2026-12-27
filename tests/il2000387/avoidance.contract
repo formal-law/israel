@@ -1,0 +1,8 @@
+define case1()
+  under "Buyer can declare avoidance on refusal during the extension. An unsent declaration has no effect" if רשאי_ביטול_קונה(@חוץ,@איחור)
+define case2()
+  under "Buyer can declare avoidance on refusal during the extension. An unsent declaration has no effect (2)" if not (ביטול_קונה(@חוץ,@איחור))
+define case3()
+  under "Buyer can declare avoidance on refusal during the extension. An unsent declaration has no effect (3)" if not (ריפוי_מונע_סעד_סותר(@חוץ,@איחור))
+define case4()
+  under "Buyer can declare avoidance on refusal during the extension. An unsent declaration has no effect (4)" if פיצוי_נזקי_אי_הודעה(@חוץ,@איחור) and not פיצוי_צפוי_לרבות_רווח_בניכוי_הקטנה(@חוץ,@איחור)

@@ -1,0 +1,6 @@
+define case1()
+  under "Earlier rank on the delivery date makes no difference. Excuse saves narrower relief after a timely but unreasonably delayed notice" if בתוך_תקופת_הודעה(@חוץ,@בד,@2024031050)
+define case2()
+  under "Earlier rank on the delivery date makes no difference. Excuse saves narrower relief after a timely but unreasonably delayed notice (2)" if not (הסתמכות_על_אי_התאמה(@חוץ,@בד,@2024031100))
+define case3()
+  under "Earlier rank on the delivery date makes no difference. Excuse saves narrower relief after a timely but unreasonably delayed notice (3)" if הפחתת_מחיר_יחסית_לערכים_במסירה(@חוץ,@בד,@2024031100) and הצדק_להודעת_פגם(@חוץ,@בד,@2024031100)

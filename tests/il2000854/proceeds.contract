@@ -1,0 +1,6 @@
+define case1()
+  under "A claimed catch converted into identified proceeds" if חובה_לבקש_צו_במהירות(@דגים,@2015122200) and not חובה_לבקש_צו_במהירות(@סכום,@2015122200)
+define case2()
+  under "A claimed catch converted into identified proceeds (2)" if not חובה_לבקש_צו_במהירות(@דגים,@2015122300) and חובה_לבקש_צו_במהירות(@סכום,@2015122300)
+define case3()
+  under "A claimed catch converted into identified proceeds (3)" if not אוטומטי(@סכום,@2016032400) and not אוטומטי(@כסף,@2016032350) and אוטומטי(@כסף,@2016032400)

@@ -1,0 +1,8 @@
+define case1()
+  under "Notice of a disciplinary decision precedes final publication" if עיון_חוזר_בשמיעה_וייצוג(@גל,@רישום,@15,@30) and not עיון_חוזר_בשמיעה_וייצוג(@גל,@רישום,@16,@30)
+define case2()
+  under "Notice of a disciplinary decision precedes final publication (2)" if עונש_שנה_או_קנס_על_סוד(@דנה,@אורי,@דוח)
+define case3()
+  under "Notice of a disciplinary decision precedes final publication (3)" if הודעה_למתלונן(@גל,@דנה,@משמעת,@20250701) and הודעה_למתלונן(@גל,@דנה,@משמעת,@20250702) and not הודעה_למתלונן(@גל,@דנה,@משמעת,@20250703)
+define case4()
+  under "Notice of a disciplinary decision precedes final publication (4)" if הודעה_למתלונן(@אורי,@דנה,@משמעת,@20250703) and not ציון_שם_הפסיכולוג(@דנה,@משמעת,@20250703) and ציון_שם_הפסיכולוג(@דנה,@משמעת,@20250805)

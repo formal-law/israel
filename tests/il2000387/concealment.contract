@@ -1,0 +1,6 @@
+define case1()
+  under "A reasonable excuse cannot extend two years. The seller concealed the defect in another lot" if הצדק_להודעת_פגם(@חוץ,@בד,@2026022899)
+define case2()
+  under "A reasonable excuse cannot extend two years. The seller concealed the defect in another lot (2)" if not (הצדק_להודעת_פגם(@חוץ,@בד,@2026030100))
+define case3()
+  under "A reasonable excuse cannot extend two years. The seller concealed the defect in another lot (3)" if הסתמכות_על_אי_התאמה(@חוץ,@עור,@2026030100)

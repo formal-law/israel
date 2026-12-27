@@ -1,0 +1,8 @@
+define case1()
+  under "Earlier benefit follows one lot only. A qualifying internal station and the last application day" if הישבון_למשתמש(@ראובן,@תקף,@נפט,@2025010200)
+define case2()
+  under "Earlier benefit follows one lot only. A qualifying internal station and the last application day (2)" if בקשה_בתוך_שנה_מחשבונית(@ראובן,@בנזין,@2025010200) and not הישבון_למשתמש(@ראובן,@תקף,@בנזין,@2025010200)
+define case3()
+  under "Earlier benefit follows one lot only. A qualifying internal station and the last application day (3)" if not (הישבון_למשתמש(@ראובן,@תקף,@נפט,@2025010300))
+define case4()
+  under "Earlier benefit follows one lot only. A qualifying internal station and the last application day (4)" if דחיה_אפשרית(@הוצאה,@10) and not דחיה_אפשרית(@הוצאה,@11)

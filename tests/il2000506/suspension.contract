@@ -1,0 +1,6 @@
+define case1()
+  under "A second extension needs continuing urgency" if השעיה_ראשונה(@אורי,@בירור,@3,@20250403) and not השעיה_ראשונה(@אורי,@בירור,@4,@20250403)
+define case2()
+  under "A second extension needs continuing urgency (2)" if השעיה_נוספת(@אורי,@בירור,@3,@2) and not השעיה_נוספת(@אורי,@בירור,@3,@3)
+define case3()
+  under "A second extension needs continuing urgency (3)" if השעיה_נוספת(@גל,@המשך,@3,@3) and not השעיה_נוספת(@גל,@המשך,@3,@4)

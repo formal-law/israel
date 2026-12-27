@@ -1,0 +1,8 @@
+define case1()
+  under "Same civil date at opposite positions on the day" if בתוקף(@א,@2017022850) and בתוקף(@ב,@2017022850) and not בתוקף(@א,@2017030150) and not בתוקף(@ב,@2017030150)
+define case2()
+  under "Second conviction restricts the holder from the conviction date" if not מניעת_חידוש(@דן,@פ,@2016022950) and מניעת_חידוש(@דן,@פ,@2016022999) and not מניעת_חידוש(@דן,@פ,@2019030150)
+define case3()
+  under "Second conviction restricts the holder from the conviction date (2)" if ביטול_מסמך(@דן,@פ,@ג,@2016022999) and not ביטול_מסמך(@דן,@פ,@ב,@2016022999)
+define case4()
+  under "Second conviction restricts the holder from the conviction date (3)" if בתוקף(@ג,@2016022950) and not בתוקף(@ג,@2016022999)

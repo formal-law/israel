@@ -1,0 +1,6 @@
+define case1()
+  under "Filing fee and copies" if יתרת_אגרה_להיתר(@בעל,@א,@1) and יתרת_אגרה_להיתר(@בעל,@א,@3) and not יתרת_אגרה_להיתר(@בעל,@א,@4)
+define case2()
+  under "Filing fee and copies (2)" if not חובת_העתק(@נותן,@א,@בעל,@4) and חובת_העתק(@נותן,@א,@בעל,@5) and not חובת_העתק(@נותן,@א,@בעל,@6)
+define case3()
+  under "Filing fee and copies (3)" if חובת_העתק(@נותן,@א,@דנה,@6) and not חובת_העתק(@נותן,@א,@דנה,@10) and חובת_העתק(@נותן,@א,@עירוני,@10) and not חובת_העתק(@נותן,@א,@עירוני,@11)
