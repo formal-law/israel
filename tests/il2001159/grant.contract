@@ -1,0 +1,8 @@
+define case1()
+  under "The grant uses seventy times the proportional monthly amount with its separately supplied wage" if מענק(@רחל,@מחלה,@10,@100000,@350000,@20211231)
+define case2()
+  under "The grant uses seventy times the proportional monthly amount with its separately supplied wage (2)" if מענק(@רחל,@מחלה,@10,@100000,@356300,@20220101)
+define case3()
+  under "The grant uses seventy times the proportional monthly amount with its separately supplied wage (3)" if not (מענק(@רחל,@מחלה,@10,@100000,@350000,@20220101))
+define case4()
+  under "The grant uses seventy times the proportional monthly amount with its separately supplied wage (4)" if הפרש_מענק(@10,@11,@100000,@35630,@20220101)

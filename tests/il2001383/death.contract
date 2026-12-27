@@ -1,0 +1,4 @@
+define case1()
+  under "The original employer sends the first report, then learns of a later death" if נותר_לדווח_על_תאונה(@חברה,@א,@2018123100) and נותר_לדווח_על_תאונה(@חברה,@א,@2019010100) and not נותר_לדווח_על_תאונה(@חברה,@א,@2019010101)
+define case2()
+  under "The original employer sends the first report, then learns of a later death (2)" if not נותרה_הודעת_מוות(@חברה,@א,@2019010102) and נותרה_הודעת_מוות(@חברה,@א,@2019010103) and נותרה_הודעת_מוות(@חברה,@א,@2019010200) and not נותרה_הודעת_מוות(@חברה,@א,@2019010201)

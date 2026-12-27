@@ -1,0 +1,8 @@
+define case1()
+  under "Committee items and institutions" if רשאית_לאשר_מימון(@נסיעה)
+define case2()
+  under "Committee items and institutions (2)" if not (רשאית_לאשר_מימון(@בארץ))
+define case3()
+  under "Committee items and institutions (3)" if בקשה_ותשלום_במשרד_הביטחון(@שוטר) and not בקשה_בביטוח_לאומי(@שוטר) and בקשה_בביטוח_לאומי(@חבר)
+define case4()
+  under "Reimbursement runs independently for each expense" if חובת_שיפוי_האוצר(@טיסה,@20250401) and חובת_שיפוי_האוצר(@טיסה,@20250402) and not חובת_שיפוי_האוצר(@טיסה,@20250410)

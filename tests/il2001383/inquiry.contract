@@ -1,0 +1,8 @@
+define case1()
+  under "Four days before the hearing across New Year" if מועד_הודעה_תקין(@א,@20181231,@20190104) and not מועד_הודעה_תקין(@ב,@20190101,@20190104)
+define case2()
+  under "Four days before the hearing across New Year (2)" if נותר_להודיע_על_חקירה(@ב,@20190104,@20181229) and נותר_להודיע_על_חקירה(@ב,@20190104,@20181231) and not נותר_להודיע_על_חקירה(@ב,@20190104,@20190101)
+define case3()
+  under "A representative can prevent adjournment but cannot replace an inspector for every purpose" if not דחייה_עם_אפשרות_זיהוי_וקבורה(@א,@מקרה) and דיווח_רשלנות_או_פגם(@א,@מקרה)
+define case4()
+  under "An urgent construction injury to a visitor" if משטרה_למפקח_ראשי_בהקדם(@מבקר,@2019010100) and משטרה_למפקח_ראשי_בהקדם(@מבקר,@2019010200) and not משטרה_למפקח_ראשי_בהקדם(@מבקר,@2019010300)

@@ -1,0 +1,6 @@
+define case1()
+  under "Independent disease reports through the department's designated sender" if נותר_לדווח_מחלה(@משרד,@א,@גחלת,@רופא_ממשלתי_בנפה,@2019010200) and נותר_לדווח_מחלה(@משרד,@א,@גחלת,@רופא_ממשלתי_בנפה,@2019010201) and not נותר_לדווח_מחלה(@משרד,@א,@גחלת,@רופא_ממשלתי_בנפה,@2019010300)
+define case2()
+  under "Independent disease reports through the department's designated sender (2)" if not נותר_לדווח_מחלה(@משרד,@א,@גחלת,@בודק_גליל,@2019010201) and not הגשת_מחלה(@משרד,@א,@גחלת,@רופא_ממשלתי_בנפה,@2019010200)
+define case3()
+  under "Only a matching physician's notice discharges this duty" if נותר_לרופא_להודיע(@טלי,@א,@גחלת,@2019010200) and נותר_לרופא_להודיע(@טלי,@א,@גחלת,@2019010201) and not נותר_לרופא_להודיע(@טלי,@א,@גחלת,@2019010300)
