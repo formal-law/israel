@@ -1,30 +1,41 @@
-# Postal law
-Gazette pages checked: 3572 cover, p992 adoption line, p1029 §106 (rendered), pp1035–1036 §138 checked against common event and issue text. https://olaw.org.il/laws/law-3572.pdf . None of §138(b)–(g) moves §106. Retain the current telecom definitions through 27 July 2028. Read the mirror line by line against the pin. Use the pre-switch financial terms as of 20 December 2026. Keep standalone enacted future §§88ב, 88יא(ג1), 109ב(ג) subject to amendment 11's deferred start on 31 December 2026 per pin. Treat repealed and expired numbers as historical, retaining their amendment captions where no marginal title survives. §§124–125 identify the receiving statutes.
- 
-Expected before coding
-* Exactly 500 grams qualifies. Employee delivery on a private matter can be exempt, collection is a separate event. An unrelated employer does not suffice.
-* Direct printing of one thousand items sent by the company qualifies. One more fails. Distribution at exactly half-time loses the deeming exclusion.
-* A qualifying emergency order lasts up to nine months. A hearing after fifteen days is late. Missing notice evidence remains open.
-* Distinguish the sender's rights from the addressee's and a different article. Apply the notice and suit deadlines independently.
-* The payment service switches on the deferred date. Fines use the correct reporting tier and year.
+# Postal Law
 
-https://fs.knesset.gov.il/25/law/25_lsr_14308264.pdf
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-[Pinned mirror](https://he.wikisource.org/w/index.php?oldid=3099017), CC BY-SA 4.0. Current first reading only.
+## Sources
 
-Single snapshot per instrument. A postal item can double as a bag but its contents refer to it by a separate role. Parties can act as sender, recipient, agent or officer. A provider is linked to each service and each act separately. Service records use elapsed calendar months or days and YYYYMMDD observation dates with independent prior service of notice. Article loss uses affirmative evidence of causation or an unrebutted presumption. Separate standing, liability, compensation and limitation. §108 retains the apparent cross-reference 60 as printed in the pin. §109 amounts use nominal text and the mirror's 2026 updates, applying the same indexed base to the schedule per §109ה. Later indexing, procedure, wage agreements, ministerial dispensations, terms of individual licences and external treaty conditions remain open. The delegated acts and the texts inserted into the two older acts have no separate historical reconstruction here. Financial offences before the switch distinguish direct subsidiary operations from the general company role.
-All 20 contracts verified. Allowing any employer as an independent witness instead of the sender or addressee failed WrongEmployer in a temporary copy.
+The text is the [pinned mirror](https://he.wikisource.org/w/index.php?oldid=3099017), CC BY-SA 4.0. The earlier review also lists [this Knesset file](https://fs.knesset.gov.il/25/law/25_lsr_14308264.pdf). It checked these gazette pages, which this pass did not reopen.
 
-## 2026-12-20-3583-0008
+* [SH 3572](https://olaw.org.il/laws/law-3572.pdf), p. 992 adoption, p. 1029 §106, pp. 1035–1036 §138. It would have replaced telecom means by a telecom network in the definition of a telegram from 28 July 2028.
+* [SH 3583](https://olaw.org.il/laws/law-3583.pdf#page=2), p. 8, §§1–2. It repeals that act with effect from 28 July 2026.
 
-SH 3583 §§1–2. Published after the 19 December register. Effective from the 28 July 2026 publication of SH 3572. Intervening acts and reliance require separate review. [Gazette p. 8](https://olaw.org.il/laws/law-3583.pdf#page=2)
+The two editions differ only in the telegram rule. `2026-07-28-3572-0992` tests the July edition and `telegram` the December edition.
 
-# Postal Act §1
+## How to supply records
 
-Checked [SH 3572](https://olaw.org.il/laws/law-3572.pdf) §106 in print on p1029, §138 on pp1035–36 and transitions §§139–149. The amendment would have applied from 28 July 2028 under §138(a). No special start or transition moves it. [SH 3583](https://olaw.org.il/laws/law-3583.pdf) p8 §§1–2, checked against the rendered page, repeals the July act effective 28 July 2026. On the retrospective reading at 20 December 2026 the deferred amendment never takes effect. No general revival or conclusion about completed acts or reliance is assumed.
+* Record events with their dates. Office, licence, employment, delivery and deadlines are derived for the day asked about.
+* A decision or regulation is one object with a giver, a day and a subject. It counts only if the giver held the office that day and the required consents and hearing are recorded.
+* One person may be sender, addressee, employee and offender. Give an item, a service and a payment separate names.
+* A deadline of so many days counts the day after the event as day one. The last day is in time.
+* Ask about an amount only if it appears in the record, including 200,000 and 400,000.
+* Assessments such as reasonableness, harm to competition or knowledge are open. Without them the answer stays open and names what is missing.
 
-The Hebrew text already retains all five points, including the control, interest and holding reference, בזק, חוק התקשורת (בזק ושידורים), the words באמצעי בזק and the absence of a new רשת בזק entry. The July model accurately anticipated a network requirement on the telecom branch of מברק. Removed that switch and obsolete network evidence. The means of transmission suffice on July 27, 28 and 29 of 2028 for the identified transmitted or intended message. Another fast route still qualifies. An item lacking message status fails even with telecom means. Financial service changes on 31 December 2026 and annual adjustment dates are independent and untouched.
+## Reading by section
 
-Replaying the July rule with its original negative network observation failed Telecom and after.
+* **§§1–7.** Up to 500 grams is regulated. The employee exemption covers carriage and delivery, not collection. A licence ends only through a cancellation on a ground after a hearing.
+* **§§37–59.** Uniform prices compare two private customers for the same basic service on the same day. Discount criteria need both publication and notice fourteen days ahead.
+* **§§71–84.** Every known holder of the land must have had twenty-one days. Standing, liability, compensation and time limits are separate results.
+* **§§88א–88כו.** The company gives the financial services through 30 December 2026 and the subsidiary from 31 December 2026, the deferred start of amendment 11.
+* **§§89–108.** An offence is a recorded act tested against the status of the item and the actor on that day. §108 refers to 60(א)(1), as printed.
+* **§§109א–109ט2.** Each listed breach is derived from the duty it cites. A notice without timely arguments becomes a demand after 45 days, or 75 if extended.
+* **§§110–128.** Transfers of staff and property follow recorded instruments. Repealed sections are cited in one rule on decisions that rest only on them.
 
-Verified 22 contracts, all 228 statutory units cited. The prior event and its fixtures remain separate.
+Outside the draft are the delegated acts, licence and permit terms, treaty terms, interest calculation, and the texts that §§124–125 inserted in other acts. Annual indexing is not computed. An updated amount is entered from the notice. The mirror shows 230,360 and 460,730 for 2026.
+
+## Questions for review
+
+1. **§§109ב3(ד), 109ה1.** Notice on 1 January 2024, no arguments. The draft makes the notice a demand on 16 February and counts thirty more days from the end of the 45, so arrears begin on 17 March. Does the payment period instead run from service of the notice? Record `sanctions`.
+2. **§1ה.** An urgent order of 31 October 2024. The draft gives it force through 31 July 2025. Is the last day the same date in the ninth month, or the day before? Record `orders`.
+3. **§§80, 84.** The sender assigns the claim after the refusal. The draft lets only the assignee sue, within the ninety days that began with the refusal to the sender. Does a new period begin? Record `liability`.
+4. **§109ד(ב).** A first breach on 1 January 2026 and a second on 1 January 2028. The draft treats the second as within two years, and one on 2 January as outside. Record `amounts`.
+5. **§37(ב).** Two private customers pay 4 and 3 for the same basic service on one day. The draft finds each payment not uniform. Is only the payment that departs from the published price a breach? Record `uniform`.
