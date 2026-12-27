@@ -1,15 +1,28 @@
 # Entry into Israel
 
-Gazette pages checked: S.H. 3561 cover and p.834 §§1–2 including adoption footnote. Local browser extraction lines 0–33 checked against official PDF via web. Adopted July 17 in session opened July 13, publication July 20 assumed operative. No separate correction linked. All candidate lines found in pinned mirror. Earlier amendments remain historical work. Omit editorial cross-references to individual orders and previous yearly quotas.
+First approximation. Author checks only. No lawyer has reviewed it. The refrigerator safety example at `1a55bdb5` informed the distinction between a proposed and an actual extension. Military rescue at the same revision informed the links between each participant, act and episode.
 
-Expect fee revenue earmarking only for an actual electronic filing with the matching B/2 visa exemption, ministerial permission distinct from an imposed fee, finite visit limits, counsel and appeal exceptions, same-vehicle and same-worker links, deletion after 90 days subject to investigative use and special deadlines confined to stated windows. Unknown permissions remain open.
+## Sources
 
-https://fs.knesset.gov.il/25/law/25_lsr_14184752.pdf
+[Gazette](https://fs.knesset.gov.il/25/law/25_lsr_14184752.pdf), S.H. 3561 cover and p.834 §§1–2 and adoption footnote. The prior author checked browser extraction lines 0–33 against the official PDF and candidate lines against the [pinned mirror](https://he.wikisource.org/w/index.php?oldid=3037263), CC BY-SA 4.0. Adopted July 17 in the session opened July 13. No separate correction linked. The supplied amendment has no separate commencement. Assume publication on July 20, 2026. Earlier amendments, individual orders and previous annual quotas remain outside the record.
 
-[Pinned mirror](https://he.wikisource.org/w/index.php?oldid=3037263), CC BY-SA 4.0. Current first reading only.
+## How to supply records
 
-A party can be applicant, employer, carrier, guarantor or office holder. Events identify the particular journey, application, offence or custody episode. Certificates and decisions are separate from people and attempts. Keep the passenger, carrier, vehicle and voyage together for the return obligation. A fee is for filing, so §14א earmarking does not require grant. The synthetic record combines independent alternatives including different time readings and document status. Aggregate hours, calendar months, prior conduct, counts, findings, occupational or treaty status, orders, quotas, institutional selections and cross-statute criteria are evidence. §13(d) uses 72 elapsed hours as the ordinary three-day comparison. §13(e) runs from 26 March 2026 up to the anniversary exclusive. Use inclusive explicit sunset dates for §12 and schedule 2. Use the dates applicable to present readings, without reconstructing earlier penalty scales.
+Use YYYYMMDD dates and elapsed whole hours, days or months as indicated. Supply complete closed registers, including applicable acts by the decision date, each application and its licence, departure, cancellation and performance. Unresolved judgments stay open. Give a fresh identifier to each trip, custody episode, offence, decision, proposed extension and order. Undated roles and statuses are snapshots at the act under examination. Use separate records when they change. Numeric arguments for alternatives such as hours after service compare individual observations, not a running total. The original synthetic record combines such alternatives.
 
-Preserve §12א1's printed statutory reference as mirrored without the editor's proposed correction. Read both stated §12א(g4) sentencing alternatives for organizers as written. Apply §13ו health necessity to the public-risk limb. The custody timeliness check separates the statutory outside limit from actual earliest availability and rest-day scheduling. Temporary repeals do not independently supply powers.
+## Reading by section
 
-18 contracts verified. Substituting another vehicle's arrival in §10 fails wrong.
+* §§1–6, 10A, 17–19 use the previous entry and permanent grant to determine applicability. Healthcare qualifications, equivalent care periods after a patient's death or move, employment permits and quota availability remain external. Extension totals include the proposal. Re-entry restrictions use a separate expired licence.
+* §§7–10 distinguish publication of general permits, passenger and vehicle information, and deletion measured from first storage. The record supplies the binding terms of a permit, carrier status, investigation use and fitness of documents.
+* §§11–12F use findings for working-day opportunities, danger, professional roles, prior conduct, cross-statute definitions, sentencing maxima and grounds for exceptional treatment. Read both printed organizer alternatives under §12A(g4) and retain the printed §12A1 reference. Temporary minima include May 1, 2027. Order expiry and breach during validity are supplied. Traffic-law adaptations and reports are partial, without detailed procedures or annual totals.
+* §§13–13U1 use 72 hours for three days, excluding postponements from the continuous detention count. The flotilla rule runs from March 26, 2026 to the anniversary exclusive. Treat unavoidable health damage as an exception to public danger only. Supply any prior effective extension at a further grant, earliest possible hearing, rest-day placement, competence and authorization. Review of conditions, institutional procedures and publication duties remain partial.
+* §§13V–13AI and schedule 2 use the earliest notice interval, include March 14, 2027 and distinguish the two disclosure appeals. Pending proceedings and their identity are supplied. Detailed tribunal administration remains incomplete.
+* §§14–16 separate fee regulations and earmarking. Date each receipt separately from filing and record eventual use. Earlier sources of equivalent authority remain open. Delegation does not determine actual acts by delegates.
+
+## Questions for review
+
+* §3A(b1). At exactly eight years, does the regular route include the anniversary? The draft excludes it and the thirteenth anniversary on the special route (`care`). It uses completed months.
+* §11C. During imprisonment, should cancellation already occur? The draft tests the combined cancellation and removal after sentence completion (`offences`).
+* §13N. At the exact last hour with no hearing, is release due then or only later? The draft accepts a hearing then and requires release if none occurred (`custody`).
+* §13AF (confidential information). While counsel considers appealing, the draft withholds information through day 15 even if no appeal follows. A reading requiring actual filing would permit earlier disclosure (`appeal`).
+* §14A. Does a rejected application generate earmarked revenue? The draft uses filing even absent a grant. Requiring an issued authorization changes `fees`.

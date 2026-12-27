@@ -1,0 +1,20 @@
+# Written by tools/cases.py from unmeasured.facts. Change that file.
+סוג אירוע = אין
+סוג החלטה = א
+סוג הליך = אין
+סוג מועד = 0
+סוג מידע = אין
+סוג מסמך = אין
+סוג מספר = 0
+סוג מקום = אין
+סוג סכום = 0
+סוג צד = דן
+סוג צו = אין
+סוג רישיון = ר
+סוג רכב = אין
+
+# Without any measured terms the deciding finding remains open
+כן אזרח(דן)
+לא עובד_זר(דן)
+כן מוצע(דן,א,ר)
+כן ארעי(ר)

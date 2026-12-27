@@ -1,0 +1,6 @@
+define case1()
+  under "Without any measured terms the deciding finding remains open" if across some record (ארעי_או_קבע(@דן,@א,@ר)) and across some record (not (ארעי_או_קבע(@דן,@א,@ר)))
+define case2()
+  under "Without any measured terms the deciding finding remains open (2)" if ארעי_או_קבע(@דן,@א,@ר) or not עד_שלוש_שנים_ללא_מידה(@א,@ר)
+define case3()
+  under "Without any measured terms the deciding finding remains open (3)" if not (ארעי_או_קבע(@דן,@א,@ר) and not עד_שלוש_שנים_ללא_מידה(@א,@ר))

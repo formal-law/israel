@@ -1,6 +1,6 @@
 # Civil Service (Appointments) Law, 1959
 
-First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
+First approximation. No lawyer has reviewed it. The author checks draw on refrigerator safety for the order of acts and military rescue for a change of participants, both at `1a55bdb5`. The two independent samples below leave the full second pass pending.
 
 ## Sources
 
@@ -8,31 +8,38 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 
 ## How to supply records
 
-Dates are YYYYMMDD. One appointment is one candidate for one post. Tender, examination, medical finding, approval, oath and signature each name that appointment. Record a loss of citizenship or residence as its own event. Supply the last day the regulations allow for a temporary worker. Record leaving the service with `חדל_מתפקיד`, and a return with a new start. A delegation of dismissal needs three records: the act, the commission's approval and the publication. Someone who returns to a listed post is listed again for the property declaration. Event registers are closed. Better ability, similar ability, suitable representation, special circumstances and likely subordination are open findings.
+Use YYYYMMDD and complete event registers. Link each act to one appointment, candidate and post. Record status losses, departures and returns separately. List a returning employee again for property declarations. Supply the last day regulations allow temporary work. Ability, representation, special circumstances and likely subordination remain open findings.
 
 ## Reading by section
 
-- **§§1–5, 40–43.** Exclusions attach to a post or a contract. In the four special offices, a table names who holds each power (§41).
-- **§§6–11.** Composition, balance and vacancies of the commission are counted. The government may intervene through day 60 after a decision reaches it, for the future only. This does not cover tender exemptions (`commission`).
-- **§§12–33.** Each missing condition is shown separately: vacant post, status, tender, examination, government approval, medical finding, family relation (`appointment`, `status`, `choice`). An appointment needs a letter signed by the person in office that day. Loss of status counts as resignation only for someone in the service on the day it is lost, and a relative who has left no longer restricts a candidate (`leavers`).
-- **§15a.** Five percent is a floor for offices of 100 workers. Meeting it does not settle suitable representation (`representation`). The affirmative duties are general and give no candidate a post by themselves.
-- **§23a.** Three months, extensions up to six in total, and more only with two consents, notice and special circumstances (`acting`). A conflict in one matter has its own rule. The assignment ends when its holder leaves the service (`leavers`).
-- **§§34–34a.** Oaths belong to one appointment and one competent listener. The second oath is required for letters delivered from 7 January 2024 (`oaths`).
-- **§§31a, 35–36.** Disclosure is tested by recipient, purpose, date and ground (`disclosure`). The disciplinary offence is complete when the declaration date passes, and neither a late declaration nor leaving undoes it.
-- **§§37–39a, 44.** Temporary work has separate grounds and ends after 30 days from the result. Unlawful hiring makes the person who hired repay the wages (`temporary`).
-- **§§45–48.** Offence, refusal with the commission's approval, dismissal after a hearing, appeal and delegation (`dismissal`). A dismissal by the Commissioner personally has no appeal under §46a(c), since the appeal is to the Commissioner.
-- **§§49–56.** Commencement, old practice, existing staff, declarations and citizenship (`transition`). The Prime Minister is in charge of the law.
-
-The content of regulations under §§20, 25, 32, 35 and 37 is outside this text.
+- **§§1–5, 40–43.** Exclusions attach to posts or contracts. §41 allocates powers in four offices. For the Elections Committee record the chair’s choice of search committee, its recommendation and the chair’s appointment of the director general.
+- **§§6–11, 21.** Government intervention is prospective through day 60. A tender exemption proposal falls outside both intervention and execution.
+- **§§12–33.** Appointment conditions are separate. Check signature authority on signing, status loss during service and whether relatives have left. For at least 100 workers, 5% is a floor only. An acting assignment ends on leaving. Beyond six months it requires two consents, notice and special circumstances.
+- **§31a.** The ordinary waiver query uses the information date. The five-field query adds the day of use. For classified work supply one waiver per person and post, classification, security need and periods of candidacy or work. Notice to the employee is a separate duty.
+- **§§34–36.** Record oaths by appointment and listener, marking any made after delivery that day. A property declaration covers one continuous listing. A late filing leaves the offence intact.
+- **§§37–39a, 44.** Urgent work may continue through day 30 after the result awaited at authorization unless the term ends or a letter arrives sooner. Full repayment clears wages through that day. Partial refunds are outside the record.
+- **§§45–48.** Separate pre-existing history from dated attempts. Refusal requires grounds and commission approval. Record delegation, approval and publication. Delegated authority at dismissal permits appeal despite a defective hearing. Record first service once for the latest decision by that officer about that employee.
+- **§§49–56.** Transition covers old practice, existing staff, declarations and citizenship. The Prime Minister administers the law. Regulations under §§20, 25, 32, 35 and 37 are external.
 
 ## Questions for review
 
-1. **§34a.** A head of mission was approved in 2023 and the letter is delivered in 2026. Is the second oath needed? The amendment has no transition rule. The draft says yes (`oaths`).
-2. **§23a(b)–(c).** An assignment starts on 31 January. Is 30 April its last day, and 31 July the last day of six months? The draft says yes (`acting`).
-3. **§9.** Three directors general are missing and all public members serve. May the commission act? The draft says no: at most two members may be missing (`commission`).
-4. **§35.** An employee misses the declaration date and then leaves the service. Must the declaration still be made? The draft ends the duty on leaving, because the text binds an employee, and keeps the offence (`leavers`).
-5. **§44.** Must wages be repaid if a missing condition was later cured? The draft tests the day of hiring and says yes (`temporary`).
+1. **§34a.** Does approval before 7 January 2024 excuse the second oath for later delivery? The amendment has no transition rule. The draft uses delivery (`oaths`).
+2. **§23a.** From 31 January, do three and six months end on 30 April and 31 July? The draft includes both days (`acting`).
+3. **§9.** May all public members act with three directors general missing? The draft allows two vacancies (`commission`).
+4. **§35.** Must a departing employee still file after missing the deadline? The draft ends the duty and keeps the offence (`leavers`).
+5. **§44.** Does later compliance excuse repayment? The draft tests the hiring date (`temporary`).
 
 ## Blind sample
 
 A fresh same-provider model read the text and the rules without the tests or notes. It wrote 15 runnable records and one rejected one, with 40 questions. Two of its records gave a different answer before the repair. Both now agree. Someone who left the service before losing citizenship was deemed to resign, and still owed a property declaration that fell due after leaving. The same check now covers §§23a, 33, 46a, 50 and 52–53 (`leavers.facts`, `transition.facts`). The rejected record could not describe a delegation of dismissal lacking the commission's approval or publication. The act and its two conditions are now separate (`dismissal.facts`). With the records unchanged, one new difference remains. An earlier record gives only the act of delegation, so the dismissal is now unauthorised. With approval and publication added it agrees. No lawyer reviewed it.
+
+## Further blind sample
+
+A fresh reader compared the supplied text, §34a amendment and rules. I replayed the four records before any change. Of 24 questions, 13 agreed and 11 differed. None was rejected.
+
+- Two appeals changed with the officer’s role between dismissal and service. A later attempt to obtain a post also justified an earlier refusal (`roles`).
+- An earlier declaration erased both a duty and an offence after rehiring. An earlier refund covered later wages (`renewals`).
+- A medical finding ended work awaiting exam results in two questions (`pending`). A tender proposal triggered execution and the Elections Committee appointment required government approval (`elections`).
+- The classified waiver allowed any purpose. The reader could only specify “other” as the purpose. The new checks distinguish employment, suitability and unrelated use. Does §31a(d) cover suitability checks before employment? The draft includes active candidacy because the text names candidates. Requiring actual employment would exclude them (`security`).
+
+After repair all 24 unchanged questions agreed, with no new differences or rejections. The same-day oath issue was outside that count. The 17 author records contain 78 regression questions, including 35 added during this repair.
