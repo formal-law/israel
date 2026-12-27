@@ -1,0 +1,8 @@
+define case1()
+  under "A refused urine test is a prison offence that a court may try, a given sample is not" if כלאח_עבירה(@A,@X) and כלאח_אישום_בבית_משפט(@A,@X)
+define case2()
+  under "A refused urine test is a prison offence that a court may try, a given sample is not (2)" if כלאח_שישה_חודשים_מצטברים(@A,@X)
+define case3()
+  under "A refused urine test is a prison offence that a court may try, a given sample is not (3)" if not (כלאח_אישום_בבית_משפט(@B,@X))
+define case4()
+  under "A refused urine test is a prison offence that a court may try, a given sample is not (4)" if כלאמ_סירוב_לדגימה_כעבירה(@C,@X)

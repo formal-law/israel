@@ -1,7 +1,7 @@
 {
   "book": "../../../lawbook-israel/פקודת-בתי-הסוהר-נוסח-חדש/rules.law",
-  "rules": "5e95076f2c3b2e5a751453ac7264640e9934b9eac7c7f4b4d2481ae103831fa6",
-  "spec": "76c433bfbf1d226a8084eb22d1c3d07bad10907ba0a739ec9bce0dbc8173e5e6",
+  "rules": "9c5ac40407e6291fb8fa757835365ee0cdb27b8ff5e61c9436c79a86ac6d4cff",
+  "spec": "1b2abcc61331271ffa04674a4b293782ffd36a66de6e9be3565ffa47ba009322",
   "files": {
     "pr01.law": "3fd0deac662eb3e0b2a512ae448ed0947385384bace329bd1b7c61ac18e35950",
     "pr01.cases.law": "575e6a4c41ddfad1aea34153d8401be0e03d8cd98fc2f4ac3761f54e129d7fc9",
@@ -24,7 +24,7 @@
     "pr07.law": "88bb31a15d61c3416ff09f5254c4020d75ed56dfb6ce63cad10b8a5c6003f640",
     "pr07.cases.law": "c5d51e495c712c7e6afe6a53866fb6123881ad69d3f51de6428736a9e7ebff0f",
     "pr07.contract": "0b86532349eef4d17b86d136f62802a2934452768172609123c5146682fe010f",
-    "pr08.law": "9afde297dc230d13781d09a7981dd43af489451358297de61db44b98d348ebf9",
+    "pr08.law": "03e7e79f235592326bf0cce92b34611ea8040e9045bb7e049fd87a7fc8f870f9",
     "pr08.cases.law": "19f68a04468013d228d1d556dd51a5f56aa44dbb5bd9cf6fde709b59b8df377e",
     "pr08.contract": "076a3be8a83d9697f00645226b3b5b95ce3a5f4819eb6f32feef3b80927f411c",
     "pr09.law": "92e7e3f1415a28af0d5ee5afc1d25ea63b2bd52b64a258855266b3375b096621",
@@ -39,7 +39,7 @@
     "pr12.law": "abb93ff23a0cc21369a875261773b9ab6a53fe3e7b9288943a696ccc9097a89c",
     "pr12.cases.law": "c2b1daaf438f848e2bec603fa1ba7f281fcb1e8f19163314e261f692a4d9f803",
     "pr12.contract": "85fdc7d08be2f25bd1b8a25ce6eaec8b45570a613d732a0d6752f4d104c3a9e8",
-    "pr13.law": "697318951c26fa3c75d138feeedeff52e9d4e41cef1cdeabcdda5b4a423d675c",
+    "pr13.law": "daa47a2ce841e831435b16f116923a9ca3064aca3485de05caead1521a94a606",
     "pr13.cases.law": "1e783f0c873446108794608526e05073375952478e3a5131e1a912c5891b438e",
     "pr13.contract": "afed87a89158235ba2c605dda04c5e85a9c5be5114b25fb816c20ec7c2a6555c",
     "pr14.law": "fd940454c5b7e6b88995ce8cdf3a1584c4289dbdcb9b78c0e184cb4a10e721e0",
@@ -80,6 +80,7 @@
     "conviction-deps.law": "eaa263c14875c22024225f3f998e96bb99fcaebf4ca865bf356782cff0c0f9d1",
     "conviction.law": "55eb8578a5d3e5aa68bb570803553907be045643a15172b463ca11daacf6c5bf",
     "conviction-merged.cases.law": "9c5d7092a4686be73bd57bc2461933e0057461557be3c436abfb2aff803e4453",
-    "conviction.contract": "579f8378db8c7264bdd26a06d5ac1885c4077868a504d9a52716c45c1cd4cc6d"
+    "conviction.contract": "579f8378db8c7264bdd26a06d5ac1885c4077868a504d9a52716c45c1cd4cc6d",
+    "pr08-deps.law": "3d5884f2606f93fcdfe6dd8dc487c8554cada9c9bae73ebfafab7beefe648a72"
   }
 }

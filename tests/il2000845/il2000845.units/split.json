@@ -78,6 +78,7 @@
     },
     "pr08": {
       "books": [
+        "pr08-deps.law",
         "pr08.law"
       ],
       "record": "pr08.cases.law",
