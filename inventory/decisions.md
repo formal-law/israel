@@ -118,6 +118,8 @@ including where they differ from a provisional recommendation. These are languag
 | Individual rights and public charges | [Rights and revenue](questions/charges.md) |
 | Continuing powers, prior acts and procedural duties | [Courts and public service](questions/duties.md) |
 | Enforcement, classification and statutory exceptions | [Land and enforcement powers](questions/sanctions.md) |
+| Territorial reach and limits on institutional powers | [Heritage and international rules](questions/territory.md) |
+| Orders, permissions and gaps between versions | [Trade and temporary measures](questions/permits.md) |
 
 ## Three comparisons with the preceding rules
 
