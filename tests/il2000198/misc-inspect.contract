@@ -1,0 +1,6 @@
+define case1()
+  under "Force into a home needs a judge's order made by that day" if ביטוח_שונות_כניסה_מותרת(@ביקור_1) and not ביטוח_שונות_כניסה_מותרת(@ביקור_2)
+define case2()
+  under "Money collected for two charges is divided by their size" if ביטוח_שונות_חלק_החיוב(@גבייה,@דמי_ביטוח,@300) and ביטוח_שונות_חלק_החיוב(@גבייה,@מס_בריאות,@200)
+define case3()
+  under "Tax information follows the row of the benefit" if ביטוח_שונות_קבלת_מידע_מותרת(@תמר,@רן,@שכר_2_2,@20260301) and not ביטוח_שונות_קבלת_מידע_מותרת(@תמר,@רן,@רווח_הון,@20260301)

@@ -1,0 +1,8 @@
+define case1()
+  under "A pension stops after three full months abroad and consent for another claim does not help" if ביטוח_כפל_עצירת_קצבה(@קצבת_יעל,@יעל,@20260411) and not ביטוח_כפל_עצירת_קצבה(@קצבת_יעל,@יעל,@20260410)
+define case2()
+  under "A pension stops after three full months abroad and consent for another claim does not help (2)" if not (ביטוח_כפל_עצירת_קצבה(@קצבת_רן,@רן,@20260411))
+define case3()
+  under "Unknown consent keeps the stop open and only consent removes it" if across some record (ביטוח_כפל_עצירת_קצבה(@קצבת_דנה,@דנה,@20260411)) and across some record (not (ביטוח_כפל_עצירת_קצבה(@קצבת_דנה,@דנה,@20260411)))
+define case4()
+  under "Unknown consent keeps the stop open and only consent removes it (2)" if ביטוח_כפל_עצירת_קצבה(@קצבת_דנה,@דנה,@20260411) or ביטוח_כפל_הסכמת_המוסד(@קצבת_דנה,@דנה)

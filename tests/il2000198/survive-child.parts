@@ -1,0 +1,3 @@
+book il2000198.units/survive-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000198.units/survive.law lexicon ../../../hereby/lexicons/he.txt
+record survive-child.law lexicon ../../../hereby/lexicons/he.txt

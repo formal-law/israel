@@ -1,0 +1,4 @@
+define case1()
+  under "The minimum is five percent for a yeshiva student and fifteen for others and the January wage serves August" if ביטוח_הכנסה_חיוב_לפי_מזערי(@יעל,@20260801) and not ביטוח_הכנסה_חיוב_לפי_מזערי(@רן,@20260801)
+define case2()
+  under "An early pension is charged up to the ceiling left by other income" if ביטוח_הכנסה_פנסיה_חייבת(@פנסיה,@5000) and not ביטוח_הכנסה_פנסיה_חייבת(@פנסיה,@8000)

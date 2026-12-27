@@ -1,0 +1,7 @@
+# slice il2000198.slices.json office
+## An unused twentieth-percent margin carries into the next year and one shekel more does not
+כן ביטוח_מוסד_התחייבויות_כולל_עתידיות(2025,20)
+כן ביטוח_מוסד_תקרה_באותה_שנה(2025,100)
+סוג ביטוח_מוסד_כסף = 21
+? yes: ביטוח_מוסד_העברה_משנה_קודמת(@2025,@20,@100,@20)
+? no: ביטוח_מוסד_העברה_משנה_קודמת(@2025,@20,@100,@21)

@@ -1,0 +1,6 @@
+define case1()
+  under "A waiver on the institution's own initiative needs a listed circumstance and never covers the principal" if across some record (ביטוח_חוב_ויתור_מותר(@ויתור_1)) and across some record (not (ביטוח_חוב_ויתור_מותר(@ויתור_1)))
+define case2()
+  under "A waiver on the institution's own initiative needs a listed circumstance and never covers the principal (2)" if not (ביטוח_חוב_ויתור_מותר(@ויתור_2))
+define case3()
+  under "Without a request the waiver is limited to a tenth of the average wage on a debt paid in full" if ביטוח_חוב_ויתור_מותר(@ויתור_3) and not ביטוח_חוב_ויתור_מותר(@ויתור_4)

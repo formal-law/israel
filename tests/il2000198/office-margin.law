@@ -1,0 +1,14 @@
+# Written by tools/cases.py from office-margin.facts. Change that file.
+סוג אדם_מבוטח = אין
+סוג ביטוח_מוסד_גוף = אין
+סוג ביטוח_מוסד_כסף = 21, 20, 100
+סוג ביטוח_מוסד_מדד = 0
+סוג ביטוח_מוסד_מסמך = אין
+סוג ביטוח_מוסד_מספר = 0
+סוג ביטוח_מוסד_ענף = אין
+סוג ביטוח_מוסד_שנה = 2025
+סוג תאריך = 20240101
+
+# An unused twentieth-percent margin carries into the next year and one shekel more does not
+כן ביטוח_מוסד_התחייבויות_כולל_עתידיות(2025,20)
+כן ביטוח_מוסד_תקרה_באותה_שנה(2025,100)

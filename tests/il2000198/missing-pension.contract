@@ -1,0 +1,8 @@
+define case1()
+  under "The employer pays both parts and the Treasury steps in when employment ended" if ביטוח_חטוף_האוצר_מפקיד(@רן,@קרן,@20240601) and not ביטוח_חטוף_האוצר_מפקיד(@גיל,@קרן,@20240601)
+define case2()
+  under "The employer pays both parts and the Treasury steps in when employment ended (2)" if ביטוח_חטוף_האוצר_מפקיד(@רן,@קרן,@20251006)
+define case3()
+  under "The employer pays both parts and the Treasury steps in when employment ended (3)" if across some record (ביטוח_חטוף_האוצר_מפקיד(@רן,@קרן,@20251007)) and across some record (not (ביטוח_חטוף_האוצר_מפקיד(@רן,@קרן,@20251007)))
+define case4()
+  under "The employer pays both parts and the Treasury steps in when employment ended (4)" if ביטוח_חטוף_שכר_העבודה(@רן,@סדנה,@11000)

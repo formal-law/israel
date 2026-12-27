@@ -1,0 +1,3 @@
+book il2000198.units/degree-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000198.units/degree.law lexicon ../../../hereby/lexicons/he.txt
+record degree-other.law lexicon ../../../hereby/lexicons/he.txt

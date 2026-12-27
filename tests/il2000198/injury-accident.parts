@@ -1,0 +1,3 @@
+book il2000198.units/injury-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000198.units/injury.law lexicon ../../../hereby/lexicons/he.txt
+record injury-accident.law lexicon ../../../hereby/lexicons/he.txt

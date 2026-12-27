@@ -1,0 +1,4 @@
+define case1()
+  under "Work that ended exactly five months before the event counts across New Year, and a day earlier does not" if ביטוח_חטוף_סיום_לפי_295ו(@סדנה,@רן,@20230907)
+define case2()
+  under "Work that ended exactly five months before the event counts across New Year, and a day earlier does not (2)" if not (ביטוח_חטוף_סיום_לפי_295ו(@סדנה,@גיל,@20230906))

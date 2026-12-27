@@ -1,0 +1,4 @@
+define case1()
+  under "Filing the missing report obliges release of the withheld child allowance" if ביטוח_תביעה_חובת_שחרור(@תביעת_יעל,@יעל,@פקיד_השומה,@20250220) and not ביטוח_תביעה_חובת_שחרור(@תביעת_יעל,@יעל,@פקיד_השומה,@20250302)
+define case2()
+  under "Filing the missing report obliges release of the withheld child allowance (2)" if ביטוח_תביעה_ערעור_למחוזי_בלבד(@תביעת_יעל,@יעל) and not ביטוח_תביעה_ערעור_למחוזי_בלבד(@תביעת_רן,@רן)

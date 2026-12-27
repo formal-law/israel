@@ -1,0 +1,6 @@
+define case1()
+  under "A new immigrant disabled before arrival waits twelve months instead of ninety days" if not (ביטוח_נכות_זכות_מתום_תשעים(@תיק3,@מיה,@20240131))
+define case2()
+  under "A new immigrant disabled before arrival waits twelve months instead of ninety days (2)" if ביטוח_נכות_זכות_מתום_תשעים(@תיק3,@מיה,@20240201)
+define case3()
+  under "A new immigrant disabled before arrival waits twelve months instead of ninety days (3)" if ביטוח_נכות_אפשר_לדון_בתביעה(@תיק3,@מיה,@20231215)

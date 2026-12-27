@@ -1,0 +1,3 @@
+book il2000198.units/birth-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000198.units/birth.law lexicon ../../../hereby/lexicons/he.txt
+record birth-care.law lexicon ../../../hereby/lexicons/he.txt

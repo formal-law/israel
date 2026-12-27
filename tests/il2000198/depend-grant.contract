@@ -1,0 +1,8 @@
+define case1()
+  under "A grant that was paid blocks a later pension, unless a child was born after the death" if not (ביטוח_תלות_קצבת_בן_זוג(@שרה,@משה,@20240601,@40))
+define case2()
+  under "A grant that was paid blocks a later pension, unless a child was born after the death (2)" if ביטוח_תלות_קצבת_בן_זוג(@ליה,@רן,@20240601,@40)
+define case3()
+  under "A grant that was paid blocks a later pension, unless a child was born after the death (3)" if ביטוח_תלות_קצבה_מיום(@ליה,@רן,@20140601)
+define case4()
+  under "A grant that was paid blocks a later pension, unless a child was born after the death (4)" if not (ביטוח_תלות_קצבה_מיום(@שרה,@משה,@20140601))

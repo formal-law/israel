@@ -1,0 +1,8 @@
+define case1()
+  under "A woman in the extended group waits eighteen months for a further period, counted across New Year" if not (ביטוח_אבטלה_מרווח_מתקופה_קודמת(@תביעה_א,@20270101))
+define case2()
+  under "A woman in the extended group waits eighteen months for a further period, counted across New Year (2)" if ביטוח_אבטלה_מרווח_מתקופה_קודמת(@תביעה_א,@20270201)
+define case3()
+  under "Eighteen months that end in the following year are not cut short or lengthened" if not (ביטוח_אבטלה_מרווח_מתקופה_קודמת(@תביעה_ב,@20260801))
+define case4()
+  under "Eighteen months that end in the following year are not cut short or lengthened (2)" if ביטוח_אבטלה_מרווח_מתקופה_קודמת(@תביעה_ב,@20260901)

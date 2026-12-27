@@ -1,0 +1,8 @@
+define case1()
+  under "The benefit of a missing person ends after six months, from commencement on, and returns when found" if ביטוח_כפל_שלילה_לנעדר(@קצבת_אור,@אור,@20260524) and not ביטוח_כפל_שלילה_לנעדר(@קצבת_אור,@אור,@20260523)
+define case2()
+  under "The benefit of a missing person ends after six months, from commencement on, and returns when found (2)" if not (ביטוח_כפל_שלילה_לנעדר(@קצבת_אור,@אור,@20260601))
+define case3()
+  under "An existing recipient has thirty days of unlawful stay and a new claimant has none" if ביטוח_כפל_שלילה_לשוהה_שלא_כדין(@חדשה_1,@תום,@20260110)
+define case4()
+  under "An existing recipient has thirty days of unlawful stay and a new claimant has none (2)" if ביטוח_כפל_שלילה_לשוהה_שלא_כדין(@ותיקה_1,@תום,@20260210) and not ביטוח_כפל_שלילה_לשוהה_שלא_כדין(@ותיקה_1,@תום,@20260209)

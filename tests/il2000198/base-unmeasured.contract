@@ -1,0 +1,2 @@
+define case1()
+  under "Lawful days that nobody counted leave the exclusion open" if across some record (ביטוח_יסוד_לא_תושב_לפי_הכלל(@אדם_ד,@20240703)) and across some record (not (ביטוח_יסוד_לא_תושב_לפי_הכלל(@אדם_ד,@20240703)))

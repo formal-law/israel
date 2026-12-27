@@ -1,0 +1,8 @@
+define case1()
+  under "Transition rules turn on the day before the stated date" if ביטוח_ביצוע_בסיס_לידה_מעבר(@תביעה_ישנה,@3000) and not ביטוח_ביצוע_לידה_בהוראת_מעבר(@תביעה_חדשה)
+define case2()
+  under "Transition rules turn on the day before the stated date (2)" if ביטוח_ביצוע_אין_תשלום_לתקופה(@תביעת_קבע,@יעל,@20260114) and not ביטוח_ביצוע_אין_תשלום_לתקופה(@תביעת_קבע,@יעל,@20260115)
+define case3()
+  under "An old agreement keeps its reduction and an old section nine agreement moves with the retirement age" if ביטוח_ביצוע_הפחתה_לקופה(@קופה_ישנה,@המעביד,@180) and not ביטוח_ביצוע_הפחתה_לקופה(@קופה_מאוחרת,@המעביד,@180)
+define case4()
+  under "An old agreement keeps its reduction and an old section nine agreement moves with the retirement age (2)" if ביטוח_ביצוע_הגיל_החל(@הסכם_2003,@אישה_בגיל_60,@גיל_הפרישה) and not ביטוח_ביצוע_הגיל_החל(@הסכם_2004,@אישה_בגיל_60,@גיל_הפרישה)

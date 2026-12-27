@@ -1,0 +1,8 @@
+define case1()
+  under "A repeat claim is barred through day ninety and reduced for its first three months" if ביטוח_כפל_תביעה_חוזרת_חסומה(@חוזרת_90) and not ביטוח_כפל_תביעה_חוזרת_חסומה(@חוזרת_91)
+define case2()
+  under "A repeat claim is barred through day ninety and reduced for its first three months (2)" if not (ביטוח_כפל_תביעה_חוזרת_חסומה(@חוזרת_בתשלום))
+define case3()
+  under "A repeat claim is barred through day ninety and reduced for its first three months (3)" if ביטוח_כפל_הפחתה_ברבע(@חוזרת_91,@20260701) and not ביטוח_כפל_הפחתה_ברבע(@חוזרת_91,@20260801)
+define case4()
+  under "Without a hearing before the decision nothing follows from it" if not (ביטוח_כפל_תביעה_חוזרת_חסומה(@חוזרת_ב))

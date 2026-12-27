@@ -1,0 +1,4 @@
+define case1()
+  under "A receiver needs fifteen days of notice to the entitled person and consultation unless kin" if ביטוח_תביעה_מינוי_תקף(@תביעת_יעל,@אם_יעל,@20250225) and ביטוח_תביעה_כתשלום_לזכאי(@לאם,@יעל)
+define case2()
+  under "A receiver needs fifteen days of notice to the entitled person and consultation unless kin (2)" if not (ביטוח_תביעה_מינוי_תקף(@תביעת_רן,@שכן,@20250225))

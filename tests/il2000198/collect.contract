@@ -1,0 +1,8 @@
+define case1()
+  under "The exemptions of a pensioner cover some branches and a disability pensioner without income is exempt in all" if ביטוח_גבייה_פטור(@יעל,@נכות,@20260201) and ביטוח_גבייה_חייב_בענף(@יעל,@נפגעי_עבודה,@20260201)
+define case2()
+  under "The exemptions of a pensioner cover some branches and a disability pensioner without income is exempt in all (2)" if ביטוח_גבייה_פטור(@רן,@נפגעי_עבודה,@20260201) and not ביטוח_גבייה_פטור(@דנה,@נפגעי_עבודה,@20260201)
+define case3()
+  under "Payment is due on the fifteenth and three rest days before it move it" if ביטוח_גבייה_מועד_תשלום(@20260201,@שכר_עובד,@20260315) and ביטוח_גבייה_מועד_תשלום(@20260301,@מבוטח_אחר,@20260315)
+define case4()
+  under "Payment is due on the fifteenth and three rest days before it move it (2)" if ביטוח_גבייה_מועד_תשלום(@20260301,@שכר_עובד,@20260420) and not ביטוח_גבייה_מועד_תשלום(@20260301,@שכר_עובד,@20260415)

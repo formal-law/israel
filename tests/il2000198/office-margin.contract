@@ -1,0 +1,4 @@
+define case1()
+  under "An unused twentieth-percent margin carries into the next year and one shekel more does not" if ביטוח_מוסד_העברה_משנה_קודמת(@2025,@20,@100,@20)
+define case2()
+  under "An unused twentieth-percent margin carries into the next year and one shekel more does not (2)" if not (ביטוח_מוסד_העברה_משנה_קודמת(@2025,@20,@100,@21))

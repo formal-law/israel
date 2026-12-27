@@ -1,0 +1,3 @@
+book il2000198.units/income-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000198.units/income.law lexicon ../../../hereby/lexicons/he.txt
+record income-exempt.law lexicon ../../../hereby/lexicons/he.txt

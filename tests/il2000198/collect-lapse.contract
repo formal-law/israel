@@ -1,0 +1,6 @@
+define case1()
+  under "A debt lapses after seven years without a demand and a dead debtor's own debt needs no heirs to lapse" if ביטוח_גבייה_חוב_התיישן(@חוב_ד,@20260116) and not ביטוח_גבייה_חוב_התיישן(@חוב_ד,@20260115)
+define case2()
+  under "A debt lapses after seven years without a demand and a dead debtor's own debt needs no heirs to lapse (2)" if not (ביטוח_גבייה_חוב_התיישן(@חוב_ה,@20260215))
+define case3()
+  under "A debt lapses after seven years without a demand and a dead debtor's own debt needs no heirs to lapse (3)" if across some record (ביטוח_גבייה_חוב_נמחק(@חוב_ה,@20260215)) and across some record (not (ביטוח_גבייה_חוב_נמחק(@חוב_ה,@20260215)))

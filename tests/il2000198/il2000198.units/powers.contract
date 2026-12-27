@@ -1,0 +1,6 @@
+define case1()
+  under "A minister's order outlives the minister, and a former minister cannot sign" if ביטוח_סמכות_בתוקף(@צו_א,@השר,@20250101) and ביטוח_סמכות_נתמך(@צו_א,@ועדת_העבודה)
+define case2()
+  under "A minister's order outlives the minister, and a former minister cannot sign (2)" if not (ביטוח_סמכות_בתוקף(@צו_א,@השר,@20250601))
+define case3()
+  under "A minister's order outlives the minister, and a former minister cannot sign (3)" if not (ביטוח_סמכות_בתוקף(@צו_ב,@השר,@20250101) or ביטוח_סמכות_נתמך(@צו_ב,@ועדת_העבודה))

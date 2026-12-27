@@ -1,0 +1,8 @@
+define case1()
+  under "The indemnity for paragraph 283(b) stops when the 2026 budget law is published" if ביטוח_שונות_שיפוי_מעביד(@מפעל,@חירום,@תשלום_לפי_283ב,@20260615) and not ביטוח_שונות_שיפוי_מעביד(@מפעל,@חירום,@תשלום_לפי_283ב,@20260616)
+define case2()
+  under "The indemnity for paragraph 283(b) stops when the 2026 budget law is published (2)" if ביטוח_שונות_שיפוי_מעביד(@מפעל,@חירום,@תשלום_לפי_283א,@20260616)
+define case3()
+  under "A change is reported within sixty days and an unknown effect leaves the duty open" if ביטוח_שונות_איחור_בעדכון(@שינוי_1,@יעל,@20260303) and not ביטוח_שונות_איחור_בעדכון(@שינוי_1,@יעל,@20260302)
+define case4()
+  under "A change is reported within sixty days and an unknown effect leaves the duty open (2)" if across some record (ביטוח_שונות_חובת_עדכון(@שינוי_2,@רן,@20260303)) and across some record (not (ביטוח_שונות_חובת_עדכון(@שינוי_2,@רן,@20260303)))

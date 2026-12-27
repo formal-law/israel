@@ -1,0 +1,6 @@
+define case1()
+  under "A full degree pays from the second month only if the incapacity lasts six months" if not (ביטוח_נכות_זכות_מוקדמת(@תיק1,@יעל,@20240131))
+define case2()
+  under "A full degree pays from the second month only if the incapacity lasts six months (2)" if across some record (ביטוח_נכות_זכות_מוקדמת(@תיק1,@יעל,@20240201)) and across some record (not (ביטוח_נכות_זכות_מוקדמת(@תיק1,@יעל,@20240201)))
+define case3()
+  under "A full degree pays from the second month only if the incapacity lasts six months (3)" if ביטוח_נכות_זכות_מוקדמת(@תיק1,@יעל,@20240201) or not ביטוח_נכות_שישה_חודשים_רצופים_לפי_ראיה_אחרת(@ה1)

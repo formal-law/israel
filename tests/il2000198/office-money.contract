@@ -1,0 +1,8 @@
+define case1()
+  under "The Treasury's share for 2026 is 44.57 percent unless the Minister's change has both approvals" if ביטוח_מוסד_שנתי(@2026,@10000,@4457,@4457,@10000)
+define case2()
+  under "The Treasury's share for 2026 is 44.57 percent unless the Minister's change has both approvals (2)" if across some record (ביטוח_מוסד_שנתי(@2027,@10000,@5540,@5540,@10000)) and across some record (not (ביטוח_מוסד_שנתי(@2027,@10000,@5540,@5540,@10000)))
+define case3()
+  under "The Treasury's share for 2026 is 44.57 percent unless the Minister's change has both approvals (3)" if ביטוח_מוסד_שנתי(@2027,@10000,@6000,@6000,@10000) or not ביטוח_מוסד_אישור_כספים(@שינוי_א)
+define case4()
+  under "The Treasury's share for 2026 is 44.57 percent unless the Minister's change has both approvals (4)" if not (ביטוח_מוסד_שנתי(@2027,@10000,@5540,@5540,@10000) and ביטוח_מוסד_אישור_כספים(@שינוי_א))

@@ -1,0 +1,8 @@
+define case1()
+  under "Without a liquidation order wages are covered for five months, and severance only if the work did not go on" if ביטוח_פירוק_תקופת_שכר(@חברה,@רן,@צו_ב,@שכר_אוקטובר)
+define case2()
+  under "Without a liquidation order wages are covered for five months, and severance only if the work did not go on (2)" if not (ביטוח_פירוק_תקופת_שכר(@חברה,@רן,@צו_ב,@שכר_ספטמבר))
+define case3()
+  under "Without a liquidation order wages are covered for five months, and severance only if the work did not go on (3)" if not (ביטוח_פירוק_פיצויים_כלולים(@חברה,@רן,@צו_ב,@פיצויי_רן))
+define case4()
+  under "Without a liquidation order wages are covered for five months, and severance only if the work did not go on (4)" if ביטוח_פירוק_פיצויים_כלולים(@חברה,@גל,@צו_ב,@פיצויי_גל)

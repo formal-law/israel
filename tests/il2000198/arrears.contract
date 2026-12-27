@@ -1,0 +1,8 @@
+define case1()
+  under "Eighteen months of arrears cost a quarter and nineteen cost half and long insurance raises the limits" if ביטוח_חוב_הפחתה(@תביעה_18,@פחות_רבע) and ביטוח_חוב_הפחתה(@תביעה_19,@פחות_חצי)
+define case2()
+  under "Eighteen months of arrears cost a quarter and nineteen cost half and long insurance raises the limits (2)" if ביטוח_חוב_הפחתה(@תביעה_ותק,@פחות_רבע) and not ביטוח_חוב_הפחתה(@תביעה_ותק,@פחות_חצי)
+define case3()
+  under "Another person's debt, a small debt and a debt due in the last ninety days do not reduce the benefit" if not (ביטוח_חוב_הפחתה(@תביעה_עובד,@אין_גמלה) or ביטוח_חוב_הפחתה(@תביעה_קטנה,@אין_גמלה))
+define case4()
+  under "Another person's debt, a small debt and a debt due in the last ninety days do not reduce the benefit (2)" if not (ביטוח_חוב_חוב_נספר(@תביעה_90,@חוב_90))

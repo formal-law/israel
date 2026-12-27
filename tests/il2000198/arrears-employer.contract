@@ -1,0 +1,8 @@
+define case1()
+  under "The employer's charge follows the length of the breach and stops at the benefits paid" if ביטוח_חוב_מדרגת_חיוב(@הפרה_1,@5) and ביטוח_חוב_מדרגת_חיוב(@הפרה_2,@10) and not ביטוח_חוב_מדרגת_חיוב(@הפרה_2,@5)
+define case2()
+  under "The employer's charge follows the length of the breach and stops at the benefits paid (2)" if ביטוח_חוב_חיוב_מותר(@הפרה_1,@60000) and not ביטוח_חוב_חיוב_מותר(@הפרה_1,@60001)
+define case3()
+  under "Silence for forty-five days turns the notice into a demand payable in thirty days" if ביטוח_חוב_דרישת_תשלום(@הפרה_3,@20260805) and ביטוח_חוב_חיוב_בפיגור(@הפרה_3,@20260920)
+define case4()
+  under "Silence for forty-five days turns the notice into a demand payable in thirty days (2)" if ביטוח_חוב_טען_במועד(@הפרה_4) and not ביטוח_חוב_דרישת_תשלום(@הפרה_4,@20260805)

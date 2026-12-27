@@ -1,0 +1,6 @@
+define case1()
+  under "A foster parent is paid from the month after the inspector's notice until the month after fostering ends" if ביטוח_תביעה_תשלום_לאומן(@תום,@אומנת,@20250201) and ביטוח_תביעה_אומן_בשיעור_מוגדל(@אומנת,@20250201)
+define case2()
+  under "A foster parent is paid from the month after the inspector's notice until the month after fostering ends (2)" if not (ביטוח_תביעה_תשלום_לאומן(@תום,@אומנת,@20250101) or ביטוח_תביעה_תשלום_לאומן(@תום,@אומנת,@20250301))
+define case3()
+  under "Exactly half of the maintenance cost does not divide a pension" if ביטוח_תביעה_קצבה_מחולקת(@תביעת_יעל,@יעל,@קרן) and not ביטוח_תביעה_קצבה_מחולקת(@תביעת_רן,@רן,@עירייה)
