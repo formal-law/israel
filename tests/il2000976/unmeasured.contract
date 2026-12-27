@@ -1,0 +1,2 @@
+define case1()
+  under "No notice interval supplied" if across some record (רשות_להחליט_על_חקירה(@דוח)) and across some record (not (רשות_להחליט_על_חקירה(@דוח)))

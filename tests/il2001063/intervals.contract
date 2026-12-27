@@ -1,0 +1,8 @@
+define case1()
+  under "The same goods under two sales priced at different dates" if not (מחיר_הסכם(@ראשון,@מוצר))
+define case2()
+  under "The same goods under two sales priced at different dates (2)" if מחיר_הסכם(@שני,@מוצר)
+define case3()
+  under "Different parts delivered under one agreement" if מחיר_הסכם(@מפוצל,@אחד) and not מחיר_הסכם(@מפוצל,@שניים)
+define case4()
+  under "Different parts delivered under one agreement (2)" if across some record (מחיר_הסכם(@מפוצל,@שלושה)) and across some record (not (מחיר_הסכם(@מפוצל,@שלושה)))

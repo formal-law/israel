@@ -1,0 +1,6 @@
+define case1()
+  under "No notice period or response time supplied" if across some record (התראה_של_שבוע(@כינוס)) and across some record (not (התראה_של_שבוע(@כינוס)))
+define case2()
+  under "No notice period or response time supplied (2)" if across some record (מסירה_בתוך_שבוע(@הסכם,@טל,@דן,@חתימות)) and across some record (not (מסירה_בתוך_שבוע(@הסכם,@טל,@דן,@חתימות)))
+define case3()
+  under "No notice period or response time supplied (3)" if across some record (התראה_של_שבוע(@כינוס) and not מסירה_בתוך_שבוע(@הסכם,@טל,@דן,@חתימות)) and across some record (not (התראה_של_שבוע(@כינוס) and not מסירה_בתוך_שבוע(@הסכם,@טל,@דן,@חתימות)))

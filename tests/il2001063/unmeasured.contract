@@ -1,0 +1,6 @@
+define case1()
+  under "An unknown interval under the ordinary rule and an approved alternative" if across some record (מחיר_הסכם(@ראשון,@מוצר)) and across some record (not (מחיר_הסכם(@ראשון,@מוצר)))
+define case2()
+  under "An unknown interval under the ordinary rule and an approved alternative (2)" if (מחיר_הסכם(@ראשון,@מוצר) and עד_שישים_יום_בבירור(@ראשון,@מוצר)) or (not מחיר_הסכם(@ראשון,@מוצר) and not עד_שישים_יום_בבירור(@ראשון,@מוצר))
+define case3()
+  under "An unknown interval under the ordinary rule and an approved alternative (3)" if מחיר_הסכם(@אחר,@מיוחד)

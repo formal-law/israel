@@ -1,0 +1,4 @@
+define case1()
+  under "No filing interval supplied and no timely number in either domain" if across some record (דוח_שנתי_במועד(@רשת,@א)) and across some record (not (דוח_שנתי_במועד(@רשת,@א)))
+define case2()
+  under "No filing interval supplied and no timely number in either domain (2)" if across some record (דוח_רבעוני_במועד(@רשת,@ב)) and across some record (not (דוח_רבעוני_במועד(@רשת,@ב)))

@@ -20,6 +20,10 @@ Sections 14–15 group classification and marking evidence. Sections 16–18 and
 
 Sections 22–25 distinguish general offenses and reporting breaches, the dealer's two-part defense, alternative officer defenses, proof burdens, minor defects and composition. Supply the maximum fine and any detention for that offense. Sentencing and surety enforcement remain outside this draft. Sections 26–28A assume full exemptions where used to exclude payment. Supply partial relief separately when calculating amounts. Refund.facts distinguishes payment, custody at damage and possession on application. Supply proof and elapsed application periods per transaction, the request moment and all completed repayments. The discretionary grounds do not imply approval. Fixed tax reduction requires damage strictly over 15%. Sections 27A and 28 use external qualification and appointment. Sections 29A–33 cover pound rounding, security, incorporated customs and VAT provisions, continuing instruments from the luxury tax, implementation, delegation and the 1 September 1952 start. No reconstruction of earlier tax bills or incorporated enactments.
 
+## Pricing intervals
+
+Sections 4(b) and 5(a)–(b) use the known number of days from agreement to tax liability. For a single charge, supply one duration per sale. If charges arise separately, give each delivered part its own goods identifier and duration. Once any part is measured, use only part measurements on that sale. Compare [days 60 and 61](intervals.facts) and [an unmeasured interval](unmeasured.facts). The alternative approved period remains a separate finding. This duration check leaves the monetary totals over potentially different periods of up to four years in §5A3 unresolved.
+
 ## Questions for review
 
 - Under temporary §§1–2 a period ending 22 March would reach 1 June after the exclusion, before publication on 21 July. The draft applies the enacted calculation retrospectively. Whether an already final determination can reopen requires separate authority. See the earliest expiry in freeze.facts and check finality rules across the shared amendment.

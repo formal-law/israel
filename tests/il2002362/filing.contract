@@ -1,0 +1,8 @@
+define case1()
+  under "Annual and quarterly filings for two retailers" if not (דוח_שנתי_במועד(@רשת,@א))
+define case2()
+  under "Annual and quarterly filings for two retailers (2)" if דוח_שנתי_במועד(@חנות,@ב)
+define case3()
+  under "Annual and quarterly filings for two retailers (3)" if not (דוח_רבעוני_במועד(@רשת,@ג))
+define case4()
+  under "Annual and quarterly filings for two retailers (4)" if דוח_רבעוני_במועד(@חנות,@ד)

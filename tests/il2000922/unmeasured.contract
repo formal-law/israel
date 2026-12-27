@@ -1,0 +1,8 @@
+define case1()
+  under "Missing measurements leave each threshold open" if across some record (הזדמנות_להתגונן(@דן,@תיקא)) and across some record (not (הזדמנות_להתגונן(@דן,@תיקא)))
+define case2()
+  under "Missing measurements leave each threshold open (2)" if across some record (ערעור_נפגע_למחוזי(@דן,@תיקא)) and across some record (not (ערעור_נפגע_למחוזי(@דן,@תיקא)))
+define case3()
+  under "Missing measurements leave each threshold open (3)" if across some record (מינוי_חוזר_מייעצת(@דן,@ועדה)) and across some record (not (מינוי_חוזר_מייעצת(@דן,@ועדה)))
+define case4()
+  under "Missing measurements leave each threshold open (4)" if across some record (רשיון_הרדמה_בשיקול_השר(@דן)) and across some record (not (רשיון_הרדמה_בשיקול_השר(@דן)))
