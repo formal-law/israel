@@ -1,0 +1,8 @@
+define case1()
+  under "Material obtained by eavesdropping. One court allowed it for recorded reasons, another did not" if ראיה_פסולה(@סליל,@גירושין)
+define case2()
+  under "Material obtained by eavesdropping. One court allowed it for recorded reasons, another did not (2)" if not (ראיה_פסולה(@סליל,@ערעור))
+define case3()
+  under "Eavesdropping is a tort, but not the offence of section 5" if עוולה(@בעל,@דנה,@הקלטה)
+define case4()
+  under "Eavesdropping is a tort, but not the offence of section 5 (2)" if not (עבירת_פגיעה(@בעל,@דנה,@הקלטה))

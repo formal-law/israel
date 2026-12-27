@@ -1,0 +1,8 @@
+define case1()
+  under "Six months end on the same day of the month. The delay starts a day later" if not (איחור_של_שישה_חודשים(@20250901,@20260301))
+define case2()
+  under "Six months end on the same day of the month. The delay starts a day later (2)" if איחור_של_שישה_חודשים(@20250901,@20260302)
+define case3()
+  under "Six months end on the same day of the month. The delay starts a day later (3)" if not (חלפו_יותר_מ(@30,@20250901,@20251001))
+define case4()
+  under "Six months end on the same day of the month. The delay starts a day later (4)" if חלפו_יותר_מ(@30,@20250901,@20251002)

@@ -1,0 +1,8 @@
+define case1()
+  under "Without hearing the controller, a stop order for 48 hours at most and no deletion order" if רשאי_בית_המשפט_לצוות(@צו_א,@הפסקה)
+define case2()
+  under "Without hearing the controller, a stop order for 48 hours at most and no deletion order (2)" if not (רשאי_בית_המשפט_לצוות(@צו_א,@מחיקת_מידע))
+define case3()
+  under "Without hearing the controller, a stop order for 48 hours at most and no deletion order (3)" if not (רשאי_בית_המשפט_לצוות(@צו_ב,@הפסקה))
+define case4()
+  under "After a hearing both orders are open" if רשאי_בית_המשפט_לצוות(@צו_ג,@מחיקת_מידע)

@@ -1,0 +1,6 @@
+define case1()
+  under "Data from the European Economic Area. Part A is fined at once, part B only after an order that was not obeyed" if עיצום_חלק_א(@חברה,@אירופי,@אי_הודעה_על_החלטה,@20250901,@15000)
+define case2()
+  under "Data from the European Economic Area. Part A is fined at once, part B only after an order that was not obeyed (2)" if not (עיצום_חלק_ב(@חברה,@אירופי,@אי_מחיקה_לבקשה,@20250920,@200000))
+define case3()
+  under "Data from the European Economic Area. Part A is fined at once, part B only after an order that was not obeyed (3)" if עיצום_חלק_ב(@חברה,@אירופי,@אי_מחיקה_לבקשה,@20250921,@200000)

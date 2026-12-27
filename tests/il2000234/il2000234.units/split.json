@@ -1,0 +1,275 @@
+{
+  "parts": [
+    "calendar",
+    "core",
+    "public",
+    "harm",
+    "remedy",
+    "db",
+    "subject",
+    "damages",
+    "officer",
+    "mail",
+    "authority",
+    "inspect",
+    "expert",
+    "internal",
+    "stop",
+    "fine-a",
+    "fine-b",
+    "fine-c",
+    "fine-d",
+    "fine-e",
+    "security",
+    "europe",
+    "process",
+    "repeat",
+    "reduce",
+    "warn",
+    "publish",
+    "court",
+    "crime",
+    "elect"
+  ],
+  "assemblies": {
+    "calendar": {
+      "books": [
+        "calendar.law"
+      ],
+      "record": "calendar.cases.law",
+      "contract": "calendar.contract"
+    },
+    "core": {
+      "books": [
+        "core-deps.law",
+        "core.law"
+      ],
+      "record": "core.cases.law",
+      "contract": "core.contract"
+    },
+    "public": {
+      "books": [
+        "public-deps.law",
+        "public.law"
+      ],
+      "record": "public.cases.law",
+      "contract": "public.contract"
+    },
+    "harm": {
+      "books": [
+        "harm-deps.law",
+        "harm.law"
+      ],
+      "record": "harm.cases.law",
+      "contract": "harm.contract"
+    },
+    "remedy": {
+      "books": [
+        "remedy-deps.law",
+        "remedy.law"
+      ],
+      "record": "remedy.cases.law",
+      "contract": "remedy.contract"
+    },
+    "db": {
+      "books": [
+        "db-deps.law",
+        "db.law"
+      ],
+      "record": "db.cases.law",
+      "contract": "db.contract"
+    },
+    "subject": {
+      "books": [
+        "subject-deps.law",
+        "subject.law"
+      ],
+      "record": "subject.cases.law",
+      "contract": "subject.contract"
+    },
+    "damages": {
+      "books": [
+        "damages-deps.law",
+        "damages.law"
+      ],
+      "record": "damages.cases.law",
+      "contract": "damages.contract"
+    },
+    "officer": {
+      "books": [
+        "officer-deps.law",
+        "officer.law"
+      ],
+      "record": "officer.cases.law",
+      "contract": "officer.contract"
+    },
+    "mail": {
+      "books": [
+        "mail-deps.law",
+        "mail.law"
+      ],
+      "record": "mail.cases.law",
+      "contract": "mail.contract"
+    },
+    "authority": {
+      "books": [
+        "authority-deps.law",
+        "authority.law"
+      ],
+      "record": "authority.cases.law",
+      "contract": "authority.contract"
+    },
+    "inspect": {
+      "books": [
+        "inspect-deps.law",
+        "inspect.law"
+      ],
+      "record": "inspect.cases.law",
+      "contract": "inspect.contract"
+    },
+    "expert": {
+      "books": [
+        "expert-deps.law",
+        "expert.law"
+      ],
+      "record": "expert.cases.law",
+      "contract": "expert.contract"
+    },
+    "internal": {
+      "books": [
+        "internal-deps.law",
+        "internal.law"
+      ],
+      "record": "internal.cases.law",
+      "contract": "internal.contract"
+    },
+    "stop": {
+      "books": [
+        "stop-deps.law",
+        "stop.law"
+      ],
+      "record": "stop.cases.law",
+      "contract": "stop.contract"
+    },
+    "fine-a": {
+      "books": [
+        "fine-a-deps.law",
+        "fine-a.law"
+      ],
+      "record": "fine-a.cases.law",
+      "contract": "fine-a.contract"
+    },
+    "fine-b": {
+      "books": [
+        "fine-b-deps.law",
+        "fine-b.law"
+      ],
+      "record": "fine-b.cases.law",
+      "contract": "fine-b.contract"
+    },
+    "fine-c": {
+      "books": [
+        "fine-c-deps.law",
+        "fine-c.law"
+      ],
+      "record": "fine-c.cases.law",
+      "contract": "fine-c.contract"
+    },
+    "fine-d": {
+      "books": [
+        "fine-d-deps.law",
+        "fine-d.law"
+      ],
+      "record": "fine-d.cases.law",
+      "contract": "fine-d.contract"
+    },
+    "fine-e": {
+      "books": [
+        "fine-e-deps.law",
+        "fine-e.law"
+      ],
+      "record": "fine-e.cases.law",
+      "contract": "fine-e.contract"
+    },
+    "security": {
+      "books": [
+        "security-deps.law",
+        "security.law"
+      ],
+      "record": "security.cases.law",
+      "contract": "security.contract"
+    },
+    "europe": {
+      "books": [
+        "europe-deps.law",
+        "europe.law"
+      ],
+      "record": "europe.cases.law",
+      "contract": "europe.contract"
+    },
+    "process": {
+      "books": [
+        "process-deps.law",
+        "process.law"
+      ],
+      "record": "process.cases.law",
+      "contract": "process.contract"
+    },
+    "repeat": {
+      "books": [
+        "repeat-deps.law",
+        "repeat.law"
+      ],
+      "record": "repeat.cases.law",
+      "contract": "repeat.contract"
+    },
+    "reduce": {
+      "books": [
+        "reduce-deps.law",
+        "reduce.law"
+      ],
+      "record": "reduce.cases.law",
+      "contract": "reduce.contract"
+    },
+    "warn": {
+      "books": [
+        "warn-deps.law",
+        "warn.law"
+      ],
+      "record": "warn.cases.law",
+      "contract": "warn.contract"
+    },
+    "publish": {
+      "books": [
+        "publish-deps.law",
+        "publish.law"
+      ],
+      "record": "publish.cases.law",
+      "contract": "publish.contract"
+    },
+    "court": {
+      "books": [
+        "court-deps.law",
+        "court.law"
+      ],
+      "record": "court.cases.law",
+      "contract": "court.contract"
+    },
+    "crime": {
+      "books": [
+        "crime-deps.law",
+        "crime.law"
+      ],
+      "record": "crime.cases.law",
+      "contract": "crime.contract"
+    },
+    "elect": {
+      "books": [
+        "elect-deps.law",
+        "elect.law"
+      ],
+      "record": "elect.cases.law",
+      "contract": "elect.contract"
+    }
+  }
+}

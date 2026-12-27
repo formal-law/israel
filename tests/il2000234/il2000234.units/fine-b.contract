@@ -1,0 +1,8 @@
+define case1()
+  under "Fifteen thousand for a refusal to give access. Delay without a refusal does not carry it" if not (עיצום_לפי_ב(@קופה,@סירוב_לעיון,@20250901,@15000))
+define case2()
+  under "Fifteen thousand for a refusal to give access. Delay without a refusal does not carry it (2)" if עיצום_לפי_ב(@קופה,@סירוב_לעיון,@20250910,@15000)
+define case3()
+  under "A demand to be deleted from a mailing list, not carried out" if הפרה_לפי_ב(@קופה,@אי_מחיקה_מדיוור,@20250910)
+define case4()
+  under "A demand to be deleted from a mailing list, not carried out (2)" if not (הפרה_לפי_ב(@קופה,@אי_היענות_לאיסור_מסירה,@20250910))

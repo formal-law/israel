@@ -1,0 +1,3 @@
+book il2000234.units/core-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000234.units/core.law lexicon ../../../hereby/lexicons/he.txt
+record core.law lexicon ../../../hereby/lexicons/he.txt

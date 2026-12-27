@@ -1,0 +1,8 @@
+define case1()
+  under "A photograph of a body. One of two children agrees, the spouse is dead, and the publication is before fifteen years" if פגיעה_בפרטיות(@עיתון,@נח,@פרסום_א)
+define case2()
+  under "The other publication has both children, fifteen years minus a day" if not (פגיעה_בתצלום_גופה(@פרסום_ב,@נח))
+define case3()
+  under "Fifteen years to the day, without any consent" if not (פגיעה_בתצלום_גופה(@פרסום_ג,@נח))
+define case4()
+  under "All children agree and a parent objected before publication" if פגיעה_בתצלום_גופה(@פרסום_ד,@נח)

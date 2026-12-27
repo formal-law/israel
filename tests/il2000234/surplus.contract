@@ -1,0 +1,6 @@
+define case1()
+  under "Surplus information may travel with a permitted item under a written procedure, but the receiver may not use it" if not (מסירה_אסורה(@ביטוח,@קובץ_עודף,@מיותר))
+define case2()
+  under "Surplus information may travel with a permitted item under a written procedure, but the receiver may not use it (2)" if שימוש_אסור_של_המקבל(@עירייה,@דיוור)
+define case3()
+  under "A delivery to the security service for its duties, although professional ethics forbid it" if not (מסירה_אסורה(@ביטוח,@לביון,@נסיעות))

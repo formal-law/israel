@@ -1,0 +1,8 @@
+define case1()
+  under "No privacy officer at a trading database. Two for each person, or four when the data are sensitive, with a floor" if עיצום_לפי_ד(@סוחר,@רשימה,@אי_מינוי_ממונה_פרטיות,@20250901,@24000)
+define case2()
+  under "No privacy officer at a trading database. Two for each person, or four when the data are sensitive, with a floor (2)" if not (עיצום_לפי_ד(@סוחר,@רשימה,@אי_מינוי_ממונה_פרטיות,@20250813,@24000))
+define case3()
+  under "A bank that must appoint only because of sensitive data. No fine before the order that extends the power" if not (הפרה_לפי_ד(@בנק_א,@חשבונות,@אי_מינוי_ממונה_פרטיות,@20250901))
+define case4()
+  under "A bank that must appoint only because of sensitive data. No fine before the order that extends the power (2)" if עיצום_לפי_ד(@בנק_א,@חשבונות,@אי_מינוי_ממונה_אבטחה,@20250901,@40000)
