@@ -1,0 +1,8 @@
+define case1()
+  under "Neither age nor the term of the decision is supplied" if across some record (קטין(@דן)) and across some record (not (קטין(@דן)))
+define case2()
+  under "Neither age nor the term of the decision is supplied (2)" if across some record (ממשיך(@חדשה,@דן)) and across some record (not (ממשיך(@חדשה,@דן)))
+define case3()
+  under "Neither age nor the term of the decision is supplied (3)" if נער(@חדשה,@דן)
+define case4()
+  under "Neither age nor the term of the decision is supplied (4)" if across some record (תקופת_החלטה(@ועדה,@החלטהא,@מסגרות)) and across some record (not (תקופת_החלטה(@ועדה,@החלטהא,@מסגרות)))

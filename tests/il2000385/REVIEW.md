@@ -13,6 +13,10 @@ This first approximation has author checks only. No lawyer has reviewed it. At 1
 
 Each record is a snapshot per contract, unit, seller, buyer, project and receipt stage. Supply all instruments then available, one event per identified stage, one relevant corporate violation per contract and one act per violation identifier. Supply status at the relevant act and a new snapshot if it changes. Closed event lists are complete. Open qualifications can remain unknown. YYYYMMDD dates govern commencement and anniversaries. For repeat violations a stamp adds two digits for order within the day. The earlier rank 00 or 99 leaves the second anniversary unchanged. For the request and VAT sequences a moment instead uses 100 times a consecutive day number plus order within that day. Count calendar days excluding the trigger, without holiday adjustments. Timeliness inputs elsewhere use elapsed days. The 2013 and 2017 transition findings, regulatory caps and reporting dates are supplied. This consolidated edition does not reconstruct earlier amendments.
 
+## Lease terms
+
+Sections 1 and 2B each use a complete list of known terms, one duration per contract version for the lease and separately one for the registration the authority promises. Identify a different lease or changed term separately. The [terms](terms.facts) check holds a 25-year lease outside the definition even after another lease contributes 26 years. If the term is missing, the corresponding threshold remains open, including [without any measured lease](unmeasured.facts). The earlier deemed undertaking remains independent of duration.
+
 ## Questions for review
 
 * §3C2(b)(2) and amendment §31(6). A qualified credit licensee realizes a guarantee and requests reimbursement. The final recipient phrase names only banks and insurers. The opening and paragraphs (1) and (3) suggest the same licensee receives the money within fourteen days. I implement that reading and separately expose the narrower wording in vat.facts. Fund rules or a corrective amendment could resolve the payment route. Similar partial substitutions warrant checking in other laws.

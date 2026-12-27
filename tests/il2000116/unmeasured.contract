@@ -1,0 +1,2 @@
+define case1()
+  under "No measurement supplied for this occurrence" if across some record (חלוף_הולם(@דנה,@הר,@בית)) and across some record (not (חלוף_הולם(@דנה,@הר,@בית)))

@@ -1,0 +1,4 @@
+define case1()
+  under "The second lease reaches 25 years without changing the first offer" if not (חלוף_הולם(@דנה,@הר,@בית))
+define case2()
+  under "The second lease reaches 25 years without changing the first offer (2)" if חלוף_הולם(@גד,@עמק,@דירה)

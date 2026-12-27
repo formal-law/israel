@@ -1,0 +1,6 @@
+define case1()
+  under "Lease and promised registration without measured terms" if across some record (מכירה(@עסקה)) and across some record (not (מכירה(@עסקה)))
+define case2()
+  under "Lease and promised registration without measured terms (2)" if across some record (התחייבות_רשות(@עסקה)) and across some record (not (התחייבות_רשות(@עסקה)))
+define case3()
+  under "Lease and promised registration without measured terms (3)" if (מכירה(@עסקה) and חכירה_מעל_עשרים_וחמש_בבירור(@עסקה)) or (not מכירה(@עסקה) and not חכירה_מעל_עשרים_וחמש_בבירור(@עסקה))

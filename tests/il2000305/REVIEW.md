@@ -10,6 +10,8 @@ Sections 11–20 use YYYYMMDD with two sequence digits for actual events. Elapse
 
 Sections 21–23 separate classes, material costs, examinations, signatures and registration. Exams.facts treats an earlier Apprenticeship Council pass as an intermediate pass only. Sections 24–30 take appointments and consultations as evidence per council, committee and proposed act. Membership tests use supplied counts. Sections 31–38 address inspection, silence, sanctions, delegation, state employment and worker status. Apply youth limits to §9 continuations using placements active for the inspection. Corporate defenses refer to the body, officer and conviction. Amounts in historic pounds are per offense. The draft does not calculate sentencing totals or implement the referenced regulations.
 
+[Measurements](measurements.facts) keeps one age per person at observation for §§1 and 9 and one initial term per wage decision for §15. The age test and the adult continuation route use opposite sides of the same threshold. Record each later extension separately. [Missing values](unmeasured.facts) leaves the relevant threshold open when there is no exact measurement. Multiple §11 forms and separate §17 absences can occur in a placement. The latter still depends on supplying the absence relevant at the decision.
+
 ## Questions for review
 
 Does the plant exclusion in §§15(e) and 20(c) intend only designated training centers? The literal §1(b)(2) reference reaches ordinary commercial plants too. Check the earlier printed provisions before narrowing it. For §19, what delay supports a penalty? Release.facts keeps notice pending the next day without inferring an offense immediately.

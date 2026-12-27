@@ -22,3 +22,7 @@ The earlier eleven checks remain, including day 30, the 89/90-day boundary, 10 k
 Section 22(a)–(b) gives a payer a refund and allows a narrow registration exception. In `notice.facts` an earlier unregistered agreement is followed by a specific-performance judgment with an express priority finding. Does that finding also displace the refund before registration? The draft lifts the registration bar only. It does not resolve final double recovery or the fate of an unpaid refund after lapse.
 
 Section 22(c) changes the approving body. Must a procedure approved by Economics before the amendment be approved afresh for a later consent? The draft retains prior approval for an otherwise applicable procedure. A transition or repeal provision could change that answer for other committee substitutions too.
+
+## Measurement checks
+
+Section 39(c) uses one exact term in years for the holder and the offered housing interest. Record a distinct offer for a different lease on the same premises. In leases.facts a 24-year offer fails despite a different holder’s 25-year term. With no other route established, unmeasured.facts leaves the comparison open.
