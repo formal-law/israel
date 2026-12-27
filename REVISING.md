@@ -65,6 +65,13 @@ Keep the next pass through the drafts separate from this review of questions.
    take both values. For a single measurement, identify the object, act and unit before
    requiring a unique value. Leave missing measurements open. The [two funds](tests/il2000601/directions.facts)
    illustrate this with an offer interval in years and a redemption interval in months.
+   Run `python3 -B tools/audit_measurements.py ID` to locate some open ages and durations
+   compared with a fixed threshold. Check a value just outside the threshold, add a second
+   record just inside, then omit the first value entirely. Test the missing value on its
+   own as well. When an input represents an exact total, one option is to record the known
+   measurements and use a separate open finding only for an unmeasured case. See the
+   [service periods](tests/il2001396/duration.facts). A repeated event may supply several
+   measurements. The screen uses names and simple comparisons and can miss other forms.
    When digits in a date encode the order of events within a day, renumber one earlier event from
    00 to 99 without changing its order relative to any other event. Ask at 50 on the anniversary.
    A calendar limit should give the same answer in both records. Explain whether the anniversary
