@@ -1,0 +1,4 @@
+book il2151346.units/calendar.law lexicon ../../../hereby/lexicons/he.txt
+book il2151346.units/agent-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2151346.units/agent.law lexicon ../../../hereby/lexicons/he.txt
+record transition-agent.law lexicon ../../../hereby/lexicons/he.txt

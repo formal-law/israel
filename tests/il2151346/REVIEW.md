@@ -1,6 +1,48 @@
-Gazette pages checked: SH 3356 pp234–235 §§1–3, official browser transcription and PDF https://fs.knesset.gov.il/25/law/25_lsr_5565179.pdf. Passed 20 January, published 21 January 2025 with no special commencement. Consolidation https://he.wikisource.org/w/index.php?oldid=3007366 CC BY-SA 4.0 including 2026 indexed schedule X.
-Original https://fs.knesset.gov.il/23/law/23_lsr_592903.pdf and rendered https://olaw.org.il/laws/law-2880.pdf pp172–176 restore §§85–91. Correction https://fs.knesset.gov.il/24/law/24_lsr_651238.pdf PDF index 37 §§1–2 affects §§32,50,88 and schedules I and X. Interest reform 2192648 effective 2025-01-01.
-Expected cases from §25 and §42(b) require Fuel Administration director on or after publication, covered task, same applicant and four months maximum. Ordinary safety manager, unrelated supplier, earlier date and five months fail. A completion extension beyond eight cumulative months fails even at four months individually. Collective special situations require both publications. Unknown evidence stays open. Lighter refills of 600 cc qualify for exclusion and 601 do not. Five camping cylinders with 24 litres qualify, six fail.
+# Liquefied Petroleum Gas Law, 2020: review notes
 
-First reading snapshot by actor (official, company, agent, consumer), instrument or task, and facility. A request links supplier to that same task. Hardship links director to supplier and task. Each task denotes one transaction or decision at a time. Numbers are section-specific including aggregate litres, centimetres of clearance, equivalent US dollars, elapsed whole months and YYYYMMDD dates. Completion months are cumulative only for the second extension ground. No inference from missing facts. The 2026 row tests a consumer unit, without extrapolating index changes. Rules address operative branches throughout, with other sanction rows, qualifications, individual security procedures, monetary calculations and cross-statute details retained in text for deeper review. Historical coverage is consolidated, including prior interest changes, without reconstructing each secondary publication.
-17 contracts verified. Both excluding month four and substituting the official for the applicant broke start, the latter with a missing request resolved false.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
+
+## Sources
+
+* Amendment 2, SH 3356 pp. 234–235 §§1–3: [official PDF](https://fs.knesset.gov.il/25/law/25_lsr_5565179.pdf). Passed 20 January and published 21 January 2025, with no special commencement clause.
+* Consolidated text: [Hebrew Wikisource, revision 3007366](https://he.wikisource.org/w/index.php?oldid=3007366), CC BY-SA 4.0, with the schedule X amounts shown there.
+* [Original law](https://fs.knesset.gov.il/23/law/23_lsr_592903.pdf) and [rendering](https://olaw.org.il/laws/law-2880.pdf) pp. 172–176, from which §§85–91 were restored.
+* [Correction](https://fs.knesset.gov.il/24/law/24_lsr_651238.pdf), PDF index 37 §§1–2, affects §§32, 50, 88 and schedules I and X.
+* The interest reform 2192648 took effect on 1 January 2025. Earlier interest wording and the individual indexation notices are not reconstructed.
+
+## How to supply records
+
+* The rules are 18 slices in `il2151346.units`. A `.facts` file names its slice in the first line. Dates are `YYYYMMDD`.
+* People, acts, installations, licences, decisions, violations and deferrals each get a name. A renewed licence is a new licence. An installation whose capacity or use changed gets a new name.
+* Registers of who, what and when are closed, so an unlisted event is read as not having happened. Evaluations are open. A capacity, distance or volume is one closed number, with a separate open finding used only when no number is recorded.
+* When testing a renewal request, list the anniversary on which the licence ends. `חסר_יום_תום` reports a missing one. List every number that a rule must return.
+* A revocation ground is a closed finding attached to the decision. Mark a disputed one `משתנה`.
+* Insurance conditions in §§4, 15 and 29 are findings on the application or contract. The policy itself is tested in the slice `insure`. Keep the two consistent.
+* The first working day of each quarter is supplied, since holidays are outside the law.
+
+## Reading by section
+
+* **1, schedules I–IV.** Permit thresholds are above 10 or 20 tonnes. The storage and carriage exemptions count containers and litres together.
+* **2, 3, 9, 14.** A licence must cover the kind of act on its day, and a permit must also cover the installation. An agent relies on the principal's permit. §92(b)(2) delays permit duties to 1 January 2022 where the old law required none.
+* **6, 12, 17, 94.** Terms are computed from the grant. A permit lapses with the revoked supplier licence and does not revive under a new one. Old permits without a term need a request by 1 January 2023 and end after 1 July 2023.
+* **8, 13, 18, 32.** A decision by the director in office takes effect. Lack of a ground or a hearing is reported separately, because the law does not say that such a decision is void. Pending proceedings do not justify revocation.
+* **20(b).** The invoice counts through the fifth day. Closeness to the supply is an open finding.
+* **23.** The duty arises on the reporting day for changes in the preceding quarter and stays until a report is made.
+* **25.** Five years run through the anniversary. Deferrals are counted in months from each installation's own date. Each is at most four, and completion extensions total at most eight. Only the Fuel Administration director may grant them, from 21 January 2025.
+* **27.** Lack of access excuses only the refusal ground.
+* **35.** An audit missing a component does not restart the six months. A sample is 1%, at least 10 (or all, if fewer) and never more than 500.
+* **42.** Powers follow the office held on the day of the act. Delegation reaches chapter 8 only.
+* **50.** Each offence is graded beside its duty. The slice `penal` turns grades into terms and Penal Code paragraphs. Fine amounts are external.
+* **52–60.** Without a timely argument the notice becomes a demand when the argument period ends, and 45 more days run for payment.
+* **56, 57, schedule XI.** Reductions are percentages of the fixed amount. The continuing and repeated additions are kept in full.
+* **69–80.** Army installations are closed to inspectors except filling plants and fuelling stations. An entry delay lasts only while its ground lasts.
+* **85–91.** Only the operative effects are given. The amended laws must be read for their present text.
+* **Left out.** Schedule VI part B details, most of the tariff in schedule X, and the content of the orders and regulations cited in schedules IX and X. The findings that those orders were breached are inputs.
+
+## Questions for review
+
+1. **§94(c) and §95(a).** The request must not have been rejected “by that date”. A permit request filed in December 2022 is rejected in March 2023. The draft reads the filing deadline, so the permit continues to 1 July. The other reading ends it in March. `renewal.facts` and `transition-agent.facts` use this deadline.
+2. **§50(a)(1).** A supplier licensed only to sell also carries gas. The draft treats this as acting without a licence (two years), not as breach of licence terms (18 months). `acts.facts` shows the contrasting treatment of work licences under §50(c)(3).
+3. **Schedule XI.** A violation continued for two months and the reduction is 80%. The draft leaves the 10% addition whole. The other reading reduces it too. `amounts.facts` applies the calculation.
+4. **§25(b2)(2).** Completion extensions of eight months follow a four-month deferral. The draft allows twelve in total. The other reading counts the first deferral within the eight. `general-deferral.facts` shows it.
+5. **§58 and item 19A.** The text still shows NIS 340, the figure enacted in January 2025, although amounts are indexed every January. The draft compares with the printed figure. Which amount applied on the day of the demand? See `amounts.facts`.

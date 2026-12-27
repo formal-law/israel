@@ -1,0 +1,4 @@
+book il2151346.units/calendar.law lexicon ../../../hereby/lexicons/he.txt
+book il2151346.units/defer-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2151346.units/defer.law lexicon ../../../hereby/lexicons/he.txt
+record deferral.law lexicon ../../../hereby/lexicons/he.txt

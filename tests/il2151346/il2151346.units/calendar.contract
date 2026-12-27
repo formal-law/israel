@@ -1,0 +1,4 @@
+define case1()
+  under "Day counts across New Year" if not (חלפו_יותר_מ(@30,@20251215,@20260114))
+define case2()
+  under "Day counts across New Year (2)" if חלפו_יותר_מ(@30,@20251215,@20260115)

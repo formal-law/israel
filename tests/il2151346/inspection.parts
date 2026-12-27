@@ -1,0 +1,4 @@
+book il2151346.units/calendar.law lexicon ../../../hereby/lexicons/he.txt
+book il2151346.units/inspect-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2151346.units/inspect.law lexicon ../../../hereby/lexicons/he.txt
+record inspection.law lexicon ../../../hereby/lexicons/he.txt

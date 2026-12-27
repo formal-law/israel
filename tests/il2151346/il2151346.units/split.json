@@ -1,0 +1,179 @@
+{
+ "parts": [
+  "calendar",
+  "base",
+  "acts",
+  "trade",
+  "grant",
+  "agent",
+  "insure",
+  "report",
+  "defer",
+  "inspect",
+  "cut",
+  "director",
+  "inspector",
+  "sanction",
+  "appeal",
+  "penal",
+  "security",
+  "misc"
+ ],
+ "assemblies": {
+  "calendar": {
+   "books": [
+    "calendar.law"
+   ],
+   "record": "calendar.cases.law",
+   "contract": "calendar.contract"
+  },
+  "base": {
+   "books": [
+    "calendar.law",
+    "base-deps.law",
+    "base.law"
+   ],
+   "record": "base.cases.law",
+   "contract": "base.contract"
+  },
+  "acts": {
+   "books": [
+    "calendar.law",
+    "acts-deps.law",
+    "acts.law"
+   ],
+   "record": "acts.cases.law",
+   "contract": "acts.contract"
+  },
+  "trade": {
+   "books": [
+    "calendar.law",
+    "trade-deps.law",
+    "trade.law"
+   ],
+   "record": "trade.cases.law",
+   "contract": "trade.contract"
+  },
+  "grant": {
+   "books": [
+    "calendar.law",
+    "grant-deps.law",
+    "grant.law"
+   ],
+   "record": "grant.cases.law",
+   "contract": "grant.contract"
+  },
+  "agent": {
+   "books": [
+    "calendar.law",
+    "agent-deps.law",
+    "agent.law"
+   ],
+   "record": "agent.cases.law",
+   "contract": "agent.contract"
+  },
+  "insure": {
+   "books": [
+    "insure-deps.law",
+    "insure.law"
+   ],
+   "record": "insure.cases.law",
+   "contract": "insure.contract"
+  },
+  "report": {
+   "books": [
+    "report-deps.law",
+    "report.law"
+   ],
+   "record": "report.cases.law",
+   "contract": "report.contract"
+  },
+  "defer": {
+   "books": [
+    "calendar.law",
+    "defer-deps.law",
+    "defer.law"
+   ],
+   "record": "defer.cases.law",
+   "contract": "defer.contract"
+  },
+  "inspect": {
+   "books": [
+    "calendar.law",
+    "inspect-deps.law",
+    "inspect.law"
+   ],
+   "record": "inspect.cases.law",
+   "contract": "inspect.contract"
+  },
+  "cut": {
+   "books": [
+    "calendar.law",
+    "cut-deps.law",
+    "cut.law"
+   ],
+   "record": "cut.cases.law",
+   "contract": "cut.contract"
+  },
+  "director": {
+   "books": [
+    "calendar.law",
+    "director-deps.law",
+    "director.law"
+   ],
+   "record": "director.cases.law",
+   "contract": "director.contract"
+  },
+  "inspector": {
+   "books": [
+    "calendar.law",
+    "inspector-deps.law",
+    "inspector.law"
+   ],
+   "record": "inspector.cases.law",
+   "contract": "inspector.contract"
+  },
+  "sanction": {
+   "books": [
+    "calendar.law",
+    "sanction-deps.law",
+    "sanction.law"
+   ],
+   "record": "sanction.cases.law",
+   "contract": "sanction.contract"
+  },
+  "appeal": {
+   "books": [
+    "calendar.law",
+    "appeal-deps.law",
+    "appeal.law"
+   ],
+   "record": "appeal.cases.law",
+   "contract": "appeal.contract"
+  },
+  "penal": {
+   "books": [
+    "penal-deps.law",
+    "penal.law"
+   ],
+   "record": "penal.cases.law",
+   "contract": "penal.contract"
+  },
+  "security": {
+   "books": [
+    "security-deps.law",
+    "security.law"
+   ],
+   "record": "security.cases.law",
+   "contract": "security.contract"
+  },
+  "misc": {
+   "books": [
+    "misc-deps.law",
+    "misc.law"
+   ],
+   "record": "misc.cases.law",
+   "contract": "misc.contract"
+  }
+ }
+}

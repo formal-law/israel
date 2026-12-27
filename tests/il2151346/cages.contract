@@ -1,0 +1,6 @@
+define case1()
+  under "A shop's cage a metre and a half from the socket, and one closer" if not (הפר_דרישות_הכלוב(@חנות,@כלוב1))
+define case2()
+  under "A shop's cage a metre and a half from the socket, and one closer (2)" if הפר_דרישות_הכלוב(@חנות,@כלוב2)
+define case3()
+  under "A shop's cage a metre and a half from the socket, and one closer (3)" if הפר_דרישות_העיסוק(@רתך,@משלוח)
