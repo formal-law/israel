@@ -1,0 +1,4 @@
+book il2000289.units/cal.law lexicon ../../../hereby/lexicons/he.txt
+book il2000289.units/bridgeaddr-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000289.units/bridgeaddr.law lexicon ../../../hereby/lexicons/he.txt
+record link-address.law lexicon ../../../hereby/lexicons/he.txt

@@ -1,0 +1,4 @@
+book il2000289.units/cal.law lexicon ../../../hereby/lexicons/he.txt
+book il2000289.units/bridgediv-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000289.units/bridgediv.law lexicon ../../../hereby/lexicons/he.txt
+record link-dividend.law lexicon ../../../hereby/lexicons/he.txt

@@ -1,0 +1,4 @@
+book il2000289.units/cal.law lexicon ../../../hereby/lexicons/he.txt
+book il2000289.units/bridgedel-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000289.units/bridgedel.law lexicon ../../../hereby/lexicons/he.txt
+record link-deletion.law lexicon ../../../hereby/lexicons/he.txt

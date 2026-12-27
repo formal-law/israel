@@ -1,5 +1,6 @@
 {
   "parts": [
+    "cal",
     "co01",
     "co02",
     "co03",
@@ -23,8 +24,16 @@
     "bridgediv"
   ],
   "assemblies": {
+    "cal": {
+      "books": [
+        "cal.law"
+      ],
+      "record": "cal.cases.law",
+      "contract": "cal.contract"
+    },
     "co01": {
       "books": [
+        "cal.law",
         "co01.law"
       ],
       "record": "co01.cases.law",
@@ -32,6 +41,7 @@
     },
     "co02": {
       "books": [
+        "cal.law",
         "co02.law"
       ],
       "record": "co02.cases.law",
@@ -39,6 +49,7 @@
     },
     "co03": {
       "books": [
+        "cal.law",
         "co03.law"
       ],
       "record": "co03.cases.law",
@@ -46,6 +57,7 @@
     },
     "co04": {
       "books": [
+        "cal.law",
         "co04.law"
       ],
       "record": "co04.cases.law",
@@ -53,6 +65,7 @@
     },
     "co05": {
       "books": [
+        "cal.law",
         "co05.law"
       ],
       "record": "co05.cases.law",
@@ -60,6 +73,7 @@
     },
     "co06": {
       "books": [
+        "cal.law",
         "co06.law"
       ],
       "record": "co06.cases.law",
@@ -67,6 +81,7 @@
     },
     "co07": {
       "books": [
+        "cal.law",
         "co07.law"
       ],
       "record": "co07.cases.law",
@@ -74,6 +89,7 @@
     },
     "co08": {
       "books": [
+        "cal.law",
         "co08.law"
       ],
       "record": "co08.cases.law",
@@ -81,6 +97,7 @@
     },
     "co09": {
       "books": [
+        "cal.law",
         "co09.law"
       ],
       "record": "co09.cases.law",
@@ -88,6 +105,7 @@
     },
     "co10": {
       "books": [
+        "cal.law",
         "co10.law"
       ],
       "record": "co10.cases.law",
@@ -95,6 +113,7 @@
     },
     "co11": {
       "books": [
+        "cal.law",
         "co11.law"
       ],
       "record": "co11.cases.law",
@@ -102,6 +121,7 @@
     },
     "co12": {
       "books": [
+        "cal.law",
         "co12.law"
       ],
       "record": "co12.cases.law",
@@ -109,6 +129,7 @@
     },
     "co13": {
       "books": [
+        "cal.law",
         "co13.law"
       ],
       "record": "co13.cases.law",
@@ -116,6 +137,7 @@
     },
     "co14c": {
       "books": [
+        "cal.law",
         "co14c.law"
       ],
       "record": "co14.cases.law",
@@ -123,6 +145,7 @@
     },
     "co15c": {
       "books": [
+        "cal.law",
         "co15c.law"
       ],
       "record": "co15.cases.law",
@@ -130,6 +153,7 @@
     },
     "co16": {
       "books": [
+        "cal.law",
         "co16.law"
       ],
       "record": "co16.cases.law",
@@ -137,6 +161,7 @@
     },
     "co17": {
       "books": [
+        "cal.law",
         "co17.law"
       ],
       "record": "co17.cases.law",
@@ -144,6 +169,7 @@
     },
     "co18": {
       "books": [
+        "cal.law",
         "co18.law"
       ],
       "record": "co18.cases.law",
@@ -151,6 +177,7 @@
     },
     "bridgedel": {
       "books": [
+        "cal.law",
         "bridgedel-deps.law",
         "bridgedel.law"
       ],
@@ -159,6 +186,7 @@
     },
     "bridgeaddr": {
       "books": [
+        "cal.law",
         "bridgeaddr-deps.law",
         "bridgeaddr.law"
       ],
@@ -167,6 +195,7 @@
     },
     "bridgediv": {
       "books": [
+        "cal.law",
         "bridgediv-deps.law",
         "bridgediv.law"
       ],

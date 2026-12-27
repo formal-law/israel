@@ -1,2 +1,6 @@
-define bridgediv()
-  under "bridgediv" if חבזכאותמשולבת(@אדםאלף,@תאגידאלף,@מניהאלף) and not חבזכאותמשולבת(@אדםבית,@תאגידאלף,@מניהאלף) and not חבזכאותמשולבת(@אדםאלף,@תאגידבית,@מניהאלף) and not חבזכאותמשולבת(@אדםאלף,@תאגידאלף,@מניהבית)
+define case1()
+  under "A dividend goes to the holder on the day of the resolution, of a class included in it" if חבזכאותמשולבת(@דן,@אורן,@רגילה,@דיבידנד)
+define case2()
+  under "A dividend goes to the holder on the day of the resolution, of a class included in it (2)" if not (חבזכאותמשולבת(@רות,@אורן,@רגילה,@דיבידנד))
+define case3()
+  under "A dividend goes to the holder on the day of the resolution, of a class included in it (3)" if not (חבזכאותמשולבת(@דן,@אורן,@יסוד,@דיבידנד))

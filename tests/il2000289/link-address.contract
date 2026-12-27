@@ -1,0 +1,4 @@
+define case1()
+  under "An application to register carries an electronic address and a second, different one" if חבמעןמלא(@אורן,@טופס_א)
+define case2()
+  under "An application to register carries an electronic address and a second, different one (2)" if not (חבמעןמלא(@אורן,@טופס_ב))

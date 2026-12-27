@@ -1,0 +1,4 @@
+define case1()
+  under "The record day for voting is four to twenty one days before the meeting" if חב05מועד_הצבעה(@ברוש,@ראשונה,@20240401) and חב05מועד_הצבעה(@ברוש,@שלישית,@20240401)
+define case2()
+  under "The record day for voting is four to twenty one days before the meeting (2)" if not (חב05מועד_הצבעה(@ברוש,@שנייה,@20240401) or חב05מועד_הצבעה(@ברוש,@רביעית,@20240401))

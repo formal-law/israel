@@ -1,0 +1,6 @@
+define case1()
+  under "A former external director waits two years, the brother one year" if חב06איסור_הטבה(@גפן,@תום,@תום,@גפןבעמ,@משרה1)
+define case2()
+  under "A former external director waits two years, the brother one year (2)" if not (חב06בצינון(@גפן,@תום,@תום,@20240302))
+define case3()
+  under "A former external director waits two years, the brother one year (3)" if not (חב06בצינון(@גפן,@תום,@אח,@20230302))

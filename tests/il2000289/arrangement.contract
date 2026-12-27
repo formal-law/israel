@@ -1,0 +1,8 @@
+define case1()
+  under "Every class needs a majority of voters and three quarters of the value, and the order binds once filed" if חב15רוב(@אורן,@הסדר,@ספקים)
+define case2()
+  under "Every class needs a majority of voters and three quarters of the value, and the order binds once filed (2)" if not (חב15מחייב_חברה_וכל_הסוג(@אורן,@הסדר,@20240610))
+define case3()
+  under "Every class needs a majority of voters and three quarters of the value, and the order binds once filed (3)" if חב15מחייב_חברה_וכל_הסוג(@אורן,@הסדר,@20240611)
+define case4()
+  under "One class below three quarters of the value blocks the whole arrangement" if not (חב15אושר(@ברוש,@פשרה))

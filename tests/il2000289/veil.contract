@@ -1,0 +1,8 @@
+define case1()
+  under "Suspicion counts as awareness only without mere negligence, and only of that shareholder" if across some record (חב01רשאי_לייחס_חוב(@גיל,@אורן,@שכירות)) and across some record (not (חב01רשאי_לייחס_חוב(@גיל,@אורן,@שכירות)))
+define case2()
+  under "Suspicion counts as awareness only without mere negligence, and only of that shareholder (2)" if חב01רשאי_לייחס_חוב(@גיל,@אורן,@שכירות) or not חב01מוסמך_מצא_חריג_צודק_ונכון(@גיל,@אורן,@שכירות,@ריקון)
+define case3()
+  under "Suspicion counts as awareness only without mere negligence, and only of that shareholder (3)" if not (חב01רשאי_לייחס_חוב(@נועה,@אורן,@שכירות))
+define case4()
+  under "A purpose harmed without an unreasonable risk is no abuse" if not (חב01שימוש_חריג(@אורן,@הרחבה))

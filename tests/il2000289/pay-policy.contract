@@ -1,0 +1,8 @@
+define case1()
+  under "A pay policy passes with small opposition, and a longer one needs approval every three years" if חב07_אישור_אסיפה(@אורן,@אסיפה,@ראשונה)
+define case2()
+  under "A pay policy passes with small opposition, and a longer one needs approval every three years (2)" if not (חב07_אישור_אסיפה(@אורן,@אסיפה,@שנייה))
+define case3()
+  under "Three years after the approval the policy must be approved again" if not (חב07_אישור_חוזר_כל_שלוש(@אורן,@ראשונה,@20270301))
+define case4()
+  under "Three years after the approval the policy must be approved again (2)" if חב07_אישור_חוזר_כל_שלוש(@אורן,@ראשונה,@20270302)

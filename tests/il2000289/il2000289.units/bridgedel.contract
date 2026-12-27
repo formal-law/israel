@@ -1,2 +1,6 @@
-define bridgedel()
-  under "bridgedel" if חבמחיקהמשולבת(@תאגידאלף) and not חבמחיקהמשולבת(@תאגידבית) and חב15מחיקה(@תאגידבית) and חב01פרטית(@תאגידבית) and חב01אגח(@תאגידבית)
+define case1()
+  under "A dormant private company is deleted, one with bonds held by the public is not" if חבמחיקהמשולבת(@אורן,@20240402)
+define case2()
+  under "A dormant private company is deleted, one with bonds held by the public is not (2)" if חב01אגח(@ברוש,@20240402)
+define case3()
+  under "A dormant private company is deleted, one with bonds held by the public is not (3)" if not (חבמחיקהמשולבת(@ברוש,@20240402))

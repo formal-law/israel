@@ -1,0 +1,8 @@
+define case1()
+  under "No advance exemption for a director in a distribution, but one for another officer" if חב07_פטור_מראש(@אורן,@דנה,@דיבידנד)
+define case2()
+  under "No advance exemption for a director in a distribution, but one for another officer (2)" if not (חב07_פטור_מראש(@אורן,@גיל,@דיבידנד))
+define case3()
+  under "A fine is neither indemnified nor insured, a judgment for an injured customer is" if not (חב07_בדיעבד(@אורן,@דנה,@קנס) or חב07_ביטוח(@אורן,@דנה,@קנס))
+define case4()
+  under "A fine is neither indemnified nor insured, a judgment for an injured customer is (2)" if חב07_בדיעבד(@אורן,@דנה,@לקוח) and חב07_ביטוח(@אורן,@דנה,@לקוח)

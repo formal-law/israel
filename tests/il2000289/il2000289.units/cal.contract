@@ -1,0 +1,6 @@
+define case1()
+  under "Day fourteen is still within the period and three months end on the last day of February" if חלפו_יותר_מ(@14,@20240201,@20240216)
+define case2()
+  under "Day fourteen is still within the period and three months end on the last day of February (2)" if not (חלפו_יותר_מ(@14,@20240201,@20240215))
+define case3()
+  under "Day fourteen is still within the period and three months end on the last day of February (3)" if חלפו_חודשים(@3,@20231130,@20240229)

@@ -1,0 +1,8 @@
+define case1()
+  under "An internal auditor is required when the three year average of receipts exceeds ten million" if not (חב12_מינוי_פנימי(@אורן,@2024))
+define case2()
+  under "An internal auditor is required when the three year average of receipts exceeds ten million (2)" if חב12_מינוי_פנימי(@ברוש,@2024)
+define case3()
+  under "A paid service by a director is barred, but an employee may sit on the board if at most a quarter are paid" if not (חב12_שירות_אסור(@דן,@אורן,@משרה))
+define case4()
+  under "A paid service by a director is barred, but an employee may sit on the board if at most a quarter are paid (2)" if חב12_שירות_אסור(@דן,@ברוש,@משרה)
