@@ -1,0 +1,8 @@
+define case1()
+  under "Adapted sale day in section 49LG1 follows the earlier construction start" if מועד_אחרון_ליזם_מסי(@חן,@מיזם,@קודמת,@20260406)
+define case2()
+  under "Adapted sale day in section 49LG1 follows the earlier construction start (2)" if not (מועד_אחרון_ליזם_מסי(@חן,@מיזם,@קודמת,@20260404))
+define case3()
+  under "Adapted sale day in section 49LG1 follows the earlier construction start (3)" if מכר_ליזם_בזמן_מסי(@חן,@מיזם,@קודמת,@אחת)
+define case4()
+  under "Adapted sale day in section 49LG1 follows the earlier construction start (4)" if not (מכר_ליזם_בזמן_מסי(@חן,@מיזם,@קודמת,@שתיים))
