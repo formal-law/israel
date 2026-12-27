@@ -1,0 +1,6 @@
+define case1()
+  under "A second term in the same role, a different role, and too little time before seventy" if not (מינוי_נשיאות_כדין(@סגן2))
+define case2()
+  under "A second term in the same role, a different role, and too little time before seventy (2)" if מינוי_נשיאות_כדין(@נשיא2)
+define case3()
+  under "A second term in the same role, a different role, and too little time before seventy (3)" if מינוי_נשיאות_כדין(@ברכה1)

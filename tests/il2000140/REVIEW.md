@@ -1,38 +1,60 @@
-July publication. Bill 2229019. The later register link 2245641 belongs to SH 3581, separately reconstructed. This reading includes the enacted wording of 105 conditional on commencement and committee transition, even though the mirror already reflects December restoration.
+# Courts Law [Consolidated Version], 1984
 
-Official December chain verified from the committee text https://fs.knesset.gov.il/26/law/26_ls2_16773535.pdf pp.1–2 (internal 2245641, appendix כ/1215/א, פ/102/26, identical operative sections), https://fs.knesset.gov.il/26/law/26_ls1_16562131.pdf 1215 p.16, and publication https://fs.knesset.gov.il/26/law/26_lsr_17014904.pdf SH 3581 p.4 citing 1215 p.16.
-Gazette pages checked: SH 3578 pp.1054–1055,1066 §§5,13 https://fs.knesset.gov.il/25/law/25_lsr_14310224.pdf and https://olaw.org.il/laws/law-3578.pdf. Issue text and rendered §§5 and 13. Autism added only on 29 July 2027. The two dated readings appear together at §§68(b)(4),70(d).
-Gazette pages checked: SH 3389 pp.438–440 §§1–8 rendered https://olaw.org.il/laws/law-3389.pdf and bill 2201202 https://fs.knesset.gov.il/25/law/25_lsr_6165552.pdf. Read with the separate Basic Law amendment 4 and civil selection examples. Formation of a replacement committee and the start of Knesset 26 are distinct evidence. No selection by the outgoing committee in the transition. The under-55 rule applies to new appointments. The later repeal preserves unrelated amendments.
-Gazette pages checked: SH 3464 p.32 §§1–2,4 https://olaw.org.il/laws/law-3464.pdf and SH 3535 p.622 §§1–2 https://olaw.org.il/laws/law-3535.pdf, PDF extraction. Photograph restrictions after 30 days, judicial visit from September 1, 2026.
-Gazette pages checked: SH 2332 pp.127–128 §4 rendered https://olaw.org.il/laws/law-2332.pdf. Restored omitted fourth schedule form, blanks abbreviated. SH 1123 original consolidation 6002/2002218 https://fs.knesset.gov.il/11/law/11_lsr_311021.PDF https://olaw.org.il/laws/law-1123.pdf pp.196–198 notice and opening by extraction. September 1 commencement per notice rather than register publication date. Prior changes still await individual replay. Mirror https://he.wikisource.org/w/index.php?oldid=3107934 CC BY-SA 4.0.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-First reading, not adjudication. One person may fill several roles. Judicial appointment counts refer to a single proposal and committee, with verified tallies and composition supplied as external evidence. A court, its level, an assigned proceeding and a hearing are distinct. One claim has one amount at filing. External evidence supplies special statutory allocations, indexed amounts, enumerated offence classifications, legal findings, order scope and calendar calculations. Monetary small-claim examples use externally certified limits. Procedural subexceptions and consequential sanctions require further review.
+## Sources
 
-Expected contrasts include two versus three proposers following committee formation, unanimity below 55 only in the amended regime, old voting rules after restoration, an autism-only ground on but not before 29 July 2027, a different hearing and unknown privacy need, September commencement, civil and registrar upper bounds, bodily injury exception and superseding competence.
+* Consolidated wording: [Hebrew Wikisource, revision 3107934](https://he.wikisource.org/w/index.php?oldid=3107934), CC BY-SA 4.0. It already reflects the December 2026 restoration, so the July wording was rebuilt from the gazette.
+* Original consolidation: Law 1123, [official issue](https://fs.knesset.gov.il/11/law/11_lsr_311021.PDF) and [issue text](https://olaw.org.il/laws/law-1123.pdf), pp. 196–198 (notice and opening). It began on 1 September under its notice, not on the publication date in the register.
+* Fourth schedule form: [Law 2332](https://olaw.org.il/laws/law-2332.pdf), pp. 127–128, §4. The consolidation omits the form. It was restored with the blanks shortened.
+* Amendment 105 (selection committee): Law 3389, [issue text](https://olaw.org.il/laws/law-3389.pdf) and [official file](https://fs.knesset.gov.il/25/law/25_lsr_6165552.pdf), pp. 438–440, §§1–8, bill 2201202.
+* [Law 3464](https://olaw.org.il/laws/law-3464.pdf), p. 32, §§1, 2 and 4 (photographs of detained suspects, in force after 30 days). [Law 3535](https://olaw.org.il/laws/law-3535.pdf), p. 622, §§1–2 (judicial visits, from 1 September 2026).
+* July 2026: Law 3578, [official issue](https://fs.knesset.gov.il/25/law/25_lsr_14310224.pdf) and [issue text](https://olaw.org.il/laws/law-3578.pdf), pp. 1054–1055 and 1066, §§5 and 13, bill 2229019. Autism joins §§68(ב)(4) and 70(ד) on 29 July 2027.
+* December 2026: [Law 3581, p. 4](https://olaw.org.il/laws/law-3581.pdf), §§1–2, passed 9 December and published 13 December 2026, bill 2245641. [Official issue](https://fs.knesset.gov.il/26/law/26_lsr_17014904.pdf), [first reading, p. 16](https://fs.knesset.gov.il/26/law/26_ls1_16562131.pdf), [committee text, pp. 1–2](https://fs.knesset.gov.il/26/law/26_ls2_16773535.pdf). No special commencement.
 
-Temporary replacement of `י >= 20270729` by `י > 20270729` failed `commencement`.
+**July edition.** It carries amendment 105, which depends on commencement and on the committee transition. The formation of a new committee and the start of the 26th Knesset are separate events. The outgoing committee selects nobody in the transition. The unanimity rule below age 55 reaches new appointments only.
 
-Temporary replacement of `הגנת_עניינו(ת,א)` by `קיים ז:תיק (הגנת_עניינו(ז,א))` failed `wrongHearing`.
+**December edition.** Only §§2א, 6, 6ב, 6ג, 7, 8 and 25 differ from July. §§6ב and 6ג did not exist before amendment 105. The provision repealed earlier in §8(ג) stays repealed. The matching change to the Knesset Law belongs to that law.
 
-Temporary replacement of `נ >= 2` by `נ >= 3` failed `two`.
+**Gaps.** The amendments between 1984 and 2023 were not replayed one by one. Regulations, orders that change sums, ethics rules and the other laws cited here are not included. The Basic Law quorum for the committee is outside this law.
 
-## 2026-12-13-3581-0004
+## How to supply records
 
-December restoration. SH 3581 https://olaw.org.il/laws/law-3581.pdf
-Gazette pages checked: SH 3581 p.4 §§1–2, rendered publication and passage note, passed 9 December and published 13 December 2026. No special commencement. This event is distinct from SH 3580. The parallel Knesset Law §6 restoration from amendment 105 §7 belongs to its own reading. Bill 2245641 is identified by the official parliamentary evidence below. Only §§2א,6,6ב,6ג,7,8,25 differ from the July Courts text. Sections 6ב and 6ג did not exist before amendment 105. The clause previously repealed at §8(c) stays repealed.
+* **Judges.** Record each appointment with its court level and day, the day of birth, and the day service ended. The rules work out who serves on a given day, retirement and seniority.
+* **Offices.** Record when the minister, the President of the Supreme Court, the deputy, the director and the Attorney General started and ended. Authority is tested on the day of the act. During a recorded absence of the president, the deputy may act and the president keeps the powers.
+* **Appointments** (`מינוי`) are one object: who appointed, who was appointed, to which role and court, on which day, and who agreed. Consent counts if it was given by the holder of the office no later than the appointment.
+* **Cases** (`תיק`). Record the court, the judges who sit, the start of the hearing and the amount at filing. One amount per case. A missing amount leaves that case open.
+* **Decisions, transfers, publications and guard actions** are each one object with one day.
+* **Events** that were not recorded are taken not to have happened. **Judgments** the law leaves to a court or an officer (reasonable suspicion, bias, real public interest) stay open until recorded, for that case and person only.
+* **Hours.** The 48 hours of §70(ד1) and the 24 hours of §70(ה1) are supplied without Sabbaths and holidays.
+* **Capital declarations.** List the anniversary dates that matter as dates of the record.
+* **Periods.** The day of the event is not counted and the last day is included. A duty continues until it is performed.
 
-Official December chain verified from the committee text https://fs.knesset.gov.il/26/law/26_ls2_16773535.pdf pp.1–2 (internal 2245641, appendix כ/1215/א, פ/102/26, identical operative sections), https://fs.knesset.gov.il/26/law/26_ls1_16562131.pdf 1215 p.16, and publication https://fs.knesset.gov.il/26/law/26_lsr_17014904.pdf SH 3581 p.4 citing 1215 p.16.
-Gazette pages checked: SH 3578 pp.1054–1055,1066 §§5,13 https://fs.knesset.gov.il/25/law/25_lsr_14310224.pdf and https://olaw.org.il/laws/law-3578.pdf. Issue text and rendered §§5 and 13. Autism added only on 29 July 2027. The two dated readings appear together at §§68(b)(4),70(d).
-Gazette pages checked: SH 3389 pp.438–440 §§1–8 rendered https://olaw.org.il/laws/law-3389.pdf and bill 2201202 https://fs.knesset.gov.il/25/law/25_lsr_6165552.pdf. Read with the separate Basic Law amendment 4 and civil selection examples. Formation of a replacement committee and the start of Knesset 26 are distinct evidence. No selection by the outgoing committee in the transition. The under-55 rule applies to new appointments. The later repeal preserves unrelated amendments.
-Gazette pages checked: SH 3464 p.32 §§1–2,4 https://olaw.org.il/laws/law-3464.pdf and SH 3535 p.622 §§1–2 https://olaw.org.il/laws/law-3535.pdf, PDF extraction. Photograph restrictions after 30 days, judicial visit from September 1, 2026.
-Gazette pages checked: SH 2332 pp.127–128 §4 rendered https://olaw.org.il/laws/law-2332.pdf. Restored omitted fourth schedule form, blanks abbreviated. SH 1123 original consolidation 6002/2002218 https://fs.knesset.gov.il/11/law/11_lsr_311021.PDF https://olaw.org.il/laws/law-1123.pdf pp.196–198 notice and opening by extraction. September 1 commencement per notice rather than register publication date. Prior changes still await individual replay. Mirror https://he.wikisource.org/w/index.php?oldid=3107934 CC BY-SA 4.0.
+Files ending in `-july` run the July edition. The others run December.
 
-First reading, not adjudication. One person may fill several roles. Judicial appointment counts refer to a single proposal and committee, with verified tallies and composition supplied as external evidence. A court, its level, an assigned proceeding and a hearing are distinct. One claim has one amount at filing. External evidence supplies special statutory allocations, indexed amounts, enumerated offence classifications, legal findings, order scope and calendar calculations. Monetary small-claim examples use externally certified limits. Procedural subexceptions and consequential sanctions require further review.
+## Reading by section
 
-Expected contrasts include two versus three proposers following committee formation, unanimity below 55 only in the amended regime, old voting rules after restoration, an autism-only ground on but not before 29 July 2027, a different hearing and unknown privacy need, September commencement, civil and registrar upper bounds, bodily injury exception and superseding competence.
+* **Qualification and bars, §§2–5, 7א** (`qualification`, `bars`). Each year of experience belongs to a person and a field. The eighteen months after service as Attorney General or State Attorney run from the end of that service.
+* **Selection committee, §§6–8, 25** (`committee`, `members`, and the `-july` files). Proposals, votes and members belong to one committee. December needs three proposers, July two.
+* **Presidents, acting judges and retired judges, §§8–16, 22, 28–29** (`presidents`, `emeritus`, `ending`, `president`, `office`). Appointments are limited to one court and to their term.
+* **Discipline, declarations and visits, §§16א–24א** (`discipline`, `declaration`, `visits`). A complaint needs a named judge or registrar and a stated act.
+* **Panels and jurisdiction, §§25–28, 34–58 and schedules one to three** (`panels`, `supreme`, `sitting`, `crime`, `civil`, `economic`, `local`). Offences in the schedules are recorded by schedule part, not item by item.
+* **Appeals, further hearing and retrial, §§30–32, 41, 52, 64, 96** (`appeals`, `retrial`). An appeal by right, an appeal by leave and a barred appeal are separate. Leave written into an interim decision does not help. A registrar's interim decision goes to the same court, and a senior registrar's to the next one.
+* **New courts and transfers, §§33, 43, 49, 78–79** (`newcourt`, `transfer`). A transfer names its section. The bar on a further transfer looks at earlier lawful transfers of the same case.
+* **Small claims, §§59–67** (`small`, `repeat`).
+* **Hearing, §§68–74** (`closed`, `order`). A closed hearing needs a ground that applies to the person protected. A minor may attend until the court removes them.
+* **Publication, §§70–70ה and schedule four** (`suspect`, `privacy`, `requests`). An order under §70(ה) or (ה1) ends with the indictment unless the court said otherwise.
+* **Remedies, recusal, split panels and corrections, §§75–81** (`recusal`, `decision`). A correction after 21 days needs consent and does not move the appeal date. When judges disagree which kind of punishment is heavier (§80(ג)(2), end), the rules give no answer.
+* **Registrars, §§84–106** (`registrar`). Each action is tested against the registrar's court, rank and case. The 20 percent ceiling does not follow a later order.
+* **Court guard, §§106א–106יב** (`guard`). A lawful action needs a valid appointment, place, identification and ground. Contact in a search needs a guard of the same sex or an unreasonable risk in waiting.
+* **Administration and transition, §§82–83, 107–111** (`regulations`). Where the law requires committee approval, regulations without it are outside the power.
+* **Repealed §§66 and 92–94** are cited as repealed and give no right.
+* **Left out.** Written notices to the parties (§§33, 43, 73(ג)), the considerations for a transfer, and details of form.
 
-Temporary replacement of `י >= 20270729` by `י > 20270729` failed `commencement`.
+## Questions for review
 
-Temporary replacement of `הגנת_עניינו(ת,א)` by `קיים ז:תיק (הגנת_עניינו(ז,א))` failed `wrongHearing`.
-
-Temporary replacement of `נ >= 3` by `נ >= 2` failed `two`.
+1. **§7(ג), abstention.** Seven of nine members support a candidate and two abstain. Do the two count as members who took part in the vote? The draft counts them. See `committee`.
+2. **§2א, eighteen months.** An Attorney General leaves on a given day. May they be appointed on the last day of the eighteenth month? The draft says only on the following day. See `qualification`.
+3. **§60(ב), more than five claims.** A claimant files a sixth claim in one year. Does the sixth count itself? The draft counts only earlier claims, so the seventh is the first that may be sent on. See `repeat`.
+4. **§§49(ג), 78(ג) and 78א(ד), further transfer.** The director moved the case once. May the President of the Supreme Court move it again? The draft allows it, because the bar speaks to the receiving court. See `transfer`.
+5. **§6, committee formed under amendment 105.** Does it continue after the December repeal? The law is silent. The draft tests each edition's own composition and gives no answer on continuation. See `members-july`.

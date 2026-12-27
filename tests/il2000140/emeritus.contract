@@ -1,0 +1,8 @@
+define case1()
+  under "The forty-five days and an objection filed within them" if מכהן_כעמית(@ציפי,@מחוזי,@20261130) and not מכהן_כעמית(@רמי,@מחוזי,@20261130)
+define case2()
+  under "The forty-five days and an objection filed within them (2)" if not (מינוי_עמית_כדין(@ע2))
+define case3()
+  under "The forty-five days and an objection filed within them (3)" if שופט_לכל_דבר(@ציפי,@מחוזי,@20261215) and not מכהן(@ציפי,@מחוזי,@20261215)
+define case4()
+  under "The forty-five days and an objection filed within them (4)" if not (מכהן_כעמית(@ציפי,@מחוזי,@20310302))

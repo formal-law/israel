@@ -1,0 +1,6 @@
+define case1()
+  under "A magistrates' president raised to the District Court keeps the post only by decision" if מכהן_בנשיאות(@נשיא2,@20270110) and not מכהן_בנשיאות(@נשיא2,@20270109)
+define case2()
+  under "A magistrates' president raised to the District Court keeps the post only by decision (2)" if רשאי_לדון_בענייני_דרגה(@אלון,@שלום,@20270110) and not רשאי_לדון_בענייני_דרגה(@אלון,@מחוזי,@20270110)
+define case3()
+  under "A magistrates' president raised to the District Court keeps the post only by decision (3)" if רשאי_לדון_בענייני_דרגה(@אלון,@מחוזי,@20270109)

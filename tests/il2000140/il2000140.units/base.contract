@@ -1,0 +1,8 @@
+define case1()
+  under "Resignation, the seventieth birthday and earlier pension each end the office on their own day" if מכהן(@אורן,@מחוזי,@20270228) and not מכהן(@אורן,@מחוזי,@20270301)
+define case2()
+  under "Resignation, the seventieth birthday and earlier pension each end the office on their own day (2)" if מכהן(@דורון,@עליון,@20261215) and not מכהן(@דורון,@עליון,@20261216)
+define case3()
+  under "Resignation, the seventieth birthday and earlier pension each end the office on their own day (3)" if מכהן(@ברק,@שלום,@20261214) and not מכהן(@ברק,@שלום,@20261215)
+define case4()
+  under "Resignation, the seventieth birthday and earlier pension each end the office on their own day (4)" if מכהן(@גאולה,@מחוזי,@20261215)

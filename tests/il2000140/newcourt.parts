@@ -1,0 +1,4 @@
+book il2000140.units/calendar.law lexicon ../../../hereby/lexicons/he.txt
+book il2000140.units/venue-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000140.units/venue.law lexicon ../../../hereby/lexicons/he.txt
+record newcourt.law lexicon ../../../hereby/lexicons/he.txt

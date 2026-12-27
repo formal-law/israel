@@ -1,0 +1,6 @@
+define case1()
+  under "A panel of five needs three justices, and a lawful complaint decided by a lawful panel allows a reprimand" if הרכב_בית_הדין_כשר(@ק1) and not הרכב_בית_הדין_כשר(@ק2)
+define case2()
+  under "A panel of five needs three justices, and a lawful complaint decided by a lawful panel allows a reprimand (2)" if אב_בית_הדין_המשמעתי(@דנה,@ק1) and not אב_בית_הדין_המשמעתי(@הדס,@ק1)
+define case3()
+  under "A panel of five needs three justices, and a lawful complaint decided by a lawful panel allows a reprimand (3)" if רשאי_בית_הדין_להטיל(@ק1,@נזיפה) and חובת_מסירה_לשר(@ק1,@20261201)

@@ -1,0 +1,8 @@
+define case1()
+  under "Seven of nine for the Supreme Court, a plain majority elsewhere, abstention counts as taking part" if not (התקבלה_הצעת_מינוי(@עליון1))
+define case2()
+  under "Seven of nine for the Supreme Court, a plain majority elsewhere, abstention counts as taking part (2)" if התקבלה_הצעת_מינוי(@מחוזי1)
+define case3()
+  under "Seven of nine for the Supreme Court, a plain majority elsewhere, abstention counts as taking part (3)" if התקבלה_הצעת_מינוי(@עליון2) and not הוצעה_כדין(@עליון2,@20270105)
+define case4()
+  under "One woman is needed from each body" if אין_אישה_מהגוף(@נציגי_הלשכה,@20270110) and not אין_אישה_מהגוף(@נציגי_הכנסת,@20270110)

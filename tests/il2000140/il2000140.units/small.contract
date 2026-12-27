@@ -1,0 +1,6 @@
+define case1()
+  under "The sixth earlier claim in the same year and court allows a transfer" if רשאי_לא_לדון_ולהעביר(@ס7) and not רשאי_לא_לדון_ולהעביר(@ס6)
+define case2()
+  under "A friend may represent without pay, a lawyer only for recorded reasons" if רשאי_לייצג_בקטנות(@חברה,@סער,@ס6) and not רשאי_לייצג_בקטנות(@חברה,@סער,@ס7)
+define case3()
+  under "A friend may represent without pay, a lawyer only for recorded reasons (2)" if not (רשאי_לייצג_בקטנות(@פרקליטה,@סער,@ס6))

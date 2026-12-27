@@ -1,0 +1,4 @@
+define case1()
+  under "Forty-five days and three calendar months across New Year" if חלפו_יותר_מ(@45,@20261015,@20261130) and not חלפו_יותר_מ(@45,@20261015,@20261129)
+define case2()
+  under "Forty-five days and three calendar months across New Year (2)" if חלפו_חודשים(@3,@20261015,@20270115) and not חלפו_חודשים(@3,@20261015,@20270114)

@@ -1,0 +1,173 @@
+{
+  "parts": [
+    "calendar",
+    "base",
+    "qual",
+    "committee",
+    "tenure",
+    "conduct",
+    "panels",
+    "juris",
+    "appeals",
+    "venue",
+    "small",
+    "hearing",
+    "publish",
+    "relief",
+    "registrar",
+    "guard",
+    "admin"
+  ],
+  "assemblies": {
+    "calendar": {
+      "books": [
+        "calendar.law"
+      ],
+      "record": "calendar.cases.law",
+      "contract": "calendar.contract"
+    },
+    "base": {
+      "books": [
+        "calendar.law",
+        "base.law"
+      ],
+      "record": "base.cases.law",
+      "contract": "base.contract"
+    },
+    "qual": {
+      "books": [
+        "calendar.law",
+        "qual-deps.law",
+        "qual.law"
+      ],
+      "record": "qual.cases.law",
+      "contract": "qual.contract"
+    },
+    "committee": {
+      "books": [
+        "calendar.law",
+        "committee-deps.law",
+        "committee.law"
+      ],
+      "record": "committee.cases.law",
+      "contract": "committee.contract"
+    },
+    "tenure": {
+      "books": [
+        "calendar.law",
+        "tenure-deps.law",
+        "tenure.law"
+      ],
+      "record": "tenure.cases.law",
+      "contract": "tenure.contract"
+    },
+    "conduct": {
+      "books": [
+        "calendar.law",
+        "conduct-deps.law",
+        "conduct.law"
+      ],
+      "record": "conduct.cases.law",
+      "contract": "conduct.contract"
+    },
+    "panels": {
+      "books": [
+        "calendar.law",
+        "panels-deps.law",
+        "panels.law"
+      ],
+      "record": "panels.cases.law",
+      "contract": "panels.contract"
+    },
+    "juris": {
+      "books": [
+        "calendar.law",
+        "juris-deps.law",
+        "juris.law"
+      ],
+      "record": "juris.cases.law",
+      "contract": "juris.contract"
+    },
+    "appeals": {
+      "books": [
+        "calendar.law",
+        "appeals-deps.law",
+        "appeals.law"
+      ],
+      "record": "appeals.cases.law",
+      "contract": "appeals.contract"
+    },
+    "venue": {
+      "books": [
+        "calendar.law",
+        "venue-deps.law",
+        "venue.law"
+      ],
+      "record": "venue.cases.law",
+      "contract": "venue.contract"
+    },
+    "small": {
+      "books": [
+        "calendar.law",
+        "small-deps.law",
+        "small.law"
+      ],
+      "record": "small.cases.law",
+      "contract": "small.contract"
+    },
+    "hearing": {
+      "books": [
+        "calendar.law",
+        "hearing-deps.law",
+        "hearing.law"
+      ],
+      "record": "hearing.cases.law",
+      "contract": "hearing.contract"
+    },
+    "publish": {
+      "books": [
+        "calendar.law",
+        "publish-deps.law",
+        "publish.law"
+      ],
+      "record": "publish.cases.law",
+      "contract": "publish.contract"
+    },
+    "relief": {
+      "books": [
+        "calendar.law",
+        "relief-deps.law",
+        "relief.law"
+      ],
+      "record": "relief.cases.law",
+      "contract": "relief.contract"
+    },
+    "registrar": {
+      "books": [
+        "calendar.law",
+        "registrar-deps.law",
+        "registrar.law"
+      ],
+      "record": "registrar.cases.law",
+      "contract": "registrar.contract"
+    },
+    "guard": {
+      "books": [
+        "calendar.law",
+        "guard-deps.law",
+        "guard.law"
+      ],
+      "record": "guard.cases.law",
+      "contract": "guard.contract"
+    },
+    "admin": {
+      "books": [
+        "calendar.law",
+        "admin-deps.law",
+        "admin.law"
+      ],
+      "record": "admin.cases.law",
+      "contract": "admin.contract"
+    }
+  }
+}

@@ -1,0 +1,2 @@
+define case1()
+  under "The ethics ground needs rules in force on the day of the act" if קובלנה_כדין(@ק1) and not קובלנה_כדין(@ק2)

@@ -1,0 +1,6 @@
+define case1()
+  under "Sitting outside the district, a guest judge and the consent of both presidents" if רשאי_לשבת_בבית_משפט(@דליה,@נצרת,@20260301) and not רשאי_לשבת_בבית_משפט(@גדעון,@נצרת,@20260301)
+define case2()
+  under "Sitting outside the district, a guest judge and the consent of both presidents (2)" if מקום_הישיבה_כשר(@מ2,@20260301) and not מקום_הישיבה_כשר(@מ1,@20260301)
+define case3()
+  under "Sitting outside the district, a guest judge and the consent of both presidents (3)" if אב_בית_דין(@בלהה,@מ2) and not אב_בית_דין(@גדעון,@מ2)

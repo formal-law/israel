@@ -1,0 +1,4 @@
+define case1()
+  under "An opinion is due only to a judge asking about their own affairs" if חובת_חוות_דעת(@פ1,@20261101) and not חובת_חוות_דעת(@פ1,@20261201) and not חובת_חוות_דעת(@פ2,@20261101)
+define case2()
+  under "An opinion is due only to a judge asking about their own affairs (2)" if חובת_פרסום_חוות_דעת(@פ1,@20261201)

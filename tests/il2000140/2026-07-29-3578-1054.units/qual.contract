@@ -1,0 +1,8 @@
+define case1()
+  under "Foreign nationality, a conviction and an acquittal on appeal" if רשאי_להתמנות(@ורד,@מחוזי,@20260601) and not רשאי_להתמנות(@ורד,@מחוזי,@20260531)
+define case2()
+  under "Foreign nationality, a conviction and an acquittal on appeal (2)" if אסור_להציע_למינוי(@זאב,@20260228) and not אסור_להציע_למינוי(@ורד,@20260228)
+define case3()
+  under "Foreign nationality, a conviction and an acquittal on appeal (3)" if רשאי_להתמנות(@זאב,@מחוזי,@20260301)
+define case4()
+  under "Foreign nationality, a conviction and an acquittal on appeal (4)" if not (כשיר(@ורד,@עליון,@20260601) and not משפטאי_מובהק(@ורד))

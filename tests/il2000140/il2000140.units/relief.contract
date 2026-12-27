@@ -1,0 +1,8 @@
+define case1()
+  under "A relative's interest in a key witness is outside the paragraph, the judge's own interest is inside" if פסול_לשבת(@שופט,@ת2) and not פסול_לשבת(@שופטת,@ת1)
+define case2()
+  under "A transfer that changes nothing cures an interest and not a family tie" if פסול_לשבת(@שופט,@ת4) and not פסול_לשבת(@שופט,@ת3)
+define case3()
+  under "Real apprehension of bias stays open where it was argued" if across some record (פסול_לשבת(@שופטת,@ת5)) and across some record (not (פסול_לשבת(@שופטת,@ת5)))
+define case4()
+  under "Real apprehension of bias stays open where it was argued (2)" if פסול_לשבת(@שופטת,@ת5) or not חשש_ממשי_למשוא_פנים(@שופטת,@ת5)

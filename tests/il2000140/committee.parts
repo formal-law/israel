@@ -1,0 +1,4 @@
+book il2000140.units/calendar.law lexicon ../../../hereby/lexicons/he.txt
+book il2000140.units/committee-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000140.units/committee.law lexicon ../../../hereby/lexicons/he.txt
+record committee.law lexicon ../../../hereby/lexicons/he.txt

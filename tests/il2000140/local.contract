@@ -1,0 +1,6 @@
+define case1()
+  under "A judge for local matters needs consent, a magistrate does not need the appointment" if רשאי_לדון_בעבירה_מקומית(@מקומית,@ל1,@20260301) and not רשאי_לדון_בעבירה_מקומית(@מחוזית,@ל1,@20260301)
+define case2()
+  under "A judge for local matters needs consent, a magistrate does not need the appointment (2)" if not (בסמכות_מקומית(@ל2))
+define case3()
+  under "A judge for local matters needs consent, a magistrate does not need the appointment (3)" if שופט_המחלקה_הכלכלית(@מחוזית,@20300228) and not שופט_המחלקה_הכלכלית(@מחוזית,@20300301)

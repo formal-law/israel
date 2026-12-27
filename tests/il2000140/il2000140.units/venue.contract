@@ -1,0 +1,8 @@
+define case1()
+  under "A new court leaves pending hearings where they began" if נידון_בבית_המשפט_המקורי(@י1,@ותיק,@20260201) and not נידון_בבית_המשפט_המקורי(@י2,@ותיק,@20260201)
+define case2()
+  under "A new court leaves pending hearings where they began (2)" if הוצא_מהחדש(@חדש,@י3) and not הוצא_מהחדש(@חדש,@י4)
+define case3()
+  under "A judicial power reserved to a president belongs to every judge of that court only" if רשאי_להפעיל_סמכות_נשיא(@אבי,@סמכות_שיפוט,@מחוזי_חיפה,@20260201) and not רשאי_להפעיל_סמכות_נשיא(@אבי,@סמכות_שיפוט,@חדש,@20260201)
+define case4()
+  under "A judicial power reserved to a president belongs to every judge of that court only (2)" if not (רשאי_להפעיל_סמכות_נשיא(@אבי,@סמכות_מינהל,@מחוזי_חיפה,@20260201))

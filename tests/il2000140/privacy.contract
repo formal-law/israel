@@ -1,0 +1,8 @@
+define case1()
+  under "A photograph of a detained suspect outside the courtroom" if פרסום_אסור(@צ1,@צילום_עצור_מחוץ_לאולם) and not פרסום_אסור(@צ2,@צילום_עצור_מחוץ_לאולם)
+define case2()
+  under "The name of an injured claimant, except a claim for distress alone" if פרסום_אסור(@ג1,@שם_נפגע_גוף) and not פרסום_אסור(@ג2,@שם_נפגע_גוף)
+define case3()
+  under "Protection of a witness with autism starts on 29 July 2027 and does not reach another case" if רשאי_לאסור_פרסום_להגנת(@ירדן,@תא1,@20270729) and not רשאי_לאסור_פרסום_להגנת(@ירדן,@תא1,@20270728)
+define case4()
+  under "Protection of a witness with autism starts on 29 July 2027 and does not reach another case (2)" if not (רשאי_לאסור_פרסום_להגנת(@ירדן,@תא2,@20270729))

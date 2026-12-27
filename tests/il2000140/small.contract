@@ -1,0 +1,8 @@
+define case1()
+  under "The ceiling, an individual claimant and an assigned right" if בסמכות_קטנות(@ק1) and not בסמכות_קטנות(@ק2) and not בסמכות_קטנות(@ק5)
+define case2()
+  under "The ceiling, an individual claimant and an assigned right (2)" if בסמכות_קטנות(@ק4) and not בסמכות_קטנות(@ק3)
+define case3()
+  under "A missing amount stays open for that claim" if across some record (בסמכות_קטנות(@ק6)) and across some record (not (בסמכות_קטנות(@ק6)))
+define case4()
+  under "A missing amount stays open for that claim (2)" if בסמכות_קטנות(@ק6) or not בתוך_התקרה_אף_שלא_נרשם(@ק6)
