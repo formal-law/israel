@@ -1,0 +1,4 @@
+define case1()
+  under "One missing requested duration" if across some record (מותרת_דחייה(@שנה,@הבאה,@חסרה,@50,@2024100101)) and across some record (not (מותרת_דחייה(@שנה,@הבאה,@חסרה,@50,@2024100101)))
+define case2()
+  under "One missing requested duration (2)" if (מותרת_דחייה(@שנה,@הבאה,@חסרה,@50,@2024100101) and משך(@חסרה,@50)) or (not מותרת_דחייה(@שנה,@הבאה,@חסרה,@50,@2024100101) and not משך(@חסרה,@50))
