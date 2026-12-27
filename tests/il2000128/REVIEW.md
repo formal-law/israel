@@ -30,7 +30,7 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 * 19: the rate decision itself cannot be postponed. Its essential reasons, a discussion summary and decisions on other tools can.
 * 36–39: each kind of operation has its own condition. The regulator is asked before the financial body.
 * 37A: a temporary stay in proceedings opened before 1 February 2026 is left to the earlier law.
-* 48(e): the cut-off, publication of the law on 24 March 2010, is not in the text and needs checking.
+* 48(e): the cut-off, publication of the law on 24 March 2010, is not in the text. The footer of SH 2237 p. 452 confirms it.
 * 51: a minister's order lasts fourteen days unless the government approves it in time. All orders last six months unless extended.
 * 57C(1), 20(d) and the content of 74 decisions are described only through their acts, consultations and deadlines.
 * 58–70: notice, argument, deemed demand, payment, interest, appeal and refund are dated. A continuing breach adds a fiftieth a day, a repeat adds half.
