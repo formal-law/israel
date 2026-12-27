@@ -1,0 +1,8 @@
+define case1()
+  under "One holder gets repeated requests. A defender is exempt" if not (מסירה_חובה(@שי,@שרה,@דן,@דין,@דוח,@2025010101))
+define case2()
+  under "One holder gets repeated requests. A defender is exempt (2)" if נותר_למסור(@גל,@שרה,@דן,@דין,@דוח,@2025010101) and נותר_למסור(@גל,@שרה,@דן,@דין,@דוח,@2025010102)
+define case3()
+  under "One holder gets repeated requests. A defender is exempt (3)" if not (נותר_למסור(@גל,@שרה,@דן,@דין,@דוח,@2025010103))
+define case4()
+  under "One holder gets repeated requests. A defender is exempt (4)" if נותר_למסור(@גל,@שרה,@דן,@דין,@דוח,@2025010104)

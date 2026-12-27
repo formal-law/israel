@@ -1,0 +1,6 @@
+define case1()
+  under "Agency and centre roles must hold when notice is given" if not (התראה_שלא_קוימה(@מרכזי,@א,@2025030200))
+define case2()
+  under "Agency and centre roles must hold when notice is given (2)" if not (התראה_שלא_קוימה(@מרכזי,@ב,@2025030199))
+define case3()
+  under "Agency and centre roles must hold when notice is given (3)" if הגבלה_מינהלית(@לוי,@מרכזי,@ב,@10,@2025030200)

@@ -1,0 +1,8 @@
+define case1()
+  under "A later variation does not retroactively end interim compliance" if רשאי_לחזור(@דן,@א) and חזרה_מתרופה(@דן,@א,@48) and not חזרה_כהפרה(@דן,@א)
+define case2()
+  under "A later variation does not retroactively end interim compliance (2)" if המשך_שאר_תנאים(@דן,@א,@4,@2025030500) and not המשך_שאר_תנאים(@דן,@א,@5,@2025030600)
+define case3()
+  under "A later variation does not retroactively end interim compliance (3)" if הודעת_מפקד_ליועץ(@דן,@א,@2025030100) and הודעת_מפקד_ליועץ(@דן,@א,@2025030500)
+define case4()
+  under "A later variation does not retroactively end interim compliance (4)" if not (הודעת_מפקד_ליועץ(@דן,@א,@2025030600))

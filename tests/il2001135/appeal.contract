@@ -1,0 +1,8 @@
+define case1()
+  under "A home warrant covers a particular visit and appeals run from individual knowledge" if not (כניסה(@דן,@בית,@בוקר))
+define case2()
+  under "A home warrant covers a particular visit and appeals run from individual knowledge (2)" if כניסה(@דן,@בית,@ערב)
+define case3()
+  under "A home warrant covers a particular visit and appeals run from individual knowledge (3)" if ערעור_לאזורי(@רות,@סיום,@20260414) and not ערעור_לאזורי(@רות,@סיום,@20260415)
+define case4()
+  under "A home warrant covers a particular visit and appeals run from individual knowledge (4)" if ערעור_לאזורי(@דן,@סיום,@20260415) and not ערעור_לאזורי(@דן,@סיום,@20260228)

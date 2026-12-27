@@ -1,0 +1,6 @@
+define case1()
+  under "Continuing from minority only protects the age interval below twenty" if not (איסור_שהייה_משותפת(@דן,@שרה,@מעיין,@45,@2025010100))
+define case2()
+  under "Continuing from minority only protects the age interval below twenty (2)" if not (איסור_שהייה_משותפת(@דן,@גל,@מעיין,@19,@2025010100))
+define case3()
+  under "Continuing from minority only protects the age interval below twenty (3)" if איסור_שהייה_משותפת(@דן,@גל,@מעיין,@20,@2025010200)

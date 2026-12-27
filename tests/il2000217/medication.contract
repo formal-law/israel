@@ -1,0 +1,6 @@
+define case1()
+  under "Informed consent remains decisive for this participant" if across some record (שילוב_תרופה(@דן,@דין)) and across some record (not (שילוב_תרופה(@דן,@דין)))
+define case2()
+  under "Informed consent remains decisive for this participant (2)" if (שילוב_תרופה(@דן,@דין) and הסכמה_מדעת(@דן,@דין)) or (not שילוב_תרופה(@דן,@דין) and not הסכמה_מדעת(@דן,@דין))
+define case3()
+  under "Informed consent remains decisive for this participant (3)" if מימון_מדינה_ונלווה(@דן,@נוסף) and not דרך_הקופה(@דן,@נוסף)

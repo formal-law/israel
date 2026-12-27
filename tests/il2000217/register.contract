@@ -1,0 +1,8 @@
+define case1()
+  under "The last qualifying ground restarts the ten years. Elapsed findings are calendar years" if חידוש_מניין(@דן,@א,@2020010150) and not מחיקה(@דן,@א,@10,@2020010150)
+define case2()
+  under "The last qualifying ground restarts the ten years. Elapsed findings are calendar years (2)" if מחיקה(@דן,@א,@10,@2029010150)
+define case3()
+  under "Changing the order within the starting day leaves the morning anniversary unchanged" if מחיקה(@דן,@ב,@10,@2029010150)
+define case4()
+  under "A prior annual update does not satisfy the next year’s duty" if נותר_עדכון_שנתי(@דן,@א,@2,@2020010150) and לצרף_תצלום_עדכני(@דן,@א,@2,@2020010150)

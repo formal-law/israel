@@ -1,0 +1,6 @@
+define case1()
+  under "Imprisonment followed by release at nineteen. The five-year ceiling is inclusive" if בגירות_מאוחרת(@דן,@דין,@19) and not בגירות_מאוחרת(@דן,@דין,@18)
+define case2()
+  under "Imprisonment followed by release at nineteen. The five-year ceiling is inclusive (2)" if צו_ראשון(@דן,@דין,@7,@5,@5,@2025010100)
+define case3()
+  under "Imprisonment followed by release at nineteen. The five-year ceiling is inclusive (3)" if not (צו_ראשון(@דן,@דין,@7,@5,@6,@2025010100))

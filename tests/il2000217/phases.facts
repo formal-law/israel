@@ -1,0 +1,11 @@
+## A mandatory phase begins for the minor-victim cohort without an acceleration order
+כן טרם_הכרעה_או_גזר_בתחילה(דן,א)
+לא סיים_מלוא_מאסר_ללא_תנאי(דן,א)
+לא צו_הקדמה(דן,א,20070930)
+כן נפגע_קטין(א)
+? yes: not תחולה(@דן,@א,@20070930) and תחולה(@דן,@א,@20071001)
+
+## The reporting terms have distinct starting points
+כן אחד_במרס(20170301)
+? yes: דיווח_שיקום(@20170301) and not דיווח_פיקוח_והרשעות(@20170301)
+? no: דוח_שנתי_שר_המשפטים(@20170301)

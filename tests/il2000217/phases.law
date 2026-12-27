@@ -1,0 +1,16 @@
+# Written by tools/cases.py from phases.facts. Change that file.
+סוג אדם = דן
+סוג הליך = א
+סוג מספרי = 20070930, 20071001, 20170301
+סוג מרכז = אין
+סוג פריט = אין
+סוג רגע = 0
+
+# A mandatory phase begins for the minor-victim cohort without an acceleration order
+כן טרם_הכרעה_או_גזר_בתחילה(דן,א)
+לא סיים_מלוא_מאסר_ללא_תנאי(דן,א)
+לא צו_הקדמה(דן,א,20070930)
+כן נפגע_קטין(א)
+
+# The reporting terms have distinct starting points
+כן אחד_במרס(20170301)

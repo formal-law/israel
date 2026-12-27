@@ -1,0 +1,8 @@
+define case1()
+  under "Initial hospitalization order, a later supervision report, and a team member’s limited access" if החלטת_קצרים(@יחידה,@דן,@תיק,@ראשוני,@2025020101)
+define case2()
+  under "Initial hospitalization order, a later supervision report, and a team member’s limited access (2)" if not (החלטת_קצרים(@יחידה,@דן,@תיק,@פיקוח,@2025020101))
+define case3()
+  under "Initial hospitalization order, a later supervision report, and a team member’s limited access (3)" if החלטת_קצרים(@יחידה,@דן,@תיק,@פיקוח,@2025020103)
+define case4()
+  under "Initial hospitalization order, a later supervision report, and a team member’s limited access (4)" if מידע_נוסף(@שי,@דן,@תמצית,@2025020103) and not מידע_נוסף(@שי,@דן,@פיקוח,@2025020103)

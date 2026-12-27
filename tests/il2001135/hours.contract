@@ -1,0 +1,8 @@
+define case1()
+  under "Both forms reach the right employer and only the last delivery starts the wait" if not (הצהרת_שעות(@נתי,@רות,@בוקר,@20260422) or הצהרת_שעות(@נתי,@רות,@בוקר,@20260427))
+define case2()
+  under "Both forms reach the right employer and only the last delivery starts the wait (2)" if הצהרת_שעות(@נתי,@רות,@בוקר,@20260428) and שעת_הורות_לבן_זוג(@דן,@נתי,@בוקר,@20260428)
+define case3()
+  under "Both forms reach the right employer and only the last delivery starts the wait (3)" if not (שעת_הורות_לבן_זוג(@דן,@נתי,@בוקר,@20260429) or שעת_הורות_לבן_זוג(@גד,@נתי,@בוקר,@20260428))
+define case4()
+  under "Both forms reach the right employer and only the last delivery starts the wait (4)" if not (חלוקה_במשמרות(@דן,@נתי,@בוקר,@20,@2))

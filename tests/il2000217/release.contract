@@ -1,0 +1,8 @@
+define case1()
+  under "The seven days run from release and a later change has its own duty" if not (נותר_להתייצב_ולמסור(@דן,@דין,@2025010100))
+define case2()
+  under "The seven days run from release and a later change has its own duty (2)" if נותר_להתייצב_ולמסור(@דן,@דין,@2025010200) and נותר_להתייצב_ולמסור(@דן,@דין,@2025010800)
+define case3()
+  under "The seven days run from release and a later change has its own duty (3)" if התייצבות_בזמן(@דן,@דין,@7,@2025010900) and not נותר_להתייצב_ולמסור(@דן,@דין,@2025010900)
+define case4()
+  under "The seven days run from release and a later change has its own duty (4)" if נותר_להודיע_שינוי(@דן,@דין,@מען,@2025011200) and not נותר_להודיע_שינוי(@דן,@דין,@עבודה,@2025011200)

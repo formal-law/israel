@@ -1,0 +1,6 @@
+define case1()
+  under "A mandatory phase begins for the minor-victim cohort without an acceleration order" if not תחולה(@דן,@א,@20070930) and תחולה(@דן,@א,@20071001)
+define case2()
+  under "The reporting terms have distinct starting points" if דיווח_שיקום(@20170301) and not דיווח_פיקוח_והרשעות(@20170301)
+define case3()
+  under "The reporting terms have distinct starting points (2)" if not (דוח_שנתי_שר_המשפטים(@20170301))
