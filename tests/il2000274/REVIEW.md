@@ -1,52 +1,81 @@
-Expected results before drafting. A regular discharge qualifies from 1 July 2007, except career service. A disaster on commencement itself fails the strict after test. A tax adjustment on 16 July qualifies, 17 July fails. A pre-existing unapproved plan escapes the listed changes. An appeal under chapter H1 in the validation interval qualifies, a hearing outside it does not. Agricultural tariffs through June 2011 require all three ministers for that version, another instrument's approval is irrelevant, omitted approval stays unknown. Prior concessions end at their own contract boundary. Central fund approval on 30 September fails. Work remediation and fines can coexist.
+# Economic Arrangements Law (Legislative Amendments for the 2006 Budget), 5766–2006
 
-Gazette pages checked: issue 2212 cover and print 232 §§1–2 rendered from https://olaw.org.il/laws/law-2212.pdf matching https://fs.knesset.gov.il/18/law/18_lsr_301077.pdf. Passed 12 Oct 2009 and published 22 Oct. No separate commencement. §2 validates intervening appeals and hearings, kept in the update and model.
-Consolidated source https://he.wikisource.org/w/index.php?oldid=2968657 CC BY-SA 4.0. Earlier publications remain separate historical gaps. Issue 2057 https://olaw.org.il/laws/law-2057.pdf print 316–317 §19 and 356 §§61–62 rendered, 357–360 §§63–69 coordinate extraction. Restored §19 and the omitted 12 in §61 from print. Issue 2077 https://olaw.org.il/laws/law-2077.pdf pp.77–78 §40 deletes §39(75), changes §§42,55. Issue 2203 https://olaw.org.il/laws/law-2203.pdf p.221 §78 rendered for §§42(a),55(d).
-Gazette pages checked: SH 2063 p.394 §§1–2 printed correction by rendered scan https://olaw.org.il/laws/law-2063.pdf and official https://fs.knesset.gov.il/17/law/17_lsr_300039.pdf. Passed 19 July 2006, published 27 July. Applied corrected Hebrew date in §64(1)(b) from 1 April 2005. This separate historical event is also outstanding. §65 retains the printed year of the destination act even though §64 cites 2004.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military
+rescue examples at `1a55bdb5` through the author brief.
 
-The complete amending text covers §§1–69. Executable first readings test selected substantive effects at the destinations plus the source act's dates, approvals and transitions. A destination rule assumes its branch has commenced and other unchanged prerequisites hold. The individual chapter domains are independent, so findings are not automatically propagated between destination procedures or to other statutes. Timing predicates expose separate decision points. No comprehensive reconstruction of predecessor law, judicial interpretations or subsidiary instruments. Chapter notes describe the source extraction before later amendments. In particular §37 here is amended, §39(75) deleted and §§42 and 55 consolidated.
+## Sources
 
-Dates are Gregorian YYYYMMDD. Day sixty is 14 August 2006. Validation begins at the external commencement of the listed Amendment 84 provisions, ends before 22 October 2009 and is separate from the continuing jurisdiction. Following §38, pending means filed but unapproved at commencement. The water tariff end date is inclusive. A נוסח is one version and decision, a גוף the identified body or office, a פעילות an individual appeal, event, work or proceeding, a דברחקיקה one provision and a תכנית one planning application. Numeric fields distinguish basis points, paragraph numbers, months and price indices by argument. A retirement fund has one first approval. Contributions are tested by employee, employer and fund. March 2005 is the first pension month, using February's index for the April update. No rounding assumed. The §63 plan and statistics checks read the two ministerial reports jointly. Missing evidence is open. Mutation replacing the strict disaster threshold with inclusive failed budgetstrict.
+* Consolidated text: https://he.wikisource.org/w/index.php?oldid=2968657, CC BY-SA 4.0. The rules read this wording.
+* Original: SH 2057, 15 June 2006, pp. 306–360, https://fs.knesset.gov.il/17/law/17_lsr_300065.pdf and
+  https://olaw.org.il/laws/law-2057.pdf. Pages were compared with the text: 306–316 §§1–18, 316–317 §19, 317–331 §§20–38,
+  331–344 §39, 344–349 §§40–41, 349–356 §§42–62, 357–360 §§63–69. §19 and a missing “12” in §61 were restored from print.
+  Digits of 1,700 hours and of both 42,000 shekel ceilings were corrected on p. 308.
+* Correction: SH 2063 p. 394, https://olaw.org.il/laws/law-2063.pdf and https://fs.knesset.gov.il/17/law/17_lsr_300039.pdf,
+  27 July 2006. It fixes the Hebrew date in §64(1)(ב).
+* Amendments: SH 2077 pp. 77–78 §40, https://olaw.org.il/laws/law-2077.pdf (deletes §39(75), changes §§42 and 55).
+  SH 2203 p. 221 §78, https://olaw.org.il/laws/law-2203.pdf (moves §§42(א) and 55(ד) to 30 September 2009).
+  SH 2212 p. 232, https://olaw.org.il/laws/law-2212.pdf and https://fs.knesset.gov.il/18/law/18_lsr_301077.pdf,
+  22 October 2009 (changes §37 and validates earlier levy appeals, in `update.he.txt`).
+* Print peculiarities kept: “עוברי הרשות” in the heading of §19ד, the levy definition printing 24 before 12, unbalanced quotation
+  marks in §§42, 49 and 57, and in §65 a year for the ports law that differs from §64.
+* Gap: the wording between the original and each amendment is not a separate edition. The amended laws themselves are not
+  reproduced, so a rule states only what the inserted or replaced words require.
 
-ס"ח 2057, י"ט בסיון התשס"ו, 15.6.2006, עמ' 306–316, סעיפים 1–18 עד לפני הוראת השעה שבסעיף 19. מקור https://fs.knesset.gov.il/17/law/17_lsr_300065.pdf
-עמ' 306–307 ביטוח לאומי. בסעיף 4 התיקון הישיר הוא לסעיף 67 לחוק לתיקון פקודת מס הכנסה (מס' 147), ובאמצעותו לחוק המדיניות הכלכלית לשנת 2005.
-עמ' 307–309 מסים. בבדיקה חזותית בעמ' 308 תוקן סדר ספרות בחילוץ של 1,700 שעות ושל שתי תקרות 42,000 שקלים חדשים. תחילת סעיף 8 מוגבלת לתיקונים המנויים בו ולביטול.
-עמ' 309–312 פיצוי נזקי אסון טבע. עמ' 312–314 הקניית בעלות, הודעה בשנים 2006–2011 ותקופת התנגדות של 90 ימים, ושינוי המכסה למאתיים אלף דונם.
-עמ' 314–315 בריאות. תחילת הוראת הרוקחים תלויה בתחילת תקנות ראשונות. עמ' 315–316 עדכון ארנונה משנת 2007, למעט תיקון סעיף 11(א) שאינו נמנה בסעיף 18.
+## How to supply records
 
-Rules a1–a23 are a first reading of selected effects of the incorporated wording. They assume the amendment applies and other unchanged destination conditions hold. Each record is a snapshot. Persons link to services, claims, permits, expenses, dwellings or medicines. A couple identifies the same pair throughout a tax year. A damage item is per disaster and claimant. Statutory insurance compliance, timely valid notice, ministerial dispensing requirements and plan approval are external facts. Numeric inputs are service days, equivalent teaching hours, whole shekels, YYYYMMDD mailing date, cumulative dunams, month number, or changes in common index units as of the two October 20 dates. Section 17's equality tests exact rates without rounding. No reconstruction of underlying indices. Section 5 models full tax years only, section 9 the base deductible before adjustment, section 11 the registration application stage. The rules do not reproduce every textual substitution, delegated detail, offset, subsequent registration consequence or interaction with the destination statute. The record uses explicit wrong-object negatives with other observations open. All 23 tests verified. Changing the 180-day inclusive bound to strict in scratch failed a1.
+* Dates are `YYYYMMDD`. A מסמך is one version of an instrument or decision. Approvals (`אישר`) and consultations
+  (`חיווה_דעה_או_נועץ`) name the office, the document and the day. Enter an act of an office only if the person held it that day.
+* The consumer commissioner, both authorities' accountants, council members and representatives are recorded personally
+  with start and end. Whoever leaves on a day no longer holds office on that day.
+* Acts, dates, registers and measurements are closed: what is not recorded did not happen. Evaluations are open.
+  Aircraft weight and study hours have an open finding used only when nothing was measured.
+* `תחילת_תקנות_ראשונות` holds the day on which the pharmacists' regulations, the college tender regulations or the listed
+  provisions of planning amendment 84 began. Without it those amendments are not in force.
+* Money is whole shekels in tax and disaster records, agorot per square metre in municipal rates, agorot in pensions and
+  thousands of shekels in broadcasting. Nothing is rounded. A tested amount or date must be listed with `סוג`.
+* The rules are 19 parts, one for each chapter or half chapter. `start` holds commencement, repeals, offices and approvals.
 
+## Reading by section
 
-## SH 2057, §§20–38, 15 June 2006
+* **1, 69 and all commencement clauses.** One definition, `בתוקף`, decides whether a group of amendments is in force. Day sixty
+  after publication (§37(א)) is 14 August 2006. Commencement and application are kept apart: §3(א) looks at the discharge
+  date, §3(ב) at the day for which a benefit is paid, §10 at the day of the disaster, which must be *after* 1 July 2006.
+* **2–4.** Whether someone is a “soldier” and a resident is open. Visa holders need the visa on that day and an absorption basket.
+* **5–8.** Separate calculation tests each spouse, the proportion of a partial year, the month of notice and three tax years.
+  Recorded months are those with 36 weekly hours, absence under law included. Other conditions of the ordinance are external.
+* **9–10.** Compensation is an upper bound: the lower of appraisal and restoration cost, less 10% or 20% and any added
+  percentage. Insurance conditions and the ministers' order are registers. Index amounts are not computed.
+* **11–12.** Objection within ninety days blocks silence. A written consent is enough on its own. The registrar's duty needs
+  a request the Administration was entitled to make. Later transfers wait for proof of the charges.
+* **13–16.** The ministers' health instructions divide into conditions before dispensing and duties after it.
+* **17–19.** The new rate is compared by multiplication, 80% of half of each index change. The minimum and maximum prevail.
+  Regulation tariffs of 2000 are external. §19 increases are given in hundredths of a percent.
+* **20–23.** Regional councils fall outside §9ב because its definition names only municipalities and local councils.
+* **24–30.** A representative on the professional committee keeps the seat when the appointing director is replaced.
+* **31–33.** 180 hours equal 8,640 net minutes, since an hour in the quota is at least 48 minutes. Genre is a recorded finding.
+  The amounts allowed in a reduction permit are external.
+* **34–38.** An appeal stays with the committee competent on the filing day. New plan powers skip plans submitted and not approved
+  before 14 August 2006. The content of approved outline plans is recorded by item.
+* **39–40.** Water rules cover incidents, orders and costs, licences, rules and their approvals, objections, intervention and
+  publication, and the authority's council and director. The many replacements of “commissioner” or “minister” by the new
+  bodies are represented by who may set rules. Three ministers approve farm tariffs made from 1 January 2007 to 30 June 2011.
+* **41–52.** Selected conditions only: commissioner, licensing, boundary changes, §§42, 76 and 103. The remaining
+  substitutions in these laws are not rules here.
+* **53–56.** The original deadline stops only for a postponement brought in time, approved, and no longer than a year in total.
+* **57–62.** The gift rule covers the added source condition. The other exceptions of the gifts law are external.
+* **63.** Seven half-year reports follow from the period 1 August 2006 to 1 February 2010.
+* **64–68.** Pension updates compare the last index before the update day with the last one before the previous update day. §64(2),
+  §67 and §68 are date or number changes.
 
-Gazette pages checked: SH 2057 pp. 317–331, §§20–38, coordinate-sorted PDF text and selected pdftoppm enlargements, including pp. 317, 320–321, 323, 325, 327–328, 330–331. [Knesset publication](https://fs.knesset.gov.il/17/law/17_lsr_300065.pdf) and [issue archive](https://olaw.org.il/laws/law-2057.pdf).
+## Questions for review
 
-The transcription records the original amendments. Pages 317–318 cover tax exemptions, municipal revenue sharing and rail tunnels. The heading at §21 says העיריה while the operative text says העיריות. The levy definition prints 24 then 12. Pages 318–320 cover aviation, including the strict >5,700 kg threshold. Pages 320–322 cover consumer protection and consequential amendments. The marginal heading of inserted §19ד prints עוברי הרשות, followed by עובדי הרשות in the body. Pages 322–325 cover communications and the embedded schedule, including 8:00–24:00, 19:00–24:00 and 180 hours. Pages 325–331 cover planning, gas and amendment 15 of administrative courts legislation. The 2,500 m² and 15% limits are inclusive, the population floor is exclusive at 5,000. The original §37(b)(4) has a sunset and §37(c) refers to §28(4) of amendment 15. Keep those for the original publication only. Page 331 confirms the shorter phrases חוק משק הגז and סימן ב'1 לחוק in §38(a).
-
-First reading of the incorporated amendments in §§20–32 and 34–36. The coordinator handles §§33, 37–38. Treat each area as one declaration proceeding, each licence as one consultation-triggering commercial licensing decision, each programme year as one authority-year, and each plan as one version before its local committee. A claimant, official and trader share one person domain. Document demands require evidence for the same official, trader and document. Time, dimensions and percentages are query parameters linked to open observations. Numerical examples are separate possible inputs. The two annual quota tests concern the baseline before discretionary reductions. Appeal routing assumes the relevant amendment has entered force.
-
-Limited coverage includes the new institution category, tunnel boundary, office-name changes and appeal destinations only within the amended provisions. Underlying exemption qualifications, railway distances, committee composition, procedural details, individual genre classification, aggregation of airtime and detailed contents of master plans remain external or unmodelled. No conclusion about a particular transaction or plan follows from clearing a single threshold. The isolated assembly verifies 29 contracts including missing evidence. Changing > 5700 to >= 5700 in a temporary copy fails bTourism.
-
-
-SH 2057, 15 June 2006, pp. 331–344, chapter XII, §39(1)–(98), Water Law amendment 22. Original publication including (75). For later assembly check its deletion in SH 2077 §40 separately. §40 of SH 2057 is a separate temporary agricultural tariff approval rule.
-
-Checked the page-order extraction against printed details including exclusions on p. 331, collection exception §12 on p. 332, 60 to 30 in (32), (35), (68), and inserted headings and footnotes on pp. 340–344. The split “4 12יא” is 124יא. Paragraphs (29)(ג) and (95) end at the closing quotation mark without an additional semicolon. The wording “במקום בסעיף קטן” in (51)(ג) follows p. 337. Statutory marginal headings precede their numbers. Superscript source references and publication notes are omitted.
-
-The executable reading covers selected operative consequences. A water incident identifies one order per addressee, including any actual or threatened substantial harm. An ענייןמים identifies one decision, document, meeting or proposed term. Years in the director test are cumulative qualifying senior management or public service experience under §124כ(2). The acting term is measured in whole months. The representative test takes the ordinal term and its length in years. Meeting counts give attendance, votes for and votes against. External qualifications, licenses, agency findings and approvals are supplied facts. The model does not consolidate every textual substitution or decide underlying rights under the prior Water Law.
-
-Expected boundaries include five qualifying years, an acting term through twelve months, two three-year representative terms, three members including the director, and no majority on a tie. The incident test ties expenses to substituted performance for the same addressee. Internet publication includes the annual report independently of gazette publication.
-
-
-SH 2057, 15 June 2006, printed pp. 344–349 (PDF 40–45). Compared ordered extraction to rendered pages. §40 and §41(1)–(2)(א) on 344, remainder to (11) on 345, (12)–(24) on 346, (25)–(34) heading on 347, (34) body through (43) on 348, (44)–(47) on 349. Removed note 55 after 2001. Preserved inserted side titles for §§21א, 30. Normalized dash spacing and joined line wraps. No unresolved readings.
-
-§40 overrides Water Law §112(א) for agricultural tariffs from 1 January 2007 through 30 June 2011, requiring approval of all three named ministers. §41 amends the Water and Sewerage Corporations Law, moving powers to the council and repealing chapter VI divisions B–E and §148. Dates and transitional readings belong to §42.
-
-The §41 fragment tests selected incorporated requirements after commencement, assuming other target-law prerequisites. Covers §§21, 21א, 30, 42(א)(3), 76, 103 and 110. Separate decisions use independent records, including a valid proposal as input for the Interior Minister. Other textual substitutions, transfers and repeals are transcribed only. §40 rules and §42 timing handled separately by series coordinator. Standalone check and ten explicit contract assertions passed.
-
-
-Gazette pages checked: SH 2057 pp. 349–356 §§42–60, ordered extraction compared with rendered pages 45–52 of https://olaw.org.il/laws/law-2057.pdf. Marginal headings restored, notes 56–74 omitted. §42(c)(2) lacks the closing inner quote after הממשלתית, §49(2) has asymmetric quotes, §43(8) ends with a semicolon and §57 ends with one closing quote. Preserved these and the distinct הבטחון / הביטחון in §60(3). Chapter XIII starts before §57. This file's companion text is original print.
-For consolidation SH 2077 §40(2)–(3) pp.77–78 removes §42(c,d), limits §42(a) exceptions to (b),(e), moves (e) to 1 January 2007, §55(c) to 31 December 2006, replaces (f) with the council regime (candidate paragraph matches), removes (g). SH 2203 §78 moves §42(a) and §55(d) to 30 September 2009.
-Expected examples before modeling: manager appointed under §124יט carries over to the drainage statute outside §1, never as a blanket substitution in §1. Council competence defeats ministerial regulations. Approvals split across sewer plans fail. Health institution's officeholder receiving a gratuitous benefit from a medical supplier qualifies for the amended wording, a recipient attached only to another institution does not. Indirect government funding plus degree recognition qualifies, recognition alone does not. Both ministers, consultation and committee approval must concern the same regulation.
-
-Executable contribution §§43–52,57,59,60 (19 contracts). Models changed controls in the destination laws, assuming each provision is in operation. §42, §§53–56 and §58 handled separately. Each provision key represents the named statutory reference and each instrument is one version, with approvals bound to it. Agricultural and infrastructure approval in §50 addresses only changed §13(b), independent of §13(a). §57 tests the added source restriction on a gratuitous benefit. §59 covers added fund purposes alongside enforcement. §60 requires the instrument to concern the same institution. External legal statuses, appointment, competence and compliance with council rules remain open facts. No independent reconstruction of all destination laws, untouched exceptions, headings or purely lexical changes. A temporary substitution of another instrument's consultation defeated water60.
-
+1. **§9(5).** The appraisal is 10,000 shekels and equipment was never restored. Is the ceiling only the appraisal less 20%, or also an
+   estimated restoration cost? The draft uses the appraisal (`disaster.facts`, 8,000 yes and 8,001 no).
+2. **§24(5).** A director general names a representative and leaves a month later. Does the representative still sit? The draft says
+   yes until the appointment ends (`aviation.facts`, 1 October 2006).
+3. **§31(2)(ה).** An official hands royalty data to a colleague under a court order. Do the permitted purposes excuse disclosure, or only use?
+   The draft excuses both (`fees.facts`, second act).
+4. **§5(3).** Studies were never measured in hours. The draft leaves the credit open and does not refuse it
+   (`tax.facts`, the design course). Should the taxpayer bear the gap?
+5. **§34(4), §37(ג).** A levy appeal was filed with the special committee before the listed provisions of amendment 84 began. The draft finds
+   no jurisdiction and no later validation (`appeals.facts`, fifth appeal).

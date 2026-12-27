@@ -1,0 +1,3 @@
+book il2000274.units/land-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000274.units/land.law lexicon ../../../hereby/lexicons/he.txt
+record ownership.law lexicon ../../../hereby/lexicons/he.txt

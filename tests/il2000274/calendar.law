@@ -1,0 +1,12 @@
+# Written by tools/cases.py from calendar.facts. Change that file.
+סוג ימים = 30
+סוג מספר_יום = 39066, 39096, 39097
+סוג שנה = 2006, 2007
+סוג תאריך = 20061215, 20070114, 20070115
+
+# לוח השנה
+כן מספרו_בלוח(20061215,39066)
+כן מספרו_בלוח(20070114,39096)
+כן מספרו_בלוח(20070115,39097)
+
+# The calendar counts days and months across a year end

@@ -1,0 +1,6 @@
+# slice il2000274.slices.json calendar
+## The calendar counts days and months across a year end
+סוג תאריך = 20061215, 20070114, 20070115
+סוג ימים = 30
+? yes: חלפו_יותר_מ(@30,@20061215,@20070115)
+? no: חלפו_יותר_מ(@30,@20061215,@20070114)

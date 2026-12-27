@@ -1,0 +1,177 @@
+{
+ "parts": [
+  "calendar",
+  "start",
+  "bl",
+  "tax",
+  "agri",
+  "land",
+  "health",
+  "arnona",
+  "share",
+  "avia",
+  "cons",
+  "comm",
+  "plan",
+  "water",
+  "wauth",
+  "corp",
+  "trans",
+  "misc",
+  "port"
+ ],
+ "assemblies": {
+  "calendar": {
+   "books": [
+    "calendar-deps.law",
+    "calendar.law"
+   ],
+   "record": "calendar.cases.law",
+   "contract": "calendar.contract"
+  },
+  "start": {
+   "books": [
+    "start-deps.law",
+    "start.law"
+   ],
+   "record": "start.cases.law",
+   "contract": "start.contract"
+  },
+  "bl": {
+   "books": [
+    "bl-deps.law",
+    "bl.law"
+   ],
+   "record": "bl.cases.law",
+   "contract": "bl.contract"
+  },
+  "tax": {
+   "books": [
+    "tax-deps.law",
+    "tax.law"
+   ],
+   "record": "tax.cases.law",
+   "contract": "tax.contract"
+  },
+  "agri": {
+   "books": [
+    "agri-deps.law",
+    "agri.law"
+   ],
+   "record": "agri.cases.law",
+   "contract": "agri.contract"
+  },
+  "land": {
+   "books": [
+    "land-deps.law",
+    "land.law"
+   ],
+   "record": "land.cases.law",
+   "contract": "land.contract"
+  },
+  "health": {
+   "books": [
+    "health-deps.law",
+    "health.law"
+   ],
+   "record": "health.cases.law",
+   "contract": "health.contract"
+  },
+  "arnona": {
+   "books": [
+    "arnona-deps.law",
+    "arnona.law"
+   ],
+   "record": "arnona.cases.law",
+   "contract": "arnona.contract"
+  },
+  "share": {
+   "books": [
+    "share-deps.law",
+    "share.law"
+   ],
+   "record": "share.cases.law",
+   "contract": "share.contract"
+  },
+  "avia": {
+   "books": [
+    "avia-deps.law",
+    "avia.law"
+   ],
+   "record": "avia.cases.law",
+   "contract": "avia.contract"
+  },
+  "cons": {
+   "books": [
+    "cons-deps.law",
+    "cons.law"
+   ],
+   "record": "cons.cases.law",
+   "contract": "cons.contract"
+  },
+  "comm": {
+   "books": [
+    "comm-deps.law",
+    "comm.law"
+   ],
+   "record": "comm.cases.law",
+   "contract": "comm.contract"
+  },
+  "plan": {
+   "books": [
+    "plan-deps.law",
+    "plan.law"
+   ],
+   "record": "plan.cases.law",
+   "contract": "plan.contract"
+  },
+  "water": {
+   "books": [
+    "water-deps.law",
+    "water.law"
+   ],
+   "record": "water.cases.law",
+   "contract": "water.contract"
+  },
+  "wauth": {
+   "books": [
+    "wauth-deps.law",
+    "wauth.law"
+   ],
+   "record": "wauth.cases.law",
+   "contract": "wauth.contract"
+  },
+  "corp": {
+   "books": [
+    "corp-deps.law",
+    "corp.law"
+   ],
+   "record": "corp.cases.law",
+   "contract": "corp.contract"
+  },
+  "trans": {
+   "books": [
+    "trans-deps.law",
+    "trans.law"
+   ],
+   "record": "trans.cases.law",
+   "contract": "trans.contract"
+  },
+  "misc": {
+   "books": [
+    "misc-deps.law",
+    "misc.law"
+   ],
+   "record": "misc.cases.law",
+   "contract": "misc.contract"
+  },
+  "port": {
+   "books": [
+    "port-deps.law",
+    "port.law"
+   ],
+   "record": "port.cases.law",
+   "contract": "port.contract"
+  }
+ }
+}

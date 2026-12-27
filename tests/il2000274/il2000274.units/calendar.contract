@@ -1,0 +1,4 @@
+define case1()
+  under "The calendar counts days and months across a year end" if חלפו_יותר_מ(@30,@20061215,@20070115)
+define case2()
+  under "The calendar counts days and months across a year end (2)" if not (חלפו_יותר_מ(@30,@20061215,@20070114))

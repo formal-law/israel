@@ -1,0 +1,3 @@
+book il2000274.units/trans-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000274.units/trans.law lexicon ../../../hereby/lexicons/he.txt
+record transition.law lexicon ../../../hereby/lexicons/he.txt
