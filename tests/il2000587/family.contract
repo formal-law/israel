@@ -1,0 +1,8 @@
+define case1()
+  under "Family members of a Jew have the right, except a person who left Judaism willingly" if זכאי_לעלות(@נכדה,@19700319)
+define case2()
+  under "Family members of a Jew have the right, except a person who left Judaism willingly (2)" if not (זכאי_לעלות(@נין,@19700319))
+define case3()
+  under "Family members of a Jew have the right, except a person who left Judaism willingly (3)" if זכאי_לעלות(@אלון,@19700319) and not זכאי_לעלות(@אלון,@19700318)
+define case4()
+  under "Family members of a Jew have the right, except a person who left Judaism willingly (4)" if not (זכאי_לעלות(@מומר,@19700319))

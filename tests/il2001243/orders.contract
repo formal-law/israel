@@ -1,0 +1,6 @@
+define case1()
+  under "An order needs prior consent and approval and regulations need prior consultation" if שנת_הכספים_בהוראה(@חוק1,@19920101,@1992) and not שנת_הכספים_בהוראה(@חוק2,@19920101,@1992)
+define case2()
+  under "An order needs prior consent and approval and regulations need prior consultation (2)" if across some record (שונה_בצו(@חוק3,@שנת_תקציב,@צו3)) and across some record (not (שונה_בצו(@חוק3,@שנת_תקציב,@צו3)))
+define case3()
+  under "An order needs prior consent and approval and regulations need prior consultation (3)" if תקנות_מעבר_תקפות(@תק1,@חוק1) and not תקנות_מעבר_תקפות(@תק2,@חוק2)

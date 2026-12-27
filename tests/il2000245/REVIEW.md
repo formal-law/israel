@@ -1,16 +1,33 @@
-https://he.wikisource.org/w/index.php?oldid=2975208 (CC BY-SA 4.0)
-https://fs.knesset.gov.il/20/law/20_lsr_504038.pdf
+# Roads (Signs) Law, 1966
 
-Sections 4 and 6. Both committees retain Road Safety Authority representation after removal of the temporary-provision reference. Companion amendments to the Traffic Ordinance and Road Accident Victims (Assistance to Families) Law have separate scope. The source repeats section numbers 9ג and 9ד. Both occurrences and captions are retained; executable citations mark the second occurrences with [2]. External traffic-law, planning and land classifications remain case findings.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-Expected before repair. Visibility on the urban segment alone cannot trigger §2. An issued permit without the commissioner's name still leaves installation prohibited. An unrelated municipality cannot issue the Ayalon permit. A timely appeal stays issue pending decision even where the local decision stands after the district deadline. Urgency can dispense with warning but cannot alone start the sale clock. A timely claim prevents disposal. Officer presumption requires an offence by the company or its employee, without awaiting conviction.
+## Sources
 
-Reviewed the whole pinned consolidation against candidate.txt and the cached 2732 p.748, §§4 and 6. Publication 16 July 2018, effective 1 July 2018. This snapshot uses the amended references throughout. The days in historical test patterns are offsets from 9 February 1966. Six calendar months reach 9 August (181). These are independent boundary tests, not an assertion that all later provisions governed in 1966. Source spellings in §§2א and 3 are retained and read as interurban and the permits committee.
+[Mirror revision 2975208](https://he.wikisource.org/w/index.php?oldid=2975208), CC BY-SA 4.0. [Official amendment](https://fs.knesset.gov.il/20/law/20_lsr_504038.pdf), SH 2732 p. 748, §§4 and 6, published 16 July 2018, effective 1 July 2018. It keeps the Road Safety Authority's seat on both committees. The source has two sections numbered 9ג and two numbered 9ד. The second ones are cited as `9ג[2]` and `9ד[2]`. The rules use the present text for every date and do not restore earlier wordings.
 
-A sign includes its location, exclusive carrier and one installation episode. A segment includes the planning district. Each permit identifies one application and local decision, including any final operative approval. Bodies play territorial, approval and issuing roles. The road safety seat differs from the enforcement authority. Public seats denote the two environmental representatives appointed by the environment minister. An actor can also be a business or corporation. A vehicle denotes one parking occurrence. One offence episode per sign, one warning per owner, one road change per segment, one application and appeal per participant and one set of expenses are assumed. Requests to the sentencing court concern that offence. Rules about entering premises assume one proposed exercise of authority per actor. A regulation denotes one proposed version.
+## How to supply records
 
-Closed inputs assume complete registers of identity, content, land and road classifications, ownership and appointments, applications, issuances, decisions, acts, notices, filings, judgments and monetary facts. Open findings include visibility, danger, consultations, supervision and compliance. The unknown contract checks excluded middle across completions only. It does not establish supervision. Tests include a nonowner's timely demand, emergency removal without a disposal deadline and a displayed name belonging to a different person. Breaking the municipal binding with a fresh witness in a private copy failed route().
+A sign is one installation at one place. The record says who installed it, when, what it shows and in which kind of area it stands. Whether drivers see it from a given road is open evidence. The road has the day on which it became an interurban road. Permits, approvals, appeals and warnings each have a day. Closed registers treat what is missing as not having happened. The amount of the fine in §61(a)(4) of the Penal Law is supplied.
 
-The local decision remains standing after day 30 of district inaction while §3(c)(4)(a) still bars issuance. Day 30 counts for appeal, day 14 for return. The §9א procedural gate is separately queryable and applied to removal. For a known owner we conservatively allow the whole application period and require more than 30 days after notice of rejection for timely applications. No conclusion on conflicting owners or overlapping road changes. Entitlement, actual issue and validity are separate. An existing permit may be conditional. Planning classifications, delegated appointments, actual validity and the substance of regulations (including sponsorship lengths, contracting, care and applicable ongoing conditions) need external evidence. §6א adds to §15. The 2009 regulations are not reproduced. §13 preserves Traffic Ordinance §70, planning law and other enactments.
+## Reading by section
 
-Penal Law §61(a)(4) supplies the base externally. Repeat status uses an external two-calendar-year finding. The daily rule identifies eligible days, without aggregating discretionary additions. Charging and complaint rules test underlying §9ב conduct, leaving separate officer-only proceedings, final defenses, procedural code §§63–66 and §221, control under the land tax law, tax recovery and actual collection to external adjudication. The §8 lien covers removal and storage. No sale deadline is inferred without warning. First reading only.
+* **2, 14.** A sign needs both a permit and the name of the person who ordered it. Signs standing before publication came under the law after six months.
+* **2A.** The owner of the vehicle is treated as the person who parked it, unless one of the two proofs is given.
+* **3–7.** Each area and content has its own permit authority. One forbidden content spoils the whole sign. Required consultations are checked by kind of site.
+* **3(c), 6B.** Ayalon permits need the local committee's approval. A timely appeal stops the permit, even when the local decision stands because the district committee is late.
+* **8.** Removal needs a passed warning period, immediate danger or an unknown owner. The day of removal still counts as a day on which the sign stood. The owner owes double the cost.
+* **9A.** A sign overtaken by a new road is treated as installed on the thirtieth day. A known owner must first get at least 30 days to apply.
+* **9B.** A person faces half the fine and a company the full fine, doubled for another conviction within two years.
+* **9C–9D.** The officer's own duty and the later liability of sign owners are separate rules with different defences.
+* **10–13, 15.** Exempt signs, other enactments, and which ministers must join in regulations.
+
+Left out: tax collection, criminal procedure and the contents of the regulations.
+
+## Questions for review
+
+1. **§§3(c)(4)(a), (b).** The district committee does not decide an appeal in 30 days. The draft says the local decision stands but the permit still waits. `permits.facts`, fourth situation, shows only the wait.
+2. **§8(c).** A sign is removed without warning because it is dangerous. The draft gives no day from which it may be sold. `removal.facts`, third situation, shows the ordinary case with a warning.
+3. **§9A(a).** A road opens on 1 March. The draft treats 31 March as the thirtieth day after it. See `roads.facts`, first situation.
+4. **§9A(b).** The owner asks for a permit in time and gets no answer. The draft allows no steps until 30 days after a rejection is notified. No record tests this. `roads.facts`, second situation, shows an owner who did not apply.
+5. **§9B(c).** The first conviction was exactly two years earlier. The draft still doubles the fine. See `penalties.facts`, second situation.

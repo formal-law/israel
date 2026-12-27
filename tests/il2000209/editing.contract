@@ -1,0 +1,6 @@
+define case1()
+  under "Seven percent is enough and an edit before commencement is outside" if אסור_להפיק_בלי_הבהרה(@משרד,@פ2) and not אסור_להפיק_בלי_הבהרה(@משרד,@פ1) and not אסור_להפיק_בלי_הבהרה(@משרד,@פ3)
+define case2()
+  under "Seven percent is enough and an edit before commencement is outside (2)" if across some record (אסור_להפיק_בלי_הבהרה(@משרד,@פ4)) and across some record (not (אסור_להפיק_בלי_הבהרה(@משרד,@פ4)))
+define case3()
+  under "Seven percent is enough and an edit before commencement is outside (3)" if חייב_לשמור_צילומי_מקור(@משרד,@פ1,@20191231) and not חייב_לשמור_צילומי_מקור(@משרד,@פ1,@20200101)

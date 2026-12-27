@@ -1,0 +1,6 @@
+define case1()
+  under "Office on the day of the gift, a valid order and publicity for outside prizes" if עובד_הציבור(@דן,@חברה,@19870101) and not עובד_הציבור(@דן,@חברה,@19870102) and not עובד_הציבור(@דן,@חברה,@19800101)
+define case2()
+  under "Office on the day of the gift, a valid order and publicity for outside prizes (2)" if across some record (עובד_הציבור(@רות,@מדינה,@19800101)) and across some record (not (עובד_הציבור(@רות,@מדינה,@19800101)))
+define case3()
+  under "Office on the day of the gift, a valid order and publicity for outside prizes (3)" if חריג(@פרס2) and not חריג(@פרס1)

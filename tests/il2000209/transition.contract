@@ -1,0 +1,4 @@
+define case1()
+  under "An old shooting agreement postpones only section 2 and approval follows the committee of the day" if אסור_להפיק_בלי_אישור(@משרד,@פ1,@20130310) and not אסור_להפיק_בלי_אישור(@משרד,@פ1,@20130309)
+define case2()
+  under "An old shooting agreement postpones only section 2 and approval follows the committee of the day (2)" if תקנות_תקפות(@ת2,@20230209) and not תקנות_תקפות(@ת1,@20230209)

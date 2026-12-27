@@ -1,0 +1,6 @@
+define case1()
+  under "After indictment a settlement waits for a stay of proceedings" if מותר_לקבל_כופר(@שעון,@3000,@20100301) and not מותר_לקבל_כופר(@שעון,@3001,@20100301)
+define case2()
+  under "After indictment a settlement waits for a stay of proceedings (2)" if מותר_לקבל_כופר(@שעון,@3000,@20100303) and not מותר_לקבל_כופר(@שעון,@3000,@20100302)
+define case3()
+  under "After indictment a settlement waits for a stay of proceedings (3)" if יש_להפסיק_הליכים(@שעון,@20100303) and not יש_להפסיק_הליכים(@שעון,@20100302)

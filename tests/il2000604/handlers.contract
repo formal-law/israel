@@ -1,0 +1,4 @@
+define case1()
+  under "Five unpaid acts within a year count as handling, four do not" if טיפל_בלא_רשות(@דן,@תיק) and קנס_מרבי(@דן,@5000)
+define case2()
+  under "Five unpaid acts within a year count as handling, four do not (2)" if not (טיפל_בלא_רשות(@רון,@תיק))

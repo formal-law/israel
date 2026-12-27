@@ -1,0 +1,8 @@
+define case1()
+  under "Divorce needs no parents and marriage does" if נרשם_כדין(@גט1) and not נרשם_כדין(@נש1)
+define case2()
+  under "Divorce needs no parents and marriage does (2)" if חייבת_לרשום(@לוי,@נש1,@20140111) and צפוי_למאסר_עד_שנתיים(@לוי,@נש1)
+define case3()
+  under "Divorce needs no parents and marriage does (3)" if across some record (צפוי_למאסר_עד_שנתיים(@סמי,@נש1)) and across some record (not (צפוי_למאסר_עד_שנתיים(@סמי,@נש1)))
+define case4()
+  under "Divorce needs no parents and marriage does (4)" if not (צפוי_למאסר_עד_שנתיים(@דן,@גט1) or צפוי_למאסר_עד_שנתיים(@לוי,@גט1))

@@ -1,0 +1,8 @@
+define case1()
+  under "The new test for market operations starts on 1 June 2010" if across some record (על_בנק_ישראל_לפעול(@קנייה_מן_הציבור,@20100601)) and across some record (not (על_בנק_ישראל_לפעול(@קנייה_מן_הציבור,@20100601)))
+define case2()
+  under "The new test for market operations starts on 1 June 2010 (2)" if not (על_בנק_ישראל_לפעול(@קנייה_מן_הציבור,@20100531))
+define case3()
+  under "The new test for market operations starts on 1 June 2010 (3)" if שימוש_אסור(@ש2) and not שימוש_אסור(@ש1)
+define case4()
+  under "The new test for market operations starts on 1 June 2010 (4)" if פטור(@מס_בולים,@העברת_איגרת) and not פטור(@היטל_לפי_פרק_א_לחוק_מימון_שלג,@העברת_איגרת)

@@ -1,0 +1,8 @@
+define case1()
+  under "The certificate must reach each of the two and rest on a recent examination" if אסור_להפיק_בלי_אישור(@משרד,@פ1,@20130331) and not אסור_להפיק_בלי_אישור(@משרד,@פ1,@20130401)
+define case2()
+  under "The certificate must reach each of the two and rest on a recent examination (2)" if אסור_להציג_בלי_אישור(@חברה,@פ1,@20130402) and הפר_בהצגה(@חברה,@פ1,@20130402) and not הפר_בהפקה(@משרד,@פ1,@20130401)
+define case3()
+  under "The certificate must reach each of the two and rest on a recent examination (3)" if across some record (אסור_להפיק_בלי_אישור(@משרד,@פ2,@20130402)) and across some record (not (אסור_להפיק_בלי_אישור(@משרד,@פ2,@20130402)))
+define case4()
+  under "The certificate must reach each of the two and rest on a recent examination (4)" if אסור_להפיק_בלי_אישור(@משרד,@פ2,@20130402) or עולה_שאינה_מיועדת_לציבור_בישראל(@פ2)

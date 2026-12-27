@@ -1,0 +1,6 @@
+define case1()
+  under "Networks, statutory bodies and the 1991 budget stay outside" if אסור_להוציא(@ה2) and not אסור_להוציא(@ה1) and not אסור_להוציא(@ה3) and not אסור_להוציא(@ה4)
+define case2()
+  under "Networks, statutory bodies and the 1991 budget stay outside (2)" if across some record (תקצוב_רשת_תקין(@ה4)) and across some record (not (תקצוב_רשת_תקין(@ה4)))
+define case3()
+  under "Networks, statutory bodies and the 1991 budget stay outside (3)" if אשראי_אסור(@מועצה,@הלוואה1,@19920102) and not אשראי_אסור(@מועצה,@הלוואה2,@19920101)

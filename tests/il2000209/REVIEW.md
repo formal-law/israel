@@ -1,11 +1,28 @@
-https://fs.knesset.gov.il/25/law/25_lsr_1783627.pdf
+# Restriction of Weight in the Modelling Industry Law, 2012
 
-Gazette compared with https://he.wikisource.org/w/index.php?oldid=2934046. Shared Health Committee reassignment, gazette 3016, 9 February 2023. See companion sections 18, 30, 32 and 41. Chapter D temporary provisions concern other statutes. External classifications, official findings and regulations remain open inputs. Consolidated mirror licensed CC BY-SA 4.0.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-## Scope and expected contrasts
+## Sources
 
-Gazette §32 changes §6(b) to Health for the three listed topics. One ad identifies a shoot, edit and evaluated transaction. Match model, doctor, examination certificate and recipient before production or display. A producer’s receipt cannot authorize the advertiser. Actual delivery, production and retention period are separate findings. §4(b) removes prohibitions only. Commercial names, marks and symbols qualify. Use Gregorian YYYYMMDD, calendar anniversary evidence at evaluation for prepublication agreements and ceiling months preceding the shoot. Dates for editing and shooting are independent. Use exact kg and cm with cross multiplication, age in completed years, and like area units. Equality passes at 18.5, schedule thresholds and 7%. No threshold is inferred below 13. A failed sufficiency query outside scheduled ages does not prove underweight. Retention timing refers to Limitation Law §5.
+Latest amendment: [Gazette 3016](https://fs.knesset.gov.il/25/law/25_lsr_1783627.pdf), 9 February 2023, §32, which moved approval of regulations to the Health Committee. Its text discloses the earlier committee. Consolidation: [Wikisource 2934046](https://he.wikisource.org/w/index.php?oldid=2934046) (CC BY-SA 4.0). The day the 2012 law was published is not in the repository. The schedule has no number and is cited under §1.
 
-Each record is a finite snapshot. The fixture explicitly denies unlisted facts for deterministic contrasts except open evidence such as other law. No default negatives in the rules. Distinct instrument identifiers denote distinct versions. External definitions and regulations require evidence. This is a modeling review only.
+## How to supply records
 
-No linked correction found in the local mapping or pinned amendment list. Temporary verification checks passed as expected. Reversing sender and recipient failed delivery. Omitting prior delivery left delivery unresolved. The unnumbered schedule follows §7 and is cited as 7(תוספת), implementing §1.
+Days are `YYYYMMDD`. Weight is in grams and height in centimetres. Thresholds are stored times ten. Advertisements, shoots, examinations, certificates, deliveries and edits are closed registers. An agreement is recorded in the transition register only if made before publication of the law. The limitation period of the Limitation Law is supplied as a number of years.
+
+## Reading by section
+
+* **§1 and schedule.** Age is taken on the examination day. Equality with a threshold is not underweight. Below 13 the schedule has no value and the result is an open finding, as it is without a full measurement.
+* **§2(a).** The certifying doctor must have performed the examination on the day of the shoot or in the three months before. Producer and advertiser must each have received it, and one cannot rely on delivery to the other. Measurements showing underweight defeat a certificate that says otherwise.
+* **§§2(b), 3(c).** Copies are kept from delivery, and originals from production.
+* **§3.** Disclosure must be prominent and occupy at least 7%. Equality suffices. Prominence is open.
+* **§4.** Subsection (a) removes both sections for a non-commercial advertisement. Subsection (b) removes only the prohibitions.
+* **§§5–7.** Other prohibitions stay. The law applies to shoots, and for §3 to edits, from 1 January 2013. An earlier agreement postpones §2 for a year from its making. Committee competence is tested on the approval day.
+
+## Questions for review
+
+1. §2(a): an examination exactly three calendar months before the shoot. The draft accepts it. See `certificate.facts`.
+2. §2(b): from when does the retention period run? The draft counts from delivery of the certificate. See `editing.facts` for the parallel rule.
+3. Schedule: a model aged twelve. The draft leaves underweight open and does not apply the value for thirteen. See `body-mass.facts`.
+4. §7(b): an agreement made a year before a display. The draft applies §2 to acts from the anniversary, even for photographs taken earlier but after commencement. See `transition.facts`.
+5. §4(b): must originals be kept for an advertisement aimed abroad? The draft says yes. See `editing.facts` for the ordinary duty.

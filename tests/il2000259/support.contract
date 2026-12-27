@@ -1,0 +1,8 @@
+define case1()
+  under "Support waits for published tests, procedure and incorporation" if אסור_להוציא(@ה1) and אסור_להוציא(@ה3)
+define case2()
+  under "Support waits for published tests, procedure and incorporation (2)" if across some record (אסור_להוציא(@ה2)) and across some record (not (אסור_להוציא(@ה2)))
+define case3()
+  under "Support waits for published tests, procedure and incorporation (3)" if not (אסור_להוציא(@ה2) and מתיישב_עם_המבחנים(@ה2,@מבחנים1))
+define case4()
+  under "Support waits for published tests, procedure and incorporation (4)" if חריגה_מן_הסכום_הכולל(@סעיף19,@1992,@מוזאונים)

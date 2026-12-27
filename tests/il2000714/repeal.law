@@ -1,0 +1,6 @@
+# Written by tools/cases.py from repeal.facts. Change that file.
+סוג זכות = אין
+סוג תאריך = 19671226, 19671227
+
+# A listed ordinance falls on publication and an unlisted one stands
+משתנה היה_בתוקף_ערב_הביטול(פקודת_מועצת_מלאכות_1945) = inforce

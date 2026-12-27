@@ -1,6 +1,0 @@
-define municipalBefore()
-  under "municipal before commencement" if not מועד_מתוקן(@עיריות_217,@אפריל30,@ינואר31,@1991)
-define budget()
-  under "budget" if חודש_בתקציב_המעבר(@1991,@4) and not חודש_בתקציב_המעבר(@1991,@3)
-define extension()
-  under "extension" if תקנות_מיסוי_מוארכות(@19910115) and not תקנות_מיסוי_מוארכות(@19910116)

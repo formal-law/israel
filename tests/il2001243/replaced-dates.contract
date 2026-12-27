@@ -1,0 +1,8 @@
+define case1()
+  under "Replaced dates apply from 1992 and groundnuts move into the next year" if מועד_מתוקן(@עיריות_205,@אפריל,@ינואר,@1992) and not מועד_מתוקן(@עיריות_205,@אפריל,@ינואר,@1991)
+define case2()
+  under "Replaced dates apply from 1992 and groundnuts move into the next year (2)" if מועד_מתוקן(@אגוזים,@אוקטובר,@ינואר_הבא,@1992) and not מועד_מתוקן(@אגוזים,@אוקטובר,@ינואר,@1992)
+define case3()
+  under "Replaced dates apply from 1992 and groundnuts move into the next year (3)" if מועד_מתוקן(@מוצרי_פירות,@אוקטובר,@ינואר,@1992) and מועד_מתוקן(@נמלים,@ינואר,@אוקטובר,@1993)
+define case4()
+  under "Replaced dates apply from 1992 and groundnuts move into the next year (4)" if נמחקה_הגדרת_שנת_כספים(@מועצת_הפירות,@1992) and not נמחקה_הגדרת_שנת_כספים(@מוצרי_פירות,@1992)

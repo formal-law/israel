@@ -1,0 +1,9 @@
+# Written by tools/cases.py from earlier-rights.facts. Change that file.
+סוג זכות = תביעה1, תביעה2
+סוג תאריך = 19671226, 19671227
+
+# A right that arose the day before depends on general law and one from the day itself never arises
+כן נוצרה_לפי(תביעה1,פקודת_הביטוח_מפני_סיכוני_מלחמה_1941,19671226)
+כן נוצרה_לפי(תביעה2,פקודת_הביטוח_מפני_סיכוני_מלחמה_1941,19671227)
+משתנה זכות_נשמרת_לפי_הדין_הכללי(תביעה1) = saved
+כן זכות_נשמרת_לפי_הדין_הכללי(תביעה2)

@@ -1,0 +1,8 @@
+define case1()
+  under "A child is covered until the eighteenth birthday" if המוסד_רשאי_להעביר(@כללית,@נועה,@כתובת,@19920609) and not המוסד_רשאי_להעביר(@כללית,@נועה,@כתובת,@19920610)
+define case2()
+  under "A child is covered until the eighteenth birthday (2)" if not (המוסד_רשאי_להעביר(@כללית,@נועה,@פרט_אחר,@19920609) or המוסד_רשאי_להעביר(@כללית,@גל,@כתובת,@19920609))
+define case3()
+  under "A child is covered until the eighteenth birthday (3)" if across some record (המוסד_רשאי_להעביר(@כללית,@רות,@כתובת,@19920610)) and across some record (not (המוסד_רשאי_להעביר(@כללית,@רות,@כתובת,@19920610)))
+define case4()
+  under "A child is covered until the eighteenth birthday (4)" if not (המוסד_רשאי_להעביר(@כללית,@רות,@כתובת,@19920701))

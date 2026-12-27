@@ -1,0 +1,8 @@
+define case1()
+  under "A right that arose the day before depends on general law and one from the day itself never arises" if זכות_קודמת_עומדת(@תביעה1,@19671226)
+define case2()
+  under "A right that arose the day before depends on general law and one from the day itself never arises (2)" if across some record (זכות_קודמת_עומדת(@תביעה1,@19671227)) and across some record (not (זכות_קודמת_עומדת(@תביעה1,@19671227)))
+define case3()
+  under "A right that arose the day before depends on general law and one from the day itself never arises (3)" if זכות_קודמת_עומדת(@תביעה1,@19671227) or not זכות_נשמרת_לפי_הדין_הכללי(@תביעה1)
+define case4()
+  under "A right that arose the day before depends on general law and one from the day itself never arises (4)" if not (זכות_קודמת_עומדת(@תביעה2,@19671227))

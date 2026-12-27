@@ -1,0 +1,6 @@
+define case1()
+  under "A price outside the range or set by the wrong person leaves the series incomplete" if הנפקה_כדין(@מכר2) and not הנפקה_כדין(@מכר1)
+define case2()
+  under "A price outside the range or set by the wrong person leaves the series incomplete (2)" if not (תנאי_הסדרה_נקבעו(@ס2,@20110104))
+define case3()
+  under "A price outside the range or set by the wrong person leaves the series incomplete (3)" if מכירה_אסורה(@מכר3) and not מכירה_אסורה(@מכר4) and not מכירה_אסורה(@מכר2)

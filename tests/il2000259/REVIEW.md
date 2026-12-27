@@ -1,9 +1,28 @@
-Expected before drafting
-1992 ordinary public support subject to incorporation, procedure and matching tests. Statutory corporations excepted and two networks separately budgeted. Child at 17 qualifies, at 18 no longer qualifies by that link. Other fund or parent fails, missing need open. Loss of 10 with gain 8 and real gain 6 carries 4. Control shares excluded from deemed sale, nonexempt holder outside §101(a).
+# State Economy Arrangements (Legislative Amendments) Law, 1992
 
-Gazette pages checked: 34–37 §§1–4, browser extraction L0–132 and [official PDF](https://fs.knesset.gov.il/12/law/12_lsr_211707.pdf) web text, including p34 enactment note 25 December 1991, p35 §1(b) and family disclosure limit, pp35–37 securities amendments ending before signatures. Published 2 January 1992. Metadata ties PDF and TIF to 174395. [Pinned revision 2934243](https://he.wikisource.org/w/index.php?oldid=2934243) CC BY-SA 4.0 omits incorporated language. No linked corrections or later amendments in inventory. First reading of original enactment, no claim about subsequent law in amended statutes.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-OCR reversals and punctuation normalized. Screenshot requests produced no visible image and original DOC/TIF alternatives were inaccessible. Read damaged p36 L86 §3(1)(ד) as (ו)(1), supported by [1985 original §6(f)](https://fs.knesset.gov.il/11/law/11_lsr_210435.pdf) PDF p6 lines 223–230 where (1) covers fixed securities and (3) defines control shares. Exact typography and OCR restorations still merit visual review.
+## Sources
 
-Appropriation line and fiscal year identify ministry expenditure, allocation identifies recipient and class. Procedure and test approvals bind to the instrument and responsible person. §1(b) dates expenditure amounts only. §36 reach and §45(a) recipient scope rely on external law. Fund membership belongs to one insured, with spouse or child linked to that same insured at the transfer snapshot. Age parameter relevant only to child branch. Security sale identifies one owner, asset and year per assessment, with one aggregate loss pool. Index adjustment, determining day, surviving §6(c)(2) balance, remaining asset classes and exemptions supplied externally. Deleted elements excluded, no independent reconstruction of old schedules. Real gain represented as positive magnitude of negative difference, zero otherwise. Cap by both available and real profit. Monetary totals single-valued in numeric fixture, with explicit negative observations for other values in its finite range. Other facts open.
-14 contracts. A temporary change to include 18 failed adult.
+[Gazette 1377, pp. 34–37](https://fs.knesset.gov.il/12/law/12_lsr_211707.pdf), published 2 January 1992, original text only. Consolidation: [Wikisource 2934243](https://he.wikisource.org/w/index.php?oldid=2934243) (CC BY-SA 4.0), which omits the incorporated wording. No claim is made about later changes to the four amended laws. The gazette scan was damaged at §3(1)(ד), read as an addition to subsection (ו)(1) with support from the [1985 law](https://fs.knesset.gov.il/11/law/11_lsr_210435.pdf). That reading and the restored punctuation deserve a visual check.
+
+## How to supply records
+
+Days are `YYYYMMDD`, tax and budget years are numbers. Budget lines, class totals, documents, offices and payments are closed registers. Each support payment comes from one line and is made for one class. For §3 supply one owner per sale and the owner's yearly totals. Totals under §6(b) include gains on fixed-asset securities but not losses on them. Indexed prices, stock exchange values and the determining day are external and entered as amounts. All amounts are nonnegative.
+
+## Reading by section
+
+* **§1(a)(1), (b).** Payments from budget year 1992 require a class total, membership in the class, incorporation, a published procedure of the Finance Minister and published equal tests of the officer in charge. Both documents need prior consultation with the Attorney General by a person who held the office. Equality of the tests, compliance and proportion are open findings. The sum of payments is compared with the class total.
+* **Exceptions.** Statutory corporations and the two school networks are outside this procedure. The networks have their own conditions, and only the Independent Education Centre has the previous budget as a base.
+* **§1(a)(2)–(4).** The three wording changes are included from publication. The definition of a supported body, the reach of §36 and the bodies in §45(a) belong to the Budget Foundations Law.
+* **§2.** The seven listed details may be passed on for a member, a spouse and a child below 18 on the day of transfer, if needed. Need is open.
+* **§3.** The basis is the original price for a security listed after the determining day, the end of the previous year for control shares, and otherwise the later of the end of 1991 and the end of the purchase year. A loss is offset up to the lower of the gain and the real gain, and the rest is carried. The remaining rules of §6 of the amended law are external. The section leaves the determining day itself to neither rule.
+* **§4.** Exemption entitlement is an open finding for the owner and share.
+
+## Questions for review
+
+1. §3(1): is the offset limited by the real gain alone, or also by the ordinary gain when interest makes the real gain larger? The draft uses both limits. See `securities.facts`.
+2. §1(a)(1): may support be paid when tests were set but published only later that month? The draft forbids it. See `support.facts`.
+3. §1(a)(1): two payments together exceed the class total. The draft reports the excess without deciding which payment is invalid. See `support.facts`.
+4. §2: a child of the member's spouse who is not the member's child. The draft excludes the child. See `health-funds.facts`.
+5. §1(a)(4): applied to credit received from 2 January 1992, although §1(b) speaks of expenditure from budget year 1992. See `exceptions.facts`.

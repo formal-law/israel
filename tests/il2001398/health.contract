@@ -1,0 +1,8 @@
+define case1()
+  under "Health bodies enter on 1 September 2006 and only for medical suppliers" if across some record (חייב_לשלם_שווי(@רות,@נופש2,@קופה,@20060901)) and across some record (not (חייב_לשלם_שווי(@רות,@נופש2,@קופה,@20060901)))
+define case2()
+  under "Health bodies enter on 1 September 2006 and only for medical suppliers (2)" if חייב_לשלם_שווי(@רות,@נופש2,@קופה,@20060901) or not ניתנה_באשר_הוא_עובד_הציבור(@נופש2)
+define case3()
+  under "Health bodies enter on 1 September 2006 and only for medical suppliers (3)" if not (חייב_לשלם_שווי(@רות,@נופש2,@קופה,@20060902))
+define case4()
+  under "Health bodies enter on 1 September 2006 and only for medical suppliers (4)" if not (חייב_לשלם_שווי(@רות,@נופש1,@קופה,@20060902) or חייב_לשלם_שווי(@רות,@נופש3,@קופה,@20060902))

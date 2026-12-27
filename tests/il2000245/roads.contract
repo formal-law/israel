@@ -1,0 +1,8 @@
+define case1()
+  under "A sign that was lawful before the road opened becomes unlawful on the thirtieth day" if התקנה_אסורה(@לוח,@20190331) and not התקנה_אסורה(@לוח,@20190330)
+define case2()
+  under "A known owner must first be told of the right to ask for a permit" if אפשר_לנקוט_צעדים(@כרזה,@20190502) and not אפשר_לנקוט_צעדים(@לוח,@20190502)
+define case3()
+  under "A known owner must first be told of the right to ask for a permit (2)" if not (אפשר_לנקוט_צעדים(@כרזה,@20190501))
+define case4()
+  under "The car owner is presumed to have parked the advertising car until showing who had it" if רואים_כמי_שהחנה(@גל,@משאית) and not רואים_כמי_שהחנה(@גל,@עגלה)

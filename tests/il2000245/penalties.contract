@@ -1,0 +1,6 @@
+define case1()
+  under "A person faces half the fine, a company all of it" if קנס_מרבי(@טל,@לוח_א,@100) and קנס_מרבי(@פרסום,@לוח_ב,@200)
+define case2()
+  under "A second conviction within two years doubles the fine" if קנס_מרבי(@פרסום,@לוח_ג,@400) and קנס_מרבי(@מדיה,@לוח_ד,@200)
+define case3()
+  under "The officer is presumed to have failed to supervise until proving otherwise" if הפר_חובת_פיקוח(@גל,@לוח_ב) and not הפר_חובת_פיקוח(@דר,@לוח_ב)

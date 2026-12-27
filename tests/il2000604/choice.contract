@@ -1,0 +1,8 @@
+define case1()
+  under "A claim pending on 6 June 2014 has the lower of two caps, and otherwise a fixed sum applies" if not (שולם_שכר_עודף(@תלויה,@20150101))
+define case2()
+  under "A claim pending on 6 June 2014 has the lower of two caps, and otherwise a fixed sum applies (2)" if שולם_שכר_עודף(@תלויה,@20150201)
+define case3()
+  under "A claim pending on 6 June 2014 has the lower of two caps, and otherwise a fixed sum applies (3)" if שולם_שכר_עודף(@חדשה,@20150101)
+define case4()
+  under "A claim pending on 6 June 2014 has the lower of two caps, and otherwise a fixed sum applies (4)" if שולם_שכר_עודף(@מוגדלת,@20150201) and not שולם_שכר_עודף(@מוגדלת,@20150101)

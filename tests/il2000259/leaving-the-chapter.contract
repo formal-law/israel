@@ -1,0 +1,6 @@
+define case1()
+  under "A traded holding is treated as sold when the chapter stops applying" if יראו_כאילו_מכר(@דן,@מניה1,@19920630) and not יראו_כאילו_מכר(@רות,@מניה1,@19920630)
+define case2()
+  under "A traded holding is treated as sold when the chapter stops applying (2)" if across some record (סעיף_101א_לא_חל(@דן,@מניה1,@19920701)) and across some record (not (סעיף_101א_לא_חל(@דן,@מניה1,@19920701)))
+define case3()
+  under "A traded holding is treated as sold when the chapter stops applying (3)" if not (סעיף_101א_לא_חל(@דן,@מניה1,@19920701) and זכאי_לפטור_במכירתה(@דן,@מניה1))

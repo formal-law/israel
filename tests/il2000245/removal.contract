@@ -1,0 +1,8 @@
+define case1()
+  under "The Authority may remove the sign the day after the warning period and not on its last day" if רשאית_הרשות_לסלק(@לוח,@20190316) and not רשאית_הרשות_לסלק(@לוח,@20190315)
+define case2()
+  under "The owner owes twice the cost" if חוב_הסילוק(@לוח,@1400) and not חוב_הסילוק(@לוח,@700)
+define case3()
+  under "The sign may be sold after two weeks unless the owner asked for it" if רשאית_למכור_את_השלט(@לוח,@20190330) and not רשאית_למכור_את_השלט(@לוח,@20190329)
+define case4()
+  under "The sign may be sold after two weeks unless the owner asked for it (2)" if not (רשאית_למכור_את_השלט(@כרזה,@20190330))

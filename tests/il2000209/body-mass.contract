@@ -1,0 +1,6 @@
+define case1()
+  under "Equality with the threshold is not underweight and a girl of fourteen has her own value" if תת_משקל(@ב2) and not תת_משקל(@ב1)
+define case2()
+  under "Equality with the threshold is not underweight and a girl of fourteen has her own value (2)" if תת_משקל(@ב4) and not תת_משקל(@ב3)
+define case3()
+  under "Equality with the threshold is not underweight and a girl of fourteen has her own value (3)" if across some record (תת_משקל(@ב5)) and across some record (not (תת_משקל(@ב5)))

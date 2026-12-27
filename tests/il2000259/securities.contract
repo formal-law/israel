@@ -1,0 +1,8 @@
+define case1()
+  under "A loss of ten against a real gain of six carries four" if הפסד_ממימוש(@מכר1,@10) and רווח_ריאלי(@דן,@1992,@6)
+define case2()
+  under "A loss of ten against a real gain of six carries four (2)" if יתרת_הפסד_מועברת(@דן,@1992,@4) and not יתרת_הפסד_מועברת(@דן,@1992,@2) and not יתרת_הפסד_מועברת(@דן,@1992,@0)
+define case3()
+  under "A loss of ten against a real gain of six carries four (3)" if רווח_ממימוש(@מכר2,@10) and not הפסד_ממימוש(@מכר2,@10)
+define case4()
+  under "A loss of ten against a real gain of six carries four (4)" if בסיס_המחיר(@מכר3,@סוף_השנה_שקדמה_למכירה) and not רווח_ממימוש(@מכר3,@10)

@@ -1,0 +1,6 @@
+define case1()
+  under "Notice rules bind only for the spouse's parent" if across some record (רשאי_לזקוף(@רות,@יום3,@תקופת_המחלה)) and across some record (not (רשאי_לזקוף(@רות,@יום3,@תקופת_המחלה)))
+define case2()
+  under "Notice rules bind only for the spouse's parent (2)" if רשאי_לזקוף(@רות,@יום3,@תקופת_המחלה) or not קוימו_הכללים(@יום3,@הודעות_העובד_ובן_זוגו)
+define case3()
+  under "Notice rules bind only for the spouse's parent (3)" if רשאי_לזקוף(@רות,@יום4,@תקופת_המחלה)
