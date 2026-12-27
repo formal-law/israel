@@ -10,6 +10,7 @@ Consolidation: https://he.wikisource.org/w/index.php?oldid=2934002 (CC BY-SA 4.0
 
 * Days are `YYYYMMDD`. The last day of an office is the first day of the successor.
 * Offices, filings, transfers, deliveries and notices are closed registers. List all of them. List every direct superior for the day of the filing. Indirect superiors are derived.
+* Enter a transfer made by the supervisor with `העביר_הממונה`, which also counts as a transfer to the body. Use `הועברה` for any other transfer. It does not say who transferred, so it raises no duty on the supervisor.
 * Good faith, proper procedure, corrupt character, competence of a body and the freedom of information grounds are open findings. Status under the Penal Law and as an audited body is open per employee and body.
 * The Hebrew dates (30 Tishrei, 15 Shevat) and the period that a report covers are supplied as civil dates for each reporting year.
 
@@ -17,7 +18,7 @@ Consolidation: https://he.wikisource.org/w/index.php?oldid=2934002 (CC BY-SA 4.0
 
 * §2(a)–(b): the certificate is owed from the finding until a competent giver hands it to the complainant. A transfer to a different body competent to decide on proceedings moves the delivery to the head of that body. The duty follows a change of head. Recording the findings in writing stays with the original recipient. If several competent bodies received the complaint, each head is bound until one delivers.
 * §2(c): only a supervisor who did transfer the complaint must say so. The heads of receiving bodies, or persons they authorised, give notice of the right.
-* §2(d): the text is passive. The duty is placed on whoever delivered the certificate.
+* §2(d): a complaint concerns every body in which the act was done. Enter `נוגעת_לגוף` only for a further body. The text is passive. The duty is placed on whoever delivered the certificate.
 * §2(e): the content of the certificate is excluded as evidence. Proof of the same fact from another source is not addressed.
 * §3: the duty to report starts when the reporting period ends and survives 30 Tishrei. The risk of obstruction excuses the report on the complaint, but not the report on a delivered certificate. The report on a certificate needs its copy attached.
 * §5: a year is the calendar year. Two different daily newspapers must carry the call in that year. The annual approach is made to the office, so a new office holder in the same year does not renew it.
@@ -31,3 +32,7 @@ Consolidation: https://he.wikisource.org/w/index.php?oldid=2934002 (CC BY-SA 4.0
 3. §3(a). Which period does the report due on 30 Tishrei cover? The draft takes the period as supplied evidence (`reports.facts`).
 4. §2(b). A supervisor hands over a certificate five days after the transfer to the Civil Service Commission. The draft treats it as no performance (`certificate.facts`, fifth question).
 5. §3(b). The complainant objects a day before the Knesset report. The draft judges the objection on the day of the report (`reports.facts`, ninth question).
+
+## Blind sample
+
+A fresh same-provider model read the text and the rules without the tests or these notes. It wrote 12 runnable records, none rejected, with 33 questions. Two answers differed before the repair and none after it. A transfer recorded only as the supervisor's act did not count as a transfer to the receiving body under §2(b)–(c), and a complaint about acts in a body did not count as concerning that body under §2(d). Both are now derived. `transfer.facts` holds the regression. No lawyer reviewed it.

@@ -1,0 +1,8 @@
+define case1()
+  under "The right under section 8(d) starts at the latest of registration, the Commissioner's knowledge and proof of title" if not (זכאי_לפיצוי(@דן,@שדה,@20170630) or על_הרשויות_ליטול(@שדה,@20170630) or זכאי_לפיצוי(@רון,@כרם,@20170630))
+define case2()
+  under "The right under section 8(d) starts at the latest of registration, the Commissioner's knowledge and proof of title (2)" if זכאי_לפיצוי(@דן,@שדה,@20170701) and על_הרשויות_ליטול(@שדה,@20170701)
+define case3()
+  under "The right under section 8(d) starts at the latest of registration, the Commissioner's knowledge and proof of title (3)" if זכאי_לפיצוי(@רון,@כרם,@20170701) and על_הרשויות_ליטול(@כרם,@20170701)
+define case4()
+  under "The right under section 8(d) starts at the latest of registration, the Commissioner's knowledge and proof of title (4)" if not (זכאי_לפיצוי(@נועה,@מטע,@20170701) or על_הרשויות_ליטול(@מטע,@20170701))

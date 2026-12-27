@@ -20,6 +20,7 @@ Dates are `YYYYMMDD`. Findings, acts, appointments and proofs are closed lists, 
 * **§5.** Sixty days run from registration or taking. Allocation through a body that is not a settling institution does not perform the duty.
 * **§6.** Planning is complete only when both plans and permits are.
 * **§§7, 11.** Suspension covers proceedings open on the day the findings were complete, or on publication for a scheduled settlement. A judicial order given by the day asked about, or danger to life, excludes it. The transition runs through 13 February 2018.
+* **§8(d).** Registration, the Commissioner's knowledge and the proof of title are all tested on the day asked about. The right starts at the latest of them, in whatever order they came (`proof-order.facts`).
 * **§8.** The last available choice up to allocation governs. Without one, annual fees are due. The rules calculate 125% of the appraised value and the first payment only. The statute does not name the payer. Later annual instalments and later twenty-year blocks are external.
 * **§§9–10.** Appointments are tested on the day they were made. An assessment binds until an objection replaces it, even if its procedure was faulty. `שומה_כהלכה` tests the procedure separately. Two votes make a majority. Otherwise the chair decides.
 
@@ -32,3 +33,7 @@ The Jordanian statute, the military orders, the area, good faith and fitness for
 3. **§7(a).** An order is opened a month after the findings while planning is still pending. The draft does not suspend it because it did not then exist. See `proceedings.facts`.
 4. **§4.** Registration or taking happens after the time limit. The draft treats the limit as a duty to act on time and still recognises the act. A strict reading ends the power. `ownership.facts` shows the continuing duty.
 5. **§11(a).** The authorities find during the year that the conditions are not met. The draft continues the scheduled suspension to the end of the year. No record covers this.
+
+## Blind sample
+
+A fresh same-provider model read the text and the rules without the tests or these notes. It wrote 15 runnable records, none rejected, with 46 questions. Three answers differed before the repair and none after it. All three came from one fault in §8(d): when the Commissioner learned of the owner before the owner proved title, the right to compensation and the duty to take never started. They now start at the later event. `proof-order.facts` holds the regression. No lawyer reviewed it.

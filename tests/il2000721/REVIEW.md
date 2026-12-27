@@ -14,15 +14,19 @@ Dates are days, `YYYYMMDD`. An end date is the first day on which a status no lo
 
 * **§1(a), (c).** Explanation, conversation and objection must come from the same doctor and precede, or fall on, the day of written approval. The institution must be recognised on the day of the question. The doctor must have worked there on the day of approval.
 * **§1(d).** Below 14 there is a separate prohibition, lifted by a representative or a qualified team. Team approval replaces only the representative's approval. All other conditions of §1(a) remain for a test at the minor's request. The ordinary route with parental consent for a minor of any age belongs to general medical law and is not answered here.
-* **§2(a), (b).** The duty to deliver runs from receipt of the result and survives delivery by an unqualified person. No deadline is stated. The team that delivered owes the discussion, invitation, delivery to the representative and guidance. The minor's latest position towards each representative counts. An objection on the same day prevails.
+* **§2(a), (b).** Training is required of all three professions, though the words could attach to the social worker alone (`concern.facts`). The duty to deliver runs from receipt of the result and survives delivery by an unqualified person. No deadline is stated. The team that delivered owes the discussion, invitation, delivery to the representative and guidance. The minor's latest position towards each representative counts. An objection on the same day prevails.
 * **§2(c).** The two notices are separate duties. The second continues until the notice reaches someone holding a Youth Law appointment on that day.
-* **§3.** Secrecy has no end. The prohibition lists the statutory notice as its only exception. Disclosure to the minor is not disclosure to another. Disclosure by the delivering team to a representative after consent is treated as permitted because §2(b)(2) commands it. Uses required for the treatment itself are not modelled as permitted.
+* **§3.** Secrecy has no end. The prohibition lists the statutory notice as its only exception. Disclosure to the minor is not disclosure to another. Two disclosures that §2 itself commands are treated as permitted: by the delivering team to a representative after consent, and by a person who saw a concern to members of a qualified team, limited to items needed for the notice (`נחוץ_להודעה`). The ban on use has no matching exception for that person. Uses required for the treatment itself are not modelled as permitted.
 * **§4.** The three additions to the Youth Law are included. Whether the court otherwise has jurisdiction under its §3, and the general rules on publication under its §24, are external.
 
 ## Questions for review
 
 1. §1(d): a 13-year-old asks for a test and a qualified team approves, but the doctor never spoke about involving the parents. The draft refuses, since §1(a) still applies. `testing.facts` and `team.facts` have the complete routes.
 2. §2(b)(2): the minor agrees to tell one parent and objects to the other. The draft treats each representative separately. See `positive.facts`.
-3. §3: a team doctor tells a parent the positive result after the minor agreed. Read literally the only exception is notice to the social worker. The draft permits it under §2(b)(2). See `positive.facts`.
+3. §3: a team doctor tells a parent the positive result after the minor agreed. Or a nurse tells the team of a concern. Read literally the only exception is notice to the social worker. The draft permits both, because §2(b)(2) and §2(c) command them. See `positive.facts` and `disclosure.facts`.
 4. §2: a minor turns 18 before the result is delivered. The draft ends the special delivery duty on that birthday. Secrecy continues.
-5. §2(a): must a social worker alone have special training, or all three professions? The draft requires it of all. See `concern.facts`.
+5. §2(c): a nurse sees a concern the day before the negative result is delivered. The draft starts the duty to tell the team on delivery. On another reading only a concern seen after delivery counts. See `disclosure.facts`.
+
+## Blind sample
+
+A fresh same-provider model read the text and the rules without the tests or these notes. It wrote 15 runnable records, none rejected, with 35 questions. Two answers differed before the changes and one after them. The rules prohibited telling the team of a concern on the day that §2(c) required it. That disclosure is now exempt, as the one ordered by §2(b)(2) already was, and `disclosure.facts` holds the regression. The remaining difference is the arguable timing in question 5. No lawyer reviewed it.
