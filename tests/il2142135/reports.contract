@@ -1,0 +1,8 @@
+define case1()
+  under "After silence the immediate successor requires timely approval" if בתוקף(@הבאה,@1121) and not בתוקף(@הבאה,@1122)
+define case2()
+  under "Only the classified incident goes to the subcommittee" if חובת_דיווח_שבועי(@שבוע,@אירוע_שירות,@ראש_השירות,@ועדת_משנה,@1000) and not חובת_דיווח_שבועי(@שבוע,@אירוע_שירות,@ראש_השירות,@ועדה,@1000)
+define case3()
+  under "Only the classified incident goes to the subcommittee (2)" if חובת_דיווח_שבועי(@שבוע,@אירוע_שירות,@ראש_השירות,@ועדת_משנה,@1001) and not חובת_דיווח_שבועי(@שבוע,@אירוע_שירות,@ראש_השירות,@ועדת_משנה,@1002) and חובת_דיווח_שבועי(@שבוע,@נתוני_השירות,@ראש_השירות,@ועדה,@1002)
+define case4()
+  under "With the extension a 19 January transfer runs the full fourteen days" if not מחיקת_שירות(@חומר,@4896) and מחיקת_שירות(@חומר,@5185)

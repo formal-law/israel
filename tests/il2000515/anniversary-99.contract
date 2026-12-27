@@ -1,0 +1,8 @@
+define case1()
+  under "A resignation after the four-year term ends" if מכהן_בתקופה(@א,@רות,@2031022850)
+define case2()
+  under "A resignation after the four-year term ends (2)" if not (מכהן_בתקופה(@א,@רות,@2031030150))
+define case3()
+  under "A resignation after the four-year term ends (3)" if not (חובת_החלפה_בהקדם(@א,@רות,@2031030250))
+define case4()
+  under "Ordering still matters on appointment day" if not (מכהן_בתקופה(@א,@רות,@2027030150))

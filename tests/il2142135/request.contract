@@ -1,0 +1,8 @@
+define case1()
+  under "July's deemed declaration and a particular patient request" if הכרזה_מכוח_הדין(@תחילה,@479) and not בתוקף(@מעבר,@479) and בתוקף(@מעבר,@480)
+define case2()
+  under "July's deemed declaration and a particular patient request (2)" if רשאי_לבקש(@בקשה,@אור,@480) and not פרטי_בקשה(@אור,@בקשה,@15) and not רשאי_לבקש(@בקשה,@אור,@481)
+define case3()
+  under "July's deemed declaration and a particular patient request (3)" if חובת_הודעה_לחולה(@בקשה,@אור,@481) and חובת_הודעה_לחולה(@בקשה,@אור,@482) and not חובת_הודעה_לחולה(@בקשה,@אור,@483)
+define case4()
+  under "July's deemed declaration and a particular patient request (4)" if בקשה_פעילה(@בקשה,@אור,@983) and not בקשה_פעילה(@בקשה,@אור,@984)

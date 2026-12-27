@@ -1,0 +1,4 @@
+define case1()
+  under "A successor can file for the licensed institution while an unrelated application fails" if דין_קודם(@דן,@צפון,@קודם,@20050731) and not דין_קודם(@דן,@צפון,@חדש,@20050801)
+define case2()
+  under "A successor can file for the licensed institution while an unrelated application fails (2)" if דין_קודם(@דן,@מזרח,@לימודים,@20080101) and not דין_קודם(@גל,@מזרח,@לימודים,@20080101)
