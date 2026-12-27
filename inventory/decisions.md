@@ -655,6 +655,116 @@ This limited sample follows the drafts’ reading of [SH 3510 §§19–20](../pu
 - **Land tax, il2001072 §16(a)(2) and (a1).** Six questions combined the [group purchase](../tests/il2001072/guarantee.facts) and [prior sale](../tests/il2001072/register.facts) scenarios. A payment provider’s guarantee covered 240 after 60 paid on a price of 1,500. The 29 September tender still failed on 30 September. A new tender that day passed. Only the buyer with the Director’s confirmation cleared the earlier sale.
 - **Motor licensing, il2006522 §§2, 56, 81 and 203(7)(d).** Ten questions compared [capital security](../tests/il2006522/capital.facts) with [delivery to the buyer](../tests/il2006522/delivery.facts). On 29 September the draft accepted the insurer for capital security and rejected the payment provider. The provider passed on 30 September only with the matching issuer. For three advances of 17,001 on prices of 85,000, the draft flagged the insurer’s guarantee delivered on 29 September and one delivered to the wrong person on 30 September. Delivery to the buyer on 30 September cleared that flag.
 
+## Votes, compensation, information demands and seized goods
+
+A model chose four examples from the supplied texts before reading the rules.
+It ran 20 independent queries on `cd68e030` and 36 on the first approximations
+using `law ask`. Links point to related author checks. No lawyer reviewed these examples.
+
+- **State Economy §3C(b).** Two government bills received 49 [votes](../tests/il2000049/votes.facts)
+  on third reading. Both versions blocked only the bill with an accepted budget
+  reservation. A third cleared this test at 50. Given an illustrative January
+  threshold of 5,000,000, the earlier rules left open whether a second value
+  one unit lower could also apply. The draft excludes it.
+- **Land acquisition §15(1).** Three claimants received equal written offers on
+  one parcel. Both versions assigned costs only to the first claimant, whose
+  award matched the offer. The second received more. Special reasons excused
+  the third despite an equal award. Neither version identifies which expenses arose after the offer.
+  The cost comparison used independent records. The [offer check](../tests/il2000919/offers.facts)
+  covers separate challenges under §9A.
+- **Dead Sea concession §§6, 10.** Both versions distinguish information already
+  held from a missing survey. The earlier rules took delivery and expiry as
+  separate findings. The draft tracks [repeated demands](../tests/il2159966/information.facts)
+  for one project. Delivering the first item left the survey and a later update
+  outstanding. Late delivery ended the survey duty. Work performed after the
+  deadline still supported proceedings with approval.
+- **Peanut council §§18, 27.** A timely charge for one lot left another lot’s
+  [sale proceeds](../tests/il2000347/custody.facts) due after thirty days.
+  The draft counted from seizure. Returning the money initially ended the
+  specific duty while the general return duty remained active. After repair,
+  both ended together. All 12 unchanged queries for this title passed.
+  In a separate [delivery check](../tests/il2000347/il2000347.facts),
+  the contractor’s duty survived loss of authorization. Delivering one crop left
+  the other outstanding.
+
+## A later order and a backdated correction
+
+A model adapted the linked records and ran 30 questions against both editions
+of the relevant title. All 60 answers matched on complete inputs. No lawyer
+reviewed these readings.
+
+- **Representation fees §28 and schedule item 4.** A 2024 agreement covered
+  recognition and medical committee work by counsel. The rating was a permanent
+  20%. Both editions assessed a collection of 32,201 on 9 October 2026.
+  The [June rules](../tests/il2244226/june.facts) flag the collection for
+  ordinary disease decisions on both 6 and 8 October. The [October rules](../tests/il2244226/order.facts)
+  raise the threshold from 32,200 to 43,400 only for the later decision.
+  This assumes the decision date controls. [Tinnitus](../tests/il2244226/disease.facts)
+  leaves the threshold unchanged. Three answers stayed open until the record
+  excluded the two other new grounds.
+- **Budget arrangements §18(a)(2)(b).** For [laboratory findings](../tests/il2000275/reference.facts)
+  on 20 and 22 May 2007, the corrected rules switched the suspension ground
+  from (d3) to (d4) on both dates. The rules apply the 21 May correction
+  from 1 January. These checks concern the power to suspend. A [Gazette notice](../tests/il2000275/notice.facts)
+  for the 20 May accreditation left the 22 May authorization notice due in both.
+
+### Checks across chapters
+
+- [Disengagement compensation](../tests/il2000695/REVIEW.md) passed 18 independent questions
+  across three [checked assemblies](../tests/il2000695/il2000695.slices.json). Under §§19–20,
+  an appeal left the undisputed balance payable on the supplied 3 March 2025 deadline. Payment
+  on 4 March triggered shekel interest. One qualifying resident brought both owners under §40
+  route B for that home alone. Schedule 2 valued 160 and 161 square metres of self-built
+  housing at 720,000 and 724,050 shekels. Adding the separate 225,000 supplement once to the
+  first base gives 945,000 by hand. No lawyer checked this reading.
+
+- **Insurance supervision §§59C and 92A7.** A customer received written dates but no recording.
+  The dated rule initially allowed a penalty even if only Schedule III C(4B) was postponed.
+  [Both routes](../tests/il2000503/postponement.facts) now check whether the schedule applied
+  to that trader on the call date. Whether [amendment §10](../publications/2026-07-22-3569-0904/update.he.txt)
+  permits postponing just part of §6 remains open. Separately, silence after notice on day 4
+  produced a demand on day 49 with or without another person's filing that day. An appeal
+  on day 79 was timely, with [arrears](../tests/il2000503/assessment.facts) on day 80 absent
+  a stay. A second payer won an appeal after receiving a refund on indictment. No second
+  refund arose. All 28 independent checks passed after correction. No lawyer reviewed them.
+
+## Exact measurements and missing evidence
+
+A focused review covered 41 previously revised titles. In 33 earlier titles and five follow-ups from
+the seventh group, adding an unrelated measurement changed a definite answer to Open. Three further
+titles were rechecked with sparse records. The sample was selected for likely problems and gives no
+estimate of their frequency. These are first approximations without lawyer review.
+
+**Change only the second record.** Ask whether a prisoner with 46 days remaining meets a 45-day
+limit. Add a [different prisoner with 45 days](../tests/il2000845/remaining.facts) and ask again. An
+open input let the first prisoner take the new value too. Explicitly excluding that possibility can
+diagnose the fault. Keep the regression free of that extra denial.
+
+**Identify what was measured.** Record at most one remaining term per prisoner, leave and departure
+date. The same prisoner can have 45 days left tomorrow. Keep [three-year service totals and annual
+call counts](../tests/il2001396/totals.facts) separate for each reservist and proposal. A [fund’s
+longest run](../tests/il2000601/low_value.facts) differs from its total across a 180-day window.
+
+**Allow repeated events.** Two [valid deliveries](../tests/il2000922/measurements.facts) can precede
+one order. Check whether any was timely. A [plan filed by one
+deadline](../tests/il2001158/REVIEW.md) can also have been filed by a later deadline. Such
+milestones can produce false positives in a search for competing values.
+
+**Remove the measurement entirely.** With [no other counts
+supplied](../tests/il2000233/unmeasured.facts), a missing interval should leave a decisive threshold
+open. For example, in the earlier draft an unrelated five-year record changed an open answer about
+retention to No. The current tests leave it open in both cases. One approach records all known
+measurements and uses an open threshold finding only where the relevant measurement is absent.
+
+The [screen](../tools/audit_measurements.py) was refined after selection. It recognizes some simple
+count bounds and looks for named ages and durations in the last argument compared with a fixed
+number. It can miss arithmetic and indirect tests. Check each flag against the text.
+
+At the 820-title checkpoint, the screen still flagged 22 uses in ten revised titles. They include
+possible repeated events and unresolved measurements. Look at the unit in the text before
+constraining it. In [purchase tax](../tests/il2001063/REVIEW.md), for example, a monetary total can
+depend on which years the record covers.
+
 ## What the blind samples changed
 
 Claude received the supplied text, the draft rules, relevant amendment material and access to the engine.
