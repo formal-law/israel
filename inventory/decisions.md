@@ -141,6 +141,7 @@ including where they differ from a provisional recommendation. These are languag
 | The scope of authority and its exceptions | [Institutions and territory](questions/boundaries.md) |
 | Changing guarantors and import restrictions | [Vehicle licensing](questions/motors.md) |
 | Evidence, liability and entitlement | [Individual rights and tax](questions/accounts.md) |
+| Service and eligibility conditions | [Families and education](questions/dependants.md) |
 
 ## Three comparisons with the preceding rules
 
