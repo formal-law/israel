@@ -26,7 +26,7 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 * **11.** Rates for 2000 decided and published by 15 February. Rules under 9(ג1) reach back to 1 January 2000.
 * **17א.** Has no commencement clause, so publication day. Protection of holders on 2 April 2000, the 40 percent limit, the bars on the third channel tender, the 60 days after a win and the term of educational television.
 * **18.** Regulations were due by 1 March 2000, with committee approval.
-* **21–24.** The penalty for unlawful employment starts on 1 January 2000, the duties on 1 July 2000 and the fund on 1 January 2001. Deposits, fees and guarantees also need rules of the ministers.
+* **21–24.** The penalty for unlawful employment starts on 1 January 2000, the duties on 1 July 2000 and the fund on 1 January 2001. Deposits, fees and guarantees also need rules of the ministers. Medical insurance requires a basket order.
 
 ### Provisions held by the amended title
 
@@ -40,11 +40,19 @@ Checked by section, and by key figure where the section has one that decides, ag
 
 Replaced later, so only the newer wording is there: telecommunications fines 37ב and appeal 37ח, Second Authority 51(א1) and the news chair in 67(ג), Vehicle Operation 7, foreign worker fees 1י (3,000 and 350 shekels), the deposit ceiling of 700 shekels and its one-third deduction in 1יא, Employment Service 32–35 and 66 (now Foreign Workers 1יג–1טו and Employment Service 80), Cinema 11(ב) (30 million shekels).
 
-### Provisions kept here because no other title has a rule
+### Provisions kept here in the 2000 wording
 
-2(6) limited care benefit in an unstable condition, 2(7) and 2(10) the slice between four and five average wages, 8(2) shared income for a local council, 13(1) definition of a central station, 17א(14) and 17א(24) quotas, hours and languages of the schedule, and in 21 the limits on deductions, social payments to the fund, the 15 percent tax, imprisonment for offences in a business, the deposit in place of severance pay (new 1יא(ו)(3)), the payment in place of housing (new 1ה(ג)(2)) and the January updates of fees and deposit (new 1י(ד), 1יא(ח)). The fee update names the October index “of the same year”, not yet published in January, so the record supplies the two indices used. They keep the 2000 wording without an end date and do not show later law.
+**Finding 4, section 2(6).** The clerk may limit a care benefit for an unstable condition (`kept-local-and-labour`). National Insurance 230א(א) also uses that condition to test whether a period already set has ended. This draft keeps the permission separately.
 
-Several of the rules kept here because no other title holds them have no question of their own, and they state no end date. Sections 17 and 19–20 were read quickly.
+Sections 2(7) and 2(10) cover the slice between four and five average wages. Other rules kept here cover shared income for a local council in 8(2), the definition of a central station in 13(1), and quotas, hours and languages of the schedule in 17א(14) and 17א(24). Section 21 covers the limits on deductions, social payments to the fund, the 15 percent tax, imprisonment for offences in a business, the deposit in place of severance pay (new 1יא(ו)(3)), the payment in place of housing (new 1ה(ג)(2)) and the January updates of fees and deposit (new 1י(ד), 1יא(ח)). The fee update names the October index “of the same year”, not yet published in January, so the record supplies the two indices used. They keep the 2000 wording without an end date and do not show later law.
+
+Several rules kept here have no question of their own. Sections 17 and 19–20 were read quickly.
+
+## Focused repairs in both editions
+
+* **Finding 1.** Record publication of the basket order and its lapse, including replacement by special arrangements. The draft treats the duty to arrange insurance as arising on publication, from 1 July at the earliest. The employer has through the last day of six calendar months to comply. The draft treats lack of cover as punishable from the following day. The original draft allowed imprisonment without any order. `insurance-order` checks absence, 31 August through 28 February, expiry and a fresh order.
+* **Finding 2.** `wage-offences` records a missing wage statement or a deduction contrary to Wage Protection 25 as a breach on the relevant date, including final pay. Section 6ג exemptions cover neither wage offence. Housing continues through day seven after employment ends. Supply the last day of the stay if earlier. The draft applies the same period to payment in place of housing (`kept-fund-and-housing`). Only business or professional employment triggers the imprisonment rule.
+* **Findings 2–3.** In `deductions`, supply one total per employment, reason and payroll date for each of the deduction, cost including unpaid commitments, and applicable ceiling in shekels. Missing amounts leave the corresponding comparison open. The old draft treated an absent ceiling as zero. Only excess over the regulatory ceiling triggers the deduction branch of 2(ב)(3)–(4). Whether any deduction is permitted before a rate is set remains unsettled. Record lack of insurance or housing separately.
 
 ## Questions for review
 
