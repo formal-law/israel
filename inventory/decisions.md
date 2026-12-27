@@ -696,7 +696,29 @@ These targeted examples cannot estimate accuracy across the lawbook.
 | [Reserve service](../tests/il2001396/REVIEW.md) | 29 | 8 | 64 | 30 | 7 |
 | [Veterinary surgeons](../tests/il2000523/REVIEW.md) | 36 | 0 | 63 | 24 | 7 |
 | [National priorities, 2013–14](../tests/il2001372/REVIEW.md) | 19 | 10 | 46 | 12 | 3 |
-| **Total** | **699** | **119** | **1602** | **527** | **175** |
+| [Laboratory accreditation](../tests/il2000571/REVIEW.md) | 30 | 5 | 51 | 19 | 5 |
+| [River and spring authorities](../tests/il2001202/REVIEW.md) | 25 | 13 | 54 | 18 | 11 |
+| [Ports](../tests/il2000896/REVIEW.md) | 31 | 8 | 62 | 30 | 8 |
+| [Absentees’ property](../tests/il2001111/REVIEW.md) | 20 | 16 | 49 | 22 | 2 |
+| **Total** | **805** | **161** | **1818** | **616** | **201** |
+
+From laboratory accreditation through absentees’ property, editors replayed
+106 unchanged records with 216 questions. The 42 rejected submissions
+contributed no answers. Of 89 initial differences, 69 cleared
+and 20 persisted. Another 6 answers became open, leaving 26 differences.
+
+* In laboratory accreditation, a person holds two offices. The letter of
+  resignation does not say which one the person is leaving. Both answers are open.
+* For river and spring authorities, an appointment and a recommendation in
+  the same package leave the particular seat uncertain. Three answers became
+  open. The review also records three answers opposite to the expectations.
+* In ports, two records expect opposite answers about the officer’s duty
+  but neither says who cancelled the notice. A prior notice that was later
+  cancelled still counts under the draft’s reading of delivery.
+* In absentees’ property, one record names the sole director only in its
+  heading. In another, the donor first meets a ground for absentee status
+  two weeks after making a gift. The draft tests status on the day of the gift.
+  The competing reading could invalidate the earlier transfer.
 
 For the five titles from water metering through national priorities, the editors
 replayed 126 runnable records unchanged. Of 91 initial differences, 74 cleared
