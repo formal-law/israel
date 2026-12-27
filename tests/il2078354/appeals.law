@@ -19,3 +19,5 @@
 כן נפגע_מצו(רות,הפרה)
 כן ימים_מהצו_לבקשה(דן,הפרה,30)
 כן ימים_מהצו_לבקשה(רות,הפרה,31)
+
+# Exact estimates on either side of the limit imply the corresponding timing finding

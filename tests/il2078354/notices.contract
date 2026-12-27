@@ -1,0 +1,4 @@
+define case1()
+  under "Day thirty and day thirty-one after knowledge of two separate changes" if not (דיווח_באיחור(@דן,@ראשון))
+define case2()
+  under "Day thirty and day thirty-one after knowledge of two separate changes (2)" if דיווח_באיחור(@דן,@שני)

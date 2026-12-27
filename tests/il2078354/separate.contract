@@ -1,0 +1,6 @@
+define case1()
+  under "The only number present is another person's thirty-one days" if across some record (ערעור_במועד(@רות,@הפרה)) and across some record (not (ערעור_במועד(@רות,@הפרה)))
+define case2()
+  under "The only number present is another person's thirty-one days (2)" if across some record (ביטול_במועד(@רות,@הפרה)) and across some record (not (ביטול_במועד(@רות,@הפרה)))
+define case3()
+  under "The only number present is another person's thirty-one days (3)" if across some record (דיווח_באיחור(@רות,@שינוי)) and across some record (not (דיווח_באיחור(@רות,@שינוי)))
