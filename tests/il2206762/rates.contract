@@ -1,0 +1,6 @@
+define case1()
+  under "Base-price rate and top bracket expiry" if הפרשה_לפני_עודפים_עד_שלושים_באוקטובר(@אבן,@2025,@275,@275)
+define case2()
+  under "Base-price rate and top bracket expiry (2)" if שיעור_לאלף(@באר,@2025,@2000,@200) and not שיעור_לאלף(@באר,@2025,@2000,@275)
+define case3()
+  under "Base-price rate and top bracket expiry (3)" if שיעור_לאלף(@אבן,@2026,@2001,@280) and not שיעור_לאלף(@אבן,@2026,@2001,@275)

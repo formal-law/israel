@@ -1,0 +1,8 @@
+define case1()
+  under "Recurring priority after the first operating year" if תשלום_מלא_עד_אחד_בדצמבר(@באר,@דירה,@2025,@2020,@1000)
+define case2()
+  under "Recurring priority after the first operating year (2)" if העברה_יחסית(@אבן,@דירה,@2025,@2022,@1900)
+define case3()
+  under "Recurring priority after the first operating year (3)" if not (העברה_יחסית(@באר,@דירה,@2025,@2022,@1900))
+define case4()
+  under "Recurring priority after the first operating year (4)" if (מענק_בסיס(@אבן,@נוספת,@2025,@2020,@1000) and הגדילה_מלאי_לפי_הלשכה(@אבן,@נוספת,@2020)) or (not מענק_בסיס(@אבן,@נוספת,@2025,@2020,@1000) and not הגדילה_מלאי_לפי_הלשכה(@אבן,@נוספת,@2020))

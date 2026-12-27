@@ -1,0 +1,6 @@
+define case1()
+  under "A metro matter pending at the end of the term" if החלפת_ועדה(@רכבת,@פנים_וסביבה,@2026110100)
+define case2()
+  under "A metro matter pending at the end of the term (2)" if החלפת_ועדה(@רכבת,@פנים_וסביבה,@2026110101)
+define case3()
+  under "A metro matter pending at the end of the term (3)" if across some record (החלפת_ועדה(@רכבת,@פנים_וסביבה,@2026110102)) and across some record (not (החלפת_ועדה(@רכבת,@פנים_וסביבה,@2026110102)))

@@ -1,0 +1,6 @@
+define case1()
+  under "Service with amount starts a claimant's own six months" if חובת_הודעה_מנומקת(@דן,@שדה,@19851116) and חובת_הודעה_מנומקת(@דן,@שדה,@19851117) and not חובת_הודעה_מנומקת(@דן,@שדה,@19851120)
+define case2()
+  under "Service with amount starts a claimant's own six months (2)" if בקשה_מטעם_התובע_או_היועמש(@דן,@שדה,@ירושלים,@19860520) and not בקשה_מטעם_התובע_או_היועמש(@דן,@שדה,@ירושלים,@19860620)
+define case3()
+  under "Service with amount starts a claimant's own six months (3)" if בקשה_מטעם_התובע_או_היועמש(@גל,@שדה,@ירושלים,@19860620) and not בקשה_מטעם_התובע_או_היועמש(@גל,@שדה,@חיפה,@19860620)

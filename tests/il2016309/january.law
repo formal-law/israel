@@ -1,0 +1,14 @@
+# Written by tools/cases.py from january.facts. Change that file.
+סוג חוב = יתרה, סולק
+סוג מספר = 0
+סוג מקרה = אין
+סוג סכום = אין
+סוג צד = אין
+סוג תאריך = 20250101, 20241231
+
+# Old default, hypothetical maturity at the switch and a discharged liability
+כן חיוב_מכוח_הדין_הישן(יתרה)
+כן נותרה_יתרה_בתחילה(יתרה)
+לא נותרה_יתרה_בתחילה(סולק)
+כן יום_תחילת_תיקון_הריבית(20250101)
+כן נקבעה_תוספת_לפני_התיקון(יתרה,משולבת)
