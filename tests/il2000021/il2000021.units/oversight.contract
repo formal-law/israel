@@ -1,0 +1,2 @@
+define case1()
+  under "The order comes only after the repair period, and it stops dividends while in force" if not (אסור_לחלק(@דיבידנד,@20250430))

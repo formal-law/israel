@@ -1,0 +1,8 @@
+define case1()
+  under "The order comes only after the repair period, and it stops dividends while in force" if not (אסור_לחלק(@דיבידנד,@20250430))
+define case2()
+  under "The order comes only after the repair period, and it stops dividends while in force (2)" if across some record (אסור_לחלק(@דיבידנד,@20250501)) and across some record (not (אסור_לחלק(@דיבידנד,@20250501)))
+define case3()
+  under "The order comes only after the repair period, and it stops dividends while in force (3)" if אסור_לחלק(@דיבידנד,@20250501) or not יש_פגם_בניהול_או_במילוי_חובות(@הודעה)
+define case4()
+  under "The order comes only after the repair period, and it stops dividends while in force (4)" if not (אסור_לחלק(@דיבידנד,@20250601))

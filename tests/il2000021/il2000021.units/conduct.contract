@@ -1,0 +1,2 @@
+define case1()
+  under "Leasing from the owner town needs prior approval, dealing with a stranger town does not fall under the section" if across some record (עסקה_עם_רשות_בטלה(@שכירות_א)) and across some record (not (עסקה_עם_רשות_בטלה(@שכירות_א)))

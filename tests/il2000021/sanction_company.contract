@@ -1,0 +1,4 @@
+define case1()
+  under "A company pays each owner town's sum by its share" if הסכום_הקובע_לחברה(@מי_אזור,@2900000,@20250501)
+define case2()
+  under "A company pays each owner town's sum by its share (2)" if not (הסכום_הקובע_לחברה(@מי_אזור,@3500000,@20250501))

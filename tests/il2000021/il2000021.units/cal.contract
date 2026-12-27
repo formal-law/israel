@@ -1,0 +1,4 @@
+define case1()
+  under "Leap year and spreadsheet days agree" if אחרי_7_ימים(@20240228,@20240307)
+define case2()
+  under "Leap year and spreadsheet days agree (2)" if not (אחרי_7_ימים(@20240228,@20240306))

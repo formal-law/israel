@@ -1,0 +1,6 @@
+define case1()
+  under "Three straight absences require notice, one attended meeting breaks the run" if not (היעדרות_מחייבת_הודעה(@רות,@מעיין,@20250301))
+define case2()
+  under "Three straight absences require notice, one attended meeting breaks the run (2)" if היעדרות_מחייבת_הודעה(@רות,@מעיין,@20250401)
+define case3()
+  under "Three straight absences require notice, one attended meeting breaks the run (3)" if not (היעדרות_מחייבת_הודעה(@דן,@מעיין,@20250501))

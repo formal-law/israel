@@ -1,0 +1,2 @@
+define case1()
+  under "The order to serve another supplier waits until both suppliers were heard, and the appeal has thirty days" if חייבת_לשרת_ספק_אחר(@מעיין,@גפן,@20250310)

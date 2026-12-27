@@ -1,0 +1,3 @@
+book il2000021.units/sewerage-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000021.units/sewerage.law lexicon ../../../hereby/lexicons/he.txt
+record sewage_commissioner.law lexicon ../../../hereby/lexicons/he.txt

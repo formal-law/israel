@@ -1,0 +1,8 @@
+define case1()
+  under "Payments may be postponed for fourteen days, and the appointment lapses after six months unless extended" if התחייבות_נדחית(@שכר_קבלן,@20250315)
+define case2()
+  under "Payments may be postponed for fourteen days, and the appointment lapses after six months unless extended (2)" if not (התחייבות_נדחית(@שכר_קבלן,@20250316))
+define case3()
+  under "Payments may be postponed for fourteen days, and the appointment lapses after six months unless extended (3)" if אין_לתת_צו_פירוק(@מעיין,@20250901)
+define case4()
+  under "Payments may be postponed for fourteen days, and the appointment lapses after six months unless extended (4)" if not (אין_לתת_צו_פירוק(@מעיין,@20250902))

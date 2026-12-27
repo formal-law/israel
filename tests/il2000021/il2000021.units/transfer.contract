@@ -1,0 +1,2 @@
+define case1()
+  under "A worker moves only when the representative union signed, and not before the company starts" if not (עבר_לשירות(@רות,@אלון,@מי_אלון,@20250131))

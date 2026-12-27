@@ -1,0 +1,2 @@
+define case1()
+  under "Two councils found a company, but one mayor only approves later" if not (החלטה_מוסמכת_לייסד(@ייסוד,@20250131))

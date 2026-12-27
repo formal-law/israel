@@ -1,0 +1,6 @@
+define case1()
+  under "The auditor of an owner town may not serve, the auditor of another town may" if פסול_לכהן_כדירקטור(@מועמדות_עדי,@מעיין,@20250101)
+define case2()
+  under "The auditor of an owner town may not serve, the auditor of another town may (2)" if across some record (פסול_לכהן_כדירקטור(@מועמדות_יעל,@מעיין,@20250101)) and across some record (not (פסול_לכהן_כדירקטור(@מועמדות_יעל,@מעיין,@20250101)))
+define case3()
+  under "The auditor of an owner town may not serve, the auditor of another town may (3)" if not (פסול_לכהן_כדירקטור(@מועמדות_יעל,@מעיין,@20250101) and not ניגוד_מעיסוק_אחר(@יעל,@מעיין))

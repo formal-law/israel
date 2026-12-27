@@ -1,0 +1,4 @@
+define case1()
+  under "A decision counts only if the office holder was serving that day" if not (אושר(@ממונה,@החלטה_א,@20250301))
+define case2()
+  under "A decision counts only if the office holder was serving that day (2)" if אושר(@ממונה,@החלטה_ב,@20250301)

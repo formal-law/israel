@@ -1,0 +1,2 @@
+define case1()
+  under "Silence of fourteen days counts as consent for one parcel, an objection keeps the other closed until the permission" if not (מותרת_כניסה(@צינור_א,@20250315))

@@ -1,0 +1,8 @@
+define case1()
+  under "Leverage and coverage decide each company by its own figures, and a missing figure leaves only that company open" if תנאי_הפטור_מתקיימים(@בקשה_א,@20260801)
+define case2()
+  under "Leverage and coverage decide each company by its own figures, and a missing figure leaves only that company open (2)" if not (תנאי_הפטור_מתקיימים(@בקשה_ב,@20260801))
+define case3()
+  under "Leverage and coverage decide each company by its own figures, and a missing figure leaves only that company open (3)" if across some record (תנאי_הפטור_מתקיימים(@בקשה_ג,@20260801)) and across some record (not (תנאי_הפטור_מתקיימים(@בקשה_ג,@20260801)))
+define case4()
+  under "Leverage and coverage decide each company by its own figures, and a missing figure leaves only that company open (4)" if עומדת_בתוספת(@בקשה_ג) or not עומדת_בתוספת_לפי_נתונים_שיושלמו(@בקשה_ג)

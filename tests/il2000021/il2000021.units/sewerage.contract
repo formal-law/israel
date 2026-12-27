@@ -1,0 +1,2 @@
+define case1()
+  under "Once a separate sewage commissioner serves, only that person approves a sewage company matter" if חל_יום_המעבר(@קולחי_דרום,@ברוש,@20250801)

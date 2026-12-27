@@ -1,0 +1,2 @@
+define case1()
+  under "The annual report is due on 30 April, the interim report on 30 August" if not (דוח_באיחור(@שנתי_24,@20250430))

@@ -1,0 +1,2 @@
+define case1()
+  under "A notice left unanswered becomes the demand after forty-five days, a timely answer prevents that" if across some record (יום_הדרישה(@הפרה_א,@20250415)) and across some record (not (יום_הדרישה(@הפרה_א,@20250415)))

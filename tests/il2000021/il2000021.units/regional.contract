@@ -1,0 +1,2 @@
+define case1()
+  under "Four stages for a town without a company, and the notice of one stage does not finish another" if חייבת_לבצע_שלב(@גפן,@חישוב_ומסמכים,@20260921)

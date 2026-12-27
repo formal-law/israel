@@ -1,0 +1,2 @@
+define case1()
+  under "Silence for two weeks makes the town special, exactly 120 percent does not meet the test" if not (תנאי_רשות_מיוחדת(@אלון))

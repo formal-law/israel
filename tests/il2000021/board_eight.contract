@@ -1,0 +1,4 @@
+define case1()
+  under "Eight directors, three of them outside directors, do not satisfy the draft reading, and a fourth outside director would" if פגם_בהרכב_הדירקטוריון(@מעיין,@20250301)
+define case2()
+  under "Eight directors, three of them outside directors, do not satisfy the draft reading, and a fourth outside director would (2)" if not (פגם_בהרכב_הדירקטוריון(@מעיין,@20250401))

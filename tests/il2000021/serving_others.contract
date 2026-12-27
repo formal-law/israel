@@ -1,0 +1,8 @@
+define case1()
+  under "The order to serve another supplier waits until both suppliers were heard, and the appeal has thirty days" if חייבת_לשרת_ספק_אחר(@מעיין,@גפן,@20250310)
+define case2()
+  under "The order to serve another supplier waits until both suppliers were heard, and the appeal has thirty days (2)" if not (חייבת_לשרת_ספק_אחר(@מעיין,@דקל,@20250310))
+define case3()
+  under "The order to serve another supplier waits until both suppliers were heard, and the appeal has thirty days (3)" if ערר_על_הוראת_שירות_במועד(@ערר_במועד,@הוראה)
+define case4()
+  under "The order to serve another supplier waits until both suppliers were heard, and the appeal has thirty days (4)" if not (ערר_על_הוראת_שירות_במועד(@ערר_מאוחר,@הוראה))

@@ -1,0 +1,2 @@
+define case1()
+  under "Holding ten percent without approval is unlawful, and votes cast with it are void, until the approval" if חייב_למכור_החזקה(@רות,@חלק_רות,@20250301)

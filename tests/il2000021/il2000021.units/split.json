@@ -1,0 +1,167 @@
+{
+  "parts": [
+    "cal",
+    "base",
+    "founding",
+    "regional",
+    "transfer",
+    "sewerage",
+    "licence",
+    "conduct",
+    "services",
+    "land",
+    "reports",
+    "governance",
+    "control",
+    "tariffs",
+    "oversight",
+    "offences",
+    "sanctions",
+    "final"
+  ],
+  "assemblies": {
+    "cal": {
+      "books": [
+        "cal.law"
+      ],
+      "record": "cal.cases.law",
+      "contract": "cal.contract"
+    },
+    "base": {
+      "books": [
+        "base-deps.law",
+        "base.law"
+      ],
+      "record": "base.cases.law",
+      "contract": "base.contract"
+    },
+    "founding": {
+      "books": [
+        "founding-deps.law",
+        "founding.law"
+      ],
+      "record": "founding.cases.law",
+      "contract": "founding.contract"
+    },
+    "regional": {
+      "books": [
+        "regional-deps.law",
+        "regional.law"
+      ],
+      "record": "regional.cases.law",
+      "contract": "regional.contract"
+    },
+    "transfer": {
+      "books": [
+        "transfer-deps.law",
+        "transfer.law"
+      ],
+      "record": "transfer.cases.law",
+      "contract": "transfer.contract"
+    },
+    "sewerage": {
+      "books": [
+        "sewerage-deps.law",
+        "sewerage.law"
+      ],
+      "record": "sewerage.cases.law",
+      "contract": "sewerage.contract"
+    },
+    "licence": {
+      "books": [
+        "licence-deps.law",
+        "licence.law"
+      ],
+      "record": "licence.cases.law",
+      "contract": "licence.contract"
+    },
+    "conduct": {
+      "books": [
+        "conduct-deps.law",
+        "conduct.law"
+      ],
+      "record": "conduct.cases.law",
+      "contract": "conduct.contract"
+    },
+    "services": {
+      "books": [
+        "services-deps.law",
+        "services.law"
+      ],
+      "record": "services.cases.law",
+      "contract": "services.contract"
+    },
+    "land": {
+      "books": [
+        "land-deps.law",
+        "land.law"
+      ],
+      "record": "land.cases.law",
+      "contract": "land.contract"
+    },
+    "reports": {
+      "books": [
+        "reports-deps.law",
+        "reports.law"
+      ],
+      "record": "reports.cases.law",
+      "contract": "reports.contract"
+    },
+    "governance": {
+      "books": [
+        "governance-deps.law",
+        "governance.law"
+      ],
+      "record": "governance.cases.law",
+      "contract": "governance.contract"
+    },
+    "control": {
+      "books": [
+        "control-deps.law",
+        "control.law"
+      ],
+      "record": "control.cases.law",
+      "contract": "control.contract"
+    },
+    "tariffs": {
+      "books": [
+        "tariffs-deps.law",
+        "tariffs.law"
+      ],
+      "record": "tariffs.cases.law",
+      "contract": "tariffs.contract"
+    },
+    "oversight": {
+      "books": [
+        "oversight-deps.law",
+        "oversight.law"
+      ],
+      "record": "oversight.cases.law",
+      "contract": "oversight.contract"
+    },
+    "offences": {
+      "books": [
+        "offences-deps.law",
+        "offences.law"
+      ],
+      "record": "offences.cases.law",
+      "contract": "offences.contract"
+    },
+    "sanctions": {
+      "books": [
+        "sanctions-deps.law",
+        "sanctions.law"
+      ],
+      "record": "sanctions.cases.law",
+      "contract": "sanctions.contract"
+    },
+    "final": {
+      "books": [
+        "final-deps.law",
+        "final.law"
+      ],
+      "record": "final.cases.law",
+      "contract": "final.contract"
+    }
+  }
+}

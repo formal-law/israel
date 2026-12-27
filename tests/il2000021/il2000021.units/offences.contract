@@ -1,0 +1,2 @@
+define case1()
+  under "The manager is presumed at fault, a director who had left is not" if כפל_קנס(@מעשה,@מעיין)
