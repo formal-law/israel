@@ -1,0 +1,6 @@
+define case1()
+  under "The same officer marks one note too late" if מכרעת(@אלף,@בית) and not מכרעת(@אלף,@גימל)
+define case2()
+  under "The same officer marks one note too late (2)" if זיהוי_מספיק(@בית) and not זיהוי_מספיק(@גימל)
+define case3()
+  under "The same officer marks one note too late (3)" if הוכחה_מכרעת_לשטר_המזוהה(@אלף,@בית)

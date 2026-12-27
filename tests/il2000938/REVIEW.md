@@ -1,79 +1,33 @@
-Current first reading. [Pinned consolidation](https://he.wikisource.org/w/index.php?oldid=3019939), CC BY-SA 4.0. [Official source](https://fs.knesset.gov.il/25/law/25_lsr_3021153.pdf) and [printed issue](https://olaw.org.il/laws/law-3078.pdf).
-Gazette pages checked: ספר החוקים 3078, עמ׳ 634 and pp. 635–636 §4 and boundary §5, official browser PDF plus printed archive, cover and rendered pages. Passed 2023-07-30, published 2023-08-02. No linked correction found. Earlier history outstanding.
+# Animal Diseases Ordinance
 
-The three changes to §23(א1) cover night and role rates, the §213(a) cost link and VAT. §5 governs Food Law §214 only. The mirror is rolled back to the edition date below. The corrected schedule uses the printed pairings documented below. Treat legal classification as external, never infer from English. Earlier LawTypeID 6002 LawID 2002289 binding 48615, 1985-04-08 issue 1141 p.84 and intervening amendments await historical reconstruction.
+First approximation by a language model with author checks only. No lawyer reviewed it. At `1a55bdb5` refrigerator safety informed distinguishing knowledge from later performance. Military rescue informed matching role, incident and recipient. Both examples had two clean model readings without legal review.
 
-[Amendment 6](https://fs.knesset.gov.il/19/law/19_lsr_301576.pdf) issue 2412 p.36 §§9–10 explains the parallel versions of §§16(d),16ב,17(c). Retain both subject to commencement after seven months with the first regulations or subsequent approved postponements of at most six months each. Evidence of operative date remains open. Protect earlier lawful municipal charges. A case represents one action at one time, including role, affected animal, approvals, circumstances and applicable version. Schedules, external regulations, valuations, individual orders, medical judgments and incorporated standards need evidence. Rules address principal powers and consequences, leaving detailed methods, valuation arithmetic, ancillary directions and individual regulatory topics in text.
+[Consolidation, CC BY-SA 4.0](https://he.wikisource.org/w/index.php?oldid=3019939) with [SH 3078 §4, pp. 635–36](https://fs.knesset.gov.il/25/law/25_lsr_3021153.pdf) and [printed issue](https://olaw.org.il/laws/law-3078.pdf). Passed 30 July 2023, published 2 August. §5 concerns Food Law §214. No linked correction found. Earlier history from issue 1141 p. 84 of 8 April 1985, law 2002289 binding 48615, is incomplete.
 
-Expected before rules: eligible plant and same-instrument ministerial consent and Health approval allow differentiation, unlike another instrument or absent approval. Missing approval stays open. VAT follows payable supervision fee. Expiry at ten elapsed days, earlier annulment defeats effect. Exactly half a fine may be awarded to the causal informer, excess fails. A requested witness defeats ordinary report admissibility.
+## Editions
 
-The original 11 checks passed. Temporary change from ע < 10 to ע <= 10 failed expiry().
+[KT 7081, pp. 672–76](https://olaw.org.il/takanot/takanot-7081.pdf) resolves merged rows in groups 1 and 5 and a duplicate in group 3. The earlier record identifies the schedule review as `inventory/run/schedules/2000938/REVIEW.md`. The August 2023 edition includes item 7 through KT 10335 p. 4094. The four editions have 131, 132, 130 and 132 Schedule 2 pairs respectively. Dates below follow publication under Interpretation Ordinance §17.
 
-Edition 2023-08-02. 131 pairs in the Second Schedule. The printed [KT 7081](https://olaw.org.il/takanot/takanot-7081.pdf) pp. 672–676 resolves merged rows in groups 1 and 5 and a duplicate in group 3. No later instruction is applied in advance. Full predecessor review in israel/inventory/run/schedules/2000938/REVIEW.md.
+* [KT 10827, p. 126](https://olaw.org.il/takanot/takanot-10827.pdf) signed 10 October adds the item 7 entry on 17 October 2023.
+* [KT 11871, p. 1778](https://olaw.org.il/takanot/takanot-11871.pdf) signed 22 May replaces the narrower entries in items 4 and 6 with a general entry in item 1 on 29 May 2025. Its first item 6 quotation omits the Hebrew article. The parallel column and context identify the row.
+* [KT 12421, pp. 2193–94](https://olaw.org.il/takanot/takanot-12421.pdf) signed 18 May removes the joint entry in item 1 and adds entries in items 3 and 14 on 8 June 2026. [KT 12425, p. 2216](https://olaw.org.il/takanot/takanot-12425.pdf) of 14 June corrects page numbering only.
 
-This SH 3078 edition includes item 7 through KT 10335 p.4094, with no application of KT 10827, 11871 or 12421.
+## Scope and checks
 
-19 contract cases. The dated groups cover selected order rows only. Match evidence and action date must concern the same case. The broader §1 route remains independent. Tests also distinguish custody for land travel and express retroactive compensation caps from default publication.
+§§1–6 and schedules. Use one matter per occurrence and subject. Give the event date and all matching amended rows. Supply other listing evidence and the independent §1 classification separately. Neither schedule matching nor medical facts follow from an English label. The minister's amendments and the director's urgent ten-day orders are distinct. The older record tests elapsed days nine and ten, cancellation, both unknown dependencies and unchanged fees.
 
-## 2023-10-17-10827-0126
+In `notice.facts` a moment is YYYYMMDD plus a two-digit order within the day. Supply complete roles at each relevant moment, jurisdiction, receipt, independent knowledge and performance. The keeper record starts with the finding in custody or supervision. The local veterinarian may learn independently. An earlier delivery to someone who takes office later cannot discharge either notice on that basis. Each separate reportable occurrence gets its own record. The model tracks acts still outstanding, leaving promptness, communication content and continued compliance to findings.
 
-Current first reading. [Pinned consolidation](https://he.wikisource.org/w/index.php?oldid=3019939), CC BY-SA 4.0. [Official source](https://fs.knesset.gov.il/25/law/25_lsr_3021153.pdf) and [printed issue](https://olaw.org.il/laws/law-3078.pdf).
-Gazette pages checked: ספר החוקים 3078, עמ׳ 634 and pp. 635–636 §4 and boundary §5, official browser PDF plus printed archive, cover and rendered pages. Passed 2023-07-30, published 2023-08-02. No linked correction found. Earlier history outstanding.
+§§7–15. The draft classifies principal statutory powers, with factual grounds and prescribed actions supplied by the record. `demand.facts` tests a second inspection request, delivery, the continuing duty and the power before the deadline. Give the actual official capacity at each step. Detailed methods, subsidiary directions and discretionary assessments remain external.
 
-The three changes to §23(א1) cover night and role rates, the §213(a) cost link and VAT. §5 governs Food Law §214 only. The mirror is rolled back to the edition date below. The corrected schedule uses the printed pairings documented below. Treat legal classification as external, never infer from English. Earlier LawTypeID 6002 LawID 2002289 binding 48615, 1985-04-08 issue 1141 p.84 and intervening amendments await historical reconstruction.
+§§16–17. [Amendment 6, issue 2412 p. 36 §§9–10](https://fs.knesset.gov.il/19/law/19_lsr_301576.pdf) preserves alternative readings of §16(d), §16B and §17(c) pending evidence of commencement after seven months with initial regulations or approved postponements of at most six months each. Supply the applicable regime, eligibility, evidence of breach and valuation findings. A reasoned partial exception differs from ordinary payment. A cap can apply retrospectively but cannot be relied upon before publication. One cap notice per matter. Amount calculations, panel procedure, insurance offsets and later remedial conditions remain external.
 
-[Amendment 6](https://fs.knesset.gov.il/19/law/19_lsr_301576.pdf) issue 2412 p.36 §§9–10 explains the parallel versions of §§16(d),16ב,17(c). Retain both subject to commencement after seven months with the first regulations or subsequent approved postponements of at most six months each. Evidence of operative date remains open. Protect earlier lawful municipal charges. A case represents one action at one time, including role, affected animal, approvals, circumstances and applicable version. Schedules, external regulations, valuations, individual orders, medical judgments and incorporated standards need evidence. Rules address principal powers and consequences, leaving detailed methods, valuation arithmetic, ancillary directions and individual regulatory topics in text.
+§§18–24A. The powers to revise declarations depend on who issued them. `scope.facts` contrasts authorities and the surviving independent definition. The records supply declaration, local orders, consultations and approvals per instrument. Fee rules cover the municipal restriction from 7 November 2013, preserving prior lawful charges, supervision, night and role differentiation, the §213(a) link, costs and VAT. Separate checks cover immunity and marking. Detailed zone exceptions and incorporated regulatory standards require evidence.
 
-Expected before rules: eligible plant and same-instrument ministerial consent and Health approval allow differentiation, unlike another instrument or absent approval. Missing approval stays open. VAT follows payable supervision fee. Expiry at ten elapsed days, earlier annulment defeats effect. Exactly half a fine may be awarded to the causal informer, excess fails. A requested witness defeats ordinary report admissibility.
+§§25–34. The draft classifies detention, seizure, forfeiture, repeals, penalties, informer awards, admissibility, imports, presumptions, expenses, publication, saved directions and licences, and discretion on welfare. It leaves judicial orders, unmodelled procedures and individual costs to findings. For saved licences assume the assessment follows the start of the transition.
 
-The original 11 checks passed. Temporary change from ע < 10 to ע <= 10 failed expiry().
+## Questions for review
 
-Edition 2023-10-17. 132 pairs in the Second Schedule. The printed [KT 7081](https://olaw.org.il/takanot/takanot-7081.pdf) pp. 672–676 resolves merged rows in groups 1 and 5 and a duplicate in group 3. No later instruction is applied in advance. Full predecessor review in israel/inventory/run/schedules/2000938/REVIEW.md.
+§4. A keeper travelling on land reaches the nearest police officer. The draft keeps the local report outstanding unless the officer qualifies independently. Treating the travel clause as a substitute would remove that duty. See the first case in `notice.facts`. The question concerns this provision.
 
-Gazette pages checked: https://olaw.org.il/takanot/takanot-10827.pdf KT 10827 p.126 §1 rendered pages, items 7. Signed 2023-10-10, effective on publication 2023-10-17 under Interpretation Ordinance §17.
-
-20 contract cases. The dated groups cover selected order rows only. Match evidence and action date must concern the same case. The broader §1 route remains independent. Tests also distinguish custody for land travel and express retroactive compensation caps from default publication.
-
-## 2025-05-29-11871-1778
-
-Current first reading. [Pinned consolidation](https://he.wikisource.org/w/index.php?oldid=3019939), CC BY-SA 4.0. [Official source](https://fs.knesset.gov.il/25/law/25_lsr_3021153.pdf) and [printed issue](https://olaw.org.il/laws/law-3078.pdf).
-Gazette pages checked: ספר החוקים 3078, עמ׳ 634 and pp. 635–636 §4 and boundary §5, official browser PDF plus printed archive, cover and rendered pages. Passed 2023-07-30, published 2023-08-02. No linked correction found. Earlier history outstanding.
-
-The three changes to §23(א1) cover night and role rates, the §213(a) cost link and VAT. §5 governs Food Law §214 only. The mirror is rolled back to the edition date below. The corrected schedule uses the printed pairings documented below. Treat legal classification as external, never infer from English. Earlier LawTypeID 6002 LawID 2002289 binding 48615, 1985-04-08 issue 1141 p.84 and intervening amendments await historical reconstruction.
-
-[Amendment 6](https://fs.knesset.gov.il/19/law/19_lsr_301576.pdf) issue 2412 p.36 §§9–10 explains the parallel versions of §§16(d),16ב,17(c). Retain both subject to commencement after seven months with the first regulations or subsequent approved postponements of at most six months each. Evidence of operative date remains open. Protect earlier lawful municipal charges. A case represents one action at one time, including role, affected animal, approvals, circumstances and applicable version. Schedules, external regulations, valuations, individual orders, medical judgments and incorporated standards need evidence. Rules address principal powers and consequences, leaving detailed methods, valuation arithmetic, ancillary directions and individual regulatory topics in text.
-
-Expected before rules: eligible plant and same-instrument ministerial consent and Health approval allow differentiation, unlike another instrument or absent approval. Missing approval stays open. VAT follows payable supervision fee. Expiry at ten elapsed days, earlier annulment defeats effect. Exactly half a fine may be awarded to the causal informer, excess fails. A requested witness defeats ordinary report admissibility.
-
-The original 11 checks passed. Temporary change from ע < 10 to ע <= 10 failed expiry().
-
-Edition 2025-05-29. 130 pairs in the Second Schedule. The printed [KT 7081](https://olaw.org.il/takanot/takanot-7081.pdf) pp. 672–676 resolves merged rows in groups 1 and 5 and a duplicate in group 3. No later instruction is applied in advance. Full predecessor review in israel/inventory/run/schedules/2000938/REVIEW.md.
-
-Gazette pages checked: https://olaw.org.il/takanot/takanot-10827.pdf KT 10827 p.126 §1 rendered pages, items 7. Signed 2023-10-10, effective on publication 2023-10-17 under Interpretation Ordinance §17.
-Gazette pages checked: https://olaw.org.il/takanot/takanot-11871.pdf KT 11871 p.1778 §1 rendered pages, items 1, 4, 6. Signed 2025-05-22, effective on publication 2025-05-29 under Interpretation Ordinance §17.
-The first item 6 row quoted in KT 11871 omits the article in the Hebrew of KT 7081. Its English column and context identify it uniquely.
-
-21 contract cases. The dated groups cover selected order rows only. Match evidence and action date must concern the same case. The broader §1 route remains independent. Tests also distinguish custody for land travel and express retroactive compensation caps from default publication.
-
-## 2026-06-08-12421-2193א
-
-Current first reading. [Pinned consolidation](https://he.wikisource.org/w/index.php?oldid=3019939), CC BY-SA 4.0. [Official source](https://fs.knesset.gov.il/25/law/25_lsr_3021153.pdf) and [printed issue](https://olaw.org.il/laws/law-3078.pdf).
-Gazette pages checked: ספר החוקים 3078, עמ׳ 634 and pp. 635–636 §4 and boundary §5, official browser PDF plus printed archive, cover and rendered pages. Passed 2023-07-30, published 2023-08-02. No linked correction found. Earlier history outstanding.
-
-The three changes to §23(א1) cover night and role rates, the §213(a) cost link and VAT. §5 governs Food Law §214 only. The mirror is rolled back to the edition date below. The corrected schedule uses the printed pairings documented below. Treat legal classification as external, never infer from English. Earlier LawTypeID 6002 LawID 2002289 binding 48615, 1985-04-08 issue 1141 p.84 and intervening amendments await historical reconstruction.
-
-[Amendment 6](https://fs.knesset.gov.il/19/law/19_lsr_301576.pdf) issue 2412 p.36 §§9–10 explains the parallel versions of §§16(d),16ב,17(c). Retain both subject to commencement after seven months with the first regulations or subsequent approved postponements of at most six months each. Evidence of operative date remains open. Protect earlier lawful municipal charges. A case represents one action at one time, including role, affected animal, approvals, circumstances and applicable version. Schedules, external regulations, valuations, individual orders, medical judgments and incorporated standards need evidence. Rules address principal powers and consequences, leaving detailed methods, valuation arithmetic, ancillary directions and individual regulatory topics in text.
-
-Expected before rules: eligible plant and same-instrument ministerial consent and Health approval allow differentiation, unlike another instrument or absent approval. Missing approval stays open. VAT follows payable supervision fee. Expiry at ten elapsed days, earlier annulment defeats effect. Exactly half a fine may be awarded to the causal informer, excess fails. A requested witness defeats ordinary report admissibility.
-
-The original 11 checks passed. Temporary change from ע < 10 to ע <= 10 failed expiry().
-
-Edition 2026-06-08. 132 pairs in the Second Schedule. The printed [KT 7081](https://olaw.org.il/takanot/takanot-7081.pdf) pp. 672–676 resolves merged rows in groups 1 and 5 and a duplicate in group 3. No later instruction is applied in advance. Full predecessor review in israel/inventory/run/schedules/2000938/REVIEW.md.
-
-Gazette pages checked: https://olaw.org.il/takanot/takanot-10827.pdf KT 10827 p.126 §1 rendered pages, items 7. Signed 2023-10-10, effective on publication 2023-10-17 under Interpretation Ordinance §17.
-Gazette pages checked: https://olaw.org.il/takanot/takanot-11871.pdf KT 11871 p.1778 §1 rendered pages, items 1, 4, 6. Signed 2025-05-22, effective on publication 2025-05-29 under Interpretation Ordinance §17.
-Gazette pages checked: https://olaw.org.il/takanot/takanot-12421.pdf KT 12421 p.2193א–2194א §1 rendered pages, items 1, 3, 14. Signed 2026-05-18, effective on publication 2026-06-08 under Interpretation Ordinance §17.
-The first item 6 row quoted in KT 11871 omits the article in the Hebrew of KT 7081. Its English column and context identify it uniquely.
-[KT 12425](https://olaw.org.il/takanot/takanot-12425.pdf) p.2216, June 14, corrects page numbering only. A one-day extension of the superseded item 1 row failed split().
-
-22 contract cases. The dated groups cover selected order rows only. Match evidence and action date must concern the same case. The broader §1 route remains independent. Tests also distinguish custody for land travel and express retroactive compensation caps from default publication.
+§5. A veterinarian learns of an occurrence before receiving the keeper's formal report. The draft starts the immediate duty at independent knowledge. Waiting for formal delivery would leave a gap in `notice.facts`. Distinguishing awareness from prescribed service may transfer to other statutes.

@@ -1,7 +1,13 @@
+# Written by tools/cases.py from 2023-08-02-3078-0634.facts. Change that file.
 סוג אדם = שר, ראש
+סוג דרישה = אין
 סוג עניין = לילה, אחר, חסר
 סוג ערך = 9, 10, 50, 51
-סוג תאריך = 20120118, 20120119, 20131106, 20131107, 20230101, 20230102, 20230801, 20230802
+סוג רגע = 0
+סוג רשות = אין
+סוג תאריך = 20120118, 20120119, 20131106, 20131107, 20230101, 20230102, 20230801, 20230802, 20260607, 20260608
+
+# old
 כן שר_חקלאות(שר)
 כן תחילת_תיקון_שש_סעיף_תשע(לילה)
 לא תחילת_תיקון_שש_סעיף_תשע(אחר)
@@ -69,3 +75,45 @@
 כן מועד_נקוב_בהודעה(לילה,20230102)
 כן הודעת_שר_על_תקרה_למין(אחר,20230802)
 לא נקבע_מועד_אחר(אחר)
+
+# committee
+
+# cancel
+
+# role
+
+# other
+
+# missing
+
+# vat
+
+# expiry
+
+# reward
+
+# witness
+
+# transition
+
+# listed
+
+# alternative
+
+# open
+
+# replacement
+
+# newrow
+
+# traveler
+
+# retroactive
+
+# published
+
+# 16 retroactive start does not supply prior publication
+
+# 23 date of the VAT addition
+
+# 23 fee power remains independent of schedule changes

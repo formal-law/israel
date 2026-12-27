@@ -1,0 +1,6 @@
+define case1()
+  under "14 two inspection demands concern the same item" if נותר_למסור_לביקורת(@ראשונה,@אביב,@2025052801) and נותר_למסור_לביקורת(@ראשונה,@אביב,@2025052802) and not נותר_למסור_לביקורת(@ראשונה,@אביב,@2025052803)
+define case2()
+  under "15 authority while the first request is pending" if רשאי_לבצע_לפי_דרישה(@ראשונה,@גל,@2025052802) and not רשאי_לבצע_לפי_דרישה(@ראשונה,@גל,@2025052803)
+define case3()
+  under "14 an earlier response does not satisfy the second request" if not איחר_לביקורת(@ראשונה,@אביב,@2025052903) and נותר_למסור_לביקורת(@נוספת,@אביב,@2025052902) and איחר_לביקורת(@נוספת,@אביב,@2025052903)
