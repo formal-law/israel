@@ -1,0 +1,5 @@
+book il2000568.units/calendar.law lexicon ../../../hereby/lexicons/he.txt
+book il2000568.units/base.law lexicon ../../../hereby/lexicons/he.txt
+book il2000568.units/investigate-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000568.units/investigate.law lexicon ../../../hereby/lexicons/he.txt
+record postponement.law lexicon ../../../hereby/lexicons/he.txt
