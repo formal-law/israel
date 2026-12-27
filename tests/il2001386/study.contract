@@ -1,0 +1,8 @@
+define case1()
+  under "The 300th first extension qualifies. A new application needs its own head affidavit" if חידוש(@גל,@דן,@מרכז,@ראשון,@תשפו) and not דחייה_ראשונה(@גל,@דן,@מרכז,@ראשון)
+define case2()
+  under "The 300th first extension qualifies. A new application needs its own head affidavit (2)" if סמכות_דחייה(@גל,@דן,@מרכז,@ראשון) and not סמכות_דחייה(@גל,@דן,@מרכז,@שני)
+define case3()
+  under "A different first extension is ranked 301. The order cannot bypass the quota" if תנאי_דחייה(@גל,@דן,@מרכז,@שלישי) and not סמכות_דחייה(@גל,@דן,@מרכז,@שלישי)
+define case4()
+  under "A different authorization for the same inspector cannot supply coverage for this action" if זיהוי_בישיבה(@דן,@גל,@מרכז,@מינוי,@בדיקה) and not זיהוי_בישיבה(@דן,@גל,@מרכז,@מינוי,@בדיקה_אחרת) and not כניסת_מפקח(@דן,@מינוי,@מרכז,@בדיקה)

@@ -1,0 +1,8 @@
+define case1()
+  under "A condition ceases after two years but during the longer call period. The later notice matters" if פטור_לפי_הידוע_אז(@תמר,@הצהרה,@2024040199) and פטור_לפי_הידוע_אז(@תמר,@הצהרה,@2026080200) and not פטור_לפי_הידוע_אז(@תמר,@הצהרה,@2026080300)
+define case2()
+  under "A condition ceases after two years but during the longer call period. The later notice matters (2)" if הודעה_מיידית(@תמר,@הצהרה,@2026080100) and הודעה_מיידית(@תמר,@הצהרה,@2026080200) and not הודעה_מיידית(@תמר,@הצהרה,@2026080300)
+define case3()
+  under "A condition ceases after two years but during the longer call period. The later notice matters (3)" if בטל_מעיקרו(@תמר,@הצהרה) and לא_יימנה_לקריאה(@תמר,@הצהרה,@2026080200) and not לא_יימנה_לקריאה(@תמר,@הצהרה,@2026080300)
+define case4()
+  under "Ordinary reconsideration excludes this exemption and requires an actual cancellation" if not סמכות_ביטול_בעיון(@תמר,@דת) and סמכות_ביטול_בעיון(@תמר,@דחייה) and not ביטול_למפרע(@תמר,@דחייה)

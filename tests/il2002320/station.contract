@@ -1,0 +1,8 @@
+define case1()
+  under "The station radius allows declaration before approval" if סמכות_הכרזה_לתחבורה(@דרום)
+define case2()
+  under "The station radius allows declaration before approval (2)" if not (סמכות_הכרזה_לתחבורה(@צפון))
+define case3()
+  under "The station radius allows declaration before approval (3)" if מניעה_תחבורתית(@דרום) and not עמידה_בתכנון_ובעדיפות(@דרום)
+define case4()
+  under "The station radius allows declaration before approval (4)" if סוג_מתחם(@מערב) and not המלצה_לדיור(@מערב)
