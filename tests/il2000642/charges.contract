@@ -1,0 +1,4 @@
+define case1()
+  under "Payment and production of material are separate responses" if דחיית_חסר(@תמר,@תיק,@2) and not דחיית_חסר(@תמר,@תיק,@3)
+define case2()
+  under "Payment and production of material are separate responses (2)" if מחיקה(@תמר,@תיק,@3) and not מחיקה(@תמר,@תיק,@2) and not מחיקה(@תמר,@תיק,@4)

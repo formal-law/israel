@@ -1,0 +1,6 @@
+define case1()
+  under "Convictions are specific to person, offence and time" if שנה_או_עשרים_וחמישה_אלף(@דן,@ראשון) and not שנתיים_או_שלושים_אלף(@דן,@ראשון)
+define case2()
+  under "Convictions are specific to person, offence and time (2)" if שנתיים_או_שלושים_אלף(@דן,@שני)
+define case3()
+  under "Convictions are specific to person, offence and time (3)" if שישה_או_חמישה_עשר_אלף(@דן,@שלישי) and not שנה_או_חמישה_עשר_אלף(@דן,@שלישי)

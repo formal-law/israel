@@ -1,0 +1,6 @@
+define case1()
+  under "The court stay alone changes valuation" if שערוך(@אבי,@ישן,@2024030100,@2024030103) and not גבייה_לפי_פקודת_המסים(@אבי,@ישן,@2024030103)
+define case2()
+  under "The court stay alone changes valuation (2)" if שערוך(@אבי,@ישן,@2024030105,@2024030105) and not שערוך(@אבי,@ישן,@2024030100,@2024030105)
+define case3()
+  under "The court stay alone changes valuation (3)" if תוספת_בחלקי_חמישים(@אבי,@חוזר,@27) and not בתוך_שנתיים(@2024022999,@2026022850) and not בתוך_שנתיים(@2024022900,@2026022850)

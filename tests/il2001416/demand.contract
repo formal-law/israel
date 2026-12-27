@@ -1,0 +1,8 @@
+define case1()
+  under "The appeal alone does not stay payment" if ערעור_במועד(@אבי,@ראשונה,@2024123199) and not ערעור_במועד(@אבי,@ראשונה,@2025010100)
+define case2()
+  under "The appeal alone does not stay payment (2)" if גבייה_לפי_פקודת_המסים(@אבי,@ראשונה,@2024123102) and not פיגור(@אבי,@ראשונה,@2024123199)
+define case3()
+  under "The appeal alone does not stay payment (3)" if ריבית_שקלית_ודמי_פיגורים(@אבי,@ראשונה,@2025010100) and not ריבית_שקלית_ודמי_פיגורים(@אבי,@ראשונה,@2025010102)
+define case4()
+  under "The appeal alone does not stay payment (4)" if שערוך(@אבי,@ראשונה,@2024113003,@2025010100) and not שערוך(@אבי,@ראשונה,@2024120199,@2025010100)

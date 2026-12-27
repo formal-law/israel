@@ -1,0 +1,6 @@
+define case1()
+  under "Matched fee and missing surcharge through a shorter final month" if פקיעה_מחמת_אגרה(@ראשונה,@1) and not פקיעה_מחמת_אגרה(@ראשונה,@2)
+define case2()
+  under "Matched fee and missing surcharge through a shorter final month (2)" if כאילו_שולם_במועד(@ראשונה,@3) and not כאילו_שולם_במועד(@שנייה,@3)
+define case3()
+  under "Matched fee and missing surcharge through a shorter final month (3)" if פרסום_פקיעה(@שנייה,@3) and not פרסום_פקיעה(@שנייה,@2) and not פרסום_פקיעה(@ראשונה,@3)

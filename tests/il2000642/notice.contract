@@ -1,0 +1,4 @@
+define case1()
+  under "Employer silence, two state recipients and foreign filing" if קניין_מעביד(@גן,@דן,@2) and not קניין_מעביד(@גן,@דן,@3)
+define case2()
+  under "Employer silence, two state recipients and foreign filing (2)" if הגשה_בחוץ(@גן,@3) and not הגשה_בחוץ(@גן,@2) and not הגשה_בחוץ(@גן,@4)

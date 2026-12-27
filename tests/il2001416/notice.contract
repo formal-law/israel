@@ -1,0 +1,8 @@
+define case1()
+  under "Appointment, written notice, receipt and opportunity to respond" if חובת_התראה(@פקיד,@אבי,@ראשונה,@2025020102) and חובת_התראה(@פקיד,@אבי,@ראשונה,@2025020200)
+define case2()
+  under "Appointment, written notice, receipt and opportunity to respond (2)" if not (חובת_התראה(@פקיד,@אבי,@שניה,@2025020102) or חובת_התראה(@פקיד,@אבי,@ראשונה,@2025020201))
+define case3()
+  under "Appointment, written notice, receipt and opportunity to respond (3)" if not (סמכות_לעיצום(@פקיד,@אבי,@ראשונה,@2025030499) or סמכות_לעיצום(@פקיד,@אבי,@ראשונה,@2025030502))
+define case4()
+  under "Appointment, written notice, receipt and opportunity to respond (4)" if כפל_מותר(@פקיד,@אבי,@ראשונה,@2025030500) and בסיס_העיצום(@ראשונה,@1,@2) and בסיס_העיצום(@שניה,@3,@1)
