@@ -1,0 +1,4 @@
+define case1()
+  under "A rehabilitation loan allows a hold until it is settled" if רשאי_לעכב_עד_שליש(@גיל,@ה1,@20260130)
+define case2()
+  under "A rehabilitation loan allows a hold until it is settled (2)" if not (רשאי_לעכב_עד_שליש(@גיל,@ה1,@20260131))

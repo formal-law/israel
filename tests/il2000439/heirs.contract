@@ -1,0 +1,8 @@
+define case1()
+  under "Heirs must return a State car from the death, and are late after sixty days unless extended" if חובת_יורש_להחזיר(@רות,@ר1,@20251115) and not איחור_בהחזרת_רכב(@רות,@ר1,@20260114)
+define case2()
+  under "Heirs must return a State car from the death, and are late after sixty days unless extended (2)" if איחור_בהחזרת_רכב(@רות,@ר1,@20260115)
+define case3()
+  under "A replacement car needs both the institute's finding and a leg impairment" if עילת_רכב_חלופי(@גיל,@20260301)
+define case4()
+  under "A replacement car needs both the institute's finding and a leg impairment (2)" if not (מימון_שכירות_או_מונית(@גיל,@20260301))

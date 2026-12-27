@@ -1,0 +1,8 @@
+define case1()
+  under "The committee beyond the letter of the law has power from 19 July 2026 and needs a lawful composition" if not (רשאית_לסייע(@ו1,@פ1,@20260718))
+define case2()
+  under "The committee beyond the letter of the law has power from 19 July 2026 and needs a lawful composition (2)" if רשאית_לסייע(@ו1,@פ1,@20260719)
+define case3()
+  under "The committee beyond the letter of the law has power from 19 July 2026 and needs a lawful composition (3)" if הרכב_כדין(@ו1,@פ1,@20260801)
+define case4()
+  under "Two of four additional members being State employees is less than the required share of two thirds" if not (הרכב_כדין(@ו1,@פ1,@20260901))

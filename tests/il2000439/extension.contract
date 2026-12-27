@@ -1,0 +1,4 @@
+define case1()
+  under "An extension moves the last day for that car alone" if not (איחור_בהחזרת_רכב(@דנה,@ר2,@20260301))
+define case2()
+  under "An extension moves the last day for that car alone (2)" if איחור_בהחזרת_רכב(@דנה,@ר2,@20260302)

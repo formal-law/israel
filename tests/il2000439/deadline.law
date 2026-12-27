@@ -1,0 +1,20 @@
+# Written by tools/cases.py from deadline.facts. Change that file.
+סוג אדם = אין
+סוג אחוז = 0
+סוג ועדה = ו1, ו2
+סוג ליקוי = אין
+סוג מידע = אין
+סוג פגימה = אין
+סוג פנייה = פ1
+סוג קביעה = אין
+סוג שנה = 2026, 2027
+סוג תאריך = 20261115, 20270215, 20270216, 20261201, 20260718, 20261130
+
+# Three months run from receipt of all the documents, across the New Year
+כן ועדה_מסוג(ו1,ועדה_לפנים_משורת_הדין)
+כן הוועדה_דנה(ו1,פ1)
+כן התקבלו_כל_המסמכים(פ1,20261115)
+
+# The former advisory committee goes on until the regulations start
+כן ועדה_מייעצת_ערב_התיקון(ו2)
+כן תקנות_הוועדה_נכנסו_לתוקף(20261201)

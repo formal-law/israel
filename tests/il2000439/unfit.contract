@@ -1,0 +1,4 @@
+define case1()
+  under "A home that does not fit is a ground only on the open finding" if across some record (זכאי_לשכר_דירה(@ב4,@20260131)) and across some record (not (זכאי_לשכר_דירה(@ב4,@20260131)))
+define case2()
+  under "A home that does not fit is a ground only on the open finding (2)" if זכאי_לשכר_דירה(@ב4,@20260131) or not הדירה_אינה_מתאימה_לנכותו(@דנה,@ד3)

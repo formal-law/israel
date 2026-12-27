@@ -1,0 +1,4 @@
+define case1()
+  under "The fourth child lifts the level from the day of the birth" if רמת_הסיוע_ברכב(@אבי,@רמה1,@20260228) and רמת_הסיוע_ברכב(@אבי,@רמה2א,@20260301)
+define case2()
+  under "A blind person moves from level 5 to level 4 with a guide dog, and back when it is gone" if רמת_הסיוע_ברכב(@בני,@רמה4,@20260228) and רמת_הסיוע_ברכב(@בני,@רמה5,@20260301)

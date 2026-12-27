@@ -1,0 +1,140 @@
+{
+  "parts": [
+    "calendar",
+    "status",
+    "family",
+    "pay",
+    "housing",
+    "housing2",
+    "mobility",
+    "vehicle",
+    "vehicle2",
+    "boards",
+    "payments",
+    "survivors",
+    "procedure",
+    "general",
+    "rules48"
+  ],
+  "assemblies": {
+    "calendar": {
+      "books": [
+        "calendar.law"
+      ],
+      "record": "calendar.cases.law",
+      "contract": "calendar.contract"
+    },
+    "status": {
+      "books": [
+        "status-deps.law",
+        "status.law"
+      ],
+      "record": "status.cases.law",
+      "contract": "status.contract"
+    },
+    "family": {
+      "books": [
+        "family-deps.law",
+        "family.law"
+      ],
+      "record": "family.cases.law",
+      "contract": "family.contract"
+    },
+    "pay": {
+      "books": [
+        "pay-deps.law",
+        "pay.law"
+      ],
+      "record": "pay.cases.law",
+      "contract": "pay.contract"
+    },
+    "housing": {
+      "books": [
+        "housing-deps.law",
+        "housing.law"
+      ],
+      "record": "housing.cases.law",
+      "contract": "housing.contract"
+    },
+    "housing2": {
+      "books": [
+        "housing2-deps.law",
+        "housing2.law"
+      ],
+      "record": "housing2.cases.law",
+      "contract": "housing2.contract"
+    },
+    "mobility": {
+      "books": [
+        "mobility-deps.law",
+        "mobility.law"
+      ],
+      "record": "mobility.cases.law",
+      "contract": "mobility.contract"
+    },
+    "vehicle": {
+      "books": [
+        "vehicle-deps.law",
+        "vehicle.law"
+      ],
+      "record": "vehicle.cases.law",
+      "contract": "vehicle.contract"
+    },
+    "vehicle2": {
+      "books": [
+        "vehicle2-deps.law",
+        "vehicle2.law"
+      ],
+      "record": "vehicle2.cases.law",
+      "contract": "vehicle2.contract"
+    },
+    "boards": {
+      "books": [
+        "boards-deps.law",
+        "boards.law"
+      ],
+      "record": "boards.cases.law",
+      "contract": "boards.contract"
+    },
+    "payments": {
+      "books": [
+        "payments-deps.law",
+        "payments.law"
+      ],
+      "record": "payments.cases.law",
+      "contract": "payments.contract"
+    },
+    "survivors": {
+      "books": [
+        "survivors-deps.law",
+        "survivors.law"
+      ],
+      "record": "survivors.cases.law",
+      "contract": "survivors.contract"
+    },
+    "procedure": {
+      "books": [
+        "procedure-deps.law",
+        "procedure.law"
+      ],
+      "record": "procedure.cases.law",
+      "contract": "procedure.contract"
+    },
+    "general": {
+      "books": [
+        "general-deps.law",
+        "general.law"
+      ],
+      "record": "general.cases.law",
+      "contract": "general.contract"
+    },
+    "rules48": {
+      "books": [
+        "rules48-deps.law",
+        "rules48.law"
+      ],
+      "record": "rules48.cases.law",
+      "contract": "rules48.contract"
+    }
+  }
+}

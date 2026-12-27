@@ -1,0 +1,8 @@
+define case1()
+  under "Three months run from receipt of all the documents, across the New Year" if חובת_החלטה(@ו1,@פ1,@20270215) and not איחור_בהחלטה(@ו1,@פ1,@20270215)
+define case2()
+  under "Three months run from receipt of all the documents, across the New Year (2)" if איחור_בהחלטה(@ו1,@פ1,@20270216)
+define case3()
+  under "The former advisory committee goes on until the regulations start" if not (מוסמכת_לפנים_משורת_הדין(@ו2,@20260718))
+define case4()
+  under "The former advisory committee goes on until the regulations start (2)" if מוסמכת_לפנים_משורת_הדין(@ו2,@20261130) and not מוסמכת_לפנים_משורת_הדין(@ו2,@20261201)
