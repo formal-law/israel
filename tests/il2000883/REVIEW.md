@@ -16,6 +16,8 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 - Closed facts are treated as false when absent. Complete the record before relying on a "no". Judgments such as reasonable suspicion, intent and reasonable cause are open and leave the answer open when absent.
 - One consignment, package or vessel is one item. Keep each file small.
 - Hours before arrival are whole hours. Working days are not derived: record the last working day of each count (`יום_אחרון`, `יום_עסקים_שלישי`).
+- A stay, prohibition or restriction holds until its end is recorded (`תם_עיכוב_התשלום`, `תם_עיכוב_הקנס`, `הוסר_האיסור`, `הוסרה_ההגבלה`). A sanction set aside on appeal is `בוטל_העיצום_בערעור`. A sum merely reduced on appeal is not covered.
+- After a warning, record a later day on which the breach went on (`נמשכה_לאחר_התראה`). `ימי_המשך` counts days only for the amount.
 - Record payment once with `שולם_מכס`, and zero duty as `סכום_המכס` 0: unpaid duty blocks release.
 - Duty amounts, tax differences, price additions and daily rates are measured outside these rules. Pounds, new shekels and fines fixed by section 61 of the Penal Law are not converted.
 - Record a tax difference of 0 when there is none. Percentages yield only whole amounts.
@@ -42,3 +44,9 @@ The content of regulations is not modelled.
 3. **Section 190(א).** Goods are seized on 31 January. Does the month end on 28 February or run into March? The draft ends it on 28 February. `seizure.facts` shows 28 February and 1 March.
 4. **Section 223ו(ב).** A second breach occurs within two years of the first, but before any sanction was imposed for the first. Is it a repeat? The draft requires the earlier sanction to exist on the day of the second breach. `administrative_repeat.facts` shows a sanction imposed in between.
 5. **Schedule row 5 and section 223ב(ח).** The section speaks of a warehouse licensee, while the row names a holder of means of control who transfers them. Who pays the 40,000? The draft sets the amount for whoever is recorded as the violator. `administrative_amounts.facts` shows the amount.
+6. **Section 223יד(א).** A breach goes on for ten days after a warning. Is the demand for the base sum plus the days, or for the days alone? The draft adds the days to the base sum.
+7. **Section 223יח(ג).** An indictment is filed after a sanction was imposed but before it was paid. Is the sanction still collected? The draft stops collection and keeps the sanction as an earlier one for a repeat. `sanction_bars.facts` shows both days.
+
+## Reading audit
+
+A second same-provider model read the law beside the rules without the engine and reported 12 mismatches, in sections 42–43, 57, 62, 112, 192, 203א, 212 with 231ד–231ה, 223ה–223ו, 223יד, 223טז and 223יח. All 12 are repaired, with regression situations in eight new facts files. Its arguable points on sections 47, 48, 50, 84, 104(ב), 200א(א)(1), 206(א), 223ב(ד) and 237 remain unchanged, and no lawyer reviewed any of this.

@@ -1,0 +1,6 @@
+define case1()
+  under "Goods imported after the order was lifted are not forfeited" if not (אסורים(@צעצועים,@יבוא,@20260401) or יבוא_באיסור(@צעצועים,@20260401))
+define case2()
+  under "Goods imported after the order was lifted are not forfeited (2)" if אסורים(@צעצועים,@יבוא,@20260106) and יבוא_באיסור(@בובות,@20260301)
+define case3()
+  under "The same for a restriction that was not met" if מפר_הגבלה(@תרופות,@יבוא,@20260106) and not מפר_הגבלה(@תרופות,@יבוא,@20260401)
