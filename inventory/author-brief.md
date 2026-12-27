@@ -32,6 +32,12 @@ old structure cannot carry the distinction. Do not polish wording.
    later rule read that definition. This was the commonest fault in the first blind readings.
    A status also ends. In every rule that names an office holder, employee, owner or member, test someone who left the
    day before. Rules on duties, offences and transitions often ask only whether the person ever held the office.
+   Some laws keep duties alive after the status ends (a revoked licensee with open obligations). Define "still subject"
+   once and use it in every such duty and sanction, never the bare "holds the licence". A restriction that can be
+   lifted needs an input for its end, like a suspension.
+   Follow-up acts are where drafts are loosest. An extension, review, cancellation or shorter postponement needs the
+   same office and place test as the first act, an input for its result or end, and an effect in every chapter that
+   relies on the first act.
 5. **Missing evidence decided silently.** Who, what and when are usually closed registers. Evaluations are open.
    A measured number is a **closed** input with `הנחה` at most one value per object and act, plus a separate **open**
    finding (“over the limit though unmeasured”) read only when no number is recorded. Another person's number
@@ -151,6 +157,7 @@ engine queries when a facts file would keep the answer. Batch commands. Fix all 
 JOBS=1 python3 -B tools/test.py --draft ID
 python3 -B tools/check_draft_reader.py ID
 python3 -B tools/audit_measurements.py ID
+python3 -B tools/audit_numbers.py ID        # numbers in the rules that the text does not explain: read each
 ```
 
 The reader check must list no lost section. Justify any remaining measurement flag in `REVIEW.md`.
