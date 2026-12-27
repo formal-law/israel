@@ -983,6 +983,30 @@ For later drafts, carry forward the following questions.
 - Did the right office take the step? Move the [conversion](../tests/il2000700/cutoff.facts) across the change of authority.
   Distinguish permission from the completed act.
 
+### New records on three previously sampled drafts
+
+Fresh Codex readers checked three Claude drafts at `e2a317e11`. They read the text, amendment material and
+rules without the tests, reviews or previous results. Other editors reproduced the disagreements and ran
+the same records after repair. This is a separate sample. It leaves the earlier comparison above intact.
+No lawyer reviewed the readings.
+
+| Draft | Runnable records | Rejected records | Questions | Initial differences | After repair |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| [Economic arrangements](../tests/il2000255/REVIEW.md) | 4 | 0 | 26 | 10 | 0 |
+| [Sports betting](../tests/il2000737/REVIEW.md) | 3 | 0 | 16 | 8 | 0 |
+| [Civil service appointments](../tests/il2001393/REVIEW.md) | 4 | 0 | 24 | 11 | 0 |
+| **Total** | **11** | **0** | **66** | **29** | **0** |
+
+* An appeal filed on 29 January used to trigger a [publication duty](../tests/il2000255/notice.facts)
+  on 21 January. Check the beginning as well as the end of the publication period. The draft uses
+  the same end for the original entry and subsequent updates. The competing view gives updates their own period.
+* A member attended four meetings and missed the fifth. Counting an arbitrary part of a year made
+  this [single absence](../tests/il2000737/removal.facts) sufficient for removal. The draft counts
+  the preceding twelve months. Review the choice between a rolling period and a fixed year separately.
+* A worker left and was hired again. A declaration in the first job could discharge a fresh duty
+  in the [second job](../tests/il2001393/renewals.facts). Similarly, payment of an earlier salary
+  debt could discharge a later one. Identify the employment period and the particular debt.
+
 ## Controls across amendment dates
 
 Blind samples on [economic policy](../tests/il2000337/REVIEW.md) and [tax set-off](../tests/il2001176/REVIEW.md)
