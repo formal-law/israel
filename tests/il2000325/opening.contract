@@ -1,0 +1,8 @@
+define case1()
+  under "Day thirteen falls short" if not (פתיחה_בארבע(@2026,@ראשון))
+define case2()
+  under "Day fourteen for another election" if פתיחה_בארבע(@2027,@ראשון)
+define case3()
+  under "The interval for a further election is unknown" if across some record (פתיחה_בארבע(@2028,@ראשון)) and across some record (not (פתיחה_בארבע(@2028,@ראשון)))
+define case4()
+  under "The interval for a further election is unknown (2)" if (פתיחה_בארבע(@2028,@ראשון) and חלפו_שבועיים_בהעדר_מדידה(@2028,@ראשון)) or (not פתיחה_בארבע(@2028,@ראשון) and not חלפו_שבועיים_בהעדר_מדידה(@2028,@ראשון))

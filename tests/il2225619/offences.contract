@@ -1,0 +1,6 @@
+define case1()
+  under "Statutory maxima for separate offences" if not (פשע_חמור(@אחת))
+define case2()
+  under "Statutory maxima for separate offences (2)" if פשע_חמור(@שניה)
+define case3()
+  under "Statutory maxima for separate offences (3)" if across some record (פשע_חמור(@שלישית)) and across some record (not (פשע_חמור(@שלישית)))

@@ -1,0 +1,8 @@
+define case1()
+  under "Elapsed days belong to one enforcement assessment" if not (יתרה_בפיגור(@דן,@חוף,@2025))
+define case2()
+  under "Elapsed days belong to one enforcement assessment (2)" if יתרה_בפיגור(@רות,@חוף,@2025)
+define case3()
+  under "Elapsed days belong to one enforcement assessment (3)" if across some record (יתרה_בפיגור(@אור,@חוף,@2025)) and across some record (not (יתרה_בפיגור(@אור,@חוף,@2025)))
+define case4()
+  under "Elapsed days belong to one enforcement assessment (4)" if (יתרה_בפיגור(@אור,@חוף,@2025) and מניין_ימים_מדרישה(@אור,@חוף,@2025,@31)) or (not יתרה_בפיגור(@אור,@חוף,@2025) and not מניין_ימים_מדרישה(@אור,@חוף,@2025,@31))

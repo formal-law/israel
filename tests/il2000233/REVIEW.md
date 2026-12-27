@@ -19,6 +19,8 @@ Author checks only. No lawyer has reviewed this reading. At revision 1a55bdb5, r
 
 Closed lists cover reported measurements, activities, requests, filing events and payment histories. Other evidence may remain open. Assume one enforcement assessment per owner, site and year. Use the separate act record for overlapping repayment grounds with one payment and one appeal disposition per act. Supply cumulative sums returned, including explicit zeroes, the relevant principal amounts and days from payment to return. Multiple payment lots, implementing orders and concurrent officer changes remain outside that record.
 
+In demands.facts the thirtieth day for one owner and the thirty-first for another lead to different outcomes. Use one observation of each demand, notice, retention period, decision delay or continuing violation per owner, site and reporting year in each assessment. Use separate assessments for separate reports and one comment period per proposed amendment. Prior breaches may be multiple. The measurement log is complete for observations supplied. At most one value can be recorded for each such interval. Where none was observed, an open estimate may supply a single value. Include candidate lengths on both sides of the relevant threshold in the finite domain. The checks preserve uncertainty and test which estimate changes the outcome.
+
 ## Questions for review
 
 - §§26(c), 28(b). In refund.facts a paid 100 falls to 70 on appeal. After returning 30, indictment concerns the same act. Does the literal amount paid call for another 100 or does credit for the 30 leave 70? Use 70 to avoid a second return of the same principal. Check collection and set-off practice across statutes using this language.
