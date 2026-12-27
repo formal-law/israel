@@ -1,0 +1,8 @@
+define case1()
+  under "Shift credit requires the supplement from the same employer" if זיכוי_עשירית_עד_תקרה_מתואמת_אלף_שלוש_מאות_ושמונים_בעיגול_לששים(@מפעל,@עובדא,@ערב,@19860401)
+define case2()
+  under "Shift credit requires the supplement from the same employer (2)" if not (זיכוי_עשירית_עד_תקרה_מתואמת_אלף_שלוש_מאות_ושמונים_בעיגול_לששים(@אחר,@עובדא,@ערב,@19860401))
+define case3()
+  under "Shift credit requires the supplement from the same employer (3)" if משמרת(@שלישי) and not משמרת(@קצר)
+define case4()
+  under "Shift credit requires the supplement from the same employer (4)" if זיכוי_לאחר_תקרה_שנתית(@עובדא,@15000,@1380,@1380) and not זיכוי_לאחר_תקרה_שנתית(@אחר,@15000,@1380,@1380)

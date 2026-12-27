@@ -1,0 +1,8 @@
+define case1()
+  under "Ordinary stamp genuinely unresolved. A new certificate goes to the presenter." if אימות_ראשון(@מאזניים,@2026030100) and not אימות_חוזר_אפשרי(@מאזניים,@2026030100)
+define case2()
+  under "Ordinary stamp genuinely unresolved. A new certificate goes to the presenter. (2)" if across some record (חובת_טביעה(@משקל,@נועם,@מאזניים,@2026030200)) and across some record (not (חובת_טביעה(@משקל,@נועם,@מאזניים,@2026030200)))
+define case3()
+  under "Ordinary stamp genuinely unresolved. A new certificate goes to the presenter. (3)" if (חובת_טביעה(@משקל,@נועם,@מאזניים,@2026030200) and not טבוע(@מאזניים,@2026030200)) or (not חובת_טביעה(@משקל,@נועם,@מאזניים,@2026030200) and טבוע(@מאזניים,@2026030200))
+define case4()
+  under "Ordinary stamp genuinely unresolved. A new certificate goes to the presenter. (4)" if חובת_הנפקה(@משקל,@נועם,@יעל,@2026030200) and חובת_הנפקה(@משקל,@נועם,@יעל,@2026030300) and not חובת_הנפקה(@משקל,@נועם,@יעל,@2026030400)

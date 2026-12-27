@@ -1,0 +1,4 @@
+define case1()
+  under "Alternative amounts under the overlapping April limbs" if מענק_שולי(@רות,@19860401,@5,@20,@19) and מענק_שולי(@רות,@19860401,@5,@20,@5)
+define case2()
+  under "Alternative amounts under the overlapping April limbs (2)" if not (מענק_שולי(@רות,@19860401,@5,@20,@20))
