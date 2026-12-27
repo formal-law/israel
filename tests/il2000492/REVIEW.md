@@ -1,15 +1,49 @@
-First consolidated reading. Expected before drafting
+# Patents Law, 1967
 
-Design law enters the examination scope one year after publication. Paid design work reserved with lawyer and on-duty state employee exceptions. Unmatched proceedings and missing qualifications stay distinct. Opposition before and after replacement §73 depends on actual commencement.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-[Mirror](https://he.wikisource.org/w/index.php?oldid=3087543), CC BY-SA 4.0. [Official gazette](https://fs.knesset.gov.il/20/law/20_lsr_390481.pdf) 
-Gazette pages checked: SH 2662, cover, p.1176 vote, rendered p.1199 §119 and p.1202 §§128–129 text. SH 1538 pp.409,413 §§19–22 and 43 rendered for split §73. Adopted 2017-07-26, published 2017-08-07.
-Earlier publication gaps (type, LawID, date) —. No reconstruction of earlier snapshots.
+## Sources
 
-[SH 1538 print archive](https://olaw.org.il/laws/law-1538.pdf) §43(b) makes replacement §73 contingent on the commencement of regulations under §73(c). Both versions are grouped under the same number. The cases use opposite assumptions for the applicable version at the time of each application. I could not establish the regulatory date. §§73א–ב retain their separate numbers. Removed residual template punctuation and normalized schedule headings.
+* Text: [mirror](https://he.wikisource.org/w/index.php?oldid=3087543), CC BY-SA 4.0. The edition is the text after the Designs Law, adopted 2017-07-26 and published 2017-08-07, [official gazette](https://fs.knesset.gov.il/20/law/20_lsr_390481.pdf).
+* Gazette pages checked for the transcription: SH 2662, cover, p. 1176 (vote), p. 1199 (§119), p. 1202 (§§128–129). SH 1538, pp. 409 and 413 (§§19–22 and 43), for the split §73.
+* Designs Law §119 adds designs to §143(a) and §154(a) and repeals §182(b). §128(a) starts it one year after publication, on 7 August 2018. §128(b) does not except §119.
+* The [print archive of SH 1538](https://olaw.org.il/laws/law-1538.pdf) shows that its §43(b) starts the replacement §73 only when regulations under §73(c) start. That day was not established.
+* Earlier publication gaps (type, LawID, date) remain and no earlier snapshot was reconstructed. Residual template punctuation was removed and schedule headings were normalized.
 
-Designs Law §119 enters on 2018-08-07 under §128(a). §128(b) does not list this amendment. §129 concerns other design proceedings. The date comparison is local to the changed design terms. No power follows from repealed §182(b). The tests distinguish patent, order and shortened-period defences.
+## How to supply records
 
-First reading of §§1–196 and schedules 1–2. Case identities attach evidence to one application, right or proceeding at a given observation time. The synthetic months and elapsed periods stand for legal calendar comparisons. Open evidence includes technical classifications, foreign decisions, discretionary findings, procedural compliance and prescribed forms. The rules capture section effects without implementing every alternative procedure, compensation amount, regulation or historical version. No technical findings inferred from examples.
+* One identifier names an application and the patent granted on it. A foreign application is also a file of this kind. Parts of an invention that rest on different earlier applications need separate identifiers.
+* Every question names a day. The rules read only events up to that day. A register entry that is absent did not happen. Expert judgments (enabling disclosure, obviousness, security value, good faith, reasonable time) stay undecided when nobody states them.
+* Record acts and not their legal effect. A licence, order, transfer or decision has its author, day and form, and the rules derive whether it was valid. Record appointments and ends of office for the Registrar, the deputy, adjudicators and ministers.
+* List missing parts of an application under the closed list of defects, with the day each was completed. An unlisted part counts as filed.
+* To ask about a term extension, list the day twenty years after the application date in the record. `חסר_יום_תום_הפטנט` reports when it is missing.
+* Record these outside facts: the start of the §73 regulations, the Minister's order for §16, the Registrar's list of states for §17(c), time limits set by regulations or by the Patent Cooperation Treaty, and extended deadlines.
+* Money amounts are as printed, in liras (§§115, 192, 193). The rules do not convert them.
 
-38 contracts passed. They include missing licence evidence, identity of counsel, duty status for the particular paid act, employment timing versus ownership, a different foreign order, and grace and opposition boundaries. A temporary mutation fixing the act of public duty to a different design application failed il2000492After.
+## Reading by section
+
+* **§§1–10.** Ownership comes from the inventor, a transfer or the employer's right under §132. Novelty and the inventive step use the priority date. The six months of §6 run to the filing date in Israel. An earlier application stops blocking under §9 once it is refused or withdrawn.
+* **§§11–29.** The application date is the first day on which the three elements of §15 exist. A duty to publish, notify, examine or accept ends with the act. The parallel route of §17(c) removes only the defects it covers.
+* **§§18A–18C.** Failing to update and giving misleading details are separate from the knowledge that makes the applicant liable. A court may fine, and the Registrar may not.
+* **§§30–46.** An opposition counts only if it was filed within three months, the last day included. Grant waits for the end of a timely opposition.
+* **§§48A–48M.** National phase entry is the day of the last required act. An act missed on its day counts as withdrawal from the next day unless an extension covers it.
+* **§§49–64.** Infringement, permission and validity are separate conclusions. Validity depends on the term, the fees, and cancellation or deletion. Restoration works from the day of the order.
+* **§§64A–64Q.** Conditions, notices, opposition, the order, its length and its early end are separate. The shortest recorded foreign extension, five years and fourteen years each limit the period.
+* **§§65–75, 130, 190.** Cancellation for the owner, for another person and as a defence in a suit reaches back. Cancellation for the public interest does not. Both versions of §73 are present and the recorded start of the regulations selects one.
+* **§§76–93.** All joint owners must grant a licence. An unregistered transfer, licence or pledge binds only the persons the section names.
+* **§§94–115.** An order needs the minister in office on that day and earlier consultation, and survives a change of minister. A file sent to a minister stops the Registrar for at most four months.
+* **§§116–130.** The later of the two periods in §117(b) counts. Silence under §118 is an admission after sixty days.
+* **§§131–141.** Notice covers inventions made because of the service or during it. The employer's right needs both. In §137 the limit to the employee's field applies only to the year after the service.
+* **§§142–155, 192, 196.** Knowledge of designs is required for examinations held from 7 August 2018, and paid design applications are reserved from the same day.
+* **§§156–177.** Authority is tested on the day of the decision. Times that §164(a) excludes cannot be extended.
+* **§§178–195.** Relief depends on when the act took place: reasonable royalties before publication of acceptance, injunction and damages after it. Each offence in §193 follows from breach of its own prohibition.
+
+Not modelled: the content of regulations, the amount of damages, compensation or royalties, the technical content of claims, and costs orders beyond the power to make them.
+
+## Questions for review
+
+1. **§64D(6)–(7).** A medicine is approved for marketing in France and Germany, and an extension order exists only in France. Is one European order enough? The draft says yes. Record: `extension-conditions.facts`, first situation.
+2. **§9.** Two people apply for the same invention on the same day. Does either application block the other? The draft says neither does. Record: `priority.facts`, last situation.
+3. **§35.** The Registrar rejects an opposition and no appeal is filed. Must the grant wait until ten days after the last day to appeal? The draft says yes. Record: `opposition.facts`, third situation.
+4. **§§56–63.** A patent lapses for an unpaid fee and is later restored. Is a sale between the lapse and the restoration an infringement? The draft says no, because the order works from its own day. Record: `restoration.facts`.
+5. **§137.** A state employee invents something during the service, outside the field of the job. Must it be reported? The draft says yes. Record: `state-employees.facts`, last situation.

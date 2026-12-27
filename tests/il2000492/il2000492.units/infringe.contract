@@ -1,0 +1,8 @@
+define case1()
+  under "Offences follow from each prohibition, and those committed abroad can be tried in Israel" if עבר_לפי_193(@דן,@הגשה_בחוץ_ביטחון,@20230101) and בתי_המשפט_בישראל_מוסמכים(@דן,@הגשה_בחוץ_ביטחון,@20230101)
+define case2()
+  under "Offences follow from each prohibition, and those committed abroad can be tried in Israel (2)" if not (עבר_לפי_193(@זר,@הגשה_בחוץ_ביטחון,@20230101))
+define case3()
+  under "Infringement suits follow the general rules of venue, other proceedings go to Jerusalem" if בית_המשפט_להליך(@הל1,@המחוזי_המוסמך_לפי_כל_דין,@20230101) and בית_המשפט_להליך(@הל2,@המחוזי_בירושלים,@20230101)
+define case4()
+  under "Infringement suits follow the general rules of venue, other proceedings go to Jerusalem (2)" if not (בית_המשפט_להליך(@הל1,@המחוזי_בירושלים,@20230101))

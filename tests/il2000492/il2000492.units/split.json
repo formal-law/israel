@@ -1,0 +1,159 @@
+{
+  "parts": [
+    "calendar",
+    "base",
+    "elig",
+    "filing",
+    "exam",
+    "oppose",
+    "pct",
+    "patent",
+    "extend",
+    "amend",
+    "own",
+    "state",
+    "compel",
+    "service",
+    "attorney",
+    "registrar",
+    "infringe"
+  ],
+  "assemblies": {
+    "calendar": {
+      "books": [
+        "calendar.law"
+      ],
+      "record": "calendar.cases.law",
+      "contract": "calendar.contract"
+    },
+    "base": {
+      "books": [
+        "base-deps.law",
+        "calendar.law",
+        "base.law"
+      ],
+      "record": "base.cases.law",
+      "contract": "base.contract"
+    },
+    "elig": {
+      "books": [
+        "elig-deps.law",
+        "elig.law"
+      ],
+      "record": "elig.cases.law",
+      "contract": "elig.contract"
+    },
+    "filing": {
+      "books": [
+        "filing-deps.law",
+        "filing.law"
+      ],
+      "record": "filing.cases.law",
+      "contract": "filing.contract"
+    },
+    "exam": {
+      "books": [
+        "exam-deps.law",
+        "exam.law"
+      ],
+      "record": "exam.cases.law",
+      "contract": "exam.contract"
+    },
+    "oppose": {
+      "books": [
+        "oppose-deps.law",
+        "oppose.law"
+      ],
+      "record": "oppose.cases.law",
+      "contract": "oppose.contract"
+    },
+    "pct": {
+      "books": [
+        "pct-deps.law",
+        "pct.law"
+      ],
+      "record": "pct.cases.law",
+      "contract": "pct.contract"
+    },
+    "patent": {
+      "books": [
+        "patent-deps.law",
+        "patent.law"
+      ],
+      "record": "patent.cases.law",
+      "contract": "patent.contract"
+    },
+    "extend": {
+      "books": [
+        "extend-deps.law",
+        "extend.law"
+      ],
+      "record": "extend.cases.law",
+      "contract": "extend.contract"
+    },
+    "amend": {
+      "books": [
+        "amend-deps.law",
+        "amend.law"
+      ],
+      "record": "amend.cases.law",
+      "contract": "amend.contract"
+    },
+    "own": {
+      "books": [
+        "own-deps.law",
+        "own.law"
+      ],
+      "record": "own.cases.law",
+      "contract": "own.contract"
+    },
+    "state": {
+      "books": [
+        "state-deps.law",
+        "state.law"
+      ],
+      "record": "state.cases.law",
+      "contract": "state.contract"
+    },
+    "compel": {
+      "books": [
+        "compel-deps.law",
+        "compel.law"
+      ],
+      "record": "compel.cases.law",
+      "contract": "compel.contract"
+    },
+    "service": {
+      "books": [
+        "service-deps.law",
+        "service.law"
+      ],
+      "record": "service.cases.law",
+      "contract": "service.contract"
+    },
+    "attorney": {
+      "books": [
+        "attorney-deps.law",
+        "attorney.law"
+      ],
+      "record": "attorney.cases.law",
+      "contract": "attorney.contract"
+    },
+    "registrar": {
+      "books": [
+        "registrar-deps.law",
+        "registrar.law"
+      ],
+      "record": "registrar.cases.law",
+      "contract": "registrar.contract"
+    },
+    "infringe": {
+      "books": [
+        "infringe-deps.law",
+        "infringe.law"
+      ],
+      "record": "infringe.cases.law",
+      "contract": "infringe.contract"
+    }
+  }
+}

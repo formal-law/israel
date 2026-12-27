@@ -1,0 +1,6 @@
+define case1()
+  under "Marketing approval in France and Germany, and an order only in France" if כל_תנאי_ההארכה(@הא1,@20140502)
+define case2()
+  under "Ninety-one days after registration the request is late" if not (הוגשה_הארכה_כדין(@הא1,@20140503))
+define case3()
+  under "Another product with the same material registered earlier excludes a later one" if not (כל_תנאי_ההארכה(@הא2,@20140503))

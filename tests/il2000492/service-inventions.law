@@ -1,0 +1,26 @@
+# Written by tools/cases.py from service-inventions.facts. Change that file.
+סוג אדם = דן, מפעל
+סוג אמצאה = א1, א2, א3, א4, א5
+סוג תאריך = 20220101, 20230101, 20230201, 20230301, 20230801, 20230802, 20231101
+סוג תיק = אין
+
+# An invention both during and because of the service is the employer's, one outside either is not
+כן החל_שירות(דן,מפעל,20220101)
+כן הסתיים_שירות(דן,מפעל,20230301)
+כן המציא_ביום(דן,א1,20230101)
+כן עקב_השירות(דן,א1,מפעל)
+כן הודעה_בכתב_למעביד(דן,א1,מפעל,20230201)
+כן המציא_ביום(דן,א2,20230101)
+לא עקב_השירות(דן,א2,מפעל)
+כן המציא_ביום(דן,א3,20231101)
+כן עקב_השירות(דן,א3,מפעל)
+כן המציא_ביום(דן,א4,20230101)
+
+# Silence for six months after a conditional notice gives the invention to the employee
+כן המציא_ביום(דן,א5,20230101)
+כן עקב_השירות(דן,א5,מפעל)
+כן הודעה_בכתב_למעביד(דן,א5,מפעל,20230201)
+כן ההודעה_התנתה_בשתיקה(דן,א5,מפעל)
+
+# The compensation committee acts only without an agreement
+כן הסכם_על_תמורה(דן,א5,מפעל)

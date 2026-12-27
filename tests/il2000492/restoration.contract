@@ -1,0 +1,6 @@
+define case1()
+  under "A sale between lapse and restoration is not stopped, a sale after restoration is" if not (בתוקף(@ב1,@20110101) or זכאי_למנוע(@דן,@רות,@מש1,@ב1))
+define case2()
+  under "A sale between lapse and restoration is not stopped, a sale after restoration is (2)" if בתוקף(@ב1,@20110601) and זכאי_למנוע(@דן,@רות,@מש2,@ב1)
+define case3()
+  under "One who began after the lapse was published may continue" if not (זכאי_למנוע(@דן,@טל,@מש3,@ב1))

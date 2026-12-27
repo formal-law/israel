@@ -1,0 +1,37 @@
+# Written by tools/cases.py from state-employees.facts. Change that file.
+סוג אדם = משרד, רות, דן, גיל, סדנה
+סוג אמצאה = א1, א2, א3, א5, א6
+סוג תאריך = 20200101, 20220101, 20230101, 20230102, 20230301, 20230901, 20230902
+סוג תיק = ב3, ב7, ב8
+
+# A state employee reports inventions made in the year after leaving, the last day included
+כן גוף_של_המדינה(משרד)
+כן החל_שירות(רות,משרד,20200101)
+כן הסתיים_שירות(רות,משרד,20220101)
+כן המציא_ביום(רות,א1,20230101)
+כן המציא_ביום(רות,א2,20230102)
+כן בתחום_התפקיד_או_היחידה(רות,א1)
+כן בתחום_התפקיד_או_היחידה(רות,א2)
+
+# Filing abroad waits for permission or for six months after the notice
+כן הודעה_לנציב(רות,א1,20230301)
+
+# Secrecy ends with the patent application
+כן המציא_ביום(רות,א3,20220101)
+כן עקב_השירות(רות,א3,משרד)
+כן נושא_התיק(ב3,א3)
+כן הוגשה_לרשות(ב3,20230301)
+
+# An employee reports every application filed during the service, and other applications not
+כן החל_שירות(גיל,סדנה,20200101)
+כן הסתיים_שירות(גיל,סדנה,20230101)
+כן הגיש_בקשה(גיל,ב7)
+כן הוגשה_לרשות(ב7,20220101)
+כן הגיש_בקשה(גיל,ב8)
+כן הוגשה_לרשות(ב8,20230901)
+
+# Outside the field of the job, an invention during the service is reported and one in the following year is not
+כן המציא_ביום(רות,א5,20200101)
+לא בתחום_התפקיד_או_היחידה(רות,א5)
+כן המציא_ביום(רות,א6,20230101)
+לא בתחום_התפקיד_או_היחידה(רות,א6)

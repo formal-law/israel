@@ -1,0 +1,35 @@
+# Written by tools/cases.py from filing.facts. Change that file.
+סוג אדם = דן
+סוג אמצאה = אין
+סוג יסוד = אין
+סוג מבנה = אין
+סוג מוסד = אין
+סוג מספר_יום = 45292, 45301, 45323
+סוג שנה = 2024
+סוג תאריך = 20240101, 20240110, 20240201
+סוג תביעה = אין
+סוג תיק = ב1, ב2, ב3
+
+# לוח השנה
+כן מספרו_בלוח(20240101,45292)
+כן מספרו_בלוח(20240110,45301)
+כן מספרו_בלוח(20240201,45323)
+
+# The application date waits for the applicant's name, and a drawing filed late does not move it
+כן הגיש_בקשה(דן,ב1)
+כן הוגשה_לרשות(ב1,20240101)
+כן חסר_בהגשה(ב1,שם_המבקש)
+כן הושלם_רכיב(ב1,שם_המבקש,20240110)
+כן חסר_בהגשה(ב1,שרטוטים_לפי_הצורך)
+
+# Confirmation of the filing is owed until it is given
+כן הגיש_בקשה(דן,ב2)
+כן הוגשה_לרשות(ב2,20240101)
+כן אושרה_הגשה(ב2,20240110)
+
+# A divided application keeps the date of the first one
+כן הגיש_בקשה(דן,ב3)
+כן הוגשה_לרשות(ב3,20240201)
+כן הופרדה_מן(ב3,ב2)
+
+# Publication of the filing is owed only after the section came into force by order

@@ -1,0 +1,3 @@
+book il2000492.units/exam-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000492.units/exam.law lexicon ../../../hereby/lexicons/he.txt
+record prompt-examination.law lexicon ../../../hereby/lexicons/he.txt

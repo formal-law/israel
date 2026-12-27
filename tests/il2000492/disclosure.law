@@ -1,0 +1,35 @@
+# Written by tools/cases.py from disclosure.facts. Change that file.
+סוג אדם = דן, רות
+סוג אמצאה = א1, א2
+סוג מדינה = אין
+סוג מוסד = אין
+סוג פעולה = אין
+סוג פרסום = אין
+סוג צו = אין
+סוג שינוי = שי
+סוג תאריך = 20230101, 20230301, 20230501, 20230502, 20230701, 20240101
+סוג תיק = ב1, ב2
+סוג תערוכה = אין
+
+# Demanded material is owed until answered, and lists changed before acceptance must be updated
+כן הגיש_בקשה(דן,ב1)
+כן נושא_התיק(ב1,א1)
+כן ממציא(דן,א1)
+כן הוגשה_לרשות(ב1,20230101)
+כן דרש_הבוחן(ב1,פרסומים_ידועים,20230101)
+כן השיב_המבקש(ב1,פרסומים_ידועים,20230301)
+
+# Others may file documents for two months after the answer, the last day included
+
+# Knowingly concealing a significant change exposes the applicant to a fine only from a court, after acceptance
+כן הגיש_בקשה(רות,ב2)
+כן נושא_התיק(ב2,א2)
+כן ממציא(רות,א2)
+כן הוגשה_לרשות(ב2,20230101)
+כן שינוי_ברשימות(ב2,שי)
+כן נודע_למבקש_או_לבא_כוחו(שי,20230301)
+כן קובלה(ב2,20230501)
+כן שינוי_משמעותי(שי)
+כן ביודעין_לא_עדכן(רות,שי)
+כן נפתח_הליך_בפני(ב2,בית_משפט,20230701)
+כן הסתיים_הליך_בפני(ב2,בית_משפט,20240101)

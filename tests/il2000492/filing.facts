@@ -1,0 +1,25 @@
+# slice il2000492.slices.json filing
+## The application date waits for the applicant's name, and a drawing filed late does not move it
+סוג תאריך = 20240101, 20240110, 20240201
+כן הגיש_בקשה(דן,ב1)
+כן הוגשה_לרשות(ב1,20240101)
+כן חסר_בהגשה(ב1,שם_המבקש)
+כן הושלם_רכיב(ב1,שם_המבקש,20240110)
+כן חסר_בהגשה(ב1,שרטוטים_לפי_הצורך)
+? yes: תאריך_הבקשה(@ב1,@20240110)
+? no: תאריך_הבקשה(@ב1,@20240101)
+? yes: חסר_רכיב(@ב1,@שרטוטים_לפי_הצורך,@20240201)
+## Confirmation of the filing is owed until it is given
+כן הגיש_בקשה(דן,ב2)
+כן הוגשה_לרשות(ב2,20240101)
+כן אושרה_הגשה(ב2,20240110)
+? yes: חייב_לאשר_הגשה(@ב2,@20240101)
+? no: חייב_לאשר_הגשה(@ב2,@20240110)
+## A divided application keeps the date of the first one
+כן הגיש_בקשה(דן,ב3)
+כן הוגשה_לרשות(ב3,20240201)
+כן הופרדה_מן(ב3,ב2)
+? yes: תאריך_הבקשה(@ב3,@20240101)
+? no: תאריך_הבקשה(@ב3,@20240201)
+## Publication of the filing is owed only after the section came into force by order
+? no: חייב_לפרסם_הגשה(@ב2,@20240110)

@@ -1,0 +1,8 @@
+define case1()
+  under "More than thirty days, across the New Year, and months at the end of a month" if חלפו_יותר_מ(@30,@20231231,@20240131)
+define case2()
+  under "More than thirty days, across the New Year, and months at the end of a month (2)" if not (חלפו_יותר_מ(@30,@20231231,@20240130))
+define case3()
+  under "More than thirty days, across the New Year, and months at the end of a month (3)" if חלפו_חודשים(@1,@20240131,@20240229)
+define case4()
+  under "More than thirty days, across the New Year, and months at the end of a month (4)" if not (חלפו_חודשים(@1,@20240131,@20240130))
