@@ -1,0 +1,6 @@
+define case1()
+  under "After a death the lender must defer up to a year from the death" if not (חייב_לדחות_בשל_פטירה(@מלווה,@גיל,@ע2,@20250310,@20240509))
+define case2()
+  under "After a death the lender must defer up to a year from the death (2)" if חייב_לדחות_בשל_פטירה(@מלווה,@גיל,@ע2,@20250310,@20240510)
+define case3()
+  under "After a death the lender must defer up to a year from the death (3)" if not (חייב_לדחות_בשל_פטירה(@מלווה,@גיל,@ע2,@20250311,@20240510))

@@ -1,0 +1,6 @@
+define case1()
+  under "A company lending without a licence faces a doubled fine, and its director must have acted to prevent it" if עבירה_לכאורה(@מלווה,@א1,@20240110)
+define case2()
+  under "A company lending without a licence faces a doubled fine, and its director must have acted to prevent it (2)" if קנס_מרבי(@מלווה,@א1,@20240110,@6) and not קנס_מרבי(@מלווה,@א1,@20240110,@3)
+define case3()
+  under "A company lending without a licence faces a doubled fine, and its director must have acted to prevent it (3)" if not (מאסר_מרבי(@א1,@12))

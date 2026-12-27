@@ -1,0 +1,8 @@
+define case1()
+  under "Payment on a home loan may be deferred after losing work, within a year" if זכאי_לדחות_פירעון(@דן,@ע1,@20230601)
+define case2()
+  under "Payment on a home loan may be deferred after losing work, within a year (2)" if not (זכאי_לדחות_פירעון(@דן,@ע1,@20230602))
+define case3()
+  under "Payment on a home loan may be deferred after losing work, within a year (3)" if not (זכאי_לדחות_פירעון(@דן,@ע1,@20240229))
+define case4()
+  under "Payment on a home loan may be deferred after losing work, within a year (4)" if not (זכאי_לדחות_פירעון(@דן,@ע1,@20240601))

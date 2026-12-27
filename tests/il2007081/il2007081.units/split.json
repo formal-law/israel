@@ -1,0 +1,185 @@
+{
+ "parts": [
+  "calendar",
+  "base",
+  "licence",
+  "apply",
+  "capital",
+  "decide",
+  "revoke",
+  "control",
+  "trust",
+  "reports",
+  "business",
+  "calls",
+  "platform",
+  "complaints",
+  "supervise",
+  "sanction",
+  "enforce",
+  "penal",
+  "general",
+  "transition"
+ ],
+ "assemblies": {
+  "calendar": {
+   "books": [
+    "calendar.law"
+   ],
+   "record": "calendar.cases.law",
+   "contract": "calendar.contract"
+  },
+  "base": {
+   "books": [
+    "base-deps.law",
+    "base.law"
+   ],
+   "record": "base.cases.law",
+   "contract": "base.contract"
+  },
+  "licence": {
+   "books": [
+    "licence-deps.law",
+    "licence.law"
+   ],
+   "record": "licence.cases.law",
+   "contract": "licence.contract"
+  },
+  "apply": {
+   "books": [
+    "apply-deps.law",
+    "apply.law"
+   ],
+   "record": "apply.cases.law",
+   "contract": "apply.contract"
+  },
+  "capital": {
+   "books": [
+    "capital-deps.law",
+    "capital.law"
+   ],
+   "record": "capital.cases.law",
+   "contract": "capital.contract"
+  },
+  "decide": {
+   "books": [
+    "decide-deps.law",
+    "decide.law"
+   ],
+   "record": "decide.cases.law",
+   "contract": "decide.contract"
+  },
+  "revoke": {
+   "books": [
+    "revoke-deps.law",
+    "revoke.law"
+   ],
+   "record": "revoke.cases.law",
+   "contract": "revoke.contract"
+  },
+  "control": {
+   "books": [
+    "control-deps.law",
+    "control.law"
+   ],
+   "record": "control.cases.law",
+   "contract": "control.contract"
+  },
+  "trust": {
+   "books": [
+    "trust-deps.law",
+    "trust.law"
+   ],
+   "record": "trust.cases.law",
+   "contract": "trust.contract"
+  },
+  "reports": {
+   "books": [
+    "reports-deps.law",
+    "reports.law"
+   ],
+   "record": "reports.cases.law",
+   "contract": "reports.contract"
+  },
+  "business": {
+   "books": [
+    "business-deps.law",
+    "business.law"
+   ],
+   "record": "business.cases.law",
+   "contract": "business.contract"
+  },
+  "calls": {
+   "books": [
+    "calls-deps.law",
+    "calls.law"
+   ],
+   "record": "calls.cases.law",
+   "contract": "calls.contract"
+  },
+  "platform": {
+   "books": [
+    "platform-deps.law",
+    "platform.law"
+   ],
+   "record": "platform.cases.law",
+   "contract": "platform.contract"
+  },
+  "complaints": {
+   "books": [
+    "complaints-deps.law",
+    "complaints.law"
+   ],
+   "record": "complaints.cases.law",
+   "contract": "complaints.contract"
+  },
+  "supervise": {
+   "books": [
+    "supervise-deps.law",
+    "supervise.law"
+   ],
+   "record": "supervise.cases.law",
+   "contract": "supervise.contract"
+  },
+  "sanction": {
+   "books": [
+    "sanction-deps.law",
+    "sanction.law"
+   ],
+   "record": "sanction.cases.law",
+   "contract": "sanction.contract"
+  },
+  "enforce": {
+   "books": [
+    "enforce-deps.law",
+    "enforce.law"
+   ],
+   "record": "enforce.cases.law",
+   "contract": "enforce.contract"
+  },
+  "penal": {
+   "books": [
+    "penal-deps.law",
+    "penal.law"
+   ],
+   "record": "penal.cases.law",
+   "contract": "penal.contract"
+  },
+  "general": {
+   "books": [
+    "general-deps.law",
+    "general.law"
+   ],
+   "record": "general.cases.law",
+   "contract": "general.contract"
+  },
+  "transition": {
+   "books": [
+    "transition-deps.law",
+    "transition.law"
+   ],
+   "record": "transition.cases.law",
+   "contract": "transition.contract"
+  }
+ }
+}

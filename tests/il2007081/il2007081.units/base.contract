@@ -1,0 +1,8 @@
+define case1()
+  under "A direction binds its addressee once the committee was consulted, from its start until its repeal" if not (הפר_הוראה(@מלווה,@ה1,@דרכי_פעולה_4א,@20240131))
+define case2()
+  under "A direction binds its addressee once the committee was consulted, from its start until its repeal (2)" if הפר_הוראה(@מלווה,@ה1,@דרכי_פעולה_4א,@20240201)
+define case3()
+  under "Consultation after the event does not cure a direction" if not (הוראה_מחייבת(@ה2,@דרכי_פעולה_4א,@מלווה,@20240201))
+define case4()
+  under "Consultation after the event does not cure a direction (2)" if הוראה_מחייבת(@ה1,@דרכי_פעולה_4א,@מלווה,@20240201)

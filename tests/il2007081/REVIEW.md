@@ -1,10 +1,42 @@
-Before coding, expected results. A call by an extended licensee to an individual falls within §49א on 2027-03-22 absent a valid deferral. A different customer cannot demand the recording. Failure to provide either document after ten business days triggers evidentiary consequences. A repeat request concerns the exact call and customer. Upper bounds of capital bands are inclusive. Double the minimum and day 30 remain eligible in an undecided extended application. Uncertain supervisory permission remains open.
+# Supervision of Financial Services (Regulated Financial Services) Law, 5776–2016
 
-First reading. https://fs.knesset.gov.il/25/law/25_lsr_14187324.pdf and https://he.wikisource.org/w/index.php?oldid=3085738 (CC BY-SA 4.0). Shared text §10 from bill 2219317. §§11 and 12 concern consumer and banking provisions, not this licensee.
-Gazette pages checked: SH 3569 pp.904,910–913 §§7,10–12 via official document and authenticated text L53,457–563 and commencement through L694 plus printed p.910 image from https://olaw.org.il/laws/law-3569.pdf. Passed July 17 and published July 22, 2026. §49א and §72(b)(29א) start March 22, 2027 subject to up to four months of class-specific deferral.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-Restored amendment clauses from SH 2570 pp.1129–1131,1135 §§105–113,127 (https://fs.knesset.gov.il/20/law/20_lsr_348251.pdf), SH 2591 pp.151–155 §36(54)–(57),(60) (https://fs.knesset.gov.il/20/law/20_lsr_366409.pdf), and SH 2601 p.377 §5(12) (https://fs.knesset.gov.il/20/law/20_lsr_367942.pdf). Used archived issues https://olaw.org.il/laws/law-2570.pdf, https://olaw.org.il/laws/law-2591.pdf and https://olaw.org.il/laws/law-2601.pdf with PDF text and rendered pp.1131 and 154. Restored correct Hebrew dates in §114(a),(b). Retain מסודרים at end of §113ה as printed. SH 2655 p.1079–1080 §§24–25 (https://fs.knesset.gov.il/20/law/20_lsr_390377.pdf) covers brokerage. SH 3046 pp.348,350 §64(3),(12)–(14) https://olaw.org.il/laws/law-3046.pdf retains נוספות in §11א and deletes superseded §72(a)(1ב), unlike the mirror. Cross-references to repealed provisions remain where not expressly changed. Empty second schedule retained. No replay of target laws. The later start uses KT 5778 p.2068 as noted in the consolidation, with earlier qualifying order and postal designated date subject to separate subordinate-legislation review.
+## Sources
 
-One role domain, one call per marketing event and one request per item and occurrence. The caller, individual recipient, call, date, request identity and elapsed business days must align. Separate instrument, service stream, transaction, platform, premises and proceeding IDs. Numeric dates YYYYMMDD. Monetary numbers in nominal shekels, indexed values external. Capital levels use larger cooperative balance, ordinary scales absent higher ministerial rates. Each observation represents one candidate activity, including one of the two cooperative volume tests. Bank thresholds, regulatory extensions, publication of orders, categorization of transactions, state of mind, court findings, notice and other legal predicates require evidence. Not every disclosure item, historical amendment, regulated class or sanction alternative has its own rule.
+- Text: [official publication](https://fs.knesset.gov.il/25/law/25_lsr_14187324.pdf) and the [consolidation](https://he.wikisource.org/w/index.php?oldid=3085738) (CC BY-SA 4.0).
+- Latest amendment: SH 3569, pp. 904, 910–913, §§7, 10–12 ([issue](https://olaw.org.il/laws/law-3569.pdf)), passed 17 July and published 22 July 2026. §49א and §72(ב)(29א) start on 22 March 2027, with a possible deferral of up to four months for a class.
+- Amendment clauses restored from SH 2570 pp. 1129–1131, 1135 ([law](https://fs.knesset.gov.il/20/law/20_lsr_348251.pdf), [issue](https://olaw.org.il/laws/law-2570.pdf)), SH 2591 pp. 151–155 ([law](https://fs.knesset.gov.il/20/law/20_lsr_366409.pdf), [issue](https://olaw.org.il/laws/law-2591.pdf)) and SH 2601 p. 377 ([law](https://fs.knesset.gov.il/20/law/20_lsr_367942.pdf), [issue](https://olaw.org.il/laws/law-2601.pdf)).
+- Credit brokerage: [SH 2655 pp. 1079–1080](https://fs.knesset.gov.il/20/law/20_lsr_390377.pdf). [SH 3046 pp. 348, 350](https://olaw.org.il/laws/law-3046.pdf) keeps נוספות in §11א and deletes the superseded §72(א)(1ב), unlike the mirror.
+- Corrections: the Hebrew dates in §114(א) and (ב) were restored. מסודרים at the end of §113ה stays as printed. The second schedule is empty.
+- Gaps: the amendments to other laws are recorded by their start dates and not replayed there. The later start in §114 uses KT 5778 p. 2068 as noted in the consolidation. The order and the postal designated date need separate review.
 
-23 contracts verified. Replacing the customer at the recording request with an arbitrary person fails other and wrongcall. Tests also distinguish special grounds to rebut admission from leave to submit evidence.
+## How to supply records
+
+- Record each event on its date, YYYYMMDD. A question looks only at events up to its own date. A state starts on its opening event and has ended on the day of its closing event.
+- Record every corporation, association and bank. Anyone else is an individual.
+- Amounts are nominal shekels. Index-linked amounts and thresholds set by the Minister must be entered as events or findings.
+- Record credit, deposits and unused credit lines separately for each day asked about. If a balance is missing, a related open finding keeps the answer open.
+- Take the end of each business-day period from the calendar and record it.
+- The rules are split into 20 parts because the whole law exceeds the engine's limits. Each facts file names its part. Keep a record to about four people and eight dates.
+- Opinions of the Supervisor, reasonableness, knowledge and court findings are open inputs.
+
+## Reading by section
+
+- **§§1–10, 102:** offices, registers, directions and the advisory committee.
+- **§§11–25, 25א–25כד:** regulated activities, exemptions, basic and extended licences, conditions, applications, suspension and revocation. §23 grounds are separate from the hearing.
+- **§§26–40:** control permits, officers, capital, permitted activities of associations, trust accounts, reports and meeting records.
+- **§§41–50ו:** misleading conduct, undue influence, tying, housing loans, minors, disclosure, contracts, recorded calls and credit brokerage. Each duty has its own performance event.
+- **§§51–70:** complaints, defects, special supervisor, authorized manager, inspection and closure orders.
+- **§§71–93:** each violation in §72 is its own item. The proceeding then gives the amount, the repeat and continuing additions, argument, demand, appeal, undertaking and publication.
+- **§§94–104:** offences, fines, presumed breach by officers, secrecy, fees and reports to the Knesset.
+- **§§105–127:** amendments to other laws, start dates, existing businesses and temporary closure powers.
+- Repealed sections are listed as repealed and have no effect.
+
+## Questions for review
+
+1. **§12(ג).** A lender with a basic licence passes 25 million on 10 January and has not yet applied on 1 February. May it lend in the meantime, or only after it files? The draft tolerates the first thirty days, up to twice the threshold. `scale.facts`
+2. **§§1, 23.** A licence is suspended for three weeks. Is the lender still a licensee for its duties to customers? The draft keeps the duties and forbids new business. `holders.facts`
+3. **§49א(ב).** A customer asks again for call details already delivered, and the Supervisor has issued no fee directions. May the lender charge? The draft does not treat the charge as a breach. `calls.facts`
+4. **First schedule, item (2)(ב).** The table starts at 25 million. How much capital does an extended lender with 20 million of credit need? The draft requires one million, as in the lowest row. `capital.facts`
+5. **§114(ב), (ג).** A currency exchange operates without a licence in July 2018. The answer depends on whether the later start was postponed, so the draft leaves it open until that is recorded. `holders.facts`

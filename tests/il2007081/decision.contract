@@ -1,0 +1,8 @@
+define case1()
+  under "The seventy days run from the application, or from the day the last requested document arrives" if not (איחור_בהחלטה(@ב1,@20240320))
+define case2()
+  under "The seventy days run from the application, or from the day the last requested document arrives (2)" if איחור_בהחלטה(@ב1,@20240321)
+define case3()
+  under "The seventy days run from the application, or from the day the last requested document arrives (3)" if not (איחור_בהחלטה(@ב2,@20240321))
+define case4()
+  under "The seventy days run from the application, or from the day the last requested document arrives (4)" if איחור_בהחלטה(@ב2,@20240511)

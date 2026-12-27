@@ -1,0 +1,6 @@
+define case1()
+  under "Lenders' money must sit in a separate trust account of a permitted body" if not (הפר_חובת_נאמנות(@מערכת,@כ1,@20250110))
+define case2()
+  under "Lenders' money must sit in a separate trust account of a permitted body (2)" if not (הפר_חובת_נאמנות(@מערכת,@כ1,@20261230))
+define case3()
+  under "Lenders' money must sit in a separate trust account of a permitted body (3)" if הפר_חובת_נאמנות(@מערכת,@כ1,@20261231)

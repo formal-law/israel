@@ -1,0 +1,8 @@
+define case1()
+  under "Holding more than ten percent needs a permit for that person" if not (פעל_בלא_היתר(@דן,@מלווה,@היתר_עניין,@20240110))
+define case2()
+  under "Holding more than ten percent needs a permit for that person (2)" if פעל_בלא_היתר(@רות,@מלווה,@היתר_עניין,@20240110)
+define case3()
+  under "Holding more than ten percent needs a permit for that person (3)" if not (פעל_בלא_היתר(@גיל,@מלווה,@היתר_עניין,@20240110))
+define case4()
+  under "Holding more than ten percent needs a permit for that person (4)" if not (טעון_היתר(@רות,@מלווה,@היתר_שליטה,@20240110))

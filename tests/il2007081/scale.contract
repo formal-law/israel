@@ -1,0 +1,8 @@
+define case1()
+  under "The extended licence is needed only above 25 million, with a month to apply" if היקף_נרחב(@מלווה,@אשראי,@20240110)
+define case2()
+  under "The extended licence is needed only above 25 million, with a month to apply (2)" if not (עסק_בהיקף_נרחב_בלא_מורחב(@מלווה,@אשראי,@20240209))
+define case3()
+  under "The extended licence is needed only above 25 million, with a month to apply (3)" if עסק_בהיקף_נרחב_בלא_מורחב(@מלווה,@אשראי,@20240210)
+define case4()
+  under "Exactly 25 million is not extended scale" if not (היקף_נרחב(@קטן,@אשראי,@20240110))

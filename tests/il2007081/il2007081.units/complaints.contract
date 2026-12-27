@@ -1,0 +1,8 @@
+define case1()
+  under "Both sides must be told the result, and telling one does not discharge the duty to the other" if not (חייב_להודיע_תוצאה(@אורי,@ת1,@דן,@20240202))
+define case2()
+  under "Both sides must be told the result, and telling one does not discharge the duty to the other (2)" if חייב_להודיע_תוצאה(@אורי,@ת1,@מלווה,@20240202)
+define case3()
+  under "An order to correct needs an earlier opportunity to answer" if not (רשאי_להורות_לתקן(@אורי,@ת1,@מלווה,@20240201))
+define case4()
+  under "An order to correct needs an earlier opportunity to answer (2)" if רשאי_להורות_לתקן(@אורי,@ת2,@מלווה,@20240201)

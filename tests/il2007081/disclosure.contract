@@ -1,0 +1,4 @@
+define case1()
+  under "A borrower's identity is disclosed only after default, collection and a request" if גילוי_פרטים_אסור(@מערכת,@נעם,@מלי,@ע1,@20250601)
+define case2()
+  under "A borrower's identity is disclosed only after default, collection and a request (2)" if רשאי_לגלות_למלווה(@מערכת,@נעם,@מלי,@ע1,@20250602)

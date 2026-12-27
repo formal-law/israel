@@ -1,0 +1,6 @@
+define case1()
+  under "A financial report is due only if the committee was consulted, and filing another report does not count" if not (איחר_בדוח(@מלווה,@רבעוני,@20240301))
+define case2()
+  under "A financial report is due only if the committee was consulted, and filing another report does not count (2)" if איחר_בדוח(@מלווה,@רבעוני,@20240302)
+define case3()
+  under "A financial report is due only if the committee was consulted, and filing another report does not count (3)" if not (חייב_בדוח(@מלווה,@שנתי,@20240201))
