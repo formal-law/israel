@@ -1,7 +1,23 @@
-Current-first reading, no historical reconstruction. CC BY-SA 4.0 adapted from https://he.wikisource.org/w/index.php?oldid=2915008
-https://fs.knesset.gov.il/25/law/25_lsr_6192655.pdf
-Gazette pages checked: 512–518 §§1–27 via browserText and official PDF §4. Removed stray continuation of marginal heading in §14.
+# National Authority for Combating Poverty
 
-Expect voted majority only with decision quorum, chair tie break, independent decision cannot borrow attendance. Test late reports, private material, unknown secrecy and commencement.
-One council-year, one opening per meeting and several decisions. Counts for attendance and representation are supplied. Minister denotes Welfare and Social Security. Application of other laws, fit, role recommendations and statutory family categories externally evidenced. MMDD within reporting year, June inclusive. Each act or request carries its own instrument version.
-Independent committee witness fails wrongCommittee. Public quotas ordered social work, lived poverty, relief organizations, Haredi and Arab.
+This first approximation has author checks only. No lawyer reviewed it. At 1a55bdb5 refrigerator safety informed the separate treatment of reports and responsible bodies. Military rescue informed dated approvals, recipient-specific entitlements and later payment. Both examples had two clean model readings without legal review.
+
+[Consolidation](https://he.wikisource.org/w/index.php?oldid=2915008) under CC BY-SA 4.0 and [Gazette](https://fs.knesset.gov.il/25/law/25_lsr_6192655.pdf) pp.512–518. Prior checks covered §§1–27 in the browser text and §4 in the official PDF. The transcription removed a stray marginal heading continuation in §14. No historical reconstruction.
+
+## Scope
+
+* §§1–4. Independent authority in the Ministry of Welfare and Social Security. Cover consultation by specified public bodies, poverty planning, food assistance, coordination, rights, support, policy advice, monitoring and residual functions. External mandates and need require evidence.
+* §§5–6. Follow a measurable national plan of at least five years from council approval to government submission and approval. Annual plans cover the next fiscal year. Keep calendar reporting, website and legislation duties separate. Match each opinion to the committee and referred text, including budget bills. Require placement before debate. YYYYMMDDnn gives date and same-day order.
+* §§7–9. The minister appoints 29 members. Use statutory paragraph numbers for composition counts. Public minima are ordered by social work, lived poverty, aid organizations, Haredi and Arab representation. Supply recommendations, fitness and practicable diversity separately. Test opposite groups for ministry and public chairs. Other chair backgrounds leave the choice open to fellow members. Appointment notices and actual Gazette publication need external checks.
+* §§10–12. One council year with counts supplied. Assume 29 seats for the special meeting threshold. Use a fresh identifier for each vote. A delayed meeting may proceed after thirty minutes but seven attendees cannot decide. Votes cast control the majority, with the chair breaking ties or the deputy in the chair's absence. The vacancy protection needs at least fifteen serving members and leaves quorum requirements intact.
+* §§13–17. Separate automatic departures, mandatory written removal, discretionary removal and suspension following an opportunity to be heard. Treat member status and conflicts at the act. Family includes statutory step relationships. Conflict notice goes to the chair or, for the chair, the minister. Attendance compensation comes from the ministry. Otherwise eligible expenses fall to the council if no other reimbursement is available. Apply the six listed laws to nonstate members' council activity. Amounts, procedure, replacement timing and external duties need separate assessment.
+* §§18–21. The director reports to the ministry director general, supervises staff and has a four-year term plus one two-year renewal. Distinguish the next budget proposal from previous budget performance and its committee copy. Use YYYYMMDD delivery dates and label reports by reporting year. Each January opens the new cycle from 2026. The earlier MMDD timing check is preserved. Website and copy duties lack separate express deadlines. Late filing leaves lateness provable.
+* §§22–27. The center coordinates research when needed. Separate requests through it from ministerial reports. Personal data, private affairs, intelligence and otherwise forbidden disclosure limit the former. Confidentiality independently limits ministerial reports. Preserve other law and require committee approval for implementation regulations. Commencement is six months after 3 April 2025. Undated checks describe the operative period.
+
+## Questions for review
+
+§5(b). Does submission by June include that entire month? planning.facts includes 30 June and excludes 1 July. A statutory interpretation requiring presentation before June would affect both timely performance and annual planning.
+
+§10(b). With fifteen members serving, five demand a meeting. The draft uses the authorized complement of 29 and requires ten. Counting only serving members would suffice with five. Section 12 saves acts despite vacancies but does not expressly resolve the denominator.
+
+§21. A budget execution report reaches the director general by 1 April and the committee copy is missing. delivery.facts treats the copy as outstanding without assigning the director's deadline to it. Instructions applying one deadline to both recipients would change the timeliness question.

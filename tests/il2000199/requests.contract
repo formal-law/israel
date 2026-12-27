@@ -1,0 +1,8 @@
+define case1()
+  under "An assistant receives two items on different days" if נותרה_חובת_מידע(@דן,@טל,@גל,@משרד,@שני,@0) and נותרה_חובת_מידע(@דן,@טל,@גל,@משרד,@שני,@199)
+define case2()
+  under "An assistant receives two items on different days (2)" if not נותרה_חובת_מידע(@דן,@טל,@גל,@משרד,@שני,@300) and עמידה_בדרישה(@דן,@טל,@גל,@משרד,@אחד)
+define case3()
+  under "An assistant receives two items on different days (3)" if not עמידה_בדרישה(@דן,@טל,@גל,@משרד,@שני) and not קנס_מידע(@דן,@טל,@גל,@משרד,@שני,@199)
+define case4()
+  under "An assistant receives two items on different days (4)" if קנס_מידע(@דן,@טל,@גל,@משרד,@שני,@300)
