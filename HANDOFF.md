@@ -8,8 +8,8 @@ All readings are provisional. No lawyer has checked them.
 ## Current checkpoint
 
 Last verified content commit: `45324bcbd` (27 December 2026). 1070 of 1088 titles have a whole-title revision, up from 820
-at the start of that day. 36 of them are at a higher level than first approximation. A first approximation means that one model
-wrote the rules and tests, that all its tests pass, and that no blind reader has tested it.
+at the start of that day. 36 are at a higher level than first approximation. In a first approximation one model writes the rules
+and tests. Independent sampling and targeted repairs alone do not advance that title to a higher level.
 
 What was checked:
 
@@ -21,9 +21,10 @@ What was checked:
 * A regression sample at `410ff5699`: 4868 of the 11975 test files of the titles revised until then passed, none failed. The rest belong to titles that
   did not change that day and passed when they were recorded.
 
-The quality sample is the table in the [decisions](inventory/decisions.md): on 54 titles, readers who had not seen the drafts wrote 1190 cases
-that could be run. 667 answers differed from the older rules and 218 from the new ones. Most of the differences that
-remain are readings one can argue about, or facts missing from a case, but some are mistakes.
+In the [55-title sample](inventory/decisions.md#what-the-blind-samples-changed), readers saw the draft rules
+and source material without the author tests or reviews. Across 1,221 runnable records with 2,905 questions,
+672 answers differed from expectations before repairs and 219 after replay. Another 180 records were rejected.
+Differences include incomplete facts, disputed readings and mistakes. The sample cannot estimate accuracy.
 
 ### What is unfinished
 
