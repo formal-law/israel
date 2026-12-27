@@ -3,20 +3,23 @@
 python3 -B tools/estimate.py ID [NAME ...] [--rules N]
 
 For each manifest tests/ID/NAME.parts (all of them without NAME) this prints the engine's own
-estimate on the draft in publications/, then the N rules that seem to cost most. The engine adds
-up the whole law, including rules that no question reaches, so tools/test.py can fail where
-tools/cases.py passed. The ranking of rules is approximate. The engine's figures are exact.
+estimate on the draft in publications/, over a limit or not, then the clauses that take one
+percent or more of a limit. The engine adds up the whole law, including rules that no question
+reaches, so tools/test.py can fail where tools/cases.py passed. If the engine names no clause,
+the N rules that seem to cost most are listed instead, by a rough count of the text.
 """
 
 import argparse
 import re
+import subprocess
 from tempfile import TemporaryDirectory
 
-from history import ROOT, require
-from test import drafted, latest, law, redirect
+from history import ROOT
+from test import LAW, drafted, latest, redirect
 
-LIMITS = {"input tuples": 65_536, "ground heads": 32_768, "applications": 131_072, "quantifier branches": 524_288,
-          "expression nodes": 2_000_000}
+# The budget in ../hereby/Law/Estimate.lean. Applications with a constant-false body do not count.
+LIMITS = {"input tuples": 65_536, "ground heads": 32_768, "applications": 131_072, "witness bindings": 262_144,
+          "quantifier branches": 524_288, "aggregate terms": 524_288, "expression nodes": 2_097_152}
 FIELD = re.compile(r"([^\s,:()]+)\s*:\s*([^\s,:()]+)")
 
 
@@ -61,20 +64,22 @@ def main():
             continue
         with TemporaryDirectory() as folder:
             copy = redirect(path, folder, lambda source: drafted(source, laws))
-            try:
-                report = law("estimate", copy)
-            except ValueError as error:
-                print(f"{path.stem}: {error}")
-                continue
+            run = subprocess.run([LAW, "estimate", copy], capture_output=True, encoding="utf-8", timeout=600)
             text = "\n".join((copy.parent / line.split(" ")[1]).read_text() for line in copy.read_text().splitlines()
                              if line.split(" ")[0] in ("book", "record"))
-        parts = []
-        for label, limit in LIMITS.items():
-            if match := re.search(rf"(\d+) {label}", report):
-                parts.append(f"{label} {int(match[1]):,} ({100 * int(match[1]) // limit}%)")
-        require(parts, f"{path.stem}: no estimate in the engine's answer")
-        print(f"{path.stem}: " + " · ".join(parts))
-        for branches, applications, name, label in costly(text)[:args.rules]:
+        found = {label: int(match[1]) for label in LIMITS if (match := re.search(rf"(\d+) {label}", run.stdout))}
+        if not found:
+            print(f"{path.stem}: {(run.stderr + run.stdout).strip()[-300:]}")
+            continue
+        if skipped := re.search(r"(\d+) constant-false bodies", run.stdout):
+            found["applications"] -= int(skipped[1])
+        over = [label for label, count in found.items() if count > LIMITS[label]]
+        print(f"{path.stem}: " + " · ".join(f"{label} {count:,} ({100 * count // LIMITS[label]}%)" for label, count in found.items())
+              + (f" · OVER: {', '.join(over)}" if over else ""))
+        clauses = re.findall(r"^\d+% of the .*$", run.stdout, re.M)
+        for line in clauses[:args.rules]:
+            print(f"  {line}")
+        for branches, applications, name, label in [] if clauses else costly(text)[:args.rules]:
             print(f"  {branches:>9,} branches {applications:>8,} applications  {name} {label}")
 
 
