@@ -1,11 +1,31 @@
-# Knowledge-intensive industry, first reading
+# Knowledge-intensive industry (temporary provision), 2023
 
-Expect both cash and allotment in window through 2026-12-31. Later event governs and a different investor’s allocation fails. Exactly 7% qualifies domestically but not for an ordinary foreign acquisition. A 90-day request qualifies and a 91-day request fails. Loan income must exceed NIS 30m, USD 10m suffices. Use 2023 for first-year staffing only on a 2023 loan. Secured disputed overpayment may wait through decision day plus 30, unsecured cannot. Missing security stays open.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-[2026 Gazette pp.377, 386–387](https://fs.knesset.gov.il/25/law/25_lsr_12846788.pdf) §§52–53 with operative embedded §§11–12. §12 dates the R&D statute, §11 expressly covers acquisition payments in 2023–26. [Consolidation](https://he.wikisource.org/w/index.php?oldid=3037682), CC BY-SA 4.0. [2023 original pp.575–576](https://fs.knesset.gov.il/25/law/25_lsr_3012773.pdf#page=13) §8 incorporated into amendment 220 §2 (Income Tax Ordinance §92א). Identify the original instrument rather than relying on OCR for Hebrew dates. §5(f)(3) corrupted markup restored to (ד)(6) by parallel (f)(1). Only current text.
+## Sources
 
-Each investor, lender, borrower, partnership and company uses one actor domain. An investment identifies one issuer, investor, cash leg and allotment. One sale agreement per sale, one control sequence and payment cohort per acquisition, one loan per contract (including syndicated contracts), one assessment per credit. Asset transfers bind transferor, acquirer and asset. Date numbers are YYYYMMDD. Years are tax years. Elapsed calendar days and months are nonnegative inclusive upper bounds. Employment and payroll changes are percentage declines, no decrease represented by zero, group exception by matching percentage. §10 changes the staffing baseline only. Each monetary fact uses NIS unless expressly USD, with statutory exchange-rate dates and consolidated accounting aggregates supplied externally. Percentage products assume exact representable results.
+[2026 Gazette pp. 377, 386–387](https://fs.knesset.gov.il/25/law/25_lsr_12846788.pdf) §§52–53 with the embedded §§11–12. §12 dates the R&D credit statute, while §11 expressly covers acquisition payments in tax years 2023–2026. [Consolidation](https://he.wikisource.org/w/index.php?oldid=3037682), CC BY-SA 4.0. [2023 original pp. 575–576](https://fs.knesset.gov.il/25/law/25_lsr_3012773.pdf#page=13) §8, incorporated into amendment 220 §2 (Income Tax Ordinance §92A). In §5(f)(3) corrupted markup was restored to (d)(6) by the parallel (f)(1). Only the current text is here.
 
-A record supplies unique dates, amounts and rates per role and complete relevant annual loan history. Unknown evidence remains open. The numeric sample only tests selected boundaries. §2 continuity and certification, payment adjustments, related-party totals, group transfers, regulator findings, §7 regulation terms, interest and linking are external. Each credit component, cap, denial and carry is queried separately. §8 covers amended boundaries only, with the valuation band checked against the incorporated §92א. No reconstruction of old snapshots, full tax assessment, departmental regulations or forecasts.
+## How to supply records
 
-25 contracts passed. Making the NIS 30m loan income cutoff inclusive failed incomeEqual().
+Days are YYYYMMDD, years are tax years, amounts are shekels unless the name says dollars, and percentages are whole numbers. An investment has one investor, one company, one day on which the full cash price was completed and one allotment day. An acquisition is one buyer's series of purchases in one target. A loan has one borrower and may have several lenders. Events, relationships and measurements are closed registers. A doubtful row is entered as `משתנה`. Each threshold also has an open finding, read only when no measurement is recorded. Supply every sale, receipt, filed return and notice. Declines in staff and payroll are percentages, zero when there was none, and include the whole group separately.
+
+## Reading by section
+
+- **1.** The research company test is applied on the investment day, with annual figures for that tax year. The day count of the 90-day partnership request excludes the founding day.
+- **2.** A payment and an allotment must both fall between 31 July 2023 and 31 December 2026. The benefit period ends on the third anniversary of the investment day, inclusive. A Director's exemption for a forced sale works from the approval day. Receipts reduce the base, and benefits already granted to the investor or a relative reduce the NIS 4 million cap. The surtax component uses the uncapped investment, as the text says. The company's duty runs separately to investor and Director. Interest and linkage amounts are not computed.
+- **3–4.** Four months before and twelve after signing. An approved late payment adds a window from the day the price was fully received. The first election binds.
+- **5.** Control is the first purchase that brings every class to 80 percent within twelve months of the first purchase in the series. Payments are grouped by the later of control year and payment year, and each group has its own five years. Equity and refunds attributed to a group are supplied. `ניכוי_בשנה` gives entitlement and `סכום_ניכוי_מותר` the amount. A single failed year returns in the year after the period. Silence of the Innovation Authority for more than 90 days is approval.
+- **6, 10.** Exemption is asked for one interest payment on a given day, using conditions up to that day. The base year for staff is 2023 for a loan of 2023 and the preceding year otherwise. A later breach makes the borrower liable.
+- **7.** Equivalence of the regulations to the deduction is an open evaluation. The duty to make them is read from publication on 31 March 2026. Security defers only the disputed part of the excess.
+- **8.** Only the boundaries added to the other statute are kept. **9.** Both officers must report on every topic and year.
+
+Status under the encouragement laws, accounting classification, exchange rates, tax avoidance, regulations and the content of approvals are external.
+
+## Questions for review
+
+1. **§1 partnership.** An approved but unregistered partnership invests in two companies. The two conditions at the end of the definition are applied to it too. A narrower reading applies them only to registered partnerships. No record yet.
+2. **§5(c)(1).** A buyer with 30 percent since 2020 buys 50 percent in 2024. If the older purchase is listed in the series the draft refuses control. `acquisition.facts` shows the day after twelve months. One could count only the later purchases.
+3. **§5(d)(6), §6(b)(6).** The plant shrinks 25 percent and the group 30. The exception says shrank “at the rate” of the group. The draft also accepts a smaller decline than the group's (`foreign.facts`).
+4. **§3(e).** Whether late payment replaces the original window or adds to it, and which instalment starts it. The draft adds, from full receipt (`rollover.facts`).
+5. **§2(c).** Whether the rate for the surtax component is the surtax rate or the capital gains rate. The draft uses the surtax rate. No record yet.

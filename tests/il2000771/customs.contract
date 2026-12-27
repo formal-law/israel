@@ -1,0 +1,8 @@
+define case1()
+  under "Customs waits for the officer's notice about a tire importer, and guarantee regulations need the finance minister" if חובה_לעכב_במכס(@גל,@20250602) and not חובה_לעכב_במכס(@גל,@20250601) and not חובה_לעכב_במכס(@גל,@20250603)
+define case2()
+  under "Customs waits for the officer's notice about a tire importer, and guarantee regulations need the finance minister (2)" if not (חובה_לעכב_במכס(@דן,@20250602))
+define case3()
+  under "Customs waits for the officer's notice about a tire importer, and guarantee regulations need the finance minister (3)" if רשאי_להתקין_תקנה(@שרה,@טופס,@20250601) and not רשאי_להתקין_תקנה(@שרה,@ערובה,@20250601)
+define case4()
+  under "Customs waits for the officer's notice about a tire importer, and guarantee regulations need the finance minister (4)" if חייב_השר_לדווח(@שרה,@שנת25,@20260101) and not חייב_השר_לדווח(@שרה,@שנת25,@20250601)

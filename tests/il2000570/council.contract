@@ -1,0 +1,8 @@
+define case1()
+  under "Eight open a meeting and six decide, five cannot even after a half hour delay" if ישיבה_כדין(@1) and התקבלה_החלטה(@ה1) and not התקבלה_החלטה(@ה3)
+define case2()
+  under "Eight open a meeting and six decide, five cannot even after a half hour delay (2)" if ישיבה_כדין(@2) and not התקבלה_החלטה(@ה2)
+define case3()
+  under "A third of the members may demand a meeting within seven days" if יש_לקיים_ישיבה_מיוחדת(@ד1,@20250310) and not יש_לקיים_ישיבה_מיוחדת(@ד2,@20250310)
+define case4()
+  under "A third of the members may demand a meeting within seven days (2)" if איחור_בישיבה_מיוחדת(@ד1,@20250318) and not יש_לקיים_ישיבה_מיוחדת(@ד1,@20250318)

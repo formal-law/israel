@@ -1,0 +1,8 @@
+define case1()
+  under "The first choice binds. A sale after exactly six months to an outsider and to a relative" if חסום(@מ1,@ניכוי_חילוף,@20240801) and not חסום(@מ1,@זיכוי,@20240801)
+define case2()
+  under "The first choice binds. A sale after exactly six months to an outsider and to a relative (2)" if not (הופרה_החזקה_בחילוף(@מ1,@20240710))
+define case3()
+  under "The first choice binds. A sale after exactly six months to an outsider and to a relative (3)" if הופרה_החזקה_בחילוף(@מ2,@20240710)
+define case4()
+  under "The first choice binds. A sale after exactly six months to an outsider and to a relative (4)" if הופרה_החזקה_בחילוף(@מ3,@20240710)

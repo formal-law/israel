@@ -1,0 +1,6 @@
+define case1()
+  under "Outside Israel an American military process keeps Israel out even after a special decision" if ישראל_לא_תפעיל_שיפוט_בחוץ(@ע1,@19950120)
+define case2()
+  under "Outside Israel an American military process keeps Israel out even after a special decision (2)" if ישראל_לא_תפעיל_שיפוט_בחוץ(@ע2,@19950110) and not ישראל_לא_תפעיל_שיפוט_בחוץ(@ע2,@19950120)
+define case3()
+  under "Outside Israel an American military process keeps Israel out even after a special decision (3)" if חובת_התייעצות_דיפלומטית(@ע2,@19950120) and not חובת_התייעצות_דיפלומטית(@ע1,@19950120)

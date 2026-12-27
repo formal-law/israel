@@ -1,0 +1,4 @@
+define case1()
+  under "Two couples may exchange consents, a third donor with no tie to them may not join" if חילופי_הסכמות(@ת_א,@ת_ב) and not חילופי_הסכמות(@ת_א,@ת_ג)
+define case2()
+  under "Two couples may exchange consents, a third donor with no tie to them may not join (2)" if תמורה_אסורה(@הסכמת_ג) and not תמורה_אסורה(@הסכמת_ב)

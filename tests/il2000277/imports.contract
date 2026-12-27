@@ -1,0 +1,6 @@
+define case1()
+  under "A family imports three cars, and six months end on the matching day" if יבוא_אישי_פטור(@דן,@אדומה,@19940831) and יבוא_אישי_פטור(@דן,@כחולה,@19941001)
+define case2()
+  under "A family imports three cars, and six months end on the matching day (2)" if not (יבוא_אישי_פטור(@דן,@לבנה,@19950228))
+define case3()
+  under "A family imports three cars, and six months end on the matching day (3)" if יבוא_אישי_פטור(@דן,@ספה,@19950228) and not יבוא_אישי_פטור(@דן,@שולחן,@19950301)

@@ -1,0 +1,8 @@
+define case1()
+  under "Full marketed weight sets each target, vehicles need thirty percent of it" if לא_עמד_ביעד(@גל,@ייצור,@חמישית)
+define case2()
+  under "Full marketed weight sets each target, vehicles need thirty percent of it (2)" if לא_עמד_ביעד(@גל,@ייצור,@שישית) and סכום_בסיסי_לעיצום(@גל,@ייצור,@שישית,@2000)
+define case3()
+  under "Full marketed weight sets each target, vehicles need thirty percent of it (3)" if not (לא_עמד_ביעד(@דן,@יבוא_רכב,@שישית))
+define case4()
+  under "Full marketed weight sets each target, vehicles need thirty percent of it (4)" if not (חייב_בזרם(@שי,@יבוא_צמיגים,@שישית))

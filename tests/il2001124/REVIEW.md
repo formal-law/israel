@@ -1,5 +1,32 @@
-First current reading only. Earlier changes included via https://he.wikisource.org/w/index.php?oldid=2967302 (CC BY-SA 4.0), without separate historical versions.
-https://fs.knesset.gov.il/20/law/20_lsr_491910.pdf
-Gazette pages checked: https://olaw.org.il/laws/law-2702.pdf pp. 256 opening and adoption, 278 §§70,73 rendered. §73 defers specified other provisions including export procedure, not §70. A declaration must actually be under the referenced Ordinance provision.
-Expected: five years allows ordinary signature. Four needs approval, with 90 days permitted but 91 barred. Another employer's appointment fails. Open approval leaves signature unsettled. Two defences needed for appointor liability, either one for manager.
-A snapshot per actor, company, authorization, offence and goods. Each decision has one employer, clerk and duration. Signature checks isolate §3A from annual fee and pending discipline. Binding signature authority required in corporate employment. Criminal proceedings must concern the same alleged offence. Registration and actual appointment are observations distinct from eligibility. Calendar periods use completed units or explicit statutory windows. Forwarding uses §24B substitutions subject to its exclusions, with registration and retention illustrated. External qualifications, exact administrative procedures and adaptations remain for review. Eight checks. Tightening <=90 to <90 failed ninety.
+# Customs Agents Law, 5725–1964
+
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
+
+## Sources
+
+Gazette 2702 p.278 §§70 and 73: https://fs.knesset.gov.il/20/law/20_lsr_491910.pdf and https://olaw.org.il/laws/law-2702.pdf. Consolidation: https://he.wikisource.org/w/index.php?oldid=2967302 (CC BY-SA 4.0). Current text only, without separate historical versions. §73 of the amending act postpones specified other provisions, including the export procedure, but not §70. An act counts as a declaration only if it is made under the Ordinance provision named in §3א(ב).
+
+## How to supply records
+
+Dates are YYYYMMDD. Decisions, appointments, customs actions, documents and offences have identifiers. Give each decision its maker, subject, status, measure, ground and day. Registers of events are closed and must be complete. State residence on each day tested. A customs action needs its performer, the person in whose name it was done and the client.
+
+## Reading by section
+
+* §§3–3א, 16: registration, permission in a given year, an individual act and its prohibition are separate. A company acts through a registered individual or its own clerk. Declarations by a clerk need five years since approval or an approval of up to 90 days.
+* §4: training runs from date to date. The trainer’s five years are tested when training starts. Relief needs a request and the director’s finding. Former officials must apply between one and two years after leaving.
+* §§5, 11: a company that loses its responsible agent has 60 days to restore the condition.
+* §§6, 31: January is open for payment. From February the agent may act only after January payment or double payment. The year of registration is exempt.
+* §§11–14: a decision needs the director in office, a prior hearing and, where stated, prior consultation. A pending charge on the same matter blocks removal, warning and reprimand. A temporary ban ends after three months unless an investigation is pending.
+* §§16–19: employment by one appointor, written appointment, approval and qualification are separate inputs. A temporary approval lapses after one year.
+* §§20–22, 25: duties run to the client or authority named. Personal tax liability needs the director’s own decision.
+* §§27–29א: either defence clears a manager or principal. An appointor needs reasonable measures and lack of permission or knowledge.
+* §24ב: international forwarders share the rules except the excluded sections.
+* External: examination content, regulations, the appeal period (the appeals chapter was repealed), tax calculation and the date of first publication needed for §33(ג).
+
+## Questions for review
+
+1. §§6(ב), 31: may an agent act on 15 January before paying? The draft says yes. See `ninety`, which tests the last day of January.
+2. §4(א)(4): must the trainer already have five years when training begins, or only when it ends? The draft requires the start. See `eligibility`.
+3. §3א(ב)(1): does a clerk’s five-year seniority survive a change of employer? The draft counts from any valid earlier approval. No record tests a change.
+4. §14(ב): does a pending charge also block a temporary ban under §13? The draft says no because the clause lists removal, warning and reprimand. See `removal`.
+5. §4(ד)(2): does “final judgment of a competent tribunal” qualify only discharge from the army, or also police dismissal and civil service disqualification? The draft requires it for all three through one input. No record tests this.

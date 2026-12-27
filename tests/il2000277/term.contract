@@ -1,0 +1,8 @@
+define case1()
+  under "The agreement runs from the exchange of notes to the end of a year after written notice" if בתוקף(@19940112) and not בתוקף(@19940111)
+define case2()
+  under "The agreement runs from the exchange of notes to the end of a year after written notice (2)" if בתוקף(@20010301) and not בתוקף(@20010302)
+define case3()
+  under "The agreement runs from the exchange of notes to the end of a year after written notice (3)" if חובת_פרסום_התחילה(@19940112) and not חובת_פרסום_התחילה(@19940201)
+define case4()
+  under "The agreement runs from the exchange of notes to the end of a year after written notice (4)" if חובת_פרסום_הסיום(@20000301) and not חובת_פרסום_הסיום(@20000401)

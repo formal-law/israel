@@ -1,0 +1,2 @@
+define case1()
+  under "Eighty five percent is collected per business, so a surplus at one garage does not cover the other" if חייב_לאסוף_מן_העסק(@גל,@ייצור,@מוסך2,@שישית) and not חייב_לאסוף_מן_העסק(@גל,@ייצור,@מוסך1,@שישית)

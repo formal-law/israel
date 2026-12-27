@@ -1,0 +1,6 @@
+define case1()
+  under "A movable passes to the state after ten years and a full year of steps approved by the court" if חייב_להעביר_למדינה(@תכשיט,@ג1_מיטלטלין,@20270401) and not חייב_להעביר_למדינה(@תכשיט,@ג1_מיטלטלין,@20270330)
+define case2()
+  under "A movable passes to the state after ten years and a full year of steps approved by the court (2)" if חייב_להעביר_למדינה(@שעון,@ג2_נכס_קטן,@20270401) and not חייב_להעביר_למדינה(@שעון,@ג1_מיטלטלין,@20270401)
+define case3()
+  under "A movable passes to the state after ten years and a full year of steps approved by the court (3)" if not (חייב_להעביר_למדינה(@תכשיט,@ג2_נכס_קטן,@20270401))

@@ -1,0 +1,8 @@
+define case1()
+  under "A resident's gift to a brother-in-law is local, a stranger's or a foreigner's is central" if across some record (לוועדה_המקומית(@ת_דן)) and across some record (not (לוועדה_המקומית(@ת_דן)))
+define case2()
+  under "A resident's gift to a brother-in-law is local, a stranger's or a foreigner's is central (2)" if (לוועדה_המקומית(@ת_דן) and תושב_ישראל(@דן)) or (לוועדה_המרכזית(@ת_דן) and not תושב_ישראל(@דן))
+define case3()
+  under "A resident's gift to a brother-in-law is local, a stranger's or a foreigner's is central (3)" if לוועדה_המרכזית(@ת_רון) and not לוועדה_המקומית(@ת_רון)
+define case4()
+  under "A resident's gift to a brother-in-law is local, a stranger's or a foreigner's is central (4)" if לוועדה_המרכזית(@ת_נוי) and not לוועדה_המקומית(@ת_נוי)

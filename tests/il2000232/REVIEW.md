@@ -1,14 +1,33 @@
-First reading. Expected before drafting
-- An identified supervisor with a grant for cleanliness chapter B can demand ID on 27 January 2028 absent deferral, never on the prior day or for chapter A under this amendment. Unknown deferral keeps that result open.
-- An inspector's residential entry requires the matching warrant. Another address fails. Danger excuses immediate identification only for inspectors.
-- Civil service fines at one third pass the single adjudicator ceiling. One unit more fails.
+# Environmental Protection (Supervision and Enforcement Powers) Law, 2011
 
-Sources and scope
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-[SH 3571](https://fs.knesset.gov.il/25/law/25_lsr_14270421.pdf), 948 and 985, enacted 17 July 2026 and published 27 July. §§25 and 28. The special timings in §28(a)(1)–(2) concern other provisions. Default start is publication plus 18 months. Actual deferral by order remains evidence. Checked every candidate line against the [pinned consolidation](https://he.wikisource.org/w/index.php?oldid=3059001), CC BY-SA 4.0. No separate correction identified in the packet. Sections 20–36 record incorporation by the [2011 act](https://fs.knesset.gov.il/18/law/18_lsr_301171.pdf), SH 2290 p.738, with §24 as consolidated. Target texts and earlier versions are outside this snapshot. The service sunset and prospective schedule date are retained as application annotations.
+## Sources
 
-Objects and limits
+[Pinned consolidation](https://he.wikisource.org/w/index.php?oldid=3059001), CC BY-SA 4.0. The latest amendment is in [SH 3571](https://fs.knesset.gov.il/25/law/25_lsr_14270421.pdf), pp. 948 and 985, sections 25 and 28, enacted 17 July and published 27 July 2026. Section 25 adds item 3 to the second schedule 18 months after publication, unless deferred by an order for up to a year. The special dates in section 28(a)(1)–(2) concern other provisions. No separate correction was found. Sections 20–36 record amendments incorporated by the [2011 law](https://fs.knesset.gov.il/18/law/18_lsr_301171.pdf), SH 2290 p. 738. Earlier editions of this title and of the amended laws are outstanding.
 
-One person may hold multiple appointments. Each grant binds an instrument and a law or law fragment. Use a service witness for the service branch only. Appointment evidence is current at the specified day, qualifications assessed at appointment. Each operation identifies one time, one request or refusal and its addressee, with a separate site for each proposed entry. One offence and linked item per seizure query. Each document is a version for one inquiry, and each proceeding concerns one respondent and sanction. Security predicates are additional gates, not independent grants of inspection. Officer rank equivalence, ministerial office, clearance, deadlines for police response, procedural notices, incorporated criminal and disciplinary procedures and the contents of regulations require external evidence. Section 8(d) imports (a) without uniform, not the emergency exemption. The temporary service branch follows the pinned 31 August 2026 sunset with continuation for earlier starters still serving. Transition ends before the second publication anniversary. First procedure deadlines use calendar days after commencement. Amounts use common integral units. Date tests apply the consolidated schedules, without reconstructing earlier schedule membership.
+## How to supply records
 
-13 contracts passed. In a temporary copy a warrant fixed to the house regardless of requested address failed wrongHome. Tests distinguish schedule scope, orders, safety exception, senior officer versus authorized officer, and the fine limit. No complete historical or formal legal review.
+Days are `YYYYMMDD`. Each use of a power is one operation: one actor, day, enactment, kind of power and addressee. Each appointment document names its holder, kind, enactments and powers. Give each enactment its item number in the schedules. Order within a day, needed for detention and later identification, uses numbered stages. Offices, appointments, orders and notices are complete registers. Suspicion, danger, relevance and qualifications stay open unless recorded.
+
+## Reading by section
+
+* **3–4ב, 8א, 40.** The appointment conditions decide whether the appointment has effect. The police answer must arrive within three calendar months. An appointment survives a change of minister. Former inspectors act for at most two years from publication, through 5 April 2013, or until a new appointment.
+* **5–6.** A supervisor and a civic server have only the section 5 powers. A supervisor acts under the second schedule, an inspector and a civic server under the first. Entry into a home needs an order for that home.
+* **7.** Detention rests on refusal of an earlier lawful demand by the same inspector to the same person. It ends when a police officer arrives.
+* **8.** An inspector is excused from identification when it would frustrate the power or endanger someone. The draft gives a supervisor no such excuse.
+* **8א–8ב.** The temporary chapter ends on 31 August 2026 except for a person who began serving earlier. Whether it lapsed earlier for lack of regulations is recorded separately. The fine limits are one third, one sixth and one tenth of the subsistence allowance, by track.
+* **10–18.** A senior officer may delay entry. Only an authorized officer may restrict documents and objects. A missing clearance bars the operation.
+* **19.** The first procedure was due by 30 October 2011, or from the prime minister by 29 November 2011.
+* **20–36.** The text only reports incorporation. Contents belong to the amended laws.
+* **37–38, 41.** Required consultations and consents are listed by kind of regulation or order. Parallel powers of other bodies remain.
+
+The procedural provisions incorporated by reference, regulations and the working procedure are external.
+
+## Questions for review
+
+1. **4(1).** The police clear an employee four months after receiving the details. Can the minister appoint the employee? The draft says no. See `powers.facts`.
+2. **8(ד).** A supervisor faces violence if a badge is shown. May the supervisor act without it? The draft says no, because subsection (ד) imports only subsection (א). No record isolates this yet.
+3. **13(א).** An officer delays entry on a ground that did not exist. Must the inspector still wait? The draft says no and leaves the ground open. See `security.facts`.
+4. **8א.** A person began serving on 31 August 2026 itself. Does service continue as an inspector? The draft requires a start before that day.
+5. **40.** Does “two years from publication” include 5 April 2013? The draft includes it. The old rules did not.

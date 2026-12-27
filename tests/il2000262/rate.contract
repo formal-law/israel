@@ -1,0 +1,8 @@
+define case1()
+  under "Half of each index, then the ceiling" if תעריף_רגיל(@בית,@2025,@10300) and תעריף_רגיל(@חנות,@2025,@10200) and not תעריף_רגיל(@חנות,@2025,@10300)
+define case2()
+  under "A pergola with exactly forty per cent gaps keeps its exclusion when covered" if across some record (הכיסוי_אינו_מוסיף_שטח(@פרגולה1,@בית,@2025)) and across some record (not (הכיסוי_אינו_מוסיף_שטח(@פרגולה1,@בית,@2025)))
+define case3()
+  under "A pergola with exactly forty per cent gaps keeps its exclusion when covered (2)" if הכיסוי_אינו_מוסיף_שטח(@פרגולה1,@בית,@2025) or משמשת_לחניה_או_לאחסנה(@פרגולה1,@2025)
+define case4()
+  under "A pergola with exactly forty per cent gaps keeps its exclusion when covered (3)" if not (הכיסוי_אינו_מוסיף_שטח(@פרגולה2,@בית,@2025))

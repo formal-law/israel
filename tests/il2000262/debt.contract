@@ -1,0 +1,8 @@
+define case1()
+  under "A company's final debt reaches its controlling holder unless the property is a home" if across some record (רשאית_לגבות_מבעל_השליטה(@דן,@חוב1,@20250601)) and across some record (not (רשאית_לגבות_מבעל_השליטה(@דן,@חוב1,@20250601)))
+define case2()
+  under "A company's final debt reaches its controlling holder unless the property is a home (2)" if רשאית_לגבות_מבעל_השליטה(@דן,@חוב1,@20250601) or משמש_למגורים(@משרד,@2024)
+define case3()
+  under "A company's final debt reaches its controlling holder unless the property is a home (3)" if not (רשאית_לגבות_מבעל_השליטה(@דן,@חוב1,@20250101) or רשאית_לגבות_מבעל_השליטה(@דן,@חוב1,@20250801))
+define case4()
+  under "A company's final debt reaches its controlling holder unless the property is a home (4)" if not (רשאית_לגבות_מבעל_השליטה(@גל,@חוב1,@20250601))

@@ -1,0 +1,4 @@
+define case1()
+  under "A third consecutive term waits four years, and three months without a meeting call for one" if not רשאי_למנות_להיגוי(@השר,@עדי,@איש_דת,@20200101) and not רשאי_למנות_להיגוי(@השר,@עדי,@איש_דת,@20231231) and רשאי_למנות_להיגוי(@השר,@עדי,@איש_דת,@20240101)
+define case2()
+  under "A third consecutive term waits four years, and three months without a meeting call for one (2)" if not חייב_לכנס_היגוי(@פרופ,@20240429) and חייב_לכנס_היגוי(@פרופ,@20240430) and not חייב_לכנס_היגוי(@פרופ,@20240502)

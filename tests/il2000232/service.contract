@@ -1,0 +1,8 @@
+define case1()
+  under "A civic server who began before the sunset stays an inspector and a later starter does not" if מינוי_בתוקף(@כתב1,@20260901) and not מינוי_בתוקף(@כתב2,@20260901)
+define case2()
+  under "A civic server who began before the sunset stays an inspector and a later starter does not (2)" if המינוי_מקנה(@כתב1,@מפגעים,@דרישת_זהות,@20260901) and not המינוי_מקנה(@כתב1,@מפגעים,@חקירה,@20260901)
+define case3()
+  under "A fine of one third stands, one unit more does not" if דן_יחיד_רשאי_להטיל(@רות,@ל1,@קנס) and not דן_יחיד_רשאי_להטיל(@רות,@ל2,@קנס) and דן_יחיד_רשאי_להטיל(@רות,@ל2,@נזיפה)
+define case4()
+  under "The second schedule can be changed without the interior security minister, the first cannot" if השר_רשאי_להתקין(@שר,@צו2,@20260901) and not השר_רשאי_להתקין(@שר,@צו1,@20260901)

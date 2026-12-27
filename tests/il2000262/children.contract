@@ -1,0 +1,8 @@
+define case1()
+  under "Each qualifying child counts from 2026, up to ninety per cent" if הנחה_מצטברת_בעד_ילדים(@דן,@דירה,@2026,@90) and not הנחה_מצטברת_בעד_ילדים(@דן,@דירה,@2026,@100) and not נספר_להנחה(@דן,@גל,@דירה,@2025)
+define case2()
+  under "Each qualifying child counts from 2026, up to ninety per cent (2)" if across some record (הנחה_מצטברת_בעד_ילדים(@רות,@בית,@2026,@30)) and across some record (not (הנחה_מצטברת_בעד_ילדים(@רות,@בית,@2026,@30)))
+define case3()
+  under "Each qualifying child counts from 2026, up to ninety per cent (3)" if not הנחה_מצטברת_בעד_ילדים(@רות,@בית,@2026,@30) or משתלמת_בעדו_גמלת_נכות(@נועם,@2026)
+define case4()
+  under "A disabled resident's rate applies although another person holds, and bars a second discount" if הפחתה_מותרת(@עמותה,@הוסטל,@2026,@30) and not הפחתה_מותרת(@עדי,@בית,@2026,@30)

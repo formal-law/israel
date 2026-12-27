@@ -1,0 +1,8 @@
+define case1()
+  under "Detention follows a refusal of a lawful demand by the same inspector and ends when a police officer arrives" if רשאי_לעכב(@ע1,@1) and not רשאי_לעכב(@ע1,@2)
+define case2()
+  under "Detention follows a refusal of a lawful demand by the same inspector and ends when a police officer arrives (2)" if not (רשאי_לעכב(@ע2,@1))
+define case3()
+  under "An order may put off the cleanliness chapter by up to a year" if not מנוי_בתוספת(@ניקיון_ב,@שנייה,@20280531) and מנוי_בתוספת(@ניקיון_ב,@שנייה,@20280601)
+define case4()
+  under "An order may put off the cleanliness chapter by up to a year (2)" if not (דחייה_תקפה(@20290128,@20280531))

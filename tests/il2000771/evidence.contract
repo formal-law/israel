@@ -1,0 +1,8 @@
+define case1()
+  under "Unknown cutting or weights leave the target open, and a year across two periods has no rate" if across some record (הושג_היעד(@גל,@ייצור,@כל_הארץ,@ראשונה)) and across some record (not (הושג_היעד(@גל,@ייצור,@כל_הארץ,@ראשונה)))
+define case2()
+  under "Unknown cutting or weights leave the target open, and a year across two periods has no rate (2)" if הושג_היעד(@גל,@ייצור,@כל_הארץ,@ראשונה) or not נחתכו_לחלקים(@מנה1,@4)
+define case3()
+  under "Unknown cutting or weights leave the target open, and a year across two periods has no rate (3)" if across some record (לא_עמד_ביעד(@רון,@יבוא_צמיגים,@שישית)) and across some record (not (לא_עמד_ביעד(@רון,@יבוא_צמיגים,@שישית)))
+define case4()
+  under "Unknown cutting or weights leave the target open, and a year across two periods has no rate (4)" if שנה_חוצה_שלבים(@קלנדרית) and not שנה_חוצה_שלבים(@ראשונה)

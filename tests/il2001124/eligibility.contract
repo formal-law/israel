@@ -1,0 +1,6 @@
+define case1()
+  under "Two years with a five-year agent qualify, and a forwarder needs no training" if יחיד_כשיר_לרישום(@נועה,@סוכן_מכס,@20260201) and not יחיד_כשיר_לרישום(@עדי,@סוכן_מכס,@20260201)
+define case2()
+  under "Two years with a five-year agent qualify, and a forwarder needs no training (2)" if יחיד_כשיר_לרישום(@עדי,@משלח_בינלאומי,@20260201)
+define case3()
+  under "A former assessor applies between one and two years after leaving" if יוצא_האגף(@ליה,@סוכן_מכס) and not יוצא_האגף(@עדי,@פקיד_רשוי)

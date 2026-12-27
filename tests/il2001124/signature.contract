@@ -1,0 +1,6 @@
+define case1()
+  under "A clerk signs after five years or with an approval of up to ninety days" if מוסמך_לבצע(@גל,@דן,@יבוא1,@20250301) and not פעולת_מכס_אסורה(@גל,@דן,@יבוא1,@20250301)
+define case2()
+  under "A clerk signs after five years or with an approval of up to ninety days (2)" if across some record (פעולת_מכס_אסורה(@טל,@דן,@יבוא2,@20250301)) and across some record (not (פעולת_מכס_אסורה(@טל,@דן,@יבוא2,@20250301)))
+define case3()
+  under "A clerk signs after five years or with an approval of up to ninety days (3)" if פעולת_מכס_אסורה(@טל,@דן,@יבוא2,@20250301) or נסיבות_מיוחדות_לאישור_החתימה(@טל)
