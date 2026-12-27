@@ -30,6 +30,8 @@ old structure cannot carry the distinction. Do not polish wording.
    act has one input. Derive its other descriptions, since a record that supplies only one gets a confident wrong “no”.
    When a status can arise in two ways (granted, or deemed granted by a transition clause), define it once and let every
    later rule read that definition. This was the commonest fault in the first blind readings.
+   A status also ends. In every rule that names an office holder, employee, owner or member, test someone who left the
+   day before. Rules on duties, offences and transitions often ask only whether the person ever held the office.
 5. **Missing evidence decided silently.** Who, what and when are usually closed registers. Evaluations are open.
    A measured number is a **closed** input with `הנחה` at most one value per object and act, plus a separate **open**
    finding (“over the limit though unmeasured”) read only when no number is recorded. Another person's number
