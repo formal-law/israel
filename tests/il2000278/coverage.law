@@ -1,0 +1,36 @@
+# Written by tools/cases.py from coverage.facts. Change that file.
+סוג אדם = A, C, B
+סוג ארגון = M
+סוג הכרזה = אין
+סוג חודשי_מאסר = 0
+סוג חפץ = אין
+סוג מועד = 5, 9, 6, 8, 7
+סוג מספר = 0
+סוג מעשה = אין
+סוג מקום = אין
+סוג סגירה = אין
+סוג פעולה = Trip, Shift, Help
+סוג פריט_לבוש = אין
+סוג צו = אין
+סוג רשות = אין
+סוג שטח = West
+סוג תאריך = 20231007, 20240504, 20240505, 20231006, 20250505, 20250506
+
+# 8 and 8B unchanged service and family coverage on both sides of commencement
+כן מגן_אדום(M)
+כן עובד_עזר(A,M)
+כן נקרא_לתפקיד(A,M,Trip,West)
+כן נחבל_בדרך(A,Trip)
+כן בן_משפחה_לפי_שיקום(C,A)
+כן מוות_מהפגיעה(A,Trip,20231007)
+כן ארוסה_לפי_משפחות(B,A)
+לא ארוסה_לפי_משפחות(C,A)
+
+# 8B the emergency ends during the shift and the employee performs a separate order
+כן שירות_אזרחי_בעזר(B,M)
+כן שעת_התקפה_במועד(West,5)
+כן התייצבות_מתנדב_עזר(B,M,Shift,West,5)
+כן סיום_תפקיד_עזר(Shift,9)
+כן הוראה_מוסמכת_שניתנה(B,M,Help,5)
+כן קוימה_הוראת_עזר(A,Trip,6)
+כן קוימה_הוראת_עזר(B,Help,8)

@@ -1,11 +1,11 @@
-Consolidation from Hebrew Wikisource, CC BY-SA 4.0, https://he.wikisource.org/w/index.php?oldid=2934409. Gazette https://fs.knesset.gov.il/25/law/25_lsr_5106966.pdf. Amendment enacted 2024-10-29, published 2024-10-30. Includes the sole amending clause. No separate commencement clause. The 1967 proclamation and the municipal boundary at commencement of amendment 2 are external facts.
+# Jerusalem, Capital of Israel
 
-## Second pass
+First approximation by language models. Eleven author checks only. No lawyer reviewed it. At `1a55bdb5` refrigerator safety illustrated distinguishing contemplated conduct from completed acts. Military rescue illustrated keeping a party and its evidence together.
 
-§§6–7. A diplomatic office must itself be accredited to Israel. Distinguish a political recipient of a power within the amendment-two footprint from another recipient of another power. A Basic Law amending §6 needs 80 votes, amending §7 needs 61. The actual vote counts supplement the historic snapshot indicators. Offices and the proposed enactment are fixed in each original query. Land boundaries remain external, and accreditation is a complete roster here. §§1–5 unchanged.
+[Consolidation](https://he.wikisource.org/w/index.php?oldid=2934409), Hebrew Wikisource, CC BY-SA 4.0. [Gazette](https://fs.knesset.gov.il/25/law/25_lsr_5106966.pdf). Amendment 3 passed 29 October 2024 and was published 30 October. The sole amending clause adds §6A. Assume operation at publication. The register gives 5 August 1980, 7 December 2000 and 7 January 2018 as working anchors for the original provisions and two earlier amendments. Earlier wording of the transfer and voting rules requires evidence.
 
-All 10 checks passed with the original contract prefix retained. The record is a finite snapshot. Legacy closed facts remain limited to that fixture. Added observations are open unless explicitly affirmed or denied.
+- **§§1–4.** The capital and seat rules describe the statutory text. Record each holy place and threat. Government development responsibility and special priorities continue independently of formation of a body. Give each annual grant a distinct identifier and year. Only matching committee approval followed by allocation to the municipality clears that year's duty. No amount or fixed day is inferred.
+- **§§5–6A.** Supply the 1967 proclamation footprint and the municipal boundary at amendment 2 separately. Temporary and permanent transfers use the same rule. Record each proposed mission, accreditation and establishment separately. A mission established earlier is outside the new establishment test. No closure duty is inferred.
+- **§7.** Give one count per measure. Both thresholds apply to a combined measure. The earlier checks distinguished another office's accreditation and exactly 80 votes. [Missions](missions.facts) retains both distinctions. Section 7 names only §§6 and 7. These checks do not decide validity under other rules.
 
-Changing `ראיית_מואמנת_לישראל(נ)` to `(קיים ב:נציגות (ראיית_מואמנת_לישראל(ב)))` failed second0.
-
-Changing `ק >= 80` to `ק > 80` failed second3.
+Use YYYYMMDDnn times. Closed lists are complete, including the accreditation history. Other land coverage is open. The geographic classifications and identification of analogous foreign recipients require external evidence.

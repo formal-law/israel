@@ -1,0 +1,45 @@
+# Written by tools/cases.py from authority-duties.facts. Change that file.
+סוג אדם = Owner
+סוג ארגון = אין
+סוג הכרזה = אין
+סוג חודשי_מאסר = 0
+סוג חפץ = אין
+סוג מועד = 2, 4, 1, 3
+סוג מספר = 50, 1, 2, 3
+סוג מעשה = Offence
+סוג מקום = North, South
+סוג סגירה = אין
+סוג פעולה = Share, Year
+סוג פריט_לבוש = אין
+סוג צו = אין
+סוג רשות = Town
+סוג שטח = אין
+סוג תאריך = 20240101
+
+# 10 and 23A an allocation becomes a debt when served, then payment ends it
+כן הקצאת_שר_הפנים(Town,Share,50)
+כן הומצאה_הקצאה(Town,Share,2)
+כן שולם_חוב_להגא(Town,Share,4)
+כן סכומים_מהאוצר(Town)
+כן דרישת_הגא(Town,Share)
+כן אישור_פנים(Share)
+לא חסום_להעברה(Town,Share)
+
+# 27 late unforeseen need for one site does not authorize another
+לא קרקע_זמינה_לתכלית_עם_הדרישה(Town,Year,North)
+לא קרקע_זמינה_לתכלית_עם_הדרישה(Town,Year,South)
+כן חובת_קרקע_לשנת_כספים(Town,Year,North,1)
+כן חובת_קרקע_לשנת_כספים(Town,Year,South,1)
+כן נוצר_צורך_בלתי_צפוי(Town,Year,North,2)
+כן השיגה_קרקע(Town,Year,North,4)
+
+# 24D and 24F warning, conviction and later completion of shelter work
+כן התראה_בכתב_ממוסמך(Owner,Offence,1)
+כן יום_רצוף(1,1)
+כן יום_רצוף(2,2)
+כן יום_רצוף(3,3)
+כן נמשכה_עבירה_ביום(Owner,Offence,1)
+כן נמשכה_עבירה_ביום(Owner,Offence,2)
+כן הורשע_לפי_24(Owner,Offence,3)
+כן הרשעת_בעל_באין_מקלט_או_תחזוקה(Owner,Offence,North)
+כן הושלם_מיגון_המפעל(Offence,North,4)

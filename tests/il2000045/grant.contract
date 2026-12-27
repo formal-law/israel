@@ -1,0 +1,6 @@
+define case1()
+  under "Separate year, recipient and continuing development duties" if נותר_להקצות_מענק_שנתי(@2025,@2025010101) and נותר_להקצות_מענק_שנתי(@2025,@2025010301)
+define case2()
+  under "Separate year, recipient and continuing development duties (2)" if not (נותר_להקצות_מענק_שנתי(@2025,@2025010302) or נותר_לממשלה_לכונן_גוף(@2025010301))
+define case3()
+  under "Separate year, recipient and continuing development duties (3)" if נותר_לממשלה_לכונן_גוף(@2025010201) and נותר_להקצות_מענק_שנתי(@2026,@2026010101)

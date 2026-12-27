@@ -1,0 +1,37 @@
+# Written by tools/cases.py from goods.facts. Change that file.
+סוג אדם = Chief, A
+סוג ארגון = אין
+סוג הכרזה = First
+סוג חודשי_מאסר = 0
+סוג חפץ = Box, Kit
+סוג מועד = 10, 20, 11, 13, 12
+סוג מספר = 0
+סוג מעשה = אין
+סוג מקום = Room
+סוג סגירה = אין
+סוג פעולה = Clear
+סוג פריט_לבוש = אין
+סוג צו = אין
+סוג רשות = אין
+סוג שטח = North
+סוג תאריך = 20240101
+
+# 9D requires immediate clearance of normally permitted goods and spares mandatory equipment
+כן תחילת_תוקף_לפי_9ג(First,North,10)
+כן תום_תוקף_לפי_9ג(First,North,20)
+כן בכיר_מנוי_במרחב_בעת(Chief,North,10)
+כן הוראת_חירום_מאת(Clear,Chief,North,10)
+כן נשענת_על_הכרזה(Clear,First)
+כן דרוש_לשמירה_או_הצלה(Clear,North)
+לא סייג_בהכרזה(Clear,North)
+כן נמען(A,Clear)
+כן נמסרה_או_נודעה(A,Clear,11)
+כן הוראה_לפינוי_מיידי(Clear,A,Room)
+כן מקלט(Room)
+כן מחזיק(A,Room)
+כן נמצא_במקלט(Box,Room)
+כן נמצא_במקלט(Kit,Room)
+כן חובה_או_היתר_להחזיק(Box,Room)
+לא ציוד_חובה_במקלט(Box,Room)
+כן ציוד_חובה_במקלט(Kit,Room)
+כן הוצא_מהמקלט(Room,Box,13)

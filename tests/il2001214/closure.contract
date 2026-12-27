@@ -1,0 +1,8 @@
+define case1()
+  under "New airport approval, a later order and its effective date" if חובת_המשך_פעילות(@שדה,@20240430) and טעונה_אישור_שר_הפנים(@מזרח,@20240501)
+define case2()
+  under "New airport approval, a later order and its effective date (2)" if not (חובת_המשך_פעילות(@שדה,@20240501) or מועד_סגירה_כדין(@סיום,@20240630,@20240514))
+define case3()
+  under "New airport approval, a later order and its effective date (3)" if מועד_סגירה_כדין(@סיום,@20240630,@20240515) and טעונה_אישור_שר_הפנים(@מזרח,@20240629) and חדילה_לפי_הצו(@20240630)
+define case4()
+  under "New airport approval, a later order and its effective date (4)" if not (חלון_לסגירה(@20240701) or טעונה_אישור_שר_הפנים(@מזרח,@20240630) or בתוקף(@20240701))

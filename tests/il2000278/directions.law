@@ -1,0 +1,47 @@
+# Written by tools/cases.py from directions.facts. Change that file.
+סוג אדם = Chief, A, B
+סוג ארגון = אין
+סוג הכרזה = First, Second
+סוג חודשי_מאסר = 0
+סוג חפץ = אין
+סוג מועד = 10, 90, 12, 11, 80, 71, 72
+סוג מספר = 0
+סוג מעשה = אין
+סוג מקום = אין
+סוג סגירה = אין
+סוג פעולה = Stay, Leave
+סוג פריט_לבוש = אין
+סוג צו = אין
+סוג רשות = אין
+סוג שטח = West, East
+סוג תאריך = 20240101
+
+# 9C a minister owes separate immediate notices
+כן תחילת_תוקף_לפי_9ג(First,West,10)
+כן מסלול_במועד(First,West,10,השר_בלבד)
+כן תום_תוקף_לפי_9ג(First,West,90)
+כן נמסרה_הודעת_הכרזה(First,ממשלה,12)
+
+# 9D one hour after broadcast and an independent declaration in the same area
+כן בכיר_מנוי_במרחב_בעת(Chief,West,10)
+כן הוראת_חירום_מאת(Stay,Chief,West,10)
+כן נשענת_על_הכרזה(Stay,First)
+כן דרוש_לשמירה_או_הצלה(Stay,West)
+לא סייג_בהכרזה(Stay,West)
+כן נמען(A,Stay)
+כן נמען(B,Stay)
+כן פרסום_בפועל(נותן_ההוראה,Stay,רדיו,12)
+כן נמסרה_או_נודעה(B,Stay,11)
+כן הוכחה_מניעת_ידיעה(A,Stay,80)
+כן תחילת_תוקף_לפי_9ג(Second,West,90)
+
+# 9D the attack ceases without a declaration, then the officer withdraws the order
+כן שעת_התקפה_במועד(East,11)
+כן תום_התקפה_שביסוד(Leave,12)
+כן בכיר_מנוי_במרחב_בעת(Chief,East,11)
+כן הוראת_חירום_מאת(Leave,Chief,East,11)
+כן דרוש_לשמירה_או_הצלה(Leave,East)
+כן נמען(A,Leave)
+כן נמסרה_או_נודעה(A,Leave,10)
+כן נמסרה_או_נודעה(A,Leave,12)
+כן בוטלה_או_הוחלפה_באותו_עניין(Chief,Leave,80)

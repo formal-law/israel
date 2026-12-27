@@ -1,0 +1,31 @@
+# Written by tools/cases.py from charges.facts. Change that file.
+סוג אדם = A, B
+סוג ארגון = אין
+סוג הכרזה = אין
+סוג חודשי_מאסר = 0
+סוג חפץ = Oil
+סוג מועד = 1, 4, 5, 3
+סוג מספר = 50, 2, 48
+סוג מעשה = אין
+סוג מקום = אין
+סוג סגירה = אין
+סוג פעולה = Levy
+סוג פריט_לבוש = אין
+סוג צו = Order
+סוג רשות = אין
+סוג שטח = אין
+סוג תאריך = 20240101
+
+# 22D the enforcement sale of a specific lot passes title
+כן ניתן_צו(Order,A,Oil,1)
+כן לפי_תקנות_22ב_א_2(Order)
+כן מועד_אחרון_בצו(Order,4)
+כן נמכר_החומר(Oil,5)
+כן מכירה_למימוש_הצו(Order,A,Oil,5)
+כן קונה_במימוש_הצו(B,Oil,5)
+
+# 22G and 22H the two deductions have different amounts and payees
+כן תקנות_היטל_בתוקף(Levy)
+כן היטל_שגבה_המוסד(Levy,50)
+כן הוצאה_מינהלית_לפי_צו(Levy,2)
+כן מעסיק_ששילם_היטל_בעד(A,B,Levy,50)

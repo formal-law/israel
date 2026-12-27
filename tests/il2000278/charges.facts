@@ -1,0 +1,22 @@
+## 22D the enforcement sale of a specific lot passes title
+כן ניתן_צו(Order,A,Oil,1)
+כן לפי_תקנות_22ב_א_2(Order)
+כן מועד_אחרון_בצו(Order,4)
+כן נמכר_החומר(Oil,5)
+כן מכירה_למימוש_הצו(Order,A,Oil,5)
+כן קונה_במימוש_הצו(B,Oil,5)
+? yes: נותר_חיוב_לביצוע(@A,@Order,@Oil,@1)
+? yes: נותר_חיוב_לביצוע(@A,@Order,@Oil,@3)
+? no: נותר_חיוב_לביצוע(@A,@Order,@Oil,@5)
+? yes: קניין_נקי_במכר(@B,@Oil,@5)
+? no: קניין_נקי_במכר(@A,@Oil,@5)
+
+## 22G and 22H the two deductions have different amounts and payees
+כן תקנות_היטל_בתוקף(Levy)
+כן היטל_שגבה_המוסד(Levy,50)
+כן הוצאה_מינהלית_לפי_צו(Levy,2)
+כן מעסיק_ששילם_היטל_בעד(A,B,Levy,50)
+? yes: סכום_העברה_לאוצר(@Levy,@48)
+? no: סכום_העברה_לאוצר(@Levy,@50)
+? yes: ניכוי_היטל_מהשכר(@A,@B,@Levy,@50)
+? no: ניכוי_היטל_מהשכר(@A,@B,@Levy,@48)

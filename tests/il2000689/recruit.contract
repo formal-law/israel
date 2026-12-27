@@ -1,0 +1,6 @@
+define case1()
+  under "The recruit's status and the unchanged assembly provision" if דין_מאסר_שבע_שנים(@גל,@טל,@2002051901) and not דין_מאסר_שבע_שנים(@גל,@טל,@2002051801)
+define case2()
+  under "The recruit's status and the unchanged assembly provision (2)" if דין_מאסר_חמש_שנים(@טל,@2002051901) and not דין_מאסר_חמש_שנים(@גל,@2002051901)
+define case3()
+  under "The recruit's status and the unchanged assembly provision (3)" if הגבלת_המועצה(@כנס,@2002051801) and הגבלת_המועצה(@כנס,@2002051901) and not הגבלת_המועצה(@כנס,@2002051902)
