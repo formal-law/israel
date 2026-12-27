@@ -1,0 +1,6 @@
+define case1()
+  under "The annual return and additional information sought for only one year" if נותר_דיווח_שנתי(@קודמת,@2023123199) and נותר_דיווח_שנתי(@קודמת,@2024021400)
+define case2()
+  under "The annual return and additional information sought for only one year (2)" if הודעה_במועד(@קודמת,@2024021450) and not נותר_דיווח_שנתי(@קודמת,@2024021450)
+define case3()
+  under "The annual return and additional information sought for only one year (3)" if בדיקת_אוצר_בזמן(@קודמת,@2024033150) and not בדיקת_אוצר_בזמן(@אחרת,@2024033150)

@@ -1,0 +1,8 @@
+define case1()
+  under "A supervisor gets the conflict notice but a future executive gets it too early" if חוב_לממונה(@דן,@עסקה,@2024010100) and חוב_למנהל_כללי(@דן,@עסקה,@2024010100)
+define case2()
+  under "A supervisor gets the conflict notice but a future executive gets it too early (2)" if not חוב_לממונה(@דן,@עסקה,@2024010101) and חוב_למנהל_כללי(@דן,@עסקה,@2024010101)
+define case3()
+  under "A supervisor gets the conflict notice but a future executive gets it too early (3)" if חוב_למנהל_כללי(@דן,@עסקה,@2024010102) and not חוב_למנהל_כללי(@דן,@עסקה,@2024010103)
+define case4()
+  under "A supervisor gets the conflict notice but a future executive gets it too early (4)" if נותר_לדווח(@דן,@עסקה,@2024010102) and not נותר_לדווח(@דן,@עסקה,@2024010103)

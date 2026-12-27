@@ -1,0 +1,8 @@
+define case1()
+  under "Supervision for work does not confer the professional title" if תואר_אסור(@דן,@בדיקה,@2025010150) and not שנת_מאסר(@דן,@בדיקה,@2025010150) and שנת_מאסר(@דן,@ניתוח,@2025010150)
+define case2()
+  under "Supervision for work does not confer the professional title (2)" if עוזר_מותר(@טל,@דן,@בדיקה,@2025010150) and not עוזר_מותר(@טל,@דן,@ניתוח,@2025010150)
+define case3()
+  under "Supervision for work does not confer the professional title (3)" if מוסמך_לפעולה(@לי,@בדיקה,@2025010150) and not מוסמך_לפעולה(@לי,@ניתוח,@2025010150)
+define case4()
+  under "A different advertiser and proof for only one advertisement" if חזקת_הפרה_וחצי_קנס(@טל,@דן,@מודעה,@2025010150) and not חזקת_הפרה_וחצי_קנס(@טל,@דן,@שלט,@2025010150)
