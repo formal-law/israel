@@ -25,9 +25,11 @@ old structure cannot carry the distinction. Do not polish wording.
    up to that day. Later events must never change an earlier answer.
 3. **A duty that dies or never ends.** Fix the deadline from the original trigger. The duty exists before anyone
    performs it, survives a late or misdirected act, and ends only on performance to the right person for the right
-   item. Repeating the trigger does not reopen a completed duty.
+   item. Give every obligation an input that ends it, and let a request say what it asks for. Repeating the trigger does not reopen a completed duty.
 4. **A conclusion of the law taken as an input**, or several conditions fused into one input name. Split them. One real
    act has one input. Derive its other descriptions, since a record that supplies only one gets a confident wrong “no”.
+   When a status can arise in two ways (granted, or deemed granted by a transition clause), define it once and let every
+   later rule read that definition. This was the commonest fault in the first blind readings.
 5. **Missing evidence decided silently.** Who, what and when are usually closed registers. Evaluations are open.
    A measured number is a **closed** input with `הנחה` at most one value per object and act, plus a separate **open**
    finding (“over the limit though unmeasured”) read only when no number is recorded. Another person's number
