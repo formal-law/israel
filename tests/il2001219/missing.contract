@@ -1,0 +1,4 @@
+define case1()
+  under "Credited days missing even in a roster with no shorter example" if across some record (שני_שלישים(@חן,@סף)) and across some record (not (שני_שלישים(@חן,@סף)))
+define case2()
+  under "Credited days missing even in a roster with no shorter example (2)" if (שני_שלישים(@חן,@סף) and שני_שלישים_בהעדר_מניין(@חן,@סף)) or (not שני_שלישים(@חן,@סף) and not שני_שלישים_בהעדר_מניין(@חן,@סף))

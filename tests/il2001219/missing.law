@@ -1,0 +1,11 @@
+# Written by tools/cases.py from missing.facts. Change that file.
+סוג אדם = חן
+סוג גורם = אין
+סוג הארכה = אין
+סוג הוראה = אין
+סוג הליך = סף
+סוג מספרי = 90
+סוג רגע = 0
+
+# Credited days missing even in a roster with no shorter example
+כן תקופה_מצטברת_ללא_ביטול(חן,סף,90)

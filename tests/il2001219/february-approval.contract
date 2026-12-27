@@ -1,0 +1,6 @@
+define case1()
+  under "The same kind of approval on the eve of the change and on its first day" if not (סמכות_מיוחדת(@מוקדם,@2026072799))
+define case2()
+  under "The same kind of approval on the eve of the change and on its first day (2)" if not (סמכות_מיוחדת(@חדש,@2026072800))
+define case3()
+  under "The same kind of approval on the eve of the change and on its first day (3)" if not (תקנות_רגילות(@מוקדם) or תקנות_רגילות(@חדש))
