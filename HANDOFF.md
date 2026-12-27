@@ -7,17 +7,18 @@ All readings are provisional. No lawyer has checked them.
 
 ## Current checkpoint
 
-Last verified content commit: `410ff5699` (27 December 2026). 1050 of 1088 titles have a whole-title revision, up from 820
+Last verified content commit: `45324bcbd` (27 December 2026). 1070 of 1088 titles have a whole-title revision, up from 820
 at the start of that day. 36 of them are at a higher level than first approximation. A first approximation means that one model
-wrote the rules and tests, that all its tests pass, and that no independent reader has gone over it.
+wrote the rules and tests, that all its tests pass, and that no blind reader has tested it.
 
-Checked on that content:
+What was checked:
 
-* The full draft test of every title that was rewritten or repaired that day, including the Income Tax Ordinance, the Planning and
-  Building Law, the National Insurance Law and the Customs Tariff.
-* The reader check of the whole book: 1088 titles, 1201 editions. 13 titles revised earlier cite fewer sections than the released book, and no title
-  of that day does. All tool tests.
-* A regression sample: 4868 of the 11975 test files of all revised titles passed on this content, none failed. The rest belong to titles that
+* The full draft test of every title that was rewritten or repaired that day, on its present content.
+* The measurement audit and number audit of the last 20 titles recorded: `il2000084` `il2000128` `il2000230` `il2000268` `il2000322` `il2000424` `il2000485` `il2000748` `il2000867` `il2000901` `il2001102` `il2001267` `il2068071` `il2075532` `il2078352` `il2078360` `il2164882` `il2221731` `il2230586` `il2242332`.
+* The reader check of the whole book at `45324bcbd`: 1088 titles, 1201 editions. 13 titles revised earlier cite fewer
+  sections than the released book. No title of that day does.
+* All 15 tool test files, again at the end.
+* A regression sample at `410ff5699`: 4868 of the 11975 test files of the titles revised until then passed, none failed. The rest belong to titles that
   did not change that day and passed when they were recorded.
 
 The quality sample is the table in the [decisions](inventory/decisions.md): on 54 titles, readers who had not seen the drafts wrote 1190 cases
@@ -26,17 +27,20 @@ remain are readings one can argue about, or facts missing from a case, but some 
 
 ### What is unfinished
 
-No title is half done. 38 titles were not started in this revision and still have their older rules:
+No title is half done. 18 titles were not started in this revision and still have their older rules:
 
-`il2000084` `il2000128` `il2000204` `il2000230` `il2000268` `il2000291` `il2000321` `il2000322` `il2000324` `il2000326` `il2000424` `il2000435` `il2000464` `il2000466` `il2000485` `il2000504` `il2000509` `il2000645` `il2000748` `il2000763` `il2000867` `il2000889` `il2000901` `il2000929` `il2001050` `il2001102` `il2001112` `il2001267` `il2004623` `il2016313` `il2068071` `il2075532` `il2078352` `il2078360` `il2164882` `il2221731` `il2230586` `il2242332`
+`il2000204` `il2000291` `il2000321` `il2000324` `il2000326` `il2000435` `il2000464` `il2000466` `il2000504` `il2000509` `il2000645` `il2000763` `il2000889` `il2000929` `il2001050` `il2001112` `il2004623` `il2016313`
 
 ### What to do next
 
 1. **Repair the [findings](inventory/findings/README.md).** Models read laws beside their rules and reported where the two seem to differ,
-   although every test passes. 60 laws wait there, with about 893 points. Nobody checked the reports
-   with the engine, and some will be wrong. Start with the points marked as certain. Seven more laws were read this way and repaired:
-   `il2000234`, `il2000249`, `il2000479`, `il2000883`, `il2001104`, `il2001189` and `il2068072`.
-2. **Take the 38 titles listed above.** Each has between 10,000 and 16,600 words, some 511,000 together, so most need a sliced manifest or several records.
+   although every test passes. 81 laws wait there, with about 1000 points. Nobody checked the reports
+   with the engine, and some will be wrong. Start with the points marked as certain. These laws were read this way and repaired:
+   `il2000234`, `il2000249`, `il2000479`, `il2000883`, `il2001104`, `il2001189`, `il2068072`.
+   Of the last 20 titles, these were read and repaired at least in the most serious points: `il2000084`, `il2000128`, `il2000268`, `il2000748`, `il2000901`, `il2001102`, `il2001267`, `il2075532`, `il2078360`, `il2221731`, `il2230586`, `il2242332`.
+   What is still open in them stands in the findings. The others were read, but not repaired after they were recorded.
+2. **Take the 18 titles listed above.** Each has between 13,061 and 16,534 words, some 269,000 together. One author with a
+   fresh context for each law took 30 to 40 minutes.
 3. **Read more finished laws beside their rules.** It finds more than a blind set of cases does, and needs no engine, so many readers can work at once.
    A model of another provider should start with `il2000780`, `il2007081`, `il2001393`, `il2000737`, `il2000255`, `il2000944`, `il2000198`, `il2001104`,
    `il2000234` and `il2000249`, since Claude models wrote and reviewed them.
@@ -93,8 +97,11 @@ collected cases (`lastday`, `seats`, `officialacts`, `crossing`, `wording`, `car
 * `il2000529` says little about special polling stations, and `il2000191` tests a recorded allocation of seats
   and does not compute it.
 * `il2001207` and `il2000697` depend on dates that are not in their texts. Their `REVIEW.md` names them.
-* Not run: the full draft test of the whole book in one run, and the browser test (`browser.cjs`). Changes to `tools/test.py` empty its cache, so the first
-  run is a cold one.
+* `il2000322` is thinly tested: 55 questions for 416 rules, with 9 open findings. Start its repair with §42(ד).
+* `il2000424` takes its commencement on 1 April 2006 from the earlier rules. It was not checked in the gazette, and `il2001234` seems to use another day.
+* Some laws that amend others keep provisions because the rules of the amended title lack them. Their `REVIEW.md` names them. When `il2000291` and
+  `il2000509` are drafted, or `il2000626` and `il2000780` repaired, look for such provisions in the laws that amended them.
+* Not run: the full draft test of the whole book in one run, and the browser test (`browser.cjs`).
 
 ## Resume from Git
 
@@ -134,6 +141,9 @@ Reader checks and chapter plans use IDs. Draft tests take the queue's `test_fold
    Use one compiled wrapper as `LAW` that waits for one of N lock files and then executes the engine. Do
    not change it, `JOBS` or the environment during a session: the cache of `test.py` depends on them. `test.py`
    saves each file as it passes, so a stopped run can be repeated and continues where it stopped.
+   Give each author one law and a fresh context. When the title is committed, let a reader who has not seen the work compare text and rules for about
+   four minutes, and send the points back to the same author while the law is still in context. On 27 December this repaired most points in 3 to 10
+   minutes for each law. For a law that amends others, ask the reader first whether every dropped provision has a home (see the author brief).
 1. Save the starting commit. Before authors edit, preserve any reader examples required by
    [step 8](REVISING.md#one-law). Check both `browser.cjs` and `reader/README.md`, even when
    the queue says `terms=no`. Assign disjoint titles to parallel authors, grouping shared
