@@ -1,7 +1,30 @@
-[Mirror revision](https://he.wikisource.org/w/index.php?oldid=2934279), CC BY-SA 4.0. Checked [Gazette 3117](https://fs.knesset.gov.il/25/law/25_lsr_3568695.pdf) enacted 13 November 2023 and published 19 November. The shared interest amendment separates compensatory shekel interest on refunds from late fees on overdue penalties. Section 116 permits one deferral of up to three months from 1 October 2024; the new regime began 1 January 2025. Section 117 governs outstanding liabilities. The amending Gazette says 2017 for the principal Act; the parent consolidation says 2016. Food licence validity, regulations, CPI index and externally authorized reductions are record evidence. Sanction amounts in §8 are statutory bases before index adjustment.
+# Supervision of Food Quality and Proper Nutrition in Afternoon Programmes Law, 5777–2017
 
-Compared operative paragraphs against the pinned mirror and Gazette 3117 §103, §§116–117. No linked printing correction found in the pinned material. The snapshot assumes the full three-month postponement from 1 October 2024 to 1 January 2025. The postponement instrument was not independently checked here. The old regime covers pre-switch accrual. Old overdue balances restart the fee clock at the switch. Later maturities preserve the selected interest/indexation category, capitalizing prior interest. Pending covered proceedings use the new rules for later decisions.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-Expected day 30 to be timely and the next day late only for that debtor with an unpaid balance and no stay. A charge for a different act cannot trigger a refund. Rebinding the indictment to any act in temporary copies failed the refund contract. Open stay evidence remains variable. Five children qualify if the framework and recognition or contract requirements are met. The written declaration runs from supplier to operator for that contract. Corporate doubling follows the violator. Missing documentation alone is outside §8. Both failures in each annual publication pair are required. Applicable licence categories and the Food Law inspection and licensing procedures remain external. The Health Committee in §4 and the historical committee in §26 are distinct.
+## Sources
 
-One snapshot per relevant reporting period and assessment date, one notice, demand, payment sequence and appeal per person and act. Acts include omissions. A distinct provision joins prior and current violations. Individuals and organizations share the actor domain. Counts, dates (YYYYMMDD or month-day for recurring duties), elapsed days since the relevant service, amounts and assignments are single-valued evidence. Include every relevant numeric value and explicitly exclude alternatives when proving absence. Statutory bases identify discretionary exposure. Actual imposition, service, extensions, performance, prior findings, two-year calendar comparison, orders, external definitions, CPI arithmetic, rates, reductions and release restrictions are record evidence. The model classifies accrual and refund grounds without calculating a complete ledger. No full legal review.
+[Mirror revision](https://he.wikisource.org/w/index.php?oldid=2934279), CC BY-SA 4.0. Checked against [Gazette 3117](https://fs.knesset.gov.il/25/law/25_lsr_3568695.pdf) §§103, 116 and 117, enacted 13 November 2023 and published 19 November. The amending Gazette dates the principal act 2017 and the parent consolidation 2016. No linked printing correction was found in the pinned material. The earlier interest wording is not reconstructed beyond the amendment’s own transition clauses. The instrument that postponed the interest reform was not checked.
+
+## How to supply records
+
+Dates are YYYYMMDD. Payments, indictments and refunds use a moment with two more digits. An act identifies one contract, one delivery or one failure to publish, with one violator. A period identifies one month or one school year with its first and last day. State daily facts (operation, children, licences) on every day asked about. Notices, contracts, publications and reports are closed registers, so supply all of them. When a hearing period may end in silence, include its last day in the calendar.
+
+## Reading by section
+
+* §1: five children is enough. Recognition by the ministry or a contract with the local authority is needed. Which licence fits the supplier’s activity is a separate finding from whether it is valid.
+* §§2–3: presentation and written declaration run from the supplier to the same operator for the same contract. A supply is tested on its own day. Later licensing does not cure it.
+* §4: a composition condition binds only if set after consultation, approval and the listed considerations. The conditions themselves are external.
+* §5: publication and notification duties last until performed. Whether the “beginning” of a month or year has passed is a supplied finding. A new supplier’s details are due from the contract.
+* §§6–7: authorities must condition contracts and allocations. The operator’s report is due by 1 November of the school year. The authority’s “near the start” has no computed last day.
+* §8: 6,000 or 1,500 shekels before indexation, doubled for corporations. Missing documentation alone and missing reports carry no penalty here.
+* §§9–21: these provisions match the sister law on educational institutions and use the same rules, renumbered. They cover hearing, silence, appeal, stay, late charges, refunds and publication. Indexed sums and interest amounts are external.
+* §§22–26: appointment, inspectors, action on production licences, website notice and commencement on 1 September 2017. Food Law hearing and objection procedures are external.
+
+## Questions for review
+
+1. §8(ב)(2)–(3): an operator posts the rules but does not tell the parents. Is a penalty available? The text joins the two failures with “and”, so the draft says no although the §5 duty is still breached. See `notices`.
+2. §5(א): a menu is posted on 15 September. Did the operator breach the duty to post at the beginning of the month? The draft says yes once the beginning has passed, and the late posting ends only the continuing duty. See `notices`.
+3. §3: if no valid composition conditions exist, may a licensed supplier deliver any food? The draft finds no breach. See `supply`, where approval of the regulations decides the answer.
+4. §24(א): may the licensing authority act when the delivered food was proper but the supplier lacked another licence? The draft requires a breach of the composition conditions. No record tests this.
+5. §11(ד): a violator asks to argue but never argues. The draft does not treat the notice as a demand. No record tests this.
