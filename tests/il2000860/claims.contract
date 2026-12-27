@@ -1,0 +1,8 @@
+define case1()
+  under "Day three for hidden damage, leap-day delivery and recourse after the year" if not חזקת_מסירה_כתיאור(@שבר,@20240304) and חזקת_מסירה_כתיאור(@בלאי,@20240304) and not חזקת_מסירה_כתיאור(@בלאי,@20240303)
+define case2()
+  under "Day three for hidden damage, leap-day delivery and recourse after the year (2)" if not פטור_בתום_שנה(@בלאי,@שנייה,@20250228) and פטור_בתום_שנה(@בלאי,@שנייה,@20250301) and not פטור_בתום_שנה(@שבר,@אחת,@20250301)
+define case3()
+  under "Day three for hidden damage, leap-day delivery and recourse after the year (3)" if שיפוי_במועד(@חזרה,@20250430) and not שיפוי_במועד(@חזרה,@20250501)
+define case4()
+  under "Day three for hidden damage, leap-day delivery and recourse after the year (4)" if not פטור_בתום_שנה(@בלאי,@חזרה,@20250430) and פטור_בתום_שנה(@בלאי,@חזרה,@20250501)
