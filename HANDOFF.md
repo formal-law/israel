@@ -9,7 +9,12 @@ All readings are provisional. No lawyer has checked them.
 
 The first pass covers **1,088 of 1,088 titles**, all 1,201 editions and 5,495,227 words in the latest
 texts. The queue first reached zero at `28d9cc325` on 27 December 2026. The content checkpoint after
-repairs is `9dda4334f`. Nothing has been released. The inventory records 1,052 first approximations,
+repairs is `9dda4334f`. The [27 December release](https://github.com/formal-law/lawbook-israel/commit/4389117661b253ade5036450e9eed2f57f4ee67f)
+points to `f65345ff6`. The release pin and examples are in `40a47b82e`. The date on the
+lawbook’s main branch is the date of its latest legal publication, 20 December 2026.
+Use the first parents of `editions` to follow releases.
+
+The inventory records 1,052 first approximations,
 4 second approximations, 30 awaiting further readings and 2 with two clean readings. Targeted checks
 alone do not advance a title. Coverage by title does not establish that every provision is modelled.
 
@@ -22,18 +27,27 @@ see [one event with several effects](inventory/questions/separateeffects.md).
 
 * All 18 new drafts and 18 earlier titles with repairs passed their complete draft cases, reader checks,
   measurement and number audits with flags inspected, and comparisons of generated records with their
-  inputs. The 708 draft cases contain 5,542 questions. No text or amendment notice changed. No latest edition in this group lost a section citation
-  against the reader baseline.
+  inputs. The 708 draft cases contain 5,542 questions. No text or amendment notice changed.
+  No latest edition in this group lost a section citation against the preceding release.
 * The Civil Service records now include the new currency unit. Two cases for `il2000485` were split
   to keep all their questions within engine limits. The stale certificate for `il2000782` was also
   split and regenerated. Check the complete title even when all the newly written cases pass.
-* All 93 tool tests passed. A separate check of 4,557 generated scenarios in the 250 incoming
-  titles found no remaining differences between facts and generated records in that check.
+* All 93 tool tests passed. A separate comparison of 4,557 generated records across the 250
+  incoming titles found no remaining mismatch with their facts on the checked inputs.
 * The browser exercised 36 edition payloads on a private draft build with 34 frozen examples.
   The Health Insurance example uses different vocabulary than the current rules at the same
   edition ID. The renderer now chooses from the declared types. The unchanged browser assertions
   and a separate reader check of the two affected live titles passed.
-* The whole-book draft regression and live reader scan are still running at this checkpoint.
+* All 12,870 jobs passed in the combined draft run using checked results from the batches.
+  A second, uncached run against the rebuilt book passed all 12,870 as well. Rebuilding again
+  reproduced the same tip across 787 legal publications. Both release reader builds covered
+  1,088 titles in 1,201 editions. The structure and browser checks passed.
+* The pre-release reader comparison found 53 missing section references in 13 latest editions
+  relative to `a3ac9630c`. A missing reference alone does not establish a missing rule.
+  Review these titles against that baseline because the live baseline changes on release.
+  `il2000283` `il2001128` `il2016291` `equalpay` `il2000414` `il2000238`
+  `il2000783` `il2000919` `il2000747` `il2000701` `il2001162` `il2001353`
+  `il2001135`.
 
 ### Independent samples
 
@@ -143,7 +157,7 @@ python3 -B tools/pass_queue.py --csv
 ```
 
 Reconcile any changes since the checkpoint before assigning work. Preserve local edits.
-Use the live queue and `inventory/revised.json` as the source of truth. A pilot or a revised
+Use the findings, the live queue and `inventory/revised.json` to select further work. A pilot or a revised
 chapter leaves the title pending. If an interruption left unregistered edits, inspect those
 IDs first and finish verification before recording them. Never run two coordinators at once.
 
@@ -226,7 +240,7 @@ verified content commit, counts, checks actually run, unresolved issues, pending
 IDs, and next sample targets. Keep answers and previous findings away from blind readers.
 Preserve useful evidence privately and clear obsolete scratch.
 
-Commit and push on `revision/primary`. Confirm a clean tree and matching upstream tip.
+Commit and push further revisions on `revision/primary`. Confirm a clean tree and matching upstream tip.
 Report the pushed commit separately so the next coordinator can check it without the chat.
 If interrupted, identify unfinished files, active workers and checks still due. The next
 coordinator should verify the return, handle pending findings and check the first-pass
