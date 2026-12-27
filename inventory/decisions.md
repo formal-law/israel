@@ -813,6 +813,9 @@ These targeted examples cannot estimate accuracy across the lawbook.
 | [Ports](../tests/il2000896/REVIEW.md) | 31 | 8 | 62 | 30 | 8 |
 | [Absentees’ property](../tests/il2001111/REVIEW.md) | 20 | 16 | 49 | 22 | 2 |
 | **Total** | **805** | **161** | **1818** | **616** | **201** |
+| [AIDS tests for minors](../tests/il2000721/REVIEW.md) | 15 | 0 | 35 | 2 | 1 |
+| [Settlement regulation](../tests/il2015037/REVIEW.md) | 15 | 0 | 46 | 3 | 0 |
+| [Integrity in public service](../tests/il2000782/REVIEW.md) | 12 | 0 | 33 | 2 | 0 |
 
 From laboratory accreditation through absentees’ property, editors replayed
 106 unchanged records with 216 questions. The 42 rejected submissions
