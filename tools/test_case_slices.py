@@ -61,6 +61,13 @@ class Slices(unittest.TestCase):
         return law
 
     def generate(self, path, stem, answer=None):
+        # Here "never" answers a disputed case, which is always asked. A yes confirmed in one check needs no question.
+        if answer != "always":
+            return self.run_cases(path, stem, answer, False, ["check", "ask"] if answer else ["check"])
+        self.run_cases(path, stem, answer, True, ["verify"])
+        return self.run_cases(path, stem, answer, False, ["verify", "check", "ask"])
+
+    def run_cases(self, path, stem, answer, confirmed, expected):
         units = self.folder / (stem + ".units")
         books = [units / "shared.law", units / "main.law"]
         record = path.with_suffix(".law")
@@ -70,12 +77,13 @@ class Slices(unittest.TestCase):
             self.assertEqual(manifest.read_text(),
                              "".join(f"book {book} lexicon {self.lexicon}\n" for book in books)
                              + f"book q.law\nrecord {record} lexicon {self.lexicon}\n")
-            return CompletedProcess(command, 0, "loaded" if command[1] == "check" else answer, "")
+            replies = dict(check="loaded", ask=answer, verify="verified case1 on 1 tuples" if confirmed else "")
+            return CompletedProcess(command, 0, replies[command[1]], "")
 
         with patch("cases.subprocess.run", side_effect=engine) as run:
             lines, failed = cases.run("title", path, {"title": self.law})
         self.assertFalse(failed)
-        self.assertEqual([call.args[0][1] for call in run.call_args_list], ["check", "ask"] if answer else ["check"])
+        self.assertEqual([call.args[0][1] for call in run.call_args_list], expected)
         relative = lambda p: os.path.relpath(p, path.parent)
         self.assertEqual(path.with_suffix(".parts").read_text(),
                          "".join(f"book {relative(b)} lexicon {relative(self.lexicon)}\n" for b in books)

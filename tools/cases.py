@@ -156,13 +156,24 @@ def run(name, path, laws):
         (scratch / "q.parts").write_text("".join(f"book {book} lexicon {LEXICON}\n" for book in draft)
                                          + f"book q.law\nrecord {record.resolve()} lexicon {LEXICON}\n")
         law = lambda *args: subprocess.run([LAW, *args], capture_output=True, encoding="utf-8", timeout=600)
-        check = law("check", scratch / "q.parts")
-        size = (check.stdout + check.stderr).strip().replace(f"{scratch}/", "")
-        if check.returncode:
-            path.with_suffix(".contract").unlink(missing_ok=True)
-            return [f"{path.name}: {size}"], True
+        # One run builds the record and checks all the expected answers. Only a surprise needs a question at a time.
+        # Without expected answers, or if the build fails, check gives the size or the reason.
+        matched, size = set(), "all answers checked together"
+        if all(expected in ("yes", "no", "open") for _, expected, _ in questions):
+            (scratch / "q.contract").write_text(contract(questions))
+            report = law("verify", scratch / "q.parts", scratch / "q.contract").stdout
+            matched = {int(number) - 1 for number in re.findall(r"^verified case(\d+) on [1-9]", report, re.M)}
+        if len(matched) < len(questions):
+            check = law("check", scratch / "q.parts")
+            size = (check.stdout + check.stderr).strip().replace(f"{scratch}/", "")
+            if check.returncode:
+                path.with_suffix(".contract").unlink(missing_ok=True)
+                return [f"{path.name}: {size}"], True
         for i, (label, expected, text) in enumerate(questions):
             if expected is None:
+                continue
+            if i in matched:
+                settled.append((label, expected, text))
                 continue
             answer = law("ask", scratch / "q.parts", f"q{i}()")
             said = (answer.stdout + answer.stderr).strip()

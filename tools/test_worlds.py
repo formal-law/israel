@@ -38,7 +38,8 @@ class Worlds(unittest.TestCase):
         self.pair.write_bytes(self.pair.read_bytes().replace(b"\n", b"\r\n"))
         self.control = self.source / "own.more.facts"
         self.control.write_bytes("## Control\n# comment\nלא ידוע(דן)\n? no: ידוע(@דן)".encode())
-        replies = ["loaded", "always", "never", "sometimes", "always", "loaded", "never"]
+        # Disputed cases are asked one at a time. The control is confirmed in one check.
+        replies = ["loaded", "always", "never", "sometimes", "always", "verified case1 on 1 tuples in all admissible records"]
         with patch("cases.subprocess.run", side_effect=[CompletedProcess([], 0, v, "") for v in replies]):
             for path in (self.pair, self.control):
                 _, failed = cases.run("title", path, self.laws)
