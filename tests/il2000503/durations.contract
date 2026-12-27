@@ -1,0 +1,8 @@
+define case1()
+  under "Neither duration is supplied and the numeric list contains no timely month or day" if across some record (מבטחהט_ביטול(@גל,@חן,@כחול,@חידוש)) and across some record (not (מבטחהט_ביטול(@גל,@חן,@כחול,@חידוש)))
+define case2()
+  under "Neither duration is supplied and the numeric list contains no timely month or day (2)" if (מבטחהט_ביטול(@גל,@חן,@כחול,@חידוש) and מבטחהט_ביטול_בתוך_שנה_ללא_מדידה(@גל,@חן,@כחול,@חידוש)) or (not מבטחהט_ביטול(@גל,@חן,@כחול,@חידוש) and not מבטחהט_ביטול_בתוך_שנה_ללא_מדידה(@גל,@חן,@כחול,@חידוש))
+define case3()
+  under "Neither duration is supplied and the numeric list contains no timely month or day (3)" if across some record (מבטחהט_שלושים_מהחלטה(@גל,@קופה,@כתף)) and across some record (not (מבטחהט_שלושים_מהחלטה(@גל,@קופה,@כתף)))
+define case4()
+  under "Neither duration is supplied and the numeric list contains no timely month or day (4)" if (מבטחהט_שלושים_מהחלטה(@גל,@קופה,@כתף) and מבטחהט_שלושים_מהחלטה_ללא_מדידה(@גל,@קופה,@כתף)) or (not מבטחהט_שלושים_מהחלטה(@גל,@קופה,@כתף) and not מבטחהט_שלושים_מהחלטה_ללא_מדידה(@גל,@קופה,@כתף))

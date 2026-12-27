@@ -1,0 +1,15 @@
+# Written by tools/cases.py from unknown.facts. Change that file.
+סוג מבטחהבאסמכתה = אין
+סוג מבטחהבמספר = 12
+סוג מבטחהברגע = 1
+סוג פוליסתביטוח = אין
+סוג צדביטוח = אור
+סוג קרןביטוח = אין
+סוג תיקביטוח = אין
+
+# The only number on file is a permissible term. The applicant has no reported age
+כן מבטחהבתושב(אור)
+לא מבטחהבפושט_ללא_הפטר(אור)
+לא מבטחהבפסול(אור)
+לא מבטחהבפנסיוני(אור)
+לא מבטחהבהשקעות(אור)

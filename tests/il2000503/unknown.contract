@@ -1,0 +1,4 @@
+define case1()
+  under "The only number on file is a permissible term. The applicant has no reported age" if across some record (מבטחהבמתמחה(@אור,@12)) and across some record (not (מבטחהבמתמחה(@אור,@12)))
+define case2()
+  under "The only number on file is a permissible term. The applicant has no reported age (2)" if (מבטחהבמתמחה(@אור,@12) and מבטחהבמלאו_שמונה_עשרה_ללא_מדידה(@אור)) or (not מבטחהבמתמחה(@אור,@12) and not מבטחהבמלאו_שמונה_עשרה_ללא_מדידה(@אור))

@@ -1,0 +1,33 @@
+# Written by tools/cases.py from assessment.facts. Change that file.
+סוג מבטחהכ_אחוז = 50
+סוג מבטחהכ_זמן = 45
+סוג מבטחהכ_יום = 1, 46, 49, 45, 76, 80, 77, 84, 82
+סוג מבטחהכ_סכום = 100
+סוג מבטחהכ_תקרה = 18000
+סוג צדביטוח = אור, גל
+סוג תיקביטוח = דיווח, עמלה
+
+# Day one service. A second addressee responds on the last available day
+כן מבטחהכ_שירות_כוונה(אור,דיווח,1)
+כן מבטחהכ_שירות_כוונה(גל,דיווח,1)
+כן מבטחהכ_פנייה_לטעון(גל,דיווח,46)
+כן מבטחהכ_שירות_דרישה_מנומקת(גל,דיווח,49)
+
+# Appeal on day thirty after service. Collection can proceed before but not after cancellation
+כן מבטחהכ_ערעור_הוגש(אור,דיווח,76)
+כן מבטחהכ_ביטול_בערעור(אור,דיווח,80)
+
+# A different payer and an indictment on the same acts. Only the actual refund ends the duty
+כן מבטחהכ_פרע_במלואו(גל,דיווח,76)
+כן מבטחהכ_אישום_באותם_מעשים_לפי_סעיף_קד(גל,דיווח,80)
+כן מבטחהכ_הושב_במלואו_בריבית(גל,דיווח,84)
+
+# An unpaid separate assessment. Actual stay on day 77 and subsequent indictment
+כן מבטחהכ_שירות_דרישה_מנומקת(אור,עמלה,46)
+כן מבטחהכ_ערעור_הוגש(אור,עמלה,76)
+כן מבטחהכ_עיכוב_שיפוטי_או_מוסכם_תקף(אור,עמלה,77)
+כן מבטחהכ_אישום_באותם_מעשים_לפי_סעיף_קד(אור,עמלה,82)
+
+# The grant of extra time creates a separate question about the demand on day 45
+כן מבטחהכ_שירות_כוונה(גל,עמלה,1)
+כן מבטחהכ_הארכה_לטיעון_שניתנה_במועד(גל,עמלה)

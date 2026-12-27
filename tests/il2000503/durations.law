@@ -1,0 +1,13 @@
+# Written by tools/cases.py from durations.facts. Change that file.
+סוג מבטחהט_יום = 20231001
+סוג מבטחהט_מועד = 1
+סוג מבטחהט_משך = 181
+סוג מבטחהט_ערך = 1
+סוג מבטחהט_שנה = 2012
+סוג פוליסתביטוח = כחול
+סוג צדביטוח = גל, חן, קופה
+סוג קרןביטוח = אין
+סוג תיקביטוח = חידוש, כתף
+
+# Neither duration is supplied and the numeric list contains no timely month or day
+כן מבטחהט_הועברבפועל(גל,חן,כחול,חידוש)
