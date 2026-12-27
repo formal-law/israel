@@ -1,0 +1,8 @@
+define case1()
+  under "Dates of the statute and publication" if not (תחילה(@19590803))
+define case2()
+  under "Dates of the statute and publication (2)" if תחילה(@19590804)
+define case3()
+  under "Dates of the statute and publication (3)" if פרסום_במועד(@19590921) and פרסום_במועד(@19591004)
+define case4()
+  under "Dates of the statute and publication (4)" if not (פרסום_במועד(@19591005))

@@ -1,0 +1,8 @@
+define case1()
+  under "Three instruments and the named parties" if ראיית_תוקף_הסכם(@מיכלים,@19591031)
+define case2()
+  under "Three instruments and the named parties (2)" if not (תחילת_משנה(@טרי,@אילת,@19591031))
+define case3()
+  under "Three instruments and the named parties (3)" if not (תחילת_משנה(@טרי,@אילת,@19591101))
+define case4()
+  under "Three instruments and the named parties (4)" if not (תקופה_ראשית(@19610101))
