@@ -1,0 +1,8 @@
+define case1()
+  under "Different budgets and parcels. Last day of year five, then month sixty-one" if not (חובת_רכישה_לטובת_המדינה(@בקשה,@אדמה,@אזור))
+define case2()
+  under "Different budgets and parcels. Last day of year five, then month sixty-one (2)" if הערכה_ערב_פרסום_הכרזה(@הודעה,@אדמה) and הערכה_ערב_רכישה(@הודעה,@אחרת)
+define case3()
+  under "Different budgets and parcels. Last day of year five, then month sixty-one (3)" if not (דרושה_הסכמה_מוקדמת_בכתב(@מתאר,@אדמה,@בניה))
+define case4()
+  under "Different budgets and parcels. Last day of year five, then month sixty-one (4)" if פיצוי_מהרשות_לפי_פרק_ט_למעט_מאה_תשעים_ושמונה(@דנה,@אדמה) and not פיצוי_מהרשות_לפי_פרק_ט_למעט_מאה_תשעים_ושמונה(@רון,@אדמה)

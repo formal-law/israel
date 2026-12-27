@@ -1,0 +1,4 @@
+define case1()
+  under "A ruling before consultation does not settle the disputed instruction" if חובת_הכרעה_חוזרת(@דן,@טל,@צו,@2024010100) and חובת_הכרעה_חוזרת(@דן,@טל,@צו,@2024010101)
+define case2()
+  under "A ruling before consultation does not settle the disputed instruction (2)" if חובת_הכרעה_חוזרת(@דן,@טל,@צו,@2024010102) and not חובת_הכרעה_חוזרת(@דן,@טל,@צו,@2024010103)

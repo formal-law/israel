@@ -1,0 +1,8 @@
+define case1()
+  under "The Lands change leaves an express term intact. One operator lacks a licence for the second enterprise" if not (הפעלה_אסורה(@דנה,@מלון,@אזור,@2009123199) or הפעלה_אסורה(@דנה,@מלון,@אזור,@2010010100))
+define case2()
+  under "The Lands change leaves an express term intact. One operator lacks a licence for the second enterprise (2)" if הפעלה_אסורה(@רון,@מלון,@אזור,@2010010100) and הפעלה_אסורה(@דנה,@מעיין,@אזור,@2010010100)
+define case3()
+  under "The Lands change leaves an express term intact. One operator lacks a licence for the second enterprise (3)" if not (הרשאה_חלה(@היתר,@מלון,@2010010200))
+define case4()
+  under "The Lands change leaves an express term intact. One operator lacks a licence for the second enterprise (4)" if מבקר_בעת_הפעולה(@עדי,@בזמן) and not מבקר_בעת_הפעולה(@עדי,@מוקדם)

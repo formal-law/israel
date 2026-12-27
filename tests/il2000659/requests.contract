@@ -1,0 +1,8 @@
+define case1()
+  under "Separate discovery, delivery and a renewed demand" if not חייב_למסור_ליועץ_או_מוסמך(@דוד,@ראשון,@עדות,@2027010101) and חייב_למסור_ליועץ_או_מוסמך(@דוד,@ראשון,@עדות,@2027010102)
+define case2()
+  under "Separate discovery, delivery and a renewed demand (2)" if חייב_למסור_ליועץ_או_מוסמך(@דוד,@ראשון,@עדות,@2027010200) and not חייב_למסור_ליועץ_או_מוסמך(@דוד,@ראשון,@עדות,@2027010201)
+define case3()
+  under "Separate discovery, delivery and a renewed demand (3)" if חייב_למסור_ליועץ_או_מוסמך(@דוד,@שני,@עדות,@2027010301) and not עבירת_גילוי(@דוד,@שני,@עדות,@2027010301)
+define case4()
+  under "Separate discovery, delivery and a renewed demand (4)" if עבירת_גילוי(@דוד,@שני,@עדות,@2027010400)

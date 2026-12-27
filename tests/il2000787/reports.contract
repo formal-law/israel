@@ -1,0 +1,6 @@
+define case1()
+  under "The same annual report has separate recipients. Money and website reports are independent" if דוח_שנתי_נדרש(@2023,@יישום_ותקציב,@ממשלה,@2023123199) and דוח_שנתי_נדרש(@2023,@יישום_ותקציב,@ממשלה,@2024033150) and not דוח_שנתי_נדרש(@2023,@יישום_ותקציב,@ממשלה,@2024033199)
+define case2()
+  under "The same annual report has separate recipients. Money and website reports are independent (2)" if דוח_במועד(@2023,@יישום_ותקציב,@ממשלה,@2024033199) and דוח_שנתי_נדרש(@2023,@יישום_ותקציב,@חוץ_וביטחון,@2024033199) and not דוח_במועד(@2023,@יישום_ותקציב,@חוץ_וביטחון,@2024040100) and not דוח_שנתי_נדרש(@2023,@יישום_ותקציב,@חוץ_וביטחון,@2024040100)
+define case3()
+  under "The same annual report has separate recipients. Money and website reports are independent (3)" if דוח_שנתי_נדרש(@2023,@יישום_ותקציב,@אתר,@2024040100) and דוח_שנתי_נדרש(@2023,@תרומות_הקרן,@אתר,@2024040100) and not דוח_שנתי_נדרש(@2023,@כספי_רשות,@אתר,@2024040100)

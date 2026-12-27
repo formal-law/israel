@@ -1,0 +1,4 @@
+define case1()
+  under "Actual correction and receipt of a correction" if טיפול_חסר_בפגם(@דן,@א,@2018032101) and טיפול_חסר_בפגם(@דן,@א,@2018032201)
+define case2()
+  under "Actual correction and receipt of a correction (2)" if התייצבות_למרות_פגם(@דן,@א) and not טיפול_חסר_בפגם(@דן,@א,@2018032202)

@@ -1,0 +1,8 @@
+define case1()
+  under "Correspondence with the authority and two companies, including a different proceeding" if הודעת_סיום_לרשות(@ראשונה,@חדש,@2024020101) and not הודעת_סיום_לרשות(@ראשונה,@חדש,@2024020102) and הודעת_סיום_למפקחת(@ראשונה,@חדש,@שנייה,@2024020102) and not הודעת_סיום_למפקחת(@ראשונה,@חדש,@שנייה,@2024020201)
+define case2()
+  under "Correspondence with the authority and two companies, including a different proceeding (2)" if חובת_בדיקה(@שנייה,@חדש,@2024020201) and not חובת_בדיקה(@שנייה,@חדש,@2024020202)
+define case3()
+  under "Correspondence with the authority and two companies, including a different proceeding (3)" if תוצאות_לרשות(@שנייה,@חדש,@2024020202) and not תוצאות_לרשות(@שנייה,@חדש,@2024020300) and תוצאות_למפעיל(@שנייה,@חדש,@ראשונה,@2024020300) and not תוצאות_למפעיל(@שנייה,@חדש,@ראשונה,@2024020400)
+define case4()
+  under "Correspondence with the authority and two companies, including a different proceeding (4)" if איסור_העסקה(@טל,@ראשונה,@20240131) and not איסור_העסקה(@טל,@ראשונה,@20240201) and איסור_העסקה(@רות,@שנייה,@20250131) and not איסור_העסקה(@רות,@שנייה,@20250201)

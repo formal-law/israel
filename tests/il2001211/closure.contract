@@ -1,0 +1,6 @@
+define case1()
+  under "Three days without a hearing. The continuing penalty clock uses service and the appeal clock uses issue" if סמכות_סגירה(@משפט,@דנה,@מלון,@3) and not סמכות_סגירה(@משפט,@דנה,@מלון,@4)
+define case2()
+  under "Three days without a hearing. The continuing penalty clock uses service and the appeal clock uses issue (2)" if ערעור_במועד(@דנה,@סגירה,@2014031600) and not ערעור_במועד(@דנה,@סגירה,@2014031700)
+define case3()
+  under "Three days without a hearing. The continuing penalty clock uses service and the appeal clock uses issue (3)" if שבעה_ימים_או_חמש_מאות_ליום(@דנה,@סגירה,@20140314) and not שבעה_ימים_או_חמש_מאות_ליום(@דנה,@סגירה,@20140311)

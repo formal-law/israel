@@ -1,0 +1,6 @@
+define case1()
+  under "Two deceased members and one acquisition" if חובת_חברים_לרכוש_במועד_התקנות(@דן,@דוד,@חברה,@20270101) and not שלילת_רווחים_חרף_מסמכים(@טל,@חברה,@20270102)
+define case2()
+  under "Two deceased members and one acquisition (2)" if חובת_חברים_לרכוש_במועד_התקנות(@דן,@דוד,@חברה,@20270102) and not חובת_חברים_לרכוש_במועד_התקנות(@דן,@דוד,@חברה,@20270103)
+define case3()
+  under "Two deceased members and one acquisition (3)" if חובת_חברים_לרכוש_במועד_התקנות(@דן,@גד,@חברה,@20270103) and שלילת_רווחים_חרף_מסמכים(@טל,@חברה,@20270103)

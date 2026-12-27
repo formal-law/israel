@@ -1,0 +1,8 @@
+define case1()
+  under "A service period straddles each original start" if נוסף(@דן,@א,@20070101) and not נוסף(@דן,@א,@20061231)
+define case2()
+  under "A service period straddles each original start (2)" if מזערי(@ב,@20080801,@68) and not מזערי(@ב,@20080731,@68)
+define case3()
+  under "A service period straddles each original start (3)" if תחולת_ביטוח(@ג) and not תחולת_ביטוח(@ב)
+define case4()
+  under "A service period straddles each original start (4)" if ימי_תשלום_בעשיריות(@ג,@140) and not ימי_תשלום_בעשיריות(@ג,@130)
