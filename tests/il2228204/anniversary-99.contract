@@ -1,0 +1,8 @@
+define case1()
+  under "One payment at rank 99, report at rank 50" if נדרש_פירוט(@א,@2026022850)
+define case2()
+  under "One payment at rank 99, report at rank 50 (2)" if נדרש_פירוט(@א,@2026030150)
+define case3()
+  under "One payment at rank 99, report at rank 50 (3)" if not (נדרש_פירוט(@א,@2026030250))
+define case4()
+  under "One payment at rank 99, report at rank 50 (4)" if not (דיווח_שנתי(@חסר,@2026030150))

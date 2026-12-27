@@ -1,0 +1,2 @@
+define case1()
+  under "Fourth absence on 20250228, first meeting rank 99" if היעדרויות_מספיקות(@ד,@2025022850)

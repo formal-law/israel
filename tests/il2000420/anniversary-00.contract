@@ -1,0 +1,2 @@
+define case1()
+  under "Fourth absence on 20250301, first meeting rank 00" if not (עילת_העברה(@א,@חבר_מועצה,@2025030150))
