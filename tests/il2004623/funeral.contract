@@ -1,0 +1,8 @@
+define case1()
+  under "Initial order and extended period" if עיכוב_ראשוני(@אירוע,@20260111)
+define case2()
+  under "Initial order and extended period (2)" if not (עיכוב_ראשוני(@אירוע,@20260112))
+define case3()
+  under "Initial order and extended period (3)" if עיכוב_מוארך(@אירוע,@20260112)
+define case4()
+  under "Initial order and extended period (4)" if not (עיכוב_מוארך(@אירוע,@20260113))

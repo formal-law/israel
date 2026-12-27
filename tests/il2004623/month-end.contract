@@ -1,0 +1,8 @@
+define case1()
+  under "February shortens the hearing period, followed by a combined three-month anniversary" if שימוע_בכתב(@ועד,@בדיקה,@20260228)
+define case2()
+  under "February shortens the hearing period, followed by a combined three-month anniversary (2)" if not (שימוע_בכתב(@ועד,@בדיקה,@20260301))
+define case3()
+  under "February shortens the hearing period, followed by a combined three-month anniversary (3)" if not (קבועה(@בדיקה,@20260328))
+define case4()
+  under "February shortens the hearing period, followed by a combined three-month anniversary (4)" if קבועה(@בדיקה,@20260331)
