@@ -1,0 +1,4 @@
+define case1()
+  under "Without a count the listed toddlers are counted, and the count falls when one leaves" if מעון_יום(@דקל,@20250110)
+define case2()
+  under "Without a count the listed toddlers are counted, and the count falls when one leaves (2)" if not (מעון_יום(@דקל,@20250301))
