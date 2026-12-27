@@ -1,0 +1,5 @@
+# slice il2000451.slices.json calendar
+## Seven days pass on the eighth day, across the end of a month
+סוג תאריך = 20260126, 20260202, 20260203
+? no: חלפו_יותר_מ(@7,@20260126,@20260202)
+? yes: חלפו_יותר_מ(@7,@20260126,@20260203)

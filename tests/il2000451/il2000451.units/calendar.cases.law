@@ -1,0 +1,11 @@
+# Written by tools/cases.py from calendar.facts. Change that file.
+סוג מספר_יום = 46048, 46055, 46056
+סוג שנה = 2026
+סוג תאריך = 20260126, 20260202, 20260203
+
+# לוח השנה
+כן מספרו_בלוח(20260126,46048)
+כן מספרו_בלוח(20260202,46055)
+כן מספרו_בלוח(20260203,46056)
+
+# Seven days pass on the eighth day, across the end of a month

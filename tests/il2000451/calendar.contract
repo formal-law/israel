@@ -1,0 +1,4 @@
+define case1()
+  under "Seven days pass on the eighth day, across the end of a month" if not (חלפו_יותר_מ(@7,@20260126,@20260202))
+define case2()
+  under "Seven days pass on the eighth day, across the end of a month (2)" if חלפו_יותר_מ(@7,@20260126,@20260203)

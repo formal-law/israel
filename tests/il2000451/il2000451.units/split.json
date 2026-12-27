@@ -1,0 +1,104 @@
+{
+ "parts": [
+  "calendar",
+  "base",
+  "grant",
+  "permit",
+  "self",
+  "duty",
+  "folio",
+  "gov",
+  "report",
+  "sanct",
+  "old"
+ ],
+ "assemblies": {
+  "calendar": {
+   "books": [
+    "calendar.law"
+   ],
+   "record": "calendar.cases.law",
+   "contract": "calendar.contract"
+  },
+  "base": {
+   "books": [
+    "base-deps.law",
+    "base.law"
+   ],
+   "record": "base.cases.law",
+   "contract": "base.contract"
+  },
+  "grant": {
+   "books": [
+    "grant-deps.law",
+    "grant.law"
+   ],
+   "record": "grant.cases.law",
+   "contract": "grant.contract"
+  },
+  "permit": {
+   "books": [
+    "permit-deps.law",
+    "permit.law"
+   ],
+   "record": "permit.cases.law",
+   "contract": "permit.contract"
+  },
+  "self": {
+   "books": [
+    "self-deps.law",
+    "self.law"
+   ],
+   "record": "self.cases.law",
+   "contract": "self.contract"
+  },
+  "duty": {
+   "books": [
+    "duty-deps.law",
+    "duty.law"
+   ],
+   "record": "duty.cases.law",
+   "contract": "duty.contract"
+  },
+  "folio": {
+   "books": [
+    "folio-deps.law",
+    "folio.law"
+   ],
+   "record": "folio.cases.law",
+   "contract": "folio.contract"
+  },
+  "gov": {
+   "books": [
+    "gov-deps.law",
+    "gov.law"
+   ],
+   "record": "gov.cases.law",
+   "contract": "gov.contract"
+  },
+  "report": {
+   "books": [
+    "report-deps.law",
+    "report.law"
+   ],
+   "record": "report.cases.law",
+   "contract": "report.contract"
+  },
+  "sanct": {
+   "books": [
+    "sanct-deps.law",
+    "sanct.law"
+   ],
+   "record": "sanct.cases.law",
+   "contract": "sanct.contract"
+  },
+  "old": {
+   "books": [
+    "old-deps.law",
+    "old.law"
+   ],
+   "record": "old.cases.law",
+   "contract": "old.contract"
+  }
+ }
+}

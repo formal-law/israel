@@ -1,0 +1,4 @@
+define case1()
+  under "The sixth client of the calendar year ends the exemption, and the earlier advice stays exempt" if not (עיסוק_שלא_כדין(@מ1))
+define case2()
+  under "The sixth client of the calendar year ends the exemption, and the earlier advice stays exempt (2)" if עיסוק_שלא_כדין(@מ2)
