@@ -1,0 +1,8 @@
+define case1()
+  under "Appearance, decision and execution use different clocks" if נותר_לזמן(@דן,@רון,@כדורים,@0) and נותר_לזמן(@דן,@רון,@כדורים,@1) and not נותר_לזמן(@דן,@רון,@כדורים,@2)
+define case2()
+  under "Appearance, decision and execution use different clocks (2)" if not (טרם_הורה_להשמיד(@גל,@רון,@כדורים,@2) or טרם_הורה_להשמיד(@גל,@רון,@כדורים,@5))
+define case3()
+  under "Appearance, decision and execution use different clocks (3)" if טרם_הורה_להשמיד(@גל,@רון,@כדורים,@3) and טרם_הורה_להשמיד(@גל,@רון,@כדורים,@4)
+define case4()
+  under "Appearance, decision and execution use different clocks (4)" if ביצוע_השמדה(@דן,@רון,@כדורים,@30) and ביצוע_השמדה(@דן,@רון,@כדורים,@31) and not ביצוע_השמדה(@דן,@רון,@כדורים,@32)

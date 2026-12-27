@@ -1,0 +1,4 @@
+define case1()
+  under "Installation alone is uncertain" if across some record (גביית_מחיר_והוצאות_סבירות_ללא_סעיף_שתים_עשרה_לפקודה(@טל,@דן,@שעון,@20240401)) and across some record (not (גביית_מחיר_והוצאות_סבירות_ללא_סעיף_שתים_עשרה_לפקודה(@טל,@דן,@שעון,@20240401)))
+define case2()
+  under "Installation alone is uncertain (2)" if גביית_מחיר_והוצאות_סבירות_ללא_סעיף_שתים_עשרה_לפקודה(@טל,@דן,@שעון,@20240401) or not התקין_המנהל(@טל,@שעון,@20240401)
