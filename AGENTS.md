@@ -1,6 +1,7 @@
 # For agents working here
 
 Read [README.md](README.md) for what is where, and [REVISING.md](REVISING.md) before you touch a rule.
+When coordinating the primary-law revision, start with [HANDOFF.md](HANDOFF.md). Blind readers receive only their assigned materials.
 
 * **Ask before a release.** A release replaces `main` of the public repository `lawbook-israel`. The owner approves each one. Commit and push everything else without asking.
 * Never edit `../lawbook-israel`. It is generated from `publications/`.
