@@ -1,0 +1,8 @@
+define case1()
+  under "The first report and the next one" if not חובת_דיווח_לשר_האוצר(@2024,@7,@2024063099) and חובת_דיווח_לשר_האוצר(@2024,@7,@2024070100) and חובת_דיווח_לשר_האוצר(@2024,@7,@2024070200)
+define case2()
+  under "The first report and the next one (2)" if not חובת_דיווח_לשר_האוצר(@2024,@7,@2024070301) and חובת_דיווח_לשר_האוצר(@2024,@10,@2024100100)
+define case3()
+  under "The first report and the next one (3)" if סמכות(@רגילה,@2024070100) and not סמכות(@משולבת,@2024070100) and סמכות(@משולבת,@2024070101)
+define case4()
+  under "The first report and the next one (4)" if תקציב(@200,@200) and not תקציב(@200,@300)

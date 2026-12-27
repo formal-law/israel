@@ -1,0 +1,8 @@
+define case1()
+  under "The government must first notify the President" if טרם_הודיעה_הממשלה_לנשיא(@א,@ביטול,@2024040102) and not פרסום_ביטול_אחרי_הודעה_לנשיא(@א,@ביטול,@2024040102)
+define case2()
+  under "The government must first notify the President (2)" if פרסום_ביטול_אחרי_הודעה_לנשיא(@א,@ביטול,@2024040103) and not טרם_הודיעה_הממשלה_לנשיא(@א,@ביטול,@2024040103)
+define case3()
+  under "The government must first notify the President (3)" if not (פרסום_ביטול_אחרי_הודעה_לנשיא(@א,@ביטול,@2024040201))
+define case4()
+  under "Closure on a separate application" if צו_סגירה_מחוזי(@ב,@30) and not צו_סגירה_מחוזי(@ב,@29)

@@ -1,0 +1,6 @@
+define case1()
+  under "A later holder and a later secretary do not validate earlier deliveries" if סימן_תקף(@קצר,@א,@2) and סימן_תקף(@קצר,@א,@3)
+define case2()
+  under "A later holder and a later secretary do not validate earlier deliveries (2)" if not (סימן_תקף(@קצר,@א,@4))
+define case3()
+  under "A later holder and a later secretary do not validate earlier deliveries (3)" if סימן_תקף(@קצר,@ב,@5) and not סימן_תקף(@קצר,@ב,@6)
