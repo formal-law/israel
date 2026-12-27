@@ -1,0 +1,8 @@
+define case1()
+  under "Notice thirty days before the order but only one panel report follows that notice" if not (סמכות_צו_ביטול_התליה_נזיפה_או_התראה(@דן,@ועדה,@ראשון,@2024013100))
+define case2()
+  under "Notice thirty days before the order but only one panel report follows that notice (2)" if סמכות_צו_ביטול_התליה_נזיפה_או_התראה(@דן,@ועדה,@שני,@2024013100)
+define case3()
+  under "A refusal after a summons and a separate witness with good cause" if כפייה_במחוזי(@עד,@ועדה,@ראשון,@2024013100) and not כפייה_במחוזי(@עד,@אחרת,@ראשון,@2024013100)
+define case4()
+  under "A refusal after a summons and a separate witness with good cause (2)" if not (כפייה_במחוזי(@שירה,@ועדה,@ראשון,@2024013100))
