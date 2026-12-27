@@ -1,0 +1,8 @@
+define case1()
+  under "The institution's own finding cannot substitute for a ministerial determination" if not (הכרעת_נטל(@מכללה,@הקראה,@2024010101))
+define case2()
+  under "The institution's own finding cannot substitute for a ministerial determination (2)" if רשאי_לחייב_חלופה(@מכללה,@הקראה,@זמן,@טל,@2024010102) and not רשאי_לחייב_חלופה(@מכללה,@הקראה,@זמן,@טל,@2024010103)
+define case3()
+  under "The institution's own finding cannot substitute for a ministerial determination (3)" if נותר_לבצע_חלופה(@מכללה,@הקראה,@זמן,@2024010103) and נותר_לבצע_חלופה(@מכללה,@הקראה,@זמן,@2024010201)
+define case4()
+  under "The institution's own finding cannot substitute for a ministerial determination (4)" if not (נותר_לבצע_חלופה(@מכללה,@הקראה,@זמן,@2024010102) or נותר_לבצע_חלופה(@מכללה,@הקראה,@זמן,@2024010202))

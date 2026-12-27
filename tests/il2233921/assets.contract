@@ -1,0 +1,4 @@
+define case1()
+  under "Ten and eleven years under the same possession" if עסקה_טעונה_אישור(@ארוכה,@2029060100) and not עסקה_טעונה_אישור(@קצרה,@2029060100) and עסקה_טעונה_אישור(@תוספת,@2029060100)
+define case2()
+  under "Finance approval required only for the loan" if אסור_בלי_אישור(@ארוכה,@2029060100) and אסור_בלי_אישור(@קרן,@2029060100) and not אסור_בלי_אישור(@משכון,@2029060100)

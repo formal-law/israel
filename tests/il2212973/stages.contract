@@ -1,0 +1,6 @@
+define case1()
+  under "A filed declaration does not displace incident reporting" if תצהיר(@ענן,@ראשונה,@601) and דיווח_למרכז(@ענן,@ראשונה,@624)
+define case2()
+  under "Two stages across the change, then progress on day 30" if טרם_נמסר_דיווח_ראשון(@ענן,@ראשונה,@601) and טרם_נמסר_דיווח_ראשון(@ענן,@ראשונה,@624) and not טרם_נמסר_דיווח_ראשון(@ענן,@ראשונה,@625)
+define case3()
+  under "Two stages across the change, then progress on day 30 (2)" if עדכון_בזמן(@ענן,@ראשונה,@673) and not קיום_דיווח(@ענן,@ראשונה,@1393) and קיום_דיווח(@ענן,@ראשונה,@2120)

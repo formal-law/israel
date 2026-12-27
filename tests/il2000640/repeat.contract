@@ -1,0 +1,2 @@
+define case1()
+  under "A reasoned recommendation for one repeat request does not carry to another" if נותר_להכריע(@דן,@מכללה,@חידוש,@2024100102) and not נותר_להכריע(@דן,@מכללה,@נוסף,@2024100102)

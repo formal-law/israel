@@ -1,0 +1,4 @@
+define case1()
+  under "A business operating in a dwelling needs a court order for that visit" if not רשאי_להיכנס_לפיקוח(@אמיר,@ביקורת,@בית,@1) and רשאי_לדרוש_מידע_ומסמכים(@אמיר,@גל,@חשבון,@1)
+define case2()
+  under "A business operating in a dwelling needs a court order for that visit (2)" if רשאי_להיכנס_לפיקוח(@אמיר,@ביקורת,@בית,@2) and not רשאי_להיכנס_לפיקוח(@אמיר,@ביקורת,@בית,@3)

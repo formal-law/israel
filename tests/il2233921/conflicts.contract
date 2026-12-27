@@ -1,0 +1,8 @@
+define case1()
+  under "The notice recipient follows promotion during uninterrupted service" if יעד_הודעה(@דן,@מועצה,@יושב,@2026010200) and יעד_הודעה(@דן,@מועצה,@שר,@2026010300)
+define case2()
+  under "The notice recipient follows promotion during uninterrupted service (2)" if נותר_להודיע(@דן,@מועצה,@מכרז,@2026010200) and נותר_להודיע(@דן,@מועצה,@מכרז,@2026010300) and not נותר_להודיע(@דן,@מועצה,@מכרז,@2026010301)
+define case3()
+  under "The notice recipient follows promotion during uninterrupted service (3)" if מכהן(@דן,@מועצה,@2029123199) and not מכהן(@דן,@מועצה,@2030010100)
+define case4()
+  under "A relative's controlling interest differs from representation alone" if טיפול_אסור(@דן,@מועצה,@מכרז,@2026010200) and not טיפול_אסור(@דן,@מועצה,@כנס,@2026010200)

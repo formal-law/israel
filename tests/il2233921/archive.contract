@@ -1,0 +1,8 @@
+define case1()
+  under "Establishment, a succession of directors, and one appointment" if נותר_למנהל_למנות_ממונה(@גד,@2030070500) and נותר_למנהל_למנות_ממונה(@גל,@2030070600) and not נותר_למנהל_למנות_ממונה(@גד,@2030070600) and not נותר_למנהל_למנות_ממונה(@גל,@2030070700)
+define case2()
+  under "Copying a different requested item leaves the request outstanding" if נותר_לגנז_להעתיק(@א,@מכתב,@2030070500) and נותר_לגנז_להעתיק(@א,@מכתב,@2030070600) and not נותר_לגנז_להעתיק(@א,@מכתב,@2030070700)
+define case3()
+  under "Copying a different requested item leaves the request outstanding (2)" if ניתן_לאסוף(@מכתב,@2030070700) and not ניתן_לאסוף(@מכתב,@2030070600)
+define case4()
+  under "Two annual audit recipients" if חסר_דוח(@דוח,@מועצה,@2030070600) and not חסר_דוח(@דוח,@מנהל,@2030070600) and not חסר_דוח(@דוח,@מועצה,@2030070700)

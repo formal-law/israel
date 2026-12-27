@@ -1,0 +1,6 @@
+define case1()
+  under "Each owner must receive the organizer's notice at the six-month stage" if להודיע_לבעלים(@עסקה,@בית,@דן,@גל,@6,@2024070100) and להודיע_לבעלים(@עסקה,@בית,@דן,@גל,@6,@2024070200)
+define case2()
+  under "Each owner must receive the organizer's notice at the six-month stage (2)" if להודיע_לבעלים(@עסקה,@בית,@דן,@גל,@6,@2024070101) and not להודיע_לבעלים(@עסקה,@בית,@דן,@דן,@6,@2024070101)
+define case3()
+  under "Each owner must receive the organizer's notice at the six-month stage (3)" if not (להודיע_לבעלים(@עסקה,@בית,@דן,@גל,@6,@2024070201))

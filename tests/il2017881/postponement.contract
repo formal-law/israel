@@ -1,0 +1,6 @@
+define case1()
+  under "General start postponed, early start unchanged" if מעבר_בתוקף(@20170524) and not תחילה(@20171129) and תחילה(@20180529)
+define case2()
+  under "General start postponed, early start unchanged (2)" if טרם_מונו(@20171129) and מינוי_ראשון_במועד(@20180529)
+define case3()
+  under "General start postponed, early start unchanged (3)" if העברה_למרכז(@פגיעה,@20180529) and not העברה_למרכז(@פגיעה,@20171129)

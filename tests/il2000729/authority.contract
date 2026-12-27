@@ -1,0 +1,8 @@
+define case1()
+  under "Earlier appointment, later exercise and separate notice" if מותר_לשקול_רווחת_בעלי_חיים(@גל,@אכיפה,@20151223) and not מותר_לשקול_רווחת_בעלי_חיים(@גל,@אכיפה,@20151222)
+define case2()
+  under "Earlier appointment, later exercise and separate notice (2)" if not (מותר_לשקול_רווחת_בעלי_חיים(@דן,@אכיפה,@20151223))
+define case3()
+  under "Earlier appointment, later exercise and separate notice (3)" if השמדת_מוחרמת(@גל,@עוף,@20151222) and השמדת_מוחרמת(@גל,@עוף,@20151223)
+define case4()
+  under "Earlier appointment, later exercise and separate notice (4)" if קנס_או_יומיים_נוספים(@גל,@שיטה,@20151223) and not קנס_או_יומיים_נוספים(@גל,@שיטה,@20151222)

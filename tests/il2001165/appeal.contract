@@ -1,0 +1,4 @@
+define case1()
+  under "The exception refusal was notified after the decision. Another appeal leaves this one available" if רשאי_לערור_על_סירוב_בחריג(@ג,@יעל,@20260923)
+define case2()
+  under "The exception refusal was notified after the decision. Another appeal leaves this one available (2)" if not (רשאי_לערור_על_סירוב_בחריג(@ג,@יעל,@20260924))
