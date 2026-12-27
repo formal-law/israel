@@ -1,0 +1,176 @@
+{
+  "parts": [
+    "calendar",
+    "core",
+    "market",
+    "grant",
+    "term",
+    "assets",
+    "work",
+    "fast",
+    "after",
+    "comp",
+    "service",
+    "tariff",
+    "land",
+    "coord",
+    "org",
+    "superv",
+    "sanction",
+    "crime",
+    "misc"
+  ],
+  "assemblies": {
+    "calendar": {
+      "books": [
+        "calendar.law"
+      ],
+      "record": "calendar.cases.law",
+      "contract": "calendar.contract"
+    },
+    "core": {
+      "books": [
+        "core-deps.law",
+        "core.law"
+      ],
+      "record": "core.cases.law",
+      "contract": "core.contract"
+    },
+    "market": {
+      "books": [
+        "market-deps.law",
+        "market.law"
+      ],
+      "record": "market.cases.law",
+      "contract": "market.contract"
+    },
+    "grant": {
+      "books": [
+        "grant-deps.law",
+        "grant.law"
+      ],
+      "record": "grant.cases.law",
+      "contract": "grant.contract"
+    },
+    "term": {
+      "books": [
+        "term-deps.law",
+        "term.law"
+      ],
+      "record": "term.cases.law",
+      "contract": "term.contract"
+    },
+    "assets": {
+      "books": [
+        "assets-deps.law",
+        "assets.law"
+      ],
+      "record": "assets.cases.law",
+      "contract": "assets.contract"
+    },
+    "work": {
+      "books": [
+        "work-deps.law",
+        "work.law"
+      ],
+      "record": "work.cases.law",
+      "contract": "work.contract"
+    },
+    "fast": {
+      "books": [
+        "fast-deps.law",
+        "fast.law"
+      ],
+      "record": "fast.cases.law",
+      "contract": "fast.contract"
+    },
+    "after": {
+      "books": [
+        "after-deps.law",
+        "after.law"
+      ],
+      "record": "after.cases.law",
+      "contract": "after.contract"
+    },
+    "comp": {
+      "books": [
+        "comp-deps.law",
+        "comp.law"
+      ],
+      "record": "comp.cases.law",
+      "contract": "comp.contract"
+    },
+    "service": {
+      "books": [
+        "service-deps.law",
+        "service.law"
+      ],
+      "record": "service.cases.law",
+      "contract": "service.contract"
+    },
+    "tariff": {
+      "books": [
+        "tariff-deps.law",
+        "tariff.law"
+      ],
+      "record": "tariff.cases.law",
+      "contract": "tariff.contract"
+    },
+    "land": {
+      "books": [
+        "land-deps.law",
+        "land.law"
+      ],
+      "record": "land.cases.law",
+      "contract": "land.contract"
+    },
+    "coord": {
+      "books": [
+        "coord-deps.law",
+        "coord.law"
+      ],
+      "record": "coord.cases.law",
+      "contract": "coord.contract"
+    },
+    "org": {
+      "books": [
+        "org-deps.law",
+        "org.law"
+      ],
+      "record": "org.cases.law",
+      "contract": "org.contract"
+    },
+    "superv": {
+      "books": [
+        "superv-deps.law",
+        "superv.law"
+      ],
+      "record": "superv.cases.law",
+      "contract": "superv.contract"
+    },
+    "sanction": {
+      "books": [
+        "sanction-deps.law",
+        "sanction.law"
+      ],
+      "record": "sanction.cases.law",
+      "contract": "sanction.contract"
+    },
+    "crime": {
+      "books": [
+        "crime-deps.law",
+        "crime.law"
+      ],
+      "record": "crime.cases.law",
+      "contract": "crime.contract"
+    },
+    "misc": {
+      "books": [
+        "misc-deps.law",
+        "misc.law"
+      ],
+      "record": "misc.cases.law",
+      "contract": "misc.contract"
+    }
+  }
+}

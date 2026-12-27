@@ -1,0 +1,6 @@
+define case1()
+  under "The council may take over a dispute only within fourteen days of receiving the copy" if מי_מכריע(@מ1,@מכריע_המועצה,@20230116)
+define case2()
+  under "The council may take over a dispute only within fourteen days of receiving the copy (2)" if מי_מכריע(@מ2,@מכריע_המנהל,@20230116)
+define case3()
+  under "The council may take over a dispute only within fourteen days of receiving the copy (3)" if מי_מכריע(@מ1,@מכריע_המנהל,@20230101)

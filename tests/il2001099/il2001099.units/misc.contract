@@ -1,0 +1,8 @@
+define case1()
+  under "An existing operator continues for two years from commencement" if רשאי_להמשיך_כעוסק_קיים(@ותיק,@קו1,@20040228)
+define case2()
+  under "An existing operator continues for two years from commencement (2)" if not (רשאי_להמשיך_כעוסק_קיים(@ותיק,@קו1,@20040301))
+define case3()
+  under "The first transmission licence ends thirty years after gas first flowed" if not (הרישיון_הראשון_הסתיים(@20321231))
+define case4()
+  under "The first transmission licence ends thirty years after gas first flowed (2)" if הרישיון_הראשון_הסתיים(@20330101)

@@ -1,0 +1,14 @@
+# Written by tools/cases.py from affiliates.facts. Change that file.
+סוג אדם = א, ב, ג, ד, ה
+סוג אחוז = 10, 9, 11
+סוג יום_עסקים = 0
+סוג מיתקן = אין
+סוג רישיון = אין
+סוג תאריך = 20230110
+
+# Ten percent makes an affiliate, and refining must exceed ten percent
+כן שיעור_החזקה(א,ב,20230110,10)
+כן שיעור_החזקה(ג,ב,20230110,9)
+כן שיעור_זיקוק(ב,20230110,11)
+כן שיעור_זיקוק(ד,20230110,10)
+כן שולט(א,ה,20230110)

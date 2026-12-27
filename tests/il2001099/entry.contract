@@ -1,0 +1,8 @@
+define case1()
+  under "Entry waits fifteen full days after notice, and a timely objection requires the director's leave" if not (רשאי_להיכנס(@כ1,@20230316))
+define case2()
+  under "Entry waits fifteen full days after notice, and a timely objection requires the director's leave (2)" if רשאי_להיכנס(@כ1,@20230317)
+define case3()
+  under "Entry waits fifteen full days after notice, and a timely objection requires the director's leave (3)" if not (רשאי_להיכנס(@כ2,@20230317))
+define case4()
+  under "Entry waits fifteen full days after notice, and a timely objection requires the director's leave (4)" if רשאי_להיכנס(@כ2,@20230324)

@@ -1,0 +1,6 @@
+define case1()
+  under "A tender winner is eligible unless gas suppliers hold more than 26 percent together" if אפשר_לתת_רישיון(@נתיב,@ב1,@20230101)
+define case2()
+  under "A tender winner is eligible unless gas suppliers hold more than 26 percent together (2)" if not (אפשר_לתת_רישיון(@מעבר,@ב2,@20230101))
+define case3()
+  under "A gas supplier may receive a connecting pipeline licence without a tender" if אפשר_לתת_רישיון(@ספק1,@ב3,@20230101)

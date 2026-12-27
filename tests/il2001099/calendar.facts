@@ -1,0 +1,5 @@
+# slice il2001099.slices.json calendar
+## Thirty days run out only on the day after the thirtieth
+סוג תאריך = 20270301, 20270331, 20270401
+? no: חלפו_יותר_מ(@30,@20270301,@20270331)
+? yes: חלפו_יותר_מ(@30,@20270301,@20270401)

@@ -1,0 +1,11 @@
+# Written by tools/cases.py from calendar.facts. Change that file.
+סוג מספר_יום = 46447, 46477, 46478
+סוג שנה = 2027
+סוג תאריך = 20270301, 20270331, 20270401
+
+# לוח השנה
+כן מספרו_בלוח(20270301,46447)
+כן מספרו_בלוח(20270331,46477)
+כן מספרו_בלוח(20270401,46478)
+
+# Thirty days run out only on the day after the thirtieth
