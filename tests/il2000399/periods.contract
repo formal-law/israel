@@ -1,0 +1,8 @@
+define case1()
+  under "First accelerated day and the previous day's ordinary calendar deadline" if דיווח_תרומה_במועד(@דן,@מוקדם,@קבלה,@359)
+define case2()
+  under "First accelerated day and the previous day's ordinary calendar deadline (2)" if not (דיווח_תרומה_במועד(@דן,@מוקדם,@קבלה,@360))
+define case3()
+  under "First accelerated day and the previous day's ordinary calendar deadline (3)" if דיווח_תרומה_במועד(@דן,@חדש,@קבלה,@48)
+define case4()
+  under "First accelerated day and the previous day's ordinary calendar deadline (4)" if not (דיווח_תרומה_במועד(@דן,@חדש,@קבלה,@49))
