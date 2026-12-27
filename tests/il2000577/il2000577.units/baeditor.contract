@@ -1,6 +1,0 @@
-define baEditorPass()
-  under "small licensee and editor vote" if שידמ_בחירת_עורך_במסלול_זעיר(@שיד_ראשון)
-define baEditorOther()
-  under "different licensee" if not שידמ_בחירת_עורך_במסלול_זעיר(@שיד_שני)
-define baEditorAlternative()
-  under "alternative route" if not שידמ_בחירת_עורך_במסלול_זעיר(@שיד_שלישי)

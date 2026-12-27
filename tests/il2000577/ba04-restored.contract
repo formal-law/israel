@@ -1,0 +1,4 @@
+define case1()
+  under "After the repeal a cable licensee again counts as another franchise holder" if סייג_41ב2(@מבקש,@20261221) and בעל_זיכיון_אחר(@כבלים,@20261221)
+define case2()
+  under "After the repeal a cable licensee again counts as another franchise holder (2)" if not (סייג_41ב2(@מבקש,@20261220))

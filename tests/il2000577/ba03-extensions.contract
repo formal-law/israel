@@ -1,0 +1,6 @@
+define case1()
+  under "The third channel's deposit may follow the extension until 2 March 2010, and a late council approval defeats it" if הארכה_ראשונה_37ג(@הרג,@20100302) and not הארכה_ראשונה_37ג(@הרג,@20100303)
+define case2()
+  under "The third channel's deposit may follow the extension until 2 March 2010, and a late council approval defeats it (2)" if not (הארכה_ראשונה_37ג(@הרד,@20100302))
+define case3()
+  under "Moving the news company out of Jerusalem ends a licence only from September 2013" if פקעה_ההרשאה(@הרו,@20130901) and not פקעה_ההרשאה(@הרה,@20130901)

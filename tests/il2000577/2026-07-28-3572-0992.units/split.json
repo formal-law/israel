@@ -1,6 +1,9 @@
 {
   "parts": [
+    "calendar",
     "ba01",
+    "council",
+    "manager",
     "ba02",
     "ba03",
     "ba04",
@@ -10,16 +13,16 @@
     "ba08",
     "ba09",
     "ba10",
+    "finance",
     "ba11",
+    "interim",
     "ba12",
-    "batime",
-    "babar",
-    "banews",
-    "baeditor"
+    "sched3"
   ],
   "assemblies": {
     "ba01": {
       "books": [
+        "ba01-deps.law",
         "ba01.law"
       ],
       "record": "ba01.cases.law",
@@ -27,6 +30,7 @@
     },
     "ba02": {
       "books": [
+        "ba02-deps.law",
         "ba02.law"
       ],
       "record": "ba02.cases.law",
@@ -34,6 +38,7 @@
     },
     "ba03": {
       "books": [
+        "ba03-deps.law",
         "ba03.law"
       ],
       "record": "ba03.cases.law",
@@ -41,6 +46,7 @@
     },
     "ba04": {
       "books": [
+        "ba04-deps.law",
         "ba04.law"
       ],
       "record": "ba04.cases.law",
@@ -48,6 +54,7 @@
     },
     "ba05": {
       "books": [
+        "ba05-deps.law",
         "ba05.law"
       ],
       "record": "ba05.cases.law",
@@ -55,6 +62,7 @@
     },
     "ba06": {
       "books": [
+        "ba06-deps.law",
         "ba06.law"
       ],
       "record": "ba06.cases.law",
@@ -62,6 +70,7 @@
     },
     "ba07": {
       "books": [
+        "ba07-deps.law",
         "ba07.law"
       ],
       "record": "ba07.cases.law",
@@ -69,6 +78,7 @@
     },
     "ba08": {
       "books": [
+        "ba08-deps.law",
         "ba08.law"
       ],
       "record": "ba08.cases.law",
@@ -76,6 +86,7 @@
     },
     "ba09": {
       "books": [
+        "ba09-deps.law",
         "ba09.law"
       ],
       "record": "ba09.cases.law",
@@ -83,6 +94,7 @@
     },
     "ba10": {
       "books": [
+        "ba10-deps.law",
         "ba10.law"
       ],
       "record": "ba10.cases.law",
@@ -90,6 +102,7 @@
     },
     "ba11": {
       "books": [
+        "ba11-deps.law",
         "ba11.law"
       ],
       "record": "ba11.cases.law",
@@ -97,42 +110,58 @@
     },
     "ba12": {
       "books": [
+        "ba12-deps.law",
         "ba12.law"
       ],
       "record": "ba12.cases.law",
       "contract": "ba12.contract"
     },
-    "batime": {
+    "calendar": {
+      "record": "calendar.cases.law",
+      "contract": "calendar.contract",
       "books": [
-        "batime-deps.law",
-        "batime.law"
-      ],
-      "record": "batime-merged.cases.law",
-      "contract": "batime.contract"
+        "calendar.law"
+      ]
     },
-    "babar": {
+    "council": {
+      "record": "council.cases.law",
+      "contract": "council.contract",
       "books": [
-        "babar-deps.law",
-        "babar.law"
-      ],
-      "record": "babar-merged.cases.law",
-      "contract": "babar.contract"
+        "council-deps.law",
+        "council.law"
+      ]
     },
-    "banews": {
+    "manager": {
+      "record": "manager.cases.law",
+      "contract": "manager.contract",
       "books": [
-        "banews-deps.law",
-        "banews.law"
-      ],
-      "record": "banews-merged.cases.law",
-      "contract": "banews.contract"
+        "manager-deps.law",
+        "manager.law"
+      ]
     },
-    "baeditor": {
+    "finance": {
+      "record": "finance.cases.law",
+      "contract": "finance.contract",
       "books": [
-        "baeditor-deps.law",
-        "baeditor.law"
-      ],
-      "record": "baeditor-merged.cases.law",
-      "contract": "baeditor.contract"
+        "finance-deps.law",
+        "finance.law"
+      ]
+    },
+    "interim": {
+      "record": "interim.cases.law",
+      "contract": "interim.contract",
+      "books": [
+        "interim-deps.law",
+        "interim.law"
+      ]
+    },
+    "sched3": {
+      "record": "sched3.cases.law",
+      "contract": "sched3.contract",
+      "books": [
+        "sched3-deps.law",
+        "sched3.law"
+      ]
     }
   }
 }

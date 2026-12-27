@@ -1,0 +1,6 @@
+define case1()
+  under "Three of four directors appoint the editor, but only if one of the protected directors is among them" if החלטת_עורך_תקפה(@הצ1) and not החלטת_עורך_תקפה(@הצ2)
+define case2()
+  under "Three of four directors appoint the editor, but only if one of the protected directors is among them (2)" if עורך_החדשות(@עורכת,@ערוצון,@20260201)
+define case3()
+  under "Three of four directors appoint the editor, but only if one of the protected directors is among them (3)" if הרכב_חסר(@ערוצון,@20260101)

@@ -1,0 +1,13 @@
+# Written by tools/cases.py from calendar-days.facts. Change that file.
+סוג מספר_יום = 45688, 45702, 45703, 45715, 45716
+סוג שנה = 2025
+סוג תאריך = 20250131, 20250214, 20250215, 20250227, 20250228
+
+# לוח השנה
+כן מספרו_בלוח(20250131,45688)
+כן מספרו_בלוח(20250214,45702)
+כן מספרו_בלוח(20250215,45703)
+כן מספרו_בלוח(20250227,45715)
+כן מספרו_בלוח(20250228,45716)
+
+# A month from the end of January ends on the last day of February, and fourteen days end on the fourteenth

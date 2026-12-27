@@ -1,0 +1,8 @@
+define case1()
+  under "A licence holder in a region may not win a second one there, and one in five is the ceiling elsewhere" if מניעה_לפי_72א(@קול_הצפון,@20210101)
+define case2()
+  under "A licence holder in a region may not win a second one there, and one in five is the ceiling elsewhere (2)" if not (מניעה_לפי_72א(@קול_הצפון,@20210102))
+define case3()
+  under "A licence holder in a region may not win a second one there, and one in five is the ceiling elsewhere (3)" if מניעה_לפי_72א(@קול_הצפון,@20210103)
+define case4()
+  under "Two regional franchisees may broadcast jointly under the rules, but not with a digital licensee" if שידור_משותף_מותר(@שד1,@20260101) and not שידור_משותף_מותר(@שד2,@20260101)

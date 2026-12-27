@@ -1,0 +1,6 @@
+define case1()
+  under "A holder of a quarter who controls both a television broadcaster and a digital licensee blocks the applicant" if סייג_לרישיון_ספרתי(@מבקשת,@20260101)
+define case2()
+  under "A holder of a quarter who controls both a television broadcaster and a digital licensee blocks the applicant (2)" if not (סייג_לרישיון_ספרתי(@אחרת,@20260101))
+define case3()
+  under "The joint current-affairs programme is barred within one region, the joint news is not" if הפקה_משותפת_מותרת(@תחנהא,@תחנהב,@חדשות_ברדיו) and not הפקה_משותפת_מותרת(@תחנהא,@תחנהב,@ענייני_היום_ברדיו)

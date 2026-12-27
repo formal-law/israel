@@ -1,8 +1,0 @@
-define baNewsDec()
-  under "timing still required" if שידמ_לוח_חדשות(@שיד_ראשון,@20261219)
-define baNewsJan()
-  under "continued scheduling duty" if שידמ_לוח_חדשות(@שיד_ראשון,@20270101)
-define baNewsUndo()
-  under "statute reversed" if שידמ_לוח_חדשות(@שיד_ראשון,@20280728)
-define baNewsWrong()
-  under "wrong news company" if not שידמ_לוח_חדשות(@שיד_שני,@20261219)

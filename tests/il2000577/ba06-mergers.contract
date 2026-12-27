@@ -1,0 +1,8 @@
+define case1()
+  under "A new body with exactly one third of the hours may merge; one hour less may not" if חייבת_המועצה_לאשר_איחוד(@אי1)
+define case2()
+  under "A new body with exactly one third of the hours may merge; one hour less may not (2)" if not (מתקיימים_תנאי_איחוד(@אי2))
+define case3()
+  under "A new body with exactly one third of the hours may merge; one hour less may not (3)" if איחרה_המועצה_באיחוד(@אי1,@20020201) and not איחרה_המועצה_באיחוד(@אי1,@20020131)
+define case4()
+  under "No dividend until the whole deferred debt is paid" if פעולה_אסורה_בדחייה(@זכיין,@20100101) and not פעולה_אסורה_בדחייה(@זכיין,@20110101)

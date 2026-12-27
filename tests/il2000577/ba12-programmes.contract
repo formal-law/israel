@@ -1,0 +1,4 @@
+define case1()
+  under "Seventy-four original hours fill the channel two quota, and a repeat does not count" if not (חסר_בשעות_עילית(@זכיין,@2010) or שעות_שנרשמו_ביתר(@דרמה1))
+define case2()
+  under "Seventy-four original hours fill the channel two quota, and a repeat does not count (2)" if חסר_בשעות_עילית(@חוזר,@2010) and שעות_שנרשמו_ביתר(@דרמה2)

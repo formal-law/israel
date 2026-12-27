@@ -1,0 +1,8 @@
+define case1()
+  under "Each unmet promise needs its own cure, and the first of September 2013 is still in time for Jerusalem" if רשאית_להעניק_במעבר(@בק1,@20150101)
+define case2()
+  under "Each unmet promise needs its own cure, and the first of September 2013 is still in time for Jerusalem (2)" if not (רשאית_להעניק_במעבר(@בק2,@20150101))
+define case3()
+  under "A trivial breach left uncured after its year blocks the licence" if נחסם_בשל_זניחה(@בק5,@20180101) and not נחסם_בשל_זניחה(@בק5,@20150101)
+define case4()
+  under "A trivial breach left uncured after its year blocks the licence (2)" if not (תקופת_תיקון_חורגת(@בק5))

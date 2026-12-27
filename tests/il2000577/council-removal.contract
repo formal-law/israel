@@ -1,0 +1,8 @@
+define case1()
+  under "Three missed meetings permit removal by the serving minister only" if רשאי_השר_להעביר(@דנה,@היעדרות,@20241001)
+define case2()
+  under "Three missed meetings permit removal by the serving minister only (2)" if not (רשאי_השר_להעביר(@בת,@היעדרות,@20241001))
+define case3()
+  under "Three missed meetings permit removal by the serving minister only (3)" if חבר_מועצה(@דנה,@מועצהא,@20241001)
+define case4()
+  under "Three missed meetings permit removal by the serving minister only (4)" if כהונה_שלישית_ברציפות(@נועה,@מועצהא) and not כהונה_שלישית_ברציפות(@דנה,@מועצהא)

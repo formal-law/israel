@@ -1,0 +1,4 @@
+define case1()
+  under "An analogue licence goes to the winner of a lawful tender, and a daily newspaper may not bid" if not (רישיון_אנלוגי_בלא_מכרז(@הר21))
+define case2()
+  under "An analogue licence goes to the winner of a lawful tender, and a daily newspaper may not bid (2)" if רישיון_אנלוגי_בלא_מכרז(@הר22) and רישיון_אנלוגי_בלא_מכרז(@הר23)
