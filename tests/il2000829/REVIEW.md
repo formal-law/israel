@@ -9,6 +9,10 @@
 
 Refrigerator safety informed parcel and debtor identity. Military rescue informed notice and performance over time. Both had two clean model readings at `1a55bdb5`. Author checks only. No lawyer has reviewed this work. Earlier mutations of notice, area and party concerned the prior draft.
 
+## Focused comparison
+
+An independent example added a judgment on 3 January after both ministers had acted on 2 January. Both earlier duties incorrectly reappeared at the time of completion. The [repair](representation.facts) checks the issue moment, forwarding and execution of each judgment separately. A second award later the same day remains outstanding after the first is executed.
+
 ## Questions for review
 
 §§4, 12. A case already filed in December reaches a January representation decision. The draft applies the qualification then. Extending §12 to each amendment would preserve the former route, but the amendment supplies no equivalent saving. Check the original reference point for other transition options.
