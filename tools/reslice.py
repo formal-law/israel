@@ -8,9 +8,12 @@
 
 Edit tests/ID/STEM.units/PART.law, then run this. It joins the parts in the order
 of split.json into the draft rules.law and records the new digests. An extract is a
-book named PART-deps.law or similar that is not itself a part. With --sync each extract keeps its names, drops the
-ones that are gone, adds whatever its assembly needs from the other parts and takes
-the current wording from the rules. Run tools/test.py --draft ID afterwards.
+book named PART-deps.law or similar that is not itself a part. With --sync each extract
+keeps its names, drops the ones that are gone, adds whatever its assembly needs from the
+other parts and takes the current wording from the rules. With --fresh it holds only what
+its assembly needs. That clears declarations left from an earlier draft ("unknown domain"),
+but a question that asks about another part directly then needs that name back in the
+extract. Run tools/test.py --draft ID afterwards.
 
 Several authors can share a title if each edits different parts. Then run every command
 that reads the receipt under one lock, for example
@@ -82,6 +85,7 @@ def main():
     parser.add_argument("id")
     parser.add_argument("stem", nargs="?")
     parser.add_argument("--sync", action="store_true")
+    parser.add_argument("--fresh", action="store_true", help="like --sync, but forget what the extracts held before")
     parser.add_argument("--check", nargs="+", default=[], metavar="PART")
     args = parser.parse_args()
     folder = ROOT / "tests" / args.id
@@ -99,14 +103,14 @@ def main():
         require(data.endswith(b"\n") or name == parts[-1], f"{name} does not end with a newline")
         joined += data
     target.write_bytes(joined)
-    if args.sync:
+    if args.sync or args.fresh:
         # An extract that others in the same assembly rely on is settled first, where it stands alone.
         done = set()
         for case in sorted(split["assemblies"].values(), key=lambda case: sum(name not in parts for name in case["books"])):
             for name in case["books"]:
                 if name.endswith(("deps.law", "dependencies.law")) and name not in parts and name not in done:
                     own = "".join((units / book).read_text() for book in case["books"] if book != name)
-                    (units / name).write_text(extract(joined.decode(), own, (units / name).read_text()))
+                    (units / name).write_text(extract(joined.decode(), own, "" if args.fresh else (units / name).read_text()))
                     done.add(name)
     files = set(parts)
     for case in split["assemblies"].values():
