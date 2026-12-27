@@ -1,0 +1,6 @@
+define case1()
+  under "Two licences with different measured durations and a third with no recorded duration" if שלילה_נדרשת(@א,@דרום,@אחד,@2024010101) and not שלילה_נדרשת(@א,@דרום,@שני,@2024010101)
+define case2()
+  under "Two licences with different measured durations and a third with no recorded duration (2)" if across some record (שלילה_נדרשת(@א,@דרום,@שלישי,@2024010101)) and across some record (not (שלילה_נדרשת(@א,@דרום,@שלישי,@2024010101)))
+define case3()
+  under "Two licences with different measured durations and a third with no recorded duration (3)" if (שלילה_נדרשת(@א,@דרום,@שלישי,@2024010101) and not בהיעדר_מניין_חריגה_עד_שנתיים(@שלישי)) or (not שלילה_נדרשת(@א,@דרום,@שלישי,@2024010101) and בהיעדר_מניין_חריגה_עד_שנתיים(@שלישי))

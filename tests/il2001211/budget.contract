@@ -1,0 +1,8 @@
+define case1()
+  under "Two measured intervals and one missing interval before the fiscal year" if not (הגשת_תקציב_במועד(@א))
+define case2()
+  under "Two measured intervals and one missing interval before the fiscal year (2)" if הגשת_תקציב_במועד(@ב)
+define case3()
+  under "Two measured intervals and one missing interval before the fiscal year (3)" if across some record (הגשת_תקציב_במועד(@ג)) and across some record (not (הגשת_תקציב_במועד(@ג)))
+define case4()
+  under "Two measured intervals and one missing interval before the fiscal year (4)" if (הגשת_תקציב_במועד(@ג) and לפחות_שלושים_יום_בהיעדר_מניין(@ג)) or (not הגשת_תקציב_במועד(@ג) and not לפחות_שלושים_יום_בהיעדר_מניין(@ג))

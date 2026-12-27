@@ -1,0 +1,32 @@
+# Written by tools/cases.py from duration.facts. Change that file.
+סוג אדם = דן
+סוג אירוע = אין
+סוג החלטה = אין
+סוג זמן = 0
+סוג יחידה = אין
+סוג ימים = 0
+סוג מספר = 26, 25, 2, 1
+סוג סכום = 0
+סוג עניין = אין
+סוג צו = אין
+סוג רגע = 0
+סוג רשות = אין
+סוג שירות = ראשון, שני, שלישי, רביעי, חסר
+סוג תקנה = אין
+סוג תשלום = אין
+
+# An unrelated call of 25 days does not shorten a call of 26
+כן ימים_בקריאה(ראשון,26)
+לא מבצעי_קודם_בשלוש(דן,ראשון)
+כן ימים_בקריאה(שני,25)
+לא מבצעי_קודם_בשלוש(דן,שני)
+
+# The personnel limit also uses the duration of this call
+כן ימים_בקריאה(שלישי,2)
+כן ארגון_כוח_אדם(שלישי)
+כן ימים_בקריאה(רביעי,1)
+כן ארגון_כוח_אדם(רביעי)
+
+# Unknown duration leaves both limits open with the shorter implying the longer
+לא מבצעי_קודם_בשלוש(דן,חסר)
+כן ארגון_כוח_אדם(חסר)
