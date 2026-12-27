@@ -1,0 +1,6 @@
+define case1()
+  under "Each breach belongs to the bureau that did it, and running without a licence is a separate breach" if הפרה_הפעלה_בלי_רישיון(@רז,@20260301) and not הפרה_הפעלה_בלי_רישיון(@לשכת_אור,@20260301)
+define case2()
+  under "Each breach belongs to the bureau that did it, and running without a licence is a separate breach (2)" if הפרה_הפרת_תנאי_הרישיון(@לשכת_אור,@20260301) and not הפרה_הפרת_תנאי_הרישיון(@רז,@20260301)
+define case3()
+  under "Each breach belongs to the bureau that did it, and running without a licence is a separate breach (3)" if הפרה_אי_מינוי_ממונה_פניות(@לשכת_אור,@20260301)

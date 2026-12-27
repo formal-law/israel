@@ -1,0 +1,6 @@
+define case1()
+  under "Late transfer and a late update are breaches of the source of that item" if הפרה_אי_העברה_למאגר(@בנק_ארז,@20260401) and not הפרה_אי_העברה_למאגר(@בנק_ארז,@20260331)
+define case2()
+  under "Late transfer and a late update are breaches of the source of that item (2)" if הפרה_אי_עדכון_נתונים(@בנק_דן,@20260401) and not הפרה_אי_עדכון_נתונים(@בנק_דן,@20260331)
+define case3()
+  under "Late transfer and a late update are breaches of the source of that item (3)" if not (הפרה_אי_עדכון_נתונים(@בנק_ארז,@20260401))

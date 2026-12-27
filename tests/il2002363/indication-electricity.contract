@@ -1,0 +1,6 @@
+define case1()
+  under "The electricity company's collection indication runs from April 2025 to the amendment and needs notice to that customer" if רשאית_לחיווי_גבייה(@חשמל,@תמר,@20250412) and not רשאית_לחיווי_גבייה(@חשמל,@תמר,@20250411)
+define case2()
+  under "The electricity company's collection indication runs from April 2025 to the amendment and needs notice to that customer (2)" if not (רשאית_לחיווי_גבייה(@חשמל,@תמר,@20270126))
+define case3()
+  under "The electricity company's collection indication runs from April 2025 to the amendment and needs notice to that customer (3)" if not (רשאית_לחיווי_גבייה(@חשמל,@רועי,@20250412))

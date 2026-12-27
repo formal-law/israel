@@ -1,0 +1,6 @@
+define case1()
+  under "A report asked without consent is a breach of the asker from the amendment" if הפרה_בקשת_דוח_שלא_כדין(@בנק_ארז,@20270126)
+define case2()
+  under "A report asked without consent is a breach of the asker from the amendment (2)" if not (הפרה_בקשת_דוח_שלא_כדין(@בנק_ארז,@20270125))
+define case3()
+  under "Failing to erase an old report is a breach only from the sixty-first day" if הפרה_אי_מחיקת_דוח(@בנק_ארז,@20270401) and not הפרה_אי_מחיקת_דוח(@בנק_ארז,@20270331)

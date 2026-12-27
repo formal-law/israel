@@ -1,0 +1,6 @@
+define case1()
+  under "The Bank uses identified data on a corporation for its functions only from the amendment" if רשאי_הבנק_להשתמש(@פריט_תאגיד,@20270201)
+define case2()
+  under "The Bank uses identified data on a corporation for its functions only from the amendment (2)" if not (רשאי_הבנק_להשתמש(@פריט_תמר,@20270201))
+define case3()
+  under "Bank data on a corporation could be cross-matched before the amendment but not after it" if הצלבה_מותרת(@מידע_1) and not הצלבה_מותרת(@מידע_2)

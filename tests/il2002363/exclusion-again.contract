@@ -1,0 +1,8 @@
+define case1()
+  under "Items are kept ten years, the anniversary included" if חייב_לשמור_פריט(@פריט_א,@20300101) and not חייב_לשמור_פריט(@פריט_א,@20300102)
+define case2()
+  under "An item delivered before may be received again for a related lawsuit only after notice to the customer, and only by its earlier recipient" if not (רשאי_לקבל_שוב(@לשכת_אור,@פריט_א,@20260201))
+define case3()
+  under "An item delivered before may be received again for a related lawsuit only after notice to the customer, and only by its earlier recipient (2)" if רשאי_לקבל_שוב(@לשכת_אור,@פריט_א,@20260301)
+define case4()
+  under "An item delivered before may be received again for a related lawsuit only after notice to the customer, and only by its earlier recipient (3)" if not (רשאי_לקבל_שוב(@לשכת_הדס,@פריט_א,@20260301))

@@ -1,0 +1,284 @@
+{
+  "parts": [
+    "calendar",
+    "base",
+    "acts",
+    "licence",
+    "revoke",
+    "database",
+    "exclusion",
+    "reports",
+    "delivery",
+    "uses",
+    "indication",
+    "summary",
+    "access",
+    "holding",
+    "stale",
+    "correction",
+    "secrecy",
+    "business",
+    "commissioner",
+    "committee",
+    "complaints",
+    "supervision",
+    "examiner",
+    "defects",
+    "breach-bureau",
+    "breach-source",
+    "breach-user",
+    "offences",
+    "sanctions",
+    "general",
+    "final"
+  ],
+  "assemblies": {
+    "calendar": {
+      "books": [
+        "calendar.law"
+      ],
+      "record": "calendar.cases.law",
+      "contract": "calendar.contract"
+    },
+    "base": {
+      "books": [
+        "base-deps.law",
+        "base.law"
+      ],
+      "record": "base.cases.law",
+      "contract": "base.contract"
+    },
+    "acts": {
+      "books": [
+        "acts-deps.law",
+        "acts.law"
+      ],
+      "record": "acts.cases.law",
+      "contract": "acts.contract"
+    },
+    "licence": {
+      "books": [
+        "licence-deps.law",
+        "licence.law"
+      ],
+      "record": "licence.cases.law",
+      "contract": "licence.contract"
+    },
+    "revoke": {
+      "books": [
+        "revoke-deps.law",
+        "revoke.law"
+      ],
+      "record": "revoke.cases.law",
+      "contract": "revoke.contract"
+    },
+    "database": {
+      "books": [
+        "database-deps.law",
+        "database.law"
+      ],
+      "record": "database.cases.law",
+      "contract": "database.contract"
+    },
+    "exclusion": {
+      "books": [
+        "exclusion-deps.law",
+        "exclusion.law"
+      ],
+      "record": "exclusion.cases.law",
+      "contract": "exclusion.contract"
+    },
+    "reports": {
+      "books": [
+        "reports-deps.law",
+        "reports.law"
+      ],
+      "record": "reports.cases.law",
+      "contract": "reports.contract"
+    },
+    "delivery": {
+      "books": [
+        "delivery-deps.law",
+        "delivery.law"
+      ],
+      "record": "delivery.cases.law",
+      "contract": "delivery.contract"
+    },
+    "uses": {
+      "books": [
+        "uses-deps.law",
+        "uses.law"
+      ],
+      "record": "uses.cases.law",
+      "contract": "uses.contract"
+    },
+    "indication": {
+      "books": [
+        "indication-deps.law",
+        "indication.law"
+      ],
+      "record": "indication.cases.law",
+      "contract": "indication.contract"
+    },
+    "summary": {
+      "books": [
+        "summary-deps.law",
+        "summary.law"
+      ],
+      "record": "summary.cases.law",
+      "contract": "summary.contract"
+    },
+    "access": {
+      "books": [
+        "access-deps.law",
+        "access.law"
+      ],
+      "record": "access.cases.law",
+      "contract": "access.contract"
+    },
+    "holding": {
+      "books": [
+        "holding-deps.law",
+        "holding.law"
+      ],
+      "record": "holding.cases.law",
+      "contract": "holding.contract"
+    },
+    "stale": {
+      "books": [
+        "stale-deps.law",
+        "stale.law"
+      ],
+      "record": "stale.cases.law",
+      "contract": "stale.contract"
+    },
+    "correction": {
+      "books": [
+        "correction-deps.law",
+        "correction.law"
+      ],
+      "record": "correction.cases.law",
+      "contract": "correction.contract"
+    },
+    "secrecy": {
+      "books": [
+        "secrecy-deps.law",
+        "secrecy.law"
+      ],
+      "record": "secrecy.cases.law",
+      "contract": "secrecy.contract"
+    },
+    "business": {
+      "books": [
+        "business-deps.law",
+        "business.law"
+      ],
+      "record": "business.cases.law",
+      "contract": "business.contract"
+    },
+    "commissioner": {
+      "books": [
+        "commissioner-deps.law",
+        "commissioner.law"
+      ],
+      "record": "commissioner.cases.law",
+      "contract": "commissioner.contract"
+    },
+    "committee": {
+      "books": [
+        "committee-deps.law",
+        "committee.law"
+      ],
+      "record": "committee.cases.law",
+      "contract": "committee.contract"
+    },
+    "complaints": {
+      "books": [
+        "complaints-deps.law",
+        "complaints.law"
+      ],
+      "record": "complaints.cases.law",
+      "contract": "complaints.contract"
+    },
+    "supervision": {
+      "books": [
+        "supervision-deps.law",
+        "supervision.law"
+      ],
+      "record": "supervision.cases.law",
+      "contract": "supervision.contract"
+    },
+    "examiner": {
+      "books": [
+        "examiner-deps.law",
+        "examiner.law"
+      ],
+      "record": "examiner.cases.law",
+      "contract": "examiner.contract"
+    },
+    "defects": {
+      "books": [
+        "defects-deps.law",
+        "defects.law"
+      ],
+      "record": "defects.cases.law",
+      "contract": "defects.contract"
+    },
+    "breach-bureau": {
+      "books": [
+        "breach-bureau-deps.law",
+        "breach-bureau.law"
+      ],
+      "record": "breach-bureau.cases.law",
+      "contract": "breach-bureau.contract"
+    },
+    "breach-source": {
+      "books": [
+        "breach-source-deps.law",
+        "breach-source.law"
+      ],
+      "record": "breach-source.cases.law",
+      "contract": "breach-source.contract"
+    },
+    "breach-user": {
+      "books": [
+        "breach-user-deps.law",
+        "breach-user.law"
+      ],
+      "record": "breach-user.cases.law",
+      "contract": "breach-user.contract"
+    },
+    "offences": {
+      "books": [
+        "offences-deps.law",
+        "offences.law"
+      ],
+      "record": "offences.cases.law",
+      "contract": "offences.contract"
+    },
+    "sanctions": {
+      "books": [
+        "sanctions-deps.law",
+        "sanctions.law"
+      ],
+      "record": "sanctions.cases.law",
+      "contract": "sanctions.contract"
+    },
+    "general": {
+      "books": [
+        "general-deps.law",
+        "general.law"
+      ],
+      "record": "general.cases.law",
+      "contract": "general.contract"
+    },
+    "final": {
+      "books": [
+        "final-deps.law",
+        "final.law"
+      ],
+      "record": "final.cases.law",
+      "contract": "final.contract"
+    }
+  }
+}

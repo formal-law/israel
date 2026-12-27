@@ -1,0 +1,4 @@
+define case1()
+  under "A customer's block leaves nothing to deliver, and telling the bureau does not discharge the bureau's own duty to tell the lender" if חובת_יידוע_על_היעדר_נתונים(@דוח_2,@הבנק_ללשכה,@20270301) and not חובת_יידוע_על_היעדר_נתונים(@דוח_2,@הבנק_ללשכה,@20270302)
+define case2()
+  under "A customer's block leaves nothing to deliver, and telling the bureau does not discharge the bureau's own duty to tell the lender (2)" if חובת_יידוע_על_היעדר_נתונים(@דוח_2,@הלשכה_למבקש,@20270302)

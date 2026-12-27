@@ -1,0 +1,6 @@
+define case1()
+  under "Collecting without a licence and breaking confidentiality are offences of the person who did them, given the mental element" if עבירת_לשכה(@רז,@מאסר_שלוש_שנים_או_קנס_61א4,@20260301) and not עבירת_לשכה(@רז,@קנס_לפי_61א3,@20260301)
+define case2()
+  under "Collecting without a licence and breaking confidentiality are offences of the person who did them, given the mental element (2)" if יסוד_עבירה_סודיות(@רון,@מאסר_שלוש_שנים_או_קנס_61א4,@20260301) and not עבירת_סודיות(@רון,@מאסר_שלוש_שנים_או_קנס_61א4,@20260301)
+define case3()
+  under "Collecting without a licence and breaking confidentiality are offences of the person who did them, given the mental element (3)" if not (עבירת_לשכה(@רון,@מאסר_שלוש_שנים_או_קנס_61א4,@20260301))

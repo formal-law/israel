@@ -1,0 +1,8 @@
+define case1()
+  under "A bureau erases what it no longer needs, and a mandate holder what is past the fixed period" if חייב_למחוק_נתונים_שקיבל(@לשכת_אור,@פריט_1,@20260201) and not חייב_למחוק_נתונים_שקיבל(@לשכת_אור,@פריט_1,@20260301)
+define case2()
+  under "A bureau erases what it no longer needs, and a mandate holder what is past the fixed period (2)" if חייב_למחוק_נתונים_שקיבל(@יועץ_א,@פריט_1,@20260301) and not חייב_למחוק_נתונים_שקיבל(@יועץ_א,@פריט_1,@20260228)
+define case3()
+  under "Age may not enter a rating of an individual, and a price above the maximum is forbidden" if הבאה_אסורה_בחשבון(@לשכת_אור,@דירוג_1,@20260201) and not הבאה_אסורה_בחשבון(@לשכת_אור,@דירוג_2,@20260201)
+define case4()
+  under "Age may not enter a rating of an individual, and a price above the maximum is forbidden (2)" if גבייה_מעל_המרבי(@לשכת_אור,@דוח,@20260301) and not גבייה_מעל_המרבי(@לשכת_אור,@דוח,@20260201)

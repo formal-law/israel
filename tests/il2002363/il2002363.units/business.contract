@@ -1,0 +1,8 @@
+define case1()
+  under "A traders' bureau keeps items seven years until the regime ends" if מחיקה_מוקדמת_אסורה(@מידע_עסקי,@פריט_1,@20270125)
+define case2()
+  under "A traders' bureau keeps items seven years until the regime ends (2)" if not (מחיקה_מוקדמת_אסורה(@מידע_עסקי,@פריט_2,@20270126))
+define case3()
+  under "It may deliver lawfully received information on a trader only about the trade" if רשאית_לשכת_עוסקים(@מידע_עסקי,@מסירה_1,@20260301)
+define case4()
+  under "It may deliver lawfully received information on a trader only about the trade (2)" if not (רשאית_לשכת_עוסקים(@מידע_עסקי,@מסירה_2,@20260301))

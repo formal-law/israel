@@ -1,0 +1,6 @@
+define case1()
+  under "An overcharge, an age-based rating and a request to the Bank without consent are the bureau's breaches" if הפרה_גבייה_ביתר(@לשכת_אור,@20270301) and not הפרה_גבייה_ביתר(@לשכת_הדס,@20270301)
+define case2()
+  under "An overcharge, an age-based rating and a request to the Bank without consent are the bureau's breaches (2)" if הפרה_מאפיינים_אסורים(@לשכת_אור,@20270301) and not הפרה_מאפיינים_אסורים(@לשכת_אור,@20270125)
+define case3()
+  under "An overcharge, an age-based rating and a request to the Bank without consent are the bureau's breaches (3)" if הפרה_פניית_לשכה_שלא_כדין(@לשכת_אור,@20270301) and not הפרה_פניית_לשכה_שלא_כדין(@לשכת_הדס,@20270301)

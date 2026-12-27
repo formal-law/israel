@@ -1,0 +1,8 @@
+define case1()
+  under "Three full terms bar a fourth, and a shortened first term is not counted" if not (מינוי_מייעצת_מותר(@נגיד_דור,@יעל,@20280501))
+define case2()
+  under "Three full terms bar a fourth, and a shortened first term is not counted (2)" if מינוי_מייעצת_מותר(@נגיד_דור,@אבי,@20280501)
+define case3()
+  under "A member may disclose only what was published or what the Governor authorised that member to disclose" if גילוי_דיון_אסור(@יעל,@ישיבה_1,@20250501) and not גילוי_דיון_אסור(@אבי,@ישיבה_1,@20250501)
+define case4()
+  under "A member may disclose only what was published or what the Governor authorised that member to disclose (2)" if חובת_פרסום_פרוטוקול(@ישיבה_1,@20250501) and not חובת_פרסום_פרוטוקול(@ישיבה_1,@20280501)

@@ -1,0 +1,4 @@
+define case1()
+  under "Items are delivered for three years, kept for documentation up to ten, and then lose their identifiers" if לתיעוד_בלבד(@ותיק,@20230102) and not לתיעוד_בלבד(@ותיק,@20230101)
+define case2()
+  under "Items are delivered for three years, kept for documentation up to ten, and then lose their identifiers (2)" if חייב_למחוק_מזהים(@ותיק,@נטע,@20300102) and not חייב_למחוק_מזהים(@ותיק,@נטע,@20300101)

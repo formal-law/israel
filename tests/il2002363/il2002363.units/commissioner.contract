@@ -1,0 +1,8 @@
+define case1()
+  under "A directive binds a supervised body only after consultation with the advisory committee, from its start date" if הוראת_ממונה_מחייבת(@הוראה_1,@לשכת_אור,@20260301) and not הוראת_ממונה_מחייבת(@הוראה_1,@לשכת_אור,@20260228)
+define case2()
+  under "A directive binds a supervised body only after consultation with the advisory committee, from its start date (2)" if not (הוראת_ממונה_מחייבת(@הוראה_2,@לשכת_אור,@20260301))
+define case3()
+  under "Publication in the gazette alone does not complete publication, and each bureau must be registered" if חייב_לפרסם_הוראה(@מאיה,@הוראה_1,@20260228) and not חייב_לפרסם_הוראה(@מאיה,@הוראה_1,@20260301)
+define case4()
+  under "Publication in the gazette alone does not complete publication, and each bureau must be registered (2)" if חייב_הממונה_לרשום(@מאיה,@לשכת_אור,@מרשם_לשכות,@20260228) and not חייב_הממונה_לרשום(@מאיה,@לשכת_אור,@מרשם_לשכות,@20260301)

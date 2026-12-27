@@ -1,0 +1,4 @@
+define case1()
+  under "A rating that uses a related individual needs their consent to the rating, and their data need a further consent" if רשאי_לדירוג_עם_זיקה(@דירוג_1,@דנה,@20270401) and not רשאי_לדירוג_עם_זיקה(@דירוג_1,@דנה,@20270301)
+define case2()
+  under "A rating that uses a related individual needs their consent to the rating, and their data need a further consent (2)" if אסור_לצרף_נתוני_זיקה(@לשכת_אור,@דירוג_1,@דנה,@20270401)

@@ -1,0 +1,6 @@
+define case1()
+  under "A security body's request bars an item only under the approved procedure, and only that item" if אסור_לכלול_ולמסור(@פריט_1,@20260301) and not אסור_לכלול_ולמסור(@פריט_2,@20260301)
+define case2()
+  under "Identity checks are open for a customer, and for a related individual only from the amendment" if אימות_מותר(@אימות_1,@20260301) and not אימות_מותר(@אימות_2,@20260301)
+define case3()
+  under "Identity checks are open for a customer, and for a related individual only from the amendment (2)" if פרט_זיקה_מותר(@מספר_זהות,@דנה,@נופר,@20270201) and not פרט_זיקה_מותר(@פרט_מזהה_נוסף,@דנה,@נופר,@20270201)

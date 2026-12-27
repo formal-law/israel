@@ -1,0 +1,6 @@
+define case1()
+  under "Material means more than 0.05 percent of all credit to corporations, and exactly that share is not enough" if not (תאגיד_מהותי(@נופר,@20270301))
+define case2()
+  under "Material means more than 0.05 percent of all credit to corporations, and exactly that share is not enough (2)" if תאגיד_מהותי(@גפן,@20270301)
+define case3()
+  under "Material means more than 0.05 percent of all credit to corporations, and exactly that share is not enough (3)" if across some record (תאגיד_מהותי(@ארזים,@20270301)) and across some record (not (תאגיד_מהותי(@ארזים,@20270301)))

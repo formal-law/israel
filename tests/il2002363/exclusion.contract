@@ -1,0 +1,6 @@
+define case1()
+  under "Under the earlier text a request erases identifiers at once, except in items a bureau already received" if חייב_למחוק_מזהים(@ישן_1,@תמר,@20260301)
+define case2()
+  under "Under the earlier text a request erases identifiers at once, except in items a bureau already received (2)" if not (חייב_למחוק_מזהים(@ישן_2,@תמר,@20260301))
+define case3()
+  under "Under the earlier text a request erases identifiers at once, except in items a bureau already received (3)" if אסור_לשמור_נתון_חדש(@חדש_1,@תמר) and not אסור_לשמור_נתון_חדש(@ישן_1,@תמר)

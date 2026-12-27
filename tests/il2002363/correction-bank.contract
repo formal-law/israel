@@ -1,0 +1,6 @@
+define case1()
+  under "An inquiry needs both the note on the item and the referral, and an update must reach the database at once" if חייב_להפנות_לבירור(@תמר,@פריט_א,@20260302) and not חייב_להפנות_לבירור(@תמר,@פריט_א,@20260303)
+define case2()
+  under "An inquiry needs both the note on the item and the referral, and an update must reach the database at once (2)" if חייב_מנהל_המאגר_לעדכן(@מנהלת,@פריט_א,@20260309) and not חייב_מנהל_המאגר_לעדכן(@מנהלת,@פריט_א,@20260310)
+define case3()
+  under "A dispute allows a note or erasure only for the item in dispute" if הבנק_רשאי_להעיר_או_למחוק(@פריט_ב,@20260309) and not הבנק_רשאי_להעיר_או_למחוק(@פריט_א,@20260309)

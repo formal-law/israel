@@ -1,0 +1,8 @@
+define case1()
+  under "Seven days before the amendment, fourteen business days after it, taken from an outside calendar" if איחר_בבירור(@בנק_ארז,@פריט_1,@20270111) and not איחר_בבירור(@בנק_ארז,@פריט_1,@20270110)
+define case2()
+  under "Seven days before the amendment, fourteen business days after it, taken from an outside calendar (2)" if איחר_בבירור(@בנק_ארז,@פריט_2,@20270319) and not איחר_בבירור(@בנק_ארז,@פריט_2,@20270318)
+define case3()
+  under "Seven days before the amendment, fourteen business days after it, taken from an outside calendar (3)" if across some record (איחר_בבירור(@בנק_ארז,@פריט_3,@20270319)) and across some record (not (איחר_בבירור(@בנק_ארז,@פריט_3,@20270319)))
+define case4()
+  under "Seven days before the amendment, fourteen business days after it, taken from an outside calendar (4)" if על_הממונה_להורות_למנהל_המאגר(@פריט_2,@20270319)

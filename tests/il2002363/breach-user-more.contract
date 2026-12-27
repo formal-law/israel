@@ -1,0 +1,6 @@
+define case1()
+  under "Use for another purpose, reliance on an old report and keeping an old indication are the lender's breaches" if הפרה_שימוש_שלא_למטרה(@בנק_ארז,@20270801) and not הפרה_שימוש_שלא_למטרה(@חנות,@20270801)
+define case2()
+  under "Use for another purpose, reliance on an old report and keeping an old indication are the lender's breaches (2)" if הפרה_אי_מחיקת_חיווי(@חנות,@20270801) and not הפרה_אי_מחיקת_חיווי(@חנות,@20270401)
+define case3()
+  under "Use for another purpose, reliance on an old report and keeping an old indication are the lender's breaches (3)" if הפרה_הסתמכות_על_דוח_ישן(@חנות,@20270801) and not הפרה_הסתמכות_על_דוח_ישן(@בנק_ארז,@20270801)

@@ -1,0 +1,6 @@
+define case1()
+  under "A valid order defers section 22, and an unexecuted old request passes to the new text on the deferred date" if סעיף_22_מתוקן(@20270726) and not סעיף_22_מתוקן(@20270725)
+define case2()
+  under "A valid order defers section 22, and an unexecuted old request passes to the new text on the deferred date (2)" if מסירה_חסומה_לפי_22(@תמר,@לחיווי,@20270801)
+define case3()
+  under "A valid order defers section 22, and an unexecuted old request passes to the new text on the deferred date (3)" if חייב_למחוק_מזהים(@אשראי_תמר,@תמר,@20270725) and not חייב_למחוק_מזהים(@אשראי_תמר,@תמר,@20270801)

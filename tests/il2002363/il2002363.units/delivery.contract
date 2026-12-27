@@ -1,0 +1,6 @@
+define case1()
+  under "The Bank must deliver each item of the last three years until it reaches the asking bureau" if חייב_הבנק_למסור(@דוח_1,@פריט_א,@20270302)
+define case2()
+  under "The Bank must deliver each item of the last three years until it reaches the asking bureau (2)" if not (חייב_הבנק_למסור(@דוח_1,@פריט_ב,@20270302))
+define case3()
+  under "The Bank must deliver each item of the last three years until it reaches the asking bureau (3)" if חייב_הבנק_למסור(@דוח_1,@פריט_ג,@20270301) and not חייב_הבנק_למסור(@דוח_1,@פריט_ג,@20270302)

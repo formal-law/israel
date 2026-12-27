@@ -1,0 +1,8 @@
+define case1()
+  under "Under the amended text reports and indications stop, the customer's own report continues, and erasure waits a year" if not (מסירה_חסומה_לפי_22(@דנה,@לדוח_אשראי,@20270209))
+define case2()
+  under "Under the amended text reports and indications stop, the customer's own report continues, and erasure waits a year (2)" if מסירה_חסומה_לפי_22(@דנה,@לדוח_אשראי,@20270210) and מסירה_חסומה_לפי_22(@דנה,@לחיווי,@20270210)
+define case3()
+  under "Under the amended text reports and indications stop, the customer's own report continues, and erasure waits a year (3)" if not (מסירה_חסומה_לפי_22(@דנה,@ללקוח_או_לשירות_שביקש,@20270210))
+define case4()
+  under "Under the amended text reports and indications stop, the customer's own report continues, and erasure waits a year (4)" if חייב_למחוק_מזהים(@אשראי_דנה,@דנה,@20280211) and not חייב_למחוק_מזהים(@אשראי_דנה,@דנה,@20280210)
