@@ -148,6 +148,8 @@ including where they differ from a provisional recommendation. These are languag
 | Who decides and when the decision binds | [Public administration](questions/officials.md) |
 | Status changes and continued support | [Care and benefits](questions/carers.md) |
 | Powers, procedures and territorial limits | [Trade and land use](questions/powersabroad.md) |
+| Effect of earlier agreements and decisions | [Representation fees and farm production](questions/retroactivity.md) |
+| Prior acts and the effect of a later decision | [Proceedings and institutions](questions/hearings.md) |
 
 ## Three comparisons with the preceding rules
 
