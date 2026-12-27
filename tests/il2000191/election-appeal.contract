@@ -1,0 +1,4 @@
+define case1()
+  under "Fourteen days to challenge the results, unless the court extends for recorded reasons" if ערעור_בחירות_במועד(@ערעור1) and not ערעור_בחירות_במועד(@ערעור2) and ערעור_בחירות_במועד(@ערעור3)
+define case2()
+  under "A missing parking sign is no ground, and an ordinary voter has no standing" if not (ערעור_בחירות_ראוי_לדיון(@ערעור1) or ערעור_בחירות_ראוי_לדיון(@ערעור3))

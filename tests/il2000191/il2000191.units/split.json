@@ -1,0 +1,140 @@
+{
+  "parts": [
+    "calendar",
+    "core",
+    "comm",
+    "meet",
+    "roll",
+    "cand",
+    "appeal",
+    "area",
+    "army",
+    "sea",
+    "special",
+    "vote",
+    "ballot",
+    "results",
+    "end"
+  ],
+  "assemblies": {
+    "calendar": {
+      "books": [
+        "calendar.law"
+      ],
+      "record": "calendar.cases.law",
+      "contract": "calendar.contract"
+    },
+    "core": {
+      "books": [
+        "core-deps.law",
+        "core.law"
+      ],
+      "record": "core.cases.law",
+      "contract": "core.contract"
+    },
+    "comm": {
+      "books": [
+        "comm-deps.law",
+        "comm.law"
+      ],
+      "record": "comm.cases.law",
+      "contract": "comm.contract"
+    },
+    "meet": {
+      "books": [
+        "meet-deps.law",
+        "meet.law"
+      ],
+      "record": "meet.cases.law",
+      "contract": "meet.contract"
+    },
+    "roll": {
+      "books": [
+        "roll-deps.law",
+        "roll.law"
+      ],
+      "record": "roll.cases.law",
+      "contract": "roll.contract"
+    },
+    "cand": {
+      "books": [
+        "cand-deps.law",
+        "cand.law"
+      ],
+      "record": "cand.cases.law",
+      "contract": "cand.contract"
+    },
+    "appeal": {
+      "books": [
+        "appeal-deps.law",
+        "appeal.law"
+      ],
+      "record": "appeal.cases.law",
+      "contract": "appeal.contract"
+    },
+    "area": {
+      "books": [
+        "area-deps.law",
+        "area.law"
+      ],
+      "record": "area.cases.law",
+      "contract": "area.contract"
+    },
+    "army": {
+      "books": [
+        "army-deps.law",
+        "army.law"
+      ],
+      "record": "army.cases.law",
+      "contract": "army.contract"
+    },
+    "sea": {
+      "books": [
+        "sea-deps.law",
+        "sea.law"
+      ],
+      "record": "sea.cases.law",
+      "contract": "sea.contract"
+    },
+    "special": {
+      "books": [
+        "special-deps.law",
+        "special.law"
+      ],
+      "record": "special.cases.law",
+      "contract": "special.contract"
+    },
+    "vote": {
+      "books": [
+        "vote-deps.law",
+        "vote.law"
+      ],
+      "record": "vote.cases.law",
+      "contract": "vote.contract"
+    },
+    "ballot": {
+      "books": [
+        "ballot-deps.law",
+        "ballot.law"
+      ],
+      "record": "ballot.cases.law",
+      "contract": "ballot.contract"
+    },
+    "results": {
+      "books": [
+        "results-deps.law",
+        "results.law"
+      ],
+      "record": "results.cases.law",
+      "contract": "results.contract"
+    },
+    "end": {
+      "books": [
+        "end-deps.law",
+        "end.law"
+      ],
+      "record": "end.cases.law",
+      "contract": "end.contract"
+    }
+  }
+}

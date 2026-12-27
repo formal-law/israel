@@ -1,0 +1,6 @@
+define case1()
+  under "A recognised institution needs fifty residents and may not be an old age home" if מוסד_מוכר(@מעון1) and not מוסד_מוכר(@מעון2) and not מוסד_מוכר(@מעון3)
+define case2()
+  under "A day patient admitted on election day is not a hospital voter" if חובת_מתן_אישור_אשפוז(@דנה,@הדסה) and not חובת_מתן_אישור_אשפוז(@רון,@הדסה)
+define case3()
+  under "A refused prison booth representative may be approved on a timely objection" if נציג_מאושר_לקלפי_אסירים(@דנה,@כנסת26) and not נציג_מאושר_לקלפי_אסירים(@רון,@כנסת26)

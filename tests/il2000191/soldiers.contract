@@ -1,0 +1,8 @@
+define case1()
+  under "Early military voting needs consent once it starts more than seventy-two hours before closing" if קלפי_צבאית_כדין(@קלפי1) and not קלפי_צבאית_כדין(@קלפי2) and not קלפי_צבאית_כדין(@קלפי3)
+define case2()
+  under "Career sergeants may serve on a military booth committee only for Knesset 26" if ועדת_קלפי_צבאית_כדין(@קלפי1,@כנסת26) and not ועדת_קלפי_צבאית_כדין(@קלפי2,@כנסת27)
+define case3()
+  under "General lectures stop in the last two months, military ones do not" if הסברה_אסורה_במחנה(@הרצאה2,@כנסת26)
+define case4()
+  under "General lectures stop in the last two months, military ones do not (2)" if not (הסברה_אסורה_במחנה(@הרצאה1,@כנסת26) or הסברה_אסורה_במחנה(@הרצאה3,@כנסת26))

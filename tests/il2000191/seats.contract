@@ -1,0 +1,4 @@
+define case1()
+  under "Thirty seats go by fours and then by the largest remainders, and a small faction gets one member" if מקומות_הסיעה(@ארז,@10) and מקומות_הסיעה(@ברוש,@9) and מקומות_הסיעה(@גפן,@7) and מקומות_הסיעה(@דקל,@4)
+define case2()
+  under "Thirty seats go by fours and then by the largest remainders, and a small faction gets one member (2)" if מקומות_הסיעה(@הדס,@1) and not מקום_נוסף(@הדס)

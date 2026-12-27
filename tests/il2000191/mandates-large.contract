@@ -1,0 +1,4 @@
+define case1()
+  under "Eleven lists share the seats, six of them in linked pairs" if חלוקת_המנדטים_כדין(@כנסת26)
+define case2()
+  under "Eleven lists share the seats, six of them in linked pairs (2)" if not (עברה_אחוז_חסימה(@לילך))

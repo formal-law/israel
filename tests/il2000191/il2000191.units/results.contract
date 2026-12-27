@@ -1,0 +1,4 @@
+define case1()
+  under "Two linked lists win a seat together, and a list under the threshold wins none" if חלוקת_המנדטים_כדין(@כנסת26)
+define case2()
+  under "Two linked lists win a seat together, and a list under the threshold wins none (2)" if not (עברה_אחוז_חסימה(@הדס))

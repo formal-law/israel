@@ -1,0 +1,4 @@
+define case1()
+  under "Two calendar months before an election" if חלפו_חודשים(@2,@20260827,@20261027)
+define case2()
+  under "Two calendar months before an election (2)" if not (חלפו_חודשים(@2,@20260828,@20261027))

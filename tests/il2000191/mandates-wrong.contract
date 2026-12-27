@@ -1,0 +1,6 @@
+define case1()
+  under "A seat moved from the linked list to the largest one is a wrong allocation" if not (חלוקת_המנדטים_כדין(@כנסת26))
+define case2()
+  under "A seat moved from the linked list to the largest one is a wrong allocation (2)" if קופחה_לטובת(@גפן,@ארז)
+define case3()
+  under "A seat moved from the linked list to the largest one is a wrong allocation (3)" if not (עברה_אחוז_חסימה(@הדס))

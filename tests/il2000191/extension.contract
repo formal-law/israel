@@ -1,0 +1,6 @@
+define case1()
+  under "An extension decided a day after the late act does not cure it" if not (במועד(@הגשת_רשימת_מועמדים,@כנסת26,@20260909))
+define case2()
+  under "An extension decided a day after the late act does not cure it (2)" if במועד(@הגשת_רשימת_מועמדים,@כנסת26,@20260910) and not במועד(@הגשת_רשימת_מועמדים,@כנסת26,@20260911)
+define case3()
+  under "A task done after its last day was done late" if בוצע_באיחור(@אזור2,@מינוי_ועדות_אזוריות,@כנסת26) and not בוצע_באיחור(@אזור1,@מינוי_ועדות_אזוריות,@כנסת26)

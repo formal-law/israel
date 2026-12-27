@@ -1,0 +1,8 @@
+define case1()
+  under "A state employee's child may vote abroad until the twenty-first birthday" if בן_משפחה_הזכאי_בנציגות(@נועה,@20261015) and בן_משפחה_הזכאי_בנציגות(@רון,@20261015)
+define case2()
+  under "A state employee's child may vote abroad until the twenty-first birthday (2)" if not (בן_משפחה_הזכאי_בנציגות(@אבי,@20261015))
+define case3()
+  under "The family of a Jewish Agency emissary has no such right, nor has an emissary for under a year" if עובד_הזכאי_בנציגות(@דנה) and not עובד_הזכאי_בנציגות(@אורי)
+define case4()
+  under "The family of a Jewish Agency emissary has no such right, nor has an emissary for under a year (2)" if not (בן_משפחה_הזכאי_בנציגות(@גלית,@20261015))

@@ -1,0 +1,8 @@
+define case1()
+  under "An elected prisoner is freed on publication, but one held for a felony waits fourteen days" if חובת_שחרור(@דנה,@20261104) and not חובת_שחרור(@רון,@20261104)
+define case2()
+  under "An elected prisoner is freed on publication, but one held for a felony waits fourteen days (2)" if חובת_שחרור(@רון,@20261124) and not חובת_שחרור(@רון,@20261123)
+define case3()
+  under "Voting material is kept through the appeal period and booth records until the next election" if חובת_שמירת_חומר(@קלפי1,@חומר_אחר,@20261118) and not חובת_שמירת_חומר(@קלפי1,@חומר_אחר,@20261119)
+define case4()
+  under "Voting material is kept through the appeal period and booth records until the next election (2)" if חובת_שמירת_חומר(@קלפי1,@פרוטוקולי_קלפי,@20261119)

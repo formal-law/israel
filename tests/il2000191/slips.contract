@@ -1,0 +1,4 @@
+define case1()
+  under "A blue pen makes a handwritten slip good, an addition spoils it, and one envelope is one vote" if פתק_כשר(@פתק1,@20261027) and not פתק_כשר(@פתק2,@20261027) and not פתק_כשר(@פתק3,@20261027)
+define case2()
+  under "A blue pen makes a handwritten slip good, an addition spoils it, and one envelope is one vote (2)" if קול_לרשימה(@מעטפה1,@רשימה1) and קול_פסול(@מעטפה2)

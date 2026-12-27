@@ -1,0 +1,5 @@
+# slice il2000191.slices.json calendar
+## Two calendar months before an election
+סוג תאריך = 20260827, 20260828, 20261027
+? yes: חלפו_חודשים(@2,@20260827,@20261027)
+? no: חלפו_חודשים(@2,@20260828,@20261027)

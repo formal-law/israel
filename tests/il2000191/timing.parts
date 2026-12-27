@@ -1,0 +1,3 @@
+book il2000191.units/core-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000191.units/core.law lexicon ../../../hereby/lexicons/he.txt
+record timing.law lexicon ../../../hereby/lexicons/he.txt

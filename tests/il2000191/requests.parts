@@ -1,0 +1,3 @@
+book il2000191.units/roll-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000191.units/roll.law lexicon ../../../hereby/lexicons/he.txt
+record requests.law lexicon ../../../hereby/lexicons/he.txt

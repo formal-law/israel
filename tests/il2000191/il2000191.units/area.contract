@@ -1,0 +1,8 @@
+define case1()
+  under "Eight hundred voters is the ordinary ceiling and nine hundred the ceiling with approval" if אזור_קלפי_תקין(@א101,@כנסת26) and אזור_קלפי_תקין(@א103,@כנסת26)
+define case2()
+  under "Eight hundred voters is the ordinary ceiling and nine hundred the ceiling with approval (2)" if not (אזור_קלפי_תקין(@א102,@כנסת26))
+define case3()
+  under "A district is split only if every part has a hundred booth areas" if אזור_בחירות_לפי_חוק(@צפון2,@כנסת26) and not אזור_בחירות_לפי_חוק(@צפון,@כנסת26)
+define case4()
+  under "A district is split only if every part has a hundred booth areas (2)" if אזור_בחירות_לפי_חוק(@דרום,@כנסת26) and not אזור_בחירות_לפי_חוק(@דרום2,@כנסת26)

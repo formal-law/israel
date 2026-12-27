@@ -1,0 +1,6 @@
+define case1()
+  under "Leaving home since October 2023 counts until the person returns" if מפונה(@דנה,@20261027) and not מפונה(@רון,@20261027) and not מפונה(@אבי,@20261027)
+define case2()
+  under "Information about evacuees is deleted within fourteen days of the results" if חובת_מחיקת_מידע_על_מפונים(@עירייה,@כנסת26,@20261118) and not איחור_במחיקת_מידע(@עירייה,@כנסת26,@20261118)
+define case3()
+  under "Information about evacuees is deleted within fourteen days of the results (2)" if איחור_במחיקת_מידע(@עירייה,@כנסת26,@20261119)

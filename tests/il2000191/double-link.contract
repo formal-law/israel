@@ -1,0 +1,2 @@
+define case1()
+  under "A list that signs two linking notices is linked to neither partner" if not (רשימות_קשורות(@ר1,@ר2) or רשימות_קשורות(@ר1,@ר3))

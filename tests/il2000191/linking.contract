@@ -1,0 +1,8 @@
+define case1()
+  under "Two lists are linked by one signed notice by the eleventh day, and a third partner undoes it" if רשימות_קשורות(@ר1,@ר2)
+define case2()
+  under "Two lists are linked by one signed notice by the eleventh day, and a third partner undoes it (2)" if not (רשימות_קשורות(@ר3,@ר4))
+define case3()
+  under "Only a published list may be voted for, and publication is overdue after the ninth day" if אפשר_להצביע_בעד(@ר1,@20261019) and not אפשר_להצביע_בעד(@ר3,@20261019)
+define case4()
+  under "Only a published list may be voted for, and publication is overdue after the ninth day (2)" if איחור_בפרסום_רשימה(@ר3,@כנסת26,@20261019) and not איחור_בפרסום_רשימה(@ר3,@כנסת26,@20261018)

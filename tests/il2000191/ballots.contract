@@ -1,0 +1,8 @@
+define case1()
+  under "Three identical slips count once, four spoil the vote" if קול_פסול(@מעטפה2)
+define case2()
+  under "An envelope the committee did not supply is invalid" if קול_פסול(@מעטפה3)
+define case3()
+  under "The booth record needs two members with a chair or deputy, and the secretary" if פרוטוקול_חתום(@קלפי1) and not פרוטוקול_חתום(@קלפי2)
+define case4()
+  under "The committee prints for each list thirty percent more slips than there are voters" if הודפסו_די_פתקים(@רשימה1,@כנסת26) and not הודפסו_די_פתקים(@רשימה2,@כנסת26)
