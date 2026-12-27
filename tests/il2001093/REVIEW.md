@@ -1,15 +1,40 @@
-First reading of [mirror](https://he.wikisource.org/w/index.php?oldid=2933961), CC BY-SA 4.0. [Official gazette](https://fs.knesset.gov.il/18/law/18_lsr_301043.pdf) passed October 12 and published October 24 2010. No further amendments or linked corrections identified.
-Gazette pages checked: 2–7 §§1–32 via browser text L0–320 with §31 and §32 checked through official web PDF. The extract repeats the last page and begins a separate enactment with its own October 18 adoption footnote. No downloaded scan.
+# Zalman Shazar Center for the Study of the History of the Jewish People Law, 2010
 
-Expected before drafting
-- Registration approval alone leaves the accountant's countersignature in force. Publication ends it and triggers staff transfer. A different commitment's signature cannot save an unsigned one. Unknown signature remains unresolved.
-- A ten-year lease needs no §29 approval. A renewal option beyond ten years does. A minister's approval of another agreement is insufficient.
-- Commercial use removes the municipal exemption. Seven votes out of eleven cannot dismiss the director, eight can. The incumbent transfers without a search.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-Assume a single statutory center and transferring association. Each council is a separate composition. A person may occupy multiple roles. Membership is a snapshot for the action evaluated, and actual roster counts and consecutive absences remain external evidence. Read majority and two thirds against eleven statutory seats, thus six and eight. Conflict findings about appointment are distinct from issue-specific conflicts.
+## Sources
 
-Documents represent individual versions. Approval, recommendation and countersignature follow the identical document or transaction. Ownership, possession and use are separate. Each synthetic lease supplies one complete set of nonoverlapping previous, current and possible renewal months. All other tuples for that lease are explicitly false. The sample tests a maximum total of 120 months. Monetary thresholds depend on external regulations.
+* Consolidated text: [mirror](https://he.wikisource.org/w/index.php?oldid=2933961), CC BY-SA 4.0.
+* [Official gazette](https://fs.knesset.gov.il/18/law/18_lsr_301043.pdf), passed 12 October 2010 and published 24 October 2010. Pages 2–7 were compared for all 32 sections. No amendment or correction was found.
 
-Use calendar dates YYYYMMDD with elapsed days excluding publication day for the 30-day appointment window. Distinguish publication, general commencement, and the registrar's publication. April 1 in the tests is an invented notice date, also the actual filing deadline. The actual notice date remains open. No implied termination from the filing alone. No reconstruction of subordinate instruments or later personnel events.
+## How to supply records
 
-15 named tests passed. Substituting the signed document in a temporary copy caused wrongSignature to fail.
+* There is one center, one association and one council at a time. An appointment to the council is a record of its own, with one person, one seat and one day. Reappointment is a new record, and the record it replaces is named.
+* Record from when each minister held office. An approval counts only if its giver was then in office.
+* Give the day on which the registrar's notice appeared. Sections 8–23 and 26 do nothing before it.
+* Record when an earlier term really ended, because the four-year break is counted from then.
+* Leave fitness, a conflict of interest, the gravity of an offence, a failing council or commercial use unrecorded when disputed.
+* A lease has months for past, present and optional periods. Each loan or sale has its own approvals.
+
+## Reading by section
+
+* **1–5, 25, 27**: the center as a body, its purposes, funding and tax status.
+* **6–7, 13–16, 24(א)**: seats, terms, end of office, removal, suspension, and a council that can act with six lawful members.
+* **8–12**: tasks, four meetings in a calendar year, dissolution, a new council in sixty days, expenses.
+* **17–21**: the director. Two thirds of eleven are eight votes. The director of the association passes over without a search.
+* **22–23, 26, 28**: library, publications, budget and terms of employment.
+* **24**: interests of a relative or of a connected body, abstention and notice.
+* **29–30**: sales, pledges, leases, loans and regulations.
+* **31–32**: commencement, winding up, the accountant, transfer of staff and the first council.
+
+Not worked out: the content of the winding up under the Associations Law, tax law itself, and later regulations. The seats of a suspended member's substitute are recorded as an ordinary appointment.
+
+`tools/audit_measurements.py` lists no unexplained flags.
+
+## Questions for review
+
+1. **16**. Five of eleven seats are filled, all lawfully. Is a majority of the council serving? The draft counts against eleven, so its decisions are not protected. Record: `council`.
+2. **13(א)**. A public representative served two terms and was appointed again after a break. The draft counts the break from the actual end of service, including the extension until a successor. Record: `terms`.
+3. **32(ג)(2)**. The association made a commitment after publication but before an accountant was appointed. The draft treats it as valid. Record: `transition`.
+4. **10**. The council did what was demanded one day late, before the minister acted. The draft lets the minister dissolve it. Record: `dissolution` shows the timely case.
+5. **29(ב)**. A lease of ten years follows an earlier lease with a gap. The draft adds the earlier months only when the record lists them as a previous period. Record: `transactions`.

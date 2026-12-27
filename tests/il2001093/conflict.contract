@@ -1,0 +1,8 @@
+define case1()
+  under "A worker whose brother holds shares in the body discussed must stay out and give notice" if across some record (השתתפות_אסורה(@דן,@נ1,@20130101)) and across some record (not (השתתפות_אסורה(@דן,@נ1,@20130101)))
+define case2()
+  under "A worker whose brother holds shares in the body discussed must stay out and give notice (2)" if השתתפות_אסורה(@דן,@נ1,@20130101) or not עלול_ליצור_ניגוד(@דן,@נ1)
+define case3()
+  under "A worker whose brother holds shares in the body discussed must stay out and give notice (3)" if not (השתתפות_אסורה(@רות,@נ1,@20130101))
+define case4()
+  under "A worker whose brother holds shares in the body discussed must stay out and give notice (4)" if חייב_להודיע_על_ניגוד(@דן,@נ1,@20130101) or not עלול_ליצור_ניגוד(@דן,@נ1)

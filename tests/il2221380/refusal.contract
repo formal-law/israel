@@ -1,0 +1,6 @@
+define case1()
+  under "A security concern excuses the source until the director orders transfer, and silence for two weeks allows it to stop" if רשאי_שלא_להעביר(@ב1,@20271003) and not רשאי_שלא_להעביר(@ב1,@20271010)
+define case2()
+  under "A security concern excuses the source until the director orders transfer, and silence for two weeks allows it to stop (2)" if חייב_להודיע_על_אי_העברה(@ב1,@20271001) and not חייב_להודיע_על_אי_העברה(@ב1,@20271003)
+define case3()
+  under "A security concern excuses the source until the director orders transfer, and silence for two weeks allows it to stop (3)" if רשאי_שלא_להעביר(@ב2,@20271016) and not רשאי_שלא_להעביר(@ב2,@20271015)

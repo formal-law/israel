@@ -1,0 +1,8 @@
+define case1()
+  under "Police clearance on the last day of the third month and a day later, entry to a home, and the army" if מפקח(@פקח,@20240101) and not מפקח(@מאחר,@20240101)
+define case2()
+  under "Police clearance on the last day of the third month and a day later, entry to a home, and the army (2)" if סמכות_פיקוח(@פקח,@כניסה,@ע2) and not סמכות_פיקוח(@פקח,@כניסה,@ע1)
+define case3()
+  under "Police clearance on the last day of the third month and a day later, entry to a home, and the army (3)" if סמכות_פיקוח(@פקח,@חקירה,@ע2) and not סמכות_פיקוח(@עתיקן,@חקירה,@ע2)
+define case4()
+  under "Police clearance on the last day of the third month and a day later, entry to a home, and the army (4)" if not (סמכות_פיקוח(@פקח,@הזדהות,@ע3))

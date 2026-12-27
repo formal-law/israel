@@ -1,0 +1,8 @@
+define case1()
+  under "An ongoing consent lasts a year unless given to the person's own fund, and a single consent is used once" if הסכמה_תקפה(@ס1,@20280930) and not הסכמה_תקפה(@ס1,@20281001)
+define case2()
+  under "An ongoing consent lasts a year unless given to the person's own fund, and a single consent is used once (2)" if הסכמה_תקפה(@ס2,@20281001) and not הסכמה_תקפה(@ס2,@20290101)
+define case3()
+  under "An ongoing consent lasts a year unless given to the person's own fund, and a single consent is used once (3)" if הסכמה_תקפה(@ס3,@20271002) and not הסכמה_תקפה(@ס3,@20271003)
+define case4()
+  under "An ongoing consent lasts a year unless given to the person's own fund, and a single consent is used once (4)" if חסר_יידוע_שנתי(@ס2,@20281001)

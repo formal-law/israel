@@ -1,0 +1,8 @@
+define case1()
+  under "The insurer may ask for its own benefits, not for another body's service, and a request without a permit is an offence" if בקשה_מותרת(@ב1)
+define case2()
+  under "The insurer may ask for its own benefits, not for another body's service, and a request without a permit is an offence (2)" if not (בקשה_מותרת(@ב2))
+define case3()
+  under "The insurer may ask for its own benefits, not for another body's service, and a request without a permit is an offence (3)" if not (מטרה_מותרת(@ב3))
+define case4()
+  under "The insurer may ask for its own benefits, not for another body's service, and a request without a permit is an offence (4)" if עונש_מרבי(@התחבורה,@שנתיים_או_קנס_61א3,@20271001) and not עבירה(@המוסד,@20271001)

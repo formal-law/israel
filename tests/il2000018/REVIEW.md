@@ -1,11 +1,36 @@
-# Coastal environment, first reading
+# Protection of the Coastal Environment Law, 2004
 
-Expect shore access at 100 metres but not 101, wider protection through 300 inclusive. A permit for someone else cannot legalize the act. A bathing area outside the strip can trigger the driving presumption. Road exclusion, qualifying port use and rebuttal each defeat it. Missing proof stays open. A warrant for another dwelling cannot justify entry. Nature inspectors alone among §12(a) inspectors have §12(d) powers. Police clearance in month three qualifies, month four fails. Day 120 of licence loss qualifies, 121 fails.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-[2011 Gazette pp.747–748 and 751](https://fs.knesset.gov.il/18/law/18_lsr_301171.pdf), [pinned consolidation](https://he.wikisource.org/w/index.php?oldid=2975194) CC BY-SA 4.0. Current version only. [Original §§17–21](https://fs.knesset.gov.il/16/law/16_lsr_300986.pdf) supplies the 1984 Cleanliness Law reference misdated 1992 by the mirror. §§17–19 restored. §21 identifies the original Planning Law amendment 69 and affected sections including replacement of schedule two, whose independent committee machinery belongs in that law. No earlier snapshots. The 2011 general inspector transition §40 and state clause §39 refer to the external enforcement statute. The direct amendment starts 1 August 2011.
+## Sources
 
-One current snapshot per coastal point, act, actor, vehicle and instrument version. Distances are nonnegative inland metres measured from the statutory mapped or surveyed line. Sea, depth contour and tidal-water findings are spatial evidence. The four fixture locations each have one measured distance. Scheduled port membership is exhaustive by §4א, port use and designation concern that same port. Other unknowns remain open. Ordered relations include actor–act–site, driver–act–vehicle–site, officer–corporation–act, inspector–person–act and executor–recipient–act–order. One inspection or decision per act. Time counts are nonnegative days or calendar months as named. Month comparisons use elapsed calendar intervals, including partial-month lateness in the next interval.
+Consolidation: https://he.wikisource.org/w/index.php?oldid=2975194 (CC BY-SA 4.0). Latest amendment: https://fs.knesset.gov.il/18/law/18_lsr_301171.pdf, Sefer HaHukkim 2290, pages 747–748 and 751, with effect from 1 August 2011. Its §§39–40 on state bodies and existing inspectors belong to the enforcement law. Original law: https://fs.knesset.gov.il/16/law/16_lsr_300986.pdf. It supplies §§17–21, including the correct 1984 date of the Cleanliness Law. §21 amended the Planning and Building Law, and its committee rules belong there. Earlier versions are not reconstructed.
 
-The general rules assume current post-commencement activity. Separate start and savings predicates flag the prior rights for review. Red Sea commencement under the 2007 amendment remains an external date finding. Significant change and possible damage, authorizations, restoration, notice service, necessity, underlying statutes and ministerial orders require evidence. §12(d) search output is competence to request and execute under warrant. The §4א inference is rebuttable and distinct from ultimate criminal guilt. Monetary outputs are statutory factors before sentencing. The fixture samples spatial and temporal boundaries, not every numerical sanction or delegated order.
+## How to supply records
 
-23 contracts passed including open witness knowledge. Changing the inclusive 100-metre limit to strict failed strip().
+* Days are `YYYYMMDD`. A site is one point beside one sea. Give its distance inland in metres from the statutory coastline, or record that it is in the water.
+* Give the commencement day for each sea. The three days differ.
+* Each act has one actor, one site and one day. A permit is recorded with the person who holds it.
+* Permits, restoration, orders, police replies and convictions are closed records. Significant change, risk, necessity, compliance with permit terms, permission to drive and suspicion are open.
+
+## Reading by section
+
+* §2: the shore strip reaches 100 metres inland and the coastal environment 300 metres, both inclusive.
+* §4: harm needs a permit held by the actor, compliance with it, necessity and any prescribed mitigation. Restoration is due when the act ends.
+* §4A: driving on the strip or a declared beach is presumed harmful unless permission is proved. The presumption supplies only the harm. The other parts of §4 are tested as usual.
+* §5: the strip is open to walkers, with listed exceptions. A separate right of way survives them.
+* §7: penalties are stated as multiples of the fine in §61(a)(4) of the Penal Law. Liability is strict.
+* §8: an officer is presumed to have failed to supervise unless the officer proves otherwise.
+* §§9–10: an order must be served before an indictment. Failure to comply doubles the costs of carrying it out. A stay given without hearing the other side needs a hearing within seven days.
+* §12: police clearance must arrive within three months. Only inspectors from the Nature and Parks Authority may question and search.
+* §14: §§3–4 do not apply to defence facilities or to defence activity in a closed area.
+* §20: earlier permits, plans and signed state commitments are taken as recorded findings.
+* Left outside: the content of the levy regulations, sentencing, and procedure borrowed from other laws.
+
+## Questions for review
+
+1. §4A. A declared beach lies more than 300 metres inland. Does the presumption also satisfy the requirement that harm occurs in the coastal environment? The draft says yes (`driving.facts`, first question).
+2. §5(c)(4). When is it unreasonable to keep walkers out of a gas facility? The draft leaves this open and keeps the area closed unless it is found (`strips.facts`, fifth and sixth questions).
+3. §7(b1). For a company, does aggravation double four fines to eight? The draft says yes (`harm.facts`, fifth question).
+4. §9(a). The order was made before the indictment but served on the same day. Is it valid? The draft says no (`orders.facts`, second question).
+5. §12(b)(1). The police reply came after three months but did not object. May the person be appointed? The draft says no (`inspectors.facts`, first question).

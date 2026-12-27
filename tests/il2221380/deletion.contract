@@ -1,0 +1,8 @@
+define case1()
+  under "After cancellation information goes within two days, unless it is lawfully in the medical record" if חייב_למחוק(@מ1,@20271102) and not חייב_למחוק(@מ1,@20271101)
+define case2()
+  under "After cancellation information goes within two days, unless it is lawfully in the medical record (2)" if מחיקה_באיחור(@מ1,@20271105) and not מחיקה_באיחור(@מ1,@20271104)
+define case3()
+  under "After cancellation information goes within two days, unless it is lawfully in the medical record (3)" if not (חייב_למחוק(@מ2,@20271105))
+define case4()
+  under "After cancellation information goes within two days, unless it is lawfully in the medical record (4)" if not (חייב_למחוק(@מ1,@20271106))

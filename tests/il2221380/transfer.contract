@@ -1,0 +1,8 @@
+define case1()
+  under "A fund must send what the patient agreed to, for the same recipient and once the phase has come" if חייב_להעביר(@ב1,@תרופות,@20271001) and not חייב_להעביר(@ב1,@תרופות,@20271003)
+define case2()
+  under "A fund must send what the patient agreed to, for the same recipient and once the phase has come (2)" if not (חייב_להעביר(@ב2,@תרופות,@20271001))
+define case3()
+  under "A fund must send what the patient agreed to, for the same recipient and once the phase has come (3)" if אסור_להעביר(@ב2,@תרופות)
+define case4()
+  under "A fund must send what the patient agreed to, for the same recipient and once the phase has come (4)" if not (חייב_להעביר(@ב3,@גנטיקה,@20271001))

@@ -1,0 +1,8 @@
+define case1()
+  under "Removal needs the chair's advice and a hearing, and resignation ends the seat at once" if חבר_מכהן(@מ1,@20121201) and not חבר_מכהן(@מ1,@20130101)
+define case2()
+  under "Removal needs the chair's advice and a hearing, and resignation ends the seat at once (2)" if חבר_מכהן(@מ3,@20130101) and not חבר_מכהן(@מ2,@20130101)
+define case3()
+  under "A conflict of duties bars appointment, and it stays open until judged" if across some record (חבר_מכהן(@מ4,@20121201)) and across some record (not (חבר_מכהן(@מ4,@20121201)))
+define case4()
+  under "A conflict of duties bars appointment, and it stays open until judged (2)" if חבר_מכהן(@מ4,@20121201) or עלול_להימצא_בניגוד(@טל)
