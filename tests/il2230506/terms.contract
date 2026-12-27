@@ -1,0 +1,6 @@
+define case1()
+  under "Timely filing and a complete review period" if החרגה_מתפוסה_בשנה_הבאה(@אלף,@צפון,@ביתי,@14,@61) and not החרגה_מתפוסה_בשנה_הבאה(@אלף,@צפון,@ביתי,@14,@60)
+define case2()
+  under "Timely filing and a complete review period (2)" if חלופה_אמבולטורית(@אלף,@צפון,@מרפאה) and not החרגה_מתפוסה_בשנה_הבאה(@אלף,@צפון,@מרפאה,@14,@61)
+define case3()
+  under "Timely filing and a complete review period (3)" if העתק_טרם_הועבר(@אלף,@צפון,@ביתי,@2026020100) and העתק_טרם_הועבר(@אלף,@צפון,@ביתי,@2026021400) and not העתק_טרם_הועבר(@אלף,@צפון,@ביתי,@2026021500)

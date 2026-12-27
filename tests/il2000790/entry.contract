@@ -1,0 +1,4 @@
+define case1()
+  under "Another dwelling and a future warrant" if כניסה(@פקח,@אתר,@2023010101) and not כניסה(@פקח,@נוסף,@2023010101)
+define case2()
+  under "Another dwelling and a future warrant (2)" if כניסה(@פקח,@נוסף,@2023010102) and not כניסה(@פקח,@אתר,@2023010102)

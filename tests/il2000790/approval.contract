@@ -1,0 +1,8 @@
+define case1()
+  under "Suspension requires notice and hearing on the same instrument" if התליה_או_ביטול(@מגדל,@רשיון,@2024011500) and not התליה_או_ביטול(@מגדל,@רשיון,@2024011400)
+define case2()
+  under "Ownership by kind of right" if בעל_עניין(@מגדל,@בקרה,@11) and not בעל_עניין(@מגדל,@בקרה,@10) and בעל_עניין(@מגדל,@מתחרה,@5)
+define case3()
+  under "Separate Gazette and website publication" if גם_ברשומות(@צו,@2024010100) and גם_ברשומות(@צו,@2024011400) and not גם_ברשומות(@צו,@2024011500)
+define case4()
+  under "Separate Gazette and website publication (2)" if פרסום_באתר(@צו,@2024010100) and not פרסום_באתר(@צו,@2024011400)

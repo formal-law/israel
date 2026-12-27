@@ -1,0 +1,8 @@
+define case1()
+  under "Recommendation based on membership, payment deadline and outstanding refund" if צו_כשיר(@צו,@20231231,@12,@9) and החזר_בתוך_שלושים_מנובמבר(@עכו,@תשלום,@100,@100,@80)
+define case2()
+  under "Recommendation based on membership, payment deadline and outstanding refund (2)" if not (צו_כשיר(@חלופה,@20231231,@12,@8) or איחור_בהחזר(@עכו,@תשלום,@20231201))
+define case3()
+  under "Recommendation based on membership, payment deadline and outstanding refund (3)" if החזר_טרם_שולם(@עכו,@תשלום,@20231101) and החזר_טרם_שולם(@עכו,@תשלום,@20231103) and איחור_בהחזר(@עכו,@תשלום,@20231202)
+define case4()
+  under "Recommendation based on membership, payment deadline and outstanding refund (4)" if not (החזר_טרם_שולם(@עכו,@תשלום,@20231203))

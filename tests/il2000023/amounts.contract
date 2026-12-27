@@ -1,0 +1,6 @@
+define case1()
+  under "A married prisoner with a second eligible spouse and a shared dwelling" if בסיס(@אורי,@90,@30) and הכנסתי(@אורי,@מאסרבעבר,@60) and not הכנסתי(@אורי,@מאסרבעבר,@90)
+define case2()
+  under "A married prisoner with a second eligible spouse and a shared dwelling (2)" if פטור_ארנונה(@אורי,@מאסרבעבר,@בית,@100) and not פטור_ארנונה(@אורי,@מאסרבעבר,@בית,@120) and הנחת_תרופה(@אורי,@מאסרבעבר,@מרשם) and not הנחת_תרופה(@אורי,@מאסרבעבר,@אחר)
+define case3()
+  under "Immigration after release and the deduction cap" if חלון(@אורי,@מאסרבעבר) and ניכוי(@אורי,@60) and not ניכוי(@אורי,@90)

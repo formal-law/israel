@@ -1,0 +1,8 @@
+define case1()
+  under "Social insurance alone reaches back to September 2011" if פרוטוקול_יא_פטור_לעובד_ולארגון(@דנה,@דיון,@2011091601) and not פרוטוקול_יא_פטור_לעובד_ולארגון(@דנה,@דיון,@2011091501)
+define case2()
+  under "Social insurance alone reaches back to September 2011 (2)" if not (פרוטוקול_יא_פטור_לעובד_ולארגון(@דנה,@אחר,@2011091601))
+define case3()
+  under "Social insurance alone reaches back to September 2011 (3)" if פטור_הכנסה_בישראל(@דנה,@דיון,@2013111901) and not פטור_הכנסה_בישראל(@דנה,@דיון,@2011091601)
+define case4()
+  under "Social insurance alone reaches back to September 2011 (4)" if not (פטור_הכנסה_בישראל(@דנה,@אחר,@2013111901))

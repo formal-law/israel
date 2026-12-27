@@ -1,0 +1,8 @@
+define case1()
+  under "The police exception leaves the other safeguards intact" if מסגרת_היפנוט(@רות,@יעל,@ראשון) and ליווי_חשוד(@יעל,@ראשון)
+define case2()
+  under "The police exception leaves the other safeguards intact (2)" if not (ליווי_חשוד(@דן,@ראשון) or הסכמה_תקפה(@יעל,@שני) or תנאי_חקירה(@יעל,@שני))
+define case3()
+  under "Graduate on the eve of the three-year boundary" if פטור_חוקר_ותיק(@ערב) and פטור_חוקר_ותיק(@רשום) and הוראת_רישום_מוגבל(@רשום,@1987092901)
+define case4()
+  under "Graduate on the eve of the three-year boundary (2)" if not (פטור_חוקר_ותיק(@אחרי) or הוראת_רישום_מוגבל(@רשום,@1987092902))

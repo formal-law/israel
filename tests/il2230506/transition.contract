@@ -1,0 +1,8 @@
+define case1()
+  under "One changed cross-reference, the same psychiatric purchasing window" if ציבורי_כללי(@כללי,@20251231) and not ציבורי_כללי(@כללי,@20260101)
+define case2()
+  under "One changed cross-reference, the same psychiatric purchasing window (2)" if חל_למרות_פיקוח(@אלף,@צפון,@דן,@טיפול,@20251231) and חל_למרות_פיקוח(@אלף,@צפון,@דן,@טיפול,@20260101)
+define case3()
+  under "One changed cross-reference, the same psychiatric purchasing window (3)" if חל_למרות_פיקוח(@אלף,@צפון,@דן,@טיפול,@20281231) and not חל_למרות_פיקוח(@אלף,@צפון,@דן,@טיפול,@20290101)
+define case4()
+  under "Assumed supplement order starts after this purchase" if חל_במועד_בדיקה(@אלף,@צפון,@דן,@טיפול,@20250101,@20251231) and not חל_במועד_בדיקה(@אלף,@צפון,@דן,@טיפול,@20250101,@20250101)

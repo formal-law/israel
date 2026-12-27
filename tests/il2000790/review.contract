@@ -1,0 +1,8 @@
+define case1()
+  under "The control body's decision starts the first period" if רשאי_להשיג(@מגדל,@רשיון,@2024091500) and not רשאי_להשיג(@מגדל,@רשיון,@2024091600)
+define case2()
+  under "The control body's decision starts the first period (2)" if חובת_הכרעה(@מגדל,@רשיון,@2024091500) and חובת_הכרעה(@מגדל,@רשיון,@2024091600) and not חובת_הכרעה(@מגדל,@רשיון,@2024092500)
+define case3()
+  under "The control body's decision starts the first period (3)" if החלטה_באיחור(@מגדל,@רשיון,@2024092500) and חובת_משלוח(@מגדל,@הכרעה,@2024092500)
+define case4()
+  under "Service on the affected person starts the appeal period" if רשאי_לערור(@מגדל,@מנהל,@2024100900) and not רשאי_לערור(@מגדל,@מנהל,@2024101000)

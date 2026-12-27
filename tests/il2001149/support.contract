@@ -1,0 +1,6 @@
+define case1()
+  under "The representative receives an accountant certificate for one grant and an official certificate for another" if איסור_תמיכה(@משרד,@עמותה,@ראשון)
+define case2()
+  under "The representative receives an accountant certificate for one grant and an official certificate for another (2)" if not (איסור_תמיכה(@משרד,@עמותה,@שני))
+define case3()
+  under "The representative receives an accountant certificate for one grant and an official certificate for another (3)" if not (דרוש_אישור_חובות(@משרד,@עמותה,@שלישי))

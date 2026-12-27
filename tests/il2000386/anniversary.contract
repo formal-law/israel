@@ -1,0 +1,4 @@
+define case1()
+  under "Later delivery on the same date changes only the start of the window" if הודעה_בתוך_שנה(@מכר,@יואב,@קיר,@2024010150)
+define case2()
+  under "Later delivery on the same date changes only the start of the window (2)" if not (הודעה_בתוך_שנה(@מכר,@יואב,@צינור,@2024010150) or הודעה_בתוך_שנה(@מכר,@יואב,@חלון,@2024010200))
