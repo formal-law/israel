@@ -1,0 +1,4 @@
+define case1()
+  under "Three months before the decision and two ministers for the regulations" if הכנסה_חודשית_ממוצעת(@מ1,@50) and not הכנסה_חודשית_ממוצעת(@מ1,@90)
+define case2()
+  under "Three months before the decision and two ministers for the regulations (2)" if תקנה_תקפה(@ת2,@20240202) and not תקנה_תקפה(@ת1,@20240201)

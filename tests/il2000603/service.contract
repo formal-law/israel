@@ -1,0 +1,8 @@
+define case1()
+  under "An unpublished order binds only the person who received it" if צו_קיים(@צו_א,@20240101) and not מחייב(@צו_א,@רז,@20240101) and מחייב(@צו_א,@רז,@20240110)
+define case2()
+  under "An unpublished order binds only the person who received it (2)" if across some record (תאגיד_ביטחוני(@רפאים,@טל,@20240110)) and across some record (not (תאגיד_ביטחוני(@רפאים,@טל,@20240110)))
+define case3()
+  under "An unpublished order binds only the person who received it (3)" if not תאגיד_ביטחוני(@רפאים,@טל,@20240110) or נמסר(@צו_א,@טל,@20240110)
+define case4()
+  under "An unpublished order binds only the person who received it (4)" if יש_למסור(@צו_א,@רפאים,@20240110)

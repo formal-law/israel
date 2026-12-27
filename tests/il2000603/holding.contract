@@ -1,0 +1,8 @@
+define case1()
+  under "A holder reported at the declaration is safe until any increase" if not חריגה_בשליטה(@רז,@רפאים,@20240101) and חריגה_בשליטה(@רז,@רפאים,@20240301)
+define case2()
+  under "A holder reported at the declaration is safe until any increase (2)" if עבירה_בהחזקה(@רז,@רפאים,@שלוש_שנים_או_פי_עשרה_וקנס_יומי,@20240301) and חייב_למכור(@רז,@רפאים,@20240301)
+define case3()
+  under "A lower rate in the order needs special circumstances for an old public company" if across some record (שיעור_צו_תקף(@צו_ד,@הצבעה,@10)) and across some record (not (שיעור_צו_תקף(@צו_ד,@הצבעה,@10)))
+define case4()
+  under "A lower rate in the order needs special circumstances for an old public company (2)" if שיעור_צו_תקף(@צו_ד,@הצבעה,@10) or not נסיבות_מיוחדות_לשיעור_נמוך(@צו_ד)

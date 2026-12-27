@@ -1,7 +1,31 @@
-[Candidate](https://he.wikisource.org/w/index.php?oldid=2934467) CC BY-SA 4.0. Type 6002 / 2002164, binding 51473. [Source](https://fs.knesset.gov.il/0/law/0_lsr_563596.pdf).
-Expected: served silence after a month treated as refusal, different land cannot vest. Prior title litigation saves an unclaimed interest. Exactly two thirds affirmative passes, below fails. A fifteen-year-old can owe a day but cannot vote as taxpayer. Substitute excuses money. Missing performance stays open.
-One notice per affected tract snapshot, one interest per owner and tract, one participation order and annual day index per person and day. Months measured from publication or service, not from issue. Treat damaged and threatened parcels separately. Meeting counts are certified taxpayer attendance and votes, not a census of the sample residents. Read work or provision of substitute as alternatives. Nine initial passes. Requiring more than two thirds failed vote() and the downstream charge.
+# Sand Drift Ordinance (il2001352)
 
-Gazette pages checked: [Hebrew Palestine Gazette Extraordinary 660 Supplement 2 p19](https://journaliststudio.google.com/pinpoint/document-view?collection=7ded851a300df5a6&docid=6ba0ef8d0e7ee778_7ded851a300df5a6_0&dapvm=2), proclamation 1/1937, signed 19 January and published and effective 22 January 1937. English 468 Supplement 1 pp189,193–195 §§1–12 and 660 Supplement 1 pp1–2 §§1–6 and annual index XXI checked via State Archives page images. [Receipts and legal basis](../../../inventory/run/schedules/2001352/REVIEW.md). Chapter קלא §§1–18 read from the five Knesset browser OCR pages, vol II pp1290–1294. Punctuation normalized. The proclamation is the dated approval event. The separate incorporated chapter retains 200 mil, Governor, departments, peace judge, matruka and High Commissioner. The current consolidation follows the pinned mirror including 200 prutot. The 1933 cutoff remains in typed.json. The earlier 1922 printing and commencement remain unresolved owing to missing issues 70–72. Do not infer dates from the bracket for the §10 savings. The two historical exceptions are supplied as facts relative to original commencement.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-Section 3 tests the officer’s opinion about existing or impending drift separately from the parcel's condition. Section 4 reaches registered interests as well as landholders. Application for substituted service is discretionary, an order requires the president to see a need. Section 6 addresses land registered in the refuser’s name. An interest alone supports service but does not establish that condition. A successful §7 claim is tested at three years, with entitlement determined separately. Tests include posting at ten days and below, taxpayer age eighteen and invitations. Fifteen contracts passed. Changing the taxpayer minimum to over eighteen failed adult().
+## Sources
+
+* [Mirror](https://he.wikisource.org/w/index.php?oldid=2934467), CC BY-SA 4.0, checked against [the official scan](https://fs.knesset.gov.il/0/law/0_lsr_563596.pdf). Revised edition chapter 131, volume II pp. 1290–1294.
+* [Hebrew Palestine Gazette 660, Supplement 2 p. 19](https://journaliststudio.google.com/pinpoint/document-view?collection=7ded851a300df5a6&docid=6ba0ef8d0e7ee778_7ded851a300df5a6_0&dapvm=2), proclamation 1 of 1937, signed 19 January, in force 22 January 1937. [Receipts and legal basis](../../../inventory/run/schedules/2001352/REVIEW.md).
+* The rules use the consolidated names of offices and 200 prutot. The 1937 chapter said 200 mil and named the Governor and older departments.
+* The first printing of 1922 and its commencement were not found. The two savings in section 10 are therefore supplied as facts about that start date.
+
+## How to supply records
+
+Every event carries a day. Periods of one and two months are counted by the calendar, so a claim on the same day of the second month is in time. Notices, service, orders, claims, registrations, residents, votes and days of work are closed registers. The forest officer's opinion, the state of the land, the fairness of terms and the registrar's view of title may stay open. An order names one person and one parcel. Add the calendar year to the list of years when asking about days of work.
+
+## Reading by section
+
+* 1–4: a notice needs the chief forest officer, an opinion about harm to cultivable land, all four particulars and the Gazette. Posting and personal service are separate duties. Service by another way needs a court president's order and an unknown address.
+* 5–6: terms fixed by regulation come first, otherwise those the director thinks just. Refusal is either express or silence for more than a month after service of the order. Covered land passes to the Government. Threatened land is charged from the day of the order.
+* 7–8, 10: a claimant with three years of cultivation, proof within two months and a written undertaking is sent to the registrar. An unregistered interest is void after two months without a claim or without an undertaking, except for the two old proceedings.
+* 9: a person who undertook work and failed owes the loss caused.
+* 11–14: the village meeting needs two months from the notice, posting ten days before and the officer in the chair. Taxpayers are male residents of 18 with the house and land tax. Two thirds of those present bind the village. Male residents of 15 owe up to six days a year or 200 prutot a day.
+* 15–18: use of saved land, forest areas, government works and regulations.
+
+## Questions for review
+
+1. Section 6(2): an owner accepts in writing one day late. The draft treats the refusal as complete and the covered land as lost (`refusal`).
+2. Section 6(1)(a): the ordinance names land registered in the refuser's name. A person with only a registered lesser interest in covered land refuses. The draft does not end that interest.
+3. Section 10: a claimant files in time and undertakes to work only in the third month. The draft treats the interest as void in between and valid again after the undertaking (`claims` has the claim without a late undertaking).
+4. Section 11: some important landowners of the area were not sent an invitation. The draft reports the omission and still counts the meeting. Late posting does defeat the meeting (`village`).
+5. Section 13: two thirds of taxpayers present is met by two of three (`village`). A taxpayer who is present and abstains counts against the proposal.

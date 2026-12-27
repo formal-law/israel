@@ -1,9 +1,35 @@
-Expected from the text
+# Fast Lanes Law, 2000
 
-For a lane designated on 22 January 2018 the registered owner owes despite a subscriber tag. A different vehicle's owner cannot be billed for this trip. Earlier lanes generally charge the identified subscriber. Theft excludes attribution and missing theft evidence stays open. Day 45 permits objection, day 46 does not. Exactly ₪5,000 blocks ending the expedited route by the amount rule. A notice sent 89 days before renewal is too late.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-Current first reading §§1–7 including unnumbered תוספת (cited under §§1,2). [Mirror 2977032](https://he.wikisource.org/w/index.php?oldid=2977032), CC BY-SA 4.0. Removed former title and editorial regulation notices. [Gazette 3117, PDF p.34](https://fs.knesset.gov.il/25/law/25_lsr_3568695.pdf#page=34) adopted 13 November 2023, published 19 November. §67 replaces the §4ב component and deletes the §5 tail. §§116–117 shared with il2001168. [Commencement order](https://www.gov.il/BlobFolder/legalinfo/standards_law/he/laws_standards-law_law11484.pdf#page=2) defers to 1 January 2025. Earlier editions and historical tariff orders remain outside this snapshot.
+## Sources
 
-A trip fixes a single vehicle, time and lane. A registered owner is indexed by trip and vehicle. One applicable tag and one agreement per subscriber and operator at that instant. Schedule designation is a date of determination, independent of the start of privacy regulations. One operator per facility, possibly distinct at associated parking. Evidence for appointments, police objections and appeal timing refers to the current proceeding. One renewal cycle per owner and vehicle. The count aggregates distinct trips for a common debtor and enforcement vehicle, including attributed trips. Notice dates measure lead time and assume service with required warnings. Finality per debt is separate. One record per appeal, regulation or data item. Dates use YYYYMMDD. External inputs include implementing instruments, prescribed charges, downstream toll-road adjustments and the pre-existing overdue balance. No interest arithmetic or historical reconstruction of pending proceedings. §3ה is assessed separately from §3ד theft. I retain the unusual placement of passenger count in §4ט(c).
+Consolidation: https://he.wikisource.org/w/index.php?oldid=2977032 (CC BY-SA 4.0). Latest amendment: https://fs.knesset.gov.il/25/law/25_lsr_3568695.pdf#page=34, Sefer HaHukkim 3117, passed 13 November and published 19 November 2023. Its §67 changes the interest wording in §4B and deletes the end of §5. Its §§116–117 set commencement and transition. The order at https://www.gov.il/BlobFolder/legalinfo/standards_law/he/laws_standards-law_law11484.pdf#page=2 defers commencement to 1 January 2025. Earlier editions and tariff orders have not been traced, including the date on which the Schedule itself entered the law. The unnumbered Schedule is cited under §1.
 
-Nine contracts verified. Replacing the licensing notice vehicle with the car in a temporary copy failed wrongNotice while renewal passed.
+## How to supply records
+
+* Days are `YYYYMMDD`. A trip has one lane, one vehicle and one day. Each charge has its own name, one debtor and one trip.
+* Registration, tags, agreements, notices, payments and appeals are closed records. Proof of theft, reasonable suspicion, necessity of data and tender compliance are open.
+* Terms are recorded by their last day. An extension under §7 is recorded by its new last day.
+* The commencement day of the privacy regulations must be supplied. Without it, §§2C(4) and 2C1–2C5 do not apply.
+
+## Reading by section
+
+* §§1–2: at least 80 percent counts. The adjacent lane in the same direction also qualifies. A designation of another lane without committee approval, or for more than thirty years, creates no fast lane here.
+* Schedule: read as lanes designated on or after 22 January 2018.
+* §§2C1–2C7: privacy duties attach to information from Schedule lanes from the day the regulations start.
+* §§3B–3D: on an ordinary lane the identified subscriber owes the toll, and the owner owes it if there is no valid tag. On a Schedule lane the registered owner owes it despite a tag.
+* §3E: collection fees need a toll debt, so proof of theft also removes them.
+* §§1, 4H: a debt becomes final on the forty-sixth day after notice if no timely appeal was filed. A late appeal does not prevent that.
+* §4B: five different trips of one debtor are counted for the trip vehicle or the linked vehicle. Both notices must be sent at least ninety days ahead.
+* §4C: the police have a full month, by calendar date. Appointment before the month ends is not allowed even without an objection.
+* §5 and §4B(b): the interest regime changes on 1 January 2025. The transition is stated by day only. Calculation of interest and the toll road provisions applied by §5 are left to those laws.
+* Left outside: tariffs, contents of regulations and tribunal procedure.
+
+## Questions for review
+
+1. Schedule. Does it cover lanes designated after 22 January 2018, or only a lane designated on that day? The draft covers both. No record isolates this.
+2. §3E. An owner is a subscriber, but the tag was in another car. Is a collection fee due? The draft says no, because the agreement is what counts. No record isolates this.
+3. §3E with §3D(c). The car was stolen. Does proof of theft also cancel the collection fee? The draft says yes. The toll itself is shown in `toll.facts`, last question.
+4. §4B. Must unpaid interest alone keep the renewal bar? The draft leaves the additions as an open finding on each charge (`debts.facts`, third question).
+5. §2. A designation one day longer than thirty years: void, or valid for thirty years? The draft gives it no effect (`lanes.facts`, third question).

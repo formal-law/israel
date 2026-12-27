@@ -1,0 +1,4 @@
+define case1()
+  under "Thirteen earlier months leave the oldest at the original rate" if בשיעור_מקורי(@ארוך,@202212) and בשיעור_מעודכן(@ארוך,@202301) and בשיעור_מעודכן(@ארוך,@202312)
+define case2()
+  under "Thirteen earlier months leave the oldest at the original rate (2)" if בשיעור_מעודכן(@ישן,@202212)

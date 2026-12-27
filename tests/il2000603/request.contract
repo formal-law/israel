@@ -1,0 +1,8 @@
+define case1()
+  under "Without notice by day 45 the decision is due then, with notice on day 90, less waiting time" if not ההחלטה_איחרה(@בק1,@רז,@20240215) and ההחלטה_איחרה(@בק1,@רז,@20240216)
+define case2()
+  under "Without notice by day 45 the decision is due then, with notice on day 90, less waiting time (2)" if not ההחלטה_איחרה(@בק2,@רז,@20240330) and not ההחלטה_איחרה(@בק2,@רז,@20240331) and ההחלטה_איחרה(@בק2,@רז,@20240401)
+define case3()
+  under "Without notice by day 45 the decision is due then, with notice on day 90, less waiting time (3)" if not (ההחלטה_איחרה(@בק3,@רז,@20240401))
+define case4()
+  under "Without notice by day 45 the decision is due then, with notice on day 90, less waiting time (4)" if חייב_להחליט_בבקשה(@בק1,@רפאים,@20240330) and not חייב_להחליט_בבקשה(@בק1,@רז,@20240330)

@@ -1,0 +1,8 @@
+define case1()
+  under "An activity order lasts a year and one extension, and ends with the activity" if צו_קיים(@צו_ה,@20221231) and צו_קיים(@צו_ה,@20230101)
+define case2()
+  under "An activity order lasts a year and one extension, and ends with the activity (2)" if across some record (ממונה_בתפקיד(@ממונה1,@רפאים,@20230601)) and across some record (not (ממונה_בתפקיד(@ממונה1,@רפאים,@20230601)))
+define case3()
+  under "An activity order lasts a year and one extension, and ends with the activity (3)" if ממונה_בתפקיד(@ממונה1,@רפאים,@20230601) or הפעילות_הסתיימה(@ייצור,@20230601)
+define case4()
+  under "An activity order lasts a year and one extension, and ends with the activity (4)" if not (צו_קיים(@צו_ה,@20240101))

@@ -1,15 +1,35 @@
-https://he.wikisource.org/w/index.php?oldid=2935348 (Wikisource, CC BY-SA 4.0). Gazette https://fs.knesset.gov.il/18/law/18_lsr_301460.pdf. Enacted 2012-07-24, published 2012-07-31. Amendment section 45 with relevant excerpts of sections 56 and 57. The mirror gives 31 December 2026 as the future operative date; subsequent orders under section 57 must determine the applicable version. The pre-operative version is shown in the consolidated text, and the prospective wording is kept in the amendment message. All four schedules are transcribed. Unlike company benefits in il2000288, these rules turn on the loan and schedule; regulations determine actual compensation.
+# Loans (Miscellaneous Provisions) Law, 1977
 
-Expected before repair
-* Three months fails, four qualifies only after regulations commence. Combined 180 months passes and 181 fails.
-* First 8א and 8ב correspond to second 6א and 6ב. Only the third schedule requires the special savings overlay for 1970–71. War section 14 is voluntary and section 2 compulsory.
-* A distressed disabled person's parent qualifies at 40%, a stranger and 39% fail. A donor cannot redeem as the receiving institution. In FY1979 and 1980 exactly 500000 and 50000000 pass, either excess fails. FY1981 lifts both ceilings.
-* At the operative date the subsidiary replaces the company acting under 88א. Neither can prevent attachment of a different loan.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-Checked against pinned 2935348 including all four schedules and cached 432956, Gazette 2373 pp. 582–584 (§§45,56,57), with enactment note at p. 566. The fourth heading is retained in text. The fourth schedule is indexed separately at a4 and linked to the definition in §1. Editorial amendment notes omitted. Sections 4 and 5 identify changes to other enactments without reconstructing those separate texts.
+## Sources
 
-One snapshot per evaluation. Closed registers are exhaustive for each loan portion's single originating statute (first schedule number, 81/82 for 8א/8ב, 101–104 for fourth, 105 outside), war subsection, payer and owner, named offices, bank categories and single operative day. Persons include institutions. Approval attaches to the individual instrument or order. Transfer roles are loan, payer, recipient, with actual receipt independent of permission. The divorce judgment names owner, divorcing spouse, loan and recipient. Disability and distress concern the same person including for relatives. Findings and performance are open. External evidence supplies lawful grading, delegated authority, section 46 approval, regulations and their individual coverage including partial transfers, replacement certificates, valuation, sector policy and payment conditions. No rate or actual payment inferred from rulemaking power.
+[Pinned consolidation](https://he.wikisource.org/w/index.php?oldid=2935348), CC BY-SA 4.0, checked with all four schedules. [SH 2373](https://fs.knesset.gov.il/18/law/18_lsr_301460.pdf), published 31 July 2012, pp. 582–584, contains the latest amendment (§§45, 56–57 of the Postal Law amendment). Editorial notes are omitted. The original law appeared on 17 November 1977.
 
-Month inputs are anniversary offsets relative to the component due date (end of prior entitlement for a new savings loan), for whole-month examples only. One duration, payment date and effective date per applicable record. Positive nominal portions within the gift balance are tested against certified prior annual totals in lire, one total per institution and one national total per April budget year. Tax months range from 1 through 12. Attachment uses distinct ordered days and the wording at attempted seizure, with one certificate and claim per loan at that time. Same-day sequence, later commencement orders and vested effects require separate evidence.
+The text shows §5C(3) before that amendment operates. Its operative day depends on later orders under §57. The mirror gives 31 December 2026. Record the established day with `היום_הקובע`. From that day the subsidiary replaces the postal company.
 
-Draft check passed 11 contracts. Temporary >40 mutation failed family(). Asking מוסמך(זר) awaited הסמיך(שר,זר). This is a provisional executable reading.
+## How to supply records
+
+Dates are `YYYYMMDD`. Each loan has one source item. Use the first schedule's numbers, 81 and 82 for items 8א and 8ב, 101–104 for the fourth schedule and 105 for any other law. For a loan under item 14 also state whether it was compulsory (§2 of that law) or voluntary (§14). List lenders, office holders on relevant days, delegations, approvals, regulations, transfers, redemptions and repayments. Every redemption by an institution counts towards both ceilings. The register of redemptions must therefore be complete for the whole country in budget years 1979 and 1980.
+
+## Reading by section
+
+* **§1.** Each component runs from its own due date. Payment within three calendar months excludes compensation. Payment must also follow the regulations' commencement. A day qualifies only if the regulations cover it and it falls within fifteen years. For loans under the 1976 savings law the earlier entitlement counts towards the fifteen years. Rates and sums are external.
+* **§2, second schedule.** Only items 6א and 6ב may go to the Bank of Israel. Voluntary war loans may be given without consideration to an approved institution. Permission and transfer are separate.
+* **§§3–3A.** A company in distress needs the minister personally and committee approval. A disabled person of at least 40%, a spouse or a parent may benefit through the minister or a delegate. The disabled person's distress is tested.
+* **§3(c).** Redemption requires receipt by proper gift. The 1979 and 1980 ceilings are cumulative through the day of redemption. They end on 1 April 1981.
+* **§3B, third schedule.** Items for 1972 and 1973 savings loans are absent from that schedule. Sector regulations also need consultation with the Governor.
+* **§§4–5.** These amend other laws. The rules identify the affected loans.
+* **§§5A–5B.** A child must be the child of both spouses. The tax year begins on 1 April.
+* **§5C.** Attachment needs the certificate, seized from its holder. A payer is judged under the wording in force on the payment day.
+* **§6.** The minister may make implementing regulations.
+
+`a1` to `a4` in the rules cite the four schedules.
+
+## Questions for review
+
+1. **§1(a).** A loan due on 31 January is repaid on 30 April. The draft gives no compensation. One day later it may. See `delay.facts`, which tests 30 April for repayment and 1 May for the unpaid loan.
+2. **§3(b).** A disabled son is in distress and his mother, who paid the loan, is not. The draft permits early repayment. Another reading requires the mother's own distress or none at all. See `early.facts`.
+3. **§3(c)(1).** Two redemptions together exceed 500,000 lirot. The draft accepts the first and refuses the later one. If both occur on one day neither passes. See `gifts.facts`.
+4. **§5C(3).** The postal company paid out before the operative day and attachment is sought afterwards. The draft still blocks attachment. A reading based on the wording at attachment would not. `attachment.facts` covers payment by the subsidiary too early.
+5. **§1(d).** A savings loan carried three years of earlier entitlement. The draft leaves twelve further years. See `delay.facts`.

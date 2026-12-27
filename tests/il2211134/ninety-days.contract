@@ -1,0 +1,8 @@
+define case1()
+  under "Money in the bank stays protected through the ninetieth day" if across some record (פעולה_אסורה(@עיק1)) and across some record (not (פעולה_אסורה(@עיק1)))
+define case2()
+  under "Money in the bank stays protected through the ninetieth day (2)" if פעולה_אסורה(@עיק1) or חל_סעיף_303(@ענק1)
+define case3()
+  under "Money in the bank stays protected through the ninetieth day (3)" if not (פעולה_אסורה(@עיק2))
+define case4()
+  under "Money in the bank stays protected through the ninetieth day (4)" if פעולה_אסורה(@שיעבוד3) and not פעולה_אסורה(@שיעבוד4)

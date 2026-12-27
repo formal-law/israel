@@ -1,0 +1,8 @@
+define case1()
+  under "The end of the emergency replaces ninety days with thirty from its end" if חלה_הוראת_הגנה(@ת1,@סעיף_303א_לביטוח_הלאומי,@20231231) and not חלה_הוראת_הגנה(@ת2,@סעיף_303א_לביטוח_הלאומי,@20231231)
+define case2()
+  under "The end of the emergency replaces ninety days with thirty from its end (2)" if not (חלה_הוראת_הגנה(@ת1,@סעיף_303א_לביטוח_הלאומי,@20240115))
+define case3()
+  under "The end of the emergency replaces ninety days with thirty from its end (3)" if חלה_הוראת_הגנה(@ת3,@סעיף_8א_לניצולי_שואה,@20240214) and not חלה_הוראת_הגנה(@ת3,@סעיף_8א_לניצולי_שואה,@20240215)
+define case4()
+  under "The end of the emergency replaces ninety days with thirty from its end (4)" if not (תשלום_מוגן(@ת4,@20231231) or חלה_הוראת_הגנה(@ת3,@סעיף_303א_לביטוח_הלאומי,@20231231))

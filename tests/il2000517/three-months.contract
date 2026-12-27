@@ -1,0 +1,8 @@
+define case1()
+  under "Three months run from the first of the filing month" if סכום_בעד_חודש(@מ1,@202401,@110) and not סכום_בעד_חודש(@מ1,@202401,@130)
+define case2()
+  under "Three months run from the first of the filing month (2)" if סכום_בעד_חודש(@מ1,@202312,@130)
+define case3()
+  under "Three months run from the first of the filing month (3)" if סכום_בעד_חודש(@מ2,@202401,@130) and not סכום_בעד_חודש(@מ2,@202401,@110)
+define case4()
+  under "Three months run from the first of the filing month (4)" if סכום_בעד_חודש(@מ2,@202404,@140) and בשיעור_מקורי(@מ2,@202404)

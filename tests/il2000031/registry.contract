@@ -1,0 +1,6 @@
+define case1()
+  under "Two prior retrievals permit a third after 180 days, and a wrong registry confirmation stays visible" if נתוני_השאיבות_מתירים(@נועה,@20240629) and not נתוני_השאיבות_מתירים(@נועה,@20240628)
+define case2()
+  under "Two prior retrievals permit a third after 180 days, and a wrong registry confirmation stays visible (2)" if אישור_מאגר_שגוי(@ש4) and not אישור_מאגר_שגוי(@ש3)
+define case3()
+  under "Two prior retrievals permit a third after 180 days, and a wrong registry confirmation stays visible (3)" if הוקצתה_ליותר_משתי_נשים(@ש4) and not הוקצתה_ליותר_משתי_נשים(@ש1)

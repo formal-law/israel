@@ -1,11 +1,31 @@
-https://fs.knesset.gov.il/25/law/25_lsr_11107689.pdf
+# Benefits (Compensation for Late Payment) Law, 1984
 
-Gazette compared with https://he.wikisource.org/w/index.php?oldid=2981499. Item 2 repealed from 1 February 2026. Sections 29–30 concern entitlements under the bereaved-families legislation. The schedule governs coverage independently of il2000789’s National Insurance timing provisions and il2000611’s benefit transition. Consolidated mirror licensed CC BY-SA 4.0.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-## Second reading
+## Sources
 
-Expected from §§1–12. A claim filed before 1 March 1984 can count, a payment before then cannot support §§2, 3, 5 or 9(b). Separate preclaim months from elapsed delay. Test months three and four and ceilings 12, 24, 60 and 120. The competent authority, claimant, grant, retroactive amendment, income period and decision must match. The two deceased-service entries are conditional. Current item 2 is deleted.
+Latest edition: [Sefer HaHukkim 3493](https://fs.knesset.gov.il/25/law/25_lsr_11107689.pdf), published 2026-01-28. Its §27 deletes schedule item 2 and its §28 sets the first of the following month, 1 February 2026. Its §§29–30 concern entitlements under the bereaved-families law. Consolidation: [Wikisource 2981499](https://he.wikisource.org/w/index.php?oldid=2981499) (CC BY-SA 4.0). The dates on which items 5–9 were deleted are not in the repository, and earlier wordings of the body of the law are not replayed.
 
-Sixteen checks passed. Substituting a fixed recipient failed claim and split. Tightening the inclusive boundary failed three. The pilot adapter gives way to the applicant, authority, scheduled law, claim and payment method. Filing delay uses actual filing while the §1 clock uses the first of the filing month. Supplied calendar intervals and dates must agree. §3 treats exactly two years under the general branch. The shorter delay exception needs documents outstanding during the first five years. Caps separate preclaim months from baseline amounts. Discretion remains a power.
+## How to supply records
 
-The schedule follows this edition including the February 2026 deletion. Pension rates, approved regulations and retroactive changes come from outside the record. Prior three months' income covers applicant and partner including common law partner. Legacy scenarios use exhaustive positive facts except open finance consent. §§6–7 express legal predicates. §9(b) excludes the prior period and §§11–12 retain the transition cases.
+Days are `YYYYMMDD`, months `YYYYMM`. One `תשלום` is one payment to one person on one claim. Use a separate record for each payment. List every month it covers with `בעד_חודש`. Rates are those in force in each month as known on the payment day. If the statutory filing deadline was not recorded, whether the claim came more than two years late is an open finding. Records of delivery of all documents, decisions, consents and approvals are closed.
+
+## Reading by section
+
+* **§1.** The claim day is the first of the month of actual filing. The updated rate is the rate of the month before payment. The spouse's income counts, including a common law spouse. A monthly payment based on income counts both as a benefit and as an income-based payment, because the text excludes the latter only from grants.
+* **§2(a).** Payment on the first of the fourth month is still within three months. After that every month from the claim to the month before payment is updated, up to the cap. The month of payment itself is paid at the original rate, since the updated period ends on its first day.
+* **§2(b).** Months before the claim are independent of the delay. Up to twelve are updated, whether or not they adjoin the claim.
+* **§3.** More than two years after the filing deadline gives a two-year cap. Otherwise five years from the claim without all documents gives a five-year cap.
+* **§§3א, 4.** A court award needs a finding of arbitrariness and bad faith, and reaches only the months it names. A decision to shorten needs a refusal after demand, or other non-cooperation, that caused delay. It does not touch §2(b).
+* **§5.** A late grant takes the rate on the day of payment. A timely grant is left to its source law.
+* **§§6–8.** Later retroactive changes add nothing to an updated payment. Whether an appeal lies is external.
+* **§§9–10.** Joint consent and committee approval must precede the regulation or fall on the same day. The content of any regulations, including on income-based payments, is external.
+* **§§11–12 and schedule.** The payment day decides. A payment before 1 March 1984 is outside, though a claim before it is not.
+
+## Questions for review
+
+1. §2(b)(2): a claimant is owed thirteen months before the claim. Which twelve are updated? The draft takes the latest. See `before-claim.facts`.
+2. §2(a)(1): claim in January, payment on 1 April. The draft treats it as within three months. See `three-months.facts`.
+3. §2(a)(2): is the month of payment itself paid at the original rate when a new rate took effect that month? The draft says yes. See `three-months.facts`.
+4. §3א and §4: the authority shortened the period and a court then found bad faith. The draft lets the court's award prevail for the months it names. See `conduct.facts`.
+5. §3(2): most documents were delivered but one was missing for five years. The draft requires all of them. See `caps.facts`.

@@ -1,0 +1,6 @@
+define case1()
+  under "Five years run from the day the last personal questionnaire was completed" if not חייב_למסור(@דן,@שאלון2,@20250601) and חייב_למסור(@דן,@שאלון3,@20250602)
+define case2()
+  under "Five years run from the day the last personal questionnaire was completed (2)" if קנס_מרבי(@גל,@20250601,@500) and not קנס_מרבי(@דן,@20250601,@500) and not מאסר_מרבי(@גל,@20250601,@3)
+define case3()
+  under "A questionnaire left at a business binds every partner, but only if a time was stated" if חייב_למסור(@נועה,@שאלון4,@20250602) and not חייב_למסור(@נועה,@שאלון5,@20250602) and מאסר_מרבי(@נועה,@20250602,@3)

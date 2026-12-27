@@ -1,0 +1,8 @@
+define case1()
+  under "Informed consent resolves a religious difference, but no consent resolves kinship with the genetic father" if across some record (רשאי_לאשר_השתלה(@אבי,@ה1,@20240120)) and across some record (not (רשאי_לאשר_השתלה(@אבי,@ה1,@20240120)))
+define case2()
+  under "Informed consent resolves a religious difference, but no consent resolves kinship with the genetic father (2)" if רשאי_לאשר_השתלה(@אבי,@ה1,@20240120) or not נמסר_לבני_הזוג_והסכימו_בכתב(@ה1)
+define case3()
+  under "Informed consent resolves a religious difference, but no consent resolves kinship with the genetic father (3)" if not (רשאי_לאשר_השתלה(@אבי,@ה2,@20240120))
+define case4()
+  under "Informed consent resolves a religious difference, but no consent resolves kinship with the genetic father (4)" if הנתרמת_מתאימה(@ה2,@20240120) and אישורי_החריגים_שלמים(@ה2,@20240120)

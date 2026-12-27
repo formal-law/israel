@@ -1,0 +1,8 @@
+define case1()
+  under "Half of one class is control, a controller is credited with all its company holds" if שולט_לפי_החזקה_ישירה(@רז,@אחזקות,@20240531) and not שולט_לפי_החזקה_ישירה(@טל,@אחזקות,@20240531)
+define case2()
+  under "Half of one class is control, a controller is credited with all its company holds (2)" if מגיע_לשיעור(@רז,@רפאים,@הצבעה,@50,@20240531) and not מגיע_לשיעור(@רז,@רפאים,@הצבעה,@50,@20240601)
+define case3()
+  under "Half of one class is control, a controller is credited with all its company holds (3)" if מגיע_לשיעור(@טל,@רפאים,@הצבעה,@20,@20240531) and not מגיע_לשיעור(@טל,@רפאים,@הצבעה,@25,@20240531)
+define case4()
+  under "Half of one class is control, a controller is credited with all its company holds (4)" if across some record (שליטה(@טל,@אחזקות,@20240531)) and across some record (not (שליטה(@טל,@אחזקות,@20240531)))

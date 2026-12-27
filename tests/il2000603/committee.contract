@@ -1,0 +1,4 @@
+define case1()
+  under "The committee has thirty days, and seven when an activity must go on" if not עמדת_הוועדה_איחרה(@צו_ב,@20240209) and עמדת_הוועדה_איחרה(@צו_ב,@20240210)
+define case2()
+  under "The committee has thirty days, and seven when an activity must go on (2)" if not עמדת_הוועדה_איחרה(@צו_ג,@20240117) and עמדת_הוועדה_איחרה(@צו_ג,@20240118)

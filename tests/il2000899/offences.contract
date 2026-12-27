@@ -1,0 +1,8 @@
+define case1()
+  under "Insider use is an offence only while the figures are unpublished and only for an employee" if מאסר_מרבי(@רון,@20250601,@36) and not מאסר_מרבי(@רון,@20250602,@36)
+define case2()
+  under "Insider use is an offence only while the figures are unpublished and only for an employee (2)" if across some record (מאסר_מרבי(@דן,@20250601,@36)) and across some record (not (מאסר_מרבי(@דן,@20250601,@36)))
+define case3()
+  under "Insider use is an offence only while the figures are unpublished and only for an employee (3)" if אינו_קביל(@מדד,@הליך_אזרחי) and not אינו_קביל(@מדד,@הליך_פלילי_לפי_הפקודה)
+define case4()
+  under "A year passes without figures by sex, and a declaration is signed too late" if הוחמץ_פרסום_שנתי(@2024,@20250601) and not הוחמץ_פרסום_שנתי(@2025,@20250603) and נכנס_לתפקיד_בלא_הצהרה(@רון)

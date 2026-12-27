@@ -1,0 +1,8 @@
+define case1()
+  under "A joint venture is restricted only if the order says so, and an officer answers for the company" if הפרת_מגבלה(@מיזם1,@מיזם_משותף_טעון,@20240301) and not הפרת_מגבלה(@מבנה1,@שינוי_מבנה_טעון,@20240301)
+define case2()
+  under "A joint venture is restricted only if the order says so, and an officer answers for the company (2)" if across some record (אחריות_נושא_משרה(@דירקטור,@מיזם1,@קנס_פי_חמישה)) and across some record (not (אחריות_נושא_משרה(@דירקטור,@מיזם1,@קנס_פי_חמישה)))
+define case3()
+  under "A joint venture is restricted only if the order says so, and an officer answers for the company (3)" if אחריות_נושא_משרה(@דירקטור,@מיזם1,@קנס_פי_חמישה) or הוכיח_שעשה_כל_שניתן(@דירקטור,@מיזם1)
+define case4()
+  under "A joint venture is restricted only if the order says so, and an officer answers for the company (4)" if הפעולה_חסרת_תוקף(@מיזם1)

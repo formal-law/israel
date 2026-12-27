@@ -1,0 +1,6 @@
+define case1()
+  under "The sanction is due within thirty days, an indictment for the same act returns it" if ערעור_במועד(@ד1,@20240331) and not ערעור_במועד(@ד1,@20240401)
+define case2()
+  under "The sanction is due within thirty days, an indictment for the same act returns it (2)" if חייב_לשלם_עיצום(@ד1,@20240331) and not חייב_לשלם_עיצום(@ד1,@20240401)
+define case3()
+  under "The sanction is due within thirty days, an indictment for the same act returns it (3)" if not יש_להחזיר_עיצום(@ד1,@20240401) and יש_להחזיר_עיצום(@ד1,@20240501) and not יש_להחזיר_עיצום(@ד1,@20240601)

@@ -1,0 +1,8 @@
+define case1()
+  under "Two consecutive terms are the limit and resignation needs both recipients" if חבר(@ותיק,@20271231) and not חבר(@ותיק,@20280101)
+define case2()
+  under "Two consecutive terms are the limit and resignation needs both recipients (2)" if חבר(@חדש,@20260101) and not חבר(@חדש,@20260201)
+define case3()
+  under "Two consecutive terms are the limit and resignation needs both recipients (3)" if not (חבר(@בלי_המלצה,@20240101))
+define case4()
+  under "Two consecutive terms are the limit and resignation needs both recipients (4)" if חבר(@מחליף,@20271231) and not חבר(@מחליף,@20280101)

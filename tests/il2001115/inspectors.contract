@@ -1,0 +1,8 @@
+define case1()
+  under "Police objected to Roni on the last day of the month and to Gil a day later. Only Gil was appointed" if not (רשאי_למנות_פקח(@גיל,@ישן,@20250115))
+define case2()
+  under "Police objected to Roni on the last day of the month and to Gil a day later. Only Gil was appointed (2)" if רשאי_למנות_פקח(@גיל,@ישן,@20250116) and not רשאי_למנות_פקח(@רוני,@ישן,@20250116)
+define case3()
+  under "Police objected to Roni on the last day of the month and to Gil a day later. Only Gil was appointed (3)" if חייב_לציית(@נהג,@גיל,@נ1) and not חייב_לציית(@נהג,@רוני,@נ1)
+define case4()
+  under "Police objected to Roni on the last day of the month and to Gil a day later. Only Gil was appointed (4)" if not (רשאי_לפנות_רכב(@גיל,@נ1))

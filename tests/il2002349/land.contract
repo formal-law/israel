@@ -1,0 +1,8 @@
+define case1()
+  under "The period for finishing all homes is 42 months below 251 homes and 48 months from 251" if not (הטבה_מלאה(@קטנה,@20200301))
+define case2()
+  under "The period for finishing all homes is 42 months below 251 homes and 48 months from 251 (2)" if הטבה_יחסית(@קטנה,@20200301,@100,@250)
+define case3()
+  under "The period for finishing all homes is 42 months below 251 homes and 48 months from 251 (3)" if הערובה_בתוקף(@קטנה,@20200301)
+define case4()
+  under "The period for finishing all homes is 42 months below 251 homes and 48 months from 251 (4)" if זכאי_להחזר(@גדולה,@20200831) and not הטבה_מלאה(@גדולה,@20200301)

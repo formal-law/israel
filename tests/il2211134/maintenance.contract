@@ -1,0 +1,6 @@
+define case1()
+  under "Only the recipient's own adjudicated maintenance passes" if not (פעולה_אסורה(@עיק1))
+define case2()
+  under "Only the recipient's own adjudicated maintenance passes (2)" if פעולה_אסורה(@עיק2) or not עומד_בתנאי_ההחלטה(@ענק1)
+define case3()
+  under "Only the recipient's own adjudicated maintenance passes (3)" if across some record (פעולה_אסורה(@עיק3)) and across some record (not (פעולה_אסורה(@עיק3)))

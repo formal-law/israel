@@ -1,0 +1,6 @@
+define case1()
+  under "Leaving waits only for this year's due payments" if פרש(@סיף,@דן,@19700103) and not פרש(@סיף,@דן,@19700102)
+define case2()
+  under "Leaving waits only for this year's due payments (2)" if נשק_אסור(@סיף,@חרב,@19700102) and not נשק_אסור(@סיף,@חרב,@19700103) and נשק_אסור(@קריאה,@חרב,@19700103)
+define case3()
+  under "Leaving waits only for this year's due payments (3)" if רשאי_להיכנס(@שוטר1,@סיף,@19700103) and not רשאי_להיכנס(@שוטר2,@סיף,@19700103)
