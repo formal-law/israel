@@ -1,0 +1,6 @@
+define case1()
+  under "A decision on age needs advice from the community being left" if across some record (אין_תוקף_מחמת_גיל(@ה4,@19700110)) and across some record (not (אין_תוקף_מחמת_גיל(@ה4,@19700110)))
+define case2()
+  under "A decision on age needs advice from the community being left (2)" if אין_תוקף_מחמת_גיל(@ה4,@19700110) or not קטין_לפי_הראיות(@ה4)
+define case3()
+  under "A decision on age needs advice from the community being left (3)" if אין_תוקף_מחמת_גיל(@ה4,@19700120)

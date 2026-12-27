@@ -1,0 +1,8 @@
+define case1()
+  under "The amendment of 6.12.2011 removes the Speaker from the award and from the consultation on regulations" if הוענקה_הוקרה(@ה1,@ת1,@דן,@20111205)
+define case2()
+  under "The amendment of 6.12.2011 removes the Speaker from the award and from the consultation on regulations (2)" if not (הוענקה_הוקרה(@ה2,@ת1,@דן,@20111206))
+define case3()
+  under "The amendment of 6.12.2011 removes the Speaker from the award and from the consultation on regulations (3)" if רשאי_להעניק_הוקרה(@נשיא,@ת1,@דן,@20111206)
+define case4()
+  under "The amendment of 6.12.2011 removes the Speaker from the award and from the consultation on regulations (4)" if טעונה_הודעה_פומבית(@ה1,@20111206) and not טעונה_הודעה_פומבית(@ה1,@20120101)

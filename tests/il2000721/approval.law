@@ -1,0 +1,19 @@
+# Written by tools/cases.py from approval.facts. Change that file.
+סוג אדם = עדי, אב, אם, שיר
+סוג בדיקה = ב3, ב4
+סוג דיון = אין
+סוג מוסד = אין
+סוג פרט = אין
+סוג צוות = אין
+סוג תאריך = 20240307, 20240308, 20120101
+
+# A representative's approval lifts the age bar only from its date
+כן נבדק(ב3,עדי)
+כן נולד(עדי,20120101)
+כן החל_נציג(אב,עדי,20120101)
+כן אישר_נציג(אם,ב3,20240307)
+כן אישר_נציג(אב,ב3,20240308)
+כן נערכה(ב3,20240307)
+
+# No birth record leaves the age bar open
+כן נבדק(ב4,שיר)

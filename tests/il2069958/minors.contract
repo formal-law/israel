@@ -1,0 +1,6 @@
+define case1()
+  under "Three converts: consent notified late, notified to the wrong officer, eighteenth birthday" if אין_תוקף_מחמת_גיל(@ה1,@19700109) and not אין_תוקף_מחמת_גיל(@ה1,@19700110)
+define case2()
+  under "Three converts: consent notified late, notified to the wrong officer, eighteenth birthday (2)" if אין_תוקף_מחמת_גיל(@ה2,@19700110)
+define case3()
+  under "Three converts: consent notified late, notified to the wrong officer, eighteenth birthday (3)" if not (אין_תוקף_מחמת_גיל(@ה3,@19700101))

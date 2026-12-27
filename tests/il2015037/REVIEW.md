@@ -1,9 +1,34 @@
-Historical enactment only. [HCJ 1308/17 and 2055/17](https://www.gov.il/BlobFolder/dynamiccollectorresultitem/decision1308-17/he/הודעה%20לתקשורת%20-%20תמצית%20נימוקי%20פסד%20בגץ%201308-17%3B%20בגץ%202055-17.pdf) voided this law. The inventory flag is misleading. All exercises of power below are hypothetical under the original statute. No current authority should be inferred.
+# Law for the Regularization of Settlement in Judea and Samaria, 2017
 
-Gazette pages checked: 410 §§1–2 and enactment footnote, 411 §§3–8(b), 412 §§8(c)–10, 413 §11 and schedule, via browserText P1–4 and cover P0 of [SH 2604](https://fs.knesset.gov.il/20/law/20_lsr_369690.pdf). Passed 6 February, published 13 February 2017. [Pinned revision](https://he.wikisource.org/w/index.php?oldid=2934071), CC BY-SA 4.0. Removed the mirror's judicial annotation and signatures, restored printed §2 לצורכי and §8(c) punctuation. No linked amendment.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-Predictions before drafting. An earlier good-faith build with an owner requires investment strictly above bare value. Equality fails. No owner means registration. A taking for another parcel cannot give this owner compensation. Silence at allocation selects annual fees. Judicial enforcement and danger defeat suspension even for Ofra. Unknown danger leaves suspension open. A voided act cannot support a new taking.
+## Sources
 
-Each query selects the historical statutory hypothesis or the voided regime. The historical hypothesis ignores interim judicial restraints and does not reconstruct actual enforceability by date. One snapshot per assessment, with stable parcel, settlement (including §2 extensions and infrastructure), person, consent body, proceeding and decision identities. A proceeding covers one structure. Findings concern one regional authority and custodian. The person set is exhaustive for absence of proved rights. Use separate snapshots before and after late discovery. Consents may follow construction but must precede publication. Land scope follows the whole prior footprint. Area, official appointments, status under external instruments, planning completion and registered or taken status under §3 require external evidence. One statutory panel of each kind, appointment qualifications and majority are aggregate findings. Each objection identifies its own decision. Money uses exact common units with independently valued recurring twenty-year blocks. Elections are exclusive and timely. Day and calendar month offsets are external from the corresponding statutory trigger, inclusive anniversaries assumed. Dates use YYYYMMDD. Registration deadline expressed as a duty, without performance calculation. No attempt to decide discretionary merits or retroactivity.
+Gazette pages checked: 410 §§1–2 and enactment footnote, 411 §§3–8(b), 412 §§8(c)–10, 413 §11 and schedule, in [SH 2604](https://fs.knesset.gov.il/20/law/20_lsr_369690.pdf). Passed 6 February, published 13 February 2017. [Pinned revision](https://he.wikisource.org/w/index.php?oldid=2934071), CC BY-SA 4.0. The mirror's judicial annotation and signatures were removed, and printed §2 לצורכי and the punctuation of §8(c) restored. No linked amendment.
 
-16 checks passed. Changing strict investment excess to equality-inclusive in a temporary copy failed equal().
+[HCJ 1308/17 and 2055/17](https://www.gov.il/BlobFolder/dynamiccollectorresultitem/decision1308-17/he/הודעה%20לתקשורת%20-%20תמצית%20נימוקי%20פסד%20בגץ%201308-17%3B%20בגץ%202055-17.pdf) voided this law. The rules describe the text as enacted. They show no current authority. Record the judgment with `הכרזת_בטלות`. Duties and entitlements then stop on that day. Interim orders and any retroactive effect of the judgment are external.
+
+## How to supply records
+
+Dates are `YYYYMMDD`. Findings, acts, appointments and proofs are closed lists, so list every one. List office holders for every day on which an act was done or a duty is asked about. Record the first building date for each parcel, enter investment and land value only as found by the authorities for the time of building, and give each proceeding one structure and opening day. If one of the two sums is missing, the answer depends on the open finding `נמצא_שההשקעה_גבוהה_מן_השווי`. Enter payments as the running total received by that person for that parcel and track. `חסר_ערך` warns of a missing appraised value and `ממצא_הסכמה_בלי_מעשה_רשום` of a consent finding without a recorded act before publication. A member reappointed after leaving needs a new identifier.
+
+## Reading by section
+
+* **§1.** Purpose only.
+* **§§2–3.** The authorities' findings trigger the regime. The settlement's whole footprint on the eve of publication is covered. Ownership means rights proved by the day asked about.
+* **§§3–4.** A parcel with no proved owner is registered. One with an owner is taken only if the investment exceeded the bare value. Equality leaves neither route. Duties survive the 12 and 6 month limits and end on performance.
+* **§5.** Sixty days run from registration or taking. Allocation through a body that is not a settling institution does not perform the duty.
+* **§6.** Planning is complete only when both plans and permits are.
+* **§§7, 11.** Suspension covers proceedings open on the day the findings were complete, or on publication for a scheduled settlement. A judicial order given by the day asked about, or danger to life, excludes it. The transition runs through 13 February 2018.
+* **§8.** The last available choice up to allocation governs. Without one, annual fees are due. The rules calculate 125% of the appraised value and the first payment only. The statute does not name the payer. Later annual instalments and later twenty-year blocks are external.
+* **§§9–10.** Appointments are tested on the day they were made. An assessment binds until an objection replaces it, even if its procedure was faulty. `שומה_כהלכה` tests the procedure separately. Two votes make a majority. Otherwise the chair decides.
+
+The Jordanian statute, the military orders, the area, good faith and fitness for judicial office need outside evidence.
+
+## Questions for review
+
+1. **§3(2).** An owner proves title to a parcel whose value equalled the investment. The draft applies neither registration nor taking. Another reading would leave the owner's ordinary remedies as the implied answer. See `ownership.facts`.
+2. **§8(a)–(b).** An owner chooses capitalised fees and changes the choice before allocation. The draft follows the last choice. The first could instead bind. A late choice of land has no effect in `compensation.facts`.
+3. **§7(a).** An order is opened a month after the findings while planning is still pending. The draft does not suspend it because it did not then exist. See `proceedings.facts`.
+4. **§4.** Registration or taking happens after the time limit. The draft treats the limit as a duty to act on time and still recognises the act. A strict reading ends the power. `ownership.facts` shows the continuing duty.
+5. **§11(a).** The authorities find during the year that the conditions are not met. The draft continues the scheduled suspension to the end of the year. No record covers this.

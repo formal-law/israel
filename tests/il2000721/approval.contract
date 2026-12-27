@@ -1,0 +1,8 @@
+define case1()
+  under "A representative's approval lifts the age bar only from its date" if נערכה_בניגוד_לגיל(@ב3,@20240307)
+define case2()
+  under "A representative's approval lifts the age bar only from its date (2)" if not (אסורה_מתחת_לארבע_עשרה(@ב3,@20240308))
+define case3()
+  under "No birth record leaves the age bar open" if across some record (אסורה_מתחת_לארבע_עשרה(@ב4,@20240307)) and across some record (not (אסורה_מתחת_לארבע_עשרה(@ב4,@20240307)))
+define case4()
+  under "No birth record leaves the age bar open (2)" if not (אסורה_מתחת_לארבע_עשרה(@ב4,@20240307) and מלאו_14_לפי_ראיה_אחרת(@שיר,@20240307))
