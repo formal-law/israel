@@ -1,0 +1,8 @@
+define case1()
+  under "A year from approval for each technology, separately from initial regulations" if חובת_הוראות(@א,@2024022900) and חובת_הוראות(@א,@2025022850) and not חובת_הוראות(@א,@2025022899)
+define case2()
+  under "A year from approval for each technology, separately from initial regulations (2)" if not איחור_טכנולוגיה(@א,@2025022850) and not איחור_טכנולוגיה(@ב,@2025022850)
+define case3()
+  under "A year from approval for each technology, separately from initial regulations (3)" if not איחור_טכנולוגיה(@א,@2025030100) and איחור_טכנולוגיה(@ב,@2025030100) and not חובת_הוראות(@ב,@2025030100)
+define case4()
+  under "A year from approval for each technology, separately from initial regulations (4)" if מועד_תקנות_ראשונות(@2006121599) and not מועד_תקנות_ראשונות(@2006121600)
