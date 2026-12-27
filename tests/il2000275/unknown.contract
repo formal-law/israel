@@ -1,0 +1,8 @@
+define case1()
+  under "Missing measurements with a single candidate on one side of each boundary" if across some record (מכסת171_67_01(@גל,@20070301,@27)) and across some record (not (מכסת171_67_01(@גל,@20070301,@27)))
+define case2()
+  under "Missing measurements with a single candidate on one side of each boundary (2)" if across some record (חבות_לשכה13(@כתב,@צפון,@גל,@משק,@מרס,@21,@20070401)) and across some record (not (חבות_לשכה13(@כתב,@צפון,@גל,@משק,@מרס,@21,@20070401)))
+define case3()
+  under "Missing measurements with a single candidate on one side of each boundary (3)" if across some record (עירוני38א(@עיר)) and across some record (not (עירוני38א(@עיר)))
+define case4()
+  under "Missing measurements with a single candidate on one side of each boundary (4)" if across some record (מועד_תיקון_איבה(@אירוע)) and across some record (not (מועד_תיקון_איבה(@אירוע)))
