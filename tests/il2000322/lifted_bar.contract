@@ -1,0 +1,2 @@
+define case1()
+  under "Forgiveness that came before a second attempt does not help, and a reasoned decision lifts a forger's bar" if פסול(@עב,@חוזר,@20240401) and פסול(@עב,@משמידה,@20240201) and not פסול(@עב,@משמידה,@20240401)

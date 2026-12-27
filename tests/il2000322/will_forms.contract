@@ -1,0 +1,8 @@
+define case1()
+  under "A will before two witnesses, one of whom was a minor, is cured only by a reasoned decision" if not (מולאו_דרישות_הצורה(@צ1) or כשרה_בצורתה(@צ1))
+define case2()
+  under "A will before two witnesses, one of whom was a minor, is cured only by a reasoned decision (2)" if מרכיבי_יסוד(@צ1) and (רשאי_לקיים_על_אף_פגם(@צ1) or ספק_ברצון_החופשי_והאמיתי(@צ1))
+define case3()
+  under "A handwritten will leaves a flat to a carer who drafted it and a car to a nephew" if צוואה_בת_תוקף(@צ2,@20240301) and זוכה_לפי_הוראה(@ה2,@אחיין,@20240301) and not זוכה_לפי_הוראה(@ה1,@מטפלת,@20240301)
+define case4()
+  under "A handwritten will leaves a flat to a carer who drafted it and a car to a nephew (2)" if not (רשאי_לתבוע_לפי_הצוואה(@ה2,@אחיין,@20240301))

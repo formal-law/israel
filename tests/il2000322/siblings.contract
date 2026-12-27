@@ -1,0 +1,2 @@
+define case1()
+  under "Parents died earlier, a brother and a widow remain in a flat of the estate" if שיעור_בן_הזוג(@עב,@דנה,@שני_שלישים,@20240301) and יורש_על_פי_דין(@עב,@אח,@20240301) and בן_הזוג_נוטל_נכס(@עב,@דנה,@בית,@20240301)

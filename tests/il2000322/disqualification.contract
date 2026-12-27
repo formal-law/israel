@@ -1,0 +1,8 @@
+define case1()
+  under "A son who caused the death, a son convicted of attempt and forgiven, a daughter convicted of forging the last will" if פסול(@עא,@גורם,@20240301) or not גרם_במתכוון_או_באדישות(@עא,@גורם) or הוכיח_סייג_לפליליות(@עא,@גורם)
+define case2()
+  under "A son who caused the death, a son convicted of attempt and forgiven, a daughter convicted of forging the last will (2)" if not (פסול(@עא,@גורם,@20240301) and הוכיח_סייג_לפליליות(@עא,@גורם))
+define case3()
+  under "A son who caused the death, a son convicted of attempt and forgiven, a daughter convicted of forging the last will (3)" if יורש_על_פי_דין(@עא,@נכד,@20240301) or הוכיח_סייג_לפליליות(@עא,@גורם) or not גרם_במתכוון_או_באדישות(@עא,@גורם)
+define case4()
+  under "A son who caused the death, a son convicted of attempt and forgiven, a daughter convicted of forging the last will (4)" if כשר_לרשת(@עא,@מנסה,@20240301) and פסול(@עא,@זייפנית,@20240301) and not פסול(@עא,@זייפנית,@20240110)

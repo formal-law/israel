@@ -1,0 +1,6 @@
+define case1()
+  under "A friend who died first is replaced by her daughter, a second heir follows the first" if זוכה_לפי_הוראה(@ה1,@בתה,@20240301) and not זוכה_לפי_הוראה(@ה1,@חברה,@20240301)
+define case2()
+  under "A friend who died first is replaced by her daughter, a second heir follows the first (2)" if זוכה_לפי_הוראה(@ה2,@ראשון,@20230110) and not זוכה_לפי_הוראה(@ה2,@שני,@20230110) and זוכה_לפי_הוראה(@ה2,@שני,@20240301) and not זוכה_לפי_הוראה(@ה2,@ראשון,@20240301)
+define case3()
+  under "A friend who died first is replaced by her daughter, a second heir follows the first (3)" if not (זוכה_לפי_הוראה(@ה3,@ראשון,@20230110))

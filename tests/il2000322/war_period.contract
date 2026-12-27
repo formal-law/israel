@@ -1,0 +1,2 @@
+define case1()
+  under "The wartime period runs one year past the end of the declaration, longer only by order" if בתקופת_המלחמה(@20250630) and בתקופת_המלחמה(@20260630) and not בתקופת_המלחמה(@20260701)

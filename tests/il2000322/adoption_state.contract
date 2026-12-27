@@ -1,0 +1,4 @@
+define case1()
+  under "An adopted man leaves only a birth mother and an adoptive father, and a divorced wife" if יורש_על_פי_דין(@עג,@מאמץ,@20240301) and not יורש_על_פי_דין(@עג,@מולידה,@20240301) and not יורש_על_פי_דין(@עג,@גרושה,@20240301) and not יורש_על_פי_דין(@עג,@ישראל,@20240301)
+define case2()
+  under "Nobody is left, so the state inherits" if יורש_על_פי_דין(@עד,@ישראל,@20240301) and not יורש_על_פי_דין(@עד,@מאמץ,@20240301)

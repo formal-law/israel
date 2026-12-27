@@ -1,0 +1,4 @@
+define case1()
+  under "A holder hands over a plain copy, then the original" if חייב_למסור_צוואה(@צ,@דן,@20240301) and הפר_חובת_מסירה(@צ,@דן,@20240301) and not הפר_חובת_מסירה(@צ,@דן,@20240111)
+define case2()
+  under "A holder hands over a plain copy, then the original (2)" if not (חייב_למסור_צוואה(@צ,@מיכל,@20240301) or הפר_חובת_מסירה(@צ,@מיכל,@20240301) or חייב_למסור_צוואה(@צ,@דן,@20200101))

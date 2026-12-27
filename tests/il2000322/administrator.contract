@@ -1,0 +1,8 @@
+define case1()
+  under "An administrator serves the list on day 60 and resigns with effect from a fixed day" if מנהל_עיזבון(@עא,@עודד,@20240402) and not מנהל_עיזבון(@עא,@עודד,@20240601) and not מנהל_עיזבון(@עא,@בת,@20240402)
+define case2()
+  under "An administrator serves the list on day 60 and resigns with effect from a fixed day (2)" if חייב_להגיש_פרטה(@עא,@עודד,@20240301) and not חייב_להגיש_פרטה(@עא,@עודד,@20240402) and not עבר_מועד_הפרטה(@עא,@עודד,@20240402) and חייב_להזמין_נושים(@עא,@עודד,@20240402)
+define case3()
+  under "An administrator serves the list on day 60 and resigns with effect from a fixed day (3)" if not (חייב_להגיש_פרטה(@עא,@בת,@20240301) or חייב_להזמין_נושים(@עא,@עודד,@20240601))
+define case4()
+  under "A sale of the flat needs prior approval, a later one is not enough" if פעולת_מנהל_בת_תוקף(@גבייה) and not פעולת_מנהל_בת_תוקף(@מכר)

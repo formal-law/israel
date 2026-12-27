@@ -1,0 +1,4 @@
+define case1()
+  under "A spouse cannot undo a mutual will by tearing it up, but written notice in both lifetimes undoes both" if צוואה_בת_תוקף(@צא,@20220101) and not צוואה_בת_תוקף(@צא,@20240301)
+define case2()
+  under "A spouse cannot undo a mutual will by tearing it up, but written notice in both lifetimes undoes both (2)" if בוטלה_צוואה(@צב,@20240301) and not בוטלה_צוואה(@צב,@20220101)

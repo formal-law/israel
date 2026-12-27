@@ -1,0 +1,6 @@
+define case1()
+  under "A tax authority approaches a bank a year after the death, a second approach meets the balance" if רשאי_לפנות_לבנק(@פ1,@20250301) and not רשאי_לפנות_לבנק(@פ1,@20250115)
+define case2()
+  under "A tax authority approaches a bank a year after the death, a second approach meets the balance (2)" if not (תנאי_פתיחת_ההליך(@פ2,@20250301) or רשאי_לפנות_לבנק(@פ2,@20250301))
+define case3()
+  under "A tax authority approaches a bank a year after the death, a second approach meets the balance (3)" if מותר_להעביר_סכום(@פ2,@5000,@20250301) and not מותר_להעביר_סכום(@פ2,@20000,@20250301)

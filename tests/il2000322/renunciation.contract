@@ -1,0 +1,8 @@
+define case1()
+  under "Two of three children renounce, one to a brother and one to a stranger" if הסתלקות_תקפה(@ס1,@20240501) and not יורש_על_פי_דין(@עא,@ראובן,@20240501) and חלקו_מתווסף_ל(@עא,@ראובן,@לוי,@20240501)
+define case2()
+  under "Two of three children renounce, one to a brother and one to a stranger (2)" if not (הסתלקות_תקפה(@ס2,@20240501) or יורש_על_פי_דין(@עא,@זר,@20240501))
+define case3()
+  under "A pledge bars renunciation until it lapses" if נשללה_זכות_ההסתלקות(@עא,@לוי,@20240201) and not נשללה_זכות_ההסתלקות(@עא,@לוי,@20240501)
+define case4()
+  under "An agreement on inheritance during the deceased's life" if עסקה_בטלה_בירושה_עתידה(@ויתור)

@@ -1,0 +1,6 @@
+define case1()
+  under "A man living abroad leaves money there and land in Israel" if מוסמך_בית_משפט_בישראל(@עא) and דין_הירושה(@עא,@כסף,@צרפת) and דין_הירושה(@עא,@קרקע,@ישראל) and not דין_הירושה(@עא,@כסף,@ישראל)
+define case2()
+  under "Foreign rules that prefer sons or a non-relative" if אין_נזקקים_לדין_הזר(@בכורה) and not אין_נזקקים_לדין_הזר(@חלוקה)
+define case3()
+  under "A death before 10 November 1965 stays under the earlier law" if חל_הדין_הקודם(@עב) and חל_החוק_על_הירושה(@עג) and not חל_הדין_הקודם(@עג)

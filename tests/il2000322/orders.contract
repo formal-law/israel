@@ -1,0 +1,8 @@
+define case1()
+  under "An objection takes the application to court, and a late one after the order does not" if רשאי_לתת_צו(@בית_משפט,@ב1,@20240401) and התנגדות_כדין(@ב1,@דן,@20240216) and not רשאי_לתת_צו(@רשם_ירושה,@ב1,@20240401) and not מועד_התנגדות_קצר_מדי(@ב1)
+define case2()
+  under "An objection takes the application to court, and a late one after the order does not (2)" if מועד_התנגדות_קצר_מדי(@ב2)
+define case3()
+  under "An objection takes the application to court, and a late one after the order does not (3)" if not (רשאי_לתת_צו(@רשם_ירושה,@ב2,@20240401))
+define case4()
+  under "A buyer relied in good faith on an order that was later cancelled" if מוגן_בהסתמכות(@קונה,@צו) and not מוגן_בהסתמכות(@מאחר,@צו) and חייב_הרשם_להודיע_על_שינוי(@צו,@20240401)

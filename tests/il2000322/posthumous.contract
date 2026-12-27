@@ -1,0 +1,4 @@
+define case1()
+  under "Children born 300 and 301 days after the death" if כשר_לפי_קיומו(@עא,@מוקדם) or נולד_מהורות_מאוחרת(@עא,@מוקדם)
+define case2()
+  under "Children born 300 and 301 days after the death (2)" if not (כשר_לפי_קיומו(@עא,@מאוחר) or (כשר_לפי_קיומו(@עא,@מוקדם) and נולד_מהורות_מאוחרת(@עא,@מוקדם)))
