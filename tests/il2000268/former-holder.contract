@@ -1,0 +1,4 @@
+define case1()
+  under "Whoever sold after 2 April 2000 still keeps the earlier definition in this reading" if הנוסח_הקודם_של_שליטה_חל(@מוכר,@20000501) and not מחזיק_ב(@מוכר,@זכיין_ותיק,@20000501)
+define case2()
+  under "Whoever sold after 2 April 2000 still keeps the earlier definition in this reading (2)" if הנוסח_החדש_של_שליטה_חל(@מאוחר,@20000501) and מחזיק_ב(@מאוחר,@זכיין_ותיק,@20000501)

@@ -1,36 +1,55 @@
-Indexed gazette: https://fs.knesset.gov.il/15/law/15_lsr_300190.pdf
-Consolidated mirror (CC BY-SA 4.0): https://he.wikisource.org/w/index.php?oldid=2969724
+# Arrangements in the State Economy (Legislative Amendments for Achieving the Budget Goals and the Economic Policy for the 2000 Budget Year) Law, 2000
 
-Gazette pages checked: rendered SH 1733 pp. 142–143 and SH 1755 pp. 5–6. Amendment enacted 28 March 2000, published 4 April. §2 preserves the prior control definition for holders on 2 April 2000. The 15 November 2000 entry is the printing correction dated 17 September, reproduced separately in correction.he.txt. Compare april-excerpt.he.txt and november-excerpt.he.txt for §17א(7)(ג), inserted §41(ב1)(3). Both references read אדם אחר at high magnification. The November excerpt applies the correction throughout the cited paragraph. Exactly 40% fails the first limb, greater than 40% passes, and ability to direct activity is independent.
-https://olaw.org.il/laws/law-1724.pdf
-https://olaw.org.il/laws/law-1733.pdf
-https://olaw.org.il/laws/law-1755.pdf
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-Expected comparisons before implementation — §2 age 35 plus three dependants yields 175 days, age 34 plus three yields 138, and age 34 plus two yields 100. At 40 the repeat reduction ceases. A missing ministerial notice is open and a notice to another fund cannot stop deemed approval. Exactly 5,000 residents fails the new threshold. A negative index change lowers the debt. The cash deficit cap includes equality. Exactly 40% ownership is below the newspaper-independent disqualification threshold. A 10% cross-holding requires divestiture after winning. An ordinary 46-minute programme can count as an hour. A repeat cannot count towards the annual quota. Private vehicles have the marked-location exception. A permit cannot transfer across employers or workers. Fund deposits begin after the employment chapter. One-third is allowed, an extra unit is not.
+## Sources
 
-Edition record
+* [SH 1724](https://olaw.org.il/laws/law-1724.pdf), pp. 66–100, passed 30 December 1999, published 10 January 2000. [Indexed gazette](https://fs.knesset.gov.il/15/law/15_lsr_300190.pdf). [Consolidated mirror](https://he.wikisource.org/w/index.php?oldid=2969724), CC BY-SA 4.0.
+* [SH 1726](https://olaw.org.il/laws/law-1726.pdf), p. 106, 4 February 2000. A printing correction deleting a stray line 6(2) that repealed unidentified sections 36–37. See `february-correction.he.txt`. `january.he.txt` and `february.he.txt` keep both texts.
+* [SH 1733](https://olaw.org.il/laws/law-1733.pdf), pp. 140–148, 4 April 2000. Adds section 17א. Its own section 2, a transition rule, stands only in `update.he.txt`.
+* [SH 1755](https://olaw.org.il/laws/law-1755.pdf), pp. 5–6, 15 November 2000. A printing correction to 17א(7)(ג), new section 41(ב1)(3): “one person” for “another person”, twice. See `correction.he.txt` and the April and November excerpts. The April edition requires a holder other than the corporation, the November edition does not. Nothing else differs.
+* Section 19 inserts a penalty that cites section “2ב”, and section 14 a remedy that cites subsection (א) where (ב) seems meant. Neither is modelled.
 
-* SH 1724, pp. 66–100, 10 January 2000, passed 30 December 1999. The title as printed on p. 66 ends התש"ס–2000. The later instrument identifies the original as התש"ס–1999. Preserve that difference. Default operation is from 1 January 2000 under §32. §§3, 6, 12, 15 and 24 give more specific times. The original operative text including the anomalous final line of §6 is in january.he.txt.
-* [SH 1726, p. 106](https://olaw.org.il/laws/law-1726.pdf), 4 February 2000. The notice in february-correction.he.txt deletes §6(2), the isolated line purporting to repeal §§36–37. february.he.txt removes that line. No repeal of unidentified sections is modeled in the later snapshot.
-* SH 1733 pp. 140–148. april.he.txt and the event's text.he.txt preserve the inserted text before correction. The transition remains in the message. No change to the general start of the parent was printed. Apply the inserted rules from publication, with the specific 2 April grandfathering test.
-* SH 1755 pp. 5–6. november.he.txt changes both instances in the single corrected paragraph. Each edition fixes its own identity condition. Both pass their 33 checks. Exchanging contracts fails correction() and direction() in both directions. The notice does not supply a new prospective commencement. Keep the readings distinct without deciding the legal effect on pending bids.
+## How to supply records
 
-The archive text was extracted from all pages of the parent and amendment, reordered by line and compared with the mirror. Rendered checks included SH 1724 pp. 66–68, 70–72, 75, 80, 85, 90, 92, 95, 97 and 99, SH 1726 p. 106 and SH 1733 pp. 140, 142–143, 145 and 148, plus both notice pages in SH 1755. The original applies the 1996 date in §171א. The rates in §10 are 0.5% monthly and 18% yearly. In §14 the quoted §35א(ה) refers to subsection (א) in print. The implementation uses a directive actually issued to a beneficiary and a refusal or delay, leaving the defective internal reference for review. In §19 the inserted criminal clause prints 2ב. The reading associates the purpose restriction with §2(ב). Rechecked the printed headings in §§4 and 11. Removing §17א from April reproduces February exactly. January adds only the line deleted in February. Rendered spot checks leave some uncertainty about nested punctuation and historical references on other pages.
+* Dates are `YYYYMMDD`, months `YYYYMM`. Events are closed registers. The `חסר_…` definitions report a missing birth date, quota, wage, rate, service period, population or share. A “no” beside them is not a conclusion.
+* Rates under the pension fund rules and deficits are in hundredths of a percent.
+* One holding covers one holder, corporation and class of control, with indirect and attributed shares included. Record a changed share as a new holding.
+* `2000-04-04` tests the April edition. `cases.py` reads the latest edition, reports one surprise and rewrites its `.parts`, which must then name the April `rules.law` again.
 
-Scope and use
+## Reading by section
 
-This is a first reading of the edits as enacted. Use the specific commencement and application predicates to select each relevant block. No later host amendments are imported. Deletions, wording changes, marginal titles, cross-references, saving provisions and technical renumbering are preserved in the text. The rules do not recreate unaffected host machinery. Eligibility under that machinery, external price schedules, delegated standards, hypothetical findings and the contents of issued directives are open evidence.
+* **2–3.** The 80 percent of a repeated spell counts all days since the remainder began, also before June. Quota by age and dependants for determining days from 2 January 2000. Reduction in a repeated spell for days from 1 June 2000. Sixty days of nursing benefit for a temporary impairment first recognised from 15 March 2000. June payment date for the top slice.
+* **4.** Silence of the Health Minister for 60 days approves an agreement. Rules were due by 28 February 2000.
+* **5–6.** Deposits *after* 1 January 2000 count as wages, deposits *on or after* that day are caught on withdrawal. The soldier's credit covers earlier discharges, from January 2000.
+* **7–8, 12.** The threshold of 5,000 residents starts on 1 June 2000. The earlier council threshold of 3,000 is visible in the text. The municipal one is not.
+* **11.** Rates for 2000 decided and published by 15 February. Rules under 9(ג1) reach back to 1 January 2000.
+* **17א.** Has no commencement clause, so publication day. Protection of holders on 2 April 2000, the 40 percent limit, the bars on the third channel tender, the 60 days after a win and the term of educational television.
+* **18.** Regulations were due by 1 March 2000, with committee approval.
+* **21–24.** The penalty for unlawful employment starts on 1 January 2000, the duties on 1 July 2000 and the fund on 1 January 2001. Deposits, fees and guarantees also need rules of the ministers.
 
-Use a single assessment snapshot. A person can be worker, inspector, subscriber or officer. A body can be employer, authority, licensee, bidder, holder or publisher. In the ownership rules the holder domain includes individuals. An instrument is a specific version with the named issuer and scope. The same application must concern the same employer and worker. The same default, document, asset or broadcast must underlie the associated decisions. Code calendar dates YYYYMMDD and months YYYYMM, ages and completed intervals separately. Monetary components are nonnegative and in common exact units. For §10 supply a unique rate fixed jointly or a complete negative rate search. Technical percentages use whole percentage points except expressly designated thousandths and deficit hundredths. Amount and threshold functions take values for a single transaction. Prior deficit, CPI and credit inputs use matching periods. Oversight findings, dependency counts, revenue figures and reporting windows are supplied as evidence.
+### Provisions held by the amended title
 
-The §17א embedded schedule uses the permanent-resident majority separately for each team. Supply classified broadcasts, qualifying annual nonrepeat hours per licensee and weekly totals for that licensee in a common unit. Each language subtotal includes the specified fluent translation or dubbing. Episodes and the statutory hour are distinct. Cross-holdings use effective positions after attribution, per class. The newspaper combination test takes joint threshold evidence. The correction contrast isolates the literal self/other distinction, without asserting any particular self-holding is lawful. The employment duties assume conditions of any applicable statutory exclusions or binding orders are established separately. Concurrent civil and penal powers are permissions, not findings of guilt.
+Checked by section, and by key figure where the section has one that decides, against the latest `rules.law` of each title. They have only their start here.
 
-Named checks include identities, scope, dates, numeric limits and missing evidence. A private mutation changing >5000 to >=5000 failed city().
+* Income Tax Ordinance 9א, 9ב. Municipalities 9א, 146א. Local Councils 39א. Planning: 12א of the third schedule is repealed there too.
+* Interest on municipal debts 1, 4 (0.5 percent monthly, 18 yearly). Traffic 16א–16ב. Water 35א. Cleanliness 11א–11ב, 11יא.
+* Telecommunications 4–4ו, 5–5א, 6כא, 15א, 37ג–37ז, 54. Second Authority 1, 34, 45, 47א, 54, 56, 59, 63–63ב, 99.
+* Fuel Excise 2, 23–26. Vehicle Operation 4. Foreign Workers 1ב–1ו, 1ח–1ט, 2, 5–6ג. Employment Service 17–18, 36, 80. Entry into Israel 2, 10א.
+* Land Authority 4טז. Budget Foundations 8 (5 percent, cumulative, cash). Standards 7.
 
-Edition [2000-11-15-1755-0005](https://olaw.org.il/laws/law-1755.pdf) follows the preceding printed text. See the dated fixture for the prior reading.
+Replaced later, so only the newer wording is there: telecommunications fines 37ב and appeal 37ח, Second Authority 51(א1) and the news chair in 67(ג), Vehicle Operation 7, foreign worker fees 1י (3,000 and 350 shekels), the deposit ceiling of 700 shekels and its one-third deduction in 1יא, Employment Service 32–35 and 66 (now Foreign Workers 1יג–1טו and Employment Service 80), Cinema 11(ב) (30 million shekels).
 
-Gazette pages checked by rendering [SH 1733 p. 143](https://olaw.org.il/laws/law-1733.pdf) and [SH 1755 pp. 5–6](https://olaw.org.il/laws/law-1755.pdf). The notice starts on p. 5. The replacement and the Minister of Justice's date of 17 September 2000 appear on p. 6. Publication was 15 November 2000. The notice states no separate commencement.
+### Provisions kept here because no other title has a rule
 
-The amendment's §1 inserts §17א. In paragraph (7)(ג), quoted §41(ב1)(3) of the Second Authority law prints אדם אחר twice. The notice specifies the phrase and the paragraph without limiting the replacement to one occurrence. Apply אדם אחד in both limbs. The November edition drops the distinct-person requirement for a holder above 40% and for a person able to direct activity. No input selects the edition.
+2(6) limited care benefit in an unstable condition, 2(7) and 2(10) the slice between four and five average wages, 8(2) shared income for a local council, 13(1) definition of a central station, 17א(14) and 17א(24) quotas, hours and languages of the schedule, and in 21 the limits on deductions, social payments to the fund, the 15 percent tax and imprisonment for offences in a business. They keep the 2000 wording without an end date and do not show later law.
 
-The two contracts use the same evidence. A self-holder at 41% without direction and a self-director without qualifying holdings trigger the bar only in November. A distinct controller triggers it in both editions. These synthetic tests isolate the text without assuming such holdings can legally arise. Both editions pass all 33 checks with their respective contracts. Swapping contracts fails correction() and direction() in both directions.
+Several of the rules kept here because no other title holds them have no question of their own, and they state no end date. Sections 17 and 19–20 were read quickly.
+
+## Questions for review
+
+1. **24(ג), 32.** Someone unlawfully employs a worker on 5 January 2000. The heavier penalty starts on 1 January but was published on 10 January. The draft states the start as printed and reports the day for a check of retroactive punishment (`foreign-workers`).
+2. **24(א), new 1א.** A worker was hired in March 2000. Must the employer hold a written contract from 1 July? The draft tests every day of employment and says yes (`foreign-workers`).
+3. **17א(7)(ג).** A newspaper owner takes a fifth of the profits of a bidder. Is the bidder barred or only the owner? The words describe the owner. The draft bars the bidder (`third-channel`).
+4. **Transition for 17א.** A holder on 2 April 2000 sells and later buys into another concessionaire. The draft ties the old definition of control to the person and still applies it (`former-holder`).
+5. **17א(24), schedule 1–2.** One 92-minute programme is broadcast. Is it one hour of the quota or two? “An hour” is at least 46 minutes of programme. The draft lets the record credit up to one hour for each 46 minutes (`broadcast-quotas`).
