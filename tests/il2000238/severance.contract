@@ -1,0 +1,6 @@
+define case1()
+  under "Written demand later than termination and two delayed payments" if מועד_פיטורים(@אחד,@20260315) and not מועד_פיטורים(@אחד,@20260228)
+define case2()
+  under "Written demand later than termination and two delayed payments (2)" if הצמדה_בלבד(@אחד,@30) and not הצמדה_ותוספת(@אחד,@30)
+define case3()
+  under "Written demand later than termination and two delayed payments (3)" if הצמדה_ותוספת(@שני,@31) and not הצמדה_בלבד(@שני,@31)

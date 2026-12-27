@@ -1,0 +1,6 @@
+define case1()
+  under "The payment company's receipt starts the month" if הגנה_אצל_מתווך(@שכרון,@חברה,@20260131) and הגנה_אצל_מתווך(@שכרון,@חברה,@20260228) and not הגנה_אצל_מתווך(@שכרון,@חברה,@20260301)
+define case2()
+  under "The payment company's receipt starts the month (2)" if בסיס_הגנה(@שכרון,@100,@100,@80) and not בסיס_הגנה(@שכרון,@100,@100,@100)
+define case3()
+  under "The payment company's receipt starts the month (3)" if not הגנה_אצל_מתווך(@תמיכה,@חברה,@20260228) and not בסיס_הגנה(@תמיכה,@100,@100,@80)

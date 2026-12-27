@@ -1,0 +1,6 @@
+define case1()
+  under "Written delivery after the ninth day" if מועד_אחרון_לתלוש(@יוני,@20260709) and not מועד_אחרון_לתלוש(@יוני,@20260710)
+define case2()
+  under "Written delivery after the ninth day (2)" if נותר_למסור(@יוני,@דן,@20260630) and נותר_למסור(@יוני,@דן,@20260705) and not נותר_למסור(@יוני,@דן,@20260710)
+define case3()
+  under "Written delivery after the ninth day (3)" if אחריות_קפידה(@יוני) and not אחריות_קפידה(@יולי)

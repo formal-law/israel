@@ -1,0 +1,8 @@
+define case1()
+  under "Deductions paid to different recipients, one a day late" if רבע_מותר(@שכרון,@חוב) and not רבע_מותר(@שכרון,@אחר)
+define case2()
+  under "Deductions paid to different recipients, one a day late (2)" if להעביר(@שכרון,@מס,@אוצר,@20260131) and להעביר(@שכרון,@מס,@אוצר,@20260210) and להעביר(@שכרון,@מס,@אוצר,@20260312) and not להעביר(@שכרון,@מס,@אוצר,@20260313)
+define case3()
+  under "Deductions paid to different recipients, one a day late (3)" if אי_העברה(@שכרון,@מס,@אוצר) and not אי_העברה(@שכרון,@ביטוח,@מוסד)
+define case4()
+  under "Deductions paid to different recipients, one a day late (4)" if תביעה_ישירה(@שכרון,@אוצר) and not להעביר(@שכרון,@מס,@מוסד,@20260210)

@@ -1,0 +1,6 @@
+define case1()
+  under "Two wage claims and a later published deadline" if אחריות_חדש(@יוני,@ישן,@חדש,@20260701) and not אחריות_חדש(@יוני,@ישן,@חדש,@20260630)
+define case2()
+  under "Two wage claims and a later published deadline (2)" if אחריות_חדש(@מאי,@ישן,@חדש,@20261015) and not אחריות_חדש(@מאי,@ישן,@חדש,@20261016)
+define case3()
+  under "Two wage claims and a later published deadline (3)" if אחריות_חדש(@יוני,@ישן,@חדש,@20261016)
