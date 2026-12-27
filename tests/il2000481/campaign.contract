@@ -1,0 +1,6 @@
+define case1()
+  under "The 2017 campaign duty attaches to an individual and a particular campaign" if not (חובה_להעניק_אות_מערכה(@גל,@א,@2017032799))
+define case2()
+  under "The 2017 campaign duty attaches to an individual and a particular campaign (2)" if חובה_להעניק_אות_מערכה(@גל,@א,@2017032800) and חובה_להעניק_אות_מערכה(@גל,@א,@2017032900)
+define case3()
+  under "The 2017 campaign duty attaches to an individual and a particular campaign (3)" if not (חובה_להעניק_אות_מערכה(@גל,@א,@2017032901))

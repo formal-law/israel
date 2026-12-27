@@ -1,0 +1,8 @@
+define case1()
+  under "Camera compliance becomes a licensing condition after the interim period" if תנאי_רישוי(@אתר,@2020083100) and not תנאי_רישוי(@אתר,@2020090100)
+define case2()
+  under "Camera compliance becomes a licensing condition after the interim period (2)" if איסור_פתיחה_וניהול(@גל,@אתר,@2020083100) and איסור_פתיחה_וניהול(@גל,@אתר,@2020090100)
+define case3()
+  under "A decision after the year ends the interim authority without curing delay" if המשך_פעילות_וחובת_הכרעה(@אתר,@בקשה,@2001101000) and המשך_פעילות_וחובת_הכרעה(@אתר,@בקשה,@2002041100)
+define case4()
+  under "A decision after the year ends the interim authority without curing delay (2)" if איחור_השרים(@אתר,@בקשה,@2002041200) and not המשך_פעילות_וחובת_הכרעה(@אתר,@בקשה,@2002041200)

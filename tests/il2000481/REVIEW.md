@@ -1,6 +1,14 @@
-https://he.wikisource.org/w/index.php?oldid=2935332 (CC BY-SA 4.0)
+# Police and Prison Service Decorations
 
-https://fs.knesset.gov.il/20/law/20_lsr_382384.pdf
+First approximation with author checks only. No lawyer has reviewed it. At `1a55bdb5`, refrigerator safety suggested separating eligibility, receipt and wearing. Military rescue suggested checking who did which act and who may award it.
 
-Section 9 of the Recognition of Civilians in Israel’s Campaigns Law, effective on publication 28 March 2017. Section 10 separately amends the Fire and Rescue Authority Law to apply 11a to authority employees. Conditions approved by government and campaign designations under the military decorations law are external. Radio and camera laws in the same group do not establish eligibility.
-Section 9 is already included in the full gazette message at 2017-03-28-2617-0512. The shared event preserves its original spelling.
+[Consolidation](https://he.wikisource.org/w/index.php?oldid=2935332), CC BY-SA 4.0. Use publication on 12 March 1972 as commencement. [Recognition of Civilians in Israel's Campaigns Law](https://fs.knesset.gov.il/20/law/20_lsr_382384.pdf) §9 appears in the shared gazette message of 28 March 2017 with the original spelling. Section 10 concerns Fire and Rescue employees under a separate law. The radio and camera laws in that group supply no eligibility here. Earlier amendments in 1974, 1998 and 2010 are unresolved. The draft assumes the consolidated general rules when assessing later awards.
+
+- §§1–8, 13, 21–22 distinguish officers and units, service, civilian assistance and the awarding office. Use the statutory service classifications at the act, including designated conscripts and temporary prison officers. Supply qualitative judgments, proper recommendations and any military award for that same act. A qualifying act permits an award. The competent authority decides finally. Former §7A supplies no current route.
+- §§9–11A check [repeat acts](il2000481.facts) and [campaign duty](campaign.facts). Use separate identifiers for acts and campaigns, complete events and YYYYMMDDnn in within-day order. A later act may support a clasp with the same legal effect. A separate campaign duty persists until fulfilled. Supply the statutory military designation and government-approved conditions. [Custody](custody.facts) uses the complete family list at award, rank from spouse through sibling, oldest within rank, and one operative special direction.
+- §§12–16, 19–20, 23 distinguish standing orders, the common uniformed design, ministerial regulations, wearing restrictions, exemption from attachment and bankruptcy, and preserved commendations. Actual loss of wearing rights needs the recorded findings.
+- §§17–18 separate [licensed activities](licence.facts), absolute restrictions, revocation by conviction and false information. Supply the item, actual grant, conviction and license histories. Penalties use the statutory alternatives in months and lire. The remaining offense classifications, including improper wearing and contempt, are external. The model makes no sentencing decision.
+
+## Questions for review
+
+**§22.** A civilian assists a lawful arrest in 1970. The text expressly reaches earlier service by individual police and prison officers. The draft leaves extension to civilians and units open. A reading limited to those two named classes would exclude the civilian. The same issue arises with retrospective recognition under other laws.

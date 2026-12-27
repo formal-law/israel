@@ -1,5 +1,16 @@
-Consolidated text, CC BY-SA 4.0: https://he.wikisource.org/w/index.php?oldid=2934194
+# Rehabilitative day centres
 
-Gazette: https://fs.knesset.gov.il/20/law/20_lsr_528209.pdf
+First approximation with author checks only. The refrigerator safety example informed matching a document to a seizure. Military rescue informed the separation of earlier diagnosis from current eligibility. Both examples at 1a55bdb5 had two clean model readings. No lawyer reviewed these readings.
 
-Sections 13 and 14(a) apply. The camera-law licensing condition commences 1 September 2020. Related il2000498 and il2001169 provide different home/day-centre and at-risk regimes. The DQ input is the weighted five-domain result; ministerial determinations and external coverage remain open.
+[Consolidation](https://he.wikisource.org/w/index.php?oldid=2934194) CC BY-SA 4.0. [Camera amendment §§13, 14(a)](https://fs.knesset.gov.il/20/law/20_lsr_528209.pdf). Compare il2000498 and il2001169 for the different centre and at-risk regimes.
+
+* §§1–3, 6A–6B and schedule. Give age in completed months, current need and benefit or specified professional findings. A recognized institute's multidisciplinary decision follows full assessment. Supply the weighted score across motor, language, cognitive, social and emotional-adaptive domains. The same school-year extension applies to both routes. Give complete eligible and qualifying branch headcounts. Distance is from the parent centre. Supply each recognition, publication and withdrawal.
+* §§3–6. Entitlement precedes placement. Give a single placement per child and centre, complete plans following consultation, and separate service occurrences. Insurance funding follows registration at service. The state residual subtracts direct fund and maintenance shares. Ministerial rates and actual service adequacy remain external.
+* §§7–9A. Licence prerequisites include camera compliance from 1 September 2020. Earlier commencement of the epinephrine condition after publication needs evidence. Supply live joint licences, each additional condition and any ministerial variation in force. The conditions test alone does not issue a licence. Inspectors' powers, medical review, document custody and notice to the supervisor in an ordinary centre are separate. Use one identifier per seizure and finding.
+* §§10–13A. Give a lawful correction demand and its deadline, hearing opportunity, appeal notice per person and current court stays. The order-content check identifies topics without assessing actual transfer or payment. Modelled general regulation and fee approval, basket costs, fund consultation, secrecy and schedule changes. External procedures, staff standards and incorporated-law classifications need evidence.
+* §§14–15. Use YYYYMMDD with two ordering digits. Assume the day after a year from 9 April 2000, with inclusive calendar anniversaries for application and decision. Elapsed days exclude the triggering day. Give complete event histories. The transition is separate from later consolidated eligibility, whose earlier formulations are not reconstructed.
+
+## Questions for review
+
+* §§2 and 6B. A child qualified at twelve months and turns three during school. The draft accepts the earlier diagnosis with current need. A requirement to reassess would change child.facts. Check recognition rules for expiry, relevant across disability regimes.
+* §10(d). Immediate danger before any correction demand could permit immediate closure. The draft treats danger as an exception to the hearing alone because the clause follows that requirement. Check whether it also displaces the substantive prerequisites. This matters for emergency closure powers.

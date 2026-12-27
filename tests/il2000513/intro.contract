@@ -1,0 +1,6 @@
+define case1()
+  under "Bottom depth and one instructor per novice" if מרכז_רשאי_לערוך_היכרות(@חוף,@רדוד) and not הדרכה_כדין(@דן,@רדוד)
+define case2()
+  under "Bottom depth and one instructor per novice (2)" if היכרות_מצד_הצולל(@עמוק) and not מרכז_רשאי_לערוך_היכרות(@חוף,@עמוק)
+define case3()
+  under "Bottom depth and one instructor per novice (3)" if not (מרכז_רשאי_לערוך_היכרות(@חוף,@יחד) or סמכות_השר_להסדר_בריכה(@חוף))

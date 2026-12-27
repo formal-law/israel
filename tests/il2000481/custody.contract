@@ -1,0 +1,6 @@
+define case1()
+  under "A civilian award for lawful assistance. Family priority yields to a special direction" if אפשר_להעניק_עיטור(@מפכל,@טל,@סיוע,@אומץ,@2019010101) and not אפשר_להעניק_עיטור(@נציב,@טל,@סיוע,@אומץ,@2019010101)
+define case2()
+  under "A civilian award for lawful assistance. Family priority yields to a special direction (2)" if ניתן_למסור_למשמורת(@טל,@סיוע,@אומץ,@דן,@2019010102) and not ניתן_למסור_למשמורת(@טל,@סיוע,@אומץ,@גל,@2019010102)
+define case3()
+  under "A civilian award for lawful assistance. Family priority yields to a special direction (3)" if ניתן_למסור_למשמורת(@טל,@סיוע,@אומץ,@רות,@2019010103) and not ניתן_למסור_למשמורת(@טל,@סיוע,@אומץ,@דן,@2019010103)

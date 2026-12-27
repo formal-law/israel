@@ -1,0 +1,8 @@
+define case1()
+  under "A recognized certificate and a single qualified companion" if צלילה_רגילה(@תקין) and מוסמך_כדין(@תקין,@ילד)
+define case2()
+  under "A recognized certificate and a single qualified companion (2)" if not (צלילה_רגילה(@פיצול) or צלילה_רגילה(@צעיר) or ליווי_מספיק(@פיצול))
+define case3()
+  under "A recognized certificate and a single qualified companion (3)" if צלילה_רגילה(@בוגר) and not צלילה_רגילה(@עמוק) and not צלילה_רגילה(@קטן)
+define case4()
+  under "A recognized certificate and a single qualified companion (4)" if across some record (צלילה_רגילה(@ספק)) and across some record (not (צלילה_רגילה(@ספק)))
