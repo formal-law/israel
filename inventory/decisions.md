@@ -116,6 +116,7 @@ including where they differ from a provisional recommendation. These are languag
 | Who qualifies and who must provide the service | [Families and education](questions/education.md) |
 | Dates of delivery, permits and performance | [Transport and transactions](questions/vehicles.md) |
 | Individual rights and public charges | [Rights and revenue](questions/charges.md) |
+| Continuing powers, prior acts and procedural duties | [Courts and public service](questions/duties.md) |
 
 ## Three comparisons with the preceding rules
 
