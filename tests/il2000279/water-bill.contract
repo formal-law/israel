@@ -1,0 +1,8 @@
+define case1()
+  under "The earlier of the billed date and ninety days governs. Part payment is split proportionally" if היטל_בפיגור(@ה1,@20100402) and not היטל_בפיגור(@ה1,@20100401)
+define case2()
+  under "The earlier of the billed date and ninety days governs. Part payment is split proportionally (2)" if נזקף_להיטל(@ה1,@50) and נזקף_להיטל(@ה2,@100)
+define case3()
+  under "The earlier of the billed date and ninety days governs. Part payment is split proportionally (3)" if חייב_לשלם_לספק(@כהן,@ה1) and not חייב_לשלם_לספק(@לוי,@ה2)
+define case4()
+  under "The earlier of the billed date and ninety days governs. Part payment is split proportionally (4)" if חסר_בהודעת_חיוב(@ה1,@סכום_ההיטל)

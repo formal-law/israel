@@ -1,0 +1,3 @@
+book il2000279.units/001-005-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000279.units/001-005.law lexicon ../../../hereby/lexicons/he.txt
+record mining-site.law lexicon ../../../hereby/lexicons/he.txt

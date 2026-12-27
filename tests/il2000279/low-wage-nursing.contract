@@ -1,0 +1,8 @@
+define case1()
+  under "The daily grant is the lower amount. The nursing supplement needs no foreign worker" if מענק_ליום(@גיל,@5000) and ימים_למענק(@גיל,@100)
+define case2()
+  under "The daily grant is the lower amount. The nursing supplement needs no foreign worker (2)" if תוספת_סיעוד(@סבא,@20091101,@3620) and not תוספת_סיעוד(@סבתא,@20091101,@3620)
+define case3()
+  under "Two months before a bar examination" if אינו_מובטל_בשל_בחינה(@נוי,@20100915) and not אינו_מובטל_בשל_בחינה(@נוי,@20100914)
+define case4()
+  under "Two months before a bar examination (2)" if not (אינו_מובטל_בשל_בחינה(@נוי,@20101116))

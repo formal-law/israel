@@ -1,0 +1,8 @@
+define case1()
+  under "The rate follows the month for which the benefit is paid" if קצבה_מחושבת(@ק1,@1388) and קצבה_מחושבת(@ק2,@1416)
+define case2()
+  under "The rate follows the month for which the benefit is paid (2)" if הוראת_139_חלה(@בחינה_מקצועית,@20110101) and not הוראת_139_חלה(@לוח_י,@20110101)
+define case3()
+  under "Income supplement changes on the seventieth birthday and with each temporary year" if שיעור_השלמת_הכנסה(@סבתא,@20091201,@1,@2940) and שיעור_השלמת_הכנסה(@סבתא,@20100201,@1,@3070)
+define case4()
+  under "Income supplement changes on the seventieth birthday and with each temporary year (2)" if not (שיעור_השלמת_הכנסה(@סבתא,@20110101,@1,@3030))

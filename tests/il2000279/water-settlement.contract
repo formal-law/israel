@@ -1,0 +1,4 @@
+define case1()
+  under "A declared town adds by person. A settlement without meters pays the fixed product" if סף_כולל(@ינו,@3000) and not חייב_בהיטל(@כהן,@ינו)
+define case2()
+  under "A declared town adds by person. A settlement without meters pays the fixed product (2)" if היטל_חודשי(@פבר,@1100000) and not חייב_בהיטל(@מושב,@דצמ)

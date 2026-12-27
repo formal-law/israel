@@ -1,0 +1,8 @@
+define case1()
+  under "Money moves only between the two years of one budget, and posts do not move" if חריגה_מן_התקציב(@רווחה,@2010) and not חריגה_מן_התקציב(@חינוך,@2010)
+define case2()
+  under "Money moves only between the two years of one budget, and posts do not move (2)" if not (שימוש_בעודף(@חינוך,@2015,@2016,@עודף_מיוחד_סעיף_14))
+define case3()
+  under "Money moves only between the two years of one budget, and posts do not move (3)" if דיווח_תקציבי_באיחור(@דיווח_החשב_הכללי_2016,@20160216) and not דיווח_תקציבי_באיחור(@דיווח_החשב_הכללי_2016,@20160215)
+define case4()
+  under "Money moves only between the two years of one budget, and posts do not move (4)" if תקרת_גירעון(@2010,@550)

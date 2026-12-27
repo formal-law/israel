@@ -1,0 +1,4 @@
+define case1()
+  under "Appointed councils and arms factories. Only appointments after 15 July 2009 are held to three years" if כהונה_ממונה_קצרה_מדי(@ערד) and not כהונה_ממונה_קצרה_מדי(@צפת) and not כהונה_ממונה_קצרה_מדי(@מיתר)
+define case2()
+  under "Appointed councils and arms factories. Only appointments after 15 July 2009 are held to three years (2)" if מדרגת_מפעל_נשק(@מגן,@מדרגה_גבוהה) and not מדרגת_מפעל_נשק(@חץ,@מדרגה_גבוהה)

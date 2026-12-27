@@ -1,0 +1,2 @@
+define case1()
+  under "The payments must not fall below the base average in any of the four years" if דיבידנד_מוטב(@ד1) and not דיבידנד_מוטב(@ד2) and not דיבידנד_מוטב(@ד3)

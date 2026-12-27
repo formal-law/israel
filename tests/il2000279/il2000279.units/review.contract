@@ -1,6 +1,0 @@
-define JoinDecision()
-  under "JoinDecision" if משולב_ביקורת(@עיצום_פלג,@עיצום_דוחא)
-define JoinParty()
-  under "JoinParty" if not משולב_ביקורת(@עיצום_מעיין,@עיצום_דוחא)
-define JoinAction()
-  under "JoinAction" if not משולב_ביקורת(@עיצום_פלג,@עיצום_דוחב)

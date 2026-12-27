@@ -1,0 +1,6 @@
+define case1()
+  under "Schedule 17 fixes the kind of data, and need remains an open finding" if רשות_המסים_תמסור(@ב1,@עבודה_2_2) and not רשות_המסים_תמסור(@ב1,@דלא_ניידי)
+define case2()
+  under "Schedule 17 fixes the kind of data, and need remains an open finding (2)" if across some record (רשות_המסים_תמסור(@ב2,@דלא_ניידי)) and across some record (not (רשות_המסים_תמסור(@ב2,@דלא_ניידי)))
+define case3()
+  under "Schedule 17 fixes the kind of data, and need remains an open finding (3)" if not (מידע_בגדר_הסמכות(@ב3,@הכנסות_שדווחו))

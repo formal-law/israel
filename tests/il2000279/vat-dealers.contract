@@ -1,0 +1,4 @@
+define case1()
+  under "A dealer registered during 2012 reports only from the month in which turnover passes the threshold" if דוח_נוסף_של_חייב(@נ5) and not דוח_נוסף_של_חייב(@נ4)
+define case2()
+  under "Twenty-five days only for odd months of a small dealer" if דוח_תקופתי_מפורט_באיחור(@ינו,@20140226) and not דוח_תקופתי_מפורט_באיחור(@ינו,@20140225) and דוח_תקופתי_מפורט_באיחור(@פבר,@20140316) and not דוח_תקופתי_מפורט_באיחור(@פבר,@20140315)

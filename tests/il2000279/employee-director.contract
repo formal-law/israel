@@ -1,0 +1,6 @@
+define case1()
+  under "Earlier events count from 1 September 2009. A request for more information moves the 30 days" if איחור_בהבאה_לוועדה(@אורן,@20091101) and not איחור_בהבאה_לוועדה(@אורן,@20091031)
+define case2()
+  under "Earlier events count from 1 September 2009. A request for more information moves the 30 days (2)" if איחור_בהחלטת_השרים(@מיכל,@20091112) and not איחור_בהחלטת_השרים(@מיכל,@20091111)
+define case3()
+  under "Earlier events count from 1 September 2009. A request for more information moves the 30 days (3)" if תקרת_דין_קדימה(@צו2,@21000) and not תקרת_דין_קדימה(@צו1,@21000)

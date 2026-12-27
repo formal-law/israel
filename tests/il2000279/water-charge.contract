@@ -1,0 +1,8 @@
+define case1()
+  under "The threshold follows the period, the household and proven entitlement" if היטל_חודשי(@ספט,@11600) and סף_כולל(@ספט,@2020)
+define case2()
+  under "The threshold follows the period, the household and proven entitlement (2)" if היטל_חודשי(@ינו,@20000)
+define case3()
+  under "The threshold follows the period, the household and proven entitlement (3)" if סף_כולל(@פבר,@3500) and היטל_חודשי(@פבר,@2000)
+define case4()
+  under "The threshold follows the period, the household and proven entitlement (4)" if חייב_בהיטל(@כהן,@ספט) and not חייב_בהיטל(@לוי,@ספט)

@@ -1,0 +1,6 @@
+define case1()
+  under "Both conditions in 2010, either in 2011. Late extra reports are an offence only from 2011" if חייב_בדוח_נוסף(@אלף,@2011) and not חייב_בדוח_נוסף(@אלף,@2010)
+define case2()
+  under "Both conditions in 2010, either in 2011. Late extra reports are an offence only from 2011 (2)" if יסודות_עבירת_דוח(@נ1,@20110303) and not יסודות_עבירת_דוח(@נ1,@20110302)
+define case3()
+  under "A small invoice may be left out of the detail only from 2012" if חסר_פירוט(@חש1) and not חסר_פירוט(@חש2) and עבירת_פירוט_קבועה(@חש3)

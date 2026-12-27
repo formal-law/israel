@@ -1,0 +1,4 @@
+define case1()
+  under "Non-profit thresholds by year, and data kept while an investigation is open" if חייב_בדוח_מיוחד(@עמותה,@20110201) and not חייב_בדוח_מיוחד(@עמותה,@20110301) and not חייב_בדוח_מיוחד(@עמותה,@20100701) and not חייב_בדוח_מיוחד(@עמותה,@20120201)
+define case2()
+  under "Non-profit thresholds by year, and data kept while an investigation is open (2)" if חובה_למחוק_מידע(@ד1,@20160216) and not חובה_למחוק_מידע(@ד1,@20160215) and not חובה_למחוק_מידע(@ד2,@20160216)

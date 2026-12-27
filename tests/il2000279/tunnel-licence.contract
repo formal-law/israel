@@ -1,0 +1,4 @@
+define case1()
+  under "Five unpaid accounts of one debtor above 1,000 shekels, with both notices ninety days ahead" if לא_יחודש_רישיון(@אדום,@20110601) and not לא_יחודש_רישיון(@כחול,@20110601)
+define case2()
+  under "Five unpaid accounts of one debtor above 1,000 shekels, with both notices ninety days ahead (2)" if חמישה_חשבונות(@אורי,@20110601) and not לא_תירשם_העברת_בעלות(@אדום,@20110601)

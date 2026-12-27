@@ -1,0 +1,8 @@
+define case1()
+  under "Thirty-seven weekly hours with a seven-hour day suffice only in the Ofek programme, not in a kindergarten" if מבנה_שבוע_אופק_חדש(@אלון) and עומד_במינימום_השבועי(@אלון) and not עומד_במינימום_השבועי(@גן)
+define case2()
+  under "Thirty-seven weekly hours with a seven-hour day suffice only in the Ofek programme, not in a kindergarten (2)" if זכאי_לארוחה_ביום(@נוי,@אלון,@ראשון) and not זכאי_לארוחה_ביום(@נוי,@אלון,@שלישי)
+define case3()
+  under "Thirty-seven weekly hours with a seven-hour day suffice only in the Ofek programme, not in a kindergarten (3)" if across some record (זכאי_לארוחה_ביום(@גיא,@אלון,@ראשון)) and across some record (not (זכאי_לארוחה_ביום(@גיא,@אלון,@ראשון)))
+define case4()
+  under "Thirty-seven weekly hours with a seven-hour day suffice only in the Ofek programme, not in a kindergarten (4)" if החלת_לימוד_חובה(@5772,@15,@35)

@@ -1,0 +1,8 @@
+define case1()
+  under "The special period grows by the business days. The opening is complete only with both steps" if מועד_פתיחת_העסק(@רן,@20091011) and not מועד_פתיחת_העסק(@רן,@20091001)
+define case2()
+  under "The special period grows by the business days. The opening is complete only with both steps (2)" if זכאי_לדמי_אבטלה_אחרי_עסק(@רן,@20100831) and not זכאי_לדמי_אבטלה_אחרי_עסק(@רן,@20100901)
+define case3()
+  under "Three months abroad for a departure from August 2009, six for an earlier one" if שוהה_מעבר_לתקופה(@אילה,@קצבת_ילדים,@20091102) and not שוהה_מעבר_לתקופה(@אילה,@קצבת_ילדים,@20091101)
+define case4()
+  under "Three months abroad for a departure from August 2009, six for an earlier one (2)" if not (שוהה_מעבר_לתקופה(@ברק,@קצבת_ילדים,@20091102))

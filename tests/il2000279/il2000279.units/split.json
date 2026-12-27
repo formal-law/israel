@@ -1,208 +1,221 @@
 {
-  "parts": [
-    "001-005",
-    "006-007",
-    "008-022",
-    "023-030",
-    "031-032",
-    "033-041",
-    "042-055",
-    "056-058",
-    "059-060",
-    "061-070",
-    "071-079",
-    "080-084",
-    "085-095",
-    "096-110",
-    "111-124",
-    "125-138",
-    "139a",
-    "139b",
-    "140-149",
-    "150-162",
-    "163-170",
-    "171-177",
-    "178-185",
-    "water",
-    "review"
-  ],
-  "assemblies": {
-    "001-005": {
-      "books": [
-        "001-005.law"
-      ],
-      "record": "001-005.cases.law",
-      "contract": "001-005.contract"
-    },
-    "006-007": {
-      "books": [
-        "006-007.law"
-      ],
-      "record": "006-007.cases.law",
-      "contract": "006-007.contract"
-    },
-    "008-022": {
-      "books": [
-        "008-022.law"
-      ],
-      "record": "008-022.cases.law",
-      "contract": "008-022.contract"
-    },
-    "023-030": {
-      "books": [
-        "023-030.law"
-      ],
-      "record": "023-030.cases.law",
-      "contract": "023-030.contract"
-    },
-    "031-032": {
-      "books": [
-        "031-032.law"
-      ],
-      "record": "031-032.cases.law",
-      "contract": "031-032.contract"
-    },
-    "033-041": {
-      "books": [
-        "033-041.law"
-      ],
-      "record": "033-041.cases.law",
-      "contract": "033-041.contract"
-    },
-    "042-055": {
-      "books": [
-        "042-055.law"
-      ],
-      "record": "042-055.cases.law",
-      "contract": "042-055.contract"
-    },
-    "056-058": {
-      "books": [
-        "056-058.law"
-      ],
-      "record": "056-058.cases.law",
-      "contract": "056-058.contract"
-    },
-    "059-060": {
-      "books": [
-        "059-060.law"
-      ],
-      "record": "059-060.cases.law",
-      "contract": "059-060.contract"
-    },
-    "061-070": {
-      "books": [
-        "061-070.law"
-      ],
-      "record": "061-070.cases.law",
-      "contract": "061-070.contract"
-    },
-    "071-079": {
-      "books": [
-        "071-079.law"
-      ],
-      "record": "071-079.cases.law",
-      "contract": "071-079.contract"
-    },
-    "080-084": {
-      "books": [
-        "080-084.law"
-      ],
-      "record": "080-084.cases.law",
-      "contract": "080-084.contract"
-    },
-    "085-095": {
-      "books": [
-        "085-095.law"
-      ],
-      "record": "085-095.cases.law",
-      "contract": "085-095.contract"
-    },
-    "096-110": {
-      "books": [
-        "096-110.law"
-      ],
-      "record": "096-110.cases.law",
-      "contract": "096-110.contract"
-    },
-    "111-124": {
-      "books": [
-        "111-124.law"
-      ],
-      "record": "111-124.cases.law",
-      "contract": "111-124.contract"
-    },
-    "125-138": {
-      "books": [
-        "125-138.law"
-      ],
-      "record": "125-138.cases.law",
-      "contract": "125-138.contract"
-    },
-    "139a": {
-      "books": [
-        "139a.law"
-      ],
-      "record": "139a.cases.law",
-      "contract": "139a.contract"
-    },
-    "139b": {
-      "books": [
-        "139b.law"
-      ],
-      "record": "139b.cases.law",
-      "contract": "139b.contract"
-    },
-    "140-149": {
-      "books": [
-        "140-149.law"
-      ],
-      "record": "140-149.cases.law",
-      "contract": "140-149.contract"
-    },
-    "150-162": {
-      "books": [
-        "150-162.law"
-      ],
-      "record": "150-162.cases.law",
-      "contract": "150-162.contract"
-    },
-    "163-170": {
-      "books": [
-        "163-170.law"
-      ],
-      "record": "163-170.cases.law",
-      "contract": "163-170.contract"
-    },
-    "171-177": {
-      "books": [
-        "171-177.law"
-      ],
-      "record": "171-177.cases.law",
-      "contract": "171-177.contract"
-    },
-    "178-185": {
-      "books": [
-        "178-185.law"
-      ],
-      "record": "178-185.cases.law",
-      "contract": "178-185.contract"
-    },
-    "water": {
-      "books": [
-        "water-deps.law",
-        "water.law"
-      ],
-      "record": "water.cases.law",
-      "contract": "water.contract"
-    },
-    "review": {
-      "books": [
-        "review-deps.law",
-        "review.law"
-      ],
-      "record": "review.cases.law",
-      "contract": "review.contract"
-    }
+ "parts": [
+  "calendar",
+  "001-005",
+  "006-007",
+  "008-022",
+  "023-030",
+  "031-032",
+  "033-041",
+  "042-055",
+  "056-058",
+  "059-060",
+  "061-070",
+  "071-079",
+  "080-084",
+  "085-095",
+  "096-110",
+  "111-124",
+  "125-138",
+  "139a",
+  "139b",
+  "140-149",
+  "150-162",
+  "163-170",
+  "171-177",
+  "178-185"
+ ],
+ "assemblies": {
+  "calendar": {
+   "books": [
+    "calendar.law"
+   ],
+   "record": "calendar.cases.law",
+   "contract": "calendar.contract"
+  },
+  "001-005": {
+   "books": [
+    "001-005-deps.law",
+    "001-005.law"
+   ],
+   "record": "001-005.cases.law",
+   "contract": "001-005.contract"
+  },
+  "006-007": {
+   "books": [
+    "006-007-deps.law",
+    "006-007.law"
+   ],
+   "record": "006-007.cases.law",
+   "contract": "006-007.contract"
+  },
+  "008-022": {
+   "books": [
+    "008-022-deps.law",
+    "008-022.law"
+   ],
+   "record": "008-022.cases.law",
+   "contract": "008-022.contract"
+  },
+  "023-030": {
+   "books": [
+    "023-030-deps.law",
+    "023-030.law"
+   ],
+   "record": "023-030.cases.law",
+   "contract": "023-030.contract"
+  },
+  "031-032": {
+   "books": [
+    "031-032-deps.law",
+    "031-032.law"
+   ],
+   "record": "031-032.cases.law",
+   "contract": "031-032.contract"
+  },
+  "033-041": {
+   "books": [
+    "033-041-deps.law",
+    "033-041.law"
+   ],
+   "record": "033-041.cases.law",
+   "contract": "033-041.contract"
+  },
+  "042-055": {
+   "books": [
+    "042-055-deps.law",
+    "042-055.law"
+   ],
+   "record": "042-055.cases.law",
+   "contract": "042-055.contract"
+  },
+  "056-058": {
+   "books": [
+    "056-058-deps.law",
+    "056-058.law"
+   ],
+   "record": "056-058.cases.law",
+   "contract": "056-058.contract"
+  },
+  "059-060": {
+   "books": [
+    "059-060-deps.law",
+    "059-060.law"
+   ],
+   "record": "059-060.cases.law",
+   "contract": "059-060.contract"
+  },
+  "061-070": {
+   "books": [
+    "061-070-deps.law",
+    "061-070.law"
+   ],
+   "record": "061-070.cases.law",
+   "contract": "061-070.contract"
+  },
+  "071-079": {
+   "books": [
+    "071-079-deps.law",
+    "071-079.law"
+   ],
+   "record": "071-079.cases.law",
+   "contract": "071-079.contract"
+  },
+  "080-084": {
+   "books": [
+    "080-084-deps.law",
+    "080-084.law"
+   ],
+   "record": "080-084.cases.law",
+   "contract": "080-084.contract"
+  },
+  "085-095": {
+   "books": [
+    "085-095-deps.law",
+    "085-095.law"
+   ],
+   "record": "085-095.cases.law",
+   "contract": "085-095.contract"
+  },
+  "096-110": {
+   "books": [
+    "096-110-deps.law",
+    "096-110.law"
+   ],
+   "record": "096-110.cases.law",
+   "contract": "096-110.contract"
+  },
+  "111-124": {
+   "books": [
+    "111-124-deps.law",
+    "111-124.law"
+   ],
+   "record": "111-124.cases.law",
+   "contract": "111-124.contract"
+  },
+  "125-138": {
+   "books": [
+    "125-138-deps.law",
+    "125-138.law"
+   ],
+   "record": "125-138.cases.law",
+   "contract": "125-138.contract"
+  },
+  "139a": {
+   "books": [
+    "139a-deps.law",
+    "139a.law"
+   ],
+   "record": "139a.cases.law",
+   "contract": "139a.contract"
+  },
+  "139b": {
+   "books": [
+    "139b-deps.law",
+    "139b.law"
+   ],
+   "record": "139b.cases.law",
+   "contract": "139b.contract"
+  },
+  "140-149": {
+   "books": [
+    "140-149-deps.law",
+    "140-149.law"
+   ],
+   "record": "140-149.cases.law",
+   "contract": "140-149.contract"
+  },
+  "150-162": {
+   "books": [
+    "150-162-deps.law",
+    "150-162.law"
+   ],
+   "record": "150-162.cases.law",
+   "contract": "150-162.contract"
+  },
+  "163-170": {
+   "books": [
+    "163-170-deps.law",
+    "163-170.law"
+   ],
+   "record": "163-170.cases.law",
+   "contract": "163-170.contract"
+  },
+  "171-177": {
+   "books": [
+    "171-177-deps.law",
+    "171-177.law"
+   ],
+   "record": "171-177.cases.law",
+   "contract": "171-177.contract"
+  },
+  "178-185": {
+   "books": [
+    "178-185-deps.law",
+    "178-185.law"
+   ],
+   "record": "178-185.cases.law",
+   "contract": "178-185.contract"
   }
+ }
 }

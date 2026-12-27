@@ -1,0 +1,8 @@
+define case1()
+  under "No argument in thirty days turns the notice into a demand. A repeat within six months doubles the sum" if דרישת_תשלום_ביום(@ה1,@20100310)
+define case2()
+  under "No argument in thirty days turns the notice into a demand. A repeat within six months doubles the sum (2)" if סכום_עיצום(@ה1,@102000) and סכום_עיצום(@ה2,@200000)
+define case3()
+  under "No argument in thirty days turns the notice into a demand. A repeat within six months doubles the sum (3)" if פיגור_בעיצום(@ה1,@20100410,@גבייה_לפי_פקודת_המסים) and not פיגור_בעיצום(@ה1,@20100409,@גבייה_לפי_פקודת_המסים)
+define case4()
+  under "No argument in thirty days turns the notice into a demand. A repeat within six months doubles the sum (4)" if not (פיגור_בעיצום(@ה1,@20100410,@ריבית_שקלית))

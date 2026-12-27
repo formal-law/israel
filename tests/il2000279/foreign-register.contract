@@ -1,0 +1,8 @@
+define case1()
+  under "Five full years before the application, and a hearing before a discretionary refusal" if חייבת_הלשכה_לרשום(@יוהן,@20100401)
+define case2()
+  under "Five full years before the application, and a hearing before a discretionary refusal (2)" if not (עומד_בתנאי_הרישום(@הנס,@20100401))
+define case3()
+  under "Three-year proof, the last day of the six months and the day after" if חייב_להציג_פרטים(@מרי,@20100901,@20130901) and not חייב_להציג_פרטים(@מרי,@20100901,@20130831)
+define case4()
+  under "Three-year proof, the last day of the six months and the day after (2)" if רשאית_למחוק_בשל_אי_הצגה(@מרי,@20140302) and not רשאית_למחוק_בשל_אי_הצגה(@מרי,@20140301)

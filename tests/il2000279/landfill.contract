@@ -1,0 +1,8 @@
+define case1()
+  under "A quarter of the year's levy is the ceiling for all additional purposes together" if הקצאה_מותרת_מהיטל(@נ1) and הקצאה_מותרת_מהיטל(@נ2)
+define case2()
+  under "A quarter of the year's levy is the ceiling for all additional purposes together (2)" if not (הקצאה_מותרת_מהיטל(@נ3))
+define case3()
+  under "A quarter of the year's levy is the ceiling for all additional purposes together (3)" if not (הקצאה_מותרת_מהיטל(@נ4))
+define case4()
+  under "A quarter of the year's levy is the ceiling for all additional purposes together (4)" if הקצאה_מותרת_מהיטל(@פ2) and מטרה_נוספת_בהיטל(@נ4)

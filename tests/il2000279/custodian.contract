@@ -1,0 +1,6 @@
+define case1()
+  under "Ordinary property moves after fifteen years and a year of search. Land needs thirty-two in the transition" if חייב_להעביר_למדינה(@חיסכון,@20120101) and not חייב_להעביר_למדינה(@חיסכון,@20111231)
+define case2()
+  under "Ordinary property moves after fifteen years and a year of search. Land needs thirty-two in the transition (2)" if חייב_להעביר_למדינה(@מגרש,@20170101) and not חייב_להעביר_למדינה(@מגרש,@20160101)
+define case3()
+  under "Ordinary property moves after fifteen years and a year of search. Land needs thirty-two in the transition (3)" if הזכאי_רשאי_לבחור(@דירה,@תמורת_המכירה,@20120101) and not הזכאי_רשאי_לבחור(@דירה,@הנכס_עצמו,@20120101)

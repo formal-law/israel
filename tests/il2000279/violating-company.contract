@@ -1,0 +1,8 @@
+define case1()
+  under "Thirty clear days after the warning, then registration. Correction calls for deletion" if חובה_לרשום_כמפרה(@א1,@20100304) and not חובה_לרשום_כמפרה(@א1,@20100303)
+define case2()
+  under "Thirty clear days after the warning, then registration. Correction calls for deletion (2)" if across some record (רשאי_לרשום_התראה(@א1,@20100201)) and across some record (not (רשאי_לרשום_התראה(@א1,@20100201)))
+define case3()
+  under "A charge may be refused. A new company only for years from 2009 and only to a controller on both days" if רשאי_הרשם_לסרב(@ש1) and not רשאי_הרשם_לסרב(@ש2) and רשאי_הרשם_לסרב(@ש3)
+define case4()
+  under "A charge may be refused. A new company only for years from 2009 and only to a controller on both days (2)" if רשאי_לסרב_לחברה_חדשה(@ח1) and not רשאי_לסרב_לחברה_חדשה(@ח2) and not רשאי_לסרב_לחברה_חדשה(@ח3)

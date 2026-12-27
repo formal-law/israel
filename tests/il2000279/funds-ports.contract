@@ -1,0 +1,8 @@
+define case1()
+  under "One fund of a kind per manager from 2012, not counting an exempt fund" if ריבוי_קופות_אסור(@אלון,@20120101) and not ריבוי_קופות_אסור(@אלון,@20111231)
+define case2()
+  under "One fund of a kind per manager from 2012, not counting an exempt fund (2)" if not (ריבוי_קופות_אסור(@ברוש,@20120101))
+define case3()
+  under "Before 31 December excludes that day. Until 31 December includes it" if בתוך_מועד_סעיף_64(@20091231) and not מועד_קופת_נמלים(@20091231)
+define case4()
+  under "Before 31 December excludes that day. Until 31 December includes it (2)" if שימוש_מותר_בניכוי(@נ1) and not שימוש_מותר_בניכוי(@נ2)

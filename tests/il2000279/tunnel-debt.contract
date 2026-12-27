@@ -1,0 +1,8 @@
+define case1()
+  under "Registered post is received on day fifteen and appeal lies until day forty-five" if התקבל_חיוב(@ח1,@20110116) and not התקבל_חיוב(@ח1,@20110115)
+define case2()
+  under "Registered post is received on day fifteen and appeal lies until day forty-five (2)" if ערר_במועד(@ח2,@20110302) and not חוב_חלוט(@ח2,@20110402)
+define case3()
+  under "Registered post is received on day fifteen and appeal lies until day forty-five (3)" if not (חוב_חלוט(@ח1,@20110302))
+define case4()
+  under "Registered post is received on day fifteen and appeal lies until day forty-five (4)" if חוב_חלוט(@ח1,@20110402) and not חוב_חלוט_פתוח(@ח1,@20110402)

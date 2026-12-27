@@ -1,0 +1,6 @@
+define case1()
+  under "The reduction needs a warned parent, starts on the first of the next month and ends after the completion notice" if סכום_הפחתה_להורה(@חנה,@20110801,@200) and not סכום_הפחתה_להורה(@חנה,@20110731,@200)
+define case2()
+  under "The reduction needs a warned parent, starts on the first of the next month and ends after the completion notice (2)" if סכום_הפחתה_להורה(@חנה,@20111001,@100) and סכום_הפחתה_להורה(@חנה,@20110930,@200)
+define case3()
+  under "The reduction needs a warned parent, starts on the first of the next month and ends after the completion notice (3)" if not (הופחתה_קצבה_בשל(@ח3,@20110801))

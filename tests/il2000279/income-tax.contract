@@ -1,0 +1,8 @@
+define case1()
+  under "Tax by brackets, in agorot. Unacceptable books remove the reduced brackets" if מס_ליחיד(@אבי,@2010,@2369400) and מס_ליחיד(@בני,@2010,@4509000) and מס_ליחיד(@בני,@2011,@4500000)
+define case2()
+  under "Tax by brackets, in agorot. Unacceptable books remove the reduced brackets (2)" if מענק_עבודה_בשנה(@2010,@2011)
+define case3()
+  under "Significant investment stays open. A 2007 resident must have invested first" if across some record (הארכה_לפי_14ד(@גלית,@10)) and across some record (not (הארכה_לפי_14ד(@גלית,@10)))
+define case4()
+  under "Significant investment stays open. A 2007 resident must have invested first (2)" if not (הארכה_לפי_14ד(@דורון,@10))
