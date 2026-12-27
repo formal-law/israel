@@ -1,0 +1,4 @@
+define case1()
+  under "Electing 400 of 1,000 of exempt income taxed at 25% costs 58, and the designated investment is 12" if מס_על_הנבחרת(@בחירה_א,@58)
+define case2()
+  under "Electing 400 of 1,000 of exempt income taxed at 25% costs 58, and the designated investment is 12 (2)" if השקעה_נדרשת(@בחירה_א,@12)

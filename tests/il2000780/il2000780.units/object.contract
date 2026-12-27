@@ -1,0 +1,4 @@
+define case1()
+  under "An applicant has 60 days to object, and the 61st day is too late" if רשאי_להשיג(@אור,@דחיית_בקשה,@20250302)
+define case2()
+  under "An applicant has 60 days to object, and the 61st day is too late (2)" if not (רשאי_להשיג(@אור,@דחיית_בקשה,@20250303))

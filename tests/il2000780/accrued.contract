@@ -1,0 +1,8 @@
+define case1()
+  under "Electing 400 of 1,000 of exempt income taxed at 25% costs 58, and the designated investment is 12" if מס_על_הנבחרת(@בחירה_א,@58)
+define case2()
+  under "Electing 400 of 1,000 of exempt income taxed at 25% costs 58, and the designated investment is 12 (2)" if השקעה_נדרשת(@בחירה_א,@12)
+define case3()
+  under "What was not invested in five years is added to the tax, and buildings do not count" if מס_נוסף_על_חוסר(@בחירה_א,@7)
+define case4()
+  under "A dividend out of the elected income is taxed at 15%" if מס_דיבידנד_נבחרת(@דיבידנד_א,@150)

@@ -1,0 +1,4 @@
+define case1()
+  under "A cooperative with a wholly state-owned member gets only the share that is not the state's" if חלק_המענק(@אגודה,@70)
+define case2()
+  under "A cooperative with a wholly state-owned member gets only the share that is not the state's (2)" if not (חלק_המענק(@אגודה,@100))

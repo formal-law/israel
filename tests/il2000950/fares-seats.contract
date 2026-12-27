@@ -1,0 +1,6 @@
+define case1()
+  under "Duty soldiers come before the public, then distance, then order of purchase" if קודמת_בתור(@ה4,@ה1)
+define case2()
+  under "Duty soldiers come before the public, then distance, then order of purchase (2)" if קודמת_בתור(@ה2,@ה1) and not קודמת_בתור(@ה1,@ה2)
+define case3()
+  under "Duty soldiers come before the public, then distance, then order of purchase (3)" if קודמת_בתור(@ה1,@ה3)

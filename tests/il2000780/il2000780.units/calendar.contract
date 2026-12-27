@@ -1,0 +1,4 @@
+define calendarMonthEnd()
+  under "One month from 31 January ends on the last day of February" if חלפו_חודשים(@1,@20240131,@20240229) and not חלפו_חודשים(@1,@20240131,@20240201)
+define calendarDays()
+  under "Fifteen and thirty days from 31 January" if חלפו_יותר_מ(@15,@20240131,@20240229) and not חלפו_יותר_מ(@30,@20240131,@20240301)

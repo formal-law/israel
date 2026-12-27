@@ -1,0 +1,203 @@
+{
+  "parts": [
+    "calendar",
+    "core",
+    "licence",
+    "permit",
+    "works",
+    "entry",
+    "urgent",
+    "strength",
+    "force",
+    "officer",
+    "fares",
+    "goods",
+    "national",
+    "opsmanager",
+    "drivers",
+    "land",
+    "supervision",
+    "incidents",
+    "offences",
+    "misc"
+  ],
+  "assemblies": {
+    "calendar": {
+      "books": [
+        "calendar.law"
+      ],
+      "record": "calendar.cases.law",
+      "contract": "calendar.contract"
+    },
+    "core": {
+      "books": [
+        "core-deps.law",
+        "core.law"
+      ],
+      "record": "core.cases.law",
+      "contract": "core.contract"
+    },
+    "licence": {
+      "books": [
+        "calendar.law",
+        "licence-deps.law",
+        "licence.law"
+      ],
+      "record": "licence.cases.law",
+      "contract": "licence.contract"
+    },
+    "permit": {
+      "books": [
+        "calendar.law",
+        "permit-deps.law",
+        "permit.law"
+      ],
+      "record": "permit.cases.law",
+      "contract": "permit.contract"
+    },
+    "works": {
+      "books": [
+        "calendar.law",
+        "works-deps.law",
+        "works.law"
+      ],
+      "record": "works.cases.law",
+      "contract": "works.contract"
+    },
+    "entry": {
+      "books": [
+        "calendar.law",
+        "entry-deps.law",
+        "entry.law"
+      ],
+      "record": "entry.cases.law",
+      "contract": "entry.contract"
+    },
+    "urgent": {
+      "books": [
+        "calendar.law",
+        "urgent-deps.law",
+        "urgent.law"
+      ],
+      "record": "urgent.cases.law",
+      "contract": "urgent.contract"
+    },
+    "strength": {
+      "books": [
+        "calendar.law",
+        "strength-deps.law",
+        "strength.law"
+      ],
+      "record": "strength.cases.law",
+      "contract": "strength.contract"
+    },
+    "force": {
+      "books": [
+        "calendar.law",
+        "force-deps.law",
+        "force.law"
+      ],
+      "record": "force.cases.law",
+      "contract": "force.contract"
+    },
+    "officer": {
+      "books": [
+        "calendar.law",
+        "officer-deps.law",
+        "officer.law"
+      ],
+      "record": "officer.cases.law",
+      "contract": "officer.contract"
+    },
+    "fares": {
+      "books": [
+        "calendar.law",
+        "fares-deps.law",
+        "fares.law"
+      ],
+      "record": "fares.cases.law",
+      "contract": "fares.contract"
+    },
+    "goods": {
+      "books": [
+        "calendar.law",
+        "goods-deps.law",
+        "goods.law"
+      ],
+      "record": "goods.cases.law",
+      "contract": "goods.contract"
+    },
+    "national": {
+      "books": [
+        "calendar.law",
+        "national-deps.law",
+        "national.law"
+      ],
+      "record": "national.cases.law",
+      "contract": "national.contract"
+    },
+    "opsmanager": {
+      "books": [
+        "calendar.law",
+        "opsmanager-deps.law",
+        "opsmanager.law"
+      ],
+      "record": "opsmanager.cases.law",
+      "contract": "opsmanager.contract"
+    },
+    "drivers": {
+      "books": [
+        "calendar.law",
+        "drivers-deps.law",
+        "drivers.law"
+      ],
+      "record": "drivers.cases.law",
+      "contract": "drivers.contract"
+    },
+    "land": {
+      "books": [
+        "calendar.law",
+        "land-deps.law",
+        "land.law"
+      ],
+      "record": "land.cases.law",
+      "contract": "land.contract"
+    },
+    "supervision": {
+      "books": [
+        "calendar.law",
+        "supervision-deps.law",
+        "supervision.law"
+      ],
+      "record": "supervision.cases.law",
+      "contract": "supervision.contract"
+    },
+    "incidents": {
+      "books": [
+        "calendar.law",
+        "incidents-deps.law",
+        "incidents.law"
+      ],
+      "record": "incidents.cases.law",
+      "contract": "incidents.contract"
+    },
+    "offences": {
+      "books": [
+        "calendar.law",
+        "offences-deps.law",
+        "offences.law"
+      ],
+      "record": "offences.cases.law",
+      "contract": "offences.contract"
+    },
+    "misc": {
+      "books": [
+        "calendar.law",
+        "misc-deps.law",
+        "misc.law"
+      ],
+      "record": "misc.cases.law",
+      "contract": "misc.contract"
+    }
+  }
+}

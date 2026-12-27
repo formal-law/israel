@@ -1,0 +1,2 @@
+define case1()
+  under "An unanswered question about the plan's merit leaves the power to approve open" if across some record (רשאית_לאשר(@תכנית_מחסן,@20250601)) and across some record (not (רשאית_לאשר(@תכנית_מחסן,@20250601)))

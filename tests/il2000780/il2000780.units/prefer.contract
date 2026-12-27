@@ -1,0 +1,4 @@
+define case1()
+  under "Preferred income is taxed at 7.5% in area A and 16% elsewhere" if מס_חברות_מועדף(@הכנסה_א,@75)
+define case2()
+  under "Preferred income is taxed at 7.5% in area A and 16% elsewhere (2)" if מס_חברות_מועדף(@הכנסה_ב,@160)

@@ -1,0 +1,4 @@
+define case1()
+  under "Benefits may be held back on notice, but suspension waits 15 days for a cure" if רשאית_לעכב_הטבות(@תכנית_א,@20240102)
+define case2()
+  under "Benefits may be held back on notice, but suspension waits 15 days for a cure (2)" if not (רשאית_להתלות_או_לבטל(@תכנית_א,@20240117))

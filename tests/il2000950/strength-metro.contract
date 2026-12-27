@@ -1,0 +1,8 @@
+define case1()
+  under "In the urgent metro track the hearing is due three days after an objection, or after the fourteen days" if דיון_באיחור(@פ1,@דן,@20240109) and not דיון_באיחור(@פ1,@דן,@20240108)
+define case2()
+  under "In the urgent metro track the hearing is due three days after an objection, or after the fourteen days (2)" if דיון_באיחור(@פ2,@רות,@20240119) and not דיון_באיחור(@פ2,@רות,@20240118)
+define case3()
+  under "In the urgent metro track the hearing is due three days after an objection, or after the fourteen days (3)" if רשאי_לפנות_לוועדה(@פ1,@דן,@20240101)
+define case4()
+  under "In the urgent metro track the hearing is due three days after an objection, or after the fourteen days (4)" if not (רשאי_לפנות_לוועדה(@פ3,@דן,@20240119))

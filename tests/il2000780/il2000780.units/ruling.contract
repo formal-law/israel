@@ -1,0 +1,4 @@
+define case1()
+  under "The tax authority has 90 days for an advance ruling, and silence counts as approval" if not (אושר_התנאי(@בקשה_א,@20240401))
+define case2()
+  under "The tax authority has 90 days for an advance ruling, and silence counts as approval (2)" if אושר_התנאי(@בקשה_א,@20240402)

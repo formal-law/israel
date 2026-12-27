@@ -1,0 +1,4 @@
+book il2000950.units/calendar.law lexicon ../../../hereby/lexicons/he.txt
+book il2000950.units/entry-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000950.units/entry.law lexicon ../../../hereby/lexicons/he.txt
+record entry-consent.law lexicon ../../../hereby/lexicons/he.txt

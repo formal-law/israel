@@ -1,0 +1,8 @@
+define case1()
+  under "A suspension without conditions may last three months to the day" if חריגה_בתקופת_ההתליה(@ר2,@20240115) and not חריגה_בתקופת_ההתליה(@ר1,@20240115)
+define case2()
+  under "A suspension without conditions may last three months to the day (2)" if רישיון_בתוקף(@ר1,@20240415) and not רישיון_בתוקף(@ר2,@20240415)
+define case3()
+  under "A court may add a train disqualification while the road one lasts" if מותר_צעד_בשל_רכב(@ר1,@בית_משפט,@ביטול,@20240415) and not מותר_צעד_בשל_רכב(@ר1,@בית_משפט,@ביטול,@20240416)
+define case4()
+  under "A court may add a train disqualification while the road one lasts (2)" if not (מותר_צעד_בשל_רכב(@ר2,@בית_משפט,@ביטול,@20240415))

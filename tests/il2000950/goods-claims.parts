@@ -1,0 +1,4 @@
+book il2000950.units/calendar.law lexicon ../../../hereby/lexicons/he.txt
+book il2000950.units/goods-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000950.units/goods.law lexicon ../../../hereby/lexicons/he.txt
+record goods-claims.law lexicon ../../../hereby/lexicons/he.txt

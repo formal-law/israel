@@ -1,0 +1,4 @@
+define case1()
+  under "Until the end of 2023 a cluster 5 authority in the Ashkelon district did not bring its industrial zone into area A" if not (באזור_פיתוח(@נגרייה,@פיתוח_א,@20231231))
+define case2()
+  under "Until the end of 2023 a cluster 5 authority in the Ashkelon district did not bring its industrial zone into area A (2)" if באזור_פיתוח(@נגרייה,@פיתוח_א,@20240101)

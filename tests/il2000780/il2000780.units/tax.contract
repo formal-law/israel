@@ -1,0 +1,4 @@
+define case1()
+  under "A company with an area A attraction approved in 2000 is exempt for two years, then pays 25%, and the period ends after seven years" if תקרת_מס_חברות(@הכנסה_א,@0)
+define case2()
+  under "A company with an area A attraction approved in 2000 is exempt for two years, then pays 25%, and the period ends after seven years (2)" if תקרת_מס_חברות(@הכנסה_ב,@250)

@@ -1,0 +1,8 @@
+define case1()
+  under "A stray animal may be sold after ten days by an officer of station-manager rank, unless claimed" if רשאי_למכור_בהמה(@פקח,@פרה,@20240112) and not רשאי_למכור_בהמה(@פקח,@פרה,@20240111)
+define case2()
+  under "A stray animal may be sold after ten days by an officer of station-manager rank, unless claimed (2)" if not (רשאי_למכור_בהמה(@פקח,@סוס,@20240112))
+define case3()
+  under "A stray animal may be sold after ten days by an officer of station-manager rank, unless claimed (3)" if not (רשאי_למכור_בהמה(@מתלמד,@פרה,@20240112))
+define case4()
+  under "A stray animal may be sold after ten days by an officer of station-manager rank, unless claimed (4)" if רשאי_לעכב_בהמה(@מתלמד,@סוס,@20240112)

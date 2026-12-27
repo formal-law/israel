@@ -1,0 +1,140 @@
+{
+  "parts": [
+    "calendar",
+    "gov",
+    "zone",
+    "approve",
+    "object",
+    "grant",
+    "recover",
+    "tax",
+    "benefit",
+    "ruling",
+    "prefer",
+    "tech",
+    "accum",
+    "rental",
+    "repealed"
+  ],
+  "assemblies": {
+    "calendar": {
+      "books": [
+        "calendar.law"
+      ],
+      "record": "calendar.cases.law",
+      "contract": "calendar.contract"
+    },
+    "gov": {
+      "books": [
+        "gov-deps.law",
+        "gov.law"
+      ],
+      "record": "gov.cases.law",
+      "contract": "gov.contract"
+    },
+    "zone": {
+      "books": [
+        "zone-deps.law",
+        "zone.law"
+      ],
+      "record": "zone.cases.law",
+      "contract": "zone.contract"
+    },
+    "approve": {
+      "books": [
+        "approve-deps.law",
+        "approve.law"
+      ],
+      "record": "approve.cases.law",
+      "contract": "approve.contract"
+    },
+    "object": {
+      "books": [
+        "object-deps.law",
+        "object.law"
+      ],
+      "record": "object.cases.law",
+      "contract": "object.contract"
+    },
+    "grant": {
+      "books": [
+        "grant-deps.law",
+        "grant.law"
+      ],
+      "record": "grant.cases.law",
+      "contract": "grant.contract"
+    },
+    "recover": {
+      "books": [
+        "recover-deps.law",
+        "recover.law"
+      ],
+      "record": "recover.cases.law",
+      "contract": "recover.contract"
+    },
+    "tax": {
+      "books": [
+        "tax-deps.law",
+        "tax.law"
+      ],
+      "record": "tax.cases.law",
+      "contract": "tax.contract"
+    },
+    "benefit": {
+      "books": [
+        "benefit-deps.law",
+        "benefit.law"
+      ],
+      "record": "benefit.cases.law",
+      "contract": "benefit.contract"
+    },
+    "ruling": {
+      "books": [
+        "ruling-deps.law",
+        "ruling.law"
+      ],
+      "record": "ruling.cases.law",
+      "contract": "ruling.contract"
+    },
+    "prefer": {
+      "books": [
+        "prefer-deps.law",
+        "prefer.law"
+      ],
+      "record": "prefer.cases.law",
+      "contract": "prefer.contract"
+    },
+    "tech": {
+      "books": [
+        "tech-deps.law",
+        "tech.law"
+      ],
+      "record": "tech.cases.law",
+      "contract": "tech.contract"
+    },
+    "accum": {
+      "books": [
+        "accum-deps.law",
+        "accum.law"
+      ],
+      "record": "accum.cases.law",
+      "contract": "accum.contract"
+    },
+    "rental": {
+      "books": [
+        "rental-deps.law",
+        "rental.law"
+      ],
+      "record": "rental.cases.law",
+      "contract": "rental.contract"
+    },
+    "repealed": {
+      "books": [
+        "repealed-deps.law",
+        "repealed.law"
+      ],
+      "record": "repealed.cases.law",
+      "contract": "repealed.contract"
+    }
+  }
+}

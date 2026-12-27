@@ -1,0 +1,4 @@
+book il2000950.units/calendar.law lexicon ../../../hereby/lexicons/he.txt
+book il2000950.units/drivers-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000950.units/drivers.law lexicon ../../../hereby/lexicons/he.txt
+record drivers-disqualified.law lexicon ../../../hereby/lexicons/he.txt

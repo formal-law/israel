@@ -1,16 +1,49 @@
-First consolidated reading. Expected before drafting
+# Encouragement of Capital Investments Law, 1959
 
-The same grant should change treatment when moved across the qualifying area or time boundary. Another company cannot rely on the first approval. Distinguish cancellation from partial recovery under another enactment and from an indexed grant return.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-[Mirror](https://he.wikisource.org/w/index.php?oldid=2994763), CC BY-SA 4.0. [Official gazette](https://fs.knesset.gov.il/25/law/25_lsr_3568695.pdf) 
-Gazette pages checked: SH 3117, cover, p.142 vote, p.154 §20 and common §§116–117. Adopted 2023-11-13, published 2023-11-19.
-Earlier publication gaps (type, LawID, date) —. No reconstruction of earlier snapshots.
-The printed amendment is No. 77 to the capital investment law. Section 20(1) covers §75(c), (2) §75א, and (3) §75ב(f). The parallel agricultural amendment is outside this title. Common §§116–117 follow the shared SH 3117 transcript. The [commencement order](https://www.gov.il/BlobFolder/legalinfo/standards_law/he/laws_standards-law_law11484.pdf#page=2) postpones the October date to 1 January 2025. The old unpaid demand, original date, actual payment and day of assessment belong to the same debt. For an overdue balance the new three-month count starts on commencement. Old interest on an indexed debt due later joins principal on that date. No numerical accrual engine is assumed.
+## Sources
 
-The pinned text preserves the section sequence, repeal and expiry markers, both schedules, and the temporary 2024–27 Ashkelon provision. Schedule rates are transcribed by zone. Editorial lists of regulations and amendment annotations were omitted. The mirror's apparent impossible civil date in §47(a)(1) is retained as printed there and is not used as a decision boundary. Section 74ב retains the reference as printed without the editorial suggestion to change chapter to part. No independent historical reconstruction of tax rates or ministerial orders, including special tourism areas.
+[Revision 2994763](https://he.wikisource.org/w/index.php?oldid=2994763), CC BY-SA 4.0. [SH 3117](https://fs.knesset.gov.il/25/law/25_lsr_3568695.pdf): p. 142 (vote), p. 154 §20, and the common §§116–117. Passed 13 November 2023, published 19 November 2023. This is amendment No. 77. Its §20 changes §75(ג), §75א and §75ב(ו). The [commencement order](https://www.gov.il/BlobFolder/legalinfo/standards_law/he/laws_standards-law_law11484.pdf#page=2) moved the start of the new interest rules to 1 January 2025.
 
-Scope of this first reading includes administration, objections, qualified programs, investment grants, depreciation, approved, benefited, preferred and technological income, retained earnings elections, rental buildings, transfers, withdrawal, recovery and delegated powers. Each case fixes one fiscal period unless dated. Amounts and shares are statutory inputs in their named units, elapsed periods use completed units, benefit years start at one and dates use YYYYMMDD. Public and private ownership, approvals, company, enterprise, program, property and demand are distinct open evidence. The temporary-area grant question concerns only that ground and its base rate, before capital caps, security and payment. Expiry leaves independent protection under §40ד(c) for an existing enterprise to be checked separately.
+The text keeps the mirror's section sequence, its markers for repealed and expired sections, both schedules and the temporary Ashkelon rule for 2024–2027. Editorial lists of regulations are left out. §47(א)(1) prints the impossible date 31 September 1970, read here as the end of that month. §74ב keeps its reference as printed. This is the only edition here. Earlier wordings, ministerial orders and the list of special tourism areas are unavailable.
 
-Limits include proof of market and employee classifications, alternative investments, old completion windows, specialist extensions, prior orders, accounting allocation and computed monetary totals. Some eligibility clauses take these as structured evidence. Rates represent distinct statutory routes before resolving overlapping claims. Withdrawn provisions supply no new ground on their own. No assumption that absent evidence is false.
+## How to supply records
 
-34 contract checks include missing ownership, a different recipient, preliminary conditions, the same location across both temporary boundaries, the regional council exception, tax review, asset eligibility, notice and repayment. Independent temporary mutations binding ownership to one company, excluding the last day, requiring over 100 dunams or over ten billion, reversing the separate-law exception, excluding commencement and charging delay on day 90 respectively fail NotOwner, End, Start, Group, OtherAct, New and Due.
+* The rules are split into 15 parts under `il2000780.units`. A facts file names the part it uses in its first line.
+* Dates are `YYYYMMDD`. Tax years are plain years. Tax rates are per mille: 75 is 7.5%.
+* Incomes, investments and turnover for the preferred and technology tracks are in millions of shekels. Other amounts are in shekels, or in one unit chosen for the whole record.
+* Acts, approvals, notices, payments and measurements are closed registers. An unlisted event did not happen. Judgments such as merit, knowledge, or contribution to the economy stay open until someone finds them.
+* List every minister's entry into office, and every director's appointment.
+* A result that is an amount appears only if that amount is a value in the record.
+* The minimum investment thresholds are indexed each year (§51ח). Record the three thresholds for the election year. The nominal figures are 300,000, 140 million and 500 million.
+* Give each extension of a plant its own name. The tests of competitiveness and minimum investment then look at the added part.
+* The day an approval took effect is a result of the approval part and an input to the tax part. Copy it, together with the area at that time.
+
+## Reading by section
+
+* **§§1–16ו.** The two administrations are separate. A tie is broken only by the director's own vote. A vote by a non-member is ignored. An appointment is tested on the day it was made.
+* **§§17–24.** The administration may approve a plan. No clause obliges it to. Effect needs an approval, the signed letter and every precondition. An industrial plan must be in area A on the approval day (§18ב). The population threshold for a large market is an input, because its yearly growth is computed outside the law.
+* **§§24א–25א.** The route depends on the body and the subject: objection for the main administration, appeal to the ministers for tourism, district court for a finding of false statements. Eight months of silence accept an objection.
+* **§§40א–40יא, first schedule, §94.** Entitlement, rate, capital cap and payment are separate results. The higher ceiling of up to 30% is reported as a ceiling, not as a rate. The execution windows that closed by 1992 are one open finding.
+* **§40ד, second schedule.** The unemployment test uses the rate recorded for the year asked about. Regional councils are exempt from it. An area removed from the schedule keeps its status for one year.
+* **§§41–50א.** These sections now reach tourism enterprises only. The date of approval selects the rate, and an amendment 17 election overrides it. The foreign share is the lowest right held all year, and votes and board seats drop out only when votes, board and share capital each exceed 50%.
+* **§§51–51ח.** The area is taken in the election year. A year in which a condition fails is lost, but the period keeps running. Distributing exempt profit brings back the tax that was spared. A buy-back and a payment in liquidation count as distributions.
+* **§§51ט–51טו.** Silence after 90 days, or after an extension announced in time, is an approval. A committee without a majority follows its chair.
+* **§§51טז–51כג.** The special rate needs the income thresholds and one investment alternative in the same tax year. Otherwise the ordinary preferred rate applies. A cancellation works from the year after the check.
+* **§§51כד–51לא.** Group income of exactly NIS 10 billion makes the enterprise special, which means 6% in every area. The part of the income that comes from research in Israel is an open finding, since regulations define it.
+* **§52.** The 15% added for a foreign company is a separate result on the income left after company tax.
+* **§§52א–52ו.** The tax and the designated investment are computed exactly from total income, elected income and the spared rate. The 6% floor and its own investment formula replace them when they give more. The publication day of each amending law is an input.
+* **§§53א–53ד1.** Letting periods are measured outside and recorded as years. The four institutional periods must be met in order. An early sale of 50 flats to one buyer preserves the builder's benefit. The exchange rules give the outcome class, while the calculation stays in the Land Taxation Law.
+* **§§72–75ב.** Holding back benefits needs only the prior notice. Suspension or cancellation waits 15 days. The addition after cancellation is the higher of interest and 20%. A partial charge has no such floor. Each open day is assigned to the old or the new interest law, and the interest itself is an input.
+* **Repealed and expired sections.** They support no new claim by themselves. An independent source or a transition rule may.
+
+Left out: the formulas for the inflationary amount in §53א(א)(4), the indexed refund arithmetic of §§47(ב)(2)(ב) and 51ב(ד) beyond the balance carried back, the averaging periods for export income, reporting formats, and cooperation between tax tracks under regulations.
+
+## Questions for review
+
+1. **§47(א)(4)–(5).** Paragraph (4) covers area A approvals up to 31 December 1996 and paragraph (5) those after 1 January 1997. An approval on 1 January 1997 itself fits neither, while §47(א1) and §47(ג)(5) include that day. The rules give it no rate. Should paragraph (5) be read to include it?
+2. **§45(א)(1).** Do the 14 years “from the year in which the approval was given” end 14 years after that year, as written here, or do they include it as the first?
+3. **§51כד(1).** Must research spending exceed NIS 75 million in each of the three years, as written here, or on average, like the 7% test beside it?
+4. **§51א and §51טז.** If a plant's area changes during the period, does the benefited track keep the area of the election year, while the preferred track follows each tax year? For a change within a year, one day in area A is enough here.
+5. **§75(ג).** Is the 20% floor compared with interest and arrears charges added up to the day of payment, or to the day of the demand? The record supplies one figure.

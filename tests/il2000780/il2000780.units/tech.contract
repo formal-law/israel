@@ -1,0 +1,4 @@
+define case1()
+  under "Below NIS 10 billion of group income an area A technology plant pays 7.5%, and from 10 billion it pays 6%" if מס_טכנולוגי(@הכנסה_א,@75)
+define case2()
+  under "Below NIS 10 billion of group income an area A technology plant pays 7.5%, and from 10 billion it pays 6% (2)" if מס_טכנולוגי(@הכנסה_ב,@60)

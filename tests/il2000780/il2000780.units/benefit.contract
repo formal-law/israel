@@ -1,0 +1,4 @@
+define case1()
+  under "A new area A hotel that chose the 11.5% track keeps it for ten years from the first benefit year" if מס_מפעל_מוטב(@נופית,@מלון_א,@2029,@115)
+define case2()
+  under "A new area A hotel that chose the 11.5% track keeps it for ten years from the first benefit year (2)" if not (זכאית_לסימן_ב(@נופית,@מלון_א,@2030))

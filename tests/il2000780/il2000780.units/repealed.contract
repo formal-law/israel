@@ -1,0 +1,4 @@
+define case1()
+  under "A claim resting only on a repealed section fails, unless another source or a transition rule supports it" if אין_יסוד_נוכחי(@החזר_אגרה)
+define case2()
+  under "A claim resting only on a repealed section fails, unless another source or a transition rule supports it (2)" if not (אין_יסוד_נוכחי(@תביעת_עיזבון))

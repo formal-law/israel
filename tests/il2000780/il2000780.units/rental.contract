@@ -1,0 +1,4 @@
+define case1()
+  under "An institutional rental building needs ten flats, or six in the periphery" if בניין_לשכירות_מוסדית(@בית_דרום)
+define case2()
+  under "An institutional rental building needs ten flats, or six in the periphery (2)" if not (בניין_לשכירות_מוסדית(@בית_מרכז))

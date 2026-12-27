@@ -1,0 +1,4 @@
+book il2000950.units/calendar.law lexicon ../../../hereby/lexicons/he.txt
+book il2000950.units/permit-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000950.units/permit.law lexicon ../../../hereby/lexicons/he.txt
+record permit-term.law lexicon ../../../hereby/lexicons/he.txt

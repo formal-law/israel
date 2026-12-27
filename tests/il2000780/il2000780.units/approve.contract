@@ -1,0 +1,4 @@
+define case1()
+  under "A plan takes effect only after administration approval, the director's signed letter and every precondition" if רשאית_לאשר(@תכנית_נמל,@20250601)
+define case2()
+  under "A plan takes effect only after administration approval, the director's signed letter and every precondition (2)" if not (אישור_בתוקף(@תכנית_נמל,@20250610))

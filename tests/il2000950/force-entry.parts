@@ -1,0 +1,4 @@
+book il2000950.units/calendar.law lexicon ../../../hereby/lexicons/he.txt
+book il2000950.units/force-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000950.units/force.law lexicon ../../../hereby/lexicons/he.txt
+record force-entry.law lexicon ../../../hereby/lexicons/he.txt

@@ -1,0 +1,6 @@
+define case1()
+  under "Without an answer the sixty days run from the end of the authority's twenty-one days" if החלטת_שר_באיחור(@ב1,@20240323) and not החלטת_שר_באיחור(@ב1,@20240322)
+define case2()
+  under "Without an answer the sixty days run from the end of the authority's twenty-one days (2)" if החלטת_שר_באיחור(@ב2,@20240312) and not החלטת_שר_באיחור(@ב2,@20240311)
+define case3()
+  under "Without an answer the sixty days run from the end of the authority's twenty-one days (3)" if not (החלטת_שר_באיחור(@ב3,@20240323))

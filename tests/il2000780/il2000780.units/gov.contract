@@ -1,0 +1,4 @@
+define case1()
+  under "The director breaks a tie, and a vote by someone who is not a member does not count" if התקבלה(@הצבעה_א)
+define case2()
+  under "The director breaks a tie, and a vote by someone who is not a member does not count (2)" if not (חבר_בהחלטה(@אורח,@הצבעה_א))

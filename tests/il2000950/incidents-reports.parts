@@ -1,0 +1,4 @@
+book il2000950.units/calendar.law lexicon ../../../hereby/lexicons/he.txt
+book il2000950.units/incidents-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000950.units/incidents.law lexicon ../../../hereby/lexicons/he.txt
+record incidents-reports.law lexicon ../../../hereby/lexicons/he.txt

@@ -1,0 +1,4 @@
+define case1()
+  under "Section 27 on drunkenness covers a local officer, but not one who also holds a local driving licence" if קנס_61א1(@רות,@מ8) and not קנס_61א1(@נועם,@מ7)
+define case2()
+  under "Section 27 on drunkenness covers a local officer, but not one who also holds a local driving licence (2)" if not (קנס_61א1(@דן,@מ9))

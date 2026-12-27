@@ -1,0 +1,4 @@
+book il2000950.units/calendar.law lexicon ../../../hereby/lexicons/he.txt
+book il2000950.units/fares-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000950.units/fares.law lexicon ../../../hereby/lexicons/he.txt
+record fares-charge.law lexicon ../../../hereby/lexicons/he.txt

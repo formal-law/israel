@@ -1,0 +1,4 @@
+define case1()
+  under "Thirty days across a leap day" if חלפו_לפחות(@30,@20240228,@20240329) and not חלפו_יותר_מ(@30,@20240228,@20240329)
+define case2()
+  under "The thirty-first day is beyond thirty" if חלפו_יותר_מ(@30,@20240228,@20240330)

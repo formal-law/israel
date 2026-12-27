@@ -1,0 +1,8 @@
+define case1()
+  under "The 6% minimum applies when the coefficient would give less" if מס_על_הנבחרת(@בחירה_ב,@60)
+define case2()
+  under "The 6% minimum applies when the coefficient would give less (2)" if השקעה_נדרשת(@בחירה_ב,@10)
+define case3()
+  under "An election made more than a year after publication has no effect" if not (בחירה_כדין(@בחירה_ג))
+define case4()
+  under "An election made more than a year after publication has no effect (2)" if not (מס_על_הנבחרת(@בחירה_ג,@58))

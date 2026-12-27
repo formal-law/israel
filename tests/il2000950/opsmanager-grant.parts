@@ -1,0 +1,4 @@
+book il2000950.units/calendar.law lexicon ../../../hereby/lexicons/he.txt
+book il2000950.units/opsmanager-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000950.units/opsmanager.law lexicon ../../../hereby/lexicons/he.txt
+record opsmanager-grant.law lexicon ../../../hereby/lexicons/he.txt
