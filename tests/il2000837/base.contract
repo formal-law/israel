@@ -1,0 +1,6 @@
+define case1()
+  under "Without a council the environment officer is the sanitary authority" if רשות_סניטרית(@רות,@כפר,@20260104)
+define case2()
+  under "Without a council the environment officer is the sanitary authority (2)" if not (רשות_סניטרית(@רות,@עיר,@20260104))
+define case3()
+  under "Without a council the environment officer is the sanitary authority (3)" if רשות_סניטרית(@מועצה,@עיר,@20260104)

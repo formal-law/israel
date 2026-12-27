@@ -1,0 +1,7 @@
+# Written by tools/cases.py from schedule-2024.facts. Change that file.
+סוג אירוע = אין
+סוג קוד_מחלה = 80, 10, 2221, 141, 142
+
+# Diphtheria is an ordinary report except on suspicion
+
+# Only pneumonic plague is notified under the international regulations

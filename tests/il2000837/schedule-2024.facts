@@ -1,0 +1,9 @@
+# slice 2024-09-15-3289-1502.slices.json schedule
+## Diphtheria is an ordinary report except on suspicion
+סוג קוד_מחלה = 80, 10, 2221, 141, 142
+? no: מחויבת_הודעה_מיידית(@80)
+? yes: מחויבת_הודעה_רגילה(@80) and מחויבת_הודעה_בחשד(@80)
+? no: מחלה_בתוספת(@2221)
+## Only pneumonic plague is notified under the international regulations
+? yes: מחויבת_הודעה_בינלאומית(@141)
+? no: מחויבת_הודעה_בינלאומית(@142)

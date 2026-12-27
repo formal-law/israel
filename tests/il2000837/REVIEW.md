@@ -1,53 +1,75 @@
-First reading of [pinned text](https://he.wikisource.org/w/index.php?oldid=3105130), CC BY-SA 4.0. [Gazette](https://fs.knesset.gov.il/25/law/25_lsr_4962463.pdf), enacted 2024-09-09, published 2024-09-15. No linked correction seen.
-Gazette pages checked: [SH3289](https://olaw.org.il/laws/law-3289.pdf) cover and pp1502–1504 rendered and official browser text §§1–3 including consequential §22א. Earlier [2024 revision](https://he.wikisource.org/w/index.php?oldid=2880078) CC BY-SA 4.0 provides then applicable schedule B, also unchanged in [2965891](https://he.wikisource.org/w/index.php?oldid=2965891). §29ג and §65ב1 show enacted wording with respective later applicability. Prior vaccination database superseded, historical scope preserved in rules.
-Earlier publications remain historical gaps. Type 6002 LawID 2001729 dated 1940-12-20, links 47432. Type 6002 LawID 2069294 dated 1941-12-18, links 58166. Type 6002 LawID 2069448 dated 1945-09-04, links 57147. Type 6002 LawID 2069498 dated 1946-06-29, links 58167. Type 6002 LawID 2069569 dated 1947-06-14, links 58168. Type 6002 LawID 2069603 dated 1947-10-18, links 58169. Type 6002 LawID 2001730 dated 1949-02-04, links 47434.
-Expect §65ב1 new reporting only on or after 15 March 2025. Earlier records must transfer securely without criminal consequences. Distinguish manager from clinic, recipient, insurer, person, purpose, exemption, 72 hours, corporate fine and ordinary §71 exclusion. Schedule B ordinary reporting up to 12 hours, immediate on suspicion only for marked rows.
+# Public Health Ordinance, 1940
 
-Assumptions and limits. Enacted-text snapshot. Dates YYYYMMDD. Vaccination dates for reporting and transfer, assessment date for access. A reporting case concerns one required particular, a selected vaccination and provider. Time compliance tests proposed filing, offense tests actual default. Institutional actor includes the clinic manager personally, not every clinic. §29ג privacy definition uses enacted wording (revised reference from 14 August 2025). Treat private cameras subject to interim relief in HCJ 8699/19 noted by mirror to 1 January 2028. Legacy terms subject to statutory transfers and §71 penalty replacement. §65ב(6) says third schedule as printed, fourth labels itself under that subsection and has no surviving item. Hours for death, vaccination and daytime. Specialty counts after proposal, second number for general public hospitals. Gas experience in years in the specified work, place denotes one particular installation. Schedule B table A code ten times printed number plus subrow digit. Collective reports separate. §22א mobility subject to receiving law commencement. Status, technical and other statutory criteria, approvals, delegated orders, exceptional procedures and some long lists remain external evidence. Rules cover principal effects, not every alternative or subordinate enactment.
-28 checks pass. Temporary mutations failed named checks (original | replacement | first failure):
-ת >= 20250315|ת > 20250315|current
-פטור_מנומק_לפרט(א,נ)|פטור_מנומק_לפרט(א,@דן)|exemption
-ז <= 72|ז < 72|hour
-מבוטח(נ,א)|מבוטח(@דן,א)|uninsured
-התקין_או_פיקח(נ,מ)|התקין_או_פיקח(נ,@צפון)|self
-כליה_פועלת(מ)|כליה_פועלת(@דרום)|otherSite
-פ = 141|פ = 142|suspect
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military
+rescue examples at `1a55bdb5` through the author brief.
 
-## 2025-12-07-12112-0312
+## Sources
 
-First reading of [pinned text](https://he.wikisource.org/w/index.php?oldid=3105130), CC BY-SA 4.0. [Gazette](https://fs.knesset.gov.il/25/law/25_lsr_4962463.pdf), enacted 2024-09-09, published 2024-09-15. No linked correction seen.
-Gazette pages checked: [SH3289](https://olaw.org.il/laws/law-3289.pdf) cover and pp1502–1504 rendered and official browser text §§1–3 including consequential §22א. Earlier [2024 revision](https://he.wikisource.org/w/index.php?oldid=2880078) CC BY-SA 4.0 provides then applicable schedule B, also unchanged in [2965891](https://he.wikisource.org/w/index.php?oldid=2965891). §29ג and §65ב1 show enacted wording with respective later applicability. Prior vaccination database superseded, historical scope preserved in rules.
-Earlier publications remain historical gaps. Type 6002 LawID 2001729 dated 1940-12-20, links 47432. Type 6002 LawID 2069294 dated 1941-12-18, links 58166. Type 6002 LawID 2069448 dated 1945-09-04, links 57147. Type 6002 LawID 2069498 dated 1946-06-29, links 58167. Type 6002 LawID 2069569 dated 1947-06-14, links 58168. Type 6002 LawID 2069603 dated 1947-10-18, links 58169. Type 6002 LawID 2001730 dated 1949-02-04, links 47434.
-Expect §65ב1 new reporting only on or after 15 March 2025. Earlier records must transfer securely without criminal consequences. Distinguish manager from clinic, recipient, insurer, person, purpose, exemption, 72 hours, corporate fine and ordinary §71 exclusion. Schedule B ordinary reporting up to 12 hours, immediate on suspicion only for marked rows.
+* Text: [Hebrew Wikisource revision 3105130](https://he.wikisource.org/w/index.php?oldid=3105130), CC BY-SA 4.0. For the
+  first edition's schedule B: [revision 2880078](https://he.wikisource.org/w/index.php?oldid=2880078), unchanged in
+  [2965891](https://he.wikisource.org/w/index.php?oldid=2965891).
+* 2024-09-15: [Gazette](https://fs.knesset.gov.il/25/law/25_lsr_4962463.pdf), enacted 2024-09-09.
+  [SH 3289](https://olaw.org.il/laws/law-3289.pdf) cover and pp. 1502–1504, §§1–3 with the consequential §22א of the
+  medical information mobility law. It adds §65ב1.
+* 2025-12-07: [KT 12112](https://olaw.org.il/takanot/takanot-12112.pdf) pp. 312–318, signed 2025-11-26. It replaces schedule B.
+* 2026-10-20: [KT 12555](https://olaw.org.il/takanot/takanot-12555.pdf) p. 242, signed 2026-10-05. It adds item 22א.
+* No linked correction was seen. §29ג prints the privacy law reference in its enacted wording (revised from 14 August 2025).
+  The mirror notes interim relief on private room cameras in HCJ 8699/19 until 1 January 2028.
+* Earlier publications remain gaps: LawID 2001729 (1940-12-20), 2069294 (1941-12-18), 2069448 (1945-09-04),
+  2069498 (1946-06-29), 2069569 (1947-06-14), 2069603 (1947-10-18), 2001730 (1949-02-04).
 
-Gazette pages checked: [KT12112](https://olaw.org.il/takanot/takanot-12112.pdf) pp312–318 §1 rendered and extracted, signed 2025-11-26, published 2025-12-07. Publication date applies. This version replaces schedule B. Expect A8 immediate, and collective positive influenza admissions through day 14 after or day 3 before.
+## How to supply records
 
-Assumptions and limits. Enacted-text snapshot. Dates YYYYMMDD. Vaccination dates for reporting and transfer, assessment date for access. A reporting case concerns one required particular, a selected vaccination and provider. Time compliance tests proposed filing, offense tests actual default. Institutional actor includes the clinic manager personally, not every clinic. §29ג privacy definition uses enacted wording (revised reference from 14 August 2025). Treat private cameras subject to interim relief in HCJ 8699/19 noted by mirror to 1 January 2028. Legacy terms subject to statutory transfers and §71 penalty replacement. §65ב(6) says third schedule as printed, fourth labels itself under that subsection and has no surviving item. Hours for death, vaccination and daytime. Specialty counts after proposal, second number for general public hospitals. Gas experience in years in the specified work, place denotes one particular installation. Schedule B table A code ten times printed number plus subrow digit. Collective reports separate. §22א mobility subject to receiving law commencement. Status, technical and other statutory criteria, approvals, delegated orders, exceptional procedures and some long lists remain external evidence. Rules cover principal effects, not every alternative or subordinate enactment.
-33 checks pass. Temporary mutations failed named checks (original | replacement | first failure):
-ת >= 20250315|ת > 20250315|current
-פטור_מנומק_לפרט(א,נ)|פטור_מנומק_לפרט(א,@דן)|exemption
-ז <= 72|ז < 72|hour
-מבוטח(נ,א)|מבוטח(@דן,א)|uninsured
-התקין_או_פיקח(נ,מ)|התקין_או_פיקח(נ,@צפון)|self
-כליה_פועלת(מ)|כליה_פועלת(@דרום)|otherSite
-ז <= 14|ז < 14|post
+The rules are divided into 24 parts (`*.units/split.json`). A record starts with `# slice il2000837.slices.json PART`.
+The three editions differ only in the part `schedule`.
 
-## 2026-10-20-12555-0242
+* Days are `YYYYMMDD`. Where hours matter (burial, disease reports, vaccines, the committee's 72 hours, village notices)
+  a moment is a number of minutes from the start of the record, and `יום_הרגע` gives its day.
+* `כיהן` says who held an office on a day. Record it for the day of each act. In the malaria and nuisance chapters “the
+  director” is the person appointed by the environment minister (`מנהל_לעניין_סביבה`, §42א).
+* Acts, notices, orders and appointments are closed registers. Danger, harm, suspicion, quality, malice and similar
+  evaluations are open. Measurements are closed, with an open finding where the text needs a limit and nothing was measured.
+* A disease code is the item number times ten plus the sub-item. Items 22א.1–2 are 2221 and 2222. A heading row is no disease.
+* A nuisance, order, water source, system, amendment and offence each have an identity. One place may have several.
 
-First reading of [pinned text](https://he.wikisource.org/w/index.php?oldid=3105130), CC BY-SA 4.0. [Gazette](https://fs.knesset.gov.il/25/law/25_lsr_4962463.pdf), enacted 2024-09-09, published 2024-09-15. No linked correction seen.
-Gazette pages checked: [SH3289](https://olaw.org.il/laws/law-3289.pdf) cover and pp1502–1504 rendered and official browser text §§1–3 including consequential §22א. Earlier [2024 revision](https://he.wikisource.org/w/index.php?oldid=2880078) CC BY-SA 4.0 provides then applicable schedule B, also unchanged in [2965891](https://he.wikisource.org/w/index.php?oldid=2965891). §29ג and §65ב1 show enacted wording with respective later applicability. Prior vaccination database superseded, historical scope preserved in rules.
-Earlier publications remain historical gaps. Type 6002 LawID 2001729 dated 1940-12-20, links 47432. Type 6002 LawID 2069294 dated 1941-12-18, links 58166. Type 6002 LawID 2069448 dated 1945-09-04, links 57147. Type 6002 LawID 2069498 dated 1946-06-29, links 58167. Type 6002 LawID 2069569 dated 1947-06-14, links 58168. Type 6002 LawID 2069603 dated 1947-10-18, links 58169. Type 6002 LawID 2001730 dated 1949-02-04, links 47434.
-Expect §65ב1 new reporting only on or after 15 March 2025. Earlier records must transfer securely without criminal consequences. Distinguish manager from clinic, recipient, insurer, person, purpose, exemption, 72 hours, corporate fine and ordinary §71 exclusion. Schedule B ordinary reporting up to 12 hours, immediate on suspicion only for marked rows.
+## Reading by section
 
-Gazette pages checked: [KT12555](https://olaw.org.il/takanot/takanot-12555.pdf) pp242 §1 rendered and extracted, signed 2026-10-05, published 2026-10-20. Publication date applies. This version retains KT12112 replacement and adds A 22א. Code 2221 and 2222 for its two subrows. Expect A8 immediate, and collective positive influenza admissions through day 14 after or day 3 before.
+* §§7–8, 10: a licence counts only from a competent doctor, after notice of the cause of death and with no police or
+  unnatural death hold. Three and forty-eight hours are exact. §8(6) counts fourteen days after the day of the licence.
+* §12, schedule B: relatives and then the holder owe notice while those before them have not given it. “At once” stays open
+  for twelve hours, after which delay is certain. Suspicion binds the doctor for marked rows only.
+* §§14–19, 39: refusing entry is an offence only once a warrant was shown to that person. A vaccination exactly three years
+  before the order no longer excuses.
+* §20: measures need a declaration in force on the day of the order. Quarantine and body inspection have their own authority.
+* §§20א–20ח: rules apply only on days within the declaration. The double fine under §20ד(ג)(1) needs the same offence.
+* §§24א–25א: the fifth schedule is given as numbers. An objection does not delay a closure order. The last day is the
+  matching day three months later.
+* §25ב, sixth schedule: qualification, supervision, the July 2024 seniority and the two transition dates are separate routes.
+  The final test is barred only for the same system.
+* §§24ג–24ד: the interval binds only once regulations fix it between four and eight months.
+* §§29ג–29טו: retention is 60 or 45 days unless kept for an inquiry. An exemption counts only if the director personally
+  gave it. The contents of the sign, staff briefing and technical protection are evidence outside the rules.
+* §§53–58, 63: notice to the wrong person does not discharge the authority. An application to cancel an order does not
+  suspend it. §56 records a valid closure order as a fact, tested in the part `nuisance`.
+* §65ב1: reporting covers vaccines given from 15 March 2025, six months after publication. Holders must pass on
+  earlier particulars, but failure is not an offence, so it has no fine rule.
+* §§71–71ד and the sections' own penalties: maximums only. Conversion of pounds and the current Penal Law fine levels are external.
+* Regulation powers (§§3א, 9, 23, 29, 33–36, 42, 52, 62ב, 70, 71ג and others) are one table of authority and required
+  approvals. Contents of regulations and director's procedures are external.
+* Not modelled: details of §20ו reports beyond the dates, §20ז(א)(2)(ב)–(ג) committee and Knesset timetable (its outcome is
+  a fact), §29ח(א) camera quality, §35 institution rules, expenses procedure, §68 post-mortem premises beyond the authority.
 
-Assumptions and limits. Enacted-text snapshot. Dates YYYYMMDD. Vaccination dates for reporting and transfer, assessment date for access. A reporting case concerns one required particular, a selected vaccination and provider. Time compliance tests proposed filing, offense tests actual default. Institutional actor includes the clinic manager personally, not every clinic. §29ג privacy definition uses enacted wording (revised reference from 14 August 2025). Treat private cameras subject to interim relief in HCJ 8699/19 noted by mirror to 1 January 2028. Legacy terms subject to statutory transfers and §71 penalty replacement. §65ב(6) says third schedule as printed, fourth labels itself under that subsection and has no surviving item. Hours for death, vaccination and daytime. Specialty counts after proposal, second number for general public hospitals. Gas experience in years in the specified work, place denotes one particular installation. Schedule B table A code ten times printed number plus subrow digit. Collective reports separate. §22א mobility subject to receiving law commencement. Status, technical and other statutory criteria, approvals, delegated orders, exceptional procedures and some long lists remain external evidence. Rules cover principal effects, not every alternative or subordinate enactment.
-35 checks pass. Temporary mutations failed named checks (original | replacement | first failure):
-ת >= 20250315|ת > 20250315|current
-פטור_מנומק_לפרט(א,נ)|פטור_מנומק_לפרט(א,@דן)|exemption
-ז <= 72|ז < 72|hour
-מבוטח(נ,א)|מבוטח(@דן,א)|uninsured
-התקין_או_פיקח(נ,מ)|התקין_או_פיקח(נ,@צפון)|self
-כליה_פועלת(מ)|כליה_פועלת(@דרום)|otherSite
-ז <= 14|ז < 14|post
-פ = 2221|פ = 2222|added
+## Questions for review
+
+1. §19: a resident knowingly refuses an ordered vaccination against measles. Do the words “against smallpox, cholera or
+   plague” limit both kinds of vaccination or only “another vaccination”? The draft limits both, so there is no offence.
+   Record: `measures.facts`, third situation.
+2. §8(3): a Jew dies on Friday after four and is to be buried Saturday night before eleven. Is the district officer's consent
+   still needed? The draft needs it and stops it at eleven. Record: `burial.facts`, last
+   situation.
+3. §12(1)(א): the head of the family hears at noon and is silent, and a relative reports at one. Is the head still in
+   breach at midnight? The draft keeps the head's own duty open. Record: `disease.facts`, last situation.
+4. §22(4): a child had mumps years ago. Does the duty to show a certificate last for ever, or only three months as for an
+   illness at home? The draft puts no limit on the child's own illness. Record: `exposure.facts`, third situation.
+5. §71א(ב): a person ignores a nuisance notice. Is prison under §71א(א) still possible beside the doubled fine? The draft gives
+   no prison term for that route. `sanctions.facts` tests the fine only.

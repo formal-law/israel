@@ -1,0 +1,8 @@
+# slice il2000837.slices.json calendar
+## Three whole months end on the matching day
+סוג תאריך = 20260110, 20260409, 20260410
+? no: חלפו_חודשים(@3,@20260110,@20260409)
+? yes: חלפו_חודשים(@3,@20260110,@20260410)
+## The ninetieth day still counts
+? yes: חלפו_יותר_מ(@60,@20260110,@20260409)
+? no: חלפו_יותר_מ(@90,@20260110,@20260410)

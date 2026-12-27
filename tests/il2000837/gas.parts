@@ -1,0 +1,3 @@
+book il2000837.units/gas-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000837.units/gas.law lexicon ../../../hereby/lexicons/he.txt
+record gas.law lexicon ../../../hereby/lexicons/he.txt

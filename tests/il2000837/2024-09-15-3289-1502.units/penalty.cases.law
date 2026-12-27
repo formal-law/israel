@@ -1,0 +1,14 @@
+# Written by tools/cases.py from penalty.facts. Change that file.
+סוג חודשי_עונש = 0, 1, 12
+סוג לירות = 5, 0, 6, 25, 20
+
+# Burial breaches allow five pounds or a month but not both
+כן עונש_מוצע(קבורה_ובית_עלמין,5,0)
+כן עונש_מוצע(קבורה_ובית_עלמין,0,1)
+כן עונש_מוצע(קבורה_ובית_עלמין,5,1)
+כן עונש_מוצע(קבורה_ובית_עלמין,6,0)
+
+# Refusing an emergency order may bring both, letting an undisinfected room only a fine
+כן עונש_מוצע(סירוב_להוראת_חירום,25,12)
+כן עונש_מוצע(השכרה_בלי_חיטוי,20,0)
+כן עונש_מוצע(השכרה_בלי_חיטוי,0,1)

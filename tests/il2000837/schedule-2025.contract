@@ -1,0 +1,8 @@
+define case1()
+  under "Diphtheria is immediate and hantavirus is not yet listed" if מחויבת_הודעה_מיידית(@80) and מחויבת_הודעה_בחשד(@80)
+define case2()
+  under "Diphtheria is immediate and hantavirus is not yet listed (2)" if not (מחלה_בתוספת(@2221) or מחלה_בתוספת(@2222))
+define case3()
+  under "Influenza admissions are reported from this edition" if אשפוז_שפעת_לדיווח(@דן,@20260124)
+define case4()
+  under "Influenza admissions are reported from this edition (2)" if not (אשפוז_שפעת_לדיווח(@דן,@20260125))

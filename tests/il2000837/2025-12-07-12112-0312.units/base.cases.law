@@ -1,0 +1,11 @@
+# Written by tools/cases.py from base.facts. Change that file.
+סוג אדם = מועצה, רות
+סוג מקום = כפר, עיר
+סוג רגע = 0
+סוג תאריך = 20260104
+
+# Without a council the environment officer is the sanitary authority
+כן שלטון_במקום(כפר,אין_מועצה,20260104)
+כן שלטון_במקום(עיר,עירייה,20260104)
+כן מועצת_המקום(מועצה,עיר,20260104)
+כן כיהן(רות,ממונה_איכות_סביבה,20260104)

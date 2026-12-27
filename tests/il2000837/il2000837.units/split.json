@@ -1,0 +1,220 @@
+{
+  "parts": [
+    "calendar",
+    "base",
+    "burial",
+    "schedule",
+    "disease",
+    "measures",
+    "emergency",
+    "exposure",
+    "corona",
+    "hospital",
+    "registry",
+    "gas",
+    "payment",
+    "cameras",
+    "malaria",
+    "water",
+    "nuisance",
+    "housing",
+    "powers",
+    "devices",
+    "vaccines",
+    "sanctions",
+    "penalty",
+    "regulations"
+  ],
+  "assemblies": {
+    "calendar": {
+      "books": [
+        "calendar.law"
+      ],
+      "record": "calendar.cases.law",
+      "contract": "calendar.contract"
+    },
+    "base": {
+      "books": [
+        "base-deps.law",
+        "base.law"
+      ],
+      "record": "base.cases.law",
+      "contract": "base.contract"
+    },
+    "burial": {
+      "books": [
+        "burial-deps.law",
+        "burial.law"
+      ],
+      "record": "burial.cases.law",
+      "contract": "burial.contract"
+    },
+    "schedule": {
+      "books": [
+        "schedule-deps.law",
+        "schedule.law"
+      ],
+      "record": "schedule.cases.law",
+      "contract": "schedule.contract"
+    },
+    "disease": {
+      "books": [
+        "disease-deps.law",
+        "disease.law"
+      ],
+      "record": "disease.cases.law",
+      "contract": "disease.contract"
+    },
+    "measures": {
+      "books": [
+        "measures-deps.law",
+        "measures.law"
+      ],
+      "record": "measures.cases.law",
+      "contract": "measures.contract"
+    },
+    "emergency": {
+      "books": [
+        "emergency-deps.law",
+        "emergency.law"
+      ],
+      "record": "emergency.cases.law",
+      "contract": "emergency.contract"
+    },
+    "exposure": {
+      "books": [
+        "exposure-deps.law",
+        "exposure.law"
+      ],
+      "record": "exposure.cases.law",
+      "contract": "exposure.contract"
+    },
+    "corona": {
+      "books": [
+        "corona-deps.law",
+        "corona.law"
+      ],
+      "record": "corona.cases.law",
+      "contract": "corona.contract"
+    },
+    "hospital": {
+      "books": [
+        "hospital-deps.law",
+        "hospital.law"
+      ],
+      "record": "hospital.cases.law",
+      "contract": "hospital.contract"
+    },
+    "registry": {
+      "books": [
+        "registry-deps.law",
+        "registry.law"
+      ],
+      "record": "registry.cases.law",
+      "contract": "registry.contract"
+    },
+    "gas": {
+      "books": [
+        "gas-deps.law",
+        "gas.law"
+      ],
+      "record": "gas.cases.law",
+      "contract": "gas.contract"
+    },
+    "payment": {
+      "books": [
+        "payment-deps.law",
+        "payment.law"
+      ],
+      "record": "payment.cases.law",
+      "contract": "payment.contract"
+    },
+    "cameras": {
+      "books": [
+        "cameras-deps.law",
+        "cameras.law"
+      ],
+      "record": "cameras.cases.law",
+      "contract": "cameras.contract"
+    },
+    "malaria": {
+      "books": [
+        "malaria-deps.law",
+        "malaria.law"
+      ],
+      "record": "malaria.cases.law",
+      "contract": "malaria.contract"
+    },
+    "water": {
+      "books": [
+        "water-deps.law",
+        "water.law"
+      ],
+      "record": "water.cases.law",
+      "contract": "water.contract"
+    },
+    "nuisance": {
+      "books": [
+        "nuisance-deps.law",
+        "nuisance.law"
+      ],
+      "record": "nuisance.cases.law",
+      "contract": "nuisance.contract"
+    },
+    "housing": {
+      "books": [
+        "housing-deps.law",
+        "housing.law"
+      ],
+      "record": "housing.cases.law",
+      "contract": "housing.contract"
+    },
+    "powers": {
+      "books": [
+        "powers-deps.law",
+        "powers.law"
+      ],
+      "record": "powers.cases.law",
+      "contract": "powers.contract"
+    },
+    "devices": {
+      "books": [
+        "devices-deps.law",
+        "devices.law"
+      ],
+      "record": "devices.cases.law",
+      "contract": "devices.contract"
+    },
+    "vaccines": {
+      "books": [
+        "vaccines-deps.law",
+        "vaccines.law"
+      ],
+      "record": "vaccines.cases.law",
+      "contract": "vaccines.contract"
+    },
+    "sanctions": {
+      "books": [
+        "sanctions-deps.law",
+        "sanctions.law"
+      ],
+      "record": "sanctions.cases.law",
+      "contract": "sanctions.contract"
+    },
+    "penalty": {
+      "books": [
+        "penalty.law"
+      ],
+      "record": "penalty.cases.law",
+      "contract": "penalty.contract"
+    },
+    "regulations": {
+      "books": [
+        "regulations-deps.law",
+        "regulations.law"
+      ],
+      "record": "regulations.cases.law",
+      "contract": "regulations.contract"
+    }
+  }
+}

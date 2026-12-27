@@ -1,0 +1,3 @@
+book il2000837.units/exposure-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000837.units/exposure.law lexicon ../../../hereby/lexicons/he.txt
+record exposure.law lexicon ../../../hereby/lexicons/he.txt

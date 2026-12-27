@@ -1,0 +1,3 @@
+book il2000837.units/hospital-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000837.units/hospital.law lexicon ../../../hereby/lexicons/he.txt
+record hospital.law lexicon ../../../hereby/lexicons/he.txt
