@@ -15,7 +15,9 @@
     "geo",
     "last",
     "home",
-    "firm"
+    "firm",
+    "arrears",
+    "contents"
   ],
   "assemblies": {
     "dg01": {
@@ -97,6 +99,7 @@
     },
     "dg12": {
       "books": [
+        "dg12-deps.law",
         "dg12.law"
       ],
       "record": "dg12.cases.law",
@@ -133,6 +136,22 @@
       ],
       "record": "firm.cases.law",
       "contract": "firm.contract"
+    },
+    "arrears": {
+      "books": [
+        "arrears-deps.law",
+        "arrears.law"
+      ],
+      "record": "arrears.cases.law",
+      "contract": "arrears.contract"
+    },
+    "contents": {
+      "books": [
+        "contents-deps.law",
+        "contents.law"
+      ],
+      "record": "contents.cases.law",
+      "contract": "contents.contract"
     }
   }
 }

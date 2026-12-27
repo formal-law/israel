@@ -1,0 +1,8 @@
+define dgContentsArea()
+  under "Area with statutory uplift follows each home" if שומה_שטח_בית(@נחל,@115) and שומה_שטח_בית(@שדה,@138) and not שומה_שטח_בית(@שדה,@115)
+define dgContentsShared()
+  under "Three residents at 115 square metres receive one grant" if תכולה_זכאי_בבית(@דור,@נחל,@17000) and תכולה_זכאי_בבית(@טל,@נחל,@17000) and תכולה_מענק_אחד(@נחל,@17000) and not תכולה_מענק_אחד(@נחל,@22000)
+define dgContentsOther()
+  under "Four residents at 138 square metres" if תכולה_זכאי_בבית(@דפנה,@שדה,@27000) and not תכולה_זכאי_בבית(@דור,@שדה,@27000) and not תכולה_מענק_אחד(@שדה,@21000)
+define dgContentsMove()
+  under "The 48 hour test belongs to the moving grant" if not דיור_מענק_יחיד_הובלה(@דור,@נחל,@3,@14000) and דיור_מענק_יחיד_הובלה(@דפנה,@שדה,@4,@17500)

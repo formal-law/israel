@@ -1,0 +1,12 @@
+# Written by tools/cases.py from unmeasured.facts. Change that file.
+סוג נתק_אדם = איל
+סוג נתק_יום = 20040606
+סוג נתק_עסק = אין
+סוג נתק_שח = 1
+סוג נתק_תביעה = אין
+סוג נתק_תשלום = אין
+סוג עובד_חשבון = אין
+סוג עובד_מדד = 1
+סוג עובד_מספר = 1
+
+# A lone worker with no recorded age or months of work

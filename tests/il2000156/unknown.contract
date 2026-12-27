@@ -1,0 +1,8 @@
+define case1()
+  under "Missing percent and permit length without any other supplied numbers" if across some record (הצמדה(@נחל,@רישוי,@1)) and across some record (not (הצמדה(@נחל,@רישוי,@1)))
+define case2()
+  under "Missing percent and permit length without any other supplied numbers (2)" if across some record (משך_ניהול_מתאים(@עמותה,@תל)) and across some record (not (משך_ניהול_מתאים(@עמותה,@תל)))
+define case3()
+  under "Missing percent and permit length without any other supplied numbers (3)" if across some record (משך_אחזקה_מתאים(@עמותה,@תל)) and across some record (not (משך_אחזקה_מתאים(@עמותה,@תל)))
+define case4()
+  under "Missing percent and permit length without any other supplied numbers (4)" if not משך_אחזקה_מתאים(@עמותה,@תל) or משך_ניהול_מתאים(@עמותה,@תל)
