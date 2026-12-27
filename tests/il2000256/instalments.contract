@@ -1,0 +1,8 @@
+define case1()
+  under "The broadcasting instalment carries indexation" if not (תשלום_חסר(@רשות_השידור,@1990,@1))
+define case2()
+  under "The broadcasting instalment carries indexation (2)" if תשלום_חסר(@רשות_השידור,@1990,@2)
+define case3()
+  under "The broadcasting instalment carries indexation (3)" if תשלום_בפיגור(@רשות_השידור,@3,@19901202)
+define case4()
+  under "The broadcasting instalment carries indexation (4)" if not (תשלום_בפיגור(@רשות_השידור,@2,@19901202))

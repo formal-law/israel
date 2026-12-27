@@ -1,0 +1,6 @@
+define case1()
+  under "A registered father or a fear about marriage under religious law blocks an order for a child" if צו_תקף(@צו2) and not צו_תקף(@צו1)
+define case2()
+  under "A registered father or a fear about marriage under religious law blocks an order for a child (2)" if צו_תקף(@צו4) and not צו_תקף(@צו3)
+define case3()
+  under "A registered father or a fear about marriage under religious law blocks an order for a child (3)" if הקביעה_מחייבת(@צו2,@בית_משפט_לענייני_משפחה) and not הקביעה_מחייבת(@צו2,@בית_דין_דתי)

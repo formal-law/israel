@@ -1,0 +1,8 @@
+define case1()
+  under "Institution costs count together above an eighth of income" if זיכוי_החזקת_קרובים(@טל,@1991,@560000)
+define case2()
+  under "Insurance payments give 64 percent up to the income" if סכום_ניכוי_47א(@טל,@1990,@90000)
+define case3()
+  under "Insurance payments give 64 percent up to the income (2)" if not (סכום_ניכוי_47א(@טל,@1990,@96000))
+define case4()
+  under "Insurance payments give 64 percent up to the income (3)" if סכום_ניכוי_47א(@נעמי,@1990,@64000)

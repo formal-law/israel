@@ -1,0 +1,8 @@
+define case1()
+  under "Research consent must be written, and sixteen changes whose signatures are needed" if not (בדיקה_כדין(@מחקר1))
+define case2()
+  under "Research consent must be written, and sixteen changes whose signatures are needed (2)" if בדיקה_כדין(@מחקר2)
+define case3()
+  under "Research consent must be written, and sixteen changes whose signatures are needed (3)" if not (הסכמה_תקפה(@בדיקה1))
+define case4()
+  under "Research consent must be written, and sixteen changes whose signatures are needed (4)" if הסכמה_תקפה(@בדיקה2)

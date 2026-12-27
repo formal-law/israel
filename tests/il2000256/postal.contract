@@ -1,0 +1,4 @@
+define case1()
+  under "The postal share waits for the committee" if not (תשלום_חסר(@רשות_הדואר,@1991,@1))
+define case2()
+  under "With approval a quarter of five percent is due" if תשלום_חסר(@רשות_הדואר,@1992,@1)

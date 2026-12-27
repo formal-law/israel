@@ -1,7 +1,38 @@
-First reading, [revision 2965826](https://he.wikisource.org/w/index.php?oldid=2965826), CC BY-SA 4.0. [Amendment](https://fs.knesset.gov.il/25/law/25_lsr_4810658.pdf) and [original](https://fs.knesset.gov.il/24/law/24_lsr_611801.pdf).
-Gazette pages checked: SH 3287 cover and p. 1430 extracted (passed 5 August 2024, published 14 August), pp. 1494–1495 rendered §§68 and 74–77. SH 2933 pp. 141, 147–149 rendered §29(b) and §§38–46 with schedule, including incorporated §§42–43 restored from print. The mirror text contains the change despite stale last_amendment_in_source. §74(b) concerns police powers, §§75–77 do not defer §68. §45(c) prints 39(b), a dangling reference retained pending correction.
-Expected before drafting. Private affairs outside both information definitions block delivery until 14 August 2025. Personal data remain prohibited, intelligence removes the duty and another regulator's possession cannot satisfy a request. Unknown classification stays open. Exactly NIS 100 million alone does not trigger the five-year review rule. The special status under §46 ends on 1 January 2028.
+# Principles of Regulation Law
 
-Each rule instrument denotes one version and field. A גוף is the organ exercising power including an officeholder in that capacity. An אדם is a natural person. Each vote is on one motion and matter, membership and attendance counts are evidence. Request roles are regulator, field instrument, information item, date (YYYYMMDD). The §41 exception is indexed by the specific provision as well as the instrument. The only schedule is labeled first for a1. Plans identify their annual cycle, decision and proposal observations represent a snapshot with one consultation per regulator, proposal and date. One direct cost aggregate in shekels per year and one operative threshold are assumed. Counts use whole elapsed days or calendar periods supplied as evidence. The 44/74-day opinion limits exclude response time. The 90-day wait is measured in completed days.
-The database dates follow the pinned revision's order notes (KT 5782 p. 3142, 5783 p. 444, 5786 p. 224). The orders have not been independently reconstructed and later extensions remain open. The dangling reference is modeled only as a first report due, without inferring its content. Qualitative judgments, external classifications, plan content, appointment processes, procedural timing and compliance are partly grouped observations. This first reading does not implement those external laws or prove compliance of any actual body.
-Ten checks passed. Replacing the §19 exception key with §24 broke scope. Making 14 August 2025 exclusive broke personal and unknown.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
+
+## Sources
+
+[Pinned text](https://he.wikisource.org/w/index.php?oldid=2965826), CC BY-SA 4.0. [Amendment](https://fs.knesset.gov.il/25/law/25_lsr_4810658.pdf), SH 3287: passed 5 August 2024, published 14 August 2024, §68 on p. 1494 and commencement in §74(a), one year after publication. [Original](https://fs.knesset.gov.il/24/law/24_lsr_611801.pdf), SH 2933 pp. 141, 147–149, from which §§42–43 were restored.
+
+The repository dates follow the postponement orders noted in the pinned text (KT 5782 p. 3142, 5783 p. 444, 5786 p. 224). The orders themselves were not checked. §45(c) prints a reference to §39(b), which does not exist. The draft reads it as the report of §38(b).
+
+## How to supply records
+
+Days are YYYYMMDD. One instrument is one version of one rule in one field. A body is the regulator, including whoever acts for it. One consultation is one request about one instrument. One vote is one motion at one meeting. Requests, notices, publications, appointments, attendance and votes are closed registers. Legal evaluations are open, including each classification of an information item and each exemption ground, so record a "no" for those that do not apply. Compliance cost, market share and years are recorded when measured. Otherwise a separate open finding is used.
+
+## Reading by section
+
+- **2, 19.** Each of the nine principles must be examined. Departure from international rules needs justifying circumstances.
+- **3, 46.** The capital market regulators are public corporations until the end of 2027 and public authorities from 1 January 2028. The Bank of Israel is a corporation only for banking, card clearing and credit data.
+- **5, 8, 9, 15.** Members are tested on the day asked about. Public representatives serve four years less a day. A written removal counts only after a hearing and on a listed ground.
+- **11.** Quorum is four sitting members including the chair, or a temporary chair when the chair is barred. The chair's vote breaks a tie except on a serious flaw or inadequate improvement.
+- **21.** The authority has 14 days to answer and 44 days to deliver, with 30 more on a timely extension. The days between a draft on a serious flaw and the regulator's response are excluded. A draft sent after the period ended does not reopen it.
+- **23.** The exemption needs an urgent event. Outside a bill it is limited to rules in force for two years at most. Each government exemption lasts at most six months.
+- **24, 36.** A review clause is at most ten years. For a market-wide rule of a regulator it is five, or ten with reasons.
+- **27.** Ninety days to answer, 45 more on request, six months to report and 18 months to finish.
+- **28, 35.** An unplanned rule needs an updated plan and then more than 90 days, unless urgent. A proposal needs only the plan.
+- **29.** Until 14 August 2025 the bar covers information under the old §7 definition and private affairs. From that day it covers personal data as newly defined.
+- **37, 45.** Older rules that need no Gazette publication have until 1 June 2026. A further order can be recorded.
+- **41.** The Schedule removes the listed sections one by one, and the Government can restore each.
+
+§45(e), on who appoints the first representative under §5(b)(7), is read into the finding that the competent person made the appointment.
+
+## Questions for review
+
+1. **§21(b), (h).** A regulator refers a rule with a market-wide effect and the authority stays silent for 14 days. The draft treats the regulator as having consulted, though the authority had to advise. `consult.facts` has the silence without a market-wide effect.
+2. **§3.** Does a compliance cost of exactly NIS 100 million count as market-wide? The draft says no, because the text says "exceeds" (`adopt.facts`).
+3. **§27(f).** The 18 months to finish are counted from the regulator's report. They could run from its decision to accept (`improve.facts`).
+4. **§21(g)(1).** The authority sends the draft on 1 February and the regulator answers on 11 February. The draft excludes ten days (`consult.facts`). Counting both end days would exclude eleven.
+5. **§12.** Four seats are filled but one appointment was defective. The draft lets the council act and still refuses to count that member towards the quorum. No record yet.

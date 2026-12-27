@@ -1,0 +1,6 @@
+define case1()
+  under "Three children give two points and one employer sets the ceiling" if נקודות_זיכוי_לאשה(@נעמי,@1991,@2)
+define case2()
+  under "Three children give two points and one employer sets the ceiling (2)" if not (נקודות_זיכוי_לאשה(@נעמי,@1991,@1))
+define case3()
+  under "Three children give two points and one employer sets the ceiling (3)" if הכנסה_בלי_הטבת_10(@נעמי,@מפעל,@1991,@10000)

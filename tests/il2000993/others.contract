@@ -1,0 +1,6 @@
+define case1()
+  under "A test of a child to help another person needs a listed aim and no harm" if across some record (הסכמה_תקפה(@בדיקה1)) and across some record (not (הסכמה_תקפה(@בדיקה1)))
+define case2()
+  under "A test of a child to help another person needs a listed aim and no harm (2)" if הסכמה_תקפה(@בדיקה1) or גורמת_נזק_לנבדק(@בדיקה1)
+define case3()
+  under "A test of a child to help another person needs a listed aim and no harm (3)" if not (הסכמה_תקפה(@בדיקה2))
