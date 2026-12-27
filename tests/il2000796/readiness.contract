@@ -1,0 +1,4 @@
+define case1()
+  under "A settlement agreement and the last of the other conditions" if הגיע_מועד_היערכות(@חזן,@דן,@20080602) and not הגיע_מועד_היערכות(@חזן,@דן,@20080601) and not הגיע_מועד_היערכות(@שוקדה,@דן,@20080602)
+define case2()
+  under "A settlement agreement and the last of the other conditions (2)" if לא_מולאה_חובת_היערכות(@חזן,@דן,@20080602) and not לא_מולאה_חובת_היערכות(@חזן,@דן,@20080603)
