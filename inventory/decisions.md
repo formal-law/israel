@@ -773,10 +773,11 @@ depend on which years the record covers.
 
 ## What the blind samples changed
 
-Claude received the supplied text, the draft rules, relevant amendment material and access to the engine.
-It had no author notes or expected answers. It chose difficult examples. The editor for each title reproduced the disagreements
-and ran the examples again after editing. The replay checks the repair against the same expectations. Each sampled title remains a first
-approximation. No lawyer has checked these readings.
+Readers received the supplied text, the draft rules, relevant amendment material and access to the engine.
+They had no author notes or expected answers. They chose difficult examples. Through absentees’ property,
+Claude reviewed drafts from a different provider. From AIDS tests through town associations, the readers
+and authors used the same provider. Editors replayed the examples after editing. Each row records its own
+comparison at that time. Each sampled title remains a first approximation. No lawyer has checked these readings.
 
 A record can ask several questions. A rejected record supplied no answers. The last two columns count
 answers that differ from the reviewer's expectations. They include incomplete records and disputed readings.
@@ -833,13 +834,13 @@ These targeted examples cannot estimate accuracy across the lawbook.
 | [Income Support Law](../tests/il2000193/REVIEW.md) | 30 | 0 | 84 | 8 | 8 |
 | [Retirement Age Law](../tests/il2000147/REVIEW.md) | 16 | 0 | 99 | 1 | 1 |
 | [Encouragement of Capital Investments Law](../tests/il2000780/REVIEW.md) | 42 | 3 | 98 | 6 | 3 |
-| [Regulated Financial Services Law](../tests/il2007081/REVIEW.md) | 31 | 2 | 70 | 5 |1 |
+| [Regulated Financial Services Law](../tests/il2007081/REVIEW.md) | 31 | 2 | 70 | 5 | 1 |
 | [Fire and Rescue Authority Law](../tests/il2000568/REVIEW.md) | 26 | 5 | 68 | 1 | 0 |
 | [Evidence Ordinance](../tests/il2000920/REVIEW.md) | 15 | 1 | 33 | 1 | 0 |
 | [Rabbinical Courts (Divorce Judgments) Law](../tests/il2000135/REVIEW.md) | 17 | 1 | 44 | 4 | 2 |
 | [Work Grant Law](../tests/il2000725/REVIEW.md) | 15 | 0 | 37 | 4 | 0 |
 | [Town Associations Law](../tests/il2000059/REVIEW.md) | 14 | 3 | 40 | 3 | 0 |
-| **Total** | **1190** | **178** | **2835** | **667** | **218** |
+| **Total** | **1221** | **180** | **2905** | **672** | **219** |
 
 From laboratory accreditation through absentees’ property, editors replayed
 106 unchanged records with 216 questions. The 42 rejected submissions
@@ -1155,7 +1156,7 @@ is a reason to check the model, the record and the proposed reading. These figur
 | [Shops](../tests/shops/REVIEW.md) | 17 | 0 | 39 | 19 |
 | [School first aid](../tests/il2000753/REVIEW.md) | 21 | 3 | 48 | 14 |
 | [Bereaved parents](../tests/il2025411/REVIEW.md) | 21 | 1 | 40 | 12 |
-| **Total** | **1190** | **178** | **2835** | **667** | **218** |
+| **Total** | **78** | **6** | **183** | **51** |
 
 Editors replayed all 51 differences before revising the drafts. The four second approximations have 389 author
 and regression checks across 29 records. They retain disputed readings. Consult the individual reviews for limits. No lawyer has checked these interpretations.
