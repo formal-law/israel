@@ -150,6 +150,7 @@ including where they differ from a provisional recommendation. These are languag
 | Powers, procedures and territorial limits | [Trade and land use](questions/powersabroad.md) |
 | Effect of earlier agreements and decisions | [Representation fees and farm production](questions/retroactivity.md) |
 | Prior acts and the effect of a later decision | [Proceedings and institutions](questions/hearings.md) |
+| Payment conditions and effective dates | [Work and wages](questions/wages.md) |
 
 ## Three comparisons with the preceding rules
 
