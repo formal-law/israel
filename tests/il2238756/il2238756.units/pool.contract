@@ -1,0 +1,8 @@
+define poolWeights()
+  under "Net income 60 leaves weights of 100 and zero" if זיקה_בסיסלהקצאה(@רווח,@אשכול,@ישראל,@2026,@60,@100,@100) and זיקה_בסיסלהקצאה(@הפסד,@אשכול,@ישראל,@2026,@60,@0,@100)
+define poolDenominator()
+  under "The net amount cannot be the denominator for these weights" if not זיקה_בסיסלהקצאה(@רווח,@אשכול,@ישראל,@2026,@60,@100,@60)
+define poolPrinted()
+  under "Effective rate 20 yields five points on the printed subtraction" if שיעור_אפקטיבי(@אשכול,@ישראל,@2026,@20) and שיעור_אחוז(@אשכול,@ישראל,@2026,@5) and זיקה_רכיבלפניהקצאה(@אשכול,@ישראל,@2026,@3)
+define poolAllocation()
+  under "The ordinary computation leaves the loss member with zero" if זיקה_חישוברגיל(@רווח,@אשכול,@ישראל,@2026,@3) and זיקה_חישוברגיל(@הפסד,@אשכול,@ישראל,@2026,@0) and not זיקה_חישוברגיל(@הפסד,@אשכול,@ישראל,@2026,@3)

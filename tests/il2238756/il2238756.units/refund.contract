@@ -1,0 +1,8 @@
+define refundStay()
+  under "Relief in a different petition does not stay this decision" if not אכיפה_עיכוב(@אם,@קביעה,@עתירתהאם,@1) and אכיפה_עיכוב(@אם,@קביעה,@עתירתהאם,@2)
+define refundOrder()
+  under "Payment alone creates no right before the order" if not אכיפה_חובת_השבה(@אם,@ראשון,@השבה,@40000,@2) and אכיפה_חובת_השבה(@אם,@ראשון,@השבה,@40000,@3)
+define refundPayee()
+  under "Repayment to the wrong person leaves the balance due" if אכיפה_חובת_השבה(@אם,@ראשון,@השבה,@40000,@4) and not אכיפה_חובת_השבה(@אם,@ראשון,@השבה,@40000,@5)
+define refundLate()
+  under "Another penalty paid afterwards misses this remedy" if not אכיפה_חובת_השבה(@אם,@שני,@השבה,@40000,@5)

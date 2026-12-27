@@ -1,0 +1,6 @@
+define splitFirst()
+  under "The split itself supplies scope in the first year" if זיקה_סףבשנתמס(@צפון,@2026) and not תחולה_סףרגיל(@צפון,@2026)
+define splitBelow()
+  under "One euro less in a different resulting group" if not זיקה_סףבשנתמס(@דרום,@2026)
+define splitNext()
+  under "The second year requires two qualifying years" if זיקה_סףבשנתמס(@צפון,@2027) and not זיקה_סףבשנתמס(@דרום,@2027)

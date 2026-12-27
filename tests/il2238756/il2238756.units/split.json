@@ -3,6 +3,8 @@
     "body",
     "filing",
     "fine",
+    "refund",
+    "regulation",
     "scope",
     "charge",
     "income",
@@ -19,7 +21,10 @@
     "reach",
     "start",
     "elect",
-    "joint"
+    "joint",
+    "pool",
+    "report",
+    "split"
   ],
   "assemblies": {
     "body": {
@@ -38,13 +43,30 @@
     },
     "fine": {
       "books": [
+        "fine-deps.law",
         "fine.law"
       ],
       "record": "fine.cases.law",
       "contract": "fine.contract"
     },
+    "refund": {
+      "books": [
+        "refund.law"
+      ],
+      "record": "refund.cases.law",
+      "contract": "refund.contract"
+    },
+    "regulation": {
+      "books": [
+        "regulation-deps.law",
+        "regulation.law"
+      ],
+      "record": "regulation.cases.law",
+      "contract": "regulation.contract"
+    },
     "scope": {
       "books": [
+        "scope-deps.law",
         "scope.law"
       ],
       "record": "scope.cases.law",
@@ -73,6 +95,7 @@
     },
     "rate": {
       "books": [
+        "rate-deps.law",
         "rate.law"
       ],
       "record": "rate.cases.law",
@@ -165,6 +188,30 @@
       ],
       "record": "joint.cases.law",
       "contract": "joint.contract"
+    },
+    "pool": {
+      "books": [
+        "pool-deps.law",
+        "pool.law"
+      ],
+      "record": "pool.cases.law",
+      "contract": "pool.contract"
+    },
+    "report": {
+      "books": [
+        "report-deps.law",
+        "report.law"
+      ],
+      "record": "report.cases.law",
+      "contract": "report.contract"
+    },
+    "split": {
+      "books": [
+        "split-deps.law",
+        "split.law"
+      ],
+      "record": "split.cases.law",
+      "contract": "split.contract"
     }
   }
 }
