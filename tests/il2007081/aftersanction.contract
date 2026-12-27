@@ -1,0 +1,4 @@
+define case1()
+  under "A revoked licensee with open commitments and too little capital owes double the basic sum" if נתון_לעיצום(@חייב,@ג3,@20260410) and סכום_העיצום(@ה1,@אשראי,@100)
+define case2()
+  under "A revoked licensee with open commitments and too little capital owes double the basic sum (2)" if not (נתון_לעיצום(@נקי,@ג3,@20260410))

@@ -1,0 +1,2 @@
+define case1()
+  under "The exemption of a junior employee does not shelter one who is still bound by a revoked licence" if not (עובד_פטור_מעיצום(@דן,@ב26,@20260410))

@@ -20,11 +20,14 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 - Take the end of each business-day period from the calendar and record it.
 - The rules are split into 20 parts because the whole law exceeds the engine's limits. Each facts file names its part. Keep a record to about four people and eight dates.
 - Opinions of the Supervisor, reasonableness, knowledge and court findings are open inputs.
+- Under §56, record the last day of a suspension or of a limit on powers, and the day from which a transfer order was cancelled. Without an end the restriction continues.
+- After a revocation, record each commitment to a client (`התחייב_ללקוח`) and the day it was met. Without an open commitment the former licensee is no longer held to a licensee's duties.
 
 ## Reading by section
 
 - **§§1–10, 102:** offices, registers, directions and the advisory committee.
 - **§§11–25, 25א–25כד:** regulated activities, exemptions, basic and extended licences, conditions, applications, suspension and revocation. §23 grounds are separate from the hearing.
+- **§§24(א), 71:** one definition says who is still bound after a revocation, and duties that depend on the licence or its grade read it: capital, recorded calls, display, licence terms, extended-licence duties. Powers, exemptions, the register and revocation itself still need a licence in force. Under §115(א1) a business awaiting a decision needs at least the capital of a basic licensee.
 - **§§26–40:** control permits, officers, capital, permitted activities of associations, trust accounts, reports and meeting records.
 - **§§41–50ו:** misleading conduct, undue influence, tying, housing loans, minors, disclosure, contracts, recorded calls and credit brokerage. Each duty has its own performance event.
 - **§§51–70:** complaints, defects, special supervisor, authorized manager, inspection and closure orders.
@@ -40,3 +43,9 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 3. **§49א(ב).** A customer asks again for call details already delivered, and the Supervisor has issued no fee directions. May the lender charge? The draft does not treat the charge as a breach. `calls.facts`
 4. **First schedule, item (2)(ב).** The table starts at 25 million. How much capital does an extended lender with 20 million of credit need? The draft requires one million, as in the lowest row. `capital.facts`
 5. **§114(ב), (ג).** A currency exchange operates without a licence in July 2018. The answer depends on whether the later start was postponed, so the draft leaves it open until that is recorded. `holders.facts`
+6. **§§24(א), 49א, 71, 72(ב)(29א).** An extended licence was revoked yesterday, a client is still owed money, and today the firm makes an unrecorded marketing call. The duty continues, because §24(א) keeps every provision that binds a licensee. May a sanction follow, although the item says “a provider holding an extended licence”? The draft says yes, since §71 counts such a firm as a provider and §72 uses the same words for other continuing duties. `sanctioncalls.facts`
+7. **§§21(ב), 24(א).** Must that firm still display the revoked licence and print its number? The draft follows the words of §24(א) and §72(ב)(3), although the display could mislead. `afterdisplay.facts`
+
+## Blind sample
+
+A fresh model from the same provider read the text and then the rules, without seeing the tests or these notes. It reported 31 runnable and 2 rejected records with 70 questions. Five answers differed before the repair, all about a status or restriction that had ended. One differs when the same records are replayed unchanged. That record says a limit on an officer's powers was lifted but had no input for it, so the limit still counts as running. With the last day recorded the answer is the expected one (`limits.facts`). Duties that depend on the licence or its grade now last after a revocation while earlier commitments to clients are open: capital, recorded calls, display and licence terms, with the sanctions for them. The same scope now governs the transitional standing of holders and officers (§115(ב), (ג)) and the junior-employee exemption (§72(ד)(1)). Limits on powers and transfers under §56 can now end. The regression records are `aftercapital`, `aftercalls`, `afterdisplay`, `afterterms`, `aftersanction`, `sanctioncalls`, `aftercontrol`, `afterworker`, `legacycapital` and `limits`. No lawyer reviewed it.

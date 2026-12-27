@@ -1,0 +1,8 @@
+define case1()
+  under "After an extended licence is revoked the recording duty lasts while earlier commitments are open" if הפר_בשיחה(@חייב,@ש1,@הקלטה)
+define case2()
+  under "After an extended licence is revoked the recording duty lasts while earlier commitments are open (2)" if not (הפר_בשיחה(@חייב,@ש2,@הקלטה))
+define case3()
+  under "After an extended licence is revoked the recording duty lasts while earlier commitments are open (3)" if not (הפר_בשיחה(@נקי,@ש3,@הקלטה))
+define case4()
+  under "After an extended licence is revoked the recording duty lasts while earlier commitments are open (4)" if not (הפר_בשיחה(@קטן,@ש4,@הקלטה))

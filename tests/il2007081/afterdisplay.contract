@@ -1,0 +1,6 @@
+define case1()
+  under "After revocation the display duty lasts while earlier commitments are open" if הפר_חובת_הצגה(@חייב,@ר1,@20260410)
+define case2()
+  under "After revocation the display duty lasts while earlier commitments are open (2)" if not (הפר_חובת_הצגה(@נקי,@ר2,@20260410))
+define case3()
+  under "After revocation the display duty lasts while earlier commitments are open (3)" if not (נכלל_במרשם(@ר1,@חייב,@אשראי,@20260410))

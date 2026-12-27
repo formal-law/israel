@@ -1,0 +1,6 @@
+# slice il2007081.slices.json sanction
+
+## The exemption of a junior employee shelters one who never held a licence
+כן ניתן_רישיון(ר1,מלווה,אשראי,בסיסי,20250101)
+כן מועסק(רות,מלווה,20260410)
+? yes: עובד_פטור_מעיצום(@רות,@ב26,@20260410)

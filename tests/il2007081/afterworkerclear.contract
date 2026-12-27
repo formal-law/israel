@@ -1,0 +1,2 @@
+define case1()
+  under "The exemption of a junior employee shelters one who never held a licence" if עובד_פטור_מעיצום(@רות,@ב26,@20260410)

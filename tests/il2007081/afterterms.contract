@@ -1,0 +1,4 @@
+define case1()
+  under "After revocation the licence terms bind while earlier commitments are open" if הפר_תנאי_רישיון(@חייב,@ר1,@20260410)
+define case2()
+  under "After revocation the licence terms bind while earlier commitments are open (2)" if not (הפר_תנאי_רישיון(@נקי,@ר2,@20260410))

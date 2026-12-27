@@ -1,0 +1,4 @@
+define case1()
+  under "An established lender awaiting a decision needs at least the capital of a basic licensee" if הון_חסר(@ותיק,@אשראי,@20170701)
+define case2()
+  under "An established lender awaiting a decision needs at least the capital of a basic licensee (2)" if not (הון_חסר(@ותיק,@אשראי,@20170801))

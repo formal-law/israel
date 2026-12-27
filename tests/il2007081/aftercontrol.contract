@@ -1,0 +1,4 @@
+define case1()
+  under "Revocation with open commitments does not end the standing of an established holder" if היתר_מכוח_המעבר(@רות,@ותיק,@20260410)
+define case2()
+  under "Revocation with open commitments does not end the standing of an established holder (2)" if not (היתר_מכוח_המעבר(@דן,@ותיק,@20260410))

@@ -1,0 +1,9 @@
+# slice il2007081.slices.json sanction
+
+## A sanction for an unrecorded call does not reach a revoked licensee without open commitments
+כן תאגיד(נקי)
+כן ניתן_רישיון(ר2,נקי,אשראי,מורחב,20250101)
+כן בוטל_רישיון(ר2,20270401)
+כן שיחת_שיווק_יזומה(ש2,נקי,דנה,20270402)
+כן קולית_למספר_טלפון(ש2)
+? no: נתון_לעיצום(@נקי,@ב29א,@20270402)
