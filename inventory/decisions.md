@@ -100,6 +100,9 @@ including where they differ from a provisional recommendation. These are languag
 | Authority, exceptions and assessment periods | [Revenue and administration](questions/revenue.md) |
 | Notice, representation and procedural limits | [Local government and procedure](questions/municipal.md) |
 | Commencement, sanctions and overlapping enforcement | [Land and enforcement](questions/enforcement.md) |
+| Disclosure, governance and reporting in banks | [Banking supervision](questions/depositors.md) |
+| The supplier, the customer, notice and remedies | [Consumer protection](questions/buyers.md) |
+| Service periods, performance and formal authority | [Institutions and service periods](questions/serviceperiods.md) |
 
 ## Three comparisons with the preceding rules
 
