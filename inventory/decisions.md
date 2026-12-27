@@ -139,6 +139,7 @@ including where they differ from a provisional recommendation. These are languag
 | Service conditions and the amount payable | [Employment and payment](questions/payment.md) |
 | Terms of office and limits on decisions | [Central and local government](questions/administration.md) |
 | The scope of authority and its exceptions | [Institutions and territory](questions/boundaries.md) |
+| Changing guarantors and import restrictions | [Vehicle licensing](questions/motors.md) |
 
 ## Three comparisons with the preceding rules
 
