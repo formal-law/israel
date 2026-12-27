@@ -1,0 +1,8 @@
+define case1()
+  under "Same performer, different contractors, and a third party who assumes payment" if חיוב_נותן(@דן,@ראשון,@תיקון,@מס) and not חיוב_נותן(@רן,@ראשון,@תיקון,@מס)
+define case2()
+  under "Same performer, different contractors, and a third party who assumes payment (2)" if חיוב_נותן(@רן,@שני,@תיקון,@מס) and not חיוב_נותן(@דן,@שני,@תיקון,@מס)
+define case3()
+  under "Same performer, different contractors, and a third party who assumes payment (3)" if משלם_אחר(@גל,@ראשון,@20200721) and not משלם_אחר(@גל,@ראשון,@20200720)
+define case4()
+  under "Same performer, different contractors, and a third party who assumes payment (4)" if משלם_אחר(@גל,@ראשון,@20200722) and not משלם_אחר(@גל,@שני,@20200722)

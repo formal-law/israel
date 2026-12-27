@@ -1,0 +1,8 @@
+define case1()
+  under "31 transfer preserves notice for the same parcel and action" if הודעה_מספקת(@חברה,@דן,@בית,@עבודה) and not הודעה_מספקת(@חברה,@דן,@שכנה,@עבודה)
+define case2()
+  under "31 attribution ends at transfer" if הודעה_שהועברה(@חברה,@בית,@עבודה,@מכתב) and not הודעה_שהועברה(@חברה,@שכנה,@עבודה,@אחר)
+define case3()
+  under "3 employee form requires signature" if עובד_עובר(@דן,@חברה,@הסכמה) and not עובד_עובר(@דן,@חברה,@חסר)
+define case4()
+  under "3 work rights run from transfer" if not מעבר_עם_זכויות_בלי_פרישה(@דן,@חברה,@20180924) and מעבר_עם_זכויות_בלי_פרישה(@דן,@חברה,@20180925)

@@ -1,0 +1,6 @@
+define case1()
+  under "16 paired demands from the same incident" if נותר_לשלם_את_המוסכם(@ראשונה,@רות,@20280415) and נותר_לשלם_את_המוסכם(@ראשונה,@רות,@20280531) and not נותר_לשלם_את_המוסכם(@ראשונה,@רות,@20280602)
+define case2()
+  under "16 written reasons and payment do not discharge one another" if not נותר_לנמק_בכתב(@ראשונה,@רות,@20280531) and נותר_לנמק_בכתב(@שנייה,@דן,@20280531) and not נותר_לשלם_את_המוסכם(@שנייה,@דן,@20280531)
+define case3()
+  under "16 sixty days from the demand even if rejection was later" if not עברו_שישים_מקבלת_דרישה(@ראשונה,@20280531) and עברו_שישים_מקבלת_דרישה(@ראשונה,@20280601) and נותר_לשלם_את_המוסכם(@ראשונה,@רות,@20280601)

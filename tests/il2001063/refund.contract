@@ -1,0 +1,8 @@
+define case1()
+  under "The payer seeks the difference for damage to two consignments" if החזר_הפרש(@רן,@א,@מוצר) and not החזר_הפרש(@רן,@ב,@מוצר)
+define case2()
+  under "The payer seeks the difference for damage to two consignments (2)" if not (החזר_הפרש(@דן,@א,@מוצר))
+define case3()
+  under "The payer seeks the difference for damage to two consignments (3)" if החזר_שטרם_הושלם(@רן,@א,@מוצר,@2020072101) and not החזר_שטרם_הושלם(@רן,@א,@מוצר,@2020072100)
+define case4()
+  under "The payer seeks the difference for damage to two consignments (4)" if החזר_שטרם_הושלם(@רן,@א,@מוצר,@2020072201) and not החזר_שטרם_הושלם(@רן,@א,@מוצר,@2020072301)

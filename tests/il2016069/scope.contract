@@ -1,0 +1,6 @@
+define case1()
+  under "1 and 17 underground communications line alone" if קו_תשתית(@כבל,@20280728) and not מתקן(@חברה,@כבל) and not איסור_נטיעה_בניה_חפירה(@חברה,@דן,@אחת,@בנייה)
+define case2()
+  under "17 required ancillary facility and parcel-specific consent" if not איסור_נטיעה_בניה_חפירה(@חברה,@דן,@שתיים,@בנייה) and איסור_נטיעה_בניה_חפירה(@חברה,@דן,@שלוש,@בנייה)
+define case3()
+  under "17 express statutory exception" if מתקן(@חברה,@הגנה) and not איסור_נטיעה_בניה_חפירה(@חברה,@דן,@ארבע,@בנייה)

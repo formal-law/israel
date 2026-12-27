@@ -1,0 +1,8 @@
+define case1()
+  under "2 a valid demand remains outstanding at conversion" if נותר_לקיים_ישיבה(@חברה,@אחת,@20200325) and נותר_לקיים_ישיבה(@חברה,@אחת,@20200326) and not נותר_לקיים_ישיבה(@חברה,@אחת,@20200401)
+define case2()
+  under "2 expiry of special power" if not (נותר_לקיים_ישיבה(@חברה,@שלוש,@20200326))
+define case3()
+  under "2 ordinary and accelerated deadline" if ישיבה_במועד(@חברה,@אחת,@20200401) and not ישיבה_במועד(@חברה,@שתיים,@20200326)
+define case4()
+  under "2 separate report for each request" if נותר_לדווח_מייד(@חברה,@אחת,@20200401) and not נותר_לדווח_מייד(@חברה,@אחת,@20200402)
