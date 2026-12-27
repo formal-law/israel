@@ -1,0 +1,8 @@
+define case1()
+  under "Earlier findings need a conduct classification" if עבירת_מין_מנויה(@ישן,@20250402) and not עבירת_מין_מנויה(@ישן,@20250403)
+define case2()
+  under "Earlier findings need a conduct classification (2)" if עבירת_מין_מנויה(@נפרד,@20250402) and עבירת_מין_מנויה(@נפרד,@20250403)
+define case3()
+  under "Earlier findings need a conduct classification (3)" if עבירת_מין_מנויה(@תלוי,@20250403)
+define case4()
+  under "Earlier findings need a conduct classification (4)" if across some record (עבירת_מין_מנויה(@חסר,@20250403)) and across some record (not (עבירת_מין_מנויה(@חסר,@20250403)))

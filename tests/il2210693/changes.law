@@ -1,0 +1,37 @@
+# Written by tools/cases.py from changes.facts. Change that file.
+סוג אדם = דן, רות
+סוג חיוב = ראשון, משותף, נפרד, תמיכה
+סוג יום = 20231007, 20231230, 20240229, 20231231
+סוג ימים = 0
+סוג צו = אין
+סוג רגע = 10, 13, 12, 15, 11, 14
+
+# A first-period judgment survives the amendment. The changed duration requires a separate answer
+כן מועד(ראשון,20231007)
+כן חייב(דן,ראשון)
+כן חייל(דן,ראשונה)
+כן פסיקה_חלוטה_או_החלטה_סופית_מוסמכת_מול(ראשון,רות)
+כן דחייה_מדין_אחר(דן,ראשון)
+
+# A successor compiles the outstanding roster. A later appointment cannot validate earlier performance
+כן מינוי_נציב_בדרגה_מספקת(דן,ראשונה,10)
+כן מינוי_נציב_בדרגה_מספקת(רות,ראשונה,13)
+כן חדל_לכהן(דן,ראשונה,13)
+כן תחילת_רשימה(ראשונה,10)
+כן תחילת_הארכה(12)
+כן תחילת_הארכה(15)
+כן הושלמה_רשימה(רות,ראשונה,10,11)
+כן הושלמה_רשימה(רות,ראשונה,10,14)
+כן הושלמה_רשימה(רות,ראשונה,12,15)
+
+# The first-period judgment rule is unchanged across publication
+
+# The same spouses share only the first liability. Support payments remain excluded
+כן בני_זוג(דן,רות)
+כן חייב(רות,משותף)
+כן חייב(דן,משותף)
+כן חייב(רות,נפרד)
+כן חייב(דן,תמיכה)
+כן מועד(תמיכה,20231007)
+כן פסיקה_חלוטה_או_החלטה_סופית_מוסמכת_מול(תמיכה,רות)
+כן מזונות(תמיכה)

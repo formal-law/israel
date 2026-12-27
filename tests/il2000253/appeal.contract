@@ -1,0 +1,8 @@
+define case1()
+  under "One declaration under appeal and two pieces of evidence" if סופית(@תיק,@גד,@צרפת,@ראשונה) and not סופית(@תיק,@גד,@צרפת,@שנייה)
+define case2()
+  under "One declaration under appeal and two pieces of evidence (2)" if מסירה_שטרם_בוצעה(@תיק,@גד,@צרפת,@הסכם,@ב,@2025050101)
+define case3()
+  under "One declaration under appeal and two pieces of evidence (3)" if מסירה_שטרם_בוצעה(@תיק,@גד,@צרפת,@הסכם,@ב,@2025050201) and not מסירה_שטרם_בוצעה(@תיק,@גד,@צרפת,@הסכם,@א,@2025050201)
+define case4()
+  under "One declaration under appeal and two pieces of evidence (4)" if not (מסירה_שטרם_בוצעה(@תיק,@גד,@צרפת,@הסכם,@ב,@2025050301))

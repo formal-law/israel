@@ -1,0 +1,8 @@
+define case1()
+  under "A later appointment cannot cure an earlier report. Silence leaves the prohibition intact" if דיווח_בהקדם(@דן,@משטרה,@חוקר,@משרה,@2,@0) and not דיווח_בהקדם(@דן,@משטרה,@חוקר,@משרה,@3,@0)
+define case2()
+  under "A later appointment cannot cure an earlier report. Silence leaves the prohibition intact (2)" if דיווח_בהקדם(@דן,@משטרה,@חוקר,@משרה,@2,@2) and not דיווח_בהקדם(@דן,@משטרה,@חוקר,@משרה,@2,@3)
+define case3()
+  under "A later appointment cannot cure an earlier report. Silence leaves the prohibition intact (3)" if חובת_מענה(@טל,@דן,@משטרה,@משרה,@4) and חובת_מענה(@טל,@דן,@משטרה,@משרה,@5) and אסור_מיעד_אכיפה(@דן,@טל,@משטרה,@חוקר,@תיק,@משרה,@2)
+define case4()
+  under "A later appointment cannot cure an earlier report. Silence leaves the prohibition intact (4)" if הודעה_בתוך_שלושים_ימים(@טל,@דן,@משטרה,@משרה,@6) and not חובת_מענה(@טל,@דן,@משטרה,@משרה,@6)
