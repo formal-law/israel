@@ -1,0 +1,6 @@
+define case1()
+  under "A property arrangement is mandatory only if property must pass" if across some record (חסר_בצו_המקים(@צו_נגב,@נגב,@רכוש_וחוב)) and across some record (not (חסר_בצו_המקים(@צו_נגב,@נגב,@רכוש_וחוב)))
+define case2()
+  under "A property arrangement is mandatory only if property must pass (2)" if חסר_בצו_המקים(@צו_נגב,@נגב,@רכוש_וחוב) or not נדרש_רכוש_או_חוב(@נגב)
+define case3()
+  under "A property arrangement is mandatory only if property must pass (3)" if not (חסר_בצו_המקים(@צו_נגב,@נגב,@רכוש_וחוב) and not נדרש_רכוש_או_חוב(@נגב))
