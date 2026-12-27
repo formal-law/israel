@@ -1,0 +1,8 @@
+define case1()
+  under "A gift between siblings is outside section 2, wages between them are not. A cheque has no family exception" if הפר(@דן,@מ2,@ס2ח) and הפר(@גיל,@מ2,@ס2ח) and not הפר(@דן,@מ1,@ס2ח)
+define case2()
+  under "A gift between siblings is outside section 2, wages between them are not. A cheque has no family exception (2)" if not (הפר(@דן,@מ6,@ס2ח))
+define case3()
+  under "A gift between siblings is outside section 2, wages between them are not. A cheque has no family exception (3)" if הפר(@דן,@מ3,@ס2ז) and הפר(@רות,@מ3,@ס2ז)
+define case4()
+  under "A gift between siblings is outside section 2, wages between them are not. A cheque has no family exception (4)" if הפר(@דן,@מ4,@ס4ד) and הפר(@רות,@מ4,@ס4ב) and not הפר(@דן,@מ5,@ס4ד)

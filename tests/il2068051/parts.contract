@@ -1,0 +1,8 @@
+define case1()
+  under "Instalments of one price add up. A month of a continuing service stands alone. An earlier answer is unchanged by the later payment" if הפר(@חנות,@מ2,@ס2א) and not הפר(@חנות,@מ1,@ס2א)
+define case2()
+  under "Instalments of one price add up. A month of a continuing service stands alone. An earlier answer is unchanged by the later payment (2)" if not (הפר(@חנות,@מ3,@ס2א))
+define case3()
+  under "Instalments of one price add up. A month of a continuing service stands alone. An earlier answer is unchanged by the later payment (3)" if בסיס_ההפרה(@חנות,@מ2,@ס2א,@200) and סכום_לפי_השיעור(@חנות,@מ2,@ס2א,@30)
+define case4()
+  under "Two items sold together form one price. Two separate sales do not" if הפר(@חנות,@מ4,@ס2א) and הפר(@חנות,@מ5,@ס2א) and not הפר(@חנות,@מ6,@ס2א)

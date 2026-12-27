@@ -1,0 +1,6 @@
+define case1()
+  under "One period of practice has no recorded length. A stranger's long practice does not fill it. An objector must be answered" if across some record (כשיר(@דנה,@20250101)) and across some record (not (כשיר(@דנה,@20250101)))
+define case2()
+  under "One period of practice has no recorded length. A stranger's long practice does not fill it. An objector must be answered (2)" if כשיר(@דנה,@20250101) or not עשר_שנות_עיסוק_לפי_ראיה_אחרת(@דנה)
+define case3()
+  under "One period of practice has no recorded length. A stranger's long practice does not fill it. An objector must be answered (3)" if אסור_לדחות_על_סמך(@רון,@דנה,@20250101) and not אסור_לדחות_על_סמך(@רון,@דנה,@20250105)

@@ -1,0 +1,6 @@
+define case1()
+  under "A price nobody recorded leaves only that sale open" if across some record (הפר(@חנות,@מ1,@ס2א)) and across some record (not (הפר(@חנות,@מ1,@ס2א)))
+define case2()
+  under "A price nobody recorded leaves only that sale open (2)" if not (הפר(@חנות,@מ2,@ס2א))
+define case3()
+  under "A price nobody recorded leaves only that sale open (3)" if הפר(@חנות,@מ1,@ס2א) or not המחיר_החסר_מביא_לחריגה(@מ1)

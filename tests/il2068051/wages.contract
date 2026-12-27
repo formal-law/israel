@@ -1,0 +1,6 @@
+define case1()
+  under "A wage of 10,000 with 5,000 in cash is disputed. With 6,001 in cash the limit is passed on either reading" if across some record (הפר(@מעסיק,@מ1,@ס2ז)) and across some record (not (הפר(@מעסיק,@מ1,@ס2ז)))
+define case2()
+  under "A wage of 10,000 with 5,000 in cash is disputed. With 6,001 in cash the limit is passed on either reading (2)" if הפר(@מעסיק,@מ2,@ס2ז) and הפר(@גיל,@מ2,@ס2ז) and not הפר(@נעם,@מ3,@ס2ז)
+define case3()
+  under "A wage of 10,000 with 5,000 in cash is disputed. With 6,001 in cash the limit is passed on either reading (3)" if הפר(@דנה,@מ1,@ס2ז) or הסכום_הנקוב_מוחרג_גם_משכר(@שכר1)

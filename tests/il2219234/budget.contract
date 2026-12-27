@@ -1,0 +1,4 @@
+define case1()
+  under "Annual budgets before and after publication. The Education Minister is in charge" if חסרה_הקצאה(@2025) and not חסרה_הקצאה(@2026) and not נדרשת_הקצאה(@2023)
+define case2()
+  under "Annual budgets before and after publication. The Education Minister is in charge (2)" if ממונה_על_ביצוע(@שר_חינוך) and not ממונה_על_ביצוע(@שר_אוצר)

@@ -1,0 +1,6 @@
+define case1()
+  under "In the first nine months only a repeat after a written warning is sanctioned" if הפר(@חנות,@מ1,@ס4א) and not אכיפה_אפשרית(@חנות,@מ1,@ס4א)
+define case2()
+  under "In the first nine months only a repeat after a written warning is sanctioned (2)" if אכיפה_אפשרית(@חנות,@מ2,@ס4א) and not אכיפה_אפשרית(@לקוח,@מ2,@ס4ג)
+define case3()
+  under "In the first nine months only a repeat after a written warning is sanctioned (3)" if אכיפה_אפשרית(@אחר,@מ4,@ס4א) and not אכיפה_אפשרית(@אחר,@מ3,@ס4א)

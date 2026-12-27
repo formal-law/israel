@@ -1,9 +1,32 @@
-Expected before drafting
-- At 6,000 the ordinary bill rule does not bite. Above it, exactly 10 percent is protected and more is restricted. The foreign currency branch includes 25,000, not 25,001. A matching invoice plus receipt may exempt the business exchange, documentation from another transaction cannot. Unproved documentation remains open.
-- An unnamed private cheque for 5,000 differs from one for 5,001. The 25,000 and 50,000 penalty boundaries belong to the lower band. A payment appeal alone does not stay collection.
+# Reduction of the Use of Cash Law, 2018
 
-[SH 3511 pp.414–415](https://fs.knesset.gov.il/25/law/25_lsr_12846863.pdf) §1, enacted 30 March 2026, published 31 March. Division B commencement in §3 concerns a separate amendment. Restored the opening saving of §2(g) in §2(g1) from the scan. [Pinned consolidation](https://he.wikisource.org/w/index.php?oldid=3002411), CC BY-SA 4.0, checked linewise. No separate correction listed. §§34–38,43 identify incorporations by the [original enactment](https://fs.knesset.gov.il/20/law/20_lsr_491932.pdf), SH 2710. Application dates in the consolidated text use mirror annotations for orders. No earlier versions reconstructed.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-One transaction identifies the underlying consideration and documentation presented to one counterparty for the bill. Party order is assessed actor, then counterparty. Direction is assessed separately. Test amounts and instruments are alternative proposed exchanges. Actual enforcement needs identification of the particular act, instrument, actor and provision. Monetary units are whole shekels, gross amounts for threshold tests, only chargeable excess as input to rate calculations. Price components, regulated status evidence, linked loan provenance, exemption orders, external criminal cap, coverage under other laws and discretionary decisions require evidence. The §2(g1) exception leaves §2(g) independently applicable to discounting. The tourist rule is specific to the tourist-to-business direction. The schedule's vehicle amount follows a private buyer's payment. Wages do not have a ten percent allowance. Model assumes the amended schedules for current queries, with commencement and transition handled separately. Historical amounts, exact fractional rounding, payment plan terms and the timing of administrative discretion are outside this first reading.
+## Sources
 
-11 contracts passed. In a temporary copy fixing the invoice transaction to the documented sale failed ordinary. The finite record uses one violation identifier for size, so no cross-violation recidivism test.
+[SH 3511 pp. 414–415](https://fs.knesset.gov.il/25/law/25_lsr_12846863.pdf) §1, enacted 30 March 2026, published 31 March. The Division B commencement in its §3 concerns a separate amendment. The opening words of §2(g1), which save §2(g), were restored from the scan. [Pinned consolidation](https://he.wikisource.org/w/index.php?oldid=3002411), CC BY-SA 4.0, checked line by line. No separate correction is listed. §§34–38 and 43 identify amendments made by the [original enactment](https://fs.knesset.gov.il/20/law/20_lsr_491932.pdf), SH 2710. Earlier versions were not reconstructed.
+
+## How to supply records
+
+Dates are YYYYMMDD and amounts whole shekels. Each payment or endorsement is one act with its own identifier. A matter is the deal, wage period, donation, loan, gift or bill behind it, and its price is recorded in parts. A part includes VAT, purchase tax, excise, agreed incidental costs and consideration in kind. It excludes cash that is itself the subject of the deal. Parties, payments, documents, endorsements and proceedings are complete registers. All payments for one price on one day are assessed together. Base amounts and computed sanctions must appear among the amounts in the record. An unrecorded price leaves only that act open.
+
+## Reading by section
+
+- **§1.** The allowance is the lower of a tenth and the scheduled amount. Instalments and items sold together share a price, while each period of a continuing service or rent stands alone (`parts`). The postal bank changes on 31 December 2026.
+- **§2.** Each side is tested under its own provision: business giver or receiver, private giver or receiver, tourist, lawyer or accountant (`deals`, `tourist`). In §2(f) there is no tenth, because it speaks of a sum in cash.
+- **§2(g), (g1).** The bill rule starts on 31 March 2026. The invoice and receipt must concern the bill's source deal and be shown by the payment date (`bills`).
+- **§3.** The family exception covers section 2 but not wages, and not cheques under §4 (`family`). The exemption order protects the listed authority itself.
+- **§§4–5, second schedule.** Names and identity numbers are read on the day of the act. The ban on honouring starts on 1 July 2019. The Minister's power to narrow permitted services for a second endorsement is left to the record (`endorse`).
+- **§§6–19.** A file is one breach of one provision by one person in one act. Payment dates, the 45 and 90 day limits, deemed demand, appeal without stay, repetition within two years and refund after indictment are dated (`process`, `repeat`, `indictment`). The sanction uses the excess over the allowance. It is not computed for wages, §2(f) or a failure to document under §29, which has no base for electronic payments. Interest and exact updating are external.
+- **§§20–22.** The Penal Code fine that caps the penalty is supplied from outside. Evasion purpose is an open finding.
+- **§§23–27, 28–33, 41–42, 44.** Office and approvals are read on the day they were given. The end of the §41 arrangement is an open finding. Extension under §42 cannot pass the end of 2024.
+- **§39–40.** Old loans and one-off deals stay outside, cheques deposited for safekeeping before 1 July 2019 too. In the first nine months only a repeat after a written warning is sanctioned (`warning`).
+- **First schedule.** The text gives only the current amounts. For acts before 31 March 2026 whether they applied is an open finding (`start`).
+
+## Questions for review
+
+1. **§1, §2(g).** An employer pays 5,000 of a 10,000 wage in cash. The 10% limb omits wages. Does the 6,000 limb still allow it? The draft leaves it open, and finds a breach at 6,001 (`wages`).
+2. **§2(g1)(2)(a), §2(g).** A bank discounts a 25,000 bill for a trader with both documents. The opening words save §2(g), which now bans discounts. The draft lets the express permission prevail (`bills`).
+3. **§2(g1)(2)(b).** A private person discounts a foreign currency bill of 20,000. Does the 25,000 figure also relax §2(g)? The draft leaves it open (`special`).
+4. **§2(f).** Does the higher limit depend on the client not being a business? The draft says so (`tourist`).
+5. **§6(c).** Is the rate applied to all cash or only to the part above the allowance? The definition of cash payment supports the excess (`parts`).

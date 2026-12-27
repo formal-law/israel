@@ -1,0 +1,4 @@
+define case1()
+  under "An inspector appointed by the serving Director keeps the power. A home needs a court order" if רשאי_לפעול(@פ1) and not רשאי_לפעול(@פ2) and not רשאי_לפעול(@פ3)
+define case2()
+  under "An inspector appointed by the serving Director keeps the power. A home needs a court order (2)" if not (מוסמך(@אבי,@אכיפה,@20260301))

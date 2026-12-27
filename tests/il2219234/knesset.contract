@@ -1,0 +1,8 @@
+define case1()
+  under "In a recess the Speaker may move the plenary discussion only" if מועד_חלופי_למליאה(@5785,@20250701) and not מועד_חלופי_למליאה(@5785,@20250610)
+define case2()
+  under "In a recess the Speaker may move the plenary discussion only (2)" if יום_האחדות_צוין(@מליאה,@5785,@20250701) and not יום_האחדות_צוין(@ועדה,@5785,@20250701)
+define case3()
+  under "In a recess the Speaker may move the plenary discussion only (3)" if across some record (מועד_כשר(@ועדה,@5785,@20250610)) and across some record (not (מועד_כשר(@ועדה,@5785,@20250610)))
+define case4()
+  under "In a recess the Speaker may move the plenary discussion only (4)" if מועד_כשר(@ועדה,@5785,@20250610) or not מועד_סמוך(@20250610,@20250528)

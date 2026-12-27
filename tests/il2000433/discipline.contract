@@ -1,0 +1,8 @@
+define case1()
+  under "Two notaries were suspended after an indictment. Only one conviction reached the tribunal within 30 days of becoming final" if מושעה(@דנה,@20240601) and not מושעה(@דנה,@20240701)
+define case2()
+  under "Two notaries were suspended after an indictment. Only one conviction reached the tribunal within 30 days of becoming final (2)" if מושעה(@רון,@20240531) and not מושעה(@רון,@20240601)
+define case3()
+  under "Two notaries were suspended after an indictment. Only one conviction reached the tribunal within 30 days of becoming final (3)" if ערעור_במועד(@ה1,@דנה) and not ערעור_במועד(@ה2,@רון)
+define case4()
+  under "Two notaries were suspended after an indictment. Only one conviction reached the tribunal within 30 days of becoming final (4)" if אמצעי_חורג(@ה2) and not אמצעי_חורג(@ה1)

@@ -1,0 +1,6 @@
+define case1()
+  under "A tourist may spend up to 40,000. Another customer has the ordinary limit. A lawyer has a separate limit without a tenth" if not (הפר(@חנות,@מ1,@ס2ה) or הפר(@חנות,@מ1,@ס2א))
+define case2()
+  under "A tourist may spend up to 40,000. Another customer has the ordinary limit. A lawyer has a separate limit without a tenth (2)" if הפר(@חנות,@מ2,@ס2ה) and הפר(@תייר1,@מ2,@ס2ה) and not הפר(@חנות,@מ2,@ס2א)
+define case3()
+  under "A tourist may spend up to 40,000. Another customer has the ordinary limit. A lawyer has a separate limit without a tenth (3)" if חשוף_לקנס(@עורכת_דין,@מ3,@ס2ו) and not הפר(@עורכת_דין,@מ4,@ס2ו)

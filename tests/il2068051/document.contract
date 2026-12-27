@@ -1,0 +1,6 @@
+define case1()
+  under "The duty to record the means of payment lasts until the business records it" if טרם_תיעד(@חנות,@מ1,@20260501) and not טרם_תיעד(@חנות,@מ1,@20260601) and not טרם_תיעד(@לקוח,@מ1,@20260401)
+define case2()
+  under "A purpose to evade section 2 decides whether a false document is the special offence" if across some record (עבירת_מרמה(@דן,@ע1,@20260501)) and across some record (not (עבירת_מרמה(@דן,@ע1,@20260501)))
+define case3()
+  under "A purpose to evade section 2 decides whether a false document is the special offence (2)" if עבירת_מרמה(@דן,@ע1,@20260501) or not במטרה_להתחמק_מסעיף_2(@דן,@ע1)

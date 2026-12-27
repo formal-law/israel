@@ -1,0 +1,2 @@
+define case1()
+  under "Outside a recess the Speaker has no such power" if not (רשאי_לקבוע_מועד_אחר_למליאה(@נועה,@5786,@20260501))

@@ -1,0 +1,2 @@
+define case1()
+  under "A second breach on the anniversary two years later is repeated, a day later it is not" if הפרה_חוזרת(@תיק2,@תיק1) and not הפרה_חוזרת(@תיק3,@תיק1)

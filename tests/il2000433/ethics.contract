@@ -1,0 +1,8 @@
+define case1()
+  under "Two clients told Dana one secret. Her clerk discloses it after one waiver and again after both. Income goes to a partner's widow and to a broker" if הפר_סודיות(@פקיד,@מ1)
+define case2()
+  under "Two clients told Dana one secret. Her clerk discloses it after one waiver and again after both. Income goes to a partner's widow and to a broker (2)" if not (הפר_סודיות(@פקיד,@מ2))
+define case3()
+  under "Two clients told Dana one secret. Her clerk discloses it after one waiver and again after both. Income goes to a partner's widow and to a broker (3)" if עבר_על_האתיקה(@דנה,@מ4)
+define case4()
+  under "Two clients told Dana one secret. Her clerk discloses it after one waiver and again after both. Income goes to a partner's widow and to a broker (4)" if not (עבר_על_האתיקה(@דנה,@מ3))

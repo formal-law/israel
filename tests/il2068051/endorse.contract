@@ -1,0 +1,8 @@
+define case1()
+  under "A bank may honour a cheque endorsed once, or again to a supervised body, but not endorsed again to a private person" if אסור_לפרוע(@בנק,@ש1,@20260410) and not אסור_לפרוע(@בנק,@ש1,@20260401)
+define case2()
+  under "A bank may honour a cheque endorsed once, or again to a supervised body, but not endorsed again to a private person (2)" if not (אסור_לפרוע(@בנק,@ש2,@20260410) or אסור_לפרוע(@בנק,@ש3,@20260410))
+define case3()
+  under "A bank may honour a cheque endorsed once, or again to a supervised body, but not endorsed again to a private person (3)" if עיצום_על_פורע(@בנק,@פ1,@המפקח_על_הבנקים) and not עיצום_על_פורע(@בנק,@פ1,@המפקח_לפי_חוק_הדואר)
+define case4()
+  under "A bank may honour a cheque endorsed once, or again to a supervised body, but not endorsed again to a private person (4)" if הפר(@דן,@ה5,@ס4ה) and הפר(@רות,@ה5,@ס4ה) and not הפר(@דן,@ה1,@ס4ה)

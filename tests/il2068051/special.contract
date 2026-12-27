@@ -1,0 +1,6 @@
+define case1()
+  under "A foreign currency bill uses 25,000 instead of 6,000. Whether that also covers a discount is open" if הפר(@דן,@מ2,@ס2ז1) and not הפר(@דן,@מ1,@ס2ז1) and not הפר(@דן,@מ3,@ס2ז1)
+define case2()
+  under "A foreign currency bill uses 25,000 instead of 6,000. Whether that also covers a discount is open (2)" if across some record (הפר(@דן,@מ3,@ס2ז)) and across some record (not (הפר(@דן,@מ3,@ס2ז)))
+define case3()
+  under "A foreign currency bill uses 25,000 instead of 6,000. Whether that also covers a discount is open (3)" if הפר(@דן,@מ3,@ס2ז) or התקרה_המוגדלת_חלה_גם_לפי_ז(@שטר3)

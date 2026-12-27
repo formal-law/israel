@@ -1,0 +1,6 @@
+define case1()
+  under "A buyer who did not know the payment details reports them through the six month day" if אין_לתת_אישור(@רות,@דירה2,@20260301) and not אין_לתת_אישור(@דן,@דירה1,@20260301)
+define case2()
+  under "A buyer who did not know the payment details reports them through the six month day (2)" if טרם_דיווח_פרטי_תשלום(@דן,@דירה1,@20260228) and not איחור_בדיווח(@דן,@דירה1,@20260228)
+define case3()
+  under "A buyer who did not know the payment details reports them through the six month day (3)" if איחור_בדיווח(@דן,@דירה1,@20260301) and not איחור_בדיווח(@דן,@דירה1,@20260315)

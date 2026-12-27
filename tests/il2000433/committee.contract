@@ -1,0 +1,4 @@
+define case1()
+  under "Two committees of seven. The second has only one member proposed by the Bar" if הוועדה_כדין(@ועדה1)
+define case2()
+  under "Two committees of seven. The second has only one member proposed by the Bar (2)" if not (הוועדה_כדין(@ועדה2))

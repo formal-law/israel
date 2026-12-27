@@ -1,7 +1,34 @@
-Consolidation: https://he.wikisource.org/w/index.php?oldid=3079912 (CC BY-SA 4.0). Gazette: https://fs.knesset.gov.il/25/law/25_lsr_3568695.pdf.
+# Supervision of Prices of Public Day Camps Law, 5777-2017
 
-Compared operative paragraphs against the pinned mirror and Gazette 3117 §106, §§116–117. No linked printing correction found in the pinned material. The snapshot assumes the full three-month postponement from 1 October 2024 to 1 January 2025. The postponement instrument was not independently checked here. The old regime covers pre-switch accrual. Old overdue balances restart the fee clock at the switch. Later maturities preserve the selected interest/indexation category, capitalizing prior interest. Pending covered proceedings use the new rules for later decisions.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-Expected day 45 to be timely and the next day late only for that debtor with an unpaid balance and no stay. A charge for a different act cannot trigger a refund. Rebinding the indictment to any act in temporary copies failed the refund contract. Open stay evidence remains variable. Each service denotes one offer or delivery. Orders denote versions. Assume one applicable order and one price per service in comparable units. The §7 same-ministry exception affects only the basket. Each requester needs an alternative in their own zone. The requester domain must be exhaustive and an empty set satisfies the universal reading. Prices, regional order history, proximity of hours, aggregated attendance, votes and ministry appointments are external. Majority means three of four. The consolidation notes a 2018 price order. No actual cap is assumed. §25(c) uses a payment preceding indictment as the tested sequence.
+## Sources
 
-One snapshot per relevant reporting period and assessment date, one notice, demand, payment sequence and appeal per person and act. Acts include omissions. A distinct provision joins prior and current violations. Individuals and organizations share the actor domain. Counts, dates (YYYYMMDD or month-day for recurring duties), elapsed days since the relevant service, amounts and assignments are single-valued evidence. Include every relevant numeric value and explicitly exclude alternatives when proving absence. Statutory bases identify discretionary exposure. Actual imposition, service, extensions, performance, prior findings, two-year calendar comparison, orders, external definitions, CPI arithmetic, rates, reductions and release restrictions are record evidence. The model classifies accrual and refund grounds without calculating a complete ledger. No full legal review.
+[Pinned consolidation](https://he.wikisource.org/w/index.php?oldid=3079912), CC BY-SA 4.0. [Gazette](https://fs.knesset.gov.il/25/law/25_lsr_3568695.pdf), Sefer HaHukim 3117, §106 and §§116–117, compared with the operative text. No printing correction was found in the pinned material. The rules assume that the start of the interest amendment was postponed from 1 October 2024 to 1 January 2025. The postponing order was not checked here. The consolidation mentions a price order from 2018. No actual price is assumed.
+
+## How to supply records
+
+* Dates are `YYYYMMDD`. Anniversaries and day counts end on the day with the same number or the last counted day, which still belongs to the period.
+* A service is what one operator gave or offered in one camp. Prices are whole shekels and include consideration in kind. A missing price stays open.
+* Record every price order with its day, coverage, maximum price and basket items. Record every request for a camp and every alternative given.
+* A violation has one violator, one provision and one day. Record continuing days as one number.
+* Committee members vote only at meetings they attended.
+
+## Reading by section
+
+* **1.** A body counts as public when a local authority holds at least half of the capital, votes or appointments. Control, state support and public buildings are classifications to be supplied.
+* **2–4.** Three of the four members form a quorum and a decision. The interior ministry must be among the supporters. A demand binds a public body until it answers.
+* **5.** The governing order is the last one made by 1 February. An order made later in February waits for the next year.
+* **6–7.** The exception for a special camp needs a regular camp that was actually offered, and every requester must have received one in the zone of residence. The other ministry's exception removes only the basket duty, and one ministry must meet all three conditions.
+* **9–12.** Powers depend on the day of action, a badge, a certificate and the scope of the appointment. Homes require a court order.
+* **13–19.** Sums are stated before index updating and reduction. A repeated breach adds the base sum and each continuing day adds a fiftieth. Index figures and reduction rules are external.
+* **15–22.** Silence makes the notice a demand when the argument period ends, and payment is due 45 days later. An appeal does not suspend payment by itself. Interest follows the old wording until the end of 2024. The amount of interest belongs to the interest law.
+* **23–25.** Publication lasts four years for a corporation and two for an individual. One act bears one sum. Payment is refunded when a later indictment rests on new facts.
+
+## Questions for review
+
+1. **5(e).** Does an order made on 2 February 2025 govern the summer of 2025? The earlier order continues “for that year”. The draft applies the 2024 order until 31 January 2026 (`prices`).
+2. **6(c).** Is a special camp lawful if nobody asked for a regular one? The draft requires that a matching camp was offered in any case. A camp with no alternative violates the price rule (`alternative`).
+3. **3(b).** Is the majority counted from all four members or from those present? Two votes of three present do not suffice in the draft (`committee`).
+4. **16(d), 20.** After silence, does payment fall due 45 or 90 days after the notice? The draft says 90, because the demand is treated as delivered at the end of the argument period (`penalty`).
+5. **17(b).** Is “within two years” measured between the breaches or from the sanction? The draft compares the breaches (`amounts`).

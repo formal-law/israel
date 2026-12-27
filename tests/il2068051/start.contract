@@ -1,0 +1,8 @@
+define case1()
+  under "An old sale agreement is outside the Law, an old continuing service is not. Earlier limits need separate proof" if not (הפר(@חנות,@מ1,@ס2א))
+define case2()
+  under "An old sale agreement is outside the Law, an old continuing service is not. Earlier limits need separate proof (2)" if across some record (הפר(@חנות,@מ2,@ס2א)) and across some record (not (הפר(@חנות,@מ2,@ס2א)))
+define case3()
+  under "An old sale agreement is outside the Law, an old continuing service is not. Earlier limits need separate proof (3)" if (הפר(@חנות,@מ2,@ס2א) and הפר(@חנות,@מ3,@ס2א)) or not הסכומים_הנוכחיים_חלו(@20190601)
+define case4()
+  under "An old sale agreement is outside the Law, an old continuing service is not. Earlier limits need separate proof (4)" if not (אכיפה_אפשרית(@חנות,@מ2,@ס2א))

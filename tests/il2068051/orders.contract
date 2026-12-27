@@ -1,0 +1,6 @@
+define case1()
+  under "The schedule order needs the Economy Minister for wages only. The Director reports for 2020 to 2023" if הצו_אושר_כדין(@צו1,@20200101) and not הצו_אושר_כדין(@צו2,@20200101)
+define case2()
+  under "The schedule order needs the Economy Minister for wages only. The Director reports for 2020 to 2023 (2)" if טרם_דיווח_לוועדה(@המנהל,@2020,@20200101) and not טרם_דיווח_לוועדה(@המנהל,@2024,@20240101)
+define case3()
+  under "The schedule order needs the Economy Minister for wages only. The Director reports for 2020 to 2023 (3)" if תיקון_בתוקף(@הגנת_השכר,@20200101) and not תיקון_בתוקף(@איסור_הלבנת_הון_הוראת_שעה,@20240101)

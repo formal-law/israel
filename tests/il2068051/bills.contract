@@ -1,0 +1,8 @@
+define case1()
+  under "The rule on bills starts on 31 March 2026. A matching invoice and receipt permit a business exchange up to 25,000" if not (הפר(@סוחר,@מ1,@ס2ז1) or הפר(@מוסד,@מ1,@ס2ז1))
+define case2()
+  under "The rule on bills starts on 31 March 2026. A matching invoice and receipt permit a business exchange up to 25,000 (2)" if הפר(@סוחר,@מ2,@ס2ז1) and הפר(@מוסד,@מ2,@ס2ז1)
+define case3()
+  under "The rule on bills starts on 31 March 2026. A matching invoice and receipt permit a business exchange up to 25,000 (3)" if הפר(@סוחר,@מ3,@ס2ז1) and not הפר(@סוחר,@מ5,@ס2ז1)
+define case4()
+  under "The rule on bills starts on 31 March 2026. A matching invoice and receipt permit a business exchange up to 25,000 (4)" if not (הפר(@מוסד,@מ4,@ס2ז) or הפר(@מוסד,@מ4,@ס2ז1))
