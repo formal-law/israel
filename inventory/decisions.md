@@ -106,6 +106,9 @@ including where they differ from a provisional recommendation. These are languag
 | The scope of a permit and the correct party | [International rules and trade](questions/border.md) |
 | The date of service and earlier conditions | [Service and historical changes](questions/transitions.md) |
 | Linked claims, negotiation and sale | [Contracts, sale and remedies](questions/agreements.md) |
+| Changes to jurisdiction, summons and testimony | [Criminal procedure](questions/procedure.md) |
+| Preparation for admission and evidence of training | [Disability access](questions/access.md) |
+| Continuity of orders and grounds for restriction | [Prison administration](questions/prisons.md) |
 
 ## Three comparisons with the preceding rules
 
