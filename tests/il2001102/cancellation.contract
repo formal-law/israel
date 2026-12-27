@@ -1,0 +1,4 @@
+define case1()
+  under "A producer that acquires control means in the transmission company gives a ground under 9(a), without the Minister" if עילה_לפי_9א(@ה1,@ר1) and מבוטל(@ר1,@20240601)
+define case2()
+  under "The same decision has no such ground once the holding has ended" if not (עילה_לפי_9א(@ה2,@ר3) or מבוטל(@ר3,@20240601))

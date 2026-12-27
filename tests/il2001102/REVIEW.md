@@ -21,11 +21,11 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 * **4, 6, 6A.** Structural and personal bars are tested on the day the application is considered. Market shares are compared as multiplied totals. The former law on ministerial approval of old licences is an open finding.
 * **7, 9(d), 14, 16, 31A, 33, 58.** One table states who makes each instrument and whose consultation, consent or approval must come first. Publication is a separate duty and not a condition of validity. Whether service criteria fit the development plan (§33) is left to external evidence.
 * **8.** The considerations are tested for applications and for approvals under §§11–13.
-* **9, 17A.** A licence ends only by a decision made with authority: ground, hearing, and ministerial approval where required. Payment before cancellation ends the §17A duty.
+* **9, 17A.** A licence ends only by a decision made with authority: ground, hearing, and ministerial approval where required. Payment before cancellation ends the §17A duty. The structural bars of §6(d1)–(h) are also a §9(a) ground when they arise after the grant. That test reads recorded grants, terms and cancellations and leaves out the transition licences given despite §6.
 * **11–15.** Approval must precede the transaction.
 * **22–29, 41.** Office is computed from the appointment, its term and each way it can end. A conflict of interest bars appointment and is reported as a prohibition afterwards. It does not end the office by itself.
 * **46–50.** Every owner or possessor must consent or be served with an authorisation. The 25 days must have passed in full.
-* **52–55.** Conduct and penalties are stated. The base fines and the mental element outside §52(b) come from the Penal Law. Interference and connection under §54 are read as acts without right or the supplier's permission.
+* **52–55.** Conduct and penalties are stated. A failure to keep up the service (§17(a)(4)) is recorded as an incident, and whether all needed steps were taken is an open finding. The base fines and the mental element outside §52(b) come from the Penal Law. Interference and connection under §54 are read as acts without right or the supplier's permission.
 * **60, 60A.** Extensions feed the single definition of a licence in force. Replacement of the unified licence is recorded per branch, not per area.
 * **64–66** amend the Government Companies Law, the Administrative Offences Law and the Civil Service (Appointments) Law. Their combined text belongs to those titles. Sections 7(b), 49(a), 58D(c–d) and the tax definitions of §62(f)(3) were read quickly or left to external evidence.
 
