@@ -1,0 +1,6 @@
+define case1()
+  under "A month ends on the matching day or on the last day of a shorter month" if חלפו_חודשים(@1,@20270131,@20270228) and not חלפו_חודשים(@1,@20270131,@20270227)
+define case2()
+  under "A month ends on the matching day or on the last day of a shorter month (2)" if חלפו_יותר_מחודשים(@1,@20270131,@20270301) and not חלפו_יותר_מחודשים(@1,@20270131,@20270228)
+define case3()
+  under "Sixty days end on 30 September. The day after is late" if חלפו_יותר_מ(@60,@20260801,@20261001) and not חלפו_יותר_מ(@60,@20260801,@20260930)

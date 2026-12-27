@@ -1,0 +1,4 @@
+book il2000626.units/calendar.law lexicon ../../../hereby/lexicons/he.txt
+book il2000626.units/trader-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000626.units/trader.law lexicon ../../../hereby/lexicons/he.txt
+record trader2.law lexicon ../../../hereby/lexicons/he.txt

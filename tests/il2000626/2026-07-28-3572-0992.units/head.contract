@@ -1,0 +1,6 @@
+define case1()
+  under "The search committee recommends by three of its five members. One colleague's vote is no substitute" if מונה_מנהל_כללי_כדין(@מועמדת,@20260410) or ניגוד_עניינים_תדיר_באיתור(@יבואן)
+define case2()
+  under "The search committee recommends by three of its five members. One colleague's vote is no substitute (2)" if across some record (המלצת_איתור_תקפה(@המ1,@מועמדת,@20260310)) and across some record (not (המלצת_איתור_תקפה(@המ1,@מועמדת,@20260310)))
+define case3()
+  under "The search committee recommends by three of its five members. One colleague's vote is no substitute (3)" if not (מונה_מנהל_כללי_כדין(@אחר,@20260410))

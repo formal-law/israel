@@ -1,0 +1,8 @@
+define case1()
+  under "The drinking-water condition of the European route ends on 1 January 2027 and never existed in the American one" if not התנאים_הנוספים_מתקיימים(@ברז,@תנאי_המסלול_האירופי,@20261231) and התנאים_הנוספים_מתקיימים(@ברז,@תנאי_המסלול_האירופי,@20270101)
+define case2()
+  under "The drinking-water condition of the European route ends on 1 January 2027 and never existed in the American one (2)" if התנאים_הנוספים_מתקיימים(@ברז,@תנאי_המסלול_האמריקאי,@20261231)
+define case3()
+  under "Composition limits follow the standard. A missing measurement fails" if not הרכב_תקין(@סבון) and not הרכב_תקין(@אבקה) and הרכיב_נבדק(@אבקה,@נתרן) and not הרכיב_נבדק(@אבקה,@כלורידים_במכונה)
+define case4()
+  under "Composition limits follow the standard. A missing measurement fails (2)" if across some record (התנאים_הנוספים_מתקיימים(@מנורה,@תנאי_המסלול_האירופי,@20260801)) and across some record (not (התנאים_הנוספים_מתקיימים(@מנורה,@תנאי_המסלול_האירופי,@20260801)))

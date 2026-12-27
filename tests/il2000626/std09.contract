@@ -1,0 +1,8 @@
+define case1()
+  under "An approval lasts two years and covers one laboratory in one field. A refusal ground defeats it" if מעבדה_מאושרת(@מעבדה1,@חשמל,@אישור_בדיקה,@20280731) and not מעבדה_מאושרת(@מעבדה1,@חשמל,@אישור_בדיקה,@20280801)
+define case2()
+  under "An approval lasts two years and covers one laboratory in one field. A refusal ground defeats it (2)" if across some record (מעבדה_מאושרת(@מעבדה2,@חשמל,@אישור_בדיקה,@20261001)) and across some record (not (מעבדה_מאושרת(@מעבדה2,@חשמל,@אישור_בדיקה,@20261001)))
+define case3()
+  under "A plain approval supports a standards certificate, not a certificate of foreign regulation" if ראיה_לתוכנה(@תע1) and not תעודה_קבילה(@תע2)
+define case4()
+  under "A plain approval supports a standards certificate, not a certificate of foreign regulation (2)" if תעודה_קבילה(@תע4) and not תעודה_קבילה(@תע3)

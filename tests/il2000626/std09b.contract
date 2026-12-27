@@ -1,0 +1,6 @@
+define case1()
+  under "Immediate suspension works before the hearing. An ordinary revocation does not" if מאושרת_בתחום_כלשהו(@מעבדה1,@20260801) and not מאושרת_בתחום_כלשהו(@מעבדה1,@20261001) and איחור_בשמיעת_המעבדה(@צעד1)
+define case2()
+  under "Immediate suspension works before the hearing. An ordinary revocation does not (2)" if מאושרת_בתחום_כלשהו(@מעבדה3,@20261001)
+define case3()
+  under "Immediate suspension works before the hearing. An ordinary revocation does not (3)" if הפרת_מעבדה(@מעבדה3,@ייעוץ_לתיקון_ליקוי,@20261002) and not הפרת_מעבדה(@מעבדה3,@ייעוץ_בלי_אישור_מראש,@20261002)

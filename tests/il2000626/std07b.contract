@@ -1,0 +1,8 @@
+define case1()
+  under "The American list has its own dates and no exception for portable fire equipment" if חובת_העברת_חיקוק(@הגנת_הסביבה,@תקנות4,@אמריקאית,@20261122) and not איחור_בהעברת_חיקוק(@הגנת_הסביבה,@תקנות4,@אמריקאית,@20261122)
+define case2()
+  under "The American list has its own dates and no exception for portable fire equipment (2)" if איחור_בהעברת_חיקוק(@הגנת_הסביבה,@תקנות4,@אמריקאית,@20261123)
+define case3()
+  under "The American list has its own dates and no exception for portable fire equipment (3)" if ההתאמה_אינה_חלה(@תקנות_כיבוי,@אמריקאית) and not ההתאמה_אינה_חלה(@תקנות_כיבוי,@אירופית)
+define case4()
+  under "Parallel conduct protects only the trader who chose that route, from publication of the order" if אין_אחריות_פלילית(@דן,@מצבר,@אירופית,@20270201) and not אין_אחריות_פלילית(@דן,@מצבר,@אירופית,@20261123) and not אין_אחריות_פלילית(@רות,@מצבר,@אירופית,@20270201)

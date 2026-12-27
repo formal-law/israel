@@ -1,0 +1,8 @@
+define case1()
+  under "Only an inspector who meets every condition may act. Homes need a warrant" if הפעולה_מותרת(@ביקור1) or not יסוד_להניח_ייצור_או_החזקה_של_מצרך_שחל_עליו_תקן(@ביקור1)
+define case2()
+  under "Only an inspector who meets every condition may act. Homes need a warrant (2)" if across some record (הפעולה_מותרת(@ביקור1)) and across some record (not (הפעולה_מותרת(@ביקור1)))
+define case3()
+  under "Only an inspector who meets every condition may act. Homes need a warrant (3)" if not (הפעולה_מותרת(@ביקור2))
+define case4()
+  under "Only an inspector who meets every condition may act. Homes need a warrant (4)" if not (הפעולה_מותרת(@ביקור3))

@@ -1,0 +1,6 @@
+define case1()
+  under "The proposed price applies until the order. The excess over the order is then returned" if המחיר_המותר(@בדיקה,@1000,@20261102) and not המחיר_המותר(@בדיקה,@1000,@20270101) and המחיר_המותר(@הדרכה,@1000,@20270101)
+define case2()
+  under "The proposed price applies until the order. The excess over the order is then returned (2)" if איחור_בהחלטה_על_המחירון(@הצעה,@20261102) and not איחור_בהחלטה_על_המחירון(@הצעה,@20261101)
+define case3()
+  under "The proposed price applies until the order. The excess over the order is then returned (3)" if חובת_השבת_הפרש(@דן,@בדיקה,@20270101) and not חובת_השבת_הפרש(@רות,@בדיקה,@20270101)

@@ -1,26 +1,40 @@
 {
   "parts": [
+    "calendar",
+    "base",
     "std01",
+    "chair",
+    "board",
+    "head",
+    "panel",
+    "panelhead",
     "std02",
     "std03",
     "std04",
+    "legacy",
+    "intl",
+    "adopt",
     "std05",
+    "trader",
     "std06",
     "std07",
     "std08",
     "std09",
+    "marks",
     "std10",
     "std11",
-    "std12",
-    "std13",
-    "std14",
-    "std15",
-    "temporary",
-    "cement"
+    "misc",
+    "sched3",
+    "sched4",
+    "extra",
+    "europe",
+    "america"
   ],
   "assemblies": {
     "std01": {
       "books": [
+        "calendar.law",
+        "std01-deps.law",
         "std01.law"
       ],
       "record": "std01.cases.law",
@@ -28,6 +42,8 @@
     },
     "std02": {
       "books": [
+        "calendar.law",
+        "std02-deps.law",
         "std02.law"
       ],
       "record": "std02.cases.law",
@@ -35,6 +51,8 @@
     },
     "std03": {
       "books": [
+        "calendar.law",
+        "std03-deps.law",
         "std03.law"
       ],
       "record": "std03.cases.law",
@@ -42,6 +60,8 @@
     },
     "std04": {
       "books": [
+        "calendar.law",
+        "std04-deps.law",
         "std04.law"
       ],
       "record": "std04.cases.law",
@@ -49,6 +69,8 @@
     },
     "std05": {
       "books": [
+        "calendar.law",
+        "std05-deps.law",
         "std05.law"
       ],
       "record": "std05.cases.law",
@@ -56,6 +78,8 @@
     },
     "std06": {
       "books": [
+        "calendar.law",
+        "std06-deps.law",
         "std06.law"
       ],
       "record": "std06.cases.law",
@@ -63,6 +87,8 @@
     },
     "std07": {
       "books": [
+        "calendar.law",
+        "std07-deps.law",
         "std07.law"
       ],
       "record": "std07.cases.law",
@@ -70,6 +96,8 @@
     },
     "std08": {
       "books": [
+        "calendar.law",
+        "std08-deps.law",
         "std08.law"
       ],
       "record": "std08.cases.law",
@@ -77,6 +105,8 @@
     },
     "std09": {
       "books": [
+        "calendar.law",
+        "std09-deps.law",
         "std09.law"
       ],
       "record": "std09.cases.law",
@@ -84,6 +114,8 @@
     },
     "std10": {
       "books": [
+        "calendar.law",
+        "std10-deps.law",
         "std10.law"
       ],
       "record": "std10.cases.law",
@@ -91,54 +123,172 @@
     },
     "std11": {
       "books": [
+        "calendar.law",
+        "std11-deps.law",
         "std11.law"
       ],
       "record": "std11.cases.law",
       "contract": "std11.contract"
     },
-    "std12": {
+    "calendar": {
       "books": [
-        "std12.law"
+        "calendar.law"
       ],
-      "record": "std12.cases.law",
-      "contract": "std12.contract"
+      "record": "calendar.cases.law",
+      "contract": "calendar.contract"
     },
-    "std13": {
+    "base": {
       "books": [
-        "std13.law"
+        "calendar.law",
+        "base-deps.law",
+        "base.law"
       ],
-      "record": "std13.cases.law",
-      "contract": "std13.contract"
+      "record": "base.cases.law",
+      "contract": "base.contract"
     },
-    "std14": {
+    "chair": {
       "books": [
-        "std14.law"
+        "calendar.law",
+        "chair-deps.law",
+        "chair.law"
       ],
-      "record": "std14.cases.law",
-      "contract": "std14.contract"
+      "record": "chair.cases.law",
+      "contract": "chair.contract"
     },
-    "std15": {
+    "board": {
       "books": [
-        "std15.law"
+        "calendar.law",
+        "board-deps.law",
+        "board.law"
       ],
-      "record": "std15.cases.law",
-      "contract": "std15.contract"
+      "record": "board.cases.law",
+      "contract": "board.contract"
     },
-    "temporary": {
+    "head": {
       "books": [
-        "temporary-deps.law",
-        "temporary.law"
+        "calendar.law",
+        "head-deps.law",
+        "head.law"
       ],
-      "record": "temporary-merged.cases.law",
-      "contract": "temporary.contract"
+      "record": "head.cases.law",
+      "contract": "head.contract"
     },
-    "cement": {
+    "panel": {
       "books": [
-        "cement-deps.law",
-        "cement.law"
+        "calendar.law",
+        "panel-deps.law",
+        "panel.law"
       ],
-      "record": "cement-merged.cases.law",
-      "contract": "cement.contract"
+      "record": "panel.cases.law",
+      "contract": "panel.contract"
+    },
+    "panelhead": {
+      "books": [
+        "calendar.law",
+        "panelhead-deps.law",
+        "panelhead.law"
+      ],
+      "record": "panelhead.cases.law",
+      "contract": "panelhead.contract"
+    },
+    "legacy": {
+      "books": [
+        "calendar.law",
+        "legacy-deps.law",
+        "legacy.law"
+      ],
+      "record": "legacy.cases.law",
+      "contract": "legacy.contract"
+    },
+    "intl": {
+      "books": [
+        "calendar.law",
+        "intl-deps.law",
+        "intl.law"
+      ],
+      "record": "intl.cases.law",
+      "contract": "intl.contract"
+    },
+    "adopt": {
+      "books": [
+        "calendar.law",
+        "adopt-deps.law",
+        "adopt.law"
+      ],
+      "record": "adopt.cases.law",
+      "contract": "adopt.contract"
+    },
+    "trader": {
+      "books": [
+        "calendar.law",
+        "trader-deps.law",
+        "trader.law"
+      ],
+      "record": "trader.cases.law",
+      "contract": "trader.contract"
+    },
+    "marks": {
+      "books": [
+        "calendar.law",
+        "marks-deps.law",
+        "marks.law"
+      ],
+      "record": "marks.cases.law",
+      "contract": "marks.contract"
+    },
+    "misc": {
+      "books": [
+        "calendar.law",
+        "misc-deps.law",
+        "misc.law"
+      ],
+      "record": "misc.cases.law",
+      "contract": "misc.contract"
+    },
+    "sched3": {
+      "books": [
+        "calendar.law",
+        "sched3-deps.law",
+        "sched3.law"
+      ],
+      "record": "sched3.cases.law",
+      "contract": "sched3.contract"
+    },
+    "sched4": {
+      "books": [
+        "calendar.law",
+        "sched4-deps.law",
+        "sched4.law"
+      ],
+      "record": "sched4.cases.law",
+      "contract": "sched4.contract"
+    },
+    "extra": {
+      "books": [
+        "calendar.law",
+        "extra-deps.law",
+        "extra.law"
+      ],
+      "record": "extra.cases.law",
+      "contract": "extra.contract"
+    },
+    "europe": {
+      "books": [
+        "calendar.law",
+        "europe-deps.law",
+        "europe.law"
+      ],
+      "record": "europe.cases.law",
+      "contract": "europe.contract"
+    },
+    "america": {
+      "books": [
+        "calendar.law",
+        "america-deps.law",
+        "america.law"
+      ],
+      "record": "america.cases.law",
+      "contract": "america.contract"
     }
   }
 }

@@ -1,0 +1,8 @@
+define case1()
+  under "The deputy acts for a departed chair for six months. Then the board must elect a new deputy" if חבר_ועד(@סגנית,@20260901) and not חבר_ועד(@מתחזה,@20260901)
+define case2()
+  under "The deputy acts for a departed chair for six months. Then the board must elect a new deputy (2)" if ממלא_מקום_היושב_ראש(@סגנית,@20270301) and not חובה_לבחור_סגן_חדש(@20270301)
+define case3()
+  under "The deputy acts for a departed chair for six months. Then the board must elect a new deputy (3)" if not ממלא_מקום_היושב_ראש(@סגנית,@20270302) and חובה_לבחור_סגן_חדש(@20270302)
+define case4()
+  under "The deputy acts for a departed chair for six months. Then the board must elect a new deputy (4)" if בחירת_סגן_כשרה(@סוחרת,@20270302) and not בחירת_סגן_כשרה(@קבלן,@20270302)

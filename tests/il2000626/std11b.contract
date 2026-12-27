@@ -1,0 +1,6 @@
+define case1()
+  under "An administrative order lasts sixty days, or ninety with court approval, and needs a hearing or an exception" if אסור_לפי_צו_מינהלי(@דן,@20260930) and not אסור_לפי_צו_מינהלי(@דן,@20261001)
+define case2()
+  under "An administrative order lasts sixty days, or ninety with court approval, and needs a hearing or an exception (2)" if אסור_לפי_צו_מינהלי(@רות,@20261030) and not אסור_לפי_צו_מינהלי(@רות,@20261031)
+define case3()
+  under "An administrative order lasts sixty days, or ninety with court approval, and needs a hearing or an exception (3)" if across some record (אסור_לפי_צו_מינהלי(@גל,@20260930)) and across some record (not (אסור_לפי_צו_מינהלי(@גל,@20260930)))

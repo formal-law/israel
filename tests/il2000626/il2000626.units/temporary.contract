@@ -1,6 +1,0 @@
-define tempActive()
-  under "tempActive" if גשרתקן_מטרת_הכרזה_לזמני(@תקןראשון,@35)
-define tempExpired()
-  under "tempExpired" if not גשרתקן_מטרת_הכרזה_לזמני(@תקןראשון,@36)
-define tempWrong()
-  under "tempWrong" if not גשרתקן_מטרת_הכרזה_לזמני(@תקןשני,@35)

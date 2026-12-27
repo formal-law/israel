@@ -1,125 +1,62 @@
-# Standards Act · first reading through 19 December 2026
+# Standards Law, 1953
 
-Gazette pages checked: SH 3572 pp.992, 1030 §112 and 1035–1036 §138 from archived issue, including rendered p.1030 and commencement text. SH 3566 pp.873–874 §29 from archived issue including rendered p.873. SH 3583 cover for subsequent publication date only.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-[Official publication](https://fs.knesset.gov.il/25/law/25_lsr_14308264.pdf) and print issues [3572](https://olaw.org.il/laws/law-3572.pdf), [3566](https://olaw.org.il/laws/law-3566.pdf), [3583](https://olaw.org.il/laws/law-3583.pdf). The Knesset adopted the broadcasting law on 16 July 2026. Section 112 changes the two references in §7(c) only. General two-year commencement under §138(a) applies as no listed exception captures §112. Retain the Communications Act wording at this cutoff and test the scheduled renaming separately on 28 July 2028 under the enacted terms. SH 3583 of 20 December 2026 is a later event and requires reassessing that scheduled change separately.
+## Sources
 
-[Consolidation by Wikisource contributors](https://he.wikisource.org/w/index.php?oldid=3104289), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Compared candidate to the pinned mirror. Removed amendment indexes, editorial emendations, secondary legislation pointers, deleted §9א stub and wiki formatting. Tables retain column delimiters and cell continuations. Schedule items use parentheses. Preserved temporal qualifications, variants and printed empty schedules. Variant dates for amendment 21 read subject to §29 including postponement, exceptions in force on publication and separate schedule 5 deletion. The chapter notes describe two conflicts in the mirror. Both were resolved against print after worker review. The verified source fragment std04print.txt supersedes std04.txt for text assembly only. The rules already distinguish all six grounds and implement the four voting seats and Institute invitation.
+* Hebrew text: [consolidation by Wikisource contributors](https://he.wikisource.org/w/index.php?oldid=3104289), revision 3104289, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). It was checked against print only at the points below. Amendment indexes and formatting were removed.
+* [SH 3566](https://olaw.org.il/laws/law-3566.pdf) pp. 873–874 §29, amendment 21. The general start is 22 January 2027. The Minister may postpone it with Economy Committee approval, for up to a year in total. The listed sections started on publication, 22 July 2026. The drinking-water item in part C of schedule 5 is deleted on 1 January 2027.
+* [SH 3572](https://olaw.org.il/laws/law-3572.pdf) p. 1030 §112 and pp. 1035–1036 §138, and its repeal by [SH 3583](https://olaw.org.il/laws/law-3583.pdf#page=2) p. 8 §§1–2.
+* [SH 1645](https://olaw.org.il/laws/law-1645.pdf) p. 52 settles the numbering of the grounds in §8(a). [SH 2591](https://olaw.org.il/laws/law-2591.pdf) p. 178 item (13) settles the adoption committee in §8ב.
+* Schedule 5 item (18) prints the Hebrew year 5781 beside 1 March 2025. The Gregorian date is used.
 
-Gazette pages checked: [SH 1645 p.52 §3(2)(a)](https://olaw.org.il/laws/law-1645.pdf) rendered page confirms environment as §8(a)(3), compatibility as (5) and כתוצאה in (6). [SH 2591 p.178 item (13)](https://olaw.org.il/laws/law-2591.pdf) rendered page expressly replaces §8ב(b)(2) with the engineers’ seat and inserts (b1) for the Institute without voting rights. The superseded seat has been removed. Historical amendments before the latest event rely on the consolidation, pending individual reconstruction and verification of older numbering and table entries. This is a statutory snapshot, without an assertion of complete independent historical collation.
+Older wording was not reconstructed. Ask about days from 22 July 2026.
 
-## Integrated chapter checks
+**Two editions.** The Hebrew is identical. The July edition also carries the renaming of the Communications Law in §7(c), due on 28 July 2028. The December edition drops it, because SH 3583 repeals it from the start. Consent of the security forces is needed in both.
 
-Each chapter uses an independent test record. Bridging records use matching common populations and exact dependency lines from the same edition.
+## How to supply records
 
-## std01
+* Name real people, products, standards and documents. Offices are held through dated appointments, and a signature counts only on a day the signer held the office.
+* An order is a document with a signature, consents, committee approval and publication, each with its own date.
+* The start of amendment 21 is derived. Supply a postponement order only if one was made. It works only if it was published before the start it postpones.
+* Professional findings stay open: conformity, danger, necessity, impression on buyers. Recorded test results in schedule 3 are closed, so an unrecorded result counts as not met.
+* Working days, committee members present, votes and index changes come from the record.
+* Schedule 3 uses a number for each standard: standard × 10,000 + part × 100 + subpart. TI 900 part 2.14 is 9000214. All 337 codes match the text.
 
-std01.txt snapshot 19 Dec 2026. SH3566 §29(c)(1) pp873–874 includes §§1,3ו(a)(4),3יג effective 22 July 2026. Definitions already operative. Separate future US reliance subject to §29 delay. Expect rebuttal personal to holder, four unjustified consecutive absences sufficient, deputy rotation treats constructors and manufacturers together, seven insufficient for board protection, search body protected at three. A different appointer cannot supply the alternate. Unknown qualifications remain open.
-Mutation in a private copy. Raising eight to nine fails std01Board. Open roster facts encode observed seat appointments by the named bodies or §27 successors, acting terms and approvals on one snapshot. Seat quotas checked locally rather than aggregate census, assuming fixed 15 and five for majority. Management assigned to CEO ahead of residual board power. Schedule content, law cross definitions, suitability, actual delay and training findings external. Each action identifies one instrument or meeting.
+## Reading by section
 
-## std02
+| Sections | Content |
+| --- | --- |
+| 1–3, 3א–3יד | Institute, chair, board, chief executive, work plans |
+| 3טו–3כה, 4–5 | Committees, their heads, voting, bylaws |
+| 6–7א, 8–8י | Setting standards, temporary standards, official status, adoption committee |
+| 9 | Ban on nonconforming products, five routes, exemptions, notices, complaints, tracing, mandatory mark |
+| 9א1–9א12 | European and American regulation: choice, orders, updates, amendment of other enactments |
+| 10–10ו | Inspectors, orders to traders, test method |
+| 11–16 | Marks, laboratories, certificates, fees, banned descriptions, exemptions |
+| 16א–16יח | Financial sanctions and warnings |
+| 17–28 | Offences, officers, orders, undertakings, general provisions |
+| Schedules 1–10 | National changes, replaced bodies, excluded and foreign-basis standards, 43 European items, four federal titles. Schedules 6, 7, 9 and 10 are empty |
 
-Expected. Technical appointments require relevant chair eligibility. One-government-member and eight votes suffice for appointment, revocation of central needs two. Two failed votes allow approved ordinary majority. Exactly half other members plus chair pass. A third meeting on same issue after two failures bypasses quorum. Seven days notice pass, six fail. Veto blocks full exemption for that subject only. Unknown designation remains open.
-Source std02, SH3566 pp873–874 §29 visually checked, no US commencement change for these keys. §§3טו–3יז committee register counts by qualifying appointment seats, other-authority qualification and approved labs external. §3יח candidate-specific vote and board approval, §3יט base threshold 300m, later posted CPI-adjusted amounts external, rounded ten shekels, half tie unspecified. §§3כ–3כא actual procedure, deficiencies and employee status external. §3כב counts ordinary participants apart from chair or deputy. §§3כג–3כה working-day counts external. Default duties are tested separately; apply דרישה by instrument for §§3טז,3יט,3כ(a),3כב–3כד and the record of partial application. §§4–6 year measured from original commencement; historical bylaw adoption and ministerial findings external. Fixing veto to first standard expected to fail std02Veto.
+Choices worth knowing:
 
-## std03
+* §9: every official standard that covers the product needs one satisfied route. Food and motor vehicles have only the first route. Fire-safety standards close the international, foreign and European routes, but not the American one.
+* §9(a)(1)(b): schedule 3 closes the route only for a product that meets its row. The result of the schedule part is supplied to §9 as a fact. In the same way, findings on schedules 4, 5 and 8 are supplied to §9.
+* §9א2: an added condition in schedule 5 needs the exceptions committee but not the Economy Committee. In schedule 8 it needs both.
+* §9א6 and §9א12: a timely application suspends the duty to amend. A late one is heard without suspending it.
+* §10ב(c): an urgent order binds before the hearing, and the hearing remains owed.
+* §16א: amounts are those printed for 2026. Another year needs the amount published by the Commissioner. The breach is recorded by kind, and its elements are tested in the earlier parts.
+* §17א(a)(1): defects under the European or American route are not this offence.
+* Schedule 5: a product that falls within an item in force must meet its conditions and its requirements. An item not yet in force is ignored.
+* §3ג(c), §7א(c): months end on the matching day. §8(ה1): silence becomes consent on day 61, or 121 after an extension.
+* §3י(ח): a majority of the members means three of five. §3כב: half of the members is counted besides the presiding chair.
 
-### Standard processing and temporary standards
+Left to external evidence: Penal Law fine amounts, the Import and Export Ordinance procedure before the exceptions committee, index calculations, interest, foreign legislation and standards.
 
-Expected first. A security-sensitive standard with current consent can clear the ordinary gate, but consent for another standard cannot. On the scheduled switch use the new statutory reference and verify the preceding day separately. Verify the chair consultation and full alternative basis separately. A temporary standard starts the immediate processing duty. It expires on its notice date or at 36 months, whichever occurs first. Reject renewal after expiry. Unknown evidence should remain unresolved.
+## Questions for review
 
-One processing record per identified standard and one version of each rule instrument. The Institute, designated Minister and Economy Committee denote their statutory offices. Consultation, consent, rules and publication attach to the same instrument. Origin facts describe the selected basis of that standard. The international default, special departure and alternative option are distinct effects, without deciding whether particular international standards are equivalent. Under §7(c) as amended by SH 3572 p.1030 §112, the names select the statutory reference for evidence under §13, without assuming a change to the persons qualifying. The scheduled switch is conditional on the enactment standing unaltered.
-
-For §7א, ordinary processing means documented processing under the approved published rules of §7(a). Temporary approval requires separate temporary rules and security consent where §7(c) covers any standard. Publication of those rules is an independent duty. Actual establishment creates processing and expiry duties even if earlier compliance is disputed. Elapsed months are measured from publication, with an external reached-date comparison for exact notice days. The 36-month observation denotes completion of that term. The law-wide default is subject to a contrary provision for the particular interaction assessed.
-
-All 18 expectations passed. Mutating the date to strict greater-than broke std03After, std03Old and std03Temporary. Making the cap exclusive broke std03Limit and std03Renewal. Substituting the first standard's consent for the current standard's broke std03Mismatch and std03Before.
-
-## std04
-
-Source std04.txt, §8 through 8י, December 2026. No affected US variant in these clauses. Expect health sufficient, information with alternative protection insufficient. Test publication plus 60, responsible minister silence with and without extension, consumer protection carve-out, third absence and observer pay exclusion. Missing evidence must fail.
-
-Export רשמי_עילת_הכרזה(תקןמשותף), first true second false. Eight checks pass. Strict seven days failed std04test4, omitted other remuneration denial failed std04test7. Each proceeding fixes clause, applicable prohibition, notice and vote. Counts reflect completed units and dates YYYYMMDD. §8 preserves duplicate (5) separately, old review file and ordinary procedure separately. Calendar anchors and regulatory judgments supplied. §8א actual reasons, attachments and recommendations remain evidence. §§8ב–ג duplicate (2) in the mirror conflicts with four-member count. Applied §8ב(b1) expressly denying the Institute delegate a vote, with four other seats and three observers. Requires historical verification before publication. §§8ד–ה external privacy and conflict findings supplied, §§8ו–ח use roster counts, §§8ט–י budget definitions and monetary rates external. No power from deleted provisions.
-
-## std05
-
-First international match passes. The second item fails grid compatibility. Schedule 3 blocks the route for an otherwise matching item. Fire standards block EU except portable equipment and named exceptions. First eligible US origin with proof passes from 22 Jan 2027, a valid delay keeps it out. A different actor cannot carry a declaration. Exclude carrier-only transfers. Count seven full years and 60 days. July 1 referral falls inside §9א1(c1).
-
-Snapshot 19 Dec 2026 per GUIDE and revision 3104289. Rendered SH3566 pp873–874 §29 https://olaw.org.il/laws/law-3566.pdf. Immediate §9(a)(6)(d) and §9א1 changes. §9 US variant conditional on effective date and approved cumulative postponement ending no later than 22 Jan 2028. §9א1(c1) overrides ordinary clock for both inclusive endpoints, default two-year deadline 22 Jan 2029, shifted anniversary evidence required on postponement. §9א1(c) extension KT 5786 p686 is represented as applicable-year evidence for ordinary references. Elapsed units use nonnegative exact anniversary comparisons. Each action identifies one transfer, decree or reference. Product includes process, grid and marking evidence inclusive of no requirement. §9(a)(4)(a) read literally, no inference of dispensation from a professional requirement. External schedule matches, delegated relief, statutory categories and instrument applicability remain evidence. §9(a4) extends coverage without reproducing §10. §9(b) added order assessed separately. Export ציות_דרישות_בינלאומיות first pair true, second product first standard false. Twelve checks passed. Opening US route one day later failed std05US.
-
-## std06
-
-Predictions. Three month delay at cumulative twelve passes, beyond fails. Annex publication needs no minister. July 1 changes referral to four months before. Wrong actor, mixed route or food excluded. Missing exclusive choice remains open.
-Evidence std06.txt and SH3566 §29(c)(1) in Israel events. §§9א2,3,5,6 immediately effective July 22 2026. No postponed US variant here. §9א2 condition change read narrowly under (c)(4), supplemental non-relaxing condition requires recommendation. §9א3 imports Ordinance 2יח1 timelines. §§9א4–5 sanction example hypothetical, external schedule findings and actual commencement supplied. §9א6 one legislative issue per product and instrument, dates and durations alternative scenarios, days from request receipt before July cutoff and months of lead time afterward. Relative deadlines stated as duties without calendar arithmetic. Government and committee findings external. July failed after changing inclusive cutoff to strict.
-
-## std07
-
-Predictions. Interim US protection unavailable before Jan 22 or while validly postponed. Unknown election stays open. Referral seven months after request with four months remaining pauses, three does not. No portable fire exception.
-Evidence std07.txt, SH3566 §29(c)(1). §9א12 current from July 22 2026, other five sections from Jan 22 2027 unless valid postponement. Date scenarios alternative orders, one year outer bound. §9א7 federal reference and §§9א8–9 changes require external instrument, ordinance procedures and authority findings. §9א10 hypothetical listing only. §9א11 exclusive election separate from general choice. §9א12 validation, relative deadlines, competent officers, parallel compliance and immunity model one conflicting provision per product and instrument. Calendar offsets supplied. Mutation excluding first day failed Federal, Year, Support, Sanction, Start and Open.
-
-## std08
-
-Before drafting: US fallback when no standard from 22 Jan 2027 only, authorised delayed commencement respected. Temporary limit ends 2031. Mark valid only for named maker and product. Uncertain accreditation.
-
-Consolidated 3104289 CC BY-SA 4.0 through Dec 19 2026. SH3566 https://olaw.org.il/laws/law-3566.pdf §29 pp873–874 checked, p873 rendered. §10ה and §11ב and amending §28 effective on publication 20260722. §10 temporary scope through 20311231, US elements await underlying route. §10ב, §10ד and §10ו US changes subject to statutory deferral. Test order is hypothetical, never assumed outside record.
-
-§10 one operation per identified site, inspection scope, sample and notice version. §9 route, official standard, annex limits and §12 determinations external. Timing in calendar months except seven-day use restriction. Criminal procedure cross-references supply formal requirements. §10א–ג exercise of discretion and urgency are evidence, later hearing duty as soon as practicable. §10ד–ו one associated regulation per product operation. Alternative route where neither technical demands nor US standard exists. §11 and §11ב instrument identifies actual mark, permits held separately by maker, revocation through served reasoned writing. §11א ministerial authorization bound to institution and agreement. No independent authority for repealed §10(c).
-
-Default, Earlier, Delayed, Order, US, Until, Mark and Open passed. Allowing any maker's permit failed std08Wrong.
-
-## std09
-
-std09.txt 19 Dec 2026. SH3566 pp873–874 §29(c)(1) includes §§12(a)(2),12(e),16 immediately, other variant gates below. One test field, proposed price and decision per product and relevant standard, distinct client, lab, authority. Expect exact Jan 22 2027 US switch absent postponement, institute website prerequisite, hearing on day 14 sufficient, item-specific employer and advisory restrictions, interim fee month 12 only. Evidence stays open.
-Mutation in a private copy. Changing hearing <=14 to <14 failed std09Hearing. §12 fields include extended approval subject to same procedures. §12(c) follows pinned future wording literally. §12(e) separate negative certificate route. External appointments, extended authorization, qualifying relationships, delegated particulars, treaty scope, technical classifications and registration context. Delay flag means valid postponement applicable to that evaluation, final effective date within statutory year supplied independently. §12ג fee excess is principal difference plus external statutory interest until repayment. §13 includes packaging and attached tags. §16 periods in positive whole months, general exemptions concern §9(a)(1) compliance and documentation, actual exemptions external.
-
-## std10
-
-std10.txt at 19 Dec 2026, std05 §9 and SH3566 p873 §§28–29. §16א amendments immediate on 22 July 2026, US route only from deferred effective date. Expect EU temporary route through 31 Dec 2031, ordinary distributor safeguard limited to (א1) and (ב)(1). A different dealer cannot inherit documents. 45 allowed, 46 late. Warning blocks indictment absent new grounds. Strict cutoff mutation must fail std10Last.
-One matter per actor and product (including work or lab engagement), one act and violation classification per matter. Supplier is the seller actually supplying that lot. §9–12 breaches are underlying observations under the cited external limitations. Official standard matters and applicable foreign rules assessed at event. US postponement input records authorized readiness order with Economy Committee approval and cumulative ≤1 year. §16א prices are 2026 statutory adjusted values, foreign purchaser special rule controls overlap. §16ו amounts use precise units and same-provision prior events. §§16ח–י index ratio and elapsed service periods from external calendars, interest governed externally. §16יז information restrictions per field in this publication. Actual notices and orders are separate observations from power. No inference that officials exercise discretion.
-
-## std11
-
-Import marking alone draws one year while sale draws six months. No director presumption outside (a). Administrative day 60 and extended day 90 pass. Urgent precharge action differs from inter partes court order. Security exactly two years passes. Replacement requires same body. Missing urgency stays open.
-
-Read std11.txt and [SH3566](https://olaw.org.il/laws/law-3566.pdf) amendments §§21–22 and rendered §29 p873. §17(a1) order exceptions already apply at snapshot. Only §17א(b2) loses its local definition reference on Jan 22 2027 or postponed commencement, maximum one year. A postponement date means first operative day under qualifying order. §17א uses one offence episode per actor and product, with underlying §9 findings after exemptions, fine levels referenced to Penal Law §61(a) and actual conviction distinct. §17ב director scope is limited to principal (a) classes. Testing the entire presumption exceeded enumeration capacity, so the test distinguishes the antecedent duty. §§17ג–ו one order, undertaking and security per episode. Judicial orders, due process and elapsed time are evidence. Preserved external search procedures and criminal notice service, ministerial rules external. §§18–25 state and Institute status, dated one-time transfer (six calendar months), transition by pre-existing membership and instruments. §§26–28 and a1 use external approval, impact and classification findings. a2 contains no printed entries, so only its list is closed empty. No exports. Eight checks passed. Excluding day 90 failed std11Days().
-
-## std12
-
-Predictions. First cement fails chromium, second passes, other standard cannot qualify. Lamp part requires class zero. AC sensitivity inclusive 30. 139 old through Aug 13, updated June 13 2022 onward. American route only from commencement.
-Evidence std12.txt a3 first segment through TI995 part 2. 165 live rows including TI1, both TI139 editions and literal 900 part 21.03, no selector for deleted entries. Encode standard number ×10000 + part ×100 + subpart, zero absent, numeric input domain sample only. קוד_תקן and שייך pair a product with the standard, except TI1 direct תקן_אחד and ordinary cement. Chrome evidence tests TI1 §7.3.1 REACH and origin rules under EN196-10 for imported loose or packaged goods. Alternative product facts per selector. TI994 ISO817 A1 and cord standards 60277/60245, TI900 Montreal groups and climate classifications external. TI139 version keyed by formulation, fourth schedule note records cross-reference only. US route uses SH3566 delay. Rebinding TI1 to second standard failed Cement.
-
-## std13
-
-Predictions. AC 30 inclusive. US only after Jan 22 absent postponement. Discrete 995.3 accepted and 995.2 outside. Dishwashing liquid at pH 10 needs annex while pH 4 does not. Missing declaration stays open, unrelated trader fails.
-Evidence std13.txt and GUIDE SH3566 chronology. a3 173 live rows. Numeric selector standard ×10000 + part ×100 + subpart, part zero explicit for TI2481.0. Domain tests representative only. Each conditional class maps to a separate group. Route evidence per product scenario. Deleted rows inactive. External measurements include EN274-2, DIN V 20000, §9.3 table 8, IEC60529, insulation E, short current and section thresholds as named. a4 documentary eligibility only, not actual conformity or final import clearance. Trader evidence per product includes current SDS, EC1272/2008 classification and packaging, EC648/2004 chemistry, ISO8317 if required, 1A H314 or SCL declaration, ISO11885 sodium, ASTM D820 chloride and ISO6835 boron as relevant. Boron mg/kg, pH tenths. Diaper declaration covers GPSD, REACH, CLP, BPR. EDANA 2022 pp19–28 or corresponding later pages optional. Tampon certificate AS2869. Alternative laboratory readings tested separately. Mutation admitting pH 10 without report failed Caustic.
-
-## std14
-
-Expected toys require evidence under age three. Same evidence cannot cover second item or another trader. Low voltage mobile refrigerant 300 passes, 301 fails. Drinking water condition switches on Jan 1, pressure test survives to July. Unknown technical facts stay open.
-
-Schedule 5 std14.txt, snapshot December 19 2026. Rendered SH3566 pp873–874 §29(c)(1). Schedule 5 revisions immediate 20260722 except C(4) deletion 20270101. General American regime postponement does not move this date. Part A supplier place of business coded per supplier at relevant supply, recognized countries by list. The product identifies one model, evidence dossier and assessment context. Each of B(1)–(43) has instrument number and a מסלול result combining scope/date, conditions, technical evidence and Part C. Multiple instruments can apply simultaneously, check each. Expired B2(b)(3) inactive, Part B1 blank, no new path. Underlying EU text, harmonized evidence §12, assessment body recognition §10ה and external laboratory status remain factual. End dates inclusive as supplied for temporary provisions. B18 Gregorian 20250301 used despite Hebrew year discrepancy, B32 Gregorian 20250701, B28 identifier 2019/1021. Boron mg/kg, chlorides g/kg, sodium g per prescribed dose, refrigerant grams. Test std14wrong failed on trader fixed to party one. Open thermometer composition tested by equivalence.
-
-## std15
-
-Read std15.txt, manifest and SH3566 §29 pp873–874. Expect no US route 19 Dec 2026. Valid postponement delays 22 Jan 2027, no delay beyond 22 Jan 2028. Toy under three needs CPC from same dealer, EU and US empty rows supply no route. Washing powder limits 500/40000/4000 mg exactly qualify. Unknown portable compliance unresolved.
-
-SH3566 §29(c) print p873 verified visually, p874 continuation. a6 and a9 zero listed violations. a7 replacement starts 22 Jul 2026. a10 despite immediate §9א12 has delayed schedule. Both blank five-column lists yield no parallel permissions. a8 parts A and C have no additional terms. Dates YYYYMMDD, cumulative postponement represented by final effective day under orders backed by readiness finding and approval. Latest possible 22 Jan 2028. Witness order hypothetical. a8 B title 16 child class includes all listed beds, bottles and feeding accessories, CPC at dealer/item level. Title 40 subset, title 21 materials and listed products, title 49 restraint. Independent U.S. title compliance and technical evidence supplied, overlapping obligations cumulative. Local labeling excludes official standard and accounts for schedule overrides separately. Required replacement wording represented by סימון_מכון_רמבם. D milligrams per kg product for boron/chlorides, mg per manufacturer amount for one kg wash for sodium. Nine verified. Strict final delay failed std15Delay.
-
-## temporary
-
-Test the purpose gate for one live temporary standard. Transfer the purpose to a different standard and exercise the expiry boundary on the original. The output concerns applicable grounds only. Separate declaration, consultation and opinion requirements continue to apply.
-
-## cement
-
-Test international compliance for TI 1 before and after the third schedule, including a second product with a different chromium result and another standard. This output addresses only the named technical and schedule gates. §9 exclusions and other routes remain independent.
-
-## 2026-12-20-3583-0008
-
-SH 3583 §§1–2. Published after the 19 December register. Effective from the 28 July 2026 publication of SH 3572. Intervening acts and reliance require separate review. [Gazette p. 8](https://olaw.org.il/laws/law-3583.pdf#page=2)
-
-# Standards Law · SH 3583
-
-SH 3572 p. 1030 §112 (amendment 22) would rename the Communications Law reference and short title in §7(c), including the closing reference to §13 defining the security forces. Under §138(a), pp. 1035–36, the default date was 28 July 2028. Neither the exceptions nor the transitions through §149 give §112 earlier or surviving effect. The July Hebrew correctly retains both original references at line 497. The earlier model had the right prospective date, but its two independent consent inputs could imply a change in consent from the renaming alone. Section 112 itself prescribes no such change.
-
-SH 3583 p. 8 §§1–2, published 20 December 2026, repeals the July instrument effective from 28 July 2026. Retain the Hebrew and remove the prospective reference switch. The original §13 security forces' consent is assessed for the specific standard and day. All three sensitive subjects remain covered. Independent amendments including SH 3566 and the temporary permission limits remain unchanged. No conclusion about completed acts or general revival follows.
-
-The joined checks keep the second sensitive standard barred without consent before, on and after 28 July 2028. Consent for the first standard lifts that bar only for that standard. Replaying the earlier clauses with the earlier divergent consent fixtures extended to 30 July against the revised contract failed std03After, std03Old and std03UnconsentedTemporary. The second standard lacks consent through 29 July. With fresh consent on 30 July the 35-month temporary route succeeds and the 36-month limit still bars renewal.
+1. §9א1(ג1) ends "two years from the commencement of amendment 21 (on 22.1.2027)". The date is read as the commencement, so the deadline is 22 January 2029. It could be meant as the deadline itself.
+2. Several schedule 3 rows speak of a "conformity route to an American standard". This is read as a route inside the official standard, separate from the American route in §9(a)(1)(e), and so not tied to 22 January 2027. Is that right?
+3. Can a product use the European route when one item that covers it is in force and another is not yet?
+4. §14: does the Minister's permit cure only a protected word in a trade mark, or also similarity to a standards mark? It is read as covering the word only.
+5. §3א: is a run of consecutive terms broken by any gap, or only when someone else served? It is read as broken only by another holder.

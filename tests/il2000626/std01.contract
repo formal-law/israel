@@ -1,0 +1,4 @@
+define case1()
+  under "Commercial holding is a sale unless this holder disproves it" if עוסק_במצרך(@שמעון,@קומקום,@20260110) and not מכירה(@לאה,@קומקום,@20260110)
+define case2()
+  under "Commercial holding is a sale unless this holder disproves it (2)" if not (מכירה(@שמעון,@תרופה,@20260110))

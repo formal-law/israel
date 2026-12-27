@@ -1,0 +1,6 @@
+define case1()
+  under "A mandatory mark order starts sixty days after publication. Another maker's permit does not help" if אסור_בלי_תו_תקן(@רות,@קסדה,@20260930) and not אסור_בלי_תו_תקן(@רות,@קסדה,@20260929) and not אסור_בלי_תו_תקן(@דן,@קסדה,@20260930)
+define case2()
+  under "A mandatory mark order starts sixty days after publication. Another maker's permit does not help (2)" if not אסור_בלי_תו_תקן(@דן,@קסדה,@20261001) or המצרך_לא_יוצר_לפי_התקן(@קסדה)
+define case3()
+  under "A mandatory mark order starts sixty days after publication. Another maker's permit does not help (3)" if across some record (אסור_בלי_תו_תקן(@דן,@קסדה,@20261001)) and across some record (not (אסור_בלי_תו_תקן(@דן,@קסדה,@20261001)))
