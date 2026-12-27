@@ -1,0 +1,8 @@
+define case1()
+  under "Payment in excess of one share and an identified security" if יחד_ולחוד(@מיזם) and not בטוחה_לחוזר(@ראשון,@שעבוד,@אלון,@1) and בטוחה_לחוזר(@ראשון,@שעבוד,@אלון,@2) and not בטוחה_לחוזר(@ראשון,@משכון,@אלון,@2) and not בטוחה_לחוזר(@ראשון,@שעבוד,@גלי,@2)
+define case2()
+  under "Payment in excess of one share and an identified security (2)" if not להשלמת_העברה(@ראשון,@שעבוד,@אלון,@2) and להשלמת_העברה(@ראשון,@שעבוד,@אלון,@3) and להשלמת_העברה(@ראשון,@שעבוד,@אלון,@4) and not להשלמת_העברה(@ראשון,@שעבוד,@אלון,@5)
+define case3()
+  under "Payment in excess of one share and an identified security (3)" if חזרה_עודנה_עומדת(@ראשון,@אלון,@גלי,@5) and not חזרה_עודנה_עומדת(@ראשון,@אלון,@גלי,@6) and not בטוחה_לחוזר(@ראשון,@שעבוד,@אלון,@6)
+define case4()
+  under "One party has done what is needed while another has yet to act" if פעולת_צד_להשלמה(@ראשון,@שעבוד,@אלון,@בר,@3) and not פעולת_צד_להשלמה(@ראשון,@שעבוד,@אלון,@בר,@4) and פעולת_צד_להשלמה(@ראשון,@שעבוד,@אלון,@גלי,@4) and not פעולת_צד_להשלמה(@ראשון,@שעבוד,@אלון,@גלי,@5)

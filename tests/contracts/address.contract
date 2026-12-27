@@ -1,0 +1,8 @@
+define case1()
+  under "A public offer and an acceptance posted on Monday" if מסלול_חזרה_פתוח(@קבלה,@אלון,@1) and not מסלול_חזרה_פתוח(@קבלה,@אלון,@2) and not חזרה_מהצעה(@קבלה)
+define case2()
+  under "A public offer and an acceptance posted on Monday (2)" if not ניתן_להסתמך_על_כריתה(@קבלה,@3) and ניתן_להסתמך_על_כריתה(@קבלה,@4)
+define case3()
+  under "Withdrawal reaches the offeror with the acceptance on Wednesday" if חזרה_מקיבול(@נסיגה) and not נכרת(@נסיגה)
+define case4()
+  under "Failed negotiations and harm to a different party" if הפרת_חובת_תום_הלב(@דיבור) and not פיצויי_משא_ומתן(@דיבור)

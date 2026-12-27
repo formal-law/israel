@@ -1,0 +1,6 @@
+define case1()
+  under "First choice passes on expiry and closes on exercise" if פתוחה_בחירה(@חלופה,@אלון,@1) and not פתוחה_בחירה(@חלופה,@בר,@1) and פתוחה_בחירה(@חלופה,@בר,@2) and not פתוחה_בחירה(@חלופה,@בר,@3)
+define case2()
+  under "First choice passes on expiry and closes on exercise (2)" if החלופה_שנבחרה(@חלופה,@ייבוא,@4) and not החלופה_שנבחרה(@חלופה,@ייצור,@4)
+define case3()
+  under "Compensation for impossibility belongs to the same creditor up to the value owed" if not תחליף_להעברה(@תחליף,@ביטוח,@בר,@1) and תחליף_להעברה(@תחליף,@ביטוח,@בר,@2) and תחליף_להעברה(@תחליף,@ביטוח,@בר,@3) and not תחליף_להעברה(@תחליף,@ביטוח,@בר,@4)

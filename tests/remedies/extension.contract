@@ -1,0 +1,6 @@
+define case1()
+  under "Fundamental breach followed by an extension" if ברירת_ביטול_הכל(@ארכה,@רות,@1) and not ברירת_ביטול_הכל(@ארכה,@רות,@2) and not חלון_ביטול(@ארכה,@3) and חלון_ביטול(@ארכה,@4) and בוטל_עד(@ארכה,@4)
+define case2()
+  under "Timely registered posting without grounds to expect delivery" if דרך_הודעה(@דואר) and not ביטול_תקף(@דואר) and ברירת_ביטול_הכל(@דואר,@רות,@5) and not ברירת_ביטול_הכל(@דואר,@רות,@6)
+define case3()
+  under "A timely objection to unjust cancellation after an ordinary breach" if עילה_לפני_התנגדות(@מחאה,@רות,@4) and not עילה_לפני_התנגדות(@מחאה,@רות,@5) and התנגדות_מונעת(@מחאה) and not ביטול_תקף(@מחאה)

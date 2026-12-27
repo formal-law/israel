@@ -1,0 +1,8 @@
+define case1()
+  under "March refusal of a May transfer" if not ניתן_לתבוע_אכיפה(@זכות,@רות,@1) and ניתן_לתבוע_אכיפה(@זכות,@רות,@2) and ניתן_לתבוע_אכיפה(@זכות,@רות,@5) and not ניתן_לתבוע_אכיפה(@זכות,@רות,@6)
+define case2()
+  under "March refusal of a May transfer (2)" if אין_לכפות_כעת(@זכות,@רות,@2) and אין_לכפות_כעת(@זכות,@רות,@4) and not אין_לכפות_כעת(@זכות,@רות,@5)
+define case3()
+  under "Distinct registration orders and required performance dates" if not דרישה_מוקדמת_בצו(@זכות,@ראשון,@2) and דרישה_מוקדמת_בצו(@זכות,@ראשון,@3) and not דרישה_מוקדמת_בצו(@זכות,@שני,@4)
+define case4()
+  under "Distinct registration orders and required performance dates (2)" if רישום_נותר(@זכות,@ראשון,@מגרש,@3) and רישום_נותר(@זכות,@ראשון,@מגרש,@5) and not רישום_נותר(@זכות,@שני,@מגרש,@5) and not רישום_נותר(@זכות,@ראשון,@מגרש,@6)

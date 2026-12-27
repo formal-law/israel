@@ -1,0 +1,4 @@
+define case9()
+  under "53 Liquidated debts across transactions" if קיזוז(@קיזוז)
+define case10()
+  under "56 to 58 Recourse and security" if זכות_חזרה(@ערבות) and העברת_בטוחות(@ערבות)

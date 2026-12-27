@@ -1,0 +1,6 @@
+define case1()
+  under "A late licence and the deadline for a suspensive condition" if סעד_מניעה_בינתיים(@רישיון,@אלון,@2) and not בטלות_עד(@רישיון,@2) and בטלות_עד(@רישיון,@3) and השבה_נדרשת(@רישיון,@בר,@אלון,@3)
+define case2()
+  under "Court exemption of one recipient on illegality" if השבה_נדרשת(@פסלות,@בר,@אלון,@1) and not השבה_נדרשת(@פסלות,@בר,@אלון,@2) and השבה_נדרשת(@פסלות,@אלון,@בר,@3)
+define case3()
+  under "Only the party responsible for blocking the licence is barred" if הצד_מנוע(@רישיון,@אלון) and not הצד_מנוע(@רישיון,@בר)

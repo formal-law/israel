@@ -1,0 +1,8 @@
+define case1()
+  under "A contract formed on the first day of the Act" if תחולת_פקודת_הפרשנות(@ערב) and not תחולת_חוק_הפרשנות_ופקודת_הראיות(@ערב) and תחולת_חוק_הפרשנות_ופקודת_הראיות(@תחילה) and פירוש_לפי_לשון(@ערב) and פירוש_לפי_לשון(@תחילה)
+define case2()
+  under "Implied intention before and after publication of amendment 2" if פירוש_לפי_לשון(@אתמול) and not פירוש_נגד(@אתמול,@בר) and פנייה_לנסיבות(@היום) and פירוש_נגד(@היום,@בר) and תחולת_חוק_הפרשנות_ופקודת_הראיות(@אתמול) and תחולת_חוק_הפרשנות_ופקודת_הראיות(@היום)
+define case3()
+  under "Renewal of the same agreement counts from renewal" if not נוסח_חדש(@התדיינות) and פנייה_לנסיבות(@התדיינות) and נוסח_חדש(@חידוש) and פירוש_לפי_לשון(@חידוש) and קבילות_מוסכמת(@חידוש,@נספח)
+define case4()
+  under "Renewal of the same agreement counts from renewal (2)" if פירוש_נגד(@התדיינות,@בר) and פירוש_נגד(@חידוש,@בר) and not פירוש_נגד(@חידוש,@אלון)

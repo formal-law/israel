@@ -1,0 +1,6 @@
+define case1()
+  under "An authority sells the same kind of encumbered lathe on adjacent days" if תחולה(@קודם) and תחולה(@אחרי) and not מכירת_רשות(@קודם) and מכירת_רשות(@אחרי) and not זכות_בעל_הערובה(@קודם,@התחייבות,@קרן,@2)
+define case2()
+  under "An authority sells the same kind of encumbered lathe on adjacent days (2)" if not זכות_בעל_הערובה(@אחרי,@התחייבות,@קרן,@1) and זכות_בעל_הערובה(@אחרי,@התחייבות,@קרן,@2) and זכות_בעל_הערובה(@אחרי,@התחייבות,@קרן,@3) and not זכות_בעל_הערובה(@אחרי,@התחייבות,@קרן,@4)
+define case3()
+  under "An authority sells the same kind of encumbered lathe on adjacent days (3)" if not זכות_בעל_הערובה(@אחרי,@התחייבות,@דן,@2) and not זכות_בעל_הערובה(@אחרי,@משכון,@דן,@2) and not אין_להיזקק_נגד_הקונה(@אחרי,@משכון,@אלי)

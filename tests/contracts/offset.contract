@@ -1,0 +1,4 @@
+define case1()
+  under "A setoff notice reaches the other party after both sums are due" if not מועדים_הגיעו(@קיזוז,@1) and מועדים_הגיעו(@קיזוז,@2) and חובה_עומדת(@קיזוז,@אלון,@בר,@2) and not חובה_עומדת(@קיזוז,@אלון,@בר,@3)
+define case2()
+  under "A setoff notice reaches the other party after both sums are due (2)" if קדימות_לריבית(@קיזוז) and זקיפה_לקרן(@קיזוז,@ראשון,@90)

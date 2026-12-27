@@ -1,0 +1,6 @@
+define case1()
+  under "A blocked due date and later performance by another" if חובה_עומדת(@הזמנה,@אלון,@בר,@1) and חובה_עומדת(@הזמנה,@אלון,@בר,@2) and not נדרש_כבר_לקיים(@הזמנה,@אלון,@בר,@2)
+define case2()
+  under "A blocked due date and later performance by another (2)" if נדרש_כבר_לקיים(@הזמנה,@אלון,@בר,@3) and not חובה_עומדת(@הזמנה,@אלון,@בר,@4)
+define case3()
+  under "The same kind of act under a personal obligation" if חובה_עומדת(@יצירה,@אלון,@בר,@4) and not חובה_עומדת(@יצירה,@אלון,@בר,@5)

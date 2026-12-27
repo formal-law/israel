@@ -1,0 +1,8 @@
+define case1()
+  under "Notice is lost but timely arrival could be expected" if ברירת_ביטול_הכל(@ביטול,@רות,@1) and ברירת_ביטול_הכל(@ביטול,@רות,@2) and not ברירת_ביטול_הכל(@ביטול,@רות,@3) and בוטל_עד(@ביטול,@3)
+define case2()
+  under "Notice is lost but timely arrival could be expected (2)" if ניתן_לתבוע_אכיפה(@ביטול,@רות,@2) and not ניתן_לתבוע_אכיפה(@ביטול,@רות,@3)
+define case3()
+  under "The injured party who received the drill chooses value" if not השבה_פתוחה(@ביטול,@מקדחה,@רות,@דן,@2) and השבה_פתוחה(@ביטול,@מקדחה,@רות,@דן,@3) and השבה_פתוחה(@ביטול,@מקדחה,@רות,@דן,@5) and not השבה_פתוחה(@ביטול,@מקדחה,@רות,@דן,@6)
+define case4()
+  under "The injured party who received the drill chooses value (2)" if עדיין_יכול_לבחור_שווי(@ביטול,@רות,@מקדחה,@3) and not עדיין_יכול_לבחור_שווי(@ביטול,@דן,@מקדחה,@3) and not עדיין_יכול_לבחור_שווי(@ביטול,@רות,@מקדחה,@4)

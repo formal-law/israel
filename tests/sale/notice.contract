@@ -1,0 +1,8 @@
+define case1()
+  under "A customary letter goes missing on discovery in year three" if פתוח_לתרופות(@נסתר) and not אין_מניעה_לחזרה(@נסתר) and חייב_לפרט_ולאפשר_בדיקה(@נסתר,@מכתב)
+define case2()
+  under "A customary letter goes missing on discovery in year three (2)" if across some record (הפר_חובת_פירוט_או_בדיקה(@נסתר,@מכתב)) and across some record (not (הפר_חובת_פירוט_או_בדיקה(@נסתר,@מכתב)))
+define case3()
+  under "Seller knowledge at formation and undisclosed facts" if העלמה(@ידוע) and אין_מניעה_לחזרה(@ידוע)
+define case4()
+  under "Buyer knowledge at formation remains a separate bar" if העלמה(@לשניהם) and not הסתמכות(@לשניהם)

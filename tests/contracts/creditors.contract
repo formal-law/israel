@@ -1,0 +1,4 @@
+define case1()
+  under "Choice of creditor before and after judgment" if יכול_לקיים_כלפיו(@ראשון,@בר,@1) and not יכול_לקיים_כלפיו(@ראשון,@בר,@2) and יכול_לקיים_כלפיו(@ראשון,@גלי,@3) and not יכול_לקיים_כלפיו(@ראשון,@גלי,@4)
+define case2()
+  under "Choice of creditor before and after judgment (2)" if חלק_שווה_לנושים(@ראשון) and not בוצע_עד(@ראשון,@3) and נושה_רשאי_לדרוש_חלק(@ראשון,@בר,@גלי,@4) and not נושה_רשאי_לדרוש_חלק(@ראשון,@בר,@גלי,@5)

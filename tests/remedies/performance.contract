@@ -1,0 +1,8 @@
+define case1()
+  under "A court decides whether to order indemnity despite frustration" if רשאי_בית_המשפט_להורות_על_השבה_ושיפוי(@סיכול) and not ביטול_תקף(@סיכול) and not עילה_לפיצויים(@סיכול)
+define case2()
+  under "A court decides whether to order indemnity despite frustration (2)" if not שיפוי_בסיכול_פתוח(@סיכול,@פסיקה,@דן,@רות,@1) and שיפוי_בסיכול_פתוח(@סיכול,@פסיקה,@דן,@רות,@2) and שיפוי_בסיכול_פתוח(@סיכול,@פסיקה,@דן,@רות,@3) and not שיפוי_בסיכול_פתוח(@סיכול,@פסיקה,@דן,@רות,@4)
+define case3()
+  under "Mitigation outlay is recoverable even when avoided loss is excluded" if not נזק_בר_פיצוי(@הקטנה) and עוד_חייב_בשיפוי(@הקטנה,@דן,@רות,@הפסדא,@2) and עוד_חייב_בשיפוי(@הקטנה,@דן,@רות,@הפסדא,@3) and not עוד_חייב_בשיפוי(@הקטנה,@דן,@רות,@הפסדא,@4)
+define case4()
+  under "A separate restitution order under section 18 even without cancellation" if not חובת_השבה(@סיכול) and not השבה_בסיכול_פתוחה(@סיכול,@החזרה,@מקדחה,@1) and השבה_בסיכול_פתוחה(@סיכול,@החזרה,@מקדחה,@2) and השבה_בסיכול_פתוחה(@סיכול,@החזרה,@מקדחה,@3) and not השבה_בסיכול_פתוחה(@סיכול,@החזרה,@מקדחה,@4)

@@ -1,0 +1,6 @@
+define case1()
+  under "The court substitutes a rate for an overdue money payment" if שיעור_שיפוטי_ביום(@כסף,@חיובא,@20241231) and שיעור_שיפוטי_ביום(@כסף,@חיובא,@20250101) and not ריבית_שקלית(@כסף)
+define case2()
+  under "The court substitutes a rate for an overdue money payment (2)" if שיעור_שיפוטי_ביום(@כסף,@חיובא,@20250102) and not עדיין_בחוב(@כסף,@חיובא,@20250102) and not שיעור_שיפוטי_ביום(@כסף,@חיובא,@20250103)
+define case3()
+  under "Lien and setoff on sums owed in opposite directions" if רשאי_להחזיק_עד_פירעון(@כסף,@רות,@מחרטה,@1) and not ניתן_לקזז_כעת(@כסף,@1) and ניתן_לקזז_כעת(@כסף,@2) and not רשאי_להחזיק_עד_פירעון(@כסף,@רות,@מחרטה,@3) and יתרת_התרופה(@כסף,@רות,@דן,@3)

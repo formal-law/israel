@@ -1,0 +1,6 @@
+define case1()
+  under "A creditor moves after formation and incurs an additional cost" if not נותרו_הוצאות_מעבר(@מעבר,@אלון,@בר,@1) and נותרו_הוצאות_מעבר(@מעבר,@אלון,@בר,@2) and נותרו_הוצאות_מעבר(@מעבר,@אלון,@בר,@3) and not נותרו_הוצאות_מעבר(@מעבר,@אלון,@בר,@4)
+define case2()
+  under "Mere transfer of another right preserves the original obligation" if חזקה_נמשכת(@ראשון,@פיצוי,@1) and חזקה_נמשכת(@ראשון,@פיצוי,@2) and not חזקה_נמשכת(@ראשון,@פיצוי,@3)
+define case3()
+  under "Mere transfer of another right preserves the original obligation (2)" if חובה_עומדת(@מעבר,@אלון,@בר,@2) and not חובה_עומדת(@מעבר,@אלון,@בר,@3)

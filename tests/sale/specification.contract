@@ -1,0 +1,8 @@
+define case1()
+  under "Choice of date ends before delivery" if רשאי_עדיין_לקבוע(@מפרט,@רות,@1) and not רשאי_עדיין_לקבוע(@מפרט,@רות,@2) and not נותר_להודיע_מראש(@מפרט,@רות,@אלי,@2)
+define case2()
+  under "Choice of date ends before delivery (2)" if מסירה_פתוחה(@מפרט,@רות,@3) and not מסירה_באיחור(@מפרט,@רות,@3) and מסירה_באיחור(@מפרט,@רות,@4)
+define case3()
+  under "The seller specifies dimensions and the buyer responds" if ברירת_המוכר_פתוחה(@מפרט,@רות,@1) and not ברירת_המוכר_פתוחה(@מפרט,@רות,@2) and not מפרט_מחייב_עתה(@מפרט,@2) and מפרט_מחייב_עתה(@מפרט,@3) and not מפרט_מחייב_עתה(@מפרט,@4)
+define case4()
+  under "A reciprocal claim does not itself satisfy either debt" if עכבון_מוכר_קיים(@מפרט,@רות,@1) and not נותרו_חובות_לקיזוז(@מפרט,@1) and נותרו_חובות_לקיזוז(@מפרט,@2) and נותרו_חובות_לקיזוז(@מפרט,@3) and not עכבון_מוכר_קיים(@מפרט,@רות,@4) and יתרת_חוב_המכר(@מפרט,@רות,@אלי,@4)

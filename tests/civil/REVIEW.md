@@ -7,6 +7,14 @@ different issues in the same dispute. The examples assume complete findings
 for their issues. An omitted closed fact is false. Mark genuinely contested
 findings with `vary` as in [the loan example](links.law).
 
+## Contracts, Sale and Remedies
+
+The [General Part](../contracts/REVIEW.md), [Sale](../sale/REVIEW.md) and [Remedies](../remedies/REVIEW.md) notes describe the current first approximations and the limits of their author checks. No lawyer has reviewed them. The dated studies below record earlier drafts, including their test arrangements and comparison results.
+
+Each General Part edition now uses four records to keep the expanded models within the engine’s limits. [Formation](contracts.parts), [defects and beneficiaries](contracts-defects.parts), [interpretation](contracts-interpretation.parts) and [debts](contracts-debts.parts) retain the original assertion names. The same stems with publication suffixes pin the 1973, 1981 and 2011 editions. All 144 assertions and 213 scenarios remain across the sixteen records. The acceptance uncertainty still uses `assent`. Explicit receipt by the named offeror or at the address carries the method and stage. The isolated transaction check remains independent of the wrong-recipient control.
+
+Three Sale editions retain 79 assertions. The latest edition splits 19 scenarios between [delivery and defects](sale.parts) and [rights and expenses](sale-rights.parts) to stay within the engine’s size limit. Each scenario and question appears once. The two records use the same timeline, commencement date and business location facts. Delivery moments now determine dates and the ordering of claims and losses. Both Remedies editions retain 103 assertions. Actual events supply the relative order of refusal, notice and choice of value. In [linked](linked.parts), [loans](loans.parts) and [negotiations](negotiations.parts), claims identify the agreement or proposed transaction, obligation, parties and relevant loss. The same fifteen assertions, external law links and variation keys remain. The three dedicated folders add 81 author checks.
+
 ## Lease and Loan · shared records
 
 The [lease first approximation](../lease/REVIEW.md) supersedes the single-issue description and dated lease schedule notes below for current drafts. Those earlier checks and source credits remain as historical context. All current checks are by the authors. No lawyer has reviewed them.

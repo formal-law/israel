@@ -1,0 +1,6 @@
+define case1()
+  under "Power on discovery and exercise by delivery" if ברירת_ביטול_בשל_טעות(@שגיאה,@בר,@1) and ברירת_ביטול_בשל_טעות(@שגיאה,@בר,@2) and not ברירת_ביטול_בשל_טעות(@שגיאה,@בר,@3)
+define case2()
+  under "Power on discovery and exercise by delivery (2)" if not השבה_נדרשת(@שגיאה,@אלון,@בר,@2) and השבה_נדרשת(@שגיאה,@אלון,@בר,@3) and השבה_נדרשת(@שגיאה,@אלון,@בר,@4) and not השבה_נדרשת(@שגיאה,@אלון,@בר,@5)
+define case3()
+  under "Neither knowledge nor constructive knowledge on the other side" if רשאי_בית_המשפט_לבטל(@הכרעה) and not ביטול_עד(@הכרעה,@2) and ביטול_עד(@הכרעה,@3) and רשאי_לחייב_את_הטועה(@הכרעה)

@@ -1,0 +1,6 @@
+define case1()
+  under "Two invoices due and one payment expressly designated for the second" if חיובים_אחדים(@חשבונית) and נזקף_לחוב(@חשבונית,@שני) and not נזקף_לחוב(@חשבונית,@ראשון) and not נושה_יכול_לזקוף(@חשבונית,@בר,@2)
+define case2()
+  under "Two invoices due and one payment expressly designated for the second (2)" if קדימות_להוצאות(@חשבונית) and זקיפה_לקרן(@חשבונית,@שני,@75) and not זקיפה_לקרן(@חשבונית,@שני,@90)
+define case3()
+  under "A separate payment without designation until the creditor chooses" if not נושה_יכול_לזקוף(@בחירה,@בר,@1) and נושה_יכול_לזקוף(@בחירה,@בר,@2) and נושה_יכול_לזקוף(@בחירה,@בר,@3) and not נושה_יכול_לזקוף(@בחירה,@בר,@4) and נזקף_לחוב(@בחירה,@ראשון)
