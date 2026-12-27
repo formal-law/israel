@@ -1,0 +1,8 @@
+define case1()
+  under "The weight that the director fixes replaces the reported weight for the target" if הפרת_יעד(@רון,@עופרת,@2021,@20220301) or not נימק(@ה1)
+define case2()
+  under "The weight that the director fixes replaces the reported weight for the target (2)" if not (הפרת_יעד(@רון,@עופרת,@2021,@20220301) and not נימק(@ה1))
+define case3()
+  under "The weight that the director fixes replaces the reported weight for the target (3)" if עמד_ביעד(@רון,@עופרת,@2021) or נימק(@ה1)
+define case4()
+  under "The weight that the director fixes replaces the reported weight for the target (4)" if הפרת_יעד(@נגה,@עופרת,@2021,@20220301)

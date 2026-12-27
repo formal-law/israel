@@ -1,0 +1,6 @@
+define case1()
+  under "A target missed again within two years after a conviction doubles the sum" if סכום_יעד_בהליך(@הל,@עופרת,@750) or not הורשע_בשל(@מע1,@20160601)
+define case2()
+  under "A target missed again within two years after a conviction doubles the sum (2)" if not (סכום_יעד_בהליך(@הל,@עופרת,@375) and הורשע_בשל(@מע1,@20160601))
+define case3()
+  under "A target missed again within two years after a conviction doubles the sum (3)" if סכום_יעד_בהליך(@הל,@עופרת,@375) or הורשע_בשל(@מע1,@20160601)

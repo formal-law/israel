@@ -25,11 +25,14 @@ Weights are in kilograms and rates in thousandths. An act (`בוצע`) names a p
 * §§2, 63: groups follow the listed family and measured size. Classification under §63(b) is recorded after applying its definitions.
 * §§3–4: totals are compared by multiplication. Reuse leaves the equipment base, and recovery counts up to 5% of it. Each battery kind has its own target.
 * §8: the body carries reports and targets while the contract runs. For a target, the contract in force on 31 December decides.
+* §12(e): the weight fixed by the director, entered per material, replaces the reported weight for the target of that year. Enter only the last decision.
+* §13: a levy payment is entered with the due day that it clears.
 * §§9, 14: an exemption beyond five years is cut off. Recognition lasts five years. Conditions of recognition have start and end days.
 * §§5, 12, 21, 39: reports are due 2 or 6 months after the period. A financial year is the calendar year. A late report remains a breach.
 * §§26, 31, 35, 38: requirements are entered as deficiencies with a day of discovery and of repair.
 * §§47–55: silence turns the notice into a demand on the last day of the argument period. Payment, appeal and arrears run from there.
 * §73: commencement is 1 January 2014, or the day set by approved orders.
+* §§46(e), 50(b): a target missed again doubles the sum. List both the single and the double sum in the record.
 * §50(b): a breach is repeated only if the earlier sanction or conviction came by the day of the new breach.
 * §17(a)(2)(b): the division of costs by transferred weight is left to the contract.
 * External: Penal Law fines, interest, levy and fee rates, official updated sums, court procedure and company law tests.
@@ -37,6 +40,8 @@ Weights are in kilograms and rates in thousandths. An act (`בוצע`) names a p
 * §§70–72 amend three other laws. Only the forum and the enforcement route are stated here. The amendments belong to those titles.
 
 Untested: §§16(ב)–(ג) and 17(ד), assembly deadlines and distributions, the levy and fees, bylaws, §65(ב), refunds, instalments, publication periods, and most links from a duty to its offence.
+
+The weight fixed by the director applies to its whole year, whatever day is asked about.
 
 ## Questions for review
 

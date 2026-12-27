@@ -1,0 +1,6 @@
+define case1()
+  under "A payment clears only the levy that it was made for" if not (חוב_היטל(@רון,@20150501))
+define case2()
+  under "A payment clears only the levy that it was made for (2)" if חוב_היטל(@רון,@20160501) and הפרה(@מע,@היטל_שלא_שולם)
+define case3()
+  under "A payment clears only the levy that it was made for (3)" if not (חוב_היטל(@רון,@20160601))
