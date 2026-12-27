@@ -1,0 +1,4 @@
+define case1()
+  under "The thirtieth day and a month end across New Year" if חלפו_יותר_מ(@30,@20251130,@20251231) and not חלפו_יותר_מ(@30,@20251130,@20251230)
+define case2()
+  under "The thirtieth day and a month end across New Year (2)" if חלפו_חודשים(@3,@20251130,@20260228) and not חלפו_חודשים(@3,@20251130,@20251231)

@@ -1,0 +1,6 @@
+define case1()
+  under "A small exempt provider still owes the periodic notice after its deadline, and the exemption ends" if חייב_להודיע_על_היקף_מצומצם(@זעירה,@20250331,@20250401) and not חייב_להודיע_על_היקף_מצומצם(@זעירה,@20250331,@20250501)
+define case2()
+  under "A small exempt provider still owes the periodic notice after its deadline, and the exemption ends (2)" if איחר_בהודעה_על_היקף_מצומצם(@זעירה,@20250331,@20250501) and not איחר_בהודעה_על_היקף_מצומצם(@דייקנית,@20250331,@20250501)
+define case3()
+  under "A small exempt provider still owes the periodic notice after its deadline, and the exemption ends (3)" if טעון_רישיון(@זעירה,@ש1,@20250601) and not טעון_רישיון(@זעירה,@ש1,@20250501)

@@ -1,0 +1,5 @@
+book il2206732.units/calendar.law lexicon ../../../hereby/lexicons/he.txt
+book il2206732.units/base.law lexicon ../../../hereby/lexicons/he.txt
+book il2206732.units/access-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2206732.units/access.law lexicon ../../../hereby/lexicons/he.txt
+record access-small.law lexicon ../../../hereby/lexicons/he.txt

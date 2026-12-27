@@ -1,0 +1,5 @@
+book il2206732.units/calendar.law lexicon ../../../hereby/lexicons/he.txt
+book il2206732.units/base.law lexicon ../../../hereby/lexicons/he.txt
+book il2206732.units/powers-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2206732.units/powers.law lexicon ../../../hereby/lexicons/he.txt
+record powers.law lexicon ../../../hereby/lexicons/he.txt

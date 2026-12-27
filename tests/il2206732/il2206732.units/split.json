@@ -1,0 +1,122 @@
+{
+  "parts": [
+    "calendar",
+    "base",
+    "duty",
+    "licence",
+    "control",
+    "funds",
+    "conduct",
+    "access",
+    "clearing",
+    "sanctions",
+    "powers"
+  ],
+  "assemblies": {
+    "calendar": {
+      "books": [
+        "calendar.law",
+        "base.law"
+      ],
+      "record": "calendar.cases.law",
+      "contract": "calendar.contract"
+    },
+    "base": {
+      "books": [
+        "calendar.law",
+        "base.law"
+      ],
+      "record": "base.cases.law",
+      "contract": "base.contract"
+    },
+    "duty": {
+      "books": [
+        "calendar.law",
+        "base.law",
+        "duty.law"
+      ],
+      "record": "duty.cases.law",
+      "contract": "duty.contract"
+    },
+    "licence": {
+      "books": [
+        "calendar.law",
+        "base.law",
+        "licence-deps.law",
+        "licence.law"
+      ],
+      "record": "licence.cases.law",
+      "contract": "licence.contract"
+    },
+    "control": {
+      "books": [
+        "calendar.law",
+        "base.law",
+        "control-deps.law",
+        "control.law"
+      ],
+      "record": "control.cases.law",
+      "contract": "control.contract"
+    },
+    "funds": {
+      "books": [
+        "calendar.law",
+        "base.law",
+        "funds-deps.law",
+        "funds.law"
+      ],
+      "record": "funds.cases.law",
+      "contract": "funds.contract"
+    },
+    "conduct": {
+      "books": [
+        "calendar.law",
+        "base.law",
+        "conduct-deps.law",
+        "conduct.law"
+      ],
+      "record": "conduct.cases.law",
+      "contract": "conduct.contract"
+    },
+    "access": {
+      "books": [
+        "calendar.law",
+        "base.law",
+        "access-deps.law",
+        "access.law"
+      ],
+      "record": "access.cases.law",
+      "contract": "access.contract"
+    },
+    "clearing": {
+      "books": [
+        "calendar.law",
+        "base.law",
+        "clearing-deps.law",
+        "clearing.law"
+      ],
+      "record": "clearing.cases.law",
+      "contract": "clearing.contract"
+    },
+    "sanctions": {
+      "books": [
+        "calendar.law",
+        "base.law",
+        "sanctions-deps.law",
+        "sanctions.law"
+      ],
+      "record": "sanctions.cases.law",
+      "contract": "sanctions.contract"
+    },
+    "powers": {
+      "books": [
+        "calendar.law",
+        "base.law",
+        "powers-deps.law",
+        "powers.law"
+      ],
+      "record": "powers.cases.law",
+      "contract": "powers.contract"
+    }
+  }
+}

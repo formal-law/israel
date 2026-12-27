@@ -1,0 +1,8 @@
+# slice il2206732.slices.json base
+## A six-month deferral of the commencement day crosses New Year and moves basic initiation with it
+סוג תאריך = 20240606, 20241105, 20241106, 20250505, 20250506
+כן תאגיד(אלון)
+לא סוג_ההרשאה(ר1,רישיון_שירותי_תשלום)
+כן נדחה_יום_התחילה(20241106)
+? yes: החוק_בתחולה(@20241106) and not החוק_בתחולה(@20241105)
+? yes: בתחולה(@ייזום_בסיסי,@20250506) and not בתחולה(@ייזום_בסיסי,@20250505)

@@ -1,0 +1,6 @@
+define case1()
+  under "Complete applications for a payment licence and an approval, a controller's bar and an insolvency that ended" if הרשות_רשאית_לתת_רישיון(@ב1,@אלפא,@20250201) and not הרשות_רשאית_לתת_רישיון(@ב1,@אלפא,@20250110)
+define case2()
+  under "Complete applications for a payment licence and an approval, a controller's bar and an insolvency that ended (2)" if הרשות_רשאית_לתת_רישיון(@ב2,@ביתא,@20250110) and not הרשות_רשאית_לתת_רישיון(@ב2,@ביתא,@20250301)
+define case3()
+  under "Complete applications for a payment licence and an approval, a controller's bar and an insolvency that ended (3)" if המאסדר_רשאי_לתת_אישור(@ב3,@גמא,@המפקח_על_הבנקים,@20250201) and not המאסדר_רשאי_לתת_אישור(@ב3,@גמא,@הרשות,@20250201)

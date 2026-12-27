@@ -1,0 +1,6 @@
+define case1()
+  under "A credit licensee has 24 months, a sister company may apply, and a clearing licensee has 18 months" if רשאי_להמשיך(@אשראית,@ש1,@20260606) and not רשאי_להמשיך(@אשראית,@ש1,@20260607)
+define case2()
+  under "A credit licensee has 24 months, a sister company may apply, and a clearing licensee has 18 months (2)" if רשאי_להמשיך(@סולקת,@ש2,@20251206) and not רשאי_להמשיך(@סולקת,@ש2,@20251207)
+define case3()
+  under "A credit licensee has 24 months, a sister company may apply, and a clearing licensee has 18 months (3)" if not (רשאי_להמשיך(@אשראית,@ש1,@20241206))

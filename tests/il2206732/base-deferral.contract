@@ -1,0 +1,4 @@
+define case1()
+  under "A six-month deferral of the commencement day crosses New Year and moves basic initiation with it" if החוק_בתחולה(@20241106) and not החוק_בתחולה(@20241105)
+define case2()
+  under "A six-month deferral of the commencement day crosses New Year and moves basic initiation with it (2)" if בתחולה(@ייזום_בסיסי,@20250506) and not בתחולה(@ייזום_בסיסי,@20250505)

@@ -1,0 +1,6 @@
+define case1()
+  under "A new reliability list works after thirty days but not on a pending proceeding, and foreign relief covers its own subject" if נסיבת_מהימנות(@ר2,@20250701) and not נסיבת_מהימנות(@ר2,@20250630)
+define case2()
+  under "A new reliability list works after thirty days but not on a pending proceeding, and foreign relief covers its own subject (2)" if not (נסיבת_מהימנות(@ר1,@20250801))
+define case3()
+  under "A new reliability list works after thirty days but not on a pending proceeding, and foreign relief covers its own subject (3)" if הקלה_לזר(@זרה,@אבטחה_וסיכונים,@20250601) and not הקלה_לזר(@זרה,@הון_וביטוח,@20250601)
