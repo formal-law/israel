@@ -1,0 +1,25 @@
+# Written by tools/cases.py from insurance.facts. Change that file.
+סוג אדם = רות, מיה
+סוג הסכם = ה1, ה2
+סוג ימי_דחייה = 0
+סוג סכום_תקציב = 0
+סוג קרן = אין
+סוג שנה = 1944, 1950, 2003, 2004, 2012, 2020
+סוג תאריך = 20120930, 20121001, 20200531, 20200601, 19500601, 20040615, 19440615, 20031231, 20040101
+סוג תקנה = אין
+
+# A woman reaches the insurance retirement age years before the full old-age age
+כן תאריך_לידה(רות,19500601)
+כן מין_האדם(רות,אישה)
+
+# The insurance table starts to rise in July 1944, the general table already in April
+כן תאריך_לידה(מיה,19440615)
+כן מין_האדם(מיה,אישה)
+
+# Agreements up to the end of 2003 follow the table, later ones do not
+כן הסכם_חל_על(ה1,רות)
+כן נכרת(ה1,20031231)
+כן תנאי_בהסכם_ביטוח(ה1,אישה_בת_60)
+כן הסכם_חל_על(ה2,רות)
+כן נכרת(ה2,20040101)
+כן תנאי_בהסכם_ביטוח(ה2,אישה_בת_60)

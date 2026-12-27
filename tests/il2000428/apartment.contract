@@ -1,0 +1,6 @@
+define case1()
+  under "Thirty days for a flat without a term and a cap of six months" if בתקופת_הבלעדיות(@בל1,@20240131) and not בתקופת_הבלעדיות(@בל1,@20240201)
+define case2()
+  under "Thirty days for a flat without a term and a cap of six months (2)" if בתקופת_הבלעדיות(@בל2,@20240701) and not בתקופת_הבלעדיות(@בל2,@20240702)
+define case3()
+  under "Thirty days for a flat without a term and a cap of six months (3)" if not (פקעה_בשל_אי_שיווק(@בל2,@20240702))

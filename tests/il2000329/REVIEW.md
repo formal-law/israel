@@ -1,13 +1,52 @@
-# First reading il2000329
-[Gazette](https://fs.knesset.gov.il/25/law/25_lsr_14310224.pdf) and [mirror](https://he.wikisource.org/w/index.php?oldid=3079183), CC BY-SA 4.0. Enacted 2026-07-28, published 2026-07-29. Earlier history outside this snapshot.
-Gazette pages checked: 3578 pp.1054–55, 1060–66 §§1,8,11–13, p.1056 §7 opening duration via local official gazette and rendered p.1054.
+# Investigation and Testimony Procedures (Accommodation for Persons with Intellectual or Mental Disabilities) Law, 2005
 
-Restored §§27–29 from [original gazette pp.51–52](https://fs.knesset.gov.il/16/law/16_lsr_299662.pdf). The 2026 publication starts on 29 July 2027. §7 defines the five years for the chapter. §§11–13 provide review, extension and start. Article 8 supplies temporary §§17א–י and schedule two. Both editions are labeled in the consolidation. Normalize the schedule captions and use the printed disability item references without mirror navigation links.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military
+rescue examples at `1a55bdb5` through the author brief.
 
-Predictions before drafting — no temporary right before commencement. A qualifying document on a police suspect interview triggers the right, a different interview does not. Special investigator excluded. Missing opposition stays open. Deferral limited to 24 hours and continuing necessity. A single unwarned witness requires strengthening while an excused declarant requires separate corroboration.
+## Sources
 
-A proceeding, statement, police interview and offense are distinct objects. The interview identifies its phase and date. Witness, lawyer, suspect, guardian and officer share the person domain. The chosen lawyer must be chosen for this interview. An interview can contain multiple offenses. The temporary definition requires individual questioning. Calendar dates are YYYYMMDD, the sunset is exclusive unless extended by actual order. The permanent diagnosis changes are reflected together for referral purposes. A suspect’s own objection triggers documentation, treated separately from proof of compliance. The record varies opposition for a second suspect as alternative evidence, with no inference from silence.
+* [Hebrew Wikisource revision 3079183](https://he.wikisource.org/w/index.php?oldid=3079183), CC BY-SA 4.0.
+* [Gazette](https://fs.knesset.gov.il/25/law/25_lsr_14310224.pdf), SH 3578 pp. 1054–1055, 1056, 1060–1066, enacted 2026-07-28,
+  published 2026-07-29: §§1, 7, 8, 11–13. It starts on 29 July 2027. Its §8 adds §§17א–17י and the second schedule for five
+  years, and its §12 allows extensions by order of up to two years each.
+* §§27–29 were restored from the [original Gazette](https://fs.knesset.gov.il/16/law/16_lsr_299662.pdf) pp. 51–52.
+* Schedule captions are normalised. Earlier editions (2005–2026) are not reconstructed.
 
-Individual sections model local effects. Check §2 and the original §31 phases for scope, except the broader §22 and temporary investigative exceptions. External diagnoses, related statutes and officer or court judgments require evidence. In the amendment §8, headings and schedule numbering follow the official text in inline format. The new name is in §1 of the update. No prior snapshots reconstructed.
+## How to supply records
 
-15 tests passed. Tightening the 24-hour bound failed lastHour() in a temporary copy.
+* Days are `YYYYMMDD`. A moment is a number of minutes from the start of the record. List each day you ask about in `יום_נבדק`,
+  including the day of each interview or testimony.
+* One interview (`חקירה`) has one person, one day and any number of offences. A statement points to its interview.
+* Diagnoses by the committee, orders, notices, recordings and objections are closed registers. An impairment, its effect on
+  the ability to be questioned, urgency, harm and need are open.
+* For §3(ג) record the Sabbath and holiday minutes that fall between the appeal and the hearing.
+* For §31 record the day the original law was published. The last phase ended four years later.
+
+## Reading by section
+
+* §1: until 28 July 2027 autism that limits the ability counts within intellectual disability. From 29 July 2027 it is a group of its own.
+* §2, first schedule: the special investigator's duty is wider than the law's general scope. It reaches every offence of a
+  suspect and ancillary offences. Section letters are dropped, so 301ג is recorded as 301.
+* §§3–4: the officer must stop once they think the person belongs to the group. An appeal does not stop the interview.
+* §5: the supervisor's exceptions count only after consulting the special investigator. The later notice duty is separate.
+* §§8, 16: refusing a companion needs harm and recorded reasons, and for mental disability also the supervising officer.
+* §§10, 17: each step down from video to sound to writing needs its own reason and a written explanation.
+* §§14–15: §14 only says that this law does not invalidate the interview. Other defects are external.
+* §§17א–17י: rights exist only within the temporary period. An objection counts only with all three formalities.
+* §§20–21: an expert's opinion can prove the condition but never supplies corroboration.
+* §22: accommodations also apply outside criminal cases. §24: the permitted recipients are a closed list.
+* Not modelled: professional training content, costs under §17(ג), the research and yearly reports in the amending
+  law's §11, and the amendments to the suspects' interrogation law in its §§9–10.
+
+## Questions for review
+
+1. §17ג: counsel is held back, and the interview pauses overnight. Do the 24 hours run from the start of the interview even
+   while nobody is questioned? The draft counts them straight through. `counsel.facts`, second situation.
+2. Second schedule, part A(1): a person with a §91(1) disability rating whose ability is in fact limited. They are outside
+   item (1), and get counsel only in an urgent interview. The draft follows this. No record.
+3. §17ח(א)(1): a suspect is questioned on two listed minor offences and none is graver. The draft denies counsel unless the
+   officer sees no obstacle. `counsel.facts`, third situation, shows one offence.
+4. §24(ב)(1) with §11(2): counsel lawfully copies the recording and hands it to the accused, whom the court allowed a copy. The
+   draft still treats counsel's delivery as forbidden. `recording.facts`, second situation, has no court permission.
+5. §17ב(ד): the lawyer arrives after a reasonable wait has passed and the interview has begun. The draft requires that they
+   be let in at once. No record.

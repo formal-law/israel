@@ -1,0 +1,8 @@
+define case1()
+  under "Hours with a known second employer are added and a nine-hour day needs a qualifying workplace" if not (חורגת_ביום(@א))
+define case2()
+  under "Hours with a known second employer are added and a nine-hour day needs a qualifying workplace (2)" if חורגת_ביום(@ד)
+define case3()
+  under "Hours with a known second employer are added and a nine-hour day needs a qualifying workplace (3)" if חורגת_ביום(@ג) and not חורגת_ביום(@ב)
+define case4()
+  under "Hours with a known second employer are added and a nine-hour day needs a qualifying workplace (4)" if הפסקה_לקויה(@ב) and not הפסקה_לקויה(@א)

@@ -1,0 +1,6 @@
+define case1()
+  under "Three heirs of sixty per cent, two of them foreign. The smaller foreign share would be harmless alone" if הרוב_נשמר_גם_בידי_זר(@מק2)
+define case2()
+  under "Three heirs of sixty per cent, two of them foreign. The smaller foreign share would be harmless alone (2)" if not (העברה_נרשמת(@מק2))
+define case3()
+  under "Three heirs of sixty per cent, two of them foreign. The smaller foreign share would be harmless alone (3)" if מוקנה_לבית_המשפט(@מק2) and העברה_נרשמת(@מק3)

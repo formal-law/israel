@@ -1,0 +1,6 @@
+define case1()
+  under "The table ends with births in April 1942 for men and December 1969 for women" if הגיע_לגיל_החוק(@אבי,@פרישה,@20081230) and not הגיע_לגיל_החוק(@אבי,@פרישה,@20081229)
+define case2()
+  under "The table ends with births in April 1942 for men and December 1969 for women (2)" if הגיע_לגיל_החוק(@בני,@פרישה,@20090501) and not הגיע_לגיל_החוק(@בני,@פרישה,@20090430)
+define case3()
+  under "The table ends with births in April 1942 for men and December 1969 for women (3)" if הגיע_לגיל_החוק(@דנה,@פרישה,@20350101) and not הגיע_לגיל_החוק(@דנה,@פרישה,@20341231)

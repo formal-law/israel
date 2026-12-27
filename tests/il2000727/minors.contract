@@ -1,0 +1,4 @@
+define case1()
+  under "A minor needs both parents, or a family court with the Attorney General's approval" if הסכמה_לקטין_או_פסול_דין(@דן) and הסכמה_לקטין_או_פסול_דין(@רות)
+define case2()
+  under "A minor needs both parents, or a family court with the Attorney General's approval (2)" if not (הסכמה_לקטין_או_פסול_דין(@גל))

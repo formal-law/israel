@@ -1,5 +1,43 @@
-Predictions. Confidential national security subcommittee approval for the exact order works at five members, not six, and not for another order. A threat alone is insufficient for emergency admission. Termination normally waits ten days, and missing receipt cannot be assumed. Protected funds resist attachment. Insider disclosure carries seven years rather than the ordinary three.
+# Witness Protection Law, 2008
 
-First reading. Compared candidate with https://he.wikisource.org/w/index.php?oldid=2970194 (CC BY-SA 4.0), removed editorial markup. Original 2008 law made the consequential changes in §§39–46 (https://olaw.org.il/laws/law-2192.pdf). Separate recipient histories remain outside this reading.
-Gazette pages checked: SH 3016 pp. 16, 24 and closing provisions, cached publication text https://fs.knesset.gov.il/25/law/25_lsr_1783627.pdf, enacted 7 February and published 9 February 2023. §81 replaces all committee references. §90 temporary chapter D provisions do not limit §81.
-The witness and family share a program. Committee size and approval attach to the deciding committee and specific instrument. Report recipients remain distinct. Count elapsed days from service and assess culpability per disclosure. External police and medical judgments, notice evidence and procedural compliance require independent records. Nine checks passed. Substituting another instrument in approval failed wrongInstrument.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
+
+## Sources
+
+* Consolidated text: [pinned revision](https://he.wikisource.org/w/index.php?oldid=2970194), CC BY-SA 4.0, without its editorial markup.
+* This edition: [SH 3016](https://fs.knesset.gov.il/25/law/25_lsr_1783627.pdf) pp. 16 and 24 and the closing provisions, enacted 7 February and published 9 February 2023. Section 81 replaces the name of the Knesset committee everywhere. The temporary chapter D of section 90 does not limit it.
+* Original law: [SH 2192](https://olaw.org.il/laws/law-2192.pdf). It made the changes to other laws in sections 39–46.
+
+## How to supply records
+
+* Record who held each public office on the day of the act. The manager is derived from the appointment, the extension or a temporary substitution.
+* A witness, a relative and a guard are people. Kinship is recorded by its kind, and a remote relative is outside the law.
+* Record the recommendation with its documents, the decision, the undertaking and, for a minor, the consent. The rules then say from which day the person is protected.
+* Each disclosure is an event of its own, with what was disclosed and whether it was permitted or negligent.
+* A regulation, order or rule has one subject, its maker and the approvals given to that same instrument.
+* Leave an evaluation such as urgency, special circumstances, suspicion or danger of identification unrecorded when it is disputed.
+* The publication day of the 2008 law is needed only for 38(ה).
+
+## Reading by section
+
+* **2–4, 9**: functions, budget, transactions and steering committee. A lease has three limits and needs two signatures.
+* **5–7**: appointment, five years and three more, end of office, substitution for six or nine months.
+* **8, 10–13, 30**: staff, guards, certificates, powers and identification. A police guard has the powers of 12 without 12(ג1). A police officer who guards has them all.
+* **1, 14–16, 18, 20**: from threat to inclusion. A relative's file does not need the district attorney's opinion.
+* **17, 19, 21–25**: measures, temporary protection, custody, benefits, new identity, representative, updates.
+* **26**: four ways in which protection ends, hearing, delivery and the family.
+* **27–29**: secrecy, penalties and the database.
+* **31–38**: procedures, closed doors, yearly reports, help of public bodies, foreign witnesses, regulations.
+* **39–46**: the text only says that these changes were merged into the other laws, so nothing more is stated.
+
+Not worked out: the powers imported from other statutes (stop, arrest, privilege of an inquiry), the detailed contents of the police report, and the balance of considerations in 15(ב), which is only checked for having been made.
+
+`tools/audit_measurements.py` lists no flags.
+
+## Questions for review
+
+1. **28(ה)(2)**. A stranger negligently discloses a detail that may identify a witness. The draft leaves two years or one year open until the danger of identification is decided. Is the danger judged by the disclosed detail alone or together with what is already public? Record: `secrecy`.
+2. **26(ד)(2)**. A decision was delivered on 1 March. Does protection end on 11 or 12 March? The draft counts ten full days and ends it on the eleventh day after delivery, 12 March. Record: `ending`.
+3. **11(ד)**. A guard lacks both a diploma and regular service. The section speaks of “one of the conditions”. The draft allows a waiver of one only. Record: `guards`.
+4. **19**. A temporary plan was approved without a signed undertaking. Is the person a protected witness with all consequences, such as the ban on attachment? The draft says yes. Records: `temporary`, `identity`.
+5. **7(א)**. An office is vacant and the nine-month reasons do not apply. After six months, may the minister name the same substitute again? The draft treats a new appointment as a new period. Record: `substitute` shows only the first period.

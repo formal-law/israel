@@ -1,0 +1,6 @@
+define case1()
+  under "Health discounts continue only from the age of the clause" if הנחת_בריאות(@בני,@פסקה_3,@20040401) and not הנחת_בריאות(@בני,@פסקה_2,@20040401)
+define case2()
+  under "Regulations need the finance committee, and until then the 1987 regulations stand" if תקנות_1987_בתוקף(@20040401) and not תקנות_1987_בתוקף(@20040601)
+define case3()
+  under "A woman is within the ages of the employment programs until sixty-eight" if בקהל_התכניות(@רות,@20240630) and not בקהל_התכניות(@רות,@20240701)

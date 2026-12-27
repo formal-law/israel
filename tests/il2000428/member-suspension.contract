@@ -1,0 +1,4 @@
+define case1()
+  under "Suspension of a member lasts until final judgment" if across some record (רשאי_השר_להשעות(@הדס,@20231231)) and across some record (not (רשאי_השר_להשעות(@הדס,@20231231)))
+define case2()
+  under "Suspension of a member lasts until final judgment (2)" if not (רשאי_השר_להשעות(@הדס,@20240101))

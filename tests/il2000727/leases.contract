@@ -1,0 +1,4 @@
+define case1()
+  under "A lease above five years or above the yearly sum is outside the manager's power" if עסקה_בסמכות(@ע1,@20240101)
+define case2()
+  under "A lease above five years or above the yearly sum is outside the manager's power (2)" if not (עסקה_בסמכות(@ע2,@20240101) or עסקה_בסמכות(@ע3,@20240101))

@@ -1,0 +1,8 @@
+define case1()
+  under "An advertising job needs both signatures and a digital message only continues an earlier consent" if הסכמה_תקפה_לפרסום(@צילום1)
+define case2()
+  under "An advertising job needs both signatures and a digital message only continues an earlier consent (2)" if הסכמה_תקפה_לפרסום(@צילום2) and not הסכמה_תקפה_לפרסום(@צילום3)
+define case3()
+  under "An advertising job needs both signatures and a digital message only continues an earlier consent (3)" if not (הסכמה_תקפה_לפרסום(@צילום4))
+define case4()
+  under "An advertising job needs both signatures and a digital message only continues an earlier consent (4)" if עבר(@סוכנת,@צילום3,@פרסום_בלא_הסכמה)

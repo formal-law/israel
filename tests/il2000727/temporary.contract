@@ -1,0 +1,6 @@
+define case1()
+  under "Urgent protection works without a recommendation, but the witness must be told that it is temporary" if across some record (עד_מוגן(@דן,@20240101)) and across some record (not (עד_מוגן(@דן,@20240101)))
+define case2()
+  under "Urgent protection works without a recommendation, but the witness must be told that it is temporary (2)" if עד_מוגן(@דן,@20240101) or not הגנה_דחופה_נדרשת(@דן)
+define case3()
+  under "Urgent protection works without a recommendation, but the witness must be told that it is temporary (3)" if not (עד_מוגן(@רות,@20240101))

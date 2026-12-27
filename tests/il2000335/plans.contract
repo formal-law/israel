@@ -1,0 +1,8 @@
+define case1()
+  under "Plans of 30, 29, 41 and 15 hours. The planner of plan six also examined her own reduction" if היקף_תקין(@ת1) and not היקף_תקין(@ת2)
+define case2()
+  under "Plans of 30, 29, 41 and 15 hours. The planner of plan six also examined her own reduction (2)" if not (היקף_תקין(@ת3))
+define case3()
+  under "Plans of 30, 29, 41 and 15 hours. The planner of plan six also examined her own reduction (3)" if היקף_תקין(@ת4) and not היקף_תקין(@ת5)
+define case4()
+  under "Plans of 30, 29, 41 and 15 hours. The planner of plan six also examined her own reduction (4)" if not (היקף_תקין(@ת6))

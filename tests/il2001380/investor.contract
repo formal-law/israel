@@ -1,0 +1,8 @@
+define case1()
+  under "An investor must show gross negligence unless good faith falls away" if not (חבות_למשקיע(@א))
+define case2()
+  under "An investor must show gross negligence unless good faith falls away (2)" if חבות_למשקיע(@ב) and not חבות_למשקיע(@ד)
+define case3()
+  under "An investor must show gross negligence unless good faith falls away (3)" if across some record (חבות_למשקיע(@ג)) and across some record (not (חבות_למשקיע(@ג)))
+define case4()
+  under "An investor must show gross negligence unless good faith falls away (4)" if חבות_למשקיע(@ג) or בתביעה(@ג,@נסתרה_חזקת_חוסר_תום_לב)

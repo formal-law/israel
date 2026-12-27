@@ -1,0 +1,4 @@
+define case1()
+  under "Nine months without a stated term and three months without marketing" if בתקופת_הבלעדיות(@בל1,@20240229) and not בתקופת_הבלעדיות(@בל1,@20240301)
+define case2()
+  under "Nine months without a stated term and three months without marketing (2)" if בתקופת_הבלעדיות(@בל2,@20230831) and not בתקופת_הבלעדיות(@בל2,@20230901) and not בתקופת_הבלעדיות(@בל2,@20231130)

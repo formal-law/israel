@@ -1,7 +1,34 @@
-# First reading il2000437
-[Gazette](https://fs.knesset.gov.il/24/law/24_lsr_648909.pdf) and [mirror](https://he.wikisource.org/w/index.php?oldid=3104350), CC BY-SA 4.0. Enacted 2022-06-30, published 2022-07-10. Earlier history outside this snapshot.
-Gazette pages checked: 3005 pp.1082–1093 §§1–33 browser extract and official PDF including p.1090 levy. Original 236 pp.13–14 §61 [official](https://fs.knesset.gov.il/3/law/3_lsr_210276.PDF).
-Predictions before drafting. At the end of 45 silent days consent attaches only to the referred act. Day 44 and an express refusal fail, unknown response stays open. Chair required even with eight present. A represented authority's regional levy bars drainage rates, the Israel Land Authority escapes a resident levy. A 20 percent earmark is possible after hearing and consultation, 21 fails.
+# Drainage and Flood Protection Law, 5718-1957
 
-Current regime after the six-month deferral of §§2(b)–(g), 2א–2ד and 3 (10 January 2023). The 30 June vote occurred in a sitting begun on 29 June. Restored original §61, retained printed וביוב twice in §22א, and retained §43א(d)'s older consent wording because §22 of the amendment only changes (a)–(c). Sections 50 and 54–57 repealed. No application of superseded text.
-Each act identifies one site and application or one intervention at a time. Each authority has a single relevant levy and warning per scenario. Fiscal recipients include the land administration as a body. Quantities are nonnegative, with completed days or months and whole percentage points. §26 stops upon withdrawal or removal. §23 follows government referral after district nonapproval. §43ב(c) is a drafting aim. Review still needed for appointment categories and publication mechanics, external eligibility and valuation, precise geographic criteria, overlapping orders and the old ordinance's later history. Consultation, risk, qualifying family links, deadlines expired and completed procedures are open evidence. A temporary strict day comparison failed silence and lawful.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
+
+## Sources
+
+[Pinned consolidation](https://he.wikisource.org/w/index.php?oldid=3104350), CC BY-SA 4.0. [Gazette](https://fs.knesset.gov.il/24/law/24_lsr_648909.pdf), Sefer HaHukim 3005, pp. 1082–1093, published 10 July 2022. Under §33 of the amendment, §§2(b)–(g), 2a–2d and 3 start six months later, on 10 January 2023. [Original act](https://fs.knesset.gov.il/3/law/3_lsr_210276.PDF), Sefer HaHukim 236, pp. 13–14, for §61. Sections 50 and 54–57 were repealed. The law before July 2022 was not reconstructed.
+
+## How to supply records
+
+* Dates are `YYYYMMDD`. Strip and channel widths are in tenths of a metre. Areas are in dunams.
+* Each appointment, permit, plan, levy and supervision case has its own name. Its steps are dated, and a missing step counts as not taken.
+* Suitability, danger, conflict of interest and the officer's assessments are open findings. Supply them, or the answer stays open.
+* A supervision case covers one set of defects in one authority. Give the last day of each period the officer set.
+
+## Reading by section
+
+* **1–3.** The officer chairs a council of fifteen. Other members serve four years at a time. A meeting needs eight members including the chair or substitute, who also breaks a tie. A local government member may weigh the interests of the body represented.
+* **4–9.** Diverting water, building, farming and grazing in a channel or its strip need a permit from the officer, with consent from the water director. Silence for 45 days is consent. Removal orders do not cover grazing. City storm channels are outside the chapter unless the minister applied it to them.
+* **10–16.** The rules test consultation, declaration, consent and the order when an authority is founded, enlarged or merged.
+* **17–26, 51.** A plan needs deposit, publication, council advice, hearings and district or government approval. It starts on publication. Building limits last two years, or one year for land added at approval.
+* **22a.** Conditional approval by the water director leads to water licences while the plan is unchanged.
+* **27–35, 52.** Entry, eviction after ninety days, purchase, lease, compensation and repair are tested on the day of the act.
+* **36–45.** A drainage rate is not charged in a local authority that owes a regional levy. The Israel Land Authority does not pay the residents' levy.
+* **46–49e.** Intervention needs a notice, a warning and an unrepaired defect. A special manager serves six months, with two extensions of six months.
+* **53, 58–63.** Emergency powers, penalties, service by post and general provisions.
+
+## Questions for review
+
+1. **11(b).** Must the consenting authorities be a majority in number, a majority by area, or both? The draft asks for both (`levies`).
+2. **6(a)(2).** When one strip is raised to five metres, how wide may the other be? The draft allows it up to half the channel width (`strips`).
+3. **3(a1).** Is the quorum a majority of the fifteen seats or of the members now serving? The draft uses eight of fifteen (`council`).
+4. **49b(a).** Does a repair made after the warning period, but by the day of the appointment, end the power to appoint a special manager? The draft says no (`supervision`).
+5. **23(a).** Can the minister approve a plan the district committee has not yet decided on? The draft says no, although the text requires only that the plan be brought before it (`plans`).

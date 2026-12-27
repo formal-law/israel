@@ -1,10 +1,34 @@
-# First reading il2001134
+# Youth Labour Act 1953 (il2001134)
 
-[Gazette](https://fs.knesset.gov.il/25/law/25_lsr_4521849.pdf), [print archive](https://olaw.org.il/laws/law-3217.pdf), [pinned consolidation](https://he.wikisource.org/w/index.php?oldid=2963236) CC BY-SA 4.0.
-Gazette pages checked: 3217 pp920–921 amendment 22 §§1–4, browser extraction lines 0–108 and issue by print extraction and rendered pages.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-[Original issue 128](https://olaw.org.il/laws/law-0128.pdf) p115 rendered §1 and enactment 15 July 1953, p122 §46 via extract. Intermediate amendments per mirror. Latest §§1–3 checked against both pages, §4 concerns enforcement law schedule 2 part B division A(11א), outside this title. No special commencement. Mirror preserves inconsistent 10 hours alongside 22:00–06:00 in §24(b). Use express times.
+## Sources
 
-Expect 16-year-old in official holiday with no class next day to finish at 01:00, not 01:01. At 23:00 no transport duty, later requires employer or agent and departure delay at most 30 minutes. Wrong employer return fails. School next day defeats exception. Missing record shifts proof only on relevant employee suit. Missing transport remains open. Age fourteen light holiday work allowed, 15–17 ad continuation needs same intermediary and both consents. Hours 9/40 only qualifying older youth. Test 7-day hearing boundary.
+* [Consolidated text](https://he.wikisource.org/w/index.php?oldid=2963236), CC BY-SA 4.0.
+* [Amendment 22](https://fs.knesset.gov.il/25/law/25_lsr_4521849.pdf), Gazette 3217 pp. 920–921 ([print archive](https://olaw.org.il/laws/law-3217.pdf)), 4 June 2024, sections 1–3. No special start day.
+* [Gazette 128](https://olaw.org.il/laws/law-0128.pdf) pp. 115 and 122: enacted 15 July 1953, in force six months later. Amendments in between follow the mirror and were not checked.
 
-The actor domain is shared across worker, employer, broker, guardian, union and inspector roles. Each shift identifies one occasion at a workplace, with one applicable school day, booking or request and one action per actor and capacity. Prior consent uses a second shift and the same applicant and youth. Time in minutes from midnight, overnight finish continues after 1440. Evaluate a holiday shift by its evening end, strict after 1380 through 1500 for §24(d)(2), no assumption about remedies for returns beyond the authorized window. Break lengths and departure delay in minutes, age in completed years, work and rest hours supplied net of noncounting breaks. §46 six months after passage. Vacation figures in §27 are the statute's substitution only. CPI updates, individual orders and permits, underlying evidence, civil findings and imported definitions remain external. First reading covers principal conditions and consequences across chapters, with ancillary administrative, procedural and penalty details retained in text. No historic reconstruction. All 19 checks pass, changing over 30 to at least 30 fails half().
+## How to supply records
+
+One shift is one young person, one employer and one day. Give start, end and working time in minutes. An end after midnight is above 1440. Supply birth days, the holiday and school-day facts, permits with their conditions, medical approvals and all breaks. Name the week when weekly hours matter. Nearly all inputs are closed registers, so write a doubt explicitly. `חסרה_שעה` reports missing times. Working time already excludes breaks that do not count.
+
+## Reading by section
+
+* 1: a child is under 16 and a youth is 16 or 17. Casual or farm work on the parents' own farm is not employment.
+* 2–7: from 15, with limits while compulsory schooling applies. From 14 for light holiday work, or with a permit and a school exemption. Performances before 15 need a permit. Ministerial bans follow.
+* 4א: advertising jobs at 15–17 need both signatures on the form. A digital message works only within a year for the same employer or agent.
+* 8–16א: approval by a family doctor, a yearly check for listed work, and the ten days after a notice.
+* 20–22א: eight hours a day and forty a week, nine for ages 16–17 in some workplaces, seven before a rest day.
+* 24–26: night limits, the holiday extension to 01:00, the ride home and seven kinds of night permit.
+* 27א–27ז: study day, exemptions and permit conditions.
+* 28א–32: notices and records.
+* 33–39: breaches are linked to penalty classes, then agents, clients, parents, officers and heads of public bodies.
+* 24א, 29א: civil claims and preventive orders. The updated sum of damages is external.
+
+## Questions for review
+
+1. Section 24(ב): the text gives ten hours but names 22:00 to 06:00, which is eight. The draft follows the clock times.
+2. Section 24(ד): the holiday work ended at 01:01. The draft treats the shift as illegal night work, and still asks for the ride home (`night`).
+3. Section 24(ד)(1): it covers a youth subject to compulsory schooling too. The draft extends the evening to 01:00 for both groups.
+4. Section 34: the young person worked eight hours in one place and one hour in another that knew of the first. The draft charges the second employer with all nine hours (`hours`).
+5. Section 27ח: the employer did not ask for an identity card. No penalty section mentions this. The draft reports a duty without an offence.

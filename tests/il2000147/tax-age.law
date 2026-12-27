@@ -1,0 +1,15 @@
+# Written by tools/cases.py from tax-age.facts. Change that file.
+סוג אדם = רות, אבי
+סוג הסכם = אין
+סוג ימי_דחייה = 0
+סוג סכום_תקציב = 0
+סוג קרן = אין
+סוג שנה = 1957
+סוג תאריך = 19570601
+סוג תקנה = אין
+
+# The tax age for a woman born from May 1953 is sixty-four, for a man born from May 1957 sixty-seven
+כן תאריך_לידה(רות,19570601)
+כן מין_האדם(רות,אישה)
+כן תאריך_לידה(אבי,19570601)
+כן מין_האדם(אבי,גבר)

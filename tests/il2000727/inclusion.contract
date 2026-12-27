@@ -1,0 +1,8 @@
+define case1()
+  under "A witness is protected only once the undertaking is signed. A sister's file needs no opinion of the district attorney" if עד_מוגן(@דן,@20240201) and not עד_מוגן(@רות,@20240201)
+define case2()
+  under "A witness is protected only once the undertaking is signed. A sister's file needs no opinion of the district attorney (2)" if עד_מוגן(@רות,@20240202)
+define case3()
+  under "Below the highest level of danger the manager needs special circumstances and recorded reasons" if across some record (עד_מוגן(@גל,@20240201)) and across some record (not (עד_מוגן(@גל,@20240201)))
+define case4()
+  under "Below the highest level of danger the manager needs special circumstances and recorded reasons (2)" if עד_מוגן(@גל,@20240201) or not נסיבות_מיוחדות_להכללה(@גל)

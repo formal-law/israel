@@ -1,0 +1,8 @@
+define case1()
+  under "Two protective strips share half the width, and one may still reach five metres" if צו_רצועות_תקף(@רחב) and צו_רצועות_תקף(@צר)
+define case2()
+  under "Two protective strips share half the width, and one may still reach five metres (2)" if not (צו_רצועות_תקף(@חורג))
+define case3()
+  under "The state pays in an emergency only for property that was not at risk anyway" if המדינה_חייבת_בפיצוי_חירום(@גשר)
+define case4()
+  under "The state pays in an emergency only for property that was not at risk anyway (2)" if across some record (המדינה_חייבת_בפיצוי_חירום(@פרדס)) and across some record (not (המדינה_חייבת_בפיצוי_חירום(@פרדס)))

@@ -1,0 +1,4 @@
+define case1()
+  under "Emergency labour service runs from sixteen until the retirement age" if חב_בשירות_עבודה(@גיל,@20210301) and not חב_בשירות_עבודה(@גיל,@20210228)
+define case2()
+  under "One spouse at the age is enough for one benefit, the other needs both" if זוג_או_אחד_מהם(@רות,@מס_הכנסה_חובה,@20140601) and not שני_בני_הזוג(@רות,@20140601)

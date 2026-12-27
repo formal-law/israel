@@ -1,8 +1,43 @@
-Prior expectations. A public placement with only another holder’s permit fails. 24 hours suffices, 23 does not. Public land excludes an adjoining yard. Exactly 30 days from service permits an appeal. Another instrument’s approval is insufficient. Missing evidence must stay open. No first permit round yet preserves existing licences.
+# Placement of Beehives, Pollination and Honey Production Law 2025, first approximation
 
-Gazette pages checked:  [issue 3375](https://olaw.org.il/laws/law-3375.pdf) pp316–334 §§1–57 and schedules, browser L0–891, rendered pp332–334 via print issue and extraction. [Official publication](https://fs.knesset.gov.il/25/law/25_lsr_5752364.pdf) [Pinned consolidation](https://he.wikisource.org/w/index.php?oldid=3019931), CC BY-SA 4.0.
-Single current reading, no earlier sequence reconstructed. Earlier links still open none listed.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-The official PDF identifies enactment on 17 February 2025 at p316. Restored §§53–55 from p332 including the three target schedules. §52 retains the printed year even where §28 cites a different year for the Bee Protection Ordinance. [KT 12268 p1146](https://olaw.org.il/takanot/takanot-12268.pdf#page=2), rendered order of 19 February 2026, sets commencement to 1 July 2026. The §57(c) duty starts on publication. Other operational definitions assume a current assessment. Five years runs to the day before the fifth anniversary, elapsed days count full days. First levy regulations due by the second anniversary.
+## Sources
 
-One placement act identifies its crop, season, quantity and affected hives. Actor, act, parcel and permit must match. Applicant, landholder and approving officers share the person type, including organizational actors. Each proposed decision, approval request and annual charge identifies its subject and period, with one applicant and one relevant landholder per parcel in §25(c). For §6(c) identification of the equivalent private consenting holder is external. Schedule 2 densities use hundredths rounded up. Missing evidence remains open. Synthetic placement facts list other crops, hours, dimensions and activities as absent for these single crop observations to bound verification. Individual permit terms, external regulations, assessments and delegated authority are open. Administrative listing does not fix an individual fine. No separate historical order events. Fourteen tests, raising the 24 hour threshold failed early, excluding day 30 failed appeal.
+[S.H. 3375](https://fs.knesset.gov.il/25/law/25_lsr_5752364.pdf) pp. 316–334, enacted on 17 February 2025 and published on 23 February 2025, also in the [print archive](https://olaw.org.il/laws/law-3375.pdf). [Pinned consolidation](https://he.wikisource.org/w/index.php?oldid=3019931), CC BY-SA 4.0. [K.T. 12268 p. 1146](https://olaw.org.il/takanot/takanot-12268.pdf#page=2), the order of 19 February 2026, moves commencement to 1 July 2026. Section 52 prints a different year for the Bee Protection Ordinance than section 28 does. The text keeps both. Sections 53–55 amend three other laws.
+
+## How to supply records
+
+* Days are YYYYMMDD. A place is a parcel or a placement point. Record every kind of land that applies to it.
+* A placement is one act by one person at one place. Record its day, its number of hives and the day of removal. Hives left in place count as placed.
+* A permit names one holder and a quota for each point. Record an approved transfer as an event.
+* For pollination, record the crop, the dunams, the holder's written consent, the hours of notice and the four items of the report.
+* A feeding is one act. Record the added storey, the kind of hive, its height and the weight of that storey.
+* A body that is asked and answers without approving has answered. Record the answer and the approval separately.
+* A permit application names one applicant, one point and one procedure.
+
+## Reading by section
+
+* **§§3, 45.** Total hives at a point are compared with the holder's quota for that point. Another holder's permit does not help. The offence covers public land only.
+* **§4 and second schedule.** All conditions are cumulative. Density is measured in hundredths of a hive. An extension must come before the placement and serves one season, taken as less than a year from the grant.
+* **§6.** While no regulations exist, a person may place two hives on land that they own. A nature reserve or national park also needs approval.
+* **§7.** Each restricted place needs approval from its own officer.
+* **§10 and third schedule.** Water is always allowed. The schedule applies only while there are no feeding regulations.
+* **§§12–18.** Observers are not members and do not count towards the majority. A public representative stays after four years until replaced.
+* **§§21, 25.** Silence counts as approval only after sixty full days. A refusal in time is not approval. A silent landholder counts as heard under §21, but §25 has no such rule for the landholder.
+* **§27.** A permit lasts at most three years.
+* **§28.** Notice comes at least thirty days before the decision, with a hearing.
+* **§39.** The interim levy is 30 shekels for each hive. The draft starts it with 2027, the first full year.
+* **§45(ד).** An active manager, partner or responsible officer is presumed in breach until they prove otherwise.
+* **§46.** Police silence is not consent.
+* **§57.** An old permit in force on 30 June 2026 continues until permits are given in the first procedure. The path without a landholder's approval ends on 30 June 2031.
+
+The regulations, individual permit terms, the applied provisions of other laws and the mental element of offences are external evidence.
+
+## Questions for review
+
+1. **§4(א)(5).** A beekeeper has all permitted hives at the permit points and places more for pollination. Does the total limit count both groups? The draft counts only the pollination hives, as the paragraph says.
+2. **§6(ב).** An owner has two parcels. May they place two hives on each? The draft allows two in all.
+3. **§39(ב).** Is a levy due for 2026, when the law began on 1 July and the March payment date had passed? The draft says no.
+4. **§57(א).** The first procedure gives permits for some points only. Do old permits for the other points end too? The draft ends all of them on that day.
+5. **§25(ב).** The landholder withdraws approval after the permit was given. Must the committee act? The draft keeps the permit in force until the committee decides.

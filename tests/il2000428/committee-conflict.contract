@@ -1,0 +1,8 @@
+define case1()
+  under "Oral notice first and written notice once possible" if חייב_להימנע_מדיון_ומטיפול(@אב,@נושא1)
+define case2()
+  under "Oral notice first and written notice once possible (2)" if across some record (חייב_להימנע_מדיון_ומטיפול(@בת,@נושא1)) and across some record (not (חייב_להימנע_מדיון_ומטיפול(@בת,@נושא1)))
+define case3()
+  under "Oral notice first and written notice once possible (3)" if not (חייב_להודיע_בעל_פה(@אב,@נושא1,@20240301) or חייב_להודיע_בכתב(@אב,@נושא1,@20240301))
+define case4()
+  under "Oral notice first and written notice once possible (4)" if חייב_להודיע_בכתב(@אב,@נושא1,@20240302) and not חייב_להודיע_בכתב(@אב,@נושא1,@20240303)

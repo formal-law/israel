@@ -1,0 +1,2 @@
+define case1()
+  under "The harsher opinion joins the nearest lenient one" if הדעה_המכריעה(@ק1,@שנה) and not הדעה_המכריעה(@ק1,@חודש) and not הדעה_המכריעה(@ק1,@שלוש_שנים)

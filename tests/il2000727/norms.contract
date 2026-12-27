@@ -1,0 +1,6 @@
+define case1()
+  under "A secret subcommittee of five may approve for the committee, and only the instrument before it" if נורמה_תקפה(@ק1) and not נורמה_תקפה(@ק2)
+define case2()
+  under "Rules on foreign witnesses need three ministers" if not (נורמה_תקפה(@ק3))
+define case3()
+  under "The yearly report goes to three addressees" if דוח_שנתי_חסר(@דוח_המנהל,@היועץ_המשפטי,@2024) and not דוח_שנתי_חסר(@דוח_המנהל,@השר_לביטחון,@2024)

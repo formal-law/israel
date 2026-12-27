@@ -1,0 +1,18 @@
+# Written by tools/cases.py from ages.facts. Change that file.
+סוג אדם = רות
+סוג הסכם = אין
+סוג ימי_דחייה = 0
+סוג סכום_תקציב = 0
+סוג קרן = אין
+סוג שנה = 1960, 2022, 2027
+סוג תאריך = 20220914, 20220915, 20270514, 20270515, 19600515
+סוג תקנה = אין
+
+# A woman born in 1960 may retire at sixty-two years and four months, but can be made to retire only at sixty-seven
+כן תאריך_לידה(רות,19600515)
+כן מין_האדם(רות,אישה)
+
+# Every payment condition of the pension stays open until known
+כן מקור_התשלום(רות,ערבות_הדדית)
+כן משתלמת_עקב_פרישה_בשל_גיל(רות)
+משתנה התקיימו_תנאי_הדין_או_ההסכם(רות) = conditions

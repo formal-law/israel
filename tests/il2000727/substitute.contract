@@ -1,0 +1,4 @@
+define case1()
+  under "A substitute serves six months, and three more only for long incapacity or suspension" if ממלא_מקום_מנהל(@רות,@20240630) and not ממלא_מקום_מנהל(@רות,@20240701)
+define case2()
+  under "A substitute serves six months, and three more only for long incapacity or suspension (2)" if ממלא_מקום_מנהל(@דן,@20240930) and not ממלא_מקום_מנהל(@דן,@20241001)

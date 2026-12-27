@@ -1,0 +1,4 @@
+define case1()
+  under "A refusal needs the views of the police and the attorney. The Attorney General decides only after a review" if החלטה_תקינה(@דן,@לא_להכליל,@20240201) and not החלטה_תקינה(@רות,@לא_להכליל,@20240201)
+define case2()
+  under "A refusal needs the views of the police and the attorney. The Attorney General decides only after a review (2)" if הוחלט_להכליל(@דן,@20240301) and not הוחלט_להכליל(@רות,@20240301)

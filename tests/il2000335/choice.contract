@@ -1,0 +1,4 @@
+define case1()
+  under "Ron is 57 and exempt by order. He chose to take part and later withdrew" if משתתף(@רון,@20071001) and not משתתף(@רון,@20070930)
+define case2()
+  under "Ron is 57 and exempt by order. He chose to take part and later withdrew (2)" if משתתף(@רון,@20071130) and not משתתף(@רון,@20071201)

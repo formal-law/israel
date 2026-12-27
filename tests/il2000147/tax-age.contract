@@ -1,0 +1,4 @@
+define case1()
+  under "The tax age for a woman born from May 1953 is sixty-four, for a man born from May 1957 sixty-seven" if גיל_הזכאות_במס(@רות,@768) and not גיל_הזכאות_במס(@רות,@804)
+define case2()
+  under "The tax age for a woman born from May 1953 is sixty-four, for a man born from May 1957 sixty-seven (2)" if גיל_הזכאות_במס(@אבי,@804)

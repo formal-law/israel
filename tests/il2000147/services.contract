@@ -1,0 +1,8 @@
+define case1()
+  under "A police officer's percentage moves to the next step on the exact anniversary" if שיעור_לשוטר(@אבי,@15,@20110531) and not שיעור_לשוטר(@אבי,@30,@20110531)
+define case2()
+  under "A police officer's percentage moves to the next step on the exact anniversary (2)" if שיעור_לשוטר(@אבי,@30,@20110601) and not שיעור_לשוטר(@אבי,@15,@20110601)
+define case3()
+  under "A police officer's percentage moves to the next step on the exact anniversary (3)" if שיעור_לשוטר(@אבי,@100,@20140601)
+define case4()
+  under "A police officer's percentage moves to the next step on the exact anniversary (4)" if not (שיעור_לשוטר(@אבי,@15,@20100531))

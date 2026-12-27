@@ -1,0 +1,8 @@
+define case1()
+  under "Registrar, voluntary suspension and unpaid fee" if בעל_רישיון_בתוקף(@דן,@20240302) and not פעולה_תקפה(@פ1) and חייב_הרשם_לנמק_בכתב(@פ1)
+define case2()
+  under "Registrar, voluntary suspension and unpaid fee (2)" if בעל_רישיון_בתוקף(@רות,@20240301) and not בעל_רישיון_בתוקף(@רות,@20240302)
+define case3()
+  under "Registrar, voluntary suspension and unpaid fee (3)" if הפר_סעיף_2(@גל,@20240302) and צפוי_למאסר_שנה_ולקנס_פי_ארבעה(@גל,@20240302) and not הפר_סעיף_2(@גל,@20240401)
+define case4()
+  under "Registrar, voluntary suspension and unpaid fee (4)" if הפר_סעיף_13(@משרד,@20240302) and not הפר_סעיף_13(@משרד2,@20240302)

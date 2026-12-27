@@ -1,0 +1,8 @@
+define case1()
+  under "Six months, an extension and an indictment in time" if מותלה_זמנית(@דן,@20240930) and not מותלה_זמנית(@דן,@20241001)
+define case2()
+  under "Six months, an extension and an indictment in time (2)" if מותלה_זמנית(@רות,@20241231) and not מותלה_זמנית(@רות,@20250101)
+define case3()
+  under "Six months, an extension and an indictment in time (3)" if across some record (בעל_רישיון_בתוקף(@גל,@20240630)) and across some record (not (בעל_רישיון_בתוקף(@גל,@20240630)))
+define case4()
+  under "Six months, an extension and an indictment in time (4)" if בעל_רישיון_בתוקף(@גל,@20240701)

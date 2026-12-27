@@ -1,0 +1,20 @@
+# Written by tools/cases.py from spouses.facts. Change that file.
+סוג אדם = גיל, רות, דן
+סוג הסכם = אין
+סוג ימי_דחייה = 0
+סוג סכום_תקציב = 0
+סוג קרן = אין
+סוג שנה = 1940, 1957, 2005, 2014, 2021
+סוג תאריך = 20210228, 20210301, 20050301, 19570601, 19400101, 20140601
+סוג תקנה = אין
+
+# Emergency labour service runs from sixteen until the retirement age
+כן תאריך_לידה(גיל,20050301)
+כן מין_האדם(גיל,גבר)
+
+# One spouse at the age is enough for one benefit, the other needs both
+כן תאריך_לידה(רות,19570601)
+כן מין_האדם(רות,אישה)
+כן תאריך_לידה(דן,19400101)
+כן מין_האדם(דן,גבר)
+כן בני_זוג(רות,דן)

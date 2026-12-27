@@ -1,7 +1,36 @@
-Predictions. Half ownership alone fails, a strict majority passes absent disqualification. An insurer guarantee becomes available on 30 September 2026, with the right co-owner, issuer and agreement. Other agreements do not carry it. Unproven authority stays open. Waiver redirects payment to contractual dates. Holding for 48 hours fits the ordinary limit and 49 does not.
+# Shipping (Vessels) Law, 5720-1960
 
-[SH 3510](https://fs.knesset.gov.il/25/law/25_lsr_12846788.pdf), enacted March 30 and published March 31, 2026. Gazette pages checked: pp.350, 362 and 369, title, enactment, §§22,36–37 via extracted scan. Read §37 in light of §36 as six months after commencement of the act, 30 September. [Pinned revision 3085753](https://he.wikisource.org/w/index.php?oldid=3085753), CC BY-SA 4.0. [SH 315 pp.85–86](https://olaw.org.il/laws/law-0315.pdf), checked original print image §115 restoring missing לא, §118 repeals, and text of original §119 heading and flag dimensions. Single schedule indexed as first, with full verbal description in place of wiki image markup. Older versions not reconstructed. 
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-One ship at a time per registration event, a separate object for each share agreement, co-owner and guarantee issuer. The ship percentage is aggregated eligible ownership, measured on the proposed registration. Timing evidence uses whole elapsed units in the indicated statutory window. One inspection or seizure snapshot per ship, one date for each proposed use of a guarantee. Licence category is a snapshot fact on that date. Mortgage priority uses date and hour of valid receipt. Claims assume same voyage includes the same vessel and multi-voyage employment uses its last voyage. Statutory clock origins, judicial findings, complete collateral evidence, other creditors' consents and qualifying statutory exemptions are external. Penalties retained in historical currency. No adjudication of competing claims or completed legal review.
+## Sources
 
-8 tests passed. Fixing guarantee to the first agreement failed otherAgreement.
+[Pinned text](https://he.wikisource.org/w/index.php?oldid=3085753), CC BY-SA 4.0. [Gazette](https://fs.knesset.gov.il/25/law/25_lsr_12846788.pdf), SH 3510 pp. 350, 362, 369, §§22, 36–37: enacted 30 March 2026, published 31 March 2026. Section 37, read with §36, starts the other guarantee issuers of §32(ג), (ד), (ח) on 30 September 2026. [Original](https://olaw.org.il/laws/law-0315.pdf), SH 315 pp. 85–86, was checked for §115 (the missing לא), the repeals of §118, the heading of the original §119 (now repealed) and the size of the flag.
+
+Older versions are not reconstructed. Fines are in the pounds of the text. The flag schedule is cited and not drawn.
+
+## How to supply records
+
+Days are YYYYMMDD. Shares are counted in equal units, and each change in a person's units is recorded on the day it is registered. One מקרה is one transfer or devolution to one recipient. Give all heirs of one estate the same תסיבה. The majority is tested on the holdings before that day. One debt is one claim of one creditor, with its kind, and the tier and the start of expiry follow from the kind. Registers are closed. A deed left with a consul counts as received when the registrar hears of it (§61). Record offices, consultations, hearings and filings with their days. Findings such as good faith, safety of rights and a sufficient connection to Israel are open.
+
+## Reading by section
+
+- **1–3, 25.** More than half the units must be Israeli. Exactly half fails. A permit needs the connection, and its withdrawal needs consultation and a ground.
+- **5, 11.** The duty to apply continues after 30 days. A late application stays late. Only a vessel that must be registered is barred from sailing without a certificate.
+- **10–20.** A temporary certificate ends on the earliest of its term and seven days after the first Israeli port.
+- **26A.** The notice covers a sale that gives foreigners more than half, so a sale of exactly half is outside it even though eligibility is lost.
+- **28.** The deed received first wins if it is in proper form.
+- **29–37.** A foreign heir's share vests in the court when it breaks the majority alone or with the other heirs. A co-owner may match the agreement. The money is paid at once, or on the agreement's dates after a waiver.
+- **40–54.** Later voyages rank first, then tiers. Salvage and supplies rank in reverse order of creation. Expiry waits for an Israeli port, up to three years.
+- **55–75.** Mortgages rank by day and hour of receipt unless the injured holder agreed. They follow tiers 1–7 and precede tier 8.
+- **76–79.** Deletion needs clear debts, security or consent. Vesting under §79 needs the director's application and a hearing.
+- **85–93.** Detention over 48 hours needs a court extension. Flying the flag unregistered is an offence under §116(ד) only when registration was due.
+- **105.** An exemption for the State's good removes the whole Law. The other exemption removes the registration duty.
+- **110–112, 118–123.** Regulations cannot be delegated. Older registrations and mortgages are recorded as if made under this Law.
+
+## Questions for review
+
+1. **§78.** Citizens sell a majority and the minister neither permits deletion nor refuses. Does the vessel vest in the court at once? The draft says yes from the first day on which no permit exists. No record tests this.
+2. **§31(ב).** Two foreign heirs together bring foreign holdings to exactly half. Neither breaks eligibility alone, and subsection (ב) speaks of more than half. The draft registers both, although the vessel then fails §2. `heirs.facts` tests the case above half.
+3. **§48.** A vessel is abroad when the year would start, returns, and leaves again. The draft runs one year from the first return. `liens.facts` tests a vessel that never returns.
+4. **§32(ח).** A co-owner gives an insurer's guarantee before 30 September 2026 and the court decides later. The draft uses the day of the request (`vested.facts`).
+5. **§92(ב).** A consul detains a vessel abroad. The 48 hours appear only in subsection (א). The draft applies them to the consul too. No record tests this.

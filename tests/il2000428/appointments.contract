@@ -1,0 +1,8 @@
+define case1()
+  under "Third consecutive term, the cooling year and finishing a hearing" if אסור_למנות(@אב,@הוועדה_המייעצת,@20240101) and not אסור_למנות(@בת,@הוועדה_המייעצת,@20240101)
+define case2()
+  under "Third consecutive term, the cooling year and finishing a hearing (2)" if אסור_למנות(@אב,@ועדת_המשמעת,@20241231) and not אסור_למנות(@אב,@ועדת_המשמעת,@20250101)
+define case3()
+  under "Third consecutive term, the cooling year and finishing a hearing (3)" if מוסמך_לסיים_דיון(@גד,@ק1,@20240701) and not מוסמך_לסיים_דיון(@גד,@ק1,@20240702)
+define case4()
+  under "Third consecutive term, the cooling year and finishing a hearing (4)" if רשאי_השר_להעביר(@אב,@הוועדה_המייעצת) and not רשאי_השר_להעביר(@בת,@הוועדה_המייעצת)

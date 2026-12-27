@@ -1,0 +1,8 @@
+define case1()
+  under "A new identity rests on a district court order. The old one may then serve only for testimony or with approval" if שימוש_אסור_בזהות_קודמת(@דן,@20240201) and not שימוש_אסור_בזהות_קודמת(@דן,@20240101)
+define case2()
+  under "A new identity rests on a district court order. The old one may then serve only for testimony or with approval (2)" if not (שימוש_אסור_בזהות_קודמת(@דן,@20240301))
+define case3()
+  under "The manager must turn to the court while there is no approved representative" if חייב_המנהל_לפנות_לבית_המשפט(@דן)
+define case4()
+  under "The protection money cannot be attached" if פעולה_בטלה_בכספים(@דן,@עיקול,@20240201)

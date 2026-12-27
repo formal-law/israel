@@ -1,0 +1,4 @@
+define case1()
+  under "A further listed offence within the condition activates the fine unless prolonged" if חובה_להפעיל_את_התנאי(@ק1,@ק2) and not חובה_להפעיל_את_התנאי(@ק1,@ק3)
+define case2()
+  under "A further listed offence within the condition activates the fine unless prolonged (2)" if רשאית_להפסיק_דיון(@ק2,@20250601) and not רשאית_להפסיק_דיון(@ק3,@20250601)

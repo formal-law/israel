@@ -1,0 +1,8 @@
+define case1()
+  under "A night permit needs fourteen hours of rest and, if general, consultation and publication" if not (חריגה_של(@משמרת1,@עבודת_לילה))
+define case2()
+  under "A night permit needs fourteen hours of rest and, if general, consultation and publication (2)" if חריגה_של(@משמרת2,@עבודת_לילה)
+define case3()
+  under "A public body's head must report a contractor's breach and a company officer must show prevention" if חובת_ראש_רשות(@ראש,@דרישה_להפסיק,@מפעל) and not חובת_ראש_רשות(@ראש,@דיווח_מיידי,@מפעל)
+define case4()
+  under "A public body's head must report a contractor's breach and a company officer must show prevention (2)" if חזקה_נגד_נושא_משרה(@מנהלת,@משמרת2) and כפל_קנס(@מפעל,@משמרת2)

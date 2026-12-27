@@ -1,0 +1,8 @@
+define case1()
+  under "Medical approval, a yearly check and ten days after a notice" if not (חריגה_של(@א,@חסר_אישור_רפואי))
+define case2()
+  under "Medical approval, a yearly check and ten days after a notice (2)" if חריגה_של(@ב,@בדיקה_חוזרת) and not חריגה_של(@א,@בדיקה_חוזרת)
+define case3()
+  under "Medical approval, a yearly check and ten days after a notice (3)" if חריגה_של(@ב,@המשך_לאחר_הודעה_רפואית) and not חריגה_של(@א,@המשך_לאחר_הודעה_רפואית)
+define case4()
+  under "Medical approval, a yearly check and ten days after a notice (4)" if חריגה_של(@ג,@חסר_אישור_רפואי)

@@ -1,0 +1,6 @@
+define case1()
+  under "The manager serves five years. Three more need the steering committee and the cabinet" if מנהל(@טל,@20241231) and not מנהל(@טל,@20250101)
+define case2()
+  under "The manager serves five years. Three more need the steering committee and the cabinet (2)" if מנהל(@מנור,@20271231) and not מנהל(@מנור,@20280101)
+define case3()
+  under "Without a police approval the appointment does not stand" if not (מנהל(@גל,@20241231))

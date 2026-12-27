@@ -1,0 +1,6 @@
+define case1()
+  under "An order exempts people aged 45. Dan's plan was set on the 7th and Gal's on the 8th" if משתתף(@דן,@20071031) and not משתתף(@דן,@20071101)
+define case2()
+  under "An order exempts people aged 45. Dan's plan was set on the 7th and Gal's on the 8th (2)" if משתתף(@גל,@20071130) and not משתתף(@גל,@20071201)
+define case3()
+  under "An order exempts people aged 45. Dan's plan was set on the 7th and Gal's on the 8th (3)" if not (משתתף(@גל,@20070930))

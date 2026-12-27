@@ -1,0 +1,8 @@
+define case1()
+  under "A woman born in 1960 may retire at sixty-two years and four months, but can be made to retire only at sixty-seven" if הגיע_לגיל_החוק(@רות,@פרישה,@20220915) and not הגיע_לגיל_החוק(@רות,@פרישה,@20220914)
+define case2()
+  under "A woman born in 1960 may retire at sixty-two years and four months, but can be made to retire only at sixty-seven (2)" if ניתן_לחייב_לפרוש(@רות,@20270515) and not ניתן_לחייב_לפרוש(@רות,@20270514)
+define case3()
+  under "Every payment condition of the pension stays open until known" if across some record (זכאי_לפרוש_בגמלה(@רות,@פרישה,@20220915)) and across some record (not (זכאי_לפרוש_בגמלה(@רות,@פרישה,@20220915)))
+define case4()
+  under "Every payment condition of the pension stays open until known (2)" if not (זכאי_לפרוש_בגמלה(@רות,@פרישה,@20220914))

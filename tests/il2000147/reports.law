@@ -1,0 +1,16 @@
+# Written by tools/cases.py from reports.facts. Change that file.
+סוג אדם = אין
+סוג הסכם = אין
+סוג ימי_דחייה = 0
+סוג סכום_תקציב = 10000000
+סוג קרן = אין
+סוג שנה = 2024, 2031, 2032
+סוג תאריך = 20240101, 20240102, 20240331, 20240401
+סוג תקנה = אין
+
+# Separate yearly floors for two ministries run to 2031
+כן הוקצה_בתכנית_נפרדת(שוויון_חברתי,2024,10000000)
+כן הוקצה_בתכנית_נפרדת(כלכלה_ותעשייה,2024,10000000)
+
+# The finance minister reports by 31 March to each committee, the insurance institute by 1 January
+כן הוגש_דוח(שר_האוצר_מדווח,ועדת_הכספים,2024,20240331)

@@ -1,0 +1,8 @@
+define case1()
+  under "Eviction needs ninety days' notice, and a protected tenant also needs other housing" if מותר_לפנות(@דן,@חלקה,@20230830) and not מותר_לפנות(@דן,@חלקה,@20230829)
+define case2()
+  under "Eviction needs ninety days' notice, and a protected tenant also needs other housing (2)" if not (מותר_לפנות(@רות,@חלקה,@20230830))
+define case3()
+  under "A lease beyond two years needs the lessor's consent, and compensation is due from the seizure" if not (רשאית_להירשם(@חלקה,@חכירה,@20230830))
+define case4()
+  under "A lease beyond two years needs the lessor's consent, and compensation is due from the seizure (2)" if קיימת_חובת_פיצוי_בעד_תפיסה(@חלקה,@20230830) and not קיימת_חובת_פיצוי_בעד_תפיסה(@חלקה,@20230829)

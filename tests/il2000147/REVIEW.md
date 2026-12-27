@@ -1,13 +1,43 @@
-https://he.wikisource.org/w/index.php?oldid=2934435 (CC BY-SA 4.0). https://fs.knesset.gov.il/24/law/24_lsr_611801.pdf . Amendment section 73, Gazette 2933 pp. 250–252. Parent commenced 2004-04-01. Funding years 2023–2031. Reports begin in 2023 and 2024. Parent sick leave in il2000161 has no retirement-age gate.
+# Retirement Age Law, 2004
 
-Expected before repair from Gazette 1919, https://fs.knesset.gov.il/16/law/16_lsr_300990.pdf PDF p.20 and §73(6). Through March 1944 the ordinary threshold for women is 720 months, then 724, 728, 732, 736 and 740 through April 1947. May starts 744. A pre-commencement agreement raising employer pension age must not delay health discounts. §110 starts the revised table on 2022-01-01.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-Reconstructed from Gazette 1919 pp. 46–66, https://fs.knesset.gov.il/16/law/16_lsr_300990.pdf, §§15–24 and 26–31 plus the missing first six rows of the main schedule part B. Retained §73(6) suffix. Official Gazette 1932 p.332, https://fs.knesset.gov.il/16/law/16_lsr_299616.pdf#page=2, corrects 76 to 67 in §29(23) table A1 part B before commencement. This consolidated reading includes that correction. The source is the web PDF text layer. The local PDF request was denied. Normalized bidi, punctuation, headings, broken numbers and two-column tables, omitting footnote markers. Cross-checked unclear target numbers against the Hebrew destination texts, including National Insurance §234(1), §240(a) and Income Tax §9ד. Section 33(a) still points to 29(12) as printed although §240(a) is amended by 29(13). For §29(17) read the deletion as the tail starting “ובלבד שלא תוגדל” in §249(a), confirmed by the former 25 percent ceiling in https://fs.knesset.gov.il/13/law/13_lsr_203774.PDF#page=55 and its absence in the consolidation. The introductory words in the text layer are damaged. This is a normalized reading, not a certified diplomatic transcription.
+## Sources
 
-Expected outcomes from the enacted edits. April 1947 women retire at 740 months, rising to 744 in May. June 1944 women reach the 2004 insurance threshold at 720 but the general threshold at 724. A 1960 birth gives the service thresholds 480, 684 and 624 and kindergarten 708. The police percentages literally overlap on exact anniversaries two through five. Both matches are returned pending interpretation. The tax table for women in that cohort returns 768 absent a former chapter D change. Tax §125ד distinguishes either spouse from both. Agreements of 31 December 2003 are covered by §406, those of 1 January 2004 are outside it. Only the employer age is raised by an older §12 agreement.
+* Consolidated text: [pinned revision](https://he.wikisource.org/w/index.php?oldid=2934435), CC BY-SA 4.0.
+* This edition: [Gazette 2933](https://fs.knesset.gov.il/24/law/24_lsr_611801.pdf) pp. 250–252, sections 73 and 110, in force from 1 January 2022.
+* Original law: [Gazette 1919](https://fs.knesset.gov.il/16/law/16_lsr_300990.pdf) pp. 46–66. Sections 15–24 and 26–31 and the first six rows of schedule part B were restored from it, from the text layer of the PDF.
+* [Correction, Gazette 1932 p. 332](https://fs.knesset.gov.il/16/law/16_lsr_299616.pdf#page=2): 67 and not 76 in table א׳1 part B. The text includes it.
+* 29(17) was read with the [earlier wording of section 249](https://fs.knesset.gov.il/13/law/13_lsr_203774.PDF#page=55), because the words in the text layer are damaged. 33(א) refers to 29(12) as printed, although 240(א) is amended by 29(13).
 
-One person has one sex, YYYYMM birth and assessment age in completed months per snapshot, with one date YYYYMMDD for the relevant legal event. Assessment age, first-residence age, pension-start age, age at police retirement and applicability dates are separate inputs. Closed registers for identifiers, dates, ages, relevant agreements and monthly thresholds must be complete for the query. Supply the relevant answer ages in finite domains. Fixtures isolate conditions and do not derive age from assessment dates. Couple roles are taxpayer then spouse. Fund membership and salary-method difference use the same fund. The §406 agreement, beneficiary and clause are joint keys. Other employment predicates assume one relevant employer, benefit and agreement per route. External terms, source of payment, actuarial rate, order findings, effective notices, previous eligibility and other-law exceptions remain evidence.
+## How to supply records
 
-The unnumbered schedule is embedded under §§6–8. Embedded amendments carry the parent section and table in the clause label. The §17, §21, §24 and §29 schedules give the original thresholds enacted in 2004. §§21 and 24 share identical A–C rows. Direct references to the parent use its current ordinary or mandatory threshold. Apply after 1 April 2004 subject to §33 payment and unemployment dates. The dated §73 threshold starts 1 January 2022 under §110. Lookup rules expose the threshold or changed condition, not a complete entitlement under another statute or later destination amendments. §17 and §29 adjustment duties preserve the historical chapter D trigger, without implying any such order was made. Budget and reporting rules give obligations only.
+* Give each person a full birth date and a sex. Ages are derived in completed months. 804 months are 67 years.
+* Someone born on the 31st reaches an age that falls in a shorter month on the first day of the next month.
+* An agreement has a day, the people it covers, and an age for each track: retirement, compulsory, early. Say who bears the cost of an earlier age.
+* If another statute fixes an age for the person, record that age. It prevails.
+* The conditions of the pension itself stay open until they are recorded.
+* A police officer's record has the day of retirement. An unemployment record has the determining date.
 
-Draft check passed 36 contracts. Making §12 inclusive failed employer. Reverting the official 67 correction to 76 in a private copy failed correction and agreement. No full legal review.
+## Reading by section
+
+* **1–8 and the schedule**: three ages. The tables come before the general ages. All 18 tables were generated from the text and compared with an earlier transcription without a difference.
+* **9**: chapter four is repealed, so its orders matter only if one was recorded.
+* **10, 12**: an agreement may raise the compulsory age, or lower the early age with full funding. An agreement from before April 2004 may keep a higher age for a woman against her employer only.
+* **11, 13–14**: notices, aid, budget floors, reports and regulations.
+* **15–20, 22, 26–28, 30–31**: which age another statute uses. An agreement does not change that age.
+* **17, 21, 24, 29**: the tables set in tax, civil service, army and national insurance law, with their uses in the labels.
+* **23**: actuarial reduction and the ban on a supplement in old funds with a special manager.
+* **25, 32–34**: repeal, commencement and transition.
+
+The rules on other statutes give only the age that this law wrote into them in 2004. They do not follow later amendments of those statutes, so a present claim for old-age or tax benefits needs the statute itself. The remaining conditions of those benefits are not modelled.
+
+`tools/audit_measurements.py` lists no unexplained flags.
+
+## Questions for review
+
+1. **21(19)**. An officer retires exactly two years after the early age. Paragraph (1) covers up to two years and paragraph (2) starts at two years. The draft gives 30 percent only. Record: `services`.
+2. **12**. A woman's old agreement fixes 65 while the law gives her 62. May she still retire at 62 with a pension? The draft moves her age against the employer to 65. Record: `old-agreements`.
+3. **29(23), 6(2)**. A woman born in June 1944 reaches the insurance age at 60 but the general age only at 60 and four months. The draft follows both tables as printed. Record: `insurance`.
+4. **13א**. A woman of 67 years and six months asks to join a program for ages 50 to 67. The draft admits her until she is 68. Record: `health`.
+5. **33(ב)**. Unemployment pay ended at 65 for a man whose table age is 65 and four months. The draft applies the new wording from April 2004 until that age, also for the months already past at commencement. Record: `transition`.

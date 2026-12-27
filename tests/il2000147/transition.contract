@@ -1,0 +1,4 @@
+define case1()
+  under "The exclusion by age at first residence spares a woman who was sixty on 16 April 1965" if מוחרג_בשל_גיל_בתושבות(@דנה,@20040401) and not מוחרג_בשל_גיל_בתושבות(@רות,@20040401)
+define case2()
+  under "Unemployment that ended only at sixty-five revives until the new age" if נוסח_חדש_לאבטלה(@אבי,@20040930) and not נוסח_חדש_לאבטלה(@אבי,@20041001)
