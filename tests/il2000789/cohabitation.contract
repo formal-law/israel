@@ -1,0 +1,4 @@
+define case1()
+  under "Only the last continuous period with this deceased person counts" if not (שאיר(@רן,@עדי))
+define case2()
+  under "Only the last continuous period with this deceased person counts (2)" if שאיר(@דן,@גל)

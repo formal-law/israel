@@ -1,0 +1,2 @@
+define case1()
+  under "No duration supplied for this spouse" if across some record (שאיר(@רן,@עדי)) and across some record (not (שאיר(@רן,@עדי)))
