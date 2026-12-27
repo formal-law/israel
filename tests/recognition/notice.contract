@@ -1,0 +1,8 @@
+define case1()
+  under "Publication must match the appointed panel. One false statement is about a certificate only" if חובה_למנות(@1) and חובה_לפרסם(@מועצה,@2) and חובה_לפרסם(@מועצה,@3)
+define case2()
+  under "Publication must match the appointed panel. One false statement is about a certificate only (2)" if not (חובה_למנות(@2) or חובה_לפרסם(@מועצה,@4))
+define case3()
+  under "Publication must match the appointed panel. One false statement is about a certificate only (3)" if שנת_מאסר_בשל_כזב(@חוקר) and שנת_מאסר_בשל_כזב(@אות)
+define case4()
+  under "Publication must match the appointed panel. One false statement is about a certificate only (4)" if not (שנת_מאסר_בשל_כזב(@רשות))

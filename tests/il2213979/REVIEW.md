@@ -1,3 +1,9 @@
+# Emergency Regulations on a Detainee's Meeting with Counsel
+
+First approximation with author checks only. No lawyer has reviewed it. At `1a55bdb5`, refrigerator safety suggested separating the decision from ongoing notice duties. Military rescue suggested checking who requested a particular order and whose meeting it affects.
+
+## Sources and prior work
+
 First reading of regulatory parent 2213979 through the extension act and its complete replacement schedule. Earlier binding 6000/2210803 is the original instrument, with no independent historical snapshots here. CC BY-SA 4.0 metadata mirror at 714bd03fb8789e3d4cb096028027253a88a6d5e9, no consolidated revision.
 https://olaw.org.il/takanot/takanot-10842.pdf
 Gazette pages checked: KT 10842 cover and original opening, SH 3146 pp. 462–463 §§1–2 and schedule regulations 1–4, SH 3573 p. 1044 §1, enactment note and intermediate extensions in PDF text. No later correction linked.
@@ -12,6 +18,14 @@ KT 10842 p.178 is dated 24 October 2023 despite the 24 September index. SH 3199 
 2025-02-06 SH 3369 p.296 https://olaw.org.il/laws/law-3369.pdf https://fs.knesset.gov.il/25/law/25_lsr_5630618.pdf
 2025-07-23 SH 3445 p.754 https://olaw.org.il/laws/law-3445.pdf https://fs.knesset.gov.il/25/law/25_lsr_7829936.pdf
 
-Model
-The consolidated extension act controls the single printed schedule. A request identifies one detainee, event, lawyer meeting and deciding authority. Day counts are the proposed interval and cumulative denial for the same meeting after the decision. The final tier uses the cumulative count in paragraph (d)(2). Ground under §35(a), ranks, genuine risk and procedural evidence remain open. The pre-regulation maximum concerns the original commencement, and restricts (c) only. January 2026 removes the per-order 20-day ceiling for (d)(1) only. Expect the court route to survive the administrative bar, new facts to bind the same request and the 120-day limit to be inclusive.
-Changing the inclusive 120-day bound to strict in a temporary copy causes exception() to fail. The fixture supplies a single case for each request identifier. The schedule is embedded under §1.
+## Scope
+
+- §§1–2 govern the extension Act from 22 January 2024. Its embedded schedule is cited under §1. The earlier instrument's operation remains outside the model. [Changes](changes.facts) uses the cited gazettes. From 2 April 2024 the ordinary limit fell from 180 to 60 days and the special route began. From 29 January 2026 it fell to 45, the ordinary extension ceiling of 20 days went away, and the police investigations head ceased to qualify for the special route. The 28 July 2026 extension changes the end date without resetting individual totals.
+- Regulations 1, 3 and 4 test the alleged offense, event and original exhaustion status. Use a separate detainee identity per detention. Exhaustion affects §35(c) alone. [Limits](il2213979.facts) preserves the earlier contrasts with different detainees for different exhaustion findings. The earlier temporary strict 120-day cutoff failed the inclusive test.
+- Regulation 2 §35(c) separates proposed durations, actual decisions, reasons and [outstanding notices](notice.facts). Delivery to counsel includes the duration. An earlier pending duty can survive the change in expiry.
+- Regulation 2 §35(d) tests application, approval, judicial authority, grounds, totals and procedure separately. Each identifier fixes one meeting, applicant, order sought and deciding authority. Use YYYYMMDDnn for ordered events. Supply complete event histories and the actual prior total plus the proposed increment. Grounds, ranks, membership of the proceeding and the qualifying risks need evidence. A limit test alone cannot establish validity, duration after sunset or the consequence of defective procedure.
+
+## Questions for review
+
+1. **§35(d)(2).** A new 20-day order would bring paragraph (2) to 120 and all denials to 140. The draft counts only periods under paragraph (2) for that exceptional ceiling. A single overall cap would reject the proposal. The contrast with the preceding 90-day language is material.
+2. **Earlier §35(d).** The draft applies the former 20-day limit to an extension. Applying it also to an initial judicial order would change the result for a first order of 21 days. The wording specifically mentions extensions.

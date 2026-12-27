@@ -1,0 +1,8 @@
+define case1()
+  under "An earlier delegation and a merely permitted one" if חסר_בהסכם(@א,@201704031)
+define case2()
+  under "An earlier delegation and a merely permitted one (2)" if אצילה_מותרת_דרך_החטיבה(@ייעוץ,@201704031)
+define case3()
+  under "An earlier delegation and a merely permitted one (3)" if not (פעולת_החטיבה_בסמכות(@שירות,@201704031))
+define case4()
+  under "An earlier delegation and a merely permitted one (4)" if דיני_המכרזים_חלים_על_החטיבה(@רכש,@201704031)

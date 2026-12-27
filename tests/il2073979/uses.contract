@@ -1,0 +1,8 @@
+define case1()
+  under "A complete record of one use leaves the other outstanding" if תיעוד_טרם_הושלם(@יעל,@בית,@ב,@20250301)
+define case2()
+  under "A complete record of one use leaves the other outstanding (2)" if not (תיעוד_טרם_הושלם(@יעל,@בית,@א,@20250302))
+define case3()
+  under "A complete record of one use leaves the other outstanding (3)" if תיעוד_טרם_הושלם(@יעל,@בית,@ב,@20250302)
+define case4()
+  under "A complete record of one use leaves the other outstanding (4)" if not (תיעוד_טרם_הושלם(@יעל,@בית,@ב,@20250303))

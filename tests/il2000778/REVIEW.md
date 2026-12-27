@@ -1,35 +1,21 @@
-# First reading of צו לעידוד השקעות (חברות עתירות הון) (הארכת התקופה לאישור חברה כחברה עתירת הון), התשנ"ג–1993
+# Investment incentives for capital intensive companies
 
-Gazette pages checked: ספר החוקים 1324 pp.170–172 §§1–12, especially §2 original deadline and §11(c) outer limit. קובץ התקנות 5500 p.372 §1 approval deadline. Print issue text extraction and rendered order pages. Dates of primary enactment come from the legislative note. Ministerial dates are signatures. Publication dates come from the covers.
+This is a first approximation. Author controls only. No lawyer has reviewed it. The refrigerator example informed the links between a company, allotment and receipt. The military rescue example informed the distinction between ministerial power and exercise. Both were read at `1a55bdb5`.
 
-- Primary catalogue document https://fs.knesset.gov.il/12/law/12_lsr_206829.TIF
-- Printed primary issue https://olaw.org.il/laws/law-1324.pdf
-- Printed order https://olaw.org.il/takanot/takanot-5500.pdf
-- Pinned Hebrew consolidation https://he.wikisource.org/w/index.php?oldid=3001733 (CC BY-SA 4.0), mirror revision 714bd03fb8789e3d4cb096028027253a88a6d5e9. Source and candidate remain in the packet root. Headings, list markup and editorial annotations were normalized. Event transcriptions omit footnote references and signatures.
+## Editions
 
-The minister signed on 1992-12-30. Section 2 originally ends on 1992-12-31. Section 11(c) separately permits extension through 1994-12-31. The order was published on 1993-02-11 without an express retroactive date. The later snapshot applies the extended deadline but leaves the intervening gap dependent on evidence of temporal reach. The p.170 footer reads 26.7.1989. The cover, date of passage and catalogue support publication on 1990-07-26. Do not derive chronology from that footer.
+[Catalogue](https://fs.knesset.gov.il/12/law/12_lsr_206829.TIF), [gazette 1324 pp. 170–172](https://olaw.org.il/laws/law-1324.pdf), [order 5500 p. 372](https://olaw.org.il/takanot/takanot-5500.pdf), [consolidation](https://he.wikisource.org/w/index.php?oldid=3001733), CC BY-SA 4.0, mirror revision `714bd03fb8789e3d4cb096028027253a88a6d5e9`. Earlier source work checked extraction and rendered order pages, used the legislative note for enactment and covers for publication, normalized lists, headings and annotations and omitted signatures and footnote references. The p. 170 footer reads 26 July 1989. Assume commencement at publication on 26 July 1990 from the cover, passage date and catalogue.
 
-Approval is for one identified company on one calendar date. Capital is paid-up USD and percentages are integer points, evaluated in a proposed company snapshot. Years since approval count from zero. The holder, seller and inherited share must match. The old statute survives only for companies approved under it. The issue of whether a company qualifies through its own investments is handled with external evidence of eligible use. No recursive finding of its own status is assumed. Actual tax assessments, foreign-credit rules, discretionary expense attribution, the documentary validity of each designation and computation of refunds remain outside these tests.
+[Original](1990-07-26-1324-0170.facts) and [extended](il2000778.facts) controls ask about the same company on either side of publication. A 1992 approval still supports its §9 document exemption. Section 11(c) allowed an extension through 1994 even before the [order](https://olaw.org.il/takanot/takanot-5500.pdf). The minister signed on 30 December 1992. Section 2 originally ended on 31 December 1992. The extended version uses 11 February 1993 for publication. The date of actual approval controls even for a December application decided the following January. The earlier editor reported that substituting each deadline for the other broke the extension and gap checks.
 
-Expect the 1992 deadline in both editions and the 1994 boundary only after extension. Distinguish 30 million and 75 percent, approval year plus 29 versus 30, a different holder, inheritance and an unknown earlier approval. Replacing the approval end date with the other edition in a temporary copy failed extension() and gap().
+## Scope and controls
 
-These checks use synthetic observations with open evidence. They cover selected operative consequences across the cited provisions. A passing contract is not a full legal review.
+- §§1–3, 7, 9–12. [Applications](applications.facts) follows a request, actual stamp duty deferral and grant, alongside another pending case. Approval can be conditional. Supply any operative constraints, paid-up capital in USD, percentage points of qualifying use and the restriction in both sets of documents at the assessment time. The percentage needs independent evidence to avoid circular qualification. Commissioner relief affects only the approval year. An earlier statute continues only for a company approved under it.
+- §§1, 3–8, 10–11. [Shares](shares.facts) follows an allotment to a subsequent receipt. A lot identifies one acquisition and any related inheritance. A distribution identifies a single payment and its income source. The recipient's residence at acquisition and payment can differ. Supply actual corporate tax payment and combined tax after a proposed refund as a percentage of the source income. The rules check the floor. External definitions, actual assessments, discretionary allocation, credits under Ordinance §16A, the terms and validity of regulations and computation of refunds require separate work.
+- Times use YYYYMMDD and two digits for order. Include every approval year in the year list. Use one approval file per company. Record capital and percentage observations for each relevant instant, including allotment and later receipt. Closed lists enumerate those measurements, events, amounts and links. Missing open findings can leave an answer undecided. The common records are checked against both editions.
 
-## 1990-07-26-1324-0170
+## Questions for review
 
-# First reading of חוק לעידוד השקעות (חברות עתירות הון), התש"ן-1990
-
-Gazette pages checked: ספר החוקים 1324 pp.170–172 §§1–12, especially §2 original deadline and §11(c) outer limit. קובץ התקנות 5500 p.372 §1 approval deadline. Print issue text extraction and rendered order pages. Dates of primary enactment come from the legislative note. Ministerial dates are signatures. Publication dates come from the covers.
-
-- Primary catalogue document https://fs.knesset.gov.il/12/law/12_lsr_206829.TIF
-- Printed primary issue https://olaw.org.il/laws/law-1324.pdf
-- Printed order https://olaw.org.il/takanot/takanot-5500.pdf
-- Pinned Hebrew consolidation https://he.wikisource.org/w/index.php?oldid=3001733 (CC BY-SA 4.0), mirror revision 714bd03fb8789e3d4cb096028027253a88a6d5e9. Source and candidate remain in the packet root. Headings, list markup and editorial annotations were normalized. Event transcriptions omit footnote references and signatures.
-
-The minister signed on 1992-12-30. Section 2 originally ends on 1992-12-31. Section 11(c) separately permits extension through 1994-12-31. The order was published on 1993-02-11 without an express retroactive date. The later snapshot applies the extended deadline but leaves the intervening gap dependent on evidence of temporal reach. The p.170 footer reads 26.7.1989. The cover, date of passage and catalogue support publication on 1990-07-26. Do not derive chronology from that footer.
-
-Approval is for one identified company on one calendar date. Capital is paid-up USD and percentages are integer points, evaluated in a proposed company snapshot. Years since approval count from zero. The holder, seller and inherited share must match. The old statute survives only for companies approved under it. The issue of whether a company qualifies through its own investments is handled with external evidence of eligible use. No recursive finding of its own status is assumed. Actual tax assessments, foreign-credit rules, discretionary expense attribution, the documentary validity of each designation and computation of refunds remain outside these tests.
-
-Expect the 1992 deadline in both editions and the 1994 boundary only after extension. Distinguish 30 million and 75 percent, approval year plus 29 versus 30, a different holder, inheritance and an unknown earlier approval. Replacing the approval end date with the other edition in a temporary copy failed extension() and gap().
-
-These checks use synthetic observations with open evidence. They cover selected operative consequences across the cited provisions. A passing contract is not a full legal review.
+1. §§2, 11(c). Is a January 1993 approval validated by later publication? The extended control leaves the answer open. A continuous extension would validate it, prospective operation alone would exclude it. Check the commencement law for orders signed before expiration.
+2. §§4(c), 5–6. Shares permits a 2022 sale exemption on shares of a company approved in 1992. The thirty-year limit expressly concerns reduced rates in §§4–5. Applying it to every benefit would deny that exemption. Check whether refunds as well as rates in §5 end with that period. This draft ends both.
+3. §5(c). A company distributes retained trading income to a purchaser resident in Israel at acquisition. This draft applies the acquisition test to the refund and separately excludes redistribution from the §5(b) rate. Reading the final reference to the section as covering all §5 could limit the rate on an ordinary distribution to such purchasers as well. Check the reach of the proviso.
