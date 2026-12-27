@@ -1,0 +1,6 @@
+define case1()
+  under "State taxes rank through one year's assessment or a debt of the last twelve months, and rent through one year" if יש_קדימה(@שומה_אחת,@20190201) and not יש_קדימה(@שומה_כפולה,@20190201)
+define case2()
+  under "State taxes rank through one year's assessment or a debt of the last twelve months, and rent through one year (2)" if יש_קדימה(@מס_חדש,@20190201) and not יש_קדימה(@מס_ישן,@20190201)
+define case3()
+  under "State taxes rank through one year's assessment or a debt of the last twelve months, and rent through one year (3)" if יש_קדימה(@שכירות,@20190201) and not יש_קדימה(@שכירות,@20190101)

@@ -1,0 +1,159 @@
+{
+  "parts": [
+    "calendar",
+    "base",
+    "articles",
+    "debent",
+    "charges",
+    "enforce",
+    "contrib",
+    "petition",
+    "court",
+    "liquid",
+    "volunt",
+    "volact",
+    "claims",
+    "before",
+    "finish",
+    "offence",
+    "model"
+  ],
+  "assemblies": {
+    "calendar": {
+      "books": [
+        "calendar.law",
+        "base.law"
+      ],
+      "record": "calendar.cases.law",
+      "contract": "calendar.contract"
+    },
+    "base": {
+      "books": [
+        "calendar.law",
+        "base.law"
+      ],
+      "record": "base.cases.law",
+      "contract": "base.contract"
+    },
+    "articles": {
+      "books": [
+        "articles-deps.law",
+        "articles.law"
+      ],
+      "record": "articles.cases.law",
+      "contract": "articles.contract"
+    },
+    "debent": {
+      "books": [
+        "debent-deps.law",
+        "debent.law"
+      ],
+      "record": "debent.cases.law",
+      "contract": "debent.contract"
+    },
+    "charges": {
+      "books": [
+        "charges-deps.law",
+        "charges.law"
+      ],
+      "record": "charges.cases.law",
+      "contract": "charges.contract"
+    },
+    "enforce": {
+      "books": [
+        "enforce-deps.law",
+        "enforce.law"
+      ],
+      "record": "enforce.cases.law",
+      "contract": "enforce.contract"
+    },
+    "contrib": {
+      "books": [
+        "contrib-deps.law",
+        "contrib.law"
+      ],
+      "record": "contrib.cases.law",
+      "contract": "contrib.contract"
+    },
+    "petition": {
+      "books": [
+        "petition-deps.law",
+        "petition.law"
+      ],
+      "record": "petition.cases.law",
+      "contract": "petition.contract"
+    },
+    "court": {
+      "books": [
+        "court-deps.law",
+        "court.law"
+      ],
+      "record": "court.cases.law",
+      "contract": "court.contract"
+    },
+    "liquid": {
+      "books": [
+        "liquid-deps.law",
+        "liquid.law"
+      ],
+      "record": "liquid.cases.law",
+      "contract": "liquid.contract"
+    },
+    "volunt": {
+      "books": [
+        "volunt-deps.law",
+        "volunt.law"
+      ],
+      "record": "volunt.cases.law",
+      "contract": "volunt.contract"
+    },
+    "volact": {
+      "books": [
+        "volact-deps.law",
+        "volact.law"
+      ],
+      "record": "volact.cases.law",
+      "contract": "volact.contract"
+    },
+    "claims": {
+      "books": [
+        "claims-deps.law",
+        "claims.law"
+      ],
+      "record": "claims.cases.law",
+      "contract": "claims.contract"
+    },
+    "before": {
+      "books": [
+        "before-deps.law",
+        "before.law"
+      ],
+      "record": "before.cases.law",
+      "contract": "before.contract"
+    },
+    "finish": {
+      "books": [
+        "finish-deps.law",
+        "finish.law"
+      ],
+      "record": "finish.cases.law",
+      "contract": "finish.contract"
+    },
+    "offence": {
+      "books": [
+        "offence-deps.law",
+        "offence.law"
+      ],
+      "record": "offence.cases.law",
+      "contract": "offence.contract"
+    },
+    "model": {
+      "books": [
+        "model-deps.law",
+        "model.law"
+      ],
+      "record": "model.cases.law",
+      "contract": "model.contract"
+    }
+  }
+}

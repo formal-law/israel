@@ -1,0 +1,6 @@
+define case1()
+  under "The bailiff hands over goods unsold at the notice, and keeps a sale balance for fourteen days only above two shekels" if חייב_להעביר_למפרק(@ביצועא,@20190211) and not חייב_להעביר_למפרק(@ביצועא,@20190210)
+define case2()
+  under "The bailiff hands over goods unsold at the notice, and keeps a sale balance for fourteen days only above two shekels (2)" if חייב_להעביר_למפרק(@ביצועג,@20190211) and not חייב_להעביר_למפרק(@ביצועב,@20190211)
+define case3()
+  under "The bailiff hands over goods unsold at the notice, and keeps a sale balance for fourteen days only above two shekels (3)" if חייב_לעכב_יתרה(@ביצועג,@20190129) and not חייב_לעכב_יתרה(@ביצועג,@20190130)

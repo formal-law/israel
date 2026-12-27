@@ -1,0 +1,6 @@
+define case1()
+  under "A committee needs a majority present, and removal needs seven days' notice" if החלטת_הועדה_תקפה(@ישיבהא) and not החלטת_הועדה_תקפה(@ישיבהב)
+define case2()
+  under "A committee needs a majority present, and removal needs seven days' notice (2)" if חבר_ועדת_ביקורת(@רון,@אלון,@20190408) and not חבר_ועדת_ביקורת(@גלית,@אלון,@20190408)
+define case3()
+  under "A committee needs a majority present, and removal needs seven days' notice (3)" if יש_למלא_מקום_בועדה(@אלון,@20190408) and not יש_למלא_מקום_בועדה(@אלון,@20190402)

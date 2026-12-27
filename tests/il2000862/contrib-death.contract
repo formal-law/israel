@@ -1,0 +1,8 @@
+define case1()
+  under "A dead member's estate pays through its manager, and an unlimited director only after the court finds it necessary" if משלם_את_הדרישה(@דרישהא,@יורש,@20190301) and not משלם_את_הדרישה(@דרישהא,@דנה,@20190301)
+define case2()
+  under "A dead member's estate pays through its manager, and an unlimited director only after the court finds it necessary (2)" if משלם_את_הדרישה(@דרישהא,@מנהלת,@20190401) and not משלם_את_הדרישה(@דרישהא,@יורש,@20190401)
+define case3()
+  under "A dead member's estate pays through its manager, and an unlimited director only after the court finds it necessary (3)" if חב_בהשתתפות_נוספת(@מנכל,@ישנה,@20190301) and not חב_בהשתתפות_נוספת(@מנכל,@ישנה,@20190201)
+define case4()
+  under "A dead member's estate pays through its manager, and an unlimited director only after the court finds it necessary (4)" if not (חב_בהשתתפות_נוספת(@לשעבר,@ישנה,@20190301))

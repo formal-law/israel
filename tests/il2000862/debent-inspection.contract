@@ -1,0 +1,8 @@
+define case1()
+  under "A creditor inspects free, an outsider pays, and only thirty closing days a year excuse a refusal" if זכאי_לעיין(@דנה,@אלון,@פנקס_שעבודים,@20240101) and not זכאי_לעיין(@רון,@אלון,@פנקס_שעבודים,@20240101)
+define case2()
+  under "A creditor inspects free, an outsider pays, and only thirty closing days a year excuse a refusal (2)" if זכאי_לעיין(@רון,@אלון,@פנקס_שעבודים,@20240301) and not זכאי_לעיין(@רון,@אלון,@העתקי_מסמכי_שעבוד,@20240301)
+define case3()
+  under "A creditor inspects free, an outsider pays, and only thirty closing days a year excuse a refusal (3)" if זכאי_לעיין(@גלית,@ברוש,@פנקס_בעלי_איגרות,@20240301) and not זכאי_לעיין(@גלית,@אלון,@פנקס_בעלי_איגרות,@20240301)
+define case4()
+  under "A creditor inspects free, an outsider pays, and only thirty closing days a year excuse a refusal (4)" if קנס_אישי_על_סירוב(@מנהלת,@סירובא) and not קנס_חברה_על_סירוב(@אלון,@סירובא)

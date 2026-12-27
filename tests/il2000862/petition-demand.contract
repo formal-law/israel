@@ -1,0 +1,6 @@
+define case1()
+  under "A demand above five shekels ripens after three full weeks, and each creditor's demand stands alone" if חדלת_פירעון(@אלון,@20190124) and not חדלת_פירעון(@אלון,@20190123)
+define case2()
+  under "A demand above five shekels ripens after three full weeks, and each creditor's demand stands alone (2)" if not (חדלת_פירעון(@ברוש,@20190124))
+define case3()
+  under "A demand above five shekels ripens after three full weeks, and each creditor's demand stands alone (3)" if רשאי_לתת_צו_פירוק(@בקשהא,@אלון,@20190124)

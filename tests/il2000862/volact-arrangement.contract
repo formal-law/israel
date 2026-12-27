@@ -1,0 +1,6 @@
+define case1()
+  under "Three quarters in number and in value bind the creditors, and a dissenting member has seven days" if הסידור_מחייב_את_הנושים(@סידורב) and not הסידור_מחייב_את_הנושים(@סידורא)
+define case2()
+  under "Three quarters in number and in value bind the creditors, and a dissenting member has seven days (2)" if רשאי_לערער_על_הסידור(@רביעי,@סידורא,@20190131) and not רשאי_לערער_על_הסידור(@רביעי,@סידורא,@20190201)
+define case3()
+  under "Three quarters in number and in value bind the creditors, and a dissenting member has seven days (3)" if חבר_מתנגד(@דנה,@עסקהא,@20190118) and not חבר_מתנגד(@רון,@עסקהא,@20190118)

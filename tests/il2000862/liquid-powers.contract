@@ -1,0 +1,8 @@
+define case1()
+  under "The committee's approval carries a payment but not a change of the register, and retained money bears interest after ten days" if המפרק_רשאי(@כונס,@אלון,@ניהול_העסקים,@20190301) and not המפרק_רשאי(@כונס,@אלון,@ניהול_העסקים,@20190201)
+define case2()
+  under "The committee's approval carries a payment but not a change of the register, and retained money bears interest after ten days (2)" if not (המפרק_רשאי(@כונס,@אלון,@תיקון_פנקס_החברים,@20190301))
+define case3()
+  under "The committee's approval carries a payment but not a change of the register, and retained money bears interest after ten days (3)" if חייב_ריבית_על_עיכוב(@כונס,@תקבולא,@20190312) and not חייב_ריבית_על_עיכוב(@כונס,@תקבולא,@20190311)
+define case4()
+  under "The committee's approval carries a payment but not a change of the register, and retained money bears interest after ten days (4)" if not (חייב_ריבית_על_עיכוב(@כונס,@תקבולב,@20190312))

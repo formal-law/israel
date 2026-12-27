@@ -1,0 +1,8 @@
+define case1()
+  under "Six months of holding qualify a member, a missing measurement stays open, and the Attorney General waits for a full year without business" if מוסמך_לבקש_פירוק(@בקשהא,@אלון) and not מוסמך_לבקש_פירוק(@בקשהב,@אלון)
+define case2()
+  under "Six months of holding qualify a member, a missing measurement stays open, and the Attorney General waits for a full year without business (2)" if across some record (מוסמך_לבקש_פירוק(@בקשהג,@אלון)) and across some record (not (מוסמך_לבקש_פירוק(@בקשהג,@אלון)))
+define case3()
+  under "Six months of holding qualify a member, a missing measurement stays open, and the Attorney General waits for a full year without business (3)" if מוסמך_לבקש_פירוק(@בקשהג,@אלון) or not ששה_חודשים_בחלון_אף_שלא_נמדדו(@בקשהג)
+define case4()
+  under "Six months of holding qualify a member, a missing measurement stays open, and the Attorney General waits for a full year without business (4)" if מוסמך_לבקש_פירוק(@בקשהה,@אלון) and not מוסמך_לבקש_פירוק(@בקשהד,@אלון)

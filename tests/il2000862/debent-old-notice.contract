@@ -1,0 +1,4 @@
+define case1()
+  under "The saving for old floating charges needs both dates" if צף_עדיף_על(@צףא,@מאוחר)
+define case2()
+  under "The saving for old floating charges needs both dates (2)" if not (צף_עדיף_על(@צףב,@מאוחר))

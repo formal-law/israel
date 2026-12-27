@@ -1,0 +1,8 @@
+define case1()
+  under "Goods taken on credit by deceit within the year before the petition, with a defence only where the law gives one" if מאסר_חמש_שנים(@דנה,@מצג,@20190201) and not מאסר_חמש_שנים(@דנה,@ישן,@20190201)
+define case2()
+  under "Goods taken on credit by deceit within the year before the petition, with a defence only where the law gives one (2)" if not (מאסר_חמש_שנים(@דנה,@מצג,@20180110))
+define case3()
+  under "Goods taken on credit by deceit within the year before the petition, with a defence only where the law gives one (3)" if across some record (מאסר_חמש_שנים(@דנה,@שעבוד,@20190201)) and across some record (not (מאסר_חמש_שנים(@דנה,@שעבוד,@20190201)))
+define case4()
+  under "Goods taken on credit by deceit within the year before the petition, with a defence only where the law gives one (4)" if not (מאסר_חמש_שנים(@דנה,@שעבוד,@20190201) and הוכחה_הגנה_לפי_377(@שעבוד))

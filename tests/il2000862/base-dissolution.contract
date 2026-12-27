@@ -1,0 +1,8 @@
+define case1()
+  under "Dissolution comes when three months have ended, across the new year, and a postponement or annulment changes only later days" if פירוק_מרצון(@אלון,@20200215) and not מחוסלת(@אלון,@20200215)
+define case2()
+  under "Dissolution comes when three months have ended, across the new year, and a postponement or annulment changes only later days (2)" if מחוסלת(@אלון,@20200216) and not פירוק_מרצון(@אלון,@20200216)
+define case3()
+  under "Dissolution comes when three months have ended, across the new year, and a postponement or annulment changes only later days (3)" if not (מחוסלת(@אלון,@20210101))
+define case4()
+  under "Dissolution comes when three months have ended, across the new year, and a postponement or annulment changes only later days (4)" if מחוסלת(@ברוש,@20200601) and not מחוסלת(@ברוש,@20200216)

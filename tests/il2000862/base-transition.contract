@@ -1,0 +1,8 @@
+define case1()
+  under "Only a proceeding opened before 15 September 2019, or an association in the transition years, stays under the old chapters" if פירוק_בבית_משפט(@אלון,@20191101) and not פירוק_בבית_משפט(@ברוש,@20191101)
+define case2()
+  under "Only a proceeding opened before 15 September 2019, or an association in the transition years, stays under the old chapters (2)" if not (פירוק_בבית_משפט(@אלון,@20190915))
+define case3()
+  under "Only a proceeding opened before 15 September 2019, or an association in the transition years, stays under the old chapters (3)" if תחילת_הפירוק(@אלון,@20190914,@20191101) and not תחילת_הפירוק(@אלון,@20190914,@20190915)
+define case4()
+  under "Only a proceeding opened before 15 September 2019, or an association in the transition years, stays under the old chapters (4)" if פירוק_בבית_משפט(@גפן,@20240920) and not פירוק_בבית_משפט(@דקל,@20240920)

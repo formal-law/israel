@@ -1,0 +1,8 @@
+define case1()
+  under "The final account goes to the registrar within a week, and a later court order within the year unsettles the share sale" if אסיפה_סופית_זומנה_כדין(@אלון,@20190215)
+define case2()
+  under "The final account goes to the registrar within a week, and a later court order within the year unsettles the share sale (2)" if קנס_נמשך_דיווח_סופי(@תמר,@אלון,@20190223) and not קנס_נמשך_דיווח_סופי(@תמר,@אלון,@20190222)
+define case3()
+  under "The final account goes to the registrar within a week, and a later court order within the year unsettles the share sale (3)" if not (קנס_נמשך_דיווח_סופי(@תמר,@אלון,@20190224))
+define case4()
+  under "The final account goes to the registrar within a week, and a later court order within the year unsettles the share sale (4)" if החלטת_ההעברה_פקעה(@החלטהא,@אלון,@20190301) and not החלטת_ההעברה_פקעה(@החלטהא,@אלון,@20190224)

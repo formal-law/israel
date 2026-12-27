@@ -1,0 +1,4 @@
+define case1()
+  under "An extension order carries the transition years to its last day" if פירוק_בבית_משפט(@תומר,@20271001)
+define case2()
+  under "An extension order carries the transition years to its last day (2)" if not (פירוק_בבית_משפט(@שקד,@20271001))

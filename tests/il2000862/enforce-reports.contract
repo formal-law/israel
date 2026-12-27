@@ -1,0 +1,8 @@
+define case1()
+  under "A receiver under a document reports within a month after each half year, across the new year" if קנס_סיכומי_כונס(@תמר,@מינויא,@20190316) and not קנס_סיכומי_כונס(@תמר,@מינויא,@20190315)
+define case2()
+  under "A receiver under a document reports within a month after each half year, across the new year (2)" if not (קנס_סיכומי_כונס(@תמר,@מינויא,@20190401))
+define case3()
+  under "A receiver under a document reports within a month after each half year, across the new year (3)" if קנס_סיכומי_כונס(@תמר,@מינויא,@20190602) and not קנס_סיכומי_כונס(@תמר,@מינויא,@20190601)
+define case4()
+  under "A receiver under a document reports within a month after each half year, across the new year (4)" if not (קנס_סיכומי_כונס(@תמר,@מינויא,@20190610))

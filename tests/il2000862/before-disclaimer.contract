@@ -1,0 +1,6 @@
+define case1()
+  under "Silence for twenty-eight days loses the right to disclaim, and the contract is adopted" if אומץ_החוזה(@חוזהא,@20190330) and not אומץ_החוזה(@חוזהא,@20190329)
+define case2()
+  under "Silence for twenty-eight days loses the right to disclaim, and the contract is adopted (2)" if הויתור_תקף_מיום(@חוזהב,@20190401) and not הויתור_תקף_מיום(@חוזהא,@20190401)
+define case3()
+  under "Silence for twenty-eight days loses the right to disclaim, and the contract is adopted (3)" if נושה_מכוח_הויתור(@רון,@חוזהב,@20190401)

@@ -1,0 +1,8 @@
+define case1()
+  under "Forfeiture needs fourteen days' warning, and a quorum needs three members with a quarter of the votes" if מחולטת(@מניהא,@20250125) and not מחולטת(@מניהב,@20250125)
+define case2()
+  under "Forfeiture needs fourteen days' warning, and a quorum needs three members with a quarter of the votes (2)" if not (מחולטת(@מניהא,@20250301))
+define case3()
+  under "Forfeiture needs fourteen days' warning, and a quorum needs three members with a quarter of the votes (3)" if מנין_חוקי_באסיפה(@אסיפהא) and not מנין_חוקי_באסיפה(@אסיפהב)
+define case4()
+  under "Forfeiture needs fourteen days' warning, and a quorum needs three members with a quarter of the votes (4)" if מנין_דירקטורים(@ישיבהא) and not מנין_דירקטורים(@ישיבהב)

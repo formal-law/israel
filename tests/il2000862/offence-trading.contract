@@ -1,0 +1,8 @@
+define case1()
+  under "Fraudulent trading makes only the knowing officer liable, on request, and a ban lasts at most five years" if ניתן_להצהיר_על_אחריותו(@דנה,@אלון,@20190301) and not ניתן_להצהיר_על_אחריותו(@רון,@אלון,@20190301)
+define case2()
+  under "Fraudulent trading makes only the knowing officer liable, on request, and a ban lasts at most five years (2)" if not (ניתן_להצהיר_על_אחריותו(@דנה,@אלון,@20190201))
+define case3()
+  under "Fraudulent trading makes only the knowing officer liable, on request, and a ban lasts at most five years (3)" if אסור_לכהן(@דנה,@ברוש,@20240401) and not אסור_לכהן(@דנה,@ברוש,@20240402)
+define case4()
+  under "Fraudulent trading makes only the knowing officer liable, on request, and a ban lasts at most five years (4)" if not (אסור_לכהן(@רון,@ברוש,@20190401))

@@ -1,0 +1,6 @@
+define case1()
+  under "The statement of affairs is due within a month of the order, from the officer of that day" if קנס_נמשך_דוח(@דנה,@אלון,@20190316) and not קנס_נמשך_דוח(@דנה,@אלון,@20190315)
+define case2()
+  under "The statement of affairs is due within a month of the order, from the officer of that day (2)" if not (קנס_נמשך_דוח(@רון,@אלון,@20190316) or קנס_נמשך_דוח(@דנה,@אלון,@20190401))
+define case3()
+  under "The statement of affairs is due within a month of the order, from the officer of that day (3)" if הכונס_חייב_בדוח_מקדמי(@אלון,@20190401) and not הכונס_חייב_בדוח_מקדמי(@אלון,@20190316)

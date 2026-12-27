@@ -1,0 +1,6 @@
+define case1()
+  under "Invented losses count before the start only at a creditors' meeting, and a false claim must be reported within a month" if מאסר_שנתיים_377(@דנה,@באסיפה,@20190201) and not מאסר_שנתיים_377(@דנה,@מחוץ_לאסיפה,@20190201)
+define case2()
+  under "Invented losses count before the start only at a creditors' meeting, and a false claim must be reported within a month (2)" if מאסר_שנתיים_377(@דנה,@שתיקה,@20190316) and not מאסר_שנתיים_377(@דנה,@שתיקה,@20190315)
+define case3()
+  under "Invented losses count before the start only at a creditors' meeting, and a false claim must be reported within a month (3)" if not (מאסר_שנתיים_377(@דנה,@דיווח,@20190316))

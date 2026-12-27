@@ -1,0 +1,6 @@
+define case1()
+  under "The official receiver acts until the appointed liquidator has notified the registrar and given security, and again after a vacancy" if מפרק_פועל(@כונס,@אלון,@20190305) and not מפרק_פועל(@תמר,@אלון,@20190305)
+define case2()
+  under "The official receiver acts until the appointed liquidator has notified the registrar and given security, and again after a vacancy (2)" if מפרק_פועל(@תמר,@אלון,@20190310) and not מפרק_פועל(@כונס,@אלון,@20190310)
+define case3()
+  under "The official receiver acts until the appointed liquidator has notified the registrar and given security, and again after a vacancy (3)" if מפרק_פועל(@כונס,@אלון,@20190801) and not מפרק_פועל(@תמר,@אלון,@20190801)

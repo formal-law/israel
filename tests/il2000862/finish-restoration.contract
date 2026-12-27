@@ -1,0 +1,4 @@
+define case1()
+  under "A company struck off before 2000 can return within twenty years of publication, even without a winding up" if רשאי_להשיב_לפנקס(@בקשהא,@אלון) and not רשאי_להשיב_לפנקס(@בקשהב,@אלון)
+define case2()
+  under "A company struck off before 2000 can return within twenty years of publication, even without a winding up (2)" if כאילו_לא_נמחקה(@אלון,@20200310) and not כאילו_לא_נמחקה(@אלון,@20200301)

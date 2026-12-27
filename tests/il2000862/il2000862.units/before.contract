@@ -1,0 +1,6 @@
+define case1()
+  under "A floating charge made within six months of the petition holds only for cash that followed it" if חלק_מן_הצף_בטל(@צףא,@20190201) and not חלק_מן_הצף_בטל(@צףב,@20190201)
+define case2()
+  under "A floating charge made within six months of the petition holds only for cash that followed it (2)" if not (חלק_מן_הצף_בטל(@צףא,@20190115))
+define case3()
+  under "A floating charge made within six months of the petition holds only for cash that followed it (3)" if נושה_מבצע_נהנה(@ביצועא,@20190201) and not נושה_מבצע_נהנה(@ביצועב,@20190201)

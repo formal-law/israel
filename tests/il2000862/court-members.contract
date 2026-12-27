@@ -1,0 +1,8 @@
+define case1()
+  under "Set-off opens to a member only when all creditors are paid, votes weigh by debt, and a late creditor misses the earlier distribution" if קיזוז_מותר(@דנה,@אלון,@20190601) and not קיזוז_מותר(@דנה,@אלון,@20190501)
+define case2()
+  under "Set-off opens to a member only when all creditors are paid, votes weigh by debt, and a late creditor misses the earlier distribution (2)" if משאלת_הנושים_גוברת(@אלון,@20190201)
+define case3()
+  under "Set-off opens to a member only when all creditors are paid, votes weigh by debt, and a late creditor misses the earlier distribution (3)" if מוצא_מן_החלוקה(@גלית,@חלוקהא) and not מוצא_מן_החלוקה(@גלית,@חלוקהב) and not מוצא_מן_החלוקה(@רון,@חלוקהא)
+define case4()
+  under "Set-off opens to a member only when all creditors are paid, votes weigh by debt, and a late creditor misses the earlier distribution (4)" if רשאי_לשלוח_דרישת_תשלום(@דנה,@אלון,@20190301) and not רשאי_לשלוח_דרישת_תשלום(@דנה,@אלון,@20190201)
