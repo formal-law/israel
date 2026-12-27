@@ -1,0 +1,6 @@
+define case1()
+  under "Continued parliamentary reporting after the projected change" if נדרש_דוח(@רבעון,@פעילות,@כנסת,@20280727)
+define case2()
+  under "Continued parliamentary reporting after the projected change (2)" if נדרש_דוח(@רבעון,@פעילות,@כנסת,@20280728)
+define case3()
+  under "Continued parliamentary reporting after the projected change (3)" if הפניה_לחוק_הבזק(@20280728) and not הפניה_לחוק_הבזק(@20280727)

@@ -1,14 +1,22 @@
-First reading of il2000870. The current consolidation follows the pinned CC BY-SA 4.0 mirror https://he.wikisource.org/w/index.php?oldid=2934793.
-Official https://fs.knesset.gov.il/19/law/19_lsr_306588.pdf
-Print https://olaw.org.il/laws/law-2477.pdf
-Earlier versions and separate amendment history remain open, including these earlier links
-6002 LawID 2001780 1933-12-31
-6002 LawID 2068756 1934-09-27
-6002 LawID 2001772 1936-12-14
-6002 LawID 2069048 1937-01-22
-6002 LawID 2069305 1942-03-30
+# Forests Ordinance
 
-Gazette pages checked: 2477 pp.37–38 §§1–3 rendered and compared with authenticated browser extraction pp.1–2. Vote on p.37. Separate tax correction excluded.
-Expected: ordinary 10 cm and residential 20 cm included at 2 m height, residential below threshold excluded unless protected independently. Wrong tree permit cannot cure violation. Order exemptions exclude felling but never transport. Nearby village at five km included. Unknown approval remains open.
-One action at a time per tree and person. A parcel denotes the relevant forest portion. Instruments include orders, applications, licences and reports distinguished by relation. Officers, corporations, villages and owners share person domain. Diameter at 130 cm, distances in metres, report date MMDD. Committee counts refer to distinct eligible representatives, external permit facts assumed current. Penalty amounts retain statutory cross-references. Earlier bill versions also outstanding.
-Changing >=20 to >20 failed housing.
+First approximation with author checks only. Refrigerator safety at 1a55bdb5 informed matching an authorization to the item and activity. Military rescue at that revision informed contrasting grant and use dates. Both had two clean model readings. No lawyer reviewed these readings.
+
+[Consolidation](https://he.wikisource.org/w/index.php?oldid=2934793) CC BY-SA 4.0. [Official gazette](https://fs.knesset.gov.il/19/law/19_lsr_306588.pdf) and [print](https://olaw.org.il/laws/law-2477.pdf). Earlier comparison checked SH 2477 pp. 37–38 §§1–3 against authenticated browser extraction, with the vote on p. 37. Separate tax correction excluded. Historical links 6002 remain open, including LawID 2001780 of 1933-12-31, 2068756 of 1934-09-27, 2001772 of 1936-12-14, 2069048 of 1937-01-22 and 2069305 of 1942-03-30. Earlier bills and full previous editions are outstanding.
+
+## Coverage and assumptions
+
+Use one snapshot per parcel, interest, event and relevant decision. A person may represent a corporate body, official, community or owner. Give one activity per act with the particular trees affected. Give each document one function. Dates use YYYYMMDD and two further ordering digits. Intervals include the first instant and exclude the end.
+
+* §§1–4. Use the named ordinance, tree and product categories and one measurement per tree. Diameter is in centimetres at 130 cm. Assume the amendment began on publication, 25 November 2014. Apply the earlier ten-centimetre threshold to residential land too. Fruit status alone has no current effect. The act-specific test uses status at the time. Assume the same measurement and zoning for comparisons. Enter one claim to a particular right and the actual governmental grant, contract or transfer approval.
+* §§5–13. Preserve prohibited acts, causing or knowingly permitting them, customary fuel limits, other village applications and licences, grazing and inspection. Give one annual herd notice per request. Include distances in metres and current fires. Closed-area posting depends on village location. A later ownership finding preserves earlier government produce receipts.
+* §§14–15A. Give effective protection, exemption and transport orders separately for the act and tree. A licence requires a ministerial appointment covering issue, delivery before activity and a valid interval. Provisionally assess publication separately from validity. Check online publication before commencement and office inspection separately. Supply distinct qualified committee seats and recommendations. Earlier findings under §15A reflect the wording replaced in amendment §2. Separate ordinary indicative conditions from binding licence terms and their performance. Relief inputs mean an operative prescribed category. The periodic review and enabling provisions describe responsibilities, without scheduling each ministerial act.
+* §§16–24, 29. Preserve government protection of private land and actual reasonable expenses. Penalties retain statutory references and specific aggravating grounds. The corporate presumption concerns purchases and cutting or moving. Authorizations to arrest and compound are separate. A proceeding identifies one suspected act and the relevant accused. Record directions for seized items and payment of an accepted composition separately. External valuation, evidence and discretion remain inputs.
+* §§25–28. Supply commercial station and damage facts. The annual report covers all specified details for the publication year. The dated checks separate online and office availability. The older MMDD test covers both together. Fee regulations use the amended committee requirement. Keep consultation on municipal fees, lower local rates, rebuttable presumptions and protected nature permits separate.
+
+Tree.facts preserves the eight earlier expectations and the strict 20 cm boundary detected by the earlier reading. It adds dates, earlier issue, appointment and an independent protection path. Duties.facts checks separate performance and replacement planting.
+
+## Questions for review
+
+* §15(b). The issuing officer posts the decision online just after the stated effective time. The draft finds late publication and takes the licence interval separately. Treating publication as constitutive would also affect criminal liability across similar licensing statutes. See duties.facts.
+* §§10, 17(4). Supervised cattle graze on a §10 village licence without a §11 licence. The printed penalty mentions §11. The draft keeps that reference. Treating §10 as equivalent would protect this herd. Verify the cross-reference before drawing conclusions from similar licensing offences.

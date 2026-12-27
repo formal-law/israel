@@ -1,0 +1,6 @@
+define case1()
+  under "A petition decided after commencement and one disputed outcome" if not (נותר_להחזיר(@גל,@ראשון,@300000,@20241216))
+define case2()
+  under "A petition decided after commencement and one disputed outcome (2)" if השבה_בריבית_שקלית_מתשלום_להחזר(@גל,@ראשון,@300000,@20250102)
+define case3()
+  under "A petition decided after commencement and one disputed outcome (3)" if across some record (השבה_בריבית_שקלית_מתשלום_להחזר(@גל,@שני,@300000,@20250102)) and across some record (not (השבה_בריבית_שקלית_מתשלום_להחזר(@גל,@שני,@300000,@20250102)))
