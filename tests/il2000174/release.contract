@@ -1,0 +1,8 @@
+define case1()
+  under "Approval and established right" if אושרה(@קופה,@2024010101) and not חסימת_נכסים(@קופה,@ניקוי,@2024010101)
+define case2()
+  under "Approval and established right (2)" if הוקמה_בישראל(@דליפה,@קופה,@2024010102) and not חסימת_נכסים(@קופה,@ניקוי,@2024010102)
+define case3()
+  under "Approval and established right (3)" if שחרור_עיקול_או_ערובה(@קופה,@ניקוי,@כלי,@2024010103) and שחרור_עיקול_או_ערובה(@קופה,@ניקוי,@כלי,@2024010104)
+define case4()
+  under "Approval and established right (4)" if שחרור_עיקול_או_ערובה(@קופה,@ניקוי,@כסף,@2024010105) and not שחרור_עיקול_או_ערובה(@קופה,@ניקוי,@כלי,@2024010105)

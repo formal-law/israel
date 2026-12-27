@@ -1,0 +1,4 @@
+define case1()
+  under "Fault-independent territory and common incident" if נזק_מכוסה(@א,@זר) and not נזק_מכוסה(@ב,@זר)
+define case2()
+  under "Commercial state vessel" if כפוף(@אוניה) and חלופת_מדינה(@אוניה) and not חובת_ביטוח(@מדינה,@אוניה)

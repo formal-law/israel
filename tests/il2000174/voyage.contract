@@ -1,0 +1,8 @@
+define case1()
+  under "Voyage and certification" if חובת_ביטוח(@דן,@ים) and not חובת_ביטוח(@דן,@גל)
+define case2()
+  under "Voyage and certification (2)" if אישור_בספינה(@גל) and not אישור_בספינה(@ים)
+define case3()
+  under "Voyage and certification (3)" if קנס_כפול(@רות,@ים)
+define case4()
+  under "Voyage and certification (4)" if תקרה_במאיות_זכות(@ים,@451000631) and תקרה_במאיות_זכות(@גל,@451000000)

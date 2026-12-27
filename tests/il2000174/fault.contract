@@ -1,0 +1,8 @@
+define case1()
+  under "Knowledge, owner and insurer" if רשות_פטור_קרן(@דליפה,@הפסד,@תיק) and not רשות_פטור_קרן(@דליפה,@ניקוי,@תיק)
+define case2()
+  under "Knowledge, owner and insurer (2)" if מבטח_מוגבל_ורשאי_להקים_גם_באשם_בעלים(@דן,@רות,@דליפה,@ים) and אשם_חמור(@דן,@ניקוי)
+define case3()
+  under "Knowledge, owner and insurer (3)" if אחריות(@דן,@דליפה,@ים,@ניקוי) and not רשאי_להגביל(@דן,@דליפה,@ים,@ניקוי)
+define case4()
+  under "Knowledge, owner and insurer (4)" if נתבע_ייעודי(@דן,@דליפה,@ים,@ניקוי)

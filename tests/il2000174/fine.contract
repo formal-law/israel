@@ -1,0 +1,4 @@
+define case1()
+  under "Written warning for the offence" if חמישה_אחוזים_ליום(@דן,@ים,@כיסוי,@2024010200) and not חמישה_אחוזים_ליום(@דן,@ים,@כיסוי,@2024010102)
+define case2()
+  under "Written warning for the offence (2)" if not (חמישה_אחוזים_ליום(@דן,@ים,@אחר,@2024010200))
