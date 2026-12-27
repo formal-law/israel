@@ -1,0 +1,8 @@
+define case1()
+  under "Pay tied to a frozen office holder's pay is not cut by a government decision, for a soldier or a police officer" if not (השכר_מופחת(@שכר_חייל,@20260201) or השכר_מופחת(@שכר_שוטר,@20260201))
+define case2()
+  under "Pay tied to a frozen office holder's pay is not cut by a government decision, for a soldier or a police officer (2)" if ההפחתה_לפי_החלטות_הממשלה(@שכר_שוטרת,@20260201)
+define case3()
+  under "Nor is it cut by an approved agreement, which still cuts a colleague's pay" if not (השכר_מופחת(@שכר_צמוד,@20260201))
+define case4()
+  under "Nor is it cut by an approved agreement, which still cuts a colleague's pay (2)" if ההפחתה_לפי_הסדר(@שכר_רגיל,@20260201)

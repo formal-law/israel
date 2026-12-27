@@ -21,7 +21,7 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 * **1–3.** Both amendments wait for the day the regulations under section 5ד(ו) take effect.
 * **4–6, 17, 22, 23, 25, 26.** No commencement clause, so publication day. Section 17 is in force then but applies to invoices from 1 January 2026 (section 18). For section 5 the draft also gives the year that inserted section 13יב counts from publication.
 * **7–8.** All 21 amended provisions are listed. Only the seven in 8(ב)(1) and the three in 8(ב)(2) reach earlier restructurings. The first group needs notice, the land group does not. “On the eve of” 1 May 2025 is read as any earlier day.
-* **9–16.** The filing, issue and payment days decide, not the period or transaction concerned. Section 32(18) starts five months before the rest of its part.
+* **9–16.** The filing, issue and payment days decide, not the period or transaction concerned. Section 32(18) starts five months before the rest of its part. A late allocation number under 47(א2)(4) is also tied to the payment day (`tax-events`), though the request concerns an invoice.
 * **19–21.** Start on 1 January 2026.
 * **24.** Enacts the recuperation pay law of 2025, which has its own title. Here only its start and the temporary section 247 of the Income Tax Ordinance, to the end of 2030.
 * **25–27.** Four years for a survivor's claim, also for causes from 27 March 2021.
@@ -32,7 +32,7 @@ The content of every amendment belongs to the amended title.
 ## Questions for review
 
 1. **8(ב)(2), 27.** Land was transferred on 1 May 2020, or a parent died on 27 March 2021. Had five or four years passed on the anniversary itself? The draft leaves out the first day and says no (`restructuring`, `survivors`).
-2. **29, sections 2–3.** Pay for March 2025 is paid on 1 April 2025. The law speaks of pay “in or for” the period. The draft goes by the month the pay is for and makes no fixed cut (`pay-cut`).
+2. **29, sections 2–3.** Pay for March 2025 is paid on 1 April 2025. The law speaks of pay “in or for” the period. The draft goes by the month the pay is for and makes no fixed cut (`pay-cut`). An early cut is recognised if it was made by 31 March, and also if it was made later from pay for the early period, which is wider than the words.
 3. **29, section 2.** An agreement signed on time is approved after a month's pay was cut by 3.307 percent. The draft applies the agreement to that month from the day of approval (`pay-cut`).
 4. **29, section 6.** An employee's pay is set by another employee's reduced pay. The March text names this case but excludes only an office holder's cut. The draft excludes both. The June amendment added the employee (`pay-status`).
-5. **16.** An invoice was issued in December 2025 and paid in January 2026. May its holder ask for a late allocation number under 47(א2)(4)? The draft ties this to the payment day and says yes (`tax-events`).
+5. **29, section 5.** The pay of a police officer, a soldier or an employee under an approved agreement is tied to a frozen office holder's pay. Section 5 opens “despite section 3” but ends “shall not be reduced under this law”. The draft follows the ending and spares all of them. On the narrow reading only cuts under section 3 are excluded (`frozen-pay`). Il2230588 exempts the employee but not the officer or the soldier. The two titles should follow one reading.
