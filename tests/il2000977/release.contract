@@ -1,0 +1,6 @@
+define case1()
+  under "Three calendar months to file after release" if דיון_חריג(@א,@אזורי,@גל,@2025050200) and not דיון_חריג(@ב,@אזורי,@גל,@2025050200)
+define case2()
+  under "Three calendar months to file after release (2)" if not (מועד_רגיל(@אזורי,@דן,@אחת,@2025050200))
+define case3()
+  under "Three calendar months to file after release (3)" if not (דיון_חריג(@א,@אזורי,@גל,@2025050201))

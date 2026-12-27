@@ -1,0 +1,4 @@
+define case1()
+  under "Juvenile at offence and nineteen on release" if across some record (עבריין(@דן,@אחת,@2025022799)) and across some record (not (עבריין(@דן,@אחת,@2025022799)))
+define case2()
+  under "Juvenile at offence and nineteen on release (2)" if עבריין(@דן,@אחת,@2025022800) and not עבריין(@גל,@אחת,@2025022800)

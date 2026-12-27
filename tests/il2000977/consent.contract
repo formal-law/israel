@@ -1,0 +1,8 @@
+define case1()
+  under "On the fourteenth birthday" if not (הסכמה_ללא_אישור(@שי,@ראשונה,@2025021100))
+define case2()
+  under "On the fourteenth birthday (2)" if across some record (הסכמה_ללא_אישור(@גל,@ראשונה,@2025021100)) and across some record (not (הסכמה_ללא_אישור(@גל,@ראשונה,@2025021100)))
+define case3()
+  under "On the fourteenth birthday (3)" if (הסכמה_ללא_אישור(@גל,@ראשונה,@2025021100) and הסכים(@גל,@ראשונה,@2025021100)) or (not הסכמה_ללא_אישור(@גל,@ראשונה,@2025021100) and not הסכים(@גל,@ראשונה,@2025021100))
+define case4()
+  under "On the fourteenth birthday (4)" if בית_משפט_רשאי_לאשר(@שי,@ראשונה,@2025021103) and not בית_משפט_רשאי_לאשר(@שי,@ראשונה,@2025021102)

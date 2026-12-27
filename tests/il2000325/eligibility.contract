@@ -1,0 +1,8 @@
+define case1()
+  under "Two applicants for a committee permit on commencement day" if עובד_מנוע(@דן,@2025123199) and not עובד_מנוע(@דן,@2026010100)
+define case2()
+  under "Two applicants for a committee permit on commencement day (2)" if היתר_פעיל(@דן,@בקשה,@2026010100)
+define case3()
+  under "Two applicants for a committee permit on commencement day (3)" if not (היתר_פעיל(@גל,@בקשה,@2026010100))
+define case4()
+  under "Two applicants for a committee permit on commencement day (4)" if not (היתר_פעיל(@גל,@בקשה,@2026010101))

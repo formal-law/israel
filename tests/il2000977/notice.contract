@@ -1,0 +1,8 @@
+define case1()
+  under "A prosecutor files twice and the victim objects only once" if חייב_הודעה(@א,@גל,@2024112399) and חייב_הודעה(@א,@גל,@2024112400)
+define case2()
+  under "A prosecutor files twice and the victim objects only once (2)" if חייב_הודעה(@ב,@גל,@2024112500) and not חייב_הודעה(@א,@גל,@2024112500)
+define case3()
+  under "A prosecutor files twice and the victim objects only once (3)" if חייב_דיון(@א,@אזורי,@גל,@2024112400) and not חייב_דיון(@א,@אזורי,@גל,@2024112401)
+define case4()
+  under "A prosecutor files twice and the victim objects only once (4)" if חייב_דיון(@ב,@אזורי,@גל,@2024112500) and רשאי_להימנע(@א,@אזורי,@גל,@2024112500)

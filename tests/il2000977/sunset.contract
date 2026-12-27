@@ -1,0 +1,4 @@
+define case1()
+  under "The last annual report" if דיווח_שנתי_לוועדה(@2006010100) and not דיווח_שנתי_לוועדה(@2006010200)
+define case2()
+  under "The last annual report (2)" if דיווח_שנתי_לוועדה(@2007123199) and not דיווח_שנתי_לוועדה(@2008010100)
