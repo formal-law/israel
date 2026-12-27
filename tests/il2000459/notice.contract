@@ -1,0 +1,8 @@
+define case1()
+  under "A different order and disputed publication" if ערר_מקוון_במועד(@זר,@שני,@3)
+define case2()
+  under "A different order and disputed publication (2)" if not (ערר_מקוון_במועד(@אחר,@שני,@2))
+define case3()
+  under "A different order and disputed publication (3)" if across some record (ערר_מקוון_במועד(@זר,@ראשון,@2)) and across some record (not (ערר_מקוון_במועד(@זר,@ראשון,@2)))
+define case4()
+  under "A different order and disputed publication (4)" if (ערר_מקוון_במועד(@זר,@ראשון,@2) and פורסמה_כוונה_ברשומות(@זר,@ראשון,@1)) or (not ערר_מקוון_במועד(@זר,@ראשון,@2) and not פורסמה_כוונה_ברשומות(@זר,@ראשון,@1))

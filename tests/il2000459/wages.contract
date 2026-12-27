@@ -1,0 +1,6 @@
+define case1()
+  under "First payment due after the publication month payroll date" if מועד_תשלום(@א,@20260411) and not מועד_תשלום(@א,@20260401)
+define case2()
+  under "First payment due after the publication month payroll date (2)" if not (שכר_מולן(@א,@4))
+define case3()
+  under "First payment due after the publication month payroll date (3)" if שכר_מולן(@ב,@4) and not שכר_מולן(@ב,@3)

@@ -1,0 +1,6 @@
+define case1()
+  under "Three months from an assumed 31 March expiry and the last day of June" if הוראת_שעה(@2) and not הוראת_שעה(@3)
+define case2()
+  under "Three months from an assumed 31 March expiry and the last day of June (2)" if לפרסם_פקיעה(@צו_ראשון,@2) and not לפרסם_פקיעה(@צו_ראשון,@3)
+define case3()
+  under "Three months from an assumed 31 March expiry and the last day of June (3)" if המשך_אישי(@צו_ראשון,@דן,@שכר,@3) and not המשך_אישי(@צו_ראשון,@דן,@שכר,@1)

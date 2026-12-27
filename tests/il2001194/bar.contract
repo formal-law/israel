@@ -1,0 +1,8 @@
+define case1()
+  under "A disqualification or cancellation" if אסור_לבקש_שוב(@רם,@החלטה,@2027121099) and not אסור_לבקש_שוב(@דן,@החלטה,@2027121099)
+define case2()
+  under "A disqualification or cancellation (2)" if not (אסור_לבקש_שוב(@רם,@החלטה,@2027121100))
+define case3()
+  under "A disqualification or cancellation (3)" if not (אסור_לבקש_שוב(@רם,@החלטה,@2027121150) or אסור_לבקש_שוב(@דני,@נוסף,@2027121150))
+define case4()
+  under "A disqualification or cancellation (4)" if אסור_לבקש_שוב(@דני,@נוסף,@2024121100) and not אסור_לבקש_שוב(@רם,@החלטה,@2024121100)

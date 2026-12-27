@@ -1,0 +1,6 @@
+define case1()
+  under "Organizing activity and committee membership" if פגיעה_אסורה(@רות,@שמש) and not קנס_שניים(@שמש,@רות)
+define case2()
+  under "Organizing activity and committee membership (2)" if פגיעה_אסורה(@דן,@שמש) and קנס_שניים(@שמש,@דן)
+define case3()
+  under "Organizing activity and committee membership (3)" if פיצויים_לדוגמה(@אישית,@50000) and not פיצויים_לדוגמה(@אישית,@50001)
