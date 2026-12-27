@@ -69,6 +69,8 @@ times everything around them).
 * The whole calendar costs (37 + periods) × dates² heads and 148 × dates² × years aggregate terms. With 14 periods, 26
   dates exceed the first limit. Twenty dates in nine years exceed the second. Use an extract without `חלפו_חודשים` and the
   month forms above.
+* Definitions that depend on each other in a circle have a limit of 262,144 “ordinary writes”, which `estimate.py` does not show. The cost
+  grows with about the square of the size of the circle, so move clauses with several `עבור` variables out of it.
 * When splitting a clause, keep a variable shared by two conditions in one helper. Otherwise two
   different people may meet them unnoticed. Moving an unrelated situation to its own facts file is safer.
 * `cases.py` ends with “all answers checked together” when the joint check passed. “0 unexpected” with engine counts
@@ -104,5 +106,8 @@ times everything around them).
 | `not an ordered extract` | Run `--sync`. |
 | `Unknown citation` | See the labels above. For `שנת`, the calendar block was altered. |
 | `ID · prefix_` | `reader/terms.js` lists old names of this law. Report it. |
+
+`cases.py` always checks an unsliced record against the latest edition and writes that edition in `.parts`. For a record of an older edition,
+point the `book` line back to the older `rules.law` after each run, and trust `test.py --draft`.
 
 `law check` on the `.parts` of an unsliced law reads the released rules. Use `test.py --draft`.
