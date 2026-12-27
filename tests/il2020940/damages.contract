@@ -1,0 +1,6 @@
+define case1()
+  under "Independent commercial manufacture and a prior award for the same course of conduct" if הפרה_רשומה(@רן,@פנאי,@גל) and not תמים(@רן,@פנאי,@גל)
+define case2()
+  under "Independent commercial manufacture and a prior award for the same course of conduct (2)" if בגבול_למסכת(@רן,@פנאי,@גל,@30000)
+define case3()
+  under "Independent commercial manufacture and a prior award for the same course of conduct (3)" if not (בגבול_למסכת(@רן,@פנאי,@גל,@30001))
