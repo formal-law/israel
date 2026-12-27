@@ -1,0 +1,8 @@
+define case1()
+  under "Urgent designation and later hearing" if קביעת_מפר_אמון_ובדיקות_או_ערובה(@דן,@תיק,@12,@2026030199) and not קביעת_מפר_אמון_ובדיקות_או_ערובה(@דן,@תיק,@13,@2026030199)
+define case2()
+  under "Urgent designation and later hearing (2)" if הזדמנות_לאחר_קביעת_אמון(@דן,@תיק,@2026030199) and הזדמנות_לאחר_קביעת_אמון(@דן,@תיק,@2026031599)
+define case3()
+  under "Urgent designation and later hearing (3)" if איחור_אמון(@דן,@תיק,@2026031600) and not איחור_אמון(@דן,@תיק,@2026031599)
+define case4()
+  under "Urgent designation and later hearing (4)" if not (הזדמנות_לאחר_קביעת_אמון(@דן,@תיק,@2026031601))

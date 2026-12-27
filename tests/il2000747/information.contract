@@ -1,0 +1,8 @@
+define case1()
+  under "Delivery to one official only resolves the corresponding request" if not (למסור_מידע(@רות,@דן,@מוקדם,@2))
+define case2()
+  under "Delivery to one official only resolves the corresponding request (2)" if דרישת_מידע(@נציג,@טל,@רות,@2) and not למסור_מידע(@רות,@טל,@נציג,@2)
+define case3()
+  under "Delivery to one official only resolves the corresponding request (3)" if למסור_מידע(@רות,@דן,@ראשון,@2) and למסור_מידע(@רות,@דן,@ראשון,@3) and not למסור_מידע(@רות,@דן,@ראשון,@4)
+define case4()
+  under "Delivery to one official only resolves the corresponding request (4)" if למסור_מידע(@רות,@דן,@חוזר,@5) and not למסור_מידע(@רות,@טל,@חוזר,@5)

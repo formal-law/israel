@@ -1,0 +1,6 @@
+define case1()
+  under "Separate requests for voluntary release" if לשחרר_מרצון(@אחת,@ימין,@2) and לשחרר_מרצון(@אחת,@ימין,@49) and not לשחרר_מרצון(@אחת,@ימין,@50)
+define case2()
+  under "Separate requests for voluntary release (2)" if מועד_השחרור(@אחת,@ימין,@50) and not מועד_השחרור(@אחת,@ימין,@51)
+define case3()
+  under "Separate requests for voluntary release (3)" if לשחרר_מרצון(@שתיים,@שמאל,@50) and לשחרר_מרצון(@שתיים,@שמאל,@51)

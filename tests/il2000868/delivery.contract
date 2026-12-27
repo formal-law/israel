@@ -1,0 +1,4 @@
+define case1()
+  under "An appointment cannot validate yesterday's delivery" if העברה_למעבדה(@בקשה,@גל,@מעבדה,@2026030102) and not העברה_למעבדה(@בקשה,@דן,@מעבדה,@2026030102)
+define case2()
+  under "An appointment cannot validate yesterday's delivery (2)" if מסירת_מידע_ממסים(@שוב,@יעל,@גל,@2026030102) and not מסירת_מידע_ממסים(@בקשה,@יעל,@גל,@2026030102)

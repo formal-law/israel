@@ -1,0 +1,8 @@
+define case1()
+  under "The two temporary routes and ordinary silence" if ימי_המלצה(@חדש,@2026072200,@180) and not ימי_המלצה(@ישן,@2026072199,@180)
+define case2()
+  under "The two temporary routes and ordinary silence (2)" if ימי_המלצה(@איחוד,@2026072199,@180) and not המלצה_מכוח_שתיקה(@איחוד,@2026092100)
+define case3()
+  under "The two temporary routes and ordinary silence (3)" if פטור_מהמלצה_חוזרת(@איחוד,@2026072200) and not פטור_מהמלצה_חוזרת(@איחוד,@2026072199)
+define case4()
+  under "The two temporary routes and ordinary silence (4)" if המלצה_מכוח_שתיקה(@תקן,@2026092100) and not המלצה_מכוח_שתיקה(@תקן,@2026092099)

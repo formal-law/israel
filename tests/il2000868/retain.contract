@@ -1,0 +1,4 @@
+define case1()
+  under "Seven years from the latest release of this model" if תקופת_תיק(@דן,@א,@2033013199) and not תקופת_תיק(@דן,@א,@2033020100)
+define case2()
+  under "Seven years from the latest release of this model (2)" if תקופת_תיק(@דן,@ב,@2033020100) and not תקופת_תיק(@דן,@ב,@2033020200)

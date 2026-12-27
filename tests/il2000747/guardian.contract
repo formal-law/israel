@@ -1,0 +1,6 @@
+define case1()
+  under "A transfer of information and a later guardian appointment" if ראש_יודיע_על_הצורך(@חוב,@1) and not ראש_יודיע_על_הצורך(@חוב,@2)
+define case2()
+  under "A transfer of information and a later guardian appointment (2)" if רשאי_לפעול_בנכסים(@חוב,@רות,@3) and not רשאי_לפעול_בנכסים(@חוב,@רות,@2) and not רשאי_לפעול_בנכסים(@חוב,@רות,@4)
+define case3()
+  under "A transfer of information and a later guardian appointment (3)" if not (תפקיד_האפוטרופוס_הכללי(@חוב,@רות,@5))

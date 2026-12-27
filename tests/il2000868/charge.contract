@@ -1,0 +1,8 @@
+define case1()
+  under "Two recipients of the same notice" if טיעון_בזמן(@דן,@קנס,@2027021599) and not טיעון_בזמן(@גל,@קנס,@2027021600)
+define case2()
+  under "Two recipients of the same notice (2)" if דרישה_מכוח_שתיקה(@גל,@קנס,@20270215) and not דרישה_מכוח_שתיקה(@דן,@קנס,@20270215)
+define case3()
+  under "Two recipients of the same notice (3)" if עדכון_ביום(@גל,@קנס,@2027010100,@2027021600) and תשלום(@גל,@קנס,@2027021600)
+define case4()
+  under "Two recipients of the same notice (4)" if איחור_נושא_ריבית_ופיגורים(@גל,@קנס,@2027040200) and not איחור_נושא_ריבית_ופיגורים(@גל,@קנס,@2027040199)

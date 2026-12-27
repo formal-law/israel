@@ -1,0 +1,8 @@
+define case1()
+  under "Two wards, one nurse and unresolved capacity" if מאסר_שנים(@דן,@2,@3) and not מאסר_שנים(@גל,@2,@3)
+define case2()
+  under "Two wards, one nurse and unresolved capacity (2)" if רשות_בידוד_או_קשירה(@גל,@קיץ,@2) and not רשות_בידוד_או_קשירה(@גל,@חורף,@2)
+define case3()
+  under "Two wards, one nurse and unresolved capacity (3)" if across some record (המשך_ניהול_נכסים(@דן,@קיץ,@2)) and across some record (not (המשך_ניהול_נכסים(@דן,@קיץ,@2)))
+define case4()
+  under "Two wards, one nurse and unresolved capacity (4)" if (המשך_ניהול_נכסים(@דן,@קיץ,@2) and not קביעת_אי_יכולת_כתובה_ממנהל(@דן,@קיץ,@2)) or (not המשך_ניהול_נכסים(@דן,@קיץ,@2) and קביעת_אי_יכולת_כתובה_ממנהל(@דן,@קיץ,@2))

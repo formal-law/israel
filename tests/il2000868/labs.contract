@@ -1,0 +1,6 @@
+define case1()
+  under "Recognition and professional standing at each step" if הכרה_בתעודת_מעבדה(@מעבדה,@ב,@2026072200) and not הכרה_בתעודת_מעבדה(@מעבדה,@א,@2026072199)
+define case2()
+  under "Recognition and professional standing at each step (2)" if חובת_פניה_למעבדה(@גל,@שני,@2026072199) and חובת_פניה_למעבדה(@גל,@שני,@2026072200) and not חובת_פניה_למעבדה(@גל,@שני,@2026072201)
+define case3()
+  under "Recognition and professional standing at each step (3)" if אסור_להחליף_מעבדה(@גל,@מכון,@שני,@2026072202) and not אסור_להחליף_מעבדה(@גל,@מכון,@שני,@2026072203)

@@ -1,0 +1,4 @@
+define case1()
+  under "A conviction on Tuesday supplies no earlier finding" if תוספת_חמישים_אחוז(@גל,@ב,@2025010102) and not תוספת_חמישים_אחוז(@גל,@א,@2025010100)
+define case2()
+  under "A conviction on Tuesday supplies no earlier finding (2)" if not (תוספת_חמישים_אחוז(@גל,@ג,@2026010100))

@@ -1,0 +1,8 @@
+define case1()
+  under "A second recall is not discharged by reporting the first" if דיווח_על_התראה(@א,@דן,@ראשון,@2028022999) and דיווח_על_התראה(@א,@דן,@ראשון,@2028030200)
+define case2()
+  under "A second recall is not discharged by reporting the first (2)" if דיווח_על_התראה(@ב,@דן,@ראשון,@2028030300) and not דיווח_על_התראה(@א,@דן,@ראשון,@2028030300)
+define case3()
+  under "A second recall is not discharged by reporting the first (3)" if תיעוד_התראה(@א,@דן,@ראשון,@2028022999) and not תיעוד_התראה(@א,@דן,@ראשון,@2035022800)
+define case4()
+  under "A second recall is not discharged by reporting the first (4)" if שמירת_פרט(@דן,@ראשון,@11,@2028012200)

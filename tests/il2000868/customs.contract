@@ -1,0 +1,8 @@
+define case1()
+  under "A warehouse release cannot replace sampling clearance" if שחרור_למחסן_חסום(@גל,@שני,@2026090101) and not שחרור_למחסן_חסום(@גל,@שני,@2026090102)
+define case2()
+  under "A warehouse release cannot replace sampling clearance (2)" if שחרור_חסום(@גל,@שני,@2026090102) and not שחרור_חסום(@גל,@שני,@2026090103)
+define case3()
+  under "A warehouse release cannot replace sampling clearance (3)" if מסירת_הצהרה(@א,@גל,@שני,@2026090101) and מסירת_הצהרה(@א,@גל,@שני,@2026090102)
+define case4()
+  under "A warehouse release cannot replace sampling clearance (4)" if מסירת_הצהרה(@ב,@גל,@שני,@2026090104) and not מסירת_הצהרה(@א,@גל,@שני,@2026090104)

@@ -1,0 +1,8 @@
+define case1()
+  under "File and goods samples from the same shipment" if הצגת_תיק_או_התחייבות(@תיק,@גל,@שני,@2026050101) and הצגת_תיק_או_התחייבות(@תיק,@גל,@שני,@2026050701)
+define case2()
+  under "File and goods samples from the same shipment (2)" if not (הצגת_תיק_או_התחייבות(@תיק,@גל,@שני,@2026050702))
+define case3()
+  under "File and goods samples from the same shipment (3)" if דרוש_אישור_מעבדה(@תיק,@גל,@שני,@2026050702)
+define case4()
+  under "File and goods samples from the same shipment (4)" if שליחת_אישור_להתרה(@מוצר,@גל,@שני,@2026050702) and not שליחת_אישור_להתרה(@תיק,@גל,@שני,@2026050702)

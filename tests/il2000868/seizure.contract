@@ -1,0 +1,8 @@
+define case1()
+  under "The ship and the goods are distinct" if תפיסה_בהובלה(@קטן,@א,@2026040100) and not תפיסה_בהובלה(@גדול,@ב,@2026040100)
+define case2()
+  under "The ship and the goods are distinct (2)" if עיכוב_כלי_שיט(@גדול,@ב,@2026040100) and not עיכוב_כלי_שיט(@גדול,@ב,@2026040101)
+define case3()
+  under "The ship and the goods are distinct (3)" if חובת_הודעת_חילוט(@א,@2026040100) and חובת_הודעת_חילוט(@א,@2026040101)
+define case4()
+  under "The ship and the goods are distinct (4)" if חובת_הודעת_חילוט(@קטן,@2026040102) and not חובת_הודעת_חילוט(@א,@2026040102)
