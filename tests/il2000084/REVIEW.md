@@ -17,25 +17,23 @@ Gazette pages checked in the earlier draft: S.H. 3571 cover, p. 948 and p. 985 (
 ## Reading by section
 
 * **1, 7.** A provider of both financial and interest-free loan services is under both arrangements, since each definition excludes the other. The Postal Bank changes from the company to the subsidiary on 31.12.2026.
-* **2–5.** The first schedule is tested on the day of the act in property, for each act, because the tax items also look at the laundering offence. The record states the item, and separately whether an exclusion applies. Section 4 adds up known acts of one person within two months. Wilful blindness suffices for section 3 only.
-* **7–8b.** An order binds after a competent giver, consultations, committee approval and commencement. Duties are fixed on the day of the act and survive a later repeal. The content of orders is supplied.
-* **9–11.** Declared and undeclared sums are compared as totals. Seizure covers only the excess. An extension beyond ten days counts as ten.
+* **2–5.** The first schedule is tested on the day of the act in property, for each act, because the tax items also look at the laundering offence. The record states the item and any exclusion. Section 4 adds up known acts of one person within two months. Wilful blindness suffices for section 3 only.
+* **7–8b.** An order binds after a competent giver, consultations, committee approval and commencement. Duties are fixed on the day of the act and survive a later repeal. The content of orders is supplied. A lawyer or accountant is a supervised business service provider only while in that business (a recorded status) or on the day of a recorded service.
+* **9–11.** Seizure covers only the excess, so nothing at exactly 50,000. An extension beyond ten days counts as ten.
 * **11yg–11tw.** Regulations for inspecting business service providers (11yd(b1)) and the tax-ordinance privilege procedure are external.
-* **12–20.** A sanction needs a proper committee, a finding, two votes of three, a prior hearing and power over that person. Questions ask whether a given sum is within the power. Part payment, criteria and interest are not computed. An annulled sanction no longer justifies holding seized money.
-* **21–23.** Section 21's wide notion of a convict's property is not carried into section 22, where ownership is an open finding.
-* **28–31c.** Transfers are tested by recipient, purpose, request and privacy. Procedure and notices are external.
+* **12–20.** A sanction needs a proper committee, a finding, two votes of three, a prior hearing and power over that person. After a stay the fine rate is that of the appeal decision, even if higher. Questions ask whether a given sum is within the power. A repeat breach compares the provision recorded, not the whole section. Part payment, criteria and interest are not computed. An annulled sanction no longer justifies holding seized money.
+* **21–23.** Section 21's wide notion of a convict's property is not carried into section 22, where ownership is an open finding. When the criminal court moves the claim to civil proceedings, section 21(c) goes with it, for the convict's own property too.
+* **28–31c.** Transfers are tested by recipient, purpose, request and privacy. A demand under section 31 that harms privacy more than needed is treated as not binding.
 * **33(c).** Amounts are rounded to the nearest 5,000.
 * **35.** Chapters 3–5 are taken to be in force from 17.2.2002, the last day the text allows, or from an earlier ordered day. Section 4 waits for the section 6(b) regulations, supplied as a finding.
 * **37–39** amend the Dangerous Drugs Ordinance, the Mutual Legal Assistance Law and the Privacy Protection Law. Only what they say about this law is here.
 
-The measurement and number audits report nothing.
-
-Some smaller definitions have no question in the records: the powers in section 26, tax authority requests, section 24(c) and the second appeal.
+Some smaller definitions have no question in the records: the powers in section 26, section 24(c) and the second appeal.
 
 ## Questions for review
 
 1. **14(a).** A bank clerk breaches section 7. Is the sanction on the bank instead of the clerk, or on both? The draft says instead (`sanctions`).
 2. **4, second schedule.** Acts of 90,000 on 15 December and 60,000 on 15 February. Does the period of two months include the anniversary day? The draft includes it, and the first act becomes an offence only on the day of the second (`offences`).
 3. **9(c), fourth schedule.** 12,000 sent by post from Gaza. Does the lower amount apply to a parcel? The draft applies it only to a person who enters or leaves (`crossing`).
-4. **11(a).** Exactly 50,000 undeclared. Is anything above the exempt amount? The draft lets only the sum above 50,000 be seized, so nothing (`crossing` shows the 20,000 excess of 70,000).
-5. **16(c).** A stay ordered while an appeal is pending moves the fine rate to the day of the appeal decision, even upward. The draft follows the words (`sanctions`).
+4. **8a(c)(2)(b).** The exchange has not answered the Authority's demand for entry data. May its members still rely on its badge? The text lists the delivery among the conditions, but it also reads as a separate duty. The draft keeps the relief and states only the duty (`stones`).
+5. **9(c).** Cash arrives by post and the sender reports the next day. Does the duty carry the time "on entry"? The draft says yes, so the report is late. The regulations were not checked, and no record shows this case.
