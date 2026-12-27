@@ -1,0 +1,8 @@
+define case1()
+  under "Personal vote precedes a ballot in fact. The statute reverses that order." if כתב_כשר(@דן,@אור,@מינוי,@2)
+define case2()
+  under "Personal vote precedes a ballot in fact. The statute reverses that order. (2)" if not (כתב_כשר(@טל,@אור,@מינוי,@2))
+define case3()
+  under "Personal vote precedes a ballot in fact. The statute reverses that order. (3)" if הכרעת_הצבעה_מאוחרת(@דן,@אור,@מינוי,@1)
+define case4()
+  under "Personal vote precedes a ballot in fact. The statute reverses that order. (4)" if not (הכרעת_הצבעה_מאוחרת(@דן,@אור,@מינוי,@2))

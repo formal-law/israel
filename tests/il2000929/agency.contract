@@ -1,0 +1,6 @@
+define case1()
+  under "One act, two outsiders and a later retirement" if not (חיוב_בפעולה_רגילה(@דן,@גל,@אור,@מכר))
+define case2()
+  under "One act, two outsiders and a later retirement (2)" if חיוב_בפעולה_רגילה(@דן,@טל,@אור,@מכר)
+define case3()
+  under "One act, two outsiders and a later retirement (3)" if not (חיוב_בפעולה_רגילה(@דן,@טל,@אור,@רכש))

@@ -1,0 +1,8 @@
+define case1()
+  under "No other length or age in the record" if across some record (תחולת_הוראות_מנויות(@מפרש)) and across some record (not (תחולת_הוראות_מנויות(@מפרש)))
+define case2()
+  under "No other length or age in the record (2)" if across some record (פסול_גיל_להתלמדות(@גל,@מפרש)) and across some record (not (פסול_גיל_להתלמדות(@גל,@מפרש)))
+define case3()
+  under "No other length or age in the record (3)" if not (פסול_גיל_להתלמדות(@גל,@מפרש) and not פחות_מחמש_עשרה_ללא_גיל(@גל))
+define case4()
+  under "No other length or age in the record (4)" if פסול_גיל_להתלמדות(@גל,@מפרש) or not פחות_מחמש_עשרה_ללא_גיל(@גל) or not מעל_עשרים_וארבע_ללא_מידה(@מפרש)

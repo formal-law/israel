@@ -1,6 +1,28 @@
-Current first reading. Earlier changes consolidated only. [Pinned revision](https://he.wikisource.org/w/index.php?oldid=3086841) CC BY-SA 4.0. [Official text](https://fs.knesset.gov.il/19/law/19_lsr_306653.pdf) [print archive](https://olaw.org.il/laws/law-2490.pdf).
-Gazette pages checked: SH ספר החוקים 2490, עמ׳ 156 pp156–183 §1 inserting chapter VI1 and §§4–8 via printed issue and rendered pages. Enacted 2015-02-16, published 2015-02-23.
-Earlier non-bill LawTypeID 6002 LawID 2002288 binding 48447, series 6072 issue 28 p549 July 7 1975 [original](https://fs.knesset.gov.il/8/law/8_lsr_vn_525759.PDF) [linked source](https://fs.knesset.gov.il/8/SecondaryLaw/8_scl_ei_546715.pdf) remains outside this publication history, as do intervening changes. §1 compared to normalized raw printed text across pp156–180 and §§4–8 transcribed from pp181–183, including rendered checks of transitional dates and exceptions. Corrected transcription errors including §§65כ,כו,כט,נא,נד (cross references to §65כ, (ב) and (ג), and Companies §301). Indirect amendments §§2–3 belong to other titles.
-Expect ordinary business act binds unless authority lacking and counterparty knows or disbelieves partnership. Notice to one outsider cannot affect another. Limited partner participating in management liable for debts during that period. Test 5% meeting demand, different holders, 2% objection ceiling, incorrect approvals, missing evidence.
-Snapshot per partnership and proceeding. Each action identifies the transaction or obligation and its meeting. Actor, counterparty, partnership and act in agency questions. Distinguish general and limited roles for each obligation. Counts and eligible votes supplied in stated units after exclusions. All evidence open. Supervisor vacancy measured from first offering or later vacancy excluding regulatory clearance. Expect no penalty after day 90 if solely due to failure to secure the required majority. Dates YYYYMMDD. Ordinary commencement after two months on 23 April 2015, further four months for existing registers. Other transitional and imported company procedures, exceptions to voting, full penalties, registration contents and dissolution accounting remain partial.
-12 contracts pass. Strictly above 5% failed five in a scratch copy.
+# Partnerships Ordinance [New Version], 1975
+
+First approximation. Author checks only. No lawyer has reviewed it. The refrigerator safety example at `1a55bdb5` informed the distinction between a state and an act. Military rescue at the same revision informed changes of participant during an obligation.
+
+## Sources
+
+[Pinned consolidation](https://he.wikisource.org/w/index.php?oldid=3086841), CC BY-SA 4.0. [Official text](https://fs.knesset.gov.il/19/law/19_lsr_306653.pdf) and [print archive](https://olaw.org.il/laws/law-2490.pdf). Enacted 16 February 2015, published 23 February. Earlier source checks compared SH 2490 pp. 156–180 (§1 inserting Chapter VI1) against normalized print and transcribed §§4–8 from pp. 181–183, checking rendered pages for dates and exceptions. Corrections included §§65(20), (26), (29), (51), (54), references to §65(20), paragraphs (b) and (c), and Companies §301. Indirect amendments §§2–3 belong to other titles.
+
+Earlier changes are consolidated only. The [original](https://fs.knesset.gov.il/8/law/8_lsr_vn_525759.PDF) and [linked source](https://fs.knesset.gov.il/8/SecondaryLaw/8_scl_ei_546715.pdf) of 7 July 1975, series 6072 issue 28 p. 549, non-bill LawTypeID 6002 LawID 2002288 binding 48447, and intervening changes lie outside this history. §81 gives 8 August 1975 for the new version. Use the consolidated rules for the supplied edition only.
+
+## How to supply records
+
+Dates are YYYYMMDD, inclusive starts and exclusive ends. Use distinct identifiers per obligation, vote, change, appointment and demand. Order votes and approvals by increasing moments. Other events resolve by day. Supply complete closed histories and dated snapshots of offices, holdings, public status and exceptions. Record effective admissions and replacements separately from proposals. Identify unknown events explicitly as varying. Evaluations and omitted percentage thresholds remain open. Percentages use hundredths of one percent. Supply eligible voting totals after the relevant exclusions, including abstentions, separately from individual ballot checks.
+
+## Reading by section
+
+Parentheses after 65 give the numeric value of the Hebrew suffix. §§1–13 distinguish proof from admission and registration. Registration content is grouped. §§14–28 test authority and knowledge at the act and preserve outstanding liability after departure. Supply debts separately from binding acts, since performance may generate no debt. Bankruptcy exceptions and property tracing are partial.
+
+§§29–65 include notice, default voting and winding-up priorities. Supply actual dissolution, agreements, outstanding classes and effective ownership. Inheritance, accounting amounts, court orders and exceptions to default agreements remain partial. §§66–80 distinguish judgments, domestic and foreign filing, service and deletion stages. Restoration procedure and ancillary remedies are incomplete.
+
+Chapter VI1 starts 23 April 2015. Amendment §4 delays specified company duties and existing partnerships' registers to 23 August. Securities amendment 53 commencement for §65(31)(c,d) remains external. §§5–8 cover selected director, pay, renewal and expense transitions. Prior term calculations, imported Companies procedures, regulatory variations, partial class exemptions and non-vacancy sanctions need further work. Vacancy periods start at the first offer or subsequent vacancy. Record clearance days through each inquiry, including zero. Record separate periods after refilling a post.
+
+## Questions for review
+
+* §65(25). A resigning supervisor's term ends before replacement. `replacement` continues authority until succession. Does ordinary expiry prevail?
+* §65(18) and amendment §4. An old public partnership hires a new general partner company. `passage` applies appointment duties immediately and denies the waiver. Should both transitions follow the partnership?
+* §§60,63. `transfer` gives the assignee rights from publication. Could later publication relate back to the agreed transfer date?
+* §65(29). `threshold` treats late summons as curing the outstanding duty while preserving lateness. Does the alternative convening power also survive?

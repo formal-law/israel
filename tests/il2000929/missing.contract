@@ -1,0 +1,6 @@
+define case1()
+  under "A missing holding does not decide an otherwise eligible holder's request" if across some record (כינוס_בתוך_עשרים_ואחד(@אור,@כינוס,@20240201)) and across some record (not (כינוס_בתוך_עשרים_ואחד(@אור,@כינוס,@20240201)))
+define case2()
+  under "A missing holding does not decide an otherwise eligible holder's request (2)" if כינוס_בתוך_עשרים_ואחד(@אור,@כינוס,@20240201) or not דרישת_מחזיק_בלי_מדידה(@אור,@כינוס,@20240201)
+define case3()
+  under "A missing holding does not decide an otherwise eligible holder's request (3)" if not (כינוס_בתוך_עשרים_ואחד(@אור,@כינוס,@20240201) and not דרישת_מחזיק_בלי_מדידה(@אור,@כינוס,@20240201))

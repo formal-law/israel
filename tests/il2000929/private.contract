@@ -1,0 +1,6 @@
+define case1()
+  under "A listed partnership needs a separate vote authorizing private offerings" if מניעת_הצעה_פרטית_במעבר(@אור,@מוקדם)
+define case2()
+  under "A listed partnership needs a separate vote authorizing private offerings (2)" if not (מניעת_הצעה_פרטית_במעבר(@אור,@מאוחר))
+define case3()
+  under "A listed partnership needs a separate vote authorizing private offerings (3)" if טעונה_מסלול_שליטה(@אור,@מאוחר)
