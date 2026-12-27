@@ -830,7 +830,9 @@ These targeted examples cannot estimate accuracy across the lawbook.
 | [Reduction of the Use of Cash Law](../tests/il2068051/REVIEW.md) | 44 | 0 | 45 | 0 | 0 |
 | [Civil Service (Appointments) Law](../tests/il2001393/REVIEW.md) | 15 | 1 | 40 | 2 | 1 |
 | [Sports Betting (Regulation) Law](../tests/il2000737/REVIEW.md) | 19 | 2 | 46 | 2 | 0 |
-| **Total** | **1015** | **165** | **2332** | **639** | **204** |
+| [Income Support Law](../tests/il2000193/REVIEW.md) | 30 | 0 | 84 | 8 | 8 |
+| [Retirement Age Law](../tests/il2000147/REVIEW.md) | 16 | 0 | 99 | 1 | 1 |
+| **Total** | **1061** | **165** | **2515** | **648** | **213** |
 
 From laboratory accreditation through absentees’ property, editors replayed
 106 unchanged records with 216 questions. The 42 rejected submissions
