@@ -32,13 +32,15 @@ const portfolios=Object.fromEntries(
 const common={
   nouns:{שר:'m'},
   values:{
+    רשות:{בנק_ישראל:office('בנק ישראל'),שר_האוצר:office('שר האוצר'),שר_המשפטים:office('שר המשפטים'),
+      שר_החוץ:office('שר החוץ'),ועדת_הכספים_של_הכנסת:office('ועדת הכספים של הכנסת','f')},
     שר:{...portfolios,עבודה_ורווחה:office('שר העבודה והרווחה'),
       חינוך_ותרבות:office('שר החינוך והתרבות'),כלכלה_ותעשייה:office('שר הכלכלה והתעשייה'),
       חינוך_תרבות_וספורט:office('שר החינוך, התרבות והספורט')},
     גוף:{ממשלה:office('הממשלה','f'),צבא:office('הצבא'),אוצר:office('האוצר'),
       בנק_ישראל:office('בנק ישראל'),שר_האוצר:office('שר האוצר')}
   },
-  calendar:['תאריך'],
+  calendar:['תאריך','יום','מועד','זמן'],
   groupDigits:['סכום'],
   frames:{
     'אדם,חשבון':{words:{בעל:{counted:{slot:1,text:'בעלי ה{2}'}}}},
@@ -55,6 +57,40 @@ const common={
 // Similar spelling in another book or another segment has no effect.
 const segments=names=>names.split(' ').map(id=>id+'_');
 const terms = {
+  il2000101:{
+    values:{אמנה:{הסכם_כינון_החברה_הבין_אמריקנית_להשקעות:office('ההסכם בדבר כינון החברה הבין־אמריקנית להשקעות')}},
+    frames:{
+      אמנה:{words:{אמנת_החברה:{pattern:'{1:definite} היא אמנת החברה',negativePattern:'{1:definite} אינה אמנת החברה'}}},
+      'רשות,אמנה,מועד':{words:{
+        מייצג_את_המדינה_לעניין_חברות:{pattern:'{3:ב} הנבדק {1:definite} מייצגת את המדינה לעניין החברות בחברה לפי {2:definite}'}
+      }}
+    }
+  },
+  il2000117:{frames:{
+    'אדם,זמן':{words:{
+      חייב_אמונים:{pattern:'{2:ב} חלה על {1:definite} חובה להצהיר אמונים'},
+      מינוי_קבוע:{event:true,pattern:'{1:definite} קיבל מינוי קבוע {2:at}'},
+      מינוי_זמני:{event:true,pattern:'{1:definite} קיבל מינוי זמני {2:at}'},
+      הצהיר_אמונים:{event:true,pattern:'{1:definite} הצהיר אמונים {2:at}',negativePattern:'{1:definite} לא הצהיר אמונים {2:at}'},
+      מינה_נשיא_המדינה:{pattern:'נשיא המדינה מינה {1:את} {2:at}'},
+      מינה_נשיא_העליון_לתקופה:{pattern:'נשיא בית המשפט העליון מינה {1:את} לתקופה קצובה {2:at}'},
+      נשיא_או_סגן_ארצי:{pattern:'{1:definite} מכהן {2:ב} הנבדק כנשיא בית הדין הארצי או כסגנו'},
+      נשיא_או_סגן_אזורי:{pattern:'{1:definite} מכהן {2:ב} הנבדק כנשיא בית דין אזורי או כסגנו'},
+      שופט_ארצי:{pattern:'{1:definite} מכהן כשופט בבית הדין הארצי {2:at}'},
+      שופט_אזורי:{pattern:'{1:definite} מכהן כשופט בבית דין אזורי {2:at}'},
+      נציג:{pattern:'{1:definite} מכהן כנציג ציבור {2:ב} הנבדק'}
+    }},
+    'אדם,מספרי,זמן':{words:{
+      משך_נשיאות:{label:'תקופת הכהונה של נשיא או סגן נשיא',result:{field:'ג',subject:'תקופת כהונתו',feminine:true,unit:'שנים'}},
+      תקופת_נציג:{label:'תקופת הכהונה של נציג ציבור',result:{field:'ג',subject:'תקופת כהונתו',feminine:true,unit:'שנים'}}
+    }},
+    אדם:{words:{
+      ניתן_למנות_לקבוע:{pattern:'ניתן למנות {1:את} למינוי קבוע'},
+      ניתן_למנות_לזמני:{pattern:'ניתן למנות {1:את} למינוי זמני'},
+      הסכמה_אישית:{pattern:'{1:definite} נתן את הסכמתו'},
+      כשיר_למחוזי:{pattern:'{1:definite} כשיר להתמנות לשופט בבית משפט מחוזי'}
+    }}
+  }},
   // Local senses are scoped to their book. In particular the person
   // and the instant of a status must remain visible in both alternatives.
   nation:{frames:{
@@ -284,8 +320,12 @@ const terms = {
 
 // An entry scoped to a book can replace a shared lexical entry. A new
 // clause can never enter through this layer.
-export function vocabularyFor({id,edition,relations},{sharedOnly=false}={}){
-  const layers=[['shared',hebrewTerms],['shared',conventions],['shared',common],
+export function vocabularyFor({id,edition,relations,inputs=[]},{sharedOnly=false}={}){
+  const declared=new Set([...relations,...inputs].flatMap(r=>r.roles.map(([,s])=>s)));
+  const sorts={};
+  if(declared.has('מספרי'))sorts.מספרי='מספר';
+  if(declared.has('זמן'))sorts.זמן='מועד';
+  const layers=[['shared',hebrewTerms],['shared',{...conventions,sorts}],['shared',common],
     ['shared',calendarWords(relations)]];
   if(sharedOnly)return composeVocabulary(...layers);
   const book=Object.hasOwn(assertions.books,id)&&assertions.books[id];

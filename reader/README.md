@@ -238,6 +238,17 @@ all declarations even when unused. A match across books still needs a
 review of meaning and argument order. These counts measure potential
 reuse of vocabulary. Assess the quality of the Hebrew separately.
 
+The ordinary reading enables the shared prose grammar. An explicit
+predicate entry takes precedence. The register supplies the time types,
+common roles and the units of selected outputs. A ten-digit comparison
+against a day followed by `00` becomes a calendar boundary only for a
+registered time type and a comparison that splits whole days. A nonzero
+sequence, an invalid date and a customs code keep their exact numerals.
+The amount and sign of every measured bound come from the rule.
+The name and participant list remain available where the grammar lacks
+a sentence. The tests check structure and sample wording. They cannot
+verify every inferred grammatical role.
+
 The register opts into the reader's Hebrew noun and verb conventions.
 Its own terms add calendars, amount grouping, local senses and naming
 conventions. The style ללא מילון omits both layers of optional vocabulary.

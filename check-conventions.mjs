@@ -46,3 +46,50 @@ assert(!windowRule.library);
 const clause=read(inline,windowRule);
 assert(clause.includes('49 ימים')&&!clause.includes('סכום הערכים של מספר יום'));
 console.log('Alternate calendar names and inline date bounds passed.');
+
+// Keep distinct dates for the two grounds. 00 is an ordering position,
+// not a clock time, and "<" excludes the entire first day of the change.
+const treaty=latest('il2000101');
+const agent=treaty.relations.find(r=>r.name==='מייצג_את_המדינה_לעניין_חברות');
+const grounds=read(treaty,agent);
+assert.match(grounds,/החוק חל באותו מועד, האמנה היא אמנת החברה, המועד חל לפני 21 במאי 2018 וכן הרשות היא בנק ישראל/);
+assert.match(grounds,/המועד אינו מוקדם מ־21 במאי 2018 וכן הרשות היא שר האוצר/);
+assert(!grounds.includes('2018052100'));
+const changed=JSON.parse(JSON.stringify(agent).replaceAll('2018052100','2024022900'));
+assert.match(read(treaty,changed),/29 בפברואר 2024/);
+
+const labour=latest('il2000117');
+const oath=labour.relations.find(r=>r.name==='חייב_אמונים');
+const links=[];
+const lex=lexicon(labour,vocabularyFor(labour),cardinality);
+const duty=definition(oath,lex,(node,env,origin)=>links.push([node[1],origin.identities]),
+  undefined,{conclusions:true});
+assert(duty.conclusion);
+assert.deepEqual(links,[['מינוי_קבוע',[0,2]],['מינוי_זמני',[0,2]],['הצהיר_אמונים',[0,3]]]);
+const interval=read(labour,oath);
+assert.match(interval,/מינוי קבוע או .*מינוי זמני/);
+assert(interval.includes('האדם לא הצהיר אמונים מאותו מועד ועד מועד הבדיקה (כולל שני המועדים)'));
+assert(!interval.includes('הערך של'));
+for(const [op,strict] of [['≥','>'],['≤','<']]){
+  const copy=JSON.parse(JSON.stringify(oath).replaceAll(op,strict));
+  assert(!read(labour,copy).includes('כולל שני המועדים'));
+}
+const other=structuredClone(oath);
+other.clauses[0].body[2][1][3][1][2][3][1]='ז';
+assert(!read(labour,other).includes('כולל שני המועדים'));
+const term=labour.relations.find(r=>r.name==='משך_נשיאות');
+assert.match(read(labour,term),/תקופת כהונתו היא 7 שנים/);
+assert.match(read(labour,labour.relations.find(r=>r.name==='תקופת_נציג')),/תקופת כהונתו היא 4 שנים/);
+const modified=structuredClone(term);
+modified.clauses[0].body[2][3][1]='2';
+assert.match(read(labour,modified),/תקופת כהונתו היא שנתיים/);
+modified.clauses[0].body[2][1]='≤';
+assert(!read(labour,modified).includes('תקופת כהונתו היא'));
+console.log('Representation, inclusive event windows and scoped term lengths passed.');
+const elections=latest('il2000037');
+const barred=elections.relations.find(r=>r.name==='פסלות_מאסר');
+const limits=read(elections,barred);
+assert.match(limits,/מספר חודשי המאסר גדול מ־3 וכן מספר השנים שחלפו מההשלמה קטן מ־7/);
+assert.match(limits,/מספר חודשי המאסר גדול מ־84/);
+assert.match(limits,/מספר השנים שחלפו מההשלמה קטן מ־14/);
+console.log('Distinct measurement fields keep their own thresholds across alternatives.');
