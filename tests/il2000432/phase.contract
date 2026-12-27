@@ -1,0 +1,8 @@
+define case1()
+  under "Deferred amendment, access to the approved instrument and two requested documents" if סמכות_תקנות_שר(@מארח,@20161101) and not סמכות_תקנות_שר(@מארח,@20161201)
+define case2()
+  under "Deferred amendment, access to the approved instrument and two requested documents (2)" if נותר_להנגיש_כללים(@בקשה,@מרוץ,@1) and נותר_להנגיש_כללים(@בקשה,@מרוץ,@2) and not נותר_להנגיש_כללים(@בקשה,@מרוץ,@3)
+define case3()
+  under "Deferred amendment, access to the approved instrument and two requested documents (3)" if דרושה_המצאת_מסמך(@גל,@דן,@מזרח,@אימון,@רישיון,@1) and דרושה_המצאת_מסמך(@גל,@דן,@מזרח,@אימון,@רישיון,@2)
+define case4()
+  under "Deferred amendment, access to the approved instrument and two requested documents (4)" if not (דרושה_המצאת_מסמך(@גל,@דן,@מזרח,@אימון,@בדיקה,@2) or דרושה_המצאת_מסמך(@גל,@דן,@מזרח,@אימון,@רישיון,@3))
