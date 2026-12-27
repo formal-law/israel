@@ -1,0 +1,8 @@
+define case1()
+  under "A clinic passes 100,000 sensitive records on 1 March 2026. The new privacy officer of October needed no notice, the change of 1 March does" if not (חייב_להודיע_על_שינוי(@קליניקה,@מרפאה,@ממונה_הפרטיות,@20260401))
+define case2()
+  under "A clinic passes 100,000 sensitive records on 1 March 2026. The new privacy officer of October needed no notice, the change of 1 March does (2)" if not (איחור_בהודעה_על_שינוי(@קליניקה,@מרפאה,@ממונה_הפרטיות,@20260401))
+define case3()
+  under "A clinic passes 100,000 sensitive records on 1 March 2026. The new privacy officer of October needed no notice, the change of 1 March does (3)" if not (איחור_בהודעה_על_שינוי(@קליניקה,@מרפאה,@מסמך_ההגדרות,@20260331))
+define case4()
+  under "A clinic passes 100,000 sensitive records on 1 March 2026. The new privacy officer of October needed no notice, the change of 1 March does (4)" if איחור_בהודעה_על_שינוי(@קליניקה,@מרפאה,@מסמך_ההגדרות,@20260401)

@@ -1,17 +1,18 @@
 # Written by tools/cases.py from publication.facts. Change that file.
 סוג אדם = חברה, דן
 סוג חיוב = חיוב_א, חיוב_ב, חיוב_ג
-סוג מספר_יום = 45901, 45962, 46692
+סוג מספר_יום = 45901, 45947, 45962, 46692
 סוג סעיף_הפרה = הוראה_8
 סוג שנה = 2025, 2027
-סוג תאריך = 20250901, 20251101, 20271101
+סוג תאריך = 20250901, 20251017, 20251101, 20271101
 
 # לוח השנה
 כן מספרו_בלוח(20250901,45901)
+כן מספרו_בלוח(20251017,45947)
 כן מספרו_בלוח(20251101,45962)
 כן מספרו_בלוח(20271101,46692)
 
-# Publication. The company is named, a person is named only when the public must be warned
+# Publication. The company is named, a person is named only when the public must be warned. The duty ends with the publication
 כן תאגיד(חברה)
 כן חיוב(חיוב_א,חברה,הוראה_8)
 כן יסוד_סביר_להפרה_בחיוב(חיוב_א)

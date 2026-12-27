@@ -1,0 +1,4 @@
+define case1()
+  under "An indictment before the silence ended stops the fine. An indictment after it does not undo the demand" if not (הוטל_עיצום(@נאשם_מוקדם,@20251116))
+define case2()
+  under "An indictment before the silence ended stops the fine. An indictment after it does not undo the demand (2)" if הוטל_עיצום(@נאשם_מאוחר,@20251116)

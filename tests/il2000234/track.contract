@@ -1,0 +1,4 @@
+define case1()
+  under "The choice between an investigation and an inquiry, delegated to a senior worker and to a clerk" if רשאי_לבחור_מסלול(@סמנכלית,@20250901)
+define case2()
+  under "The choice between an investigation and an inquiry, delegated to a senior worker and to a clerk (2)" if not (רשאי_לבחור_מסלול(@פקיד,@20250901))

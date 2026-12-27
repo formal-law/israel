@@ -1,0 +1,8 @@
+define case1()
+  under "A full waiver replaces the deposit. A reduced deposit must still be paid" if התחייבות_הושלמה(@פטור)
+define case2()
+  under "A full waiver replaces the deposit. A reduced deposit must still be paid (2)" if not (התחייבות_הושלמה(@הופחת))
+define case3()
+  under "A full waiver replaces the deposit. A reduced deposit must still be paid (3)" if חייב_למסור_הודעת_חיוב(@הופחת,@20270910)
+define case4()
+  under "A full waiver replaces the deposit. A reduced deposit must still be paid (4)" if התחייבות_הושלמה(@הופקד)

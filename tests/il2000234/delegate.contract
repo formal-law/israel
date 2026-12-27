@@ -1,0 +1,4 @@
+define case1()
+  under "The head of the Authority may delegate the power to stop only to a senior worker directly below the head" if מוסמך_להורות(@הוראה_א,@20250910)
+define case2()
+  under "The head of the Authority may delegate the power to stop only to a senior worker directly below the head (2)" if not (מוסמך_להורות(@הוראה_ב,@20250910))

@@ -1,0 +1,6 @@
+define case1()
+  under "A municipality gives a newspaper the balance of a company and the debt of a resident" if not (מסירה_אסורה(@עירייה,@מסירה_א,@יתרת_חברה))
+define case2()
+  under "A municipality gives a newspaper the balance of a company and the debt of a resident (2)" if מסירה_אסורה(@עירייה,@מסירה_ב,@חוב_דנה)
+define case3()
+  under "A municipality gives a newspaper the balance of a company and the debt of a resident (3)" if not (מסירה_ציבורית_מותרת(@מסירה_א))

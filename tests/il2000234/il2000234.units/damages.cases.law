@@ -1,6 +1,7 @@
 # Written by tools/cases.py from damages.facts. Change that file.
 סוג אדם = חנות, דנה
 סוג בקשה = אין
+סוג דרישה = אין
 סוג מאגר = מועדון
 סוג מידע = אין
 סוג מנין = 0

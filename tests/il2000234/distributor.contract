@@ -1,0 +1,8 @@
+define case1()
+  under "The same person passes on a video clip and a printed booklet, knowing of the harm. Section 31 speaks of print only" if not (אחראי_כמדפיס_או_מפיץ(@מפיצה,@דנה,@סרטון))
+define case2()
+  under "The same person passes on a video clip and a printed booklet, knowing of the harm. Section 31 speaks of print only (2)" if אחראי_כמדפיס_או_מפיץ(@מפיצה,@דנה,@חוברת)
+define case3()
+  under "The court may forbid the use of excess information that was lawfully received" if מוסמך_לצוות(@משפט,@השמדה_או_איסור_שימוש,@קובץ_עודף)
+define case4()
+  under "The court may forbid the use of excess information that was lawfully received (2)" if not (מוסמך_לצוות(@משפט,@השמדה_או_איסור_שימוש,@קובץ_רגיל))

@@ -1,0 +1,6 @@
+define case1()
+  under "Access was due by 1 October. One person got it in March, another in September. Late access does not erase the claim" if not (עילה_לפיצוי_לדוגמה(@דנה,@קופה,@מניעת_עיון,@20251001))
+define case2()
+  under "Access was due by 1 October. One person got it in March, another in September. Late access does not erase the claim (2)" if עילה_לפיצוי_לדוגמה(@דנה,@קופה,@מניעת_עיון,@20260302)
+define case3()
+  under "Access was due by 1 October. One person got it in March, another in September. Late access does not erase the claim (3)" if not (עילה_לפיצוי_לדוגמה(@גד,@קופה,@מניעת_עיון,@20260302))

@@ -1,0 +1,10 @@
+# slice il2000234.slices.json expert
+## An expert markets a product with a list from an inspection. The work done for the Authority is allowed
+כן הגיע_מידע_בתפקיד_מומחה(מומחה,רשימה)
+כן עשה(מומחה,שיווק)
+כן עיבוד_של(שיווק,רשימה)
+כן עשה(מומחה,ניתוח)
+כן עיבוד_של(ניתוח,רשימה)
+כן גילוי_לפי_חיקוק_או_צו(ניתוח)
+? yes: גילוי_אסור_למומחה(@מומחה,@שיווק)
+? no: גילוי_אסור_למומחה(@מומחה,@ניתוח)

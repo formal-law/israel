@@ -1,0 +1,8 @@
+define case1()
+  under "The same provision is broken again after a warning. Two years later to the day the sum doubles, a day later it does not" if סכום_בהפרה_חוזרת(@חזר,@30000)
+define case2()
+  under "The same provision is broken again after a warning. Two years later to the day the sum doubles, a day later it does not (2)" if not (סכום_בהפרה_חוזרת(@חזר_מאוחר,@30000))
+define case3()
+  under "A breach during the period of an undertaking doubles as well" if סכום_בהפרה_חוזרת(@בתקופה,@30000)
+define case4()
+  under "A breach during the period of an undertaking doubles as well (2)" if not (סכום_בהפרה_חוזרת(@לאחריה,@30000))

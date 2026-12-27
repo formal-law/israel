@@ -1,5 +1,6 @@
 # slice il2000234.slices.json publish
-## Publication. The company is named, a person is named only when the public must be warned
+## Publication. The company is named, a person is named only when the public must be warned. The duty ends with the publication
+סוג תאריך = 20251017
 כן תאגיד(חברה)
 כן חיוב(חיוב_א,חברה,הוראה_8)
 כן יסוד_סביר_להפרה_בחיוב(חיוב_א)
@@ -25,7 +26,8 @@
 לא פרסום_מנוע_לפי_חופש_המידע(חיוב_ב)
 כן פורסם_העיצום(חיוב_ב,20251101)
 ? yes: פרסום_השם(@חיוב_א,@חברה,@20251101)
-? yes: חייב_לפרסם_עיצום(@חיוב_ב,@20251101)
+? yes: חייב_לפרסם_עיצום(@חיוב_ב,@20251017)
+? no: חייב_לפרסם_עיצום(@חיוב_ב,@20251101)
 ? no: פרסום_השם(@חיוב_ב,@דן,@20251101)
 ? yes: הפרסום_נמשך(@חיוב_א,@20271101)
 ? no: הפרסום_נמשך(@חיוב_ב,@20271101)

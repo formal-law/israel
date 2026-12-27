@@ -1,0 +1,4 @@
+define case1()
+  under "An expert markets a product with a list from an inspection. The work done for the Authority is allowed" if גילוי_אסור_למומחה(@מומחה,@שיווק)
+define case2()
+  under "An expert markets a product with a list from an inspection. The work done for the Authority is allowed (2)" if not (גילוי_אסור_למומחה(@מומחה,@ניתוח))

@@ -1,0 +1,7 @@
+# slice il2000234.slices.json inspect
+## The choice between an investigation and an inquiry, delegated to a senior worker and to a clerk
+כן הואצלה_בחירת_המסלול(סמנכלית,20250901)
+כן בכיר_הכפוף_ישירות_לראש_הרשות(סמנכלית)
+כן הואצלה_בחירת_המסלול(פקיד,20250901)
+? yes: רשאי_לבחור_מסלול(@סמנכלית,@20250901)
+? no: רשאי_לבחור_מסלול(@פקיד,@20250901)

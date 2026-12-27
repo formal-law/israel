@@ -1,0 +1,6 @@
+define case1()
+  under "A regular transfer stopped on 1 January 2026. Later demands need not mention it, but the receiver still owes the notice it never gave" if חסר_פירוט_בדרישה(@עירייה,@טופס_מוקדם)
+define case2()
+  under "A regular transfer stopped on 1 January 2026. Later demands need not mention it, but the receiver still owes the notice it never gave (2)" if not (חסר_פירוט_בדרישה(@עירייה,@טופס_מאוחר))
+define case3()
+  under "A regular transfer stopped on 1 January 2026. Later demands need not mention it, but the receiver still owes the notice it never gave (3)" if חייב_להודיע_על_קבלה(@רשות_ב,@ארנונה,@20260101)

@@ -1,0 +1,6 @@
+define case1()
+  under "A second term needs its own consultation" if מינוי_פנימי_כדין(@מטה,@אלה,@20250910)
+define case2()
+  under "A second term needs its own consultation (2)" if not (מינוי_פנימי_כדין(@מטה,@אלה,@20280910))
+define case3()
+  under "A second term needs its own consultation (3)" if מינוי_פנימי_כדין(@בסיס,@אבי,@20280910)

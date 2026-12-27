@@ -1,0 +1,4 @@
+define case1()
+  under "An inspector asks for a document and for a spoken explanation, and gets neither. The fine of 300,000 is for the document" if עיצום_על_אי_מסירת_מסמך(@חברה,@דרישת_נוהל,@20251211,@300000)
+define case2()
+  under "An inspector asks for a document and for a spoken explanation, and gets neither. The fine of 300,000 is for the document (2)" if not (עיצום_על_אי_מסירת_מסמך(@חברה,@שאלה_בעל_פה,@20251211,@300000))

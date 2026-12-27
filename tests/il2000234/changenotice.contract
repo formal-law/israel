@@ -1,0 +1,6 @@
+define case1()
+  under "Two corrections. The recipient heard of the first. The fine follows the second correction, not the second agreement" if הפרה_לפי_ב(@קופה,@שינוי_בלא_הודעה_למקבלים,@20250920)
+define case2()
+  under "Two corrections. The recipient heard of the first. The fine follows the second correction, not the second agreement (2)" if not (הפרה_לפי_ב(@קופה,@שינוי_בלא_הודעה_למקבלים,@20260510))
+define case3()
+  under "Two corrections. The recipient heard of the first. The fine follows the second correction, not the second agreement (3)" if הפרה_לפי_ב(@קופה,@שינוי_בלא_הודעה_למקבלים,@20260520)

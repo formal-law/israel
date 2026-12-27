@@ -1,0 +1,8 @@
+define case1()
+  under "A holder collects data without a notice. The demand must reach the controller, and a demand to the holder does not count" if not (עילה_לפיצוי_לדוגמה(@דנה,@מוקד,@אי_הודעה,@20251001))
+define case2()
+  under "A holder collects data without a notice. The demand must reach the controller, and a demand to the holder does not count (2)" if עילה_לפיצוי_לדוגמה(@דנה,@מוקד,@אי_הודעה,@20251002)
+define case3()
+  under "A holder collects data without a notice. The demand must reach the controller, and a demand to the holder does not count (3)" if not (עילה_לפיצוי_לדוגמה(@דנה,@חנות,@אי_הודעה,@20251002))
+define case4()
+  under "A holder collects data without a notice. The demand must reach the controller, and a demand to the holder does not count (4)" if not (עילה_לפיצוי_לדוגמה(@גד,@מוקד,@אי_הודעה,@20251002))

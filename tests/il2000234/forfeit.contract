@@ -1,0 +1,8 @@
+define case1()
+  under "A forfeited deposit counts as a sanction and must be published until it is" if not (חייב_לפרסם_עיצום(@חילוט,@20260301))
+define case2()
+  under "A forfeited deposit counts as a sanction and must be published until it is (2)" if חייב_לפרסם_עיצום(@חילוט,@20260401)
+define case3()
+  under "A forfeited deposit counts as a sanction and must be published until it is (3)" if פרסום_השם(@חילוט,@חברה,@20260501)
+define case4()
+  under "A forfeited deposit counts as a sanction and must be published until it is (4)" if not (חייב_לפרסם_עיצום(@חילוט,@20260501))
