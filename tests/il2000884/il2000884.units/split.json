@@ -1,0 +1,248 @@
+{
+  "parts": [
+    "calendar",
+    "instruments",
+    "land",
+    "consent",
+    "permits",
+    "licence",
+    "grant",
+    "surface",
+    "debts",
+    "wind",
+    "control",
+    "water",
+    "offences",
+    "dealers",
+    "quarry",
+    "vehicles",
+    "orders",
+    "restore",
+    "fund",
+    "recycle",
+    "sanctions",
+    "forms",
+    "safety",
+    "shafts",
+    "explosives",
+    "fees",
+    "royalty"
+  ],
+  "assemblies": {
+    "calendar": {
+      "books": [
+        "calendar.law"
+      ],
+      "record": "calendar.cases.law",
+      "contract": "calendar.contract"
+    },
+    "instruments": {
+      "books": [
+        "instruments-deps.law",
+        "instruments.law"
+      ],
+      "record": "instruments.cases.law",
+      "contract": "instruments.contract"
+    },
+    "land": {
+      "books": [
+        "land-deps.law",
+        "land.law"
+      ],
+      "record": "land.cases.law",
+      "contract": "land.contract"
+    },
+    "consent": {
+      "books": [
+        "consent-deps.law",
+        "consent.law"
+      ],
+      "record": "consent.cases.law",
+      "contract": "consent.contract"
+    },
+    "permits": {
+      "books": [
+        "permits-deps.law",
+        "permits.law"
+      ],
+      "record": "permits.cases.law",
+      "contract": "permits.contract"
+    },
+    "licence": {
+      "books": [
+        "licence-deps.law",
+        "licence.law"
+      ],
+      "record": "licence.cases.law",
+      "contract": "licence.contract"
+    },
+    "grant": {
+      "books": [
+        "grant-deps.law",
+        "grant.law"
+      ],
+      "record": "grant.cases.law",
+      "contract": "grant.contract"
+    },
+    "surface": {
+      "books": [
+        "surface-deps.law",
+        "surface.law"
+      ],
+      "record": "surface.cases.law",
+      "contract": "surface.contract"
+    },
+    "debts": {
+      "books": [
+        "debts-deps.law",
+        "debts.law"
+      ],
+      "record": "debts.cases.law",
+      "contract": "debts.contract"
+    },
+    "wind": {
+      "books": [
+        "wind-deps.law",
+        "wind.law"
+      ],
+      "record": "wind.cases.law",
+      "contract": "wind.contract"
+    },
+    "control": {
+      "books": [
+        "control-deps.law",
+        "control.law"
+      ],
+      "record": "control.cases.law",
+      "contract": "control.contract"
+    },
+    "water": {
+      "books": [
+        "water-deps.law",
+        "water.law"
+      ],
+      "record": "water.cases.law",
+      "contract": "water.contract"
+    },
+    "offences": {
+      "books": [
+        "offences-deps.law",
+        "offences.law"
+      ],
+      "record": "offences.cases.law",
+      "contract": "offences.contract"
+    },
+    "dealers": {
+      "books": [
+        "dealers-deps.law",
+        "dealers.law"
+      ],
+      "record": "dealers.cases.law",
+      "contract": "dealers.contract"
+    },
+    "quarry": {
+      "books": [
+        "quarry-deps.law",
+        "quarry.law"
+      ],
+      "record": "quarry.cases.law",
+      "contract": "quarry.contract"
+    },
+    "vehicles": {
+      "books": [
+        "vehicles-deps.law",
+        "vehicles.law"
+      ],
+      "record": "vehicles.cases.law",
+      "contract": "vehicles.contract"
+    },
+    "orders": {
+      "books": [
+        "orders-deps.law",
+        "orders.law"
+      ],
+      "record": "orders.cases.law",
+      "contract": "orders.contract"
+    },
+    "restore": {
+      "books": [
+        "restore-deps.law",
+        "restore.law"
+      ],
+      "record": "restore.cases.law",
+      "contract": "restore.contract"
+    },
+    "fund": {
+      "books": [
+        "fund-deps.law",
+        "fund.law"
+      ],
+      "record": "fund.cases.law",
+      "contract": "fund.contract"
+    },
+    "recycle": {
+      "books": [
+        "recycle-deps.law",
+        "recycle.law"
+      ],
+      "record": "recycle.cases.law",
+      "contract": "recycle.contract"
+    },
+    "sanctions": {
+      "books": [
+        "sanctions-deps.law",
+        "sanctions.law"
+      ],
+      "record": "sanctions.cases.law",
+      "contract": "sanctions.contract"
+    },
+    "forms": {
+      "books": [
+        "forms-deps.law",
+        "forms.law"
+      ],
+      "record": "forms.cases.law",
+      "contract": "forms.contract"
+    },
+    "safety": {
+      "books": [
+        "safety-deps.law",
+        "safety.law"
+      ],
+      "record": "safety.cases.law",
+      "contract": "safety.contract"
+    },
+    "shafts": {
+      "books": [
+        "shafts-deps.law",
+        "shafts.law"
+      ],
+      "record": "shafts.cases.law",
+      "contract": "shafts.contract"
+    },
+    "explosives": {
+      "books": [
+        "explosives-deps.law",
+        "explosives.law"
+      ],
+      "record": "explosives.cases.law",
+      "contract": "explosives.contract"
+    },
+    "fees": {
+      "books": [
+        "fees-deps.law",
+        "fees.law"
+      ],
+      "record": "fees.cases.law",
+      "contract": "fees.contract"
+    },
+    "royalty": {
+      "books": [
+        "royalty-deps.law",
+        "royalty.law"
+      ],
+      "record": "royalty.cases.law",
+      "contract": "royalty.contract"
+    }
+  }
+}

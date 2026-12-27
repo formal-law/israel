@@ -1,0 +1,4 @@
+define case1()
+  under "Without a committee approved order the Part ends on 27 January 2028" if חלק_המיחזור_חל(@20280126)
+define case2()
+  under "Without a committee approved order the Part ends on 27 January 2028 (2)" if not (חלק_המיחזור_חל(@20280127))

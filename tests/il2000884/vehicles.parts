@@ -1,0 +1,3 @@
+book il2000884.units/vehicles-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000884.units/vehicles.law lexicon ../../../hereby/lexicons/he.txt
+record vehicles.law lexicon ../../../hereby/lexicons/he.txt

@@ -1,13 +1,38 @@
-Current first reading. Earlier changes consolidated only. [Pinned revision](https://he.wikisource.org/w/index.php?oldid=3039484) CC BY-SA 4.0. [Official text](https://fs.knesset.gov.il/25/law/25_lsr_14270421.pdf) [print archive](https://olaw.org.il/laws/law-3571.pdf).
-Gazette pages checked: SH ספר החוקים 3571, עמ׳ 948 pp948,985 §23 prospective Part XIV repeal, §28 commencement and postponement via printed issue and rendered pages. Enacted 2026-07-17, published 2026-07-27.
-Earlier link LawTypeID 6002 LawID 2001801 1933-12-31 6074 ב' - צד 910 47936 [file](https://fs.knesset.gov.il/0/law/0_lsr_563467.PDF)
-Earlier link LawTypeID 6002 LawID 2068756 1934-09-27 6078 תוס' 1 - 468 198 58376 [file](https://fs.knesset.gov.il/0/law/0_lsr_560895.PDF)
-Earlier link LawTypeID 6002 LawID 2002179 1938-07-07 6078 תוס' 1 - 793 39 58187 [file](https://fs.knesset.gov.il/0/law/0_lsr_561311.PDF)
-Earlier link LawTypeID 6002 LawID 2069207 1940-03-21 6078 תוס' 1 - 995 37 57425 [file](https://fs.knesset.gov.il/0/law/0_lsr_561560.PDF)
+# Mines Ordinance
 
-Earlier links remain historical reconstruction gaps. Retrieved original 1933 file PDF pages 50–60 and 81 through official web OCR for the omitted forms in the first and fourth schedules. Reflowed blanks with ellipses, restored bidirectional line joins and corrected obvious recognition errors. Historical titles and offices retained. In particular Form ח repeats the lessor in the signature block in that reading. Form layout, punctuation and signatures need facsimile collation. 1938 file PDF page 10 §§38–39 excludes oil and repeals Forms ד and ט only. Retain form טו with no independent oil entitlement. Schedule numbering follows the reader with nonbreaking spaces after internal regulation numbers, fees by original base amounts. Schedule III A is linked as a3א under §104(4).
-§23 not one of the §28 exceptions. Current 2026 Part XIV retained. Test default cutoff 2028-01-27 and a valid order postponing for up to one year. Expect own use on own land except sale, same load certificate with all five details and licence or extraction-in-term confirmation, wrong quarry or missing destination fails, no licence copy alone where alternative works. Compare corporate director for principal and receipt offences, 90 vs 91 days, actual operator even without licence, repeated identical rule, open evidence. Compare permit at age 18 vs 17, personal transfer restriction and competing rights.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-A snapshot identifies people and corporations on the same party domain, and keeps mine, lease area, material, consignment, document, vehicle and violation separate. Permit facts are for that exact site and mineral. A delivery note binds the same party, load and origin across fields. Day values are alternative elapsed times and dates are YYYYMMDD numbers. Default commencement and the independently hypothetical later observation covered by an order are separate snapshots. The year ceiling is exclusive. Part XIV duties flow from the time gate. Its other procedural definitions are local questions within a Part XIV proceeding, not independent grants of power after repeal.
+## Sources
 
-First reading, not full regulations. The payment rules distinguish basis, unit, financial consequences and valuation routes, not complete arithmetic, indexing or conversions. Prescribed categories, proof sufficiency, some qualifications and technical details, historical modes of administration and external appeals remain open or textual. No independent modern authority inferred from oil language. 14 contracts passed draft_check. Removing quarry identity fails wrongQuarry and omitting destination fails destination. Preamble and all schedules have distinct reader keys.
+Current text only. [Pinned revision](https://he.wikisource.org/w/index.php?oldid=3039484), CC BY-SA 4.0. [Official text](https://fs.knesset.gov.il/25/law/25_lsr_14270421.pdf), [print archive](https://olaw.org.il/laws/law-3571.pdf). SH 3571 pp. 948 and 985: §23 repeals Part XIV, §28 sets commencement and postponement. Enacted 2026-07-17, published 2026-07-27.
+
+Earlier versions are not reconstructed: [1933](https://fs.knesset.gov.il/0/law/0_lsr_563467.PDF) (LawTypeID 6002, LawID 2001801), [1934](https://fs.knesset.gov.il/0/law/0_lsr_560895.PDF) (2068756), [1938](https://fs.knesset.gov.il/0/law/0_lsr_561311.PDF) (2002179), [1940](https://fs.knesset.gov.il/0/law/0_lsr_561560.PDF) (2069207).
+
+Omitted forms in schedules 1 and 4 were restored by OCR from the 1933 file, PDF pp. 50–60 and 81. Layout, punctuation and signatures need facsimile collation. Form ח repeats the lessor in the signature block. 1938 PDF p. 10, §§38–39, excludes oil and repeals only Forms ד and ט. Form טו stays, with no independent oil entitlement. Schedule III A is linked under s. 104(4).
+
+## How to supply records
+
+* Each permit, licence, lease or water right is one item with its kind, grantor, holder, day, land and mineral. Transfers, renewals, terminations and registration are separate dated events.
+* Record appointments and their ends. Authority is tested on the day of the act.
+* Areas are in dunams, pit depth in centimetres, wall and post sizes in inches. An unrecorded area gives no entitlement. An unmeasured pit stays open.
+* A distance not recorded means no protected site nearby. Unrecorded acts and filings did not happen. Evaluations such as good faith or a suitable applicant stay open until supplied.
+* Demands, defects, debts, notices, orders and sanction proceedings are items, so performance counts only for the same item.
+* The rules are split into 27 parts. Each record names the part it loads.
+
+## Reading by section
+
+* **1–12.** Whether a grant was allowed, whether it is in force, and whether an act was lawful are separate questions. An instrument needs an authorised grantor, a running term and registration. A person in Government service acquires nothing.
+* **13–38.** Quotas, digging depth, priority and appeals run on exact last days.
+* **39–67.** Discovery priority, grant routes, mulk and waqf land, reports, debts, forfeiture and removal of installations. Repealed oil routes (30–32, 51–52) are cited as repealed. Oil under other law is an open external finding.
+* **68–107.** Safety defects, accidents, water, registry, offences, the supervisor's jurisdiction, dealers, old claims and arbitration. Pound fines keep their stated sums. Conversion is external.
+* **108–120א.** Quarry licences, own use, deliveries, corporate officers, vehicles, stop orders, restoration and the Fund. Fines are counted in halves of the Penal Law sums.
+* **121–146.** In force before 27 January 2028, or a later day in an approved order, at most one year on. A violation is judged on its own day.
+* **Schedules.** Numerical safety limits are computed. Qualitative regulations use two open findings: whether the rule applies and whether it was met. Fees and rents are April 1998 base sums. Indexing is external. Royalties are computed per unit from recorded prices and expenses.
+
+## Questions for review
+
+1. **8(1)(ז).** Gal applied for a lease and has not been refused. Dan, who applied later, receives a licence for the same land. Is Dan blocked although Gal may never get the lease? The draft blocks everyone except the applicant until refusal or withdrawal. See `land.facts`.
+2. **65(3) and 96(1).** A lessee leaves a pump for more than three months. Is it sold with the proceeds kept for the lessee, or confiscated? The draft keeps both results. `ending.facts` shows both.
+3. **86(1).** A permit is not filed for registration within the month. Was it valid during the first month? The draft says yes, and void afterwards. See the unregistered permit in `instruments.facts`.
+4. **62(4).** The gazette announces forfeiture but no ground is recorded. Is the lease over? The draft treats the notice as conclusive. See `ending.facts`.
+5. **133(ג).** A notice is served on 1 March and nobody answers. Does it become a demand during day 30 or on the next day? The draft uses day 30. See `sanctions.facts`.
