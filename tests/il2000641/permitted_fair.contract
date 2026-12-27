@@ -1,0 +1,4 @@
+define case1()
+  under "שימוש הוגן שעוד לא הוכרע" if across some record (הפרה(@רון,@ביקורת,@דנה)) and across some record (not (הפרה(@רון,@ביקורת,@דנה)))
+define case2()
+  under "שימוש הוגן שעוד לא הוכרע (2)" if הפרה(@רון,@ביקורת,@דנה) or השימוש_הוגן(@ביקורת)

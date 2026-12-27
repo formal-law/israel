@@ -1,0 +1,8 @@
+define case1()
+  under "An examined notice about a candidate goes to the body that named that candidate" if not (חייב_להעביר_לגוף(@ה1,@משטרת_ישראל,@20260107))
+define case2()
+  under "An examined notice about a candidate goes to the body that named that candidate (2)" if חייב_להעביר_לגוף(@ה1,@משטרת_ישראל,@20260108)
+define case3()
+  under "An examined notice about a candidate goes to the body that named that candidate (3)" if not (חייב_להעביר_לגוף(@ה1,@צהל,@20260108))
+define case4()
+  under "An examined notice about a candidate goes to the body that named that candidate (4)" if רשאי_להעביר_לצבא(@מנהלת,@ה1,@20260107)

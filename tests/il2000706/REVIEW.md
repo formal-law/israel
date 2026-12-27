@@ -1,15 +1,35 @@
-# Licensing and reporting
+# Firearms Law, 1949
 
-Expect a welfare report for a former sibling of a patient known to have applied for special authorization and judged dangerous. A different candidate or unexamined notice cannot trigger the mandatory service referral. Keep unknown licensing response unresolved. Contrast health treatment route. Check statutory age, duration and document exceptions.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-https://fs.knesset.gov.il/25/law/25_lsr_7170545.pdf
+## Sources
 
-[Pinned mirror](https://he.wikisource.org/w/index.php?oldid=3104957), CC BY-SA 4.0. Current first reading only.
+[Amendment 26, S.H. 3421, p. 656](https://fs.knesset.gov.il/25/law/25_lsr_7170545.pdf), adopted 4 June and published 5 June 2025. It has no commencement or transition clause. The text is matched to a [pinned mirror](https://he.wikisource.org/w/index.php?oldid=3104957), CC BY-SA 4.0. Both the ordinary and the temporary wording of §§7ט, 13, 14 and 16 are kept. The second schedule keeps the mirror's inconsistent Gregorian year in item 2(א). Earlier wording of the law is not reconstructed.
 
-Gazette pages checked: S.H. 3421 cover and p.656 §§1–2 by Knesset PDF and cached browser extraction. June 4 adoption, June 5 publication 2025. No special effective date or linked correction. Checked the welfare terminology throughout, including §§1 and 12. Matched candidate lines against the mirror before removing secondary notices and table markup. Preserved both conditional and ordinary wording for §§7ט, 13, 14 and 16. The one-year period depends on commencement of first regulations under §7ט(g). No assumption that those regulations have commenced. The replica order has a separate six-month trigger. Schedule two retains the mirror's inconsistent Gregorian citation in item 2(a).
+## How to supply records
 
-Roles share one domain of persons. A notice can cover two people, so both subject and notice remain explicit. Examination and decision refer to that notice. Each welfare receipt links manager, worker, patient, subject and notice. The same subject must be named in the service body's referral. The licensing reply is treated as answering the requested check, subject to review on a negative answer. Health professionals follow the separate known-possession route where §11א(b)(1) applies. The family definition for violent convictions is external. The test uses a small artificial role overlap and explicit negative receipts to keep quantifier enumeration bounded. Other facts remain open.
+Every question names a day. Acts, documents, offices, messages and transfers are complete, dated registers: what is not listed did not happen. A document (`מסמך`) is one licence, special licence, authorization or approval. Give it every classification it has, so an ordinary private licence is both `החזקה` and `נשיאה`. Its last day may come from the regulations or be written in it, and the earlier one ends it. An authorization names the special licence behind it.
 
-One authorization, facility, object or event per relevant instrument, including one license decision per appeal. Holders and officers are indexed to that transaction. The license grant test covers cross-cutting conditions, with route-specific predicates for special powers and instrument limits. Licensing periods, evidence of official appointments and permissions, security procedures, orders, suitability and regulatory criteria require outside evidence. §2 reads the license as required in addition to a government order or approval. §7ה exemptions require the relevant institution. Civilian age checks assume a covered range. Custody clocks start at receipt or the no-prosecution decision. Use whole elapsed days, months or hours, with expiry after the full period. Loss reporting runs from loss and the criminal defense runs from knowledge. Review §14א(b) notice wording, split scope of temporary authorizations and licensing exceptions before reliance. No historical reconstruction.
+Ages come from birth dates. Without a birth date a person has not reached any age, except that age 21 for licensing then depends on an open finding. Spray weight and concentration are numbers, with an open finding used only when nothing was measured. Hours in §15 run from one common starting point in each record. Professional opinions are recorded on the day they were formed. Judgments such as diligence, reasonable safekeeping and the need for an authorization stay open.
 
-16 checks passed. Replacing the named candidate with any candidate in §11א(b)(2)(d) failed other().
+## Reading by section
+
+* §1, §24: the tear-gas exception removes sprays, never a weapon that fires a lethal projectile. The replica order works from the matching day six months after publication.
+* §§2–6: import and inheritance give thirty days, with the day of the event not counted. Inheritance needs lawful possession by the deceased. The buyer's licence and the seller's check are separate.
+* §§9–10ג: an authorization ends with its parent licence and, for plants, ministries and security firms, with employment. Area, place and time limits are tested on the day of carrying.
+* §§11–12: `אסור_לתת` lists each statutory obstacle. `רשאי_לתת` means only that none applies and leaves the discretion of §12(א). A licence issued in spite of an obstacle stands until it is revoked.
+* §11א: each duty has its own addressee. A report to the wrong director does not end it. Learning of a weapon after a first report calls for a further one. The welfare director examines, asks, waits for a positive reply and then reports.
+* §12(ג1): a decision after 45 days remains late.
+* §13ב: a stop order covers the three days after its date, or less if the authority decides.
+* §§14–14ג: permits that lapse include import and inheritance periods, not a visit to a range. The three and eighteen months include their last day.
+* §§16–17: only the penalties printed here are given. Offences in the Penal Law are external.
+* §7ד and §20א are repealed. The labels of the neighbouring rules mention them so that they stay visible.
+* Left out: contents of regulations and standing orders, the forms of notices, fees, commission rates and the definitions borrowed from other laws. The records state their results.
+
+## Questions for review
+
+1. §16(א)(1): a licence expired fourteen months ago. Does the six-month maximum apply only during the first year after expiry, or only to someone who let a year pass? The draft reads it as the first year. `possession.facts`.
+2. §2(א): a factory has government approval but no licence. The draft accepts approval as a route of its own. Another reading requires a licence in both routes. `exemptions.facts`.
+3. §7ט(א), (ג): a person licensed to store a replica keeps it at home. The draft allows the storage but treats holding outside a club as forbidden, since (ג) has no exception for that licence. `replica.facts` shows the holding ban.
+4. §14א(ב): an owner proved title within eighteen months but did not notify the responsible officer. The draft lets the police forfeit. `forfeiture.facts`.
+5. §6(ב): a seller checked a document that later proved wrong. The draft asks only whether the seller was satisfied by the day of delivery. `exemptions.facts`.
