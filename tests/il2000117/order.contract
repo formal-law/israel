@@ -1,0 +1,4 @@
+define case1()
+  under "One approved postponement" if not שם_זכויות_נשים(@2018010300) and שם_זכויות_נשים(@2018040200)
+define case2()
+  under "One approved postponement (2)" if not (דחייה_אפשרית(@ארוך,@2017123000,@20180404) or דחייה_יחידה(@2017123101,@20180403))

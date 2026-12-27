@@ -1,0 +1,8 @@
+define case1()
+  under "A two hundred pupil arts school has a limited set of duties" if אמנות_מצומצמת(@אמנות) and הנפקת_תעודה(@גל,@אמנות)
+define case2()
+  under "A two hundred pupil arts school has a limited set of duties (2)" if not (בחירה_חופשית(@גל,@אמנות) or הקמת_ועדת_ערעורים_ופרסומה(@אמנות))
+define case3()
+  under "A two hundred pupil arts school has a limited set of duties (3)" if חובת_תקנון_עונשים_וועדת_משמעת_ופרסום_הרכב(@אמנות) and not הרחקה_אסורה(@גל,@אמנות,@הרחקה)
+define case4()
+  under "A two hundred pupil arts school has a limited set of duties (4)" if not (חובת_אפשור_אירועים(@אמנות,@20260521))

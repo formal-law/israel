@@ -1,0 +1,4 @@
+define case1()
+  under "The forty five day period, committee approval and the percentage cap" if not בירור_הסתייגות(@דן,@2024021599) and ניתן_למנות_עמית(@דן,@75,@2024021600) and not ניתן_למנות_עמית(@דן,@75,@2024021601)
+define case2()
+  under "The forty five day period, committee approval and the percentage cap (2)" if not בירור_הסתייגות(@גל,@2024021600) and בירור_הסתייגות(@גל,@2024021601)

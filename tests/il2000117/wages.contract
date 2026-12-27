@@ -1,0 +1,6 @@
+define case1()
+  under "Statutory late compensation is excluded" if רשם_בתביעה(@ראשון,@50000,@2024010100) and not רשם_בתביעה(@שני,@50001,@2024010100) and not סכום_לחישוב(@ראשון,@50300)
+define case2()
+  under "Statutory late compensation is excluded (2)" if רשם_בתביעה(@שני,@50001,@2024010200) and להעביר_לרשם(@שני,@הגדלה,@2024010200) and not להעביר_לרשם(@שני,@הגדלה,@2024010201)
+define case3()
+  under "Statutory late compensation is excluded (3)" if not (רשם_בתביעה(@קצבה,@50000,@2024010100))
