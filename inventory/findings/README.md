@@ -1,9 +1,12 @@
-# Findings waiting for repair
+# Findings waiting for review or repair
 
-Each file lists points where a second model, reading a law beside its rules, found that the rules say something else than the text.
-Every author test of these laws passes. The reports come from language models of the same provider as the authors, the replacement
-lines were never compiled, and no lawyer has checked them.
+Each file lists suspected differences between a law and its rules. Readers from the same model provider as
+the authors compared them even when the author tests passed. The original suggestions were uncompiled.
+Some remaining points have since been tested and left open because the reading is disputed. Check the
+title’s `REVIEW.md` and controls for that evidence. No lawyer has checked these findings.
 
-To repair a law, check each point against `text.he.txt`, apply it, add a situation that failed before, and run the usual checks.
-Remove a point from the file when it is repaired or rejected, and note a rejected one in the law's `REVIEW.md` if others may raise it
-again. Delete the file when it is empty.
+For each point, compare the text and amendments with each affected edition and try to reproduce the issue
+on the current draft. For a repair, keep a case that distinguishes the two readings, test a neighbouring
+case and run the usual checks. Record contested assumptions and rejected points that may recur in the
+title’s `REVIEW.md`. Leave unresolved points here. Remove each resolved or rejected point and delete the
+file once it has no open points.

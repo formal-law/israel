@@ -158,6 +158,7 @@ including where they differ from a provisional recommendation. These are languag
 | Repeated breaches, amounts above a ceiling and late performance | [Crossing a limit and performing late](questions/crossing.md) |
 | “Or” read as “and”, the reach of a qualifier and broken references | [Lists, qualifiers and references](questions/wording.md) |
 | Early commencement, lapsed emergencies and earlier approvals | [Earlier events under a new or lapsing law](questions/carryover.md) |
+| Timing and separate effects of a single event | [Which consequence follows?](questions/separateeffects.md) |
 
 ## Three comparisons with the preceding rules
 
