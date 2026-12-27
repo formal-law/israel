@@ -61,7 +61,12 @@ const terms = {
       שילם_היטל:payment('היטל')
     }}}
   },
-  il2000111:{
+  // The frozen Health Insurance example retains the prefixed person sort
+  // and the corresponding local names. Its edition ID matches the live book.
+  il2000111:relations=>relations.some(r=>r.roles.some(([,sort])=>sort==='מבאדם'))?{
+    namespace:segments('מביס משינ ממימ מחלצ מניה משקד מתלו ממעב מנויר מתזונ'),
+    sorts:{מבאדם:'אדם',מבאירוע:'אירוע',מבגוף:'גוף',מבסכום:'סכום',מבמועד:'מועד'}
+  }:{
     namespace:segments('מנויר מתזונ'),
     sorts:{מבמועד:'מועד'}
   },
@@ -218,7 +223,7 @@ const terms = {
 
 // An entry scoped to a book can replace a shared lexical entry. A new
 // clause can never enter through this layer.
-export function vocabularyFor(id,edition,{sharedOnly=false}={}){
+export function vocabularyFor({id,edition,relations},{sharedOnly=false}={}){
   const layers=[['shared',hebrewTerms],['shared',common]];
   if(sharedOnly)return composeVocabulary(...layers);
   const book=Object.hasOwn(assertions.books,id)&&assertions.books[id];
@@ -227,7 +232,8 @@ export function vocabularyFor(id,edition,{sharedOnly=false}={}){
     layers.push(['register',statements('מקרה',assertions.common,contexts)],
       ['book',statements('מקרה',book.forms,contexts)]);
   }
-  const local=Object.hasOwn(terms,id)?terms[id]:{};
+  const entry=Object.hasOwn(terms,id)?terms[id]:{};
+  const local=typeof entry==='function'?entry(relations):entry;
   if(local.namespace)layers.push(['book',{qualify:(text,section)=>text+' (סעיף '+section+')'}]);
   return composeVocabulary(...layers,['book',local]);
 }

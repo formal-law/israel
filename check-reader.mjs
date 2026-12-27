@@ -176,7 +176,7 @@ for(const book of index.books)for(const edition of book.editions){
   if(joins.some(j=>j.left.inline||j.right.inline)){
     const review=reviewRoles(doc,()=> '#');
     const explicit=printer(words,undefined,review.binder);
-    const lex=lexicon(doc,vocabularyFor(doc.id,doc.edition),()=>keysReview);
+    const lex=lexicon(doc,vocabularyFor(doc),()=>keysReview);
     const rendered=new Map();
     for(const j of joins){
       const rule=names.get(j.relation);
@@ -204,7 +204,7 @@ for(const book of index.books)for(const edition of book.editions){
     joinPairs+=joins.length;
     jointKeys+=joins.filter(j=>j.common).length;
   }
-  const chosenTerms=vocabularyFor(doc.id,doc.edition);
+  const chosenTerms=vocabularyFor(doc);
   const lex=lexicon(doc,chosenTerms,()=>keysReview);
   const automatic=lexicon(doc);
   const displayed=new Map();
@@ -239,7 +239,7 @@ for(const book of index.books)for(const edition of book.editions){
     const contexts=terms.versions[doc.edition];
     assert(contexts);
     statementEditions++;
-    const unpinned=lexicon(doc,vocabularyFor(book.id,'unlisted'));
+    const unpinned=lexicon(doc,vocabularyFor({...doc,edition:'unlisted'}));
     for(const [id,r] of names){
       assert.equal(unpinned.statement(id),null);
       const expected=r.roles.length===1&&r.roles[0][1]==='מקרה'&&

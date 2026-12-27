@@ -97,7 +97,7 @@ function plannedRule(r,p){
 function vocabulary(data){
   const style=$('style').value;
   const words=style==='reading'||style==='shared'?
-    vocabularyFor(data.id,data.edition,{sharedOnly:style==='shared'}):undefined;
+    vocabularyFor(data,{sharedOnly:style==='shared'}):undefined;
   return lexicon(data,words,()=>roles.keys);
 }
 function toggle(closed){
