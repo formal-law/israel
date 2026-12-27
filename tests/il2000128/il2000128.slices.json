@@ -35,12 +35,12 @@
     "ops-deps.law": "4813b226496fe78f33b813e790ca297d245fdd6654310dfa984c01e163c27dab",
     "ops.cases.law": "058edeb4b7de9eadac914aa10f7a803b3c6041a3bc2cdad3c2d537f594f97df9",
     "ops.contract": "907b03491869a352dd8fd447cb242da04e14667dc216d8197661ad7300c26168",
-    "ops.law": "612262b693583d7b33ba330f93a33e94b2d2608d5aa79024c6f861e87832a462",
+    "ops.law": "9cd9882bf291e2a7ca5f73d61a22fc0578a186850266d409b5bdefb40422c969",
     "pay-deps.law": "e08716866344b0a5c6b45f1d22df153d7c14ddc213497c3ca11dc6c8074bed9e",
     "pay.cases.law": "25dc2ed3452a4ceaeada1c3ec6c7634dc6fec59cf18736d0485f97419523784c",
     "pay.contract": "4a7482e6c18a8408e3d4fb8fc20895cbe8a22a4b8c01c7aebb306328b5335267",
     "pay.law": "be0fde324afd778dba48be92734a4458138200bf68f07d9910868e9ac7cf59ba",
-    "penalties-deps.law": "f4201b153a97faea3b0045e334e499a9e0b6023fb646479ea18a07ea1dd5cc3d",
+    "penalties-deps.law": "7168f485b27edfd73f08774b8df4813b52250a4566aeea3bf3dfc93a4613a916",
     "penalties.cases.law": "728a6498dc21bed9881d272ce37e293f98349ae5d5d7509ef757ed8e73b70335",
     "penalties.contract": "33db49f003406b963e5ea035ee44c61e69686ee77833e9139fe26ed9dd08b4bf",
     "penalties.law": "374c582c2972363daae8225e5bb6833c1653688f6456867a206f03bad16a04f6",
@@ -69,6 +69,6 @@
     "status.contract": "1b3c6a8b214d5669edb619a0cbfd3d4d6b8f06eda1c60e22d2bb441bca4c7179",
     "status.law": "54aebc1ac2c891e1eb23c152b38daaa094390b38d2b4d0a5354c23c875e48550"
   },
-  "rules": "3fd03e25bc06fa85e0f1a3e5d9ab3f908ec87224b849fff81fb7042aaace2fdc",
+  "rules": "088c38cb2905cc642343e3c6ced33dcfaae6799bacf9be72b7a57b104330fc71",
   "spec": "dbd9a21291e27113cdd6c67da7cfa6d2aaeda00537ae3fad257a0d61fbdffacf"
 }

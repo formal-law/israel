@@ -28,7 +28,7 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 * 9: the deputy has the governor's powers while the governor is incapacitated or none serves.
 * 18, 22, 25, 34, 57D: quorum, majority and the chair's second vote are computed. Remote meetings need their three conditions.
 * 19: the rate decision itself cannot be postponed. Its essential reasons, a discussion summary and decisions on other tools can.
-* 36–39: each kind of operation has its own condition. The regulator is asked before the financial body.
+* 36–39: each kind of operation has its own condition. The regulator is asked before the financial body. Asking it needs an order under 39(a) or the need to understand a material process or deal under 39(d).
 * 37A: a temporary stay in proceedings opened before 1 February 2026 is left to the earlier law.
 * 48(e): the cut-off, publication of the law on 24 March 2010, is not in the text. The footer of SH 2237 p. 452 confirms it.
 * 51: a minister's order lasts fourteen days unless the government approves it in time. All orders last six months unless extended.
