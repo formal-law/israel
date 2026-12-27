@@ -1,0 +1,8 @@
+define case1()
+  under "3 duplicate filed on the eve of the original anniversary" if not נותר_להגיש(@קליטה,@20250529) and not חידוש(@ראשון,@20250529) and חידוש(@ראשון,@20250530)
+define case2()
+  under "3 duplicate on the day itself" if not נותר_להגיש(@תחילה,@20250530) and חידוש(@שני,@20250530) and not חידוש(@שני,@20250531)
+define case3()
+  under "3 copy arrives a day late" if not נותר_להגיש(@מונה,@20250531) and נותר_להגיש(@במסירה,@20250531) and נותר_להגיש(@במסירה,@20250601)
+define case4()
+  under "3 no retroactive default" if not נותר_להגיש(@שישי,@20250530) and not הפרה(@שישי,@20250531) and not הפרה(@במסירה,@20250531)

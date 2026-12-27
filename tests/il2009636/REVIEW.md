@@ -14,6 +14,8 @@ A covered incumbent starts on 1 April 2017. Other appointments and exits start t
 
 ## Questions for review
 
+§§3(c),(e),19. An original filed on 30 May 2019 qualifies on appointment on 28 May 2025. A copy delivered on 31 May still suffices for appointment because eligibility looks to the trigger. Its six years have run out. The draft requires a current filing immediately on receipt, without a retrospective breach. A stricter reading could leave the appointment filing outstanding instead. See `anniversary.facts` for receipt on the eve, anniversary and following day. This point concerns the express time limit on copies.
+
 §§3(c),19. A qualifying four-year-old declaration copied into a new post leaves two years until periodic filing. Resetting from the copy would allow six more years, contrary to the express limit. A separate question is whether a voluntary update resets the clock. The draft does not reset it. Add an accepted update to the transfer in `copy.facts` to test another reading. This issue follows the statute's copy rule.
 
 §§4,21. An incumbent received an appointment notice years before commencement. The draft requires a commencement notice because the officer is deemed appointed then. A narrower reading confines the fiction to the first declaration deadline. See the incumbent in `clock.facts`. Comparable appointment fictions may arise elsewhere.
