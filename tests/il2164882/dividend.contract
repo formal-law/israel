@@ -1,0 +1,8 @@
+define case1()
+  under "A dividend carries the share that accumulated exempt income has in the profits" if החלק_מתקופת_הפטור_מגיע_ל(@אחרי,@20220101,@4) and not החלק_מתקופת_הפטור_מגיע_ל(@אחרי,@20220101,@10)
+define case2()
+  under "A dividend carries the share that accumulated exempt income has in the profits (2)" if not (החלק_מתקופת_הפטור_מגיע_ל(@לפני,@20220101,@3))
+define case3()
+  under "The share never exceeds the dividend, and missing profits are reported" if החלק_מתקופת_הפטור_מגיע_ל(@צבורה_גדולה,@20220101,@10) and not החלק_מתקופת_הפטור_מגיע_ל(@צבורה_גדולה,@20220101,@11)
+define case4()
+  under "The share never exceeds the dividend, and missing profits are reported (2)" if חסר_סכום_לייחוס(@בלי_רווחים) and not החלק_מתקופת_הפטור_מגיע_ל(@בלי_רווחים,@20220101,@3)

@@ -1,0 +1,22 @@
+# Written by tools/cases.py from commencement.facts. Change that file.
+סוג אדם = אין
+סוג אחוז = 0
+סוג בקשה = אין
+סוג דיבידנד = אין
+סוג הסכם = אין
+סוג חברה = אין
+סוג חודש_גמלה = 0
+סוג ימי_נכות = 0
+סוג מסמך = אין
+סוג מקום = אין
+סוג צו_נגישות = אין
+סוג קביעה = אין
+סוג שקל = 0
+סוג תאריך = 20201231, 20210101, 20210630, 20210701, 20210706, 20210707, 20211114, 20211115, 20211231, 20220101, 20220331, 20220401, 20221231, 20230101, 20241231, 20250101
+סוג תשלום = אין
+
+# The law starts on January 1, 2022 unless it says otherwise
+
+# Amendment 218 ends with March 2022, and the other temporary provisions with 2022
+
+# The settlement law covers purchases from 2021 to 2024, and only its monthly payment continues
