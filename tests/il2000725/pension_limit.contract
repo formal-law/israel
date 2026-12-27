@@ -1,0 +1,2 @@
+define case1()
+  under "The pension limit and the start of the plateau meet at 4,260" if ממוצעת(@נועם,@2026,@4260) and מענק_לחודש(@נועם,@2026,@3914100)

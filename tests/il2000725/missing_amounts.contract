@@ -1,0 +1,8 @@
+define case1()
+  under "A missing amount gives a warning and not a full grant" if ממוצעת(@שיר,@2026,@5000) and ממוצעת(@אלון,@2026,@6680)
+define case2()
+  under "A missing amount gives a warning and not a full grant (2)" if not (מענק_לחודש(@שיר,@2026,@3900000))
+define case3()
+  under "A missing amount gives a warning and not a full grant (3)" if חסר_ערך_ביניים(@שיר,@2026)
+define case4()
+  under "A missing amount gives a warning and not a full grant (4)" if חסר_ערך_ביניים(@אלון,@2026)

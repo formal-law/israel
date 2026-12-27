@@ -15,16 +15,17 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 - Record births as dates and compute ages from them. Record annual income by kind in whole shekels, and each month by the kind of period.
 - Record in `חל_עדכון` which indexing day governs the tax year. The amounts here are those of 1 January 2026. Another day gives no amount.
 - Grant amounts are in ten-thousandths of a shekel, without rounding: 3300000 is 330 shekels.
-- Every intermediate amount (monthly average, basic grant, excess income) must appear in the record or in a question. If one is absent or fractional, the later amounts are not found. That is not a finding of no entitlement. `חסר_ערך_ביניים` warns of the common cases.
-- With an adjusted minimum wage no amount is computed. Only the adjusted threshold is available.
+- The worker's monthly average must be a whole number of shekels, and every amount the calculation uses (basic grant, toddler grant, excess, grant after the reduction, yearly sum) must appear in the record or in a question. `חסר_ערך_ביניים` is true when one of them is missing, also for the spouse. A missing amount never counts as zero: the grant that depends on it is not given, and the answer "no" is then not a finding of no entitlement.
+- The spouse's average need not be whole when household income is within the ceiling. The spouse's yearly total is compared with the ceiling times the months. A positive excess must be whole and listed, otherwise the warning is given.
+- With an adjusted minimum wage no yearly amount is computed and the warning is given. Only the adjusted threshold is available.
 - Closed facts are treated as false when absent. Falsity of a claim and fraud are open.
 
 ## Reading by section
 
 - 1–2, 6ב, 6ה: status, months, averages and five grant tracks. 4, 6ב(ב), 6ה(ב): additional income.
-- 5, 6ב1(ב), 6ה(ג): household excess. 6א: 150% for parents. 6ב1–6ב2: toddlers.
+- 5, 6ב1(ב), 6ה(ג): household excess. `spouse_fraction.facts` has two spouses on either side of the ceiling, `missing_amounts.facts` the missing amounts. 6א: 150% for parents. 6ב1–6ב2: toddlers.
 - 3, 7, 17–17א: exclusions, claim and reports.
-- 9–14: decision, objection, payment dates, overpayment and shortfall.
+- 9–14: decision, objection, payment dates, overpayment and shortfall. The debt follows from the two amounts, and their difference need not be listed.
 - 15–16: false claims, protection, heirs. 6ג and 26–27: early years.
 
 ## Questions for review
@@ -34,3 +35,7 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 3. **Section 8.** Income of 2025 is claimed in 2026 after the January update. Which amounts apply? The draft asks for the governing update. All amount records state it for 2026.
 4. **Section 6ה(א).** A woman of 61 also has a toddler grant through a spouse's reduction. Are the two totals compared after each spouse reduction? The draft compares them after reduction. `older_woman.facts` shows the comparison without a spouse.
 5. **Section 10(ב).** The director asks for documents and receives them 80 days after the objection. Do 90 new days run? The draft says yes. `decision.facts` shows the period without documents.
+
+## Blind sample
+
+A fresh model from the same provider read the enacted text and the rules without the tests or these notes. It wrote 15 runnable records with 37 questions, and none was rejected. Its second round of situations was chosen after it had seen the rules, so that part is not blind. Four answers differed before the repair and none after it, with its records replayed unchanged. The serious fault: when the spouse's monthly average was not a whole shekel, or the excess was not in the record, the reduction counted as zero, the full grant was given and no warning appeared. The grant is now withheld unless the reduction is known. Household income within the ceiling is recognised from yearly totals. The warning covers every amount the result uses. The check of the other sums found three more silent gaps, now repaired: a missing toddler amount, a comparison of the two tracks of section 6ה with one of them missing, and an overpayment whose difference was not listed. A worker with exactly 4,260 of earnings and 1,420 of additional income had no amount and now has one (`pension_limit.facts`). No lawyer reviewed it.
