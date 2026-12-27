@@ -42,7 +42,7 @@ from tempfile import TemporaryDirectory
 
 import case_slices
 from history import BOOK, require
-from test import LAW, LEXICON, latest
+from test import LAW, LEXICON, drafted, latest, redirect
 
 DAY, YEAR, NUMBER, CALENDAR = "תאריך", "שנה", "מספר_יום", "מספרו_בלוח"
 OPEN = "across some record ({0}) and across some record (not ({0}))"
@@ -193,6 +193,15 @@ def run(name, path, laws):
     return lines + [f"{path.name}: {wrong} of {len(settled)} unexpected; {size}"], wrong > 0
 
 
+def ground(path, laws):
+    """The questions reach only some of the rules. tools/test.py grounds them all, and may meet a limit or an empty type."""
+    with TemporaryDirectory() as folder:
+        book = redirect(path.with_suffix(".parts"), folder, lambda rules: drafted(rules, laws))
+        check = subprocess.run([LAW, "check", book], capture_output=True, encoding="utf-8", timeout=600)
+        message = (check.stdout + check.stderr).strip().replace(f"{folder}/", "")
+        return [f"{path.name}: tools/test.py will fail: {message}"] if check.returncode else []
+
+
 def main():
     if len(sys.argv) < 3:
         sys.exit(__doc__)
@@ -201,7 +210,9 @@ def main():
 
     def one(path):
         try:
-            return run(sys.argv[1], path, laws)
+            lines, wrong = run(sys.argv[1], path, laws)
+            more = ground(path, laws)
+            return lines + more, wrong or bool(more)
         except (OSError, ValueError, subprocess.TimeoutExpired) as error:
             return [f"{path.name}: {error}"], True
 
