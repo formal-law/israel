@@ -1,0 +1,6 @@
+define case1()
+  under "The treating doctor owes a report to the right doctor and a separate notice to the flyer" if נותר_לדווח_על_מטופל(@ד_בר,@דן,@20240412) and not נותר_לדווח_על_מטופל(@ד_בר,@דן,@20240415)
+define case2()
+  under "The treating doctor owes a report to the right doctor and a separate notice to the flyer (2)" if נותר_ליידע_מטופל(@ד_בר,@דן,@20240411) and not נותר_ליידע_מטופל(@ד_בר,@דן,@20240412)
+define case3()
+  under "The treating doctor owes a report to the right doctor and a separate notice to the flyer (3)" if not (נותר_לדווח_על_מטופל(@ד_בר,@דן,@20240401))

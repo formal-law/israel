@@ -1,0 +1,6 @@
+define case1()
+  under "A charge notice bars an indictment unless new facts justify it" if כתב_אישום_אסור(@ה1,@20240501) and not כתב_אישום_אסור(@ה2,@20240501)
+define case2()
+  under "A charge notice bars an indictment unless new facts justify it (2)" if חובת_החזר_וריבית(@ה2,@20240501) and not חובת_החזר_וריבית(@ה2,@20240301) and אחריות_פלילית_נשמרת(@ה2)
+define case3()
+  under "A charge notice bars an indictment unless new facts justify it (3)" if חסום_הליך_עיצום(@ה2,@20240501) and not חסום_הליך_עיצום(@ה1,@20240501)

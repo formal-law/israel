@@ -1,0 +1,4 @@
+define case1()
+  under "A temporary order lasts two weeks and three months if approved and printed in time" if הוראת_שעה_בתוקף(@ה2,@20240115) and not הוראת_שעה_בתוקף(@ה2,@20240116)
+define case2()
+  under "A temporary order lasts two weeks and three months if approved and printed in time (2)" if הוראת_שעה_בתוקף(@ה1,@20240116) and הוראת_שעה_בתוקף(@ה1,@20240401) and not הוראת_שעה_בתוקף(@ה1,@20240402)

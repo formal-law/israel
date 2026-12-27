@@ -1,0 +1,4 @@
+define case1()
+  under "The doctor who decided fixes the review route and the panel needs three distinct listed members" if רשאי_להשיג_לפני_רופא_הרשות(@דן,@ה1) and not רשאי_לערור_לוועדה_הרפואית(@דן,@ה1) and רשאי_לערור_לוועדה_הרפואית(@דן,@ה2)
+define case2()
+  under "The doctor who decided fixes the review route and the panel needs three distinct listed members (2)" if מותב_רפואי_כדין(@ערר1,@20240601) and not מותב_רפואי_כדין(@ערר2,@20240601)

@@ -1,0 +1,2 @@
+define case1()
+  under "A certificate serves through its last day" if not מילא_תפקיד_בלא_כשירות_רפואית(@רות,@קברניט,@פ3,@20240601) and מילא_תפקיד_בלא_כשירות_רפואית(@רות,@קברניט,@פ4,@20240602)

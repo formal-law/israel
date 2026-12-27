@@ -1,0 +1,6 @@
+define case1()
+  under "The hearing after an immediate suspension is due by the thirtieth day and a late one stays late" if אמצעי_כדין(@ה1,@התליה,@ר1,@20240501)
+define case2()
+  under "The hearing after an immediate suspension is due by the thirtieth day and a late one stays late (2)" if נותרה_חובת_שמיעה(@ה1,@ר1,@20240501) and not נותרה_חובת_שמיעה(@ה1,@ר1,@20240531)
+define case3()
+  under "The hearing after an immediate suspension is due by the thirtieth day and a late one stays late (3)" if איחר_בשמיעה(@ה2,@ר2,@20240601) and not איחר_בשמיעה(@ה1,@ר1,@20240601) and not איחר_בשמיעה(@ה2,@ר2,@20240531)

@@ -1,0 +1,6 @@
+define case1()
+  under "Payment within thirty days of the demand avoids interest and a stay needs consent or an order" if not בפיגור_ריבית(@ה1,@20240501) and בפיגור_ריבית(@ה1,@20240502)
+define case2()
+  under "Payment within thirty days of the demand avoids interest and a stay needs consent or an order (2)" if ערעור_עיצום_במועד(@ה1) and not ערעור_עיצום_במועד(@ה2)
+define case3()
+  under "Payment within thirty days of the demand avoids interest and a stay needs consent or an order (3)" if הפחתה_אסורה(@ה2) and not הפחתה_אסורה(@ה1)

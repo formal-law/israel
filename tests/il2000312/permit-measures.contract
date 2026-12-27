@@ -1,0 +1,6 @@
+define case1()
+  under "A conviction ground cannot be delegated and other grounds can" if אמצעי_כדין(@ה2,@ביטול,@ר1,@20240501) and not אמצעי_כדין(@ה1,@ביטול,@ר1,@20240501)
+define case2()
+  under "A conviction ground cannot be delegated and other grounds can (2)" if אמצעי_כדין(@ה3,@ביטול,@ר2,@20240501)
+define case3()
+  under "Written notice is owed to the holder until given" if נותר_להודיע_על_החלטה(@ה3,@רות,@20240501) and not נותר_להודיע_על_החלטה(@ה3,@רות,@20240601)

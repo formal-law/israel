@@ -1,0 +1,6 @@
+define case1()
+  under "A foreign aircraft lacking a noise certificate is in breach and a commercial licence is asked only of a commercial flight" if הפעיל_כלי_זר_שלא_כדין(@דן,@ט1,@תעודת_רעש_זרה,@חסר_או_פג) and not הפעיל_כלי_זר_שלא_כדין(@דן,@ט1,@רישיון_הפעלה_ומפרטים,@חסר_או_פג) and הפעיל_כלי_זר_שלא_כדין(@דן,@ט2,@רישיון_הפעלה_ומפרטים,@אין_עמידה_בתנאי)
+define case2()
+  under "Where a binding standard exists it displaces the listed sections and an unlisted section still applies" if דין_לכלי_זר(@ט1,@עניין_שבסעיפים_שנדחו,@אמנה_ונספחיה) and not דין_לכלי_זר(@ט1,@עניין_שבסעיפים_שנדחו,@חוק_הטיס) and דין_לכלי_זר(@ט1,@עניין_שאינו_מנוי,@חוק_הטיס)
+define case3()
+  under "An army invited state aircraft needs the air force commander" if not הפעיל_כלי_מדינה_בלא_אישור(@דן,@ט3) and הפעיל_כלי_מדינה_בלא_אישור(@דן,@ט4)

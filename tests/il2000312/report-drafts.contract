@@ -1,0 +1,8 @@
+define case1()
+  under "The draft goes to each person who may be found to have contributed, in the scope the case requires" if נותר_למסור_טיוטה(@א1,@דן,@טיוטה_מלאה,@20240502) and not נותר_למסור_טיוטה(@א1,@רות,@טיוטה_מלאה,@20240502)
+define case2()
+  under "The draft goes to each person who may be found to have contributed, in the scope the case requires (2)" if not (נותר_למסור_טיוטה(@א1,@רות,@טיוטה_מלאה,@20240701) or נותר_למסור_טיוטה(@א1,@דן,@חלק_עובדתי,@20240701))
+define case3()
+  under "State comments count through the sixtieth day after the transfer to that state" if חייב_לצרף_הערות(@א1,@יוון) and not חייב_לצרף_הערות(@א1,@איטליה)
+define case4()
+  under "State comments count through the sixtieth day after the transfer to that state (2)" if רשאי_לגבש_בלי_הערות(@א1,@איטליה,@20240701) and not רשאי_לגבש_בלי_הערות(@א1,@יוון,@20240701)

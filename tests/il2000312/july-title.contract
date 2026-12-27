@@ -1,0 +1,6 @@
+define case1()
+  under "The July edition shortens the title of the saved communications law from 28 July 2028" if חובה_אחרת_נשמרת(@נשר,@חוק_התקשורת,@פ1)
+define case2()
+  under "The July edition shortens the title of the saved communications law from 28 July 2028 (2)" if השם_בסעיף_171(@בזק_ושידורים,@20280727) and not השם_בסעיף_171(@בזק_בלבד,@20280727)
+define case3()
+  under "The July edition shortens the title of the saved communications law from 28 July 2028 (3)" if השם_בסעיף_171(@בזק_בלבד,@20280728) and not השם_בסעיף_171(@בזק_ושידורים,@20280728)

@@ -1,0 +1,8 @@
+define case1()
+  under "A foreign licence of the same kind may not be used in Israel while the local one is suspended" if שימוש_אסור_ברישיון_זר(@גל,@ז1,@פ1,@20240501) and not שימוש_אסור_ברישיון_זר(@גל,@ז1,@פ2,@20240501) and not שימוש_אסור_ברישיון_זר(@גל,@ז2,@פ1,@20240501)
+define case2()
+  under "Posing as a licence holder is prohibited unless the licence is valid that day" if התחזה_לבעל_רישיון(@גל,@רישיון_עובד_טיס,@פ3,@20240501) and not התחזה_לבעל_רישיון(@גל,@רישיון_עובד_טיס,@פ4,@20230101)
+define case3()
+  under "Conviction is no ground against a type certificate and is one against a production licence" if עילה_חלה_על_סוג(@הרשעה,@רישיון_ייצור) and not עילה_חלה_על_סוג(@הרשעה,@תעודת_סוג) and not עילה_חלה_על_סוג(@הפרת_דין_טיס_אחר,@רישיון_ייצור)
+define case4()
+  under "Conviction is no ground against a type certificate and is one against a production licence (2)" if חובה_ניתנת_להטלה(@תיעוד_פעולות,@רישיון_עובד_טיס) and not חובה_ניתנת_להטלה(@ספרות_מקצועית,@רישיון_עובד_טיס) and not חובה_ניתנת_להטלה(@דיווח_למנהל,@אישור_מיתקן_עזר)

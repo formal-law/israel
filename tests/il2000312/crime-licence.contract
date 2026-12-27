@@ -1,0 +1,4 @@
+define case1()
+  under "A repair shop outside its conditions is not the unlicensed offence" if עבר_עבירה(@גל,@בלא_רישיון_ב_1) and not עבר_עבירה(@נשר,@בלא_רישיון_ב_1)
+define case2()
+  under "Passing information to the investigator is no offence" if not עבר_עבירה(@דן,@השפעה_על_חוקר_ד_1) and עבר_עבירה(@גל,@השפעה_על_חוקר_ד_1)

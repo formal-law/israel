@@ -1,0 +1,3 @@
+book il2000312.units/base.law lexicon ../../../hereby/lexicons/he.txt
+book il2000312.units/control.law lexicon ../../../hereby/lexicons/he.txt
+record control-inspectors.law lexicon ../../../hereby/lexicons/he.txt

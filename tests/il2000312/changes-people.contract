@@ -1,0 +1,6 @@
+define case1()
+  under "An old inspector needs training for new powers and an old appeal panel ends within a year" if not רשאי_להפעיל_סמכות_במעבר(@דן,@מפקח_לפי_10ג,@פ1,@20110413) and רשאי_להפעיל_סמכות_במעבר(@דן,@מפקח_לפי_10ג,@פ1,@20110601) and רשאי_להפעיל_סמכות_במעבר(@דן,@מפקח_לפי_10ג,@פ2,@20110413)
+define case2()
+  under "An old inspector needs training for new powers and an old appeal panel ends within a year (2)" if ממשיך_לכהן(@רות,@ועדת_ערר_לרישוי,@20120413) and not ממשיך_לכהן(@רות,@ועדת_ערר_לרישוי,@20120414)
+define case3()
+  under "The sanctions chapter starts with its first regulations" if not פרק_דחוי_בתוקף(@פרק_י,@20110413) and פרק_דחוי_בתוקף(@פרק_י,@20110601)

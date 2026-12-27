@@ -1,0 +1,6 @@
+define case1()
+  under "No airworthiness certificate costs the full amount and ignoring its terms half" if הפרה(@נשר,@פרט_146_13,@20240101) and הפרה(@נשר,@פרט_147_15,@20240101)
+define case2()
+  under "Each foreign flight defect lands on its own item" if הפרה(@גל,@פרט_147_30ג,@20240102) and הפרה(@גל,@פרט_149_5,@20240102) and not הפרה(@גל,@פרט_147_30ב,@20240102) and not הפרה(@גל,@פרט_147_30ג,@20240101)
+define case3()
+  under "Each foreign flight defect lands on its own item (2)" if not (הפרה(@גל,@פרט_146_13,@20240102) or הפרה(@גל,@פרט_147_16,@20240102) or הפרה(@גל,@פרט_148_4,@20240102))

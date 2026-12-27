@@ -1,0 +1,4 @@
+define case1()
+  under "An exemption reaches only a listed provision and an official may grant only a personal one" if פטור_תקף(@פט1,@ג_ב) and not פטור_תקף(@פט2,@סח) and פטור_תקף(@פט3,@סח) and not פטור_תקף(@פט4,@סעיף_שאינו_מנוי)
+define case2()
+  under "A personal exemption from section 3(b) is not published and an equipment exemption is" if נותר_לפרסם_פטור(@פט3,@אתר_הרשות,@20240101) and not נותר_לפרסם_פטור(@פט1,@אתר_הרשות,@20240101)

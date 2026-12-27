@@ -1,0 +1,6 @@
+define case1()
+  under "Showing the licence to one employer does not serve another" if העסקה_אסורה(@עיט,@דן,@קברניט,@20240301) and not העסקה_אסורה(@נשר,@דן,@קברניט,@20240301)
+define case2()
+  under "A noted mismatch requires approval of the state where the Israeli aircraft is operated" if שימש_בצוות_בלא_אישור_מדינה(@דן,@ט2,@איטליה,@20240501) and not שימש_בצוות_בלא_אישור_מדינה(@דן,@ט1,@יוון,@20240501)
+define case3()
+  under "A noted mismatch requires approval of the state where the Israeli aircraft is operated (2)" if הצבה_אסורה(@נשר,@דן,@ט1,@20240501) and not הצבה_אסורה(@נשר,@דן,@ט0,@20240301)

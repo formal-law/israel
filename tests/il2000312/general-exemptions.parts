@@ -1,0 +1,3 @@
+book il2000312.units/base.law lexicon ../../../hereby/lexicons/he.txt
+book il2000312.units/general.law lexicon ../../../hereby/lexicons/he.txt
+record general-exemptions.law lexicon ../../../hereby/lexicons/he.txt

@@ -1,0 +1,2 @@
+define case1()
+  under "A known change defeats the certificate and an unknown one does not" if not מילא_תפקיד_בלא_כשירות_רפואית(@דן,@קברניט,@פ1,@20240301) and מילא_תפקיד_בלא_כשירות_רפואית(@דן,@קברניט,@פ2,@20240501)

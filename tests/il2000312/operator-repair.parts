@@ -1,0 +1,3 @@
+book il2000312.units/base.law lexicon ../../../hereby/lexicons/he.txt
+book il2000312.units/operator.law lexicon ../../../hereby/lexicons/he.txt
+record operator-repair.law lexicon ../../../hereby/lexicons/he.txt

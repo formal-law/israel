@@ -1,0 +1,6 @@
+define case1()
+  under "A demand for medical information stays due after the last day" if נותר_למסור_מידע_רפואי(@מרפאה,@ד1,@20240430) and not איחר_במסירת_מידע_רפואי(@מרפאה,@ד1,@20240430)
+define case2()
+  under "A demand for medical information stays due after the last day (2)" if איחר_במסירת_מידע_רפואי(@מרפאה,@ד1,@20240505) and not נותר_למסור_מידע_רפואי(@מרפאה,@ד1,@20240505)
+define case3()
+  under "A demand for medical information stays due after the last day (3)" if מסירת_מידע_רפואי_אסורה(@ד_כהן,@מעסיק,@תיק,@20240510)

@@ -1,0 +1,8 @@
+define case1()
+  under "Unlicensed repair costs double and a licensee outside its terms pays the full amount" if הפרה(@גל,@פרט_145א_4,@20240101) and not הפרה(@גל,@פרט_146_6,@20240101) and הפרה(@נשר,@פרט_146_6,@20240101)
+define case2()
+  under "Unlicensed repair costs double and a licensee outside its terms pays the full amount (2)" if שיעור_העיצום(@פרט_145א_4,@200) and שיעור_העיצום(@פרט_146_6,@100) and שיעור_העיצום(@פרט_147_13,@50) and שיעור_העיצום(@פרט_148_3,@25) and שיעור_העיצום(@פרט_149_5,@10)
+define case3()
+  under "A duty set by regulations is a finding and an uninsured operator is a record" if across some record (הפרה(@נשר,@פרט_147_9,@20240101)) and across some record (not (הפרה(@נשר,@פרט_147_9,@20240101)))
+define case4()
+  under "A duty set by regulations is a finding and an uninsured operator is a record (2)" if הפרה(@נשר,@פרט_146_20,@20240101) and not הפרה(@גל,@פרט_146_20,@20240101)

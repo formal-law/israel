@@ -1,0 +1,6 @@
+define case1()
+  under "A repair shop is classed by aircraft mass and the higher class prevails" if הסכום_הבסיסי(@ה1,@100000) and הסכום_הבסיסי(@ה2,@12500) and not הסכום_הבסיסי(@ה2,@5000)
+define case2()
+  under "An instructor who errs outside instruction pays as an ordinary crew licence holder" if הסכום_הבסיסי(@ה3,@1000) and הסכום_הבסיסי(@ה4,@2000)
+define case3()
+  under "Fifteen aircraft move an international carrier to the top amount and a self use charter leaves the class" if הסכום_הבסיסי(@ה5,@100000) and הסכום_הבסיסי(@ה6,@12500)

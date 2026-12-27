@@ -1,0 +1,4 @@
+book il2000312.units/base.law lexicon ../../../hereby/lexicons/he.txt
+book il2000312.units/crime-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000312.units/crime.law lexicon ../../../hereby/lexicons/he.txt
+record crime-flight.law lexicon ../../../hereby/lexicons/he.txt

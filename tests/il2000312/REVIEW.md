@@ -1,128 +1,64 @@
-# Aviation Law, first reading as published through 19 December 2026
+# Aviation Law, 2011
 
-Gazette pages checked: [SH 3572](https://fs.knesset.gov.il/25/law/25_lsr_14308264.pdf) p992 title and 16 July 2026 passage, p1030 §109 and pp1035–1036 §138(a)–(g) rendered from the official PDF. Published 28 July. [Original SH 2296](https://fs.knesset.gov.il/18/law/18_lsr_301172.pdf) pp902–909 §§181–194 rendered and compared with the PDF text for the incorporated amendments. [SH 3583](https://olaw.org.il/laws/law-3583.pdf) p8 §§1–2 rendered separately, outside the snapshot.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-The [pinned consolidation](https://he.wikisource.org/w/index.php?oldid=3107914) is CC BY-SA 4.0. Earlier versions are outside this first reading. The original commenced 13 April 2011 subject to §§195–206. The current text preserves statutory figures in §144 separately from index adjustments. Repealed §107 is a marker. The text restores §§182–193 in place of editorial notices, retaining the original amendment instructions even where those target enactments later changed. The embedded §10א amendment inside §185 is distinct from the Aviation Law penalty provisions. The numbered amendment message contains only §§109 and 138 of the shared July publication.
+Two editions, `2026-07-28-3572-0992` and `2026-12-20-3583-0008`. They differ only in § 171.
 
-## Application versus publication
+## Sources
 
-The July edition carries the enacted prospective title חוק התקשורת (בזק) in §171. Section 109 is outside every accelerated and deferred exception in §138(b)–(g). The operative title on 19 December 2026 remains חוק התקשורת (בזק ושידורים). In this edition alone the switch would occur 28 July 2028. The savings rule always preserves independently applicable law. The separate 20 December 2026 repeal in SH 3583 p8 reaches back to 28 July 2026. Restore the longer wording of §171 and remove the scheduled switch in that later publication only. The alternate general fragment and its contract in the chapter directory test this distinction.
+* [SH 3572](https://fs.knesset.gov.il/25/law/25_lsr_14308264.pdf), p. 992 (title and date of passage), p. 1030 § 109, pp. 1035–1036 § 138(a)–(g). An earlier reading rendered these pages. [Second copy](https://olaw.org.il/laws/law-3572.pdf#page=40).
+* [SH 2296](https://fs.knesset.gov.il/18/law/18_lsr_301172.pdf), the original law. Pp. 902–909 (§§ 181–194) were compared with the text.
+* [SH 3583](https://olaw.org.il/laws/law-3583.pdf#page=2), p. 8 §§ 1–2, the December repeal, retroactive to 28 July 2026.
+* [SH 3234](https://fs.knesset.gov.il/25/law/25_lsr_4642867.pdf), PDF p. 7, paragraph (8), an earlier amendment.
+* [KT 7429](https://olaw.org.il/takanot/takanot-7429.pdf#page=5) moved the § 195 date from 13 October 2014 to 13 April 2015.
+* [Pinned consolidation](https://he.wikisource.org/w/index.php?oldid=3107914), CC BY-SA 4.0. The text restores §§ 182–193 where the consolidation has only editorial notices.
 
-## Scope
+Commencement is 13 April 2011, subject to §§ 195–206. Historical gaps: no edition before July 2026 is modelled. Later changes to the laws amended by §§ 182–193 are not followed. The amounts in § 144 are the printed ones.
 
-The chapters are independently grounded records. Local dates and externally supplied evidence describe the scope named in each chapter. A local result presupposes applicable territorial, institutional and commencement rules unless the test models those rules explicitly. The combined noise examples join actual clauses across chapters with one actor, aircraft and flight vocabulary. No inference from missing evidence to nonperformance is intended. This is an initial executable reading pending legal review.
+July edition: § 109 of the July law shortens the communications law's title in § 171 from 28 July 2028. The December repeal removes that switch, so the December edition always gives the longer title.
 
-### Printed text and chapter input
+These page checks come from the earlier reading. This rewrite worked from the stored Hebrew text and did not open the PDFs again.
 
-The chapter records retain the worker input bytes for verification. Final assembly omits the editorial note after §195 and replaces the editorial caption on the repealed §107 with its original marginal title from SH 2296 p866. The repeal itself appears in [SH 3234](https://fs.knesset.gov.il/25/law/25_lsr_4642867.pdf), PDF page 7, paragraph (8). The §195 timeline uses the [postponement order in KT 7429](https://olaw.org.il/takanot/takanot-7429.pdf#page=5), moving the cited deadline from 13 October 2014 to 13 April 2015. This order is distinct from the statute.
+## How to supply records
 
+* Record events with their date: appointment, end of office, grant, measure, notice, payment. Each question names a day and reads events up to that day.
+* A licence, rating, approval or certificate is one document with a type, holder, grant date and last day. Renewal is a new document.
+* Give each act, flight, event, demand and decision its own name. List all relevant ones. Most events are closed facts, so an event left out counts as not having happened.
+* Leave evaluations out when they are unknown. Danger, reasonableness, compliance with terms or regulations and good cause then stay open findings.
+* Hours are whole numbers on one common clock. Dates are written as YYYYMMDD. Money is in whole shekels.
+* For a question with an amount, list every amount that may be the answer.
+* Record every flight once, with its operator, aircraft and day. For a foreign aircraft in Israel the draft assumes that binding international standards exist on the matters listed in § 173(א), so the listed local sections give way. Record the exception where no standard exists.
+* Each facts file loads one part of the law. Its first line names the part.
 
-## crew
+## Reading by section
 
-Expect a matching foreign authorization to overcome the local bar. The wrong license and a health change known after certification defeat use. A different employer cannot rely on presentation. Legal but not factual review survives. Distinct medical panel members are required. Training without the same approved plan fails. Missing appeal status stays open.
+* **1, 169** (`base`) Office holders, delegation, documents, suspension, Israeli and foreign aircraft. A delegation counts if made by the director then in office for a delegable matter.
+* **2–16** (`crew`) Licences, medical fitness, reports by doctors, medical appeals, alcohol and drugs, employers, schools.
+* **17–36** (`operator`) Commercial operation, repair, traffic services, airfields, aids.
+* **37–62** (`permit`) Measures against licences, urgent suspension, appeals, type and production certificates, register.
+* **63–79** (`flight`) Airworthiness, noise, equipment, documents, dangerous goods, commander, conduct on board, orders not to fly.
+* **80–102** (`control`) Airspace, traffic directions, hovering craft, inspectors, samples, safety trustees.
+* **103–117א** (`inquiry`) Accidents and incidents, notices, access, 48 hours before testimony, seized items, first report and interim statements.
+* **118–129** (`report`) Draft, comments, recipients, recommendations, privilege, suspected offences, inquiries shared with other states.
+* **130–141** (`mixed`) Events with military or police aircraft, 72-hour reports, safety information, recordings.
+* **142–143** (`crime`) Each live item of § 142 is tied to the prohibition it punishes. Deleted items are absent. Officers may rebut the presumption.
+* **145א–149** (`breach`) Every item has its own value and percentage. Items whose content lies in regulations rest on one open finding about that regulation.
+* **144–145, 150, 155** (`amounts`) Basic amount by activity and aircraft mass, repeat within 18 months, daily addition, index.
+* **151–162** (`levy`) Notice, arguments, demand, interest, appeal, publication, criminal track. Only the director acts here.
+* **163–171** (`general`) Overflight claims, noise, exemptions, regulation powers with their required consents, temporary orders.
+* **172–180** (`reach`) Israeli aircraft abroad, foreign and state aircraft, transfer agreements, police and army.
+* **181–206** (`changes`) Commencement, old documents and offices, amended laws.
 
-Read crew.txt (revision 3107914, CC BY-SA 4.0) against SH2296 pp830–838 in the original gazette extraction, particularly the flight training limb and three-person panel. Read §103 for investigation context only. One snapshot per operation with one person per office at a time, a separate license or rating and its own conditions, one applicable medical certificate per holder and role. §§1–5 model terms used here, treating foreign approval as the local equivalent and importing ministerial selection of types, conditions, endorsement and individual security findings. §39 procedure remains external. §§6–7 preserve treatment, applicant, holder and recipient. One specific demand per combination and one panel per appeal. Period set by demand, actual panel appointments, procedure and qualifications remain evidence. §§8–12 a flight also keys its ground work shift. Accepted concentration, drug exceptions and elapsed regulatory period are external. Approval concerns the particular flight in one state. §§13–16 school and external programs are distinct, §45 assessment and delegated syllabus details remain open. Authority to impose additional conditions does not establish their exercise. Seven contracts passed. Deleting the distinctness of the two selected members failed crewPanel() in a temporary copy.
+The regulation table in `general` states who must propose, consent or approve. It does not state what regulations say. §§ 182–193 are recorded by their effect and not word for word. § 178(b) is a summary: it groups the sections applied to the police and lists the main consultations.
 
-## operator
+## Questions for review
 
-§§17–36, supplied flight law edition, 19 December 2026. Predict licensee proxy covers only its own flight, permanent resident with foreign principal office fails absent citizen route, general registered maintenance requires individual consent and terms, weather aid needs dual authorization, site hearing cannot move between fields. Unknown damage stays open.
+1. **§ 153(ג) with §§ 156 and 159.** A company ignores a charge notice delivered on 1 January 2024. When do 30 days for payment and appeal start? The draft treats the notice as a demand after day 60 and allows 30 more days, so interest starts on day 91. Record `levy-process.facts`.
+2. **§ 114(ב)(2).** An owner asks for a copy of seized papers and copying would disrupt the inquiry. Do the 90 days of delay run from the seizure or the request? The draft counts from the request. Record `inquiry-seizure.facts`.
+3. **§ 13.** A teacher works in a licensed school without a personal school licence. Does the school's licence cover the teacher? The draft says yes when teaching on the school's behalf. Record `crew-drink-school.facts`.
+4. **§ 169(א).** The director delegates a power in writing but the notice is not yet in the official gazette. May the employee act? The draft says yes and reports a separate duty to publish. Record `base-offices.facts`.
+5. **§ 145(ג).** A person who holds only an instructor's licence errs outside instruction. Is the basic amount 2,000 or 1,000 shekels? The draft gives 1,000 only to one who also holds another crew licence. Record `amounts-base.facts`.
 
-Single snapshot. Site includes unit, facility, field and integral buildings and equipment. Acts include particular tasks and proposals. Instrument identifies the application through issuance. Flight and aircraft stay separate. §§17–19 take §1 classifications, valid licenses, treaty control, §45 review and manuals as evidence. §18 corporate route reads treaty control as alternative controller. §§20–25 task identifies exact component and §23 approval terms, professional scope and supervision conditions external. §§26–29 and 31–32 use director findings on applicable international requirements after notified deviations, coordination, §72 rules, §82 uses and §84 publication externally. Structural review includes all listed surfaces and markings. §§19,24–25,29,33,35 identify regulatory topics including examples, without deriving regulations, subtopics of manuals, or exhaustive limits. §§46–48,165 reserved. §§30,34 partial intended use qualifies, hearing evidence covers everyone concerned for that change. §§35–36 weather exception changes issuer only, technical compliance evidenced per approval, no civil qualifier for damage. No numeric cutoffs here.
+## Measurements
 
-Eight checks passed. Allowing any site for the hearing failed operatorWrong.
-
-## permit
-
-§§37–62 aircraft and licence controls. Foreign aircraft substitution failed Flag and Grant. External administrative criteria.
-Expected and verified. Day 30 accepted, day 31 rejected, remediable deficiency permits restriction but not cancellation, wrong holder and licence fail. Pending domestic application protects one aircraft only. Foreign registry defeats the other despite application. Marking independently necessary. Inspection procedure open.
-Assigned permit.txt with §§1 and 103. Snapshot one issue, current validity and one certificate per aircraft. §§37–41 proceedings identify proposed measures or actual decisions separately. Inputs cover findings, calendar anniversaries, incident investigation and report, role qualifications, distinct panel members and appointment records. Hearing days from immediate suspension. §38(c) expressly refers to (a),(b). §§42–48 actual ministerial exceptions and fees external, general screen alone cannot grant. 
-§§49–55 aircraft key includes design product, part or equipment only in this group. Technical conformity and scope of production licence including parent coverage supplied. Type exemption external given §53 reference to §54(6) which says production. Adapted measures mean restriction, suspension or cancellation. §§56–62 qualifications, implementing procedures, actual foreign entries and markings supplied at flight. International and domestic proof separate. Seven checks. Binding foreign registration to fixed first aircraft failed permitFlag and permitGrant.
-
-## flight
-
-## §§63–79
-
-Expected: a foreign approval follows its exact certificate. Late engine-driven faults cannot alone invalidate a flight fit at start. Safety compulsion overrides a quota exceedance only for that flight. No personal-use exclusion above technical quantity. A pilot substitute in the cockpit exception can deviate only when immediate and necessary. Hearing after day 30 is late. Uncertain compulsion stays open.
-
-The source is the current consolidation identified in GUIDE.md, §§63–79. Each flight fixes one aircraft and operational occasion. Independent certificates identify issuer, scope and conditions. For §§63–65 negative availability assumes the full certificate domain in the record. §38 consequences are linked by scope, with the actual procedure outside this chapter. §§66–68 use externally assessed equipment completeness and actual timing against propulsion or takeoff. §69 identifies each direction and treats equipment as the particular installed equipment at issue. §§70–71 headcount, roles and validity at carriage are supplied, distinct from issue. §72 uses a single draft per regulation. §73 level and quota exceedances use the applicable technical standards, with control instructions assessed under §82(z). §74 a material identifies one consignment and technical threshold. Exemption powers and actual grants differ. §75 site appropriateness is movement-specific. §76 command substitution is limited to emergency deviation and does not remove §106. §§77–79 one hearing per order and addressee. Reasonable grounds are separate from an actual violation and the external officer finding covers only §§17,63(a),64(a),66–69,72(c)(2),74,173(a1)(3–5). The enumerated facts do not resolve disputed technical criteria or procedure under implementing regulations.
-
-Fixing the director approval to the first certificate fails flightOtherCertificate.
-
-## control
-
-Source control.txt, §§1 and 103, pin 3107914. Before coding. Three-month police clearance passes, four fails. Entry into dwelling requires warrant. Duty breach after an inspector refusal grounds suspicion, police saliva refusal alone does not establish §100(1). Emergency route exception. Other pilot cannot borrow exception. Unknown badge remains open.
-Strict three months failed Police. Seven tests. §§80–84 actual allocations, delegated authority, directions, foreign notices and qualifications external. §§85–93 instrument per operator and kind, designated exemptions and outside-area conditions external. Identified flight includes training event. §§94–96 decision snapshot after police response, elapsed calendar months from referral and particulars. Judicial and ministerial instruments external. §§97–101 separate test demands per act, refusal feeds inspector findings, police may use transferred evidence or independent suspicion. Technical testing, health findings, regulatory concentrations, prescribed procedure and §73(b) detention term supplied externally. §102 role and actual appointments external.
-
-## inquiry
-
-§103 uses §1 ordinary aircraft plus licensed gliders. Time facts implement boarding to final exit and readiness to shutdown. Serious injury and damage use external §129 standards. §§104–110 use Annex 13 determinations, foreign jurisdictions, regulatory modifications, §138 duties and receipt as evidence. §107 repeal excludes stand-alone reliance. §111 and §113 minimization applies to access, grounding and §114(7) alike. §112 clocks use completed hours with incapacity overriding. §§111–114 preserve external §127 and pathology constraints, medical discretion, testing §§97/99 and judicial directions. Item can denote place, evidence or document. §114 return clocks keyed to final publication, wreckage day is request day. No automatic release of copies. §115 training includes ministerial approvals. Powers 1–8 correspond to §114(a) with delegated item 6 limited to seizure and inventory, 9 denotes §114(b) disposition. §116 standing depends on actual exercise. §117 mass from flight documents, deadline applies to English forwarding, immediate urgency overrides. §117א website declaration with progress and safety issues uses anniversary evidence. No assumption of actual disclosure or timeliness from missing facts.
-§§103–117א inquiry, notification, powers. Included hour 48. Mutation failed inquiryClock.
-
-## report
-
-report.txt revision 3107914 with crew §1 and inquiry §103 definitions, as at 19 Dec 2026.
-§118 one safety investigation and draft cycle per incident. One act denotes one record, recommendation or comment. Involved countries per §103 include registration, operator, design, manufacture or Annex 13 designation. Members may denote their competent agencies. Investigation director distinct from aviation director. Fact/full draft before submission, interview and response terms external, omission of harmful information to contributors. §110(a),(b1) supplied. 60 days since respective delivery, applicable extension and alternative time bound to addressee. Final procedure completion includes necessary revisions. Mass is certified maximum kg for identified aircraft. §119 website and ministry free inspection, full external publication exception. §119א ADREP separate at completion. §120 covers forms, initial, interim, draft, final and ADREP plus dispatch. §121 outside inquiry law §8 applied as adapted.
-§§122–122א one recipient per delivery record. Foreign agency or domestic director. Decision includes written reasons, review clock since receipt and reporting months since last progress milestone. §123 each use tested against specified proceeding, independent privilege and §124 final exclusions, §138(b) facts per mixed.txt. §125 permission under statute external except §126 referral. §126 public interest grounds under ministerial regulation with both consents. Written order and underlying materials considered together in one referral. §127 police findings independent, causal exception, (b) repealed. 
-§128 request undertaking includes convention limits. §§128א–ג transfer authority covers full or agreed partial scope. Separate actual assignment by Israel and transfer by registration state. Literal disjunction in ג(b)(1)(b), silence measured at end of day 30. §128ד one foreign release per document. §129 scope by ministerial instrument and Annex 13 findings. No inference on external discretionary choices. 
-Expected strict 2250/5700 kg cutoffs, 45/60/90-day limits, obstruction trial and registration-state silence, open committee approval. Mutant taking permission for a different document failed reportAccess.
-
-## mixed
-
-Revision 3107914, CC BY-SA 4.0 as at 20261219. §§130–141. Expect police event with army traffic control to require combined safeguards. Soldier cannot report to unrelated person. Operational veto timely only, no reply at deadline equals consent. Landing later governs 72 hours. Flight data exception differs from cockpit voice and does not override §139(d).
-
-§§130–136 one accident or incident per investigation and report, separate responsible officials, recipient, procedural acts and information items. §103 classifications and §175 invitation external, aircraft and responsible-official categories derived here. §132 military debrief and §135 police proceedings subject to incorporated military and police rules. §§133,135–136 use distinct consents for individual powers, inclusion in reports, and sharing. Imported §§111,114–115,117–128 procedures remain with inquiry/report. §138 age in hours from incident or landing, either within 72 suffices, no change to §106. §§139–141 license and purpose conditions separate from evidentiary privilege. Chapter X and administrative tests isolate alternative restrictions using common identities. Court balancing and statutory authority independent. Ten tests passed, strict landing threshold failed mixedlanding.
-
-## crime
-
-Read §§142–143. Expect aboard disturbance alone one year, with danger five years. Different actor or flight fails. Giving information alone protected. Officer presumption for corporation's §125 event but not employee's. Efforts defeat it. Unproved danger stays open.
-
-19 December 2026 snapshot oldid 3107914, crew §1 and inquiry §103 definitions, consulted §§8,56,77,89,111,113,125,140. §142 each statutory paragraph independently states one, three or five years. Act identifies one distinct occurrence including its underlying notice, addressee, time, purpose and operative instrument. Separate aircraft, flight, license pair, event and proceeding where applicable. Statutory authorizations and timing external. §111 rescue predicate includes all permitted ministerial purposes under conditions. §142(b)(1) license predicate limited to §§2,13,17,21,26,31,35,52,87,88. Article 74 limits and dangerous load status, §79 instructions and ministerial no-duty interval supplied, foreign-country registration and foreign state vehicle distinct. Use only where scope and transitional rules apply. No final sentencing or stacking inferred. §143 presumption includes direct corporate §125 but intentionally omits only employee §125. Presumption tested independently for that route due to enumeration ceiling. Eight verified. Substituting OR for necessary onboard conduct failed crimeFlight and crimeActor.
-
-## amounts
-
-Read §§144–146 and §155. Expect 700 kg small, exactly 5700 medium, 30000 and 200000 overlaps select higher maintenance amount. Noninstruction dual holder uses 1000. Full charter excluded from international premium. Missing history stays open. Missing license doubles, no double for mere breach. Appeal with stay moves adjustment date.
-
-19 Dec 2026, mirror 3107914. §144 subjects and instruments tied to one actor and identified activity including license or hypothetical equivalent. Aircraft thresholds are authorized MTOM kg, minister overrides only higher figures. Count is fleet size, amount domain complete for all NIS statutory candidates required to maximize. Instructor exception uses noninstruction fact independently of qualifications. 145 resolves overlap within relevant activity only. Small-only operator is specific route, not also general noninternational commercial. §145א status facts used as comparator for the same activity and characteristics, not proof of actual license. Missing required license separately supplied. §146 activity includes flight, authorization, insurance class and applicable conditions with external findings under corresponding sections, §172(4)(a) circumstance is exception. §155 adjustment date: stayed appeal, else demand or no-argument intent date. January CPI relative to commencement, nearest ten shekels and official updated table external. No assumption of final collection or independently inferred valuation. Ten verified. Strict 30000 failed amountsHighest.
-
-## levy
-
-Source levy.txt oldid 3107914 §§147–162. Expected before coding. 50, 25, 10 percent distinct. Same actor and provision repeat at 18 months vs 19. 60-day reply allowed, 61 refused. Appeal by day 30. No automatic stay. Employee name protected. Administrative designation blocks proceedings. Missing exemption open.
-Strict day 60 failed Reply. Nine checks. §§147–149 per actor and act including aircraft-flight or licence link where applicable. Named upstream facts mean scoped violation of listed source provision with applicable exceptions, statutory base and §146 supplied by amounts. §150 uses exact whole shekel examples, continuation increment per day, 18 calendar months inclusive, procedural calculations conditioned on actual initial assessment. §§151–159 one enforcement file per current respondent and linked notices, deemed service at end of day 60. §155 index observations externally supplied, multiples of ten external, half-up convention. §§157,159,161 interest calculation external. §§160–162 public record exceptions by detail, criminal and administrative classification external.
-
-## general
-
-## §§163–171
-
-Expect immunity only for defendant and aircraft implicated in lawful overflight alone. A justified exceedance can still count in another enactment. No §165 publicity exemption for a company or a §70 exemption. No §166 criminal punishment. A temporary direction cannot outlast two weeks absent approval and publication, nor three months even with both. Fees need both approvals and the same draft. A missing consent stays open. The preserved law remains independently operative. On Dec 19 2026 the communications reference remains the longer title and changes only on July 28 2028 on the July publication alone.
-
-Each flight identifies one operation of a particular aircraft. Each claim identifies one pleaded basis. §§163–164 local evidence separates other piloting requirements from compliance with all applicable noise duties. In the bridge the §73 issue is decided from the flight chapter. In §165 the exhaustive domain lists eligible sources and an outside bucket. A request fixes one beneficiary or object, conditions and decision. Delegation exceptions do not confer the exemption. §§166–168 use one immutable draft per instrument. Each temporary direction has one initial publication, start and ministerial disposition. Elapsed windows run from that start and are supplied, with the last day included. Written proof, equivalent safety, activity-specific limits, consultation records and delegated measures are open evidence. §169 assumes one appointment under consideration per employee. §170 distinguishes publication obligations from permission to publish more. §171 applies to all independently applicable laws. In the July snapshot December denotes 19 Dec 2026, the eve denotes July 27 2028, and commencement is July 28 2028 per SH3572 §§109,138(a). No intervening publication is assumed.
-
-Fixing committee consent to the first instrument fails generalOtherDraft and generalUnknown. Tests cover the direct statutory effects. Regulation contents, publication channels beyond those specified and the medical qualifications themselves remain external.
-
-## reach
-
-reach.txt revision 3107914 CC BY-SA 4.0 through 19 December 2026. crew §1, inquiry §103, changes §§194–206, SH2296 published 13 April 2011. Expect chapter VII inclusive at publication, foreign payment exact full bar and lower deduction only same act and actor, military invitation changes authorizer, duty police exceptions and international soldier licensing differ. Open geographic conditions. Aircraft status before specific overrides, territory per flight segment, each action is the individual legal matter or offence.
-Mutation in a private copy. Strict > for foreign payment failed reachEqual. §§172–176 external applicable law and ICAO findings, underlying licence conditions, article 83bis agreement and delegated adjustments, comparable amounts. §176 per-matter status overrides generic registration, downstream application needs effective registration inputs. §§177–179 classify special exceptions separately including restrictions on otherwise applied police rules. §178(b)(11) identifies offences requiring AG or delegate approval. External classifications, exact procedure contents and permissions remain evidence. §180 subject to member-state exception. No bridge required.
-
-## changes
-
-changes.txt, crew §1, inquiry §103 and SH2296 pp902–913, revision 3107914 CC BY-SA 4.0. Expected 13 April 2011 commencement, two-year airport grace ends on anniversary, §195 actual extension to April 13 2015 per editorial order, flight scope and same permit mandatory. §185 foreign lessee can appoint agent, not conversely, large international base 100000 unindexed NIS. Inputs identify individual approval, destination by flight, duty at assessment date, capable actor, instrument and amendment route. Separate time gates for §§196 and 206 with regulation and postponement evidence external.
-§§181–184 repeal, retained principal provisions and noise links. §185 authorization, exclusions, representative, percentages and overlap. Detailed ministerial conditions, fee regulations, notification procedure, appeal, indexing and reduction mechanics remain in text. §§186–193 model amended definitions, referrals and consultations, with actor delegation, terminology and administrative details external. §§197–206 statutory continuities assume correct pre-existing category and applicable officer. Legacy appointment mappings, expiration and regulation provenance external. Each carried permission still requires compliance.
-
-Mutation in a temporary copy replacing י < 20130413 with י <= 20130413 failed changesField(). 10 distinguishing checks.
-
-## noise
-
-An owner and an operator share an aircraft across flights. The owner is sued for overflight alone. The operator's quota exceedance blocks §163 protection on the ordinary flight. On another flight the safety exception defeats the §73 prohibition and permits §163 immunity if all other obligations are met. The same excess still counts under §164 in a different enactment adopting the nuisance definition. The Nuisances Prevention Law itself is outside that substitution. The bridge uses exact clauses in statutory order. Six checks, including unknown safety evidence and a wrong operator. Holding the safety exception to the emergency flight irrespective of the flight being assessed fails noiseOrdinary and noiseOpen.
-
-## 2026-12-20-3583-0008
-
-SH 3583 §§1–2. Published after the 19 December register. Effective from the 28 July 2026 publication of SH 3572. Intervening acts and reliance require separate review. [Gazette p. 8](https://olaw.org.il/laws/law-3583.pdf#page=2)
-
-# Aviation §171
-
-[July act](https://olaw.org.il/laws/law-3572.pdf#page=40) p1030 §109 and [December repeal](https://olaw.org.il/laws/law-3583.pdf#page=2) p8 §§1–2 checked visually. July §138(a) on pp1035–36 placed §109 at 28 July 2028. No §138 exception or §§139–149 transition advances this amendment. The [prior consolidation](https://he.wikisource.org/w/index.php?oldid=3107914) and the express words replaced in §109 confirm the longer reference.
-
-Expect the operative title חוק התקשורת (בזק ושידורים) on December 19, the former boundary and later. The July prospective text and application gate were correct in that snapshot. The repeal published 20 December applies from 28 July 2026, so the prospective rename drops out. Other independently applicable law remains protected. No decision on reliance, completed acts or general revival. The additional case uses the day after the abandoned commencement and a different law.
-
-The generated overlay reproduces the independently prepared longer §171 wording. The obsolete activation fact and observations were removed. The new record additionally checks a post-boundary day (29 July 2028) and excludes an unrelated law. The July clauses with the former timing observations reinstated in scratch fail generalChange and generalLater. Full assembly passed 151 checks.
+`tools/audit_measurements.py` lists no flags for this law.

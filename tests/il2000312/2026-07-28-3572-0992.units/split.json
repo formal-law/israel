@@ -1,5 +1,6 @@
 {
   "parts": [
+    "base",
     "crew",
     "operator",
     "permit",
@@ -9,16 +10,24 @@
     "report",
     "mixed",
     "crime",
+    "breach",
     "amounts",
     "levy",
     "general",
     "reach",
-    "changes",
-    "noise"
+    "changes"
   ],
   "assemblies": {
+    "base": {
+      "books": [
+        "base.law"
+      ],
+      "record": "base.cases.law",
+      "contract": "base.contract"
+    },
     "crew": {
       "books": [
+        "base.law",
         "crew.law"
       ],
       "record": "crew.cases.law",
@@ -26,6 +35,7 @@
     },
     "operator": {
       "books": [
+        "base.law",
         "operator.law"
       ],
       "record": "operator.cases.law",
@@ -33,6 +43,7 @@
     },
     "permit": {
       "books": [
+        "base.law",
         "permit.law"
       ],
       "record": "permit.cases.law",
@@ -40,6 +51,7 @@
     },
     "flight": {
       "books": [
+        "base.law",
         "flight.law"
       ],
       "record": "flight.cases.law",
@@ -47,6 +59,7 @@
     },
     "control": {
       "books": [
+        "base.law",
         "control.law"
       ],
       "record": "control.cases.law",
@@ -54,6 +67,7 @@
     },
     "inquiry": {
       "books": [
+        "base.law",
         "inquiry.law"
       ],
       "record": "inquiry.cases.law",
@@ -61,6 +75,8 @@
     },
     "report": {
       "books": [
+        "base.law",
+        "report-deps.law",
         "report.law"
       ],
       "record": "report.cases.law",
@@ -68,6 +84,8 @@
     },
     "mixed": {
       "books": [
+        "base.law",
+        "mixed-deps.law",
         "mixed.law"
       ],
       "record": "mixed.cases.law",
@@ -75,13 +93,26 @@
     },
     "crime": {
       "books": [
+        "base.law",
+        "crime-deps.law",
         "crime.law"
       ],
       "record": "crime.cases.law",
       "contract": "crime.contract"
     },
+    "breach": {
+      "books": [
+        "base.law",
+        "breach-deps.law",
+        "breach.law"
+      ],
+      "record": "breach.cases.law",
+      "contract": "breach.contract"
+    },
     "amounts": {
       "books": [
+        "base.law",
+        "amounts-deps.law",
         "amounts.law"
       ],
       "record": "amounts.cases.law",
@@ -89,6 +120,7 @@
     },
     "levy": {
       "books": [
+        "base.law",
         "levy.law"
       ],
       "record": "levy.cases.law",
@@ -96,6 +128,7 @@
     },
     "general": {
       "books": [
+        "base.law",
         "general.law"
       ],
       "record": "general.cases.law",
@@ -103,6 +136,8 @@
     },
     "reach": {
       "books": [
+        "base.law",
+        "reach-deps.law",
         "reach.law"
       ],
       "record": "reach.cases.law",
@@ -110,18 +145,11 @@
     },
     "changes": {
       "books": [
+        "base.law",
         "changes.law"
       ],
       "record": "changes.cases.law",
       "contract": "changes.contract"
-    },
-    "noise": {
-      "books": [
-        "noise.dependencies.law",
-        "noise.law"
-      ],
-      "record": "noise.cases.law",
-      "contract": "noise.contract"
     }
   }
 }

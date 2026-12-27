@@ -1,0 +1,8 @@
+define case1()
+  under "Silence for sixty days turns the notice into a demand and arguments in time prevent that" if not הודעה_הפכה_לדרישה(@ה1,@20240301) and הודעה_הפכה_לדרישה(@ה1,@20240302) and not הודעה_הפכה_לדרישה(@ה2,@20240302)
+define case2()
+  under "Silence for sixty days turns the notice into a demand and arguments in time prevent that (2)" if not בפיגור_ריבית(@ה1,@20240331) and בפיגור_ריבית(@ה1,@20240401)
+define case3()
+  under "An official with a general delegation cannot open a sanction" if הודעת_חיוב_כדין(@ה1,@20240101) and not הודעת_חיוב_כדין(@ה3,@20240101)
+define case4()
+  under "The name of an individual employee stays private" if פרסום_שם_מותר(@ה1) and not פרסום_שם_מותר(@ה2)

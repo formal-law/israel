@@ -1,0 +1,8 @@
+define case1()
+  under "Brawling in flight carries one year and five when it endangers the flight" if עבר_עבירה(@דן,@הפרעה_מסכנת_ג_1) and not עבר_עבירה(@רות,@הפרעה_מסכנת_ג_1) and עבר_עבירה(@רות,@הפרעה_א_37)
+define case2()
+  under "Brawling in flight carries one year and five when it endangers the flight (2)" if עונש_מרבי(@הפרעה_מסכנת_ג_1,@מאסר_חמש_שנים) and עונש_מרבי(@הפרעה_א_37,@מאסר_שנה) and עונש_מרבי(@בלא_רישיון_ב_1,@מאסר_שלוש_שנים)
+define case3()
+  under "An officer answers for an employee unless all possible was shown and never for an employee's secrecy breach" if חזקת_הפרת_פיקוח(@אלון,@נשר,@הפרעה_מסכנת_ג_1) and not חזקת_הפרת_פיקוח(@תמר,@נשר,@הפרעה_מסכנת_ג_1) and not חזקת_הפרת_פיקוח(@יעל,@נשר,@הפרעה_מסכנת_ג_1)
+define case4()
+  under "An officer answers for an employee unless all possible was shown and never for an employee's secrecy breach (2)" if עבר_עבירה(@דן,@סודיות_חקירה_ב_6) and not חזקת_הפרת_פיקוח(@אלון,@נשר,@סודיות_חקירה_ב_6)

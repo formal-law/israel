@@ -1,0 +1,6 @@
+define case1()
+  under "A deficiency that conditions can cure bars cancellation but allows a restriction" if אמצעי_כדין(@ה5,@הגבלה,@ר2,@20240501)
+define case2()
+  under "A deficiency that conditions can cure bars cancellation but allows a restriction (2)" if across some record (אמצעי_כדין(@ה4,@ביטול,@ר2,@20240501)) and across some record (not (אמצעי_כדין(@ה4,@ביטול,@ר2,@20240501)))
+define case3()
+  under "A deficiency that conditions can cure bars cancellation but allows a restriction (3)" if אמצעי_כדין(@ה4,@ביטול,@ר2,@20240501) or תנאים_יתקנו_את_הליקוי(@ה4)

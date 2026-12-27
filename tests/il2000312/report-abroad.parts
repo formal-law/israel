@@ -1,0 +1,4 @@
+book il2000312.units/base.law lexicon ../../../hereby/lexicons/he.txt
+book il2000312.units/report-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000312.units/report.law lexicon ../../../hereby/lexicons/he.txt
+record report-abroad.law lexicon ../../../hereby/lexicons/he.txt

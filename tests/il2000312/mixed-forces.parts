@@ -1,0 +1,4 @@
+book il2000312.units/base.law lexicon ../../../hereby/lexicons/he.txt
+book il2000312.units/mixed-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000312.units/mixed.law lexicon ../../../hereby/lexicons/he.txt
+record mixed-forces.law lexicon ../../../hereby/lexicons/he.txt

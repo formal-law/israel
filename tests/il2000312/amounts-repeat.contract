@@ -1,0 +1,4 @@
+define case1()
+  under "A second breach within eighteen months adds half and each day adds a fiftieth" if הפרה_חוזרת(@ה1) and not הפרה_חוזרת(@ה2)
+define case2()
+  under "A second breach within eighteen months adds half and each day adds a fiftieth (2)" if עיצום_לאחר_חזרה(@ה1,@75000) and עיצום_לאחר_חזרה(@ה2,@50000) and תוספת_ליום(@ה2,@1000) and עיצום_עם_הימשכות(@ה2,@53000)
