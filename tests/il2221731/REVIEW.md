@@ -27,7 +27,18 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 * **§§26–27.** Sections 26 and 54 of the tribunals law are only marked as partly excluded. Police powers stay in the other laws.
 * **§§39–46.** These amendments belong to the amended titles. Only the new driver rule with §49 (a criminal notice given in the first six months keeps its effect afterwards), points, the forum, the complaint suspension and collection links are stated here. Later orders that change amounts in the first schedule must be entered in the text and table.
 
-Sections 20, 22, 23, 27, 37, 38, 43 and 46 have rules with few questions or none. The reduced rate for light vehicles and the deadline for the points regulations are untested.
+Sections 20, 23, 27, 37, 38 and 46 have rules with few questions or none. The reduced rate for light vehicles and the deadline for the points regulations are untested.
+
+## Focused repairs
+
+The six findings were checked against the supplied text and event. These are author regressions in a first approximation. No lawyer has reviewed the readings.
+
+1. **§§39(20), 47(b).** The old rule applied points to decisions already final before the regulations. Following the Traffic Ordinance draft (§69A, il2000933), the current period of finality must begin on or after commencement. Include the day finality begins even by lapse, and any interruption. The regulations themselves could affect this reading. `points.facts` contrasts the previous day with commencement.
+2. **§§10, 19(d), 22(c).** The old inputs rejected multiple due dates and the ordinary deadline charged the unpaid future balance. Enter each effective order by issue day, with a complete principal schedule per instalment order. The latest order replaces earlier terms. The 30% addition counts each missed portion once. Supply the principal credited from a payment if any part went to costs or additions. The draft assumes earlier instalments are covered first. It does not calculate a discretionary charge for deferral or carry old charges through a replacement order. See `instalments.facts`, `shortfall.facts` and `orders.facts`.
+3. **§31.** The old exceptions excused later leaks. Give each use or disclosure to a recipient its own identifier. Record whether the law or court order covers that act. `access.facts` checks two recipients on one day and a later disclosure.
+4. **§43(3).** Permission alone leaves the member in office. Record actual suspension and the first day back by complaint and appointment. `suspension.facts` checks the ruling and its effect on finality. The draft assumes a suspended member's ruling has no effect here. The text does not settle its validity.
+5. **§§11, 45.** The previous record could not express a municipal approval. `collection.facts` checks centre collection between ministerial approval and withdrawal, another city and a state fine. The approval is for the city's traffic fines under paragraph (16A) of the collection law (il2000418). Municipal costs remain with that title.
+6. **§26.** Section 28 of the Tribunals Law was marked as applying in full. It now has a changed forum for (d) and (e), using the courts already identified by §24. `hearing.facts` distinguishes a changed section from partial exclusion.
 
 ## Questions for review
 
