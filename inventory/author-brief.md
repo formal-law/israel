@@ -95,6 +95,10 @@ Rerun `cases.py` on every facts file you edit, since `test.py` reads what `cases
 argument is written `@20260101`, in rules and in questions. In rules prefer comparing the date inside the definition,
 because a record that lacks that exact date is refused.
 
+A number or day that a rule computes and passes to another rule exists only if the record lists it. Otherwise the answer
+is a silent “no”. Compare directly in the rule that uses it. For amounts fixed by the law require them in the record with
+`הנחה קיים ש:אגורה (ש = 656915)`, so that a forgotten one stops the record. Add one question that would expose the gap.
+
 ```text
 ## Only the timely request binds the office
 סוג תאריך = 20240131
