@@ -1,0 +1,8 @@
+define case1()
+  under "Two equal receipts need two credits. One credit is split and the other pays in full" if העברת_תוספת_שטרם_בוצעה(@עיר,@משרד,@עירייה,@ספק,@מלא,@20250110)
+define case2()
+  under "Two equal receipts need two credits. One credit is split and the other pays in full (2)" if not (העברת_תוספת_שטרם_בוצעה(@עיר,@משרד,@עירייה,@ספק,@מלא,@20250112))
+define case3()
+  under "Two equal receipts need two credits. One credit is split and the other pays in full (3)" if העברת_תוספת_שטרם_בוצעה(@עיר,@משרד,@עירייה,@ספק,@מלא,@20250115)
+define case4()
+  under "Two equal receipts need two credits. One credit is split and the other pays in full (4)" if not (העברת_תוספת_שטרם_בוצעה(@עיר,@משרד,@עירייה,@ספק,@מלא,@20250120))
