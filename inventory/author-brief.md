@@ -58,15 +58,20 @@ lists item by item unless a rule depends on the item. Say in `REVIEW.md` what is
 * `וגם או אינו`, `קיים x:T (…)`, `כל x:T (…)`, `מספר x:T (…) <= 3`, `סכום x:T,n:N (…)`. `קיים כל מספר` take **one**
   variable: nest them. `עבור` and `סכום` take several. A variable cannot be rebound inside its own scope.
 * `@קבוע` is a constant. Two names may be the same person: write `אינו א = ב`. No unconditional clause: use `אם 1 = 1`.
-* Labels are unique across everything loaded together, and start with the section number, which the reader cites.
+* Labels are unique across everything loaded together, and start with the section number, which the reader cites. Several
+  sections take a comma without a space: `"6(ב),22(ב) כותרת"`. A schedule without an ordinal is `"1 (תוספת) …"`.
   Keep every section cited that was cited before.
 * `הנחה` reads inputs only. No recursion through `אינו`. Keywords cannot be names: סוג נתון סגור פתוח כן לא משתנה
   הגדרה כאשר לפי עבור אם וגם או אינו קיים כל מספר סכום גודל הנחה חל תיעוד עם מין תפקיד יחידה נקודה קטגוריה הרחבה.
 * A role type that no input or definition uses, or a numeric comparison across units, is an error. The number types
   of a rule are filled from the record, so a constant only in a rule comparison is fine.
-* **Size.** The engine multiplies whole types: at most 32,768 heads per definition, 131,072 applications per clause
-  (head fields times `עבור` fields) and 524,288 quantifier branches. Keep heads to four fields. First project an event
-  to its own small definition, then ask “by day T” with `קיים`. Split people and dates over several facts files. Put `קיים` around the part that uses it. Split days-heavy steps into their own definition.
+* **Size.** The engine multiplies whole types and adds up every declaration loaded, used or not: about 65,536 input
+  tuples, 32,768 heads, 131,072 clause applications (head times `עבור`), 524,288 quantifier branches and 2 million
+  expression nodes. Keep inputs and heads to three fields. Give an act its own name and one small fact per attribute.
+  Use one or two `עבור`, with the closed input first, and `קיים` around the rest. Move “ended by day T” into its own
+  definition. Keep a facts file to about six people and twelve dates.
+* A number variable ranges only over the values in the record. If the law fixes the values, declare them
+  (`סוג כמות = 1, 2, 5`), otherwise the rule is silently empty.
 * **Dates.** Days are `YYYYMMDD`. A year later is `+ 10000`. For counts of days or months copy `tools/calendar.law`
   unchanged to the top, and add `סוג ימים = 7, 14` with the periods you use. Then `חלפו_יותר_מ(@14,א,ב)` and
   `חלפו_חודשים(@12,א,ב)`. A literal argument needs `@`. In a comparison write the number bare. The calendar costs
