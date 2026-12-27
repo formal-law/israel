@@ -1,0 +1,6 @@
+define case1()
+  under "Trial operation is allowed for three months under the supervisor's guidance and only with an installation permit" if הפעלה_ניסיונית_מותרת(@מ1) and not בלא_היתר(@מ1)
+define case2()
+  under "Trial operation is allowed for three months under the supervisor's guidance and only with an installation permit (2)" if בלא_היתר(@מ2)
+define case3()
+  under "Trial operation is allowed for three months under the supervisor's guidance and only with an installation permit (3)" if not (הפעלה_ניסיונית_מותרת(@מ3))

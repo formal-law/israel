@@ -1,0 +1,6 @@
+define case1()
+  under "A minister who stays silent for more than thirty days has agreed, and grid facilities start later" if תקנות_כשרות(@ת1) and not תקנות_כשרות(@ת2)
+define case2()
+  under "A minister who stays silent for more than thirty days has agreed, and grid facilities start later (2)" if בתוקף_למקור(@אנטנה,@20070101) and not בתוקף_למקור(@אנטנה,@20061231)
+define case3()
+  under "A minister who stays silent for more than thirty days has agreed, and grid facilities start later (3)" if בתוקף_למקור(@קו,@20080701) and not בתוקף_למקור(@קו,@20080630)

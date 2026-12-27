@@ -1,0 +1,4 @@
+define case1()
+  under "Retirement. The claim runs two years from retirement, or one year from the end of the police case" if רשות_הגשת_תובענה(@נועה,@מ4,@20220101)
+define case2()
+  under "Retirement. The claim runs two years from retirement, or one year from the end of the police case (2)" if not (רשות_הגשת_תובענה(@נועה,@מ4,@20220102))

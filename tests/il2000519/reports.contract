@@ -1,0 +1,8 @@
+define case1()
+  under "The annual report is due by the end of December, and a curable defect needs a missed cure date before cancellation" if not (דיווח_באיחור(@ה1,@2024,@20241231))
+define case2()
+  under "The annual report is due by the end of December, and a curable defect needs a missed cure date before cancellation (2)" if דיווח_באיחור(@ה1,@2024,@20250101) and not דיווח_באיחור(@ה1,@2024,@20250102)
+define case3()
+  under "The annual report is due by the end of December, and a curable defect needs a missed cure date before cancellation (3)" if רשאי_לבטל_היתר(@ה1,@20240402)
+define case4()
+  under "The annual report is due by the end of December, and a curable defect needs a missed cure date before cancellation (4)" if not (רשאי_לבטל_היתר(@ה2,@20240402))

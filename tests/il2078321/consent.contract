@@ -1,0 +1,4 @@
+define case1()
+  under "A parent may withdraw consent for thirty days and not later" if הופעלה_כדין(@גפן,@מרחוק,@20250601) and not הופעלה_כדין(@תות,@מרחוק,@20250601)
+define case2()
+  under "A remote window of forty-eight hours is allowed and one of forty-nine is not" if המעשה_מותר(@חלון_א) and not המעשה_מותר(@חלון_ב)

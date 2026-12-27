@@ -1,0 +1,8 @@
+define case1()
+  under "Two years from knowledge, the day before and the day itself. A police investigation is deducted" if רשות_הגשת_תובענה(@נועה,@מ1,@20240301)
+define case2()
+  under "Two years from knowledge, the day before and the day itself. A police investigation is deducted (2)" if התיישנה(@מ2,@20240201) and not התיישנה(@מ3,@20240201)
+define case3()
+  under "Two years from knowledge, the day before and the day itself. A police investigation is deducted (3)" if not (רשות_הגשת_תובענה(@נועה,@מ2,@20240301))
+define case4()
+  under "Two years from knowledge, the day before and the day itself. A police investigation is deducted (4)" if not (קובלנה_כדין(@מ4,@20240131))

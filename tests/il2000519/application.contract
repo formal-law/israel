@@ -1,0 +1,8 @@
+define case1()
+  under "The engineer's silence for twenty-one days replaces a building permit, and an employee of the applicant cannot measure" if not (ניתן_לתת_היתר(@ב1,@20240422))
+define case2()
+  under "The engineer's silence for twenty-one days replaces a building permit, and an employee of the applicant cannot measure (2)" if ניתן_לתת_היתר(@ב1,@20240423)
+define case3()
+  under "The engineer's silence for twenty-one days replaces a building permit, and an employee of the applicant cannot measure (3)" if מדידה_כשרה(@ב1) and not מדידה_כשרה(@ב2)
+define case4()
+  under "The engineer's silence for twenty-one days replaces a building permit, and an employee of the applicant cannot measure (4)" if עבר_עבירה(@חברה,@מדידה_שלא_כדין,@20240301)

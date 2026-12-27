@@ -1,0 +1,8 @@
+define case1()
+  under "An indictment stays the discipline case for that act only, unless the employee agrees to be tried first" if ההליך_מעוכב(@מ1,@20240301)
+define case2()
+  under "An indictment stays the discipline case for that act only, unless the employee agrees to be tried first (2)" if רשות_הגשת_תובענה(@נועה,@מ1,@20240401)
+define case3()
+  under "An indictment stays the discipline case for that act only, unless the employee agrees to be tried first (3)" if across some record (רשות_הגשת_תובענה(@נועה,@מ2,@20240301)) and across some record (not (רשות_הגשת_תובענה(@נועה,@מ2,@20240301)))
+define case4()
+  under "An indictment stays the discipline case for that act only, unless the employee agrees to be tried first (4)" if ההליך_מעוכב(@מ3,@20240101) and not ההליך_מעוכב(@מ3,@20240201)

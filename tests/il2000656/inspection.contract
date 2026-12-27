@@ -1,0 +1,8 @@
+define case1()
+  under "A dwelling needs a warrant, a defence factory a specially authorised inspector, and the police reply counts within three months" if not (ביקורת_מותרת(@ב1))
+define case2()
+  under "A dwelling needs a warrant, a defence factory a specially authorised inspector, and the police reply counts within three months (2)" if not (ביקורת_מותרת(@ב2))
+define case3()
+  under "A dwelling needs a warrant, a defence factory a specially authorised inspector, and the police reply counts within three months (3)" if ביקורת_מותרת(@ב3)
+define case4()
+  under "A dwelling needs a warrant, a defence factory a specially authorised inspector, and the police reply counts within three months (4)" if not (ביקורת_מותרת(@ב4))

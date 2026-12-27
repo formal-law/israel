@@ -1,0 +1,8 @@
+define case1()
+  under "Cooling off is two years for a member and five for the chair, and the quorum needs three kinds of seat" if מינוי_כשר_לוועדה(@בוריס,@נציג_חומרי_נפץ_1,@20240601)
+define case2()
+  under "Cooling off is two years for a member and five for the chair, and the quorum needs three kinds of seat (2)" if not (מינוי_כשר_לוועדה(@גיל,@יושב_ראש,@20240601))
+define case3()
+  under "Cooling off is two years for a member and five for the chair, and the quorum needs three kinds of seat (3)" if מניין_חוקי(@י1) and not מניין_חוקי(@י2)
+define case4()
+  under "Cooling off is two years for a member and five for the chair, and the quorum needs three kinds of seat (4)" if not (דוח_הוועדה_באיחור(@2024,@20250331))

@@ -1,0 +1,6 @@
+define case1()
+  under "Drainage with two months' notice, a well without consent, and claims on the last day and a day later" if זכאי_לפיצוי_השבחה(@ש1,@סלים,@צפון) and not זכאי_לפיצוי_השבחה(@ש2,@סלים,@צפון)
+define case2()
+  under "Drainage with two months' notice, a well without consent, and claims on the last day and a day later (2)" if not (זכאי_לפיצוי_השבחה(@ש3,@עלי,@דרום) or השבחה_מזכה(@ש4,@סלים,@צפון))
+define case3()
+  under "Drainage with two months' notice, a well without consent, and claims on the last day and a day later (3)" if פיצוי_לאחר_ניכוי(@סלים,@צפון,@700) and not פיצוי_לאחר_ניכוי(@סלים,@צפון,@1000)
