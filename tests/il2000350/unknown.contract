@@ -1,0 +1,8 @@
+define case1()
+  under "Unmeasured receipt stays open even without any values near the threshold" if across some record (תוך_חמישה_עשר(@דן,@אחת)) and across some record (not (תוך_חמישה_עשר(@דן,@אחת)))
+define case2()
+  under "Unmeasured receipt stays open even without any values near the threshold (2)" if across some record (תוך_שלושים(@דן,@אחת)) and across some record (not (תוך_שלושים(@דן,@אחת)))
+define case3()
+  under "Unmeasured receipt stays open even without any values near the threshold (3)" if not תוך_חמישה_עשר(@דן,@אחת) or תוך_שלושים(@דן,@אחת)
+define case4()
+  under "Unmeasured receipt stays open even without any values near the threshold (4)" if across some record (מטילות(@פרט)) and across some record (not (מטילות(@פרט)))

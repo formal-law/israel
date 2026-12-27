@@ -1,0 +1,4 @@
+define case1()
+  under "One grower stops at the former cutoff while another keeps producing" if מעבר(@20320628) and not מעבר(@20320629)
+define case2()
+  under "One grower stops at the former cutoff while another keeps producing (2)" if פיצוי_ביטול(@גיא,@ראשונה,@20320629) and פיצוי_ביטול(@טל,@שנייה,@20320629)

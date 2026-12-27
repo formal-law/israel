@@ -1,0 +1,8 @@
+define case1()
+  under "An inspector appointed after the first visit still needs a warrant for the house" if not (חיפוש(@חן,@ראשון,@בית))
+define case2()
+  under "An inspector appointed after the first visit still needs a warrant for the house (2)" if חיפוש(@חן,@שני,@בית) and not חיפוש(@חן,@שני,@דירה)
+define case3()
+  under "A committee fine bars prosecution only of the same person on the same act" if not (עבירה_לדין(@דן,@ראשון))
+define case4()
+  under "A committee fine bars prosecution only of the same person on the same act (2)" if עבירה_לדין(@דן,@שני) and עבירה_לדין(@חן,@ראשון)

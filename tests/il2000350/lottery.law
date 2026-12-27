@@ -1,0 +1,23 @@
+# Written by tools/cases.py from lottery.facts. Change that file.
+סוג אדם = דן, טל, חן
+סוג הליך = הקצאה, רגיל
+סוג ישיבה = אין
+סוג לול = אין
+סוג מועצה = אין
+סוג מכסה = אין
+סוג מספרים = 2, 3, 75, 120, 121, 135, 136, 16, 15
+סוג פעולה = אין
+סוג פריט = אין
+סוג תאריך = 20240101
+
+# After the longer service period the appeal window lasts fifteen days
+כן בקשת_מכסה(הקצאה)
+כן הליך_בתקופת_המעבר(הקצאה)
+כן הגרלה(הקצאה)
+כן מבקש(דן,הקצאה)
+כן רואה_נפגע(דן,הקצאה)
+לא ציין_דואר_אלקטרוני(דן,הקצאה)
+
+# An ordinary refusal notified sixteen days ago differs from one notified fifteen days ago
+כן ימים_ממסירה(דן,רגיל,16)
+כן ימים_ממסירה(טל,רגיל,15)

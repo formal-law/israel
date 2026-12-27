@@ -1,0 +1,6 @@
+## The end of the temporary rules does not itself enact compensation regulations
+סוג מספרים = 2, 3
+לא תקנות_פיצוי_עד(20420101)
+? no: מעבר(@20420101)
+? no: ביטול_תכנון(@20420101)
+? yes: מעבר(@20411231)

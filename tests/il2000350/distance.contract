@@ -1,0 +1,8 @@
+define case1()
+  under "The temporary exception begins in 2025 and is strictly below thirty metres" if not (חריג_מרחק(@דן,@אחר,@20250217))
+define case2()
+  under "The temporary exception begins in 2025 and is strictly below thirty metres (2)" if חריג_מרחק(@דן,@אחר,@20250218)
+define case3()
+  under "The temporary exception begins in 2025 and is strictly below thirty metres (3)" if not (חריג_מרחק(@דן,@ראשון,@20250218))
+define case4()
+  under "The temporary exception begins in 2025 and is strictly below thirty metres (4)" if חריג_מרחק(@דן,@אחר,@20270831) and not חריג_מרחק(@דן,@אחר,@20270901)

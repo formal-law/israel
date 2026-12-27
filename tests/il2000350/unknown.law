@@ -1,0 +1,13 @@
+# Written by tools/cases.py from unknown.facts. Change that file.
+סוג אדם = דן
+סוג הליך = אחת
+סוג ישיבה = אין
+סוג לול = אין
+סוג מועצה = אין
+סוג מכסה = אין
+סוג מספרים = 2, 3
+סוג פעולה = אין
+סוג פריט = פרט
+סוג תאריך = 20240101
+
+# Unmeasured receipt stays open even without any values near the threshold

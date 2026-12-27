@@ -1,0 +1,6 @@
+define case1()
+  under "The end of the temporary rules does not itself enact compensation regulations" if not (מעבר(@20420101))
+define case2()
+  under "The end of the temporary rules does not itself enact compensation regulations (2)" if not (ביטול_תכנון(@20420101))
+define case3()
+  under "The end of the temporary rules does not itself enact compensation regulations (3)" if מעבר(@20411231)

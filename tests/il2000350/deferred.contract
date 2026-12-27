@@ -1,0 +1,8 @@
+define case1()
+  under "A three year deferral reaches the limit and a later one exceeds it" if דחייה_כדין(@20350629) and not דחייה_כדין(@20350630)
+define case2()
+  under "A three year deferral reaches the limit and a later one exceeds it (2)" if מעבר(@20320629) and מעבר(@20350628)
+define case3()
+  under "A three year deferral reaches the limit and a later one exceeds it (3)" if not (מעבר(@20350629))
+define case4()
+  under "A three year deferral reaches the limit and a later one exceeds it (4)" if ביטול_תכנון(@20350629) and רציפות(@חן,@הטלה) and not רציפות(@שי,@הטלה)

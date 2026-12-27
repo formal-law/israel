@@ -1,0 +1,8 @@
+define case1()
+  under "The restriction applies to a new allocation but preserves the qualifying inheritance" if not (העברה(@דן,@טל,@חדשה))
+define case2()
+  under "The restriction applies to a new allocation but preserves the qualifying inheritance (2)" if העברה(@דן,@חן,@חדשה)
+define case3()
+  under "A land replacement supplement survives the ordinary cancellation rule" if תוספת_מוגבלת(@תוספת) and not תוספת_מוגבלת(@קרקע)
+define case4()
+  under "A land replacement supplement survives the ordinary cancellation rule (2)" if פיצוי_ויתור(@דן,@קרקע) and not פיצוי_ויתור(@דן,@תוספת)

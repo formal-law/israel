@@ -1,0 +1,6 @@
+## Unmeasured receipt stays open even without any values near the threshold
+סוג מספרים = 2, 3
+? open: תוך_חמישה_עשר(@דן,@אחת)
+? open: תוך_שלושים(@דן,@אחת)
+? yes: not תוך_חמישה_עשר(@דן,@אחת) or תוך_שלושים(@דן,@אחת)
+? open: מטילות(@פרט)

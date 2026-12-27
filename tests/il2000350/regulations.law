@@ -1,0 +1,14 @@
+# Written by tools/cases.py from regulations.facts. Change that file.
+סוג אדם = אין
+סוג הליך = אין
+סוג ישיבה = אין
+סוג לול = אין
+סוג מועצה = אין
+סוג מכסה = אין
+סוג מספרים = 2, 3
+סוג פעולה = אין
+סוג פריט = אין
+סוג תאריך = 20420101, 20411231
+
+# The end of the temporary rules does not itself enact compensation regulations
+לא תקנות_פיצוי_עד(20420101)
