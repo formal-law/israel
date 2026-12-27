@@ -1,0 +1,4 @@
+## A half-yearly report after 31 August is due by the last day of February
+כן דיווח_לוועדה(20070831)
+סוג תאריך = 20080229, 20080301
+? yes: not דיווח_באיחור(@20080229) and דיווח_באיחור(@20080301)

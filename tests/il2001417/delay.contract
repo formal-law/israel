@@ -1,5 +1,5 @@
 define case1()
-  under "Two, five and eight hours, a strike, and a replacement on the next day" if זכאי_להשבה(@כרטיס_דנה,@20230601) and זכאי_לשירות(@כרטיס_דנה,@לינה,@20230601)
+  under "Two, five and eight hours, a strike, and a replacement on the next day" if זכאי_לשירות(@כרטיס_דנה,@לינה,@20230601) and not זכאי_להשבה(@כרטיס_דנה,@20230601)
 define case2()
   under "Two, five and eight hours, a strike, and a replacement on the next day (2)" if not (עילה_מזכה(@כרטיס_רון,@איחור,@20230601))
 define case3()

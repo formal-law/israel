@@ -1,0 +1,2 @@
+define case1()
+  under "A half-yearly report after 31 August is due by the last day of February" if not דיווח_באיחור(@20080229) and דיווח_באיחור(@20080301)

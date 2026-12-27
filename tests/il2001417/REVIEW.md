@@ -15,12 +15,13 @@ Gazette pages checked: ספר החוקים 3372, עמ׳ 304–307 §§1–3, off
 * Durations are minutes and closed, with one value each. If a duration is unknown leave it out, and the matching `ללא_מדידה` finding stays open. Without a distance no sum is given and `חסר_מרחק` answers yes.
 * §6(ז) puts proof of notice on the carrier. Record only proven receipt, and a contested receipt as `משתנה`.
 * A payment needs its own identifier, recipient, kind of right, means and a finding that the full sum was paid.
+* A written application may state its subject (`נושא_הפנייה`). Record the subject whenever the letter asks for one right only. A letter without a recorded subject is general: it starts the compensation clock, and the refund clock only if the refund had been chosen by that day.
 * An order needs its maker, the office held that day, committee approval, consultation, declaration and period. An extension is a new order.
 
 ## Reading by section
 
 * **§§1–2.** Cancellation arises on the day it is settled that the flight will not take place, or on departure at least eight hours late (or at the threshold ordered under §6(ח)). A cancelled flight needs no check-in. Otherwise the ticket needs timely check-in at the right place: the notified time, capped at three hours, or 90 minutes.
-* **§3.** Refund and compensation are owed from entitlement until full payment to the passenger by an operator or organizer of the flight. Lateness counts 21 or 45 days from the first written application, by the passenger or by an agent already asked under §15. Choosing the alternative ends the refund right and the reverse.
+* **§3.** Refund and compensation are owed from entitlement until full payment to the passenger by an operator or organizer of the flight. Lateness counts 21 or 45 days from the first written application for that right, by the passenger or by an agent already asked under §15. Choosing the alternative ends the refund right and the reverse. Accepting the carrier's offer is a choice of the alternative, and a written demand for a refund is a choice of the refund, without a second record.
 * **§5.** §5(ד) removes the whole section, and §5(ה) restores compensation only.
 * **§6.** The §6(ג) exemptions compare the proven notice day with the ticketed day. A refusal justified under §6(ד) removes that offer from (2) and (3), and removes (1) altogether. §6(ה) grounds protect against compensation only.
 * **§8.** §6(ה)(1)–(2) apply to advancement, Sabbath observance does not.
@@ -36,3 +37,7 @@ Gazette pages checked: ספר החוקים 3372, עמ׳ 304–307 §§1–3, off
 3. **§6(ד).** A passenger gets 20 days' notice and refuses an offer because a companion was left out. The draft lets the refusal defeat even the 14-day exemption, since the text disapplies all of §6(ג). `offers.facts` shows the shorter period.
 4. **§9א(ג).** The minister makes a 45-day order denying compensation and extends it by another 45. The draft tests each order separately. A cumulative cap would defeat the second (`order.facts`, `order-length.facts`).
 5. **§7.** Passengers have waited three hours and the flight has not left. The text speaks of a flight that departed late, so the draft gives food only once departure is recorded (`delay.facts`).
+
+## Blind sample
+
+A fresh same-provider model read the text and the rules without the tests or notes. It wrote 12 runnable records and no rejected ones, with 40 questions. Two answers differed before the repair and none after it, with its records unchanged. Repaired: a passenger who accepted the carrier's alternative kept the refund unless a second input recorded the choice (§3(ב)(4), `offers.facts`, and `delay.facts`, whose first question had expected the faulty answer), and one letter started both payment clocks whatever it asked for (§3(א)(2), §3(א)(4), `requests.facts`). No lawyer reviewed it.

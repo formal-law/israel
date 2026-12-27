@@ -1,0 +1,8 @@
+define case1()
+  under "A letter asking only for compensation does not start the refund clock, and a letter demanding a refund is itself the choice of one" if איחר_בתשלום(@אלון,@כרטיס_רון,@פיצוי_כספי,@20230718) and not איחר_בתשלום(@אלון,@כרטיס_רון,@השבת_תמורה,@20230718)
+define case2()
+  under "A letter asking only for compensation does not start the refund clock, and a letter demanding a refund is itself the choice of one (2)" if איחר_בתשלום(@אלון,@כרטיס_גיל,@השבת_תמורה,@20230624) and not איחר_בתשלום(@אלון,@כרטיס_גיל,@השבת_תמורה,@20230623)
+define case3()
+  under "A letter asking only for compensation does not start the refund clock, and a letter demanding a refund is itself the choice of one (3)" if חייב_לשלם(@אלון,@כרטיס_גיל,@פיצוי_כספי,@20230718) and not איחר_בתשלום(@אלון,@כרטיס_גיל,@פיצוי_כספי,@20230718)
+define case4()
+  under "A general letter written before the refund was chosen starts the compensation clock only" if איחר_בתשלום(@אלון,@כרטיס_טל,@פיצוי_כספי,@20230718) and not איחר_בתשלום(@אלון,@כרטיס_טל,@השבת_תמורה,@20230718)

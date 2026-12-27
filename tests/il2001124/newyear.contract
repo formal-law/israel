@@ -1,0 +1,8 @@
+define case1()
+  under "Three months from delivery may cross New Year" if החל_הליך_במועד(@מסמך2) and not החל_הליך_במועד(@מסמך3)
+define case2()
+  under "Three months from delivery may cross New Year (2)" if not זכאי_להחזרה(@דן,@מסמך1,@20260215) and זכאי_להחזרה(@דן,@מסמך1,@20260216)
+define case3()
+  under "Three months from delivery may cross New Year (3)" if not זכאי_להחזרה(@דן,@מסמך2,@20260216) and זכאי_להחזרה(@דן,@מסמך3,@20260216)
+define case4()
+  under "A removed company has three months to change its name, also across New Year" if חייב_לשנות_שם(@אלפא,@20260215) and not איחר_לשנות_שם(@אלפא,@20260215) and איחר_לשנות_שם(@אלפא,@20260216)

@@ -9,6 +9,8 @@ Consolidation: https://he.wikisource.org/w/index.php?oldid=2983380 (CC BY-SA 4.0
 ## How to supply records
 
 * Days are `YYYYMMDD`. Events count from their own day. A disciplinary suspension of the licence is recorded with its first day and the first day after it.
+* Unpaid years are counted only among the years of the record. Before asking about the bar or lapse for unpaid fees, give a date in every year since the licence.
+* A notary under the 1950 law is recorded once, with no date. Commencement on 11 June 1977 is a number in the rules and need not be among the dates.
 * Practice is recorded in non-overlapping periods with place, last day and months. A period without months leaves the tenure questions open.
 * Family is recorded as marriages and parents. Grandparents, descendants, siblings and in-laws are derived. A company is recorded as a person.
 * Each notarial act has one identity. Presence, signature and comparison are closed records. Identification, language ability and legal character are open findings.
@@ -18,7 +20,8 @@ Consolidation: https://he.wikisource.org/w/index.php?oldid=2983380 (CC BY-SA 4.0
 
 * §2(b): ten years are tested for every conviction and every penalty separately. The committee must also decide to use the power.
 * §4: publication is owed from the finding or decision until it is done.
-* §6: the annual fee binds a holder on 1 January. Payment bands are computed from the day of payment. The bar in §6(a1) starts on 1 April of the next year. A licence lapses at the end of the fifth unpaid year, and later payment does not revive it.
+* §6: the annual fee binds a holder on 1 January. Payment bands are computed from the day of payment. The bar in §6(a1) starts on 1 April of the next year. A licence lapses at the end of the fifth unpaid year, and later payment does not revive it. No fee is owed for a year that began after the lapse.
+* §54(b): a licence arises by grant or by this clause, and fees, lapse, cancellation, service and the tribunal's composition treat both alike. The deemed notary must still complete the §5 steps before serving, although the text could be read to excuse someone already in office.
 * §§43–44A: a cancelled licence needs a new grant. A voluntary or Bar-related suspension outlasts its cause until notice, payment and eligibility meet on one day. Renewal then follows by law.
 * §§10–18: each missing condition is a separate ground. A notarial act that breaches one has no special evidentiary force under §19 and does not satisfy §20(a).
 * §20(a1): applied to powers of attorney given from 3 February 2026.
@@ -34,3 +37,7 @@ Consolidation: https://he.wikisource.org/w/index.php?oldid=2983380 (CC BY-SA 4.0
 3. §44. Bar membership resumed on 10 June, but notice and payment came later. The draft keeps the suspension until then (`renewal.facts`, second question).
 4. §48. A notary under temporary suspension by the tribunal still presents as a notary. §48 lists only licence suspensions, but the first limb covers anyone not competent to serve. The draft includes such a notary. No record isolates this.
 5. §10. Is a half brother's wife within the prohibition? The draft says yes (`acts.facts`, third question).
+
+## Blind sample
+
+A fresh same-provider model read the text and the rules without the tests or notes. It wrote 12 runnable records and no rejected ones, with 40 questions. Three answers differed before the repair and none after it, with its records unchanged. Repaired: a notary deemed appointed under §54(b) owed no annual fee and never lost the licence for unpaid fees, and was recognised only if 11 June 1977 was among the record's dates. The tribunal's composition ignored such notaries too. The same edit stops charging fees for years after a licence has lapsed (`transition.facts`). No lawyer reviewed it.

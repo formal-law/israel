@@ -1,0 +1,4 @@
+define case1()
+  under "Three months abroad are counted across New Year and to the end of a shorter month" if not שהה_בחוץ_יותר_משלושה_חודשים(@20241115,@20250215) and שהה_בחוץ_יותר_משלושה_חודשים(@20241115,@20250216)
+define case2()
+  under "Three months abroad are counted across New Year and to the end of a shorter month (2)" if not שהה_בחוץ_יותר_משלושה_חודשים(@20241130,@20250228) and שהה_בחוץ_יותר_משלושה_חודשים(@20241130,@20250301)
