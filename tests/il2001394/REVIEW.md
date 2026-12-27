@@ -21,7 +21,7 @@ Days are YYYYMMDD. One act has one doer and one day. One proceeding is one compl
 - **19–30.** A committee has only the first two grounds of §17, within the regulations. A transfer ordered at once is not stayed by an appeal.
 - **25, 34, 35, 41E.** Ceilings are computed from recorded amounts, with an open finding when an amount or a period is missing for a pay reduction.
 - **40, 43.** Tribunal sanctions wait for delivery and the appeal period or for delivery of the appeal judgment. Reversal of dismissal or transfer runs from the day it was carried out.
-- **47.** The duty to suspend after an indictment ends with a written waiver after consultation. Review is due on the sixth-month day and every nine months after the last review.
+- **47.** The duty to suspend after an indictment ends with a written waiver after consultation. Review is due on the sixth-month day and every nine months after the last review. In §§47(ה1) and 49(א) a period with no matching day in its last month ends on that month's last day, so six months from 31 August end on the last day of February.
 - **48.** The first day counts, so an urgent suspension from 1 January covers 14 January and not 15 January.
 - **49.** Pay for a month is asked on one day of that month. The result is the lower of the rate and the salary less outside earnings.
 - **55A.** The list of missing subjects is asked for a reporting year. No due day appears in the text.

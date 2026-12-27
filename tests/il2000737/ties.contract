@@ -1,0 +1,4 @@
+define case1()
+  under "A second tie at the same meeting is not the deferred vote, so the chair cannot decide it" if נדחתה_לישיבה_נוספת(@ה2) and not התקבלה(@ה2)
+define case2()
+  under "A second tie at the same meeting is not the deferred vote, so the chair cannot decide it (2)" if התקבלה(@ה3) and not נדחתה_לישיבה_נוספת(@ה3)

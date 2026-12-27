@@ -30,3 +30,7 @@ Dates are YYYYMMDD and amounts whole shekels. Each payment or endorsement is one
 3. **§2(g1)(2)(b).** A private person discounts a foreign currency bill of 20,000. Does the 25,000 figure also relax §2(g)? The draft leaves it open (`special`).
 4. **§2(f).** Does the higher limit depend on the client not being a business? The draft says so (`tourist`).
 5. **§6(c).** Is the rate applied to all cash or only to the part above the allowance? The definition of cash payment supports the excess (`parts`).
+
+## Blind sample
+
+A fresh same-provider model read the text and the rules without the tests or notes. It wrote 44 runnable records and no rejected ones, with 45 questions. No answer differed, so nothing changed in the rules. Two of its first records contained its own mistakes and were replaced by a corrected one. No lawyer reviewed it.

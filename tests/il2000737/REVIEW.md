@@ -14,6 +14,7 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 - Dates are YYYYMMDD, broadcast times HHMM. Budget amounts are in thousands of shekels, station commission and winnings in shekels.
 - Each term of office has its own identifier. An extension is a new term of the same person.
 - One receipt is one separately redeemable combination of bets. The holder on payment day may differ from the person coded on issue.
+- A resignation is recorded with the authority that received it, and takes effect only at the one that made the appointment. The chief executive's must reach both the council and the Minister. A member of the old council needs a term record too, so that leaving can be recorded.
 - `פעל_לגבי` records an approval, consent or consultation about one document. A missing approval counts as not given.
 - A budget proposal needs all six components, zero included. Otherwise the floors remain an open finding.
 - Unfitness, conflict, justification for absence, identity match and doubt, and sport content of a broadcast are findings that may stay open.
@@ -21,8 +22,9 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 
 ## Reading by section
 
-- 4–4ב: seven of the thirteen members are its majority. A member continues after three years until replaced, for less than six more months. Removal needs a ground and a hearing. Consultation with the chair is needed only for absence.
-- 5: votes count only at a meeting with a quorum. Abstentions are ignored. The chair may decide only after a second tie.
+- 4–4ב: seven of the thirteen members are its majority. A member continues after three years until replaced, for less than six more months. Removal needs a ground and a hearing. Consultation with the chair is needed only for absence. A member of the council that continued under amendment 15 §16 also leaves by resignation, change of status, removal or replacement (`leaving`).
+- 5: votes count only at a meeting with a quorum. Abstentions are ignored. The chair may decide only after a second tie at another meeting (`ties`). A majority at a repeat vote in the same meeting is accepted, though §5(ב) could be read to bar that vote.
+- 6(ט)–(יב): the chief executive's removal needs a ground and a hearing, and for poor performance also the Minister's approval (`leaving`).
 - 7, 9: reports are due on fixed calendar days, and each transfer fifteen days after the due day, even if the report came early.
 - 8א: the station cap is cumulative over the three bands.
 - 8א1: broadcasts from 13:00 up to but excluding 19:00 are barred.
@@ -41,3 +43,7 @@ Not modelled: contents of delegated rules, the committee's qualitative duties, t
 3. Section 4א(ב). A term ends and nobody is appointed. Does the six-month limit apply to the holdover, or only to a renewed term? The draft limits the holdover, and the member then leaves. Record: `council`.
 4. Section 4ב(ד). A member resigns, or leaves the ministry. Is a hearing needed first, since the subsection also refers to subsection (א)? The draft ends the office without one. Record: `council`.
 5. Section 10ב(ו)(1). A presenter's identity check has been done, but someone raises a doubt that is unresolved. Is payment barred at once? The draft leaves the answer open until the doubt is found to exist or not. Record: `identity`.
+
+## Blind sample
+
+A fresh same-provider model read the text and the rules without the tests or notes. It wrote 19 runnable records and two rejected ones, with 46 questions. Two answers differed before the repair. A second tie at the same meeting let the chair decide, and a member of the old council who had resigned still counted as serving. The chair now needs a tie at an earlier, different meeting (`ties.facts`), and the old council reads the events that end a term (`leaving.facts`). The rejected records could not name who received a resignation, or remove the chief executive without a hearing. Both can now be recorded (`leaving.facts`). With the records unchanged, 18 run and none differs. The nineteenth, the resignation, is now refused because it names no recipient, and it agrees once the recipient is added. No lawyer reviewed it.

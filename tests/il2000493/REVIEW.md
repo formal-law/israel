@@ -78,7 +78,8 @@ exercise and the official decision. Both had two clean model readings.
   and one addressee per proceeding. Supply links to its underlying item,
   account, encounter or report, the applicable external fine or amount
   due, continuation days, and prior sanction or conviction. Repeat and
-  continuing additions are checked separately. An assessment follows the
+  continuing additions are checked separately. A repeat within two years
+  includes the second anniversary, see [marking](marking.facts). An assessment follows the
   same procedure without reduction. Timely written representations require
   a decision. Silence creates a demand at day 30 and starts a fresh 30 days.
   Demand dates and amount update dates differ. A judicial stay changes the

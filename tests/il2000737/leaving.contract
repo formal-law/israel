@@ -1,0 +1,8 @@
+define case1()
+  under "A member of the old council stops serving when the letter reaches whoever appointed the member" if חבר_מכהן(@דן,@20230930) and not חבר_מכהן(@דן,@20231002)
+define case2()
+  under "A member of the old council stops serving when the letter reaches whoever appointed the member (2)" if חבר_מכהן(@רות,@20231002)
+define case3()
+  under "The chief executive leaves on removal after a hearing, or once both the council and the Minister have the resignation" if מנהל_כללי_מכהן(@גל,@20250102) and not מנהל_כללי_מכהן(@נעמי,@20250102)
+define case4()
+  under "The chief executive leaves on removal after a hearing, or once both the council and the Minister have the resignation (2)" if מנהל_כללי_מכהן(@אור,@20250102) and not מנהל_כללי_מכהן(@אור,@20250302)

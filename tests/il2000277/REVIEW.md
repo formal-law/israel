@@ -15,7 +15,7 @@ Days are `YYYYMMDD`. Events are closed: list them all. Findings on status, forei
 * §§1, 2, 5 and XXX. The agreement applies from the exchange of notes. After written notice by either party it lasts to the end of the anniversary. The Foreign Minister's two publication duties are separate and do not affect validity.
 * §3 and VIII.9(c). Transfer from detention needs an American request and an order of the very court that ordered the detention, after an application by the Attorney General or a delegate.
 * I–II. Force, civilian component and dependants are distinct. Dependants are personnel but never get American primary jurisdiction, official-duty immunity or the force waiver.
-* VIII. Exclusive and concurrent jurisdiction follow from the two criminal laws. An official-duty certificate after an Israeli indictment is conclusive in the draft unless consultation ends otherwise. Discovery, request, decision and notice each have their own day. Days 25, 30 and 60 are in time.
+* VIII. Exclusive and concurrent jurisdiction follow from the two criminal laws. An official-duty certificate after an Israeli indictment is conclusive in the draft unless consultation ends otherwise. Discovery, request, decision and notice each have their own day. Days 25, 30 and 60 are in time. A late notice under VIII.5 ends the duty to notify but remains late, as under VIII.7 (`waiver.facts`).
 * VIII.9–13. Notice of arrest, access, custody, production, retrial and the fifteen guarantees are separate. Production ends a year after indictment, or two years if an appeal after conviction was filed within the first.
 * The letter governs offences abroad only. Military handling needs an investigation, a finding and pending charges.
 * IX–XI and Annex B. Waiver requires the right claimant, the right property and official use. If Israel elected the substitute procedure within three years, it takes claims arising wholly after the day of delivery. Shares are 75/25 or 50/50.
@@ -30,3 +30,7 @@ Left to outside evidence: American law, the 1987 memorandum, regulations and cus
 3. VIII.7: Israel decides after more than 25 days that its interests require a trial. Is the duty to waive already fixed? The draft lets the late decision end it and marks the delay (`waiver.facts`).
 4. VIII.9(c): an appeal is filed after the first year. Does production resume? The draft says no. `custody.facts` tests an appeal on the last day.
 5. XV.1: a family that exports one car imports a third. Is it exempt? The draft counts imports, not cars still held (`imports.facts`).
+
+## Blind sample
+
+A fresh same-provider model read the text and the rules without the tests or notes. It wrote 15 runnable records and no rejected ones, with 40 questions. One answer differed before the repair and none after it, with its records unchanged. Repaired: the lateness of a VIII.5 notice disappeared on the day the late notice was given. No lawyer reviewed it.

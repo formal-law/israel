@@ -1,0 +1,8 @@
+define case1()
+  under "A suspension decided on 31 August. The sixth month ends on the last day of February" if חובת_בחינת_ההשעיה(@ס3,@20250228) and not חובת_בחינת_ההשעיה(@ס3,@20250227)
+define case2()
+  under "A review on 31 May. The ninth month ends on the last day of February in a leap year" if חובת_בחינת_ההשעיה(@ס3,@20280229) and not חובת_בחינת_ההשעיה(@ס3,@20280228)
+define case3()
+  under "Half pay from 30 November ends before the last day of February" if שיעור_התשלום(@ס4,@20250227,@50) and not שיעור_התשלום(@ס4,@20250227,@100)
+define case4()
+  under "Half pay from 30 November ends before the last day of February (2)" if שיעור_התשלום(@ס4,@20250228,@100) and not שיעור_התשלום(@ס4,@20250228,@50)
