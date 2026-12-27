@@ -1,0 +1,8 @@
+define case1()
+  under "Thirty-one days are skipped in an information request, wherever the period meets them" if חלפה_תקופת_המידע(@ב1,@20231202) and not חלפה_תקופת_המידע(@ב1,@20231201)
+define case2()
+  under "Thirty-one days are skipped in an information request, wherever the period meets them (2)" if חלפה_תקופת_המידע(@ב2,@20231207) and not חלפה_תקופת_המידע(@ב2,@20231206)
+define case3()
+  under "Thirty-one days are skipped in an information request, wherever the period meets them (3)" if חלפה_תקופת_המידע(@ב3,@20231006)
+define case4()
+  under "Thirty-one days are skipped in an information request, wherever the period meets them (4)" if חלף_המועד(@ב4,@20231201)

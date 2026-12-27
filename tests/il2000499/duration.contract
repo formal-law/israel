@@ -1,0 +1,6 @@
+define case1()
+  under "An authorised manager may be appointed for three months and not a day more" if תקופת_המינוי_מותרת(@מינוי_א) and not תקופת_המינוי_מותרת(@מינוי_ב)
+define case2()
+  under "The order stops binding when the state of emergency ends" if הצו_מחייב(@הפעלה,@טל,@20200603) and not הצו_מחייב(@הפעלה,@טל,@20200604)
+define case3()
+  under "A request to cancel a personal order may come after nine months" if רשאי_לבקש_ביטול(@הפעלה,@טל,@20201201) and not רשאי_לבקש_ביטול(@הפעלה,@טל,@20201130)

@@ -1,0 +1,8 @@
+define case1()
+  under "A person named in an order may appeal for fifteen days and a person who is not named may not" if רשאי_לערור(@הפעלה,@טל,@20200318) and not רשאי_לערור(@הפעלה,@טל,@20200319)
+define case2()
+  under "A person named in an order may appeal for fifteen days and a person who is not named may not (2)" if not (רשאי_לערור(@הפעלה,@גל,@20200318))
+define case3()
+  under "An order sent by registered mail binds after two days" if הצו_מחייב(@הפעלה,@טל,@20200303) and not הצו_מחייב(@הפעלה,@טל,@20200302)
+define case4()
+  under "Closing a business cannot be delegated and an audit can" if צו_כשר(@בדיקה) and not צו_כשר(@סגירה)

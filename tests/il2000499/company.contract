@@ -1,0 +1,8 @@
+define case1()
+  under "No liquidation against a company under a finance minister's order, and none is stopped before the order" if ההליך_חסום(@פירוק_א) and not ההליך_חסום(@פירוק_ב)
+define case2()
+  under "A special manager serves three years" if מפקח_מיוחד_מכהן(@גל,@מספנות,@20230228) and not מפקח_מיוחד_מכהן(@גל,@מספנות,@20230301)
+define case3()
+  under "The deduction from the price is limited to a quarter and to the seller's profit" if not ניכוי_חורג(@אורז,@25) and ניכוי_חורג(@סוכר,@25)
+define case4()
+  under "An officer does not sit on an order of the minister in charge of that officer" if מנוע_מלשבת(@דר,@צו_א) and not מנוע_מלשבת(@דר,@צו_ב)
