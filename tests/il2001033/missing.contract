@@ -1,0 +1,4 @@
+define case1()
+  under "A donation in a roster without any in-window number" if across some record (איסור_תרומת_תאגיד(@אור,@אגודה,@חורף)) and across some record (not (איסור_תרומת_תאגיד(@אור,@אגודה,@חורף)))
+define case2()
+  under "Without an employment duration even one candidate year count remains open" if across some record (שנת_ותק_בתוספת(@אור,@רות,@4)) and across some record (not (שנת_ותק_בתוספת(@אור,@רות,@4)))
