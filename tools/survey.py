@@ -57,6 +57,19 @@ def signs(source):
     return len(kinds), len(rules), found
 
 
+def chapter_book(unit):
+    """Resolve a chapter or extract only when the matching receipt and assembly list it."""
+    receipt = unit.parent.with_suffix(".slices.json")
+    split = unit.parent / "split.json"
+    if receipt.is_file() and split.is_file():
+        info = json.loads(receipt.read_text())
+        if unit.name in info.get("files", {}):
+            cases = json.loads(split.read_text())["assemblies"].values()
+            if any(unit.name in case["books"] for case in cases):
+                return (receipt.parent / info["book"]).resolve()
+    return unit
+
+
 def references(path, parents=()):
     """Resolve each source at its declaring manifest and retain the chain of includes."""
     if not parents and path.name.endswith(".slices.json"):
@@ -73,7 +86,10 @@ def references(path, parents=()):
         if kind == "include":
             yield from references((path.parent / file).resolve(), chain)
         elif kind in ("book", "library", "interpretation", "record"):
-            yield (path.parent / file).resolve(), chain[1:]
+            source = (path.parent / file).resolve()
+            if kind == "book" and source.parent.suffix == ".units":
+                source = chapter_book(source)
+            yield source, chain[1:]
 
 
 def tests_by_law(folder, book, snapshots):

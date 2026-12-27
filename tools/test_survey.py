@@ -104,6 +104,27 @@ book ../../../lawbook-israel/rent/rules.law as lease
         self.assertNotIn("tests/", self.report("sale"))
         self.assertIn("1 without tests", self.report())
 
+    def test_chapter_jobs_use_the_matching_receipt_and_edition(self):
+        for stem, book in [("old", "../../publications/1990/files/sale/rules.law"),
+                           ("new", "../../../lawbook-israel/sale/rules.law")]:
+            self.write(f"tests/sale/{stem}.slices.json", json.dumps({
+                "book": book, "files": {"part.law": "", "excerpt.law": "", "record.law": ""}}))
+            self.write(f"tests/sale/{stem}.units/split.json", json.dumps({"assemblies": {
+                "part": {"books": ["part.law", "excerpt.law", "unlisted.law"], "record": "record.law"}}}))
+            for name in ("part", "excerpt", "record", "unlisted"):
+                self.write(f"tests/sale/{stem}.units/{name}.law")
+        self.write("tests/sale/now.parts", "book new.units/part.law\nbook new.units/excerpt.law\n")
+        self.write("tests/shared/from.parts", "book ../sale/old.units/excerpt.law\n")
+        self.write("tests/civil/pinned.parts", "include ../shared/from.parts\n")
+        self.write("tests/sale/ignored.parts", "book old.units/record.law\nbook old.units/unlisted.law\n"
+                   "book missing.units/part.law\nrecord old.units/part.law\n")
+        report = self.report("sale")
+        self.assertIn("tests/sale/now.parts  lawbook-israel (--draft reads 2001)", report)
+        self.assertIn("tests/civil/pinned.parts  publications/1990 via tests/shared/from.parts", report)
+        self.assertNotIn("ignored.parts", report)
+        rows = {row["law"]: row for row in csv.DictReader(StringIO(self.report("--csv")))}
+        self.assertEqual(rows["sale"]["tests"], "4")
+
     def test_circular_include_is_reported(self):
         self.write("tests/civil/bad.parts", "include ../shared/loop.parts\n")
         self.write("tests/shared/loop.parts", "include ../civil/bad.parts\n")

@@ -101,7 +101,7 @@ def report(test, rules, place, estimate):
             if answers.exists():
                 total += len(json.loads(answers.read_text()))
             size = f", {nodes(redirect(test, tmp, place))} nodes" if estimate else ""
-            print(f"    whole book, {total} check{'s' if total != 1 else ''}{size}")
+            print(f"    manifest, {total} check{'s' if total != 1 else ''}{size}")
             return
         folder, assemblies, spans, also, extracts = split_plan(test, rules)
         print("    part  lines  checks" + ("  nodes" if estimate else "") + "  also in")

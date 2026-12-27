@@ -1,10 +1,13 @@
 """Run with python3 -B tools/test_chapter_plan.py."""
+from contextlib import redirect_stdout
+from io import StringIO
 import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
+from unittest.mock import patch
 
-from chapter_plan import digest, jobs_per_edition, split_plan
+from chapter_plan import digest, jobs_per_edition, report, split_plan
 
 
 class ChapterPlan(unittest.TestCase):
@@ -58,6 +61,14 @@ class ChapterPlan(unittest.TestCase):
         self.update_receipt()
         with self.assertRaisesRegex(ValueError, "do not reproduce"):
             split_plan(self.receipt, self.rules)
+
+    def test_manifest_can_load_a_single_chapter(self):
+        job = self.rules.parent / "one.parts"
+        job.write_text("book law.units/a.law\n")
+        job.with_suffix(".contract").write_text("define check_one\n")
+        with patch("chapter_plan.ROOT", job.parent), redirect_stdout(StringIO()) as output:
+            report(job, self.rules, None, False)
+        self.assertIn("manifest, 1 check", output.getvalue())
 
     def test_current_and_historical_jobs(self):
         jobs = {"old": {("earlier", ())}, "combined": {("latest", ()), ("later", ("shared",)), ("earlier", ())}}
