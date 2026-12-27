@@ -1,8 +1,42 @@
-First reading of [pinned revision](https://he.wikisource.org/w/index.php?oldid=3099010), CC BY-SA 4.0. [Official gazette](https://fs.knesset.gov.il/25/law/25_lsr_14308264.pdf).
-Gazette pages checked: SH 3572 cover and p.992 enactment note, p.1032 §124 and pp.1035–36 §138(a)–(g) in official PDF. §124 changes the title cited in schedule two item 12 on 28 July 2028 under §138(a). None of the exceptions applies. The current text retains בזק ושידורים.
-[SH 2054](https://olaw.org.il/laws/law-2054.pdf) pp.279–281 §§32–43 in the issue text and images pp.279–280 supply the twelve historical amendments omitted by the mirror. Their targets are read as of 2006. The funding extension to June 15 2027 is a pinned annotation, separate from §27. Earlier amendments and orders are not independently consolidated.
-Expected before drafting — item 11 authority cessation day 90 with notice precludes certification, cessation by another authority does not. Day 45 ordinary opt out succeeds, 46 needs an extension. Missing extension remains open. Securities exclude opt in. A party recommendation bars that evaluator for that settlement alone. Recovery period 24 months is within the ceiling, 25 is beyond it.
+# Class Actions Law, 2006
 
-One proceeding identifies one application and its resulting action and primary proposed class, at a given procedural stage. Transfers compare distinct proceedings. Actor identities span claimants, respondents, counsel, institutions, evaluators and committee members. Cessation binds respondent and proceeding, evaluator conflicts bind person and settlement. A settlement is one version in one proceeding, distinct from the approval decision. Committee meetings and regulated instruments have separate identities. Elapsed days and months are nonnegative and measured from the specified triggering event. §9 uses publication for older claims. Annual limitation periods use the anniversary of the applicable trigger. Numbered schedule headings use standard spelling שנייה for indexing. The first schedule's cross reference is retained as printed in the pinned source.
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-The record tests independent questions including a hypothetical approval on the same docket as the cessation check. No inference of actual judicial approval from satisfaction of prerequisites. External classifications, prima facie findings, suitability and special reasons, regulatory deadlines and the historical registration start remain open. The first reading represents selected effects of earlier amendments, without reconstructing all versions of amended statutes or judicial practice. Thirteen contracts passed. Changing the latest cessation day from inclusive to exclusive failed cessation().
+## Sources
+
+[Pinned revision](https://he.wikisource.org/w/index.php?oldid=3099010), CC BY-SA 4.0, and the [official gazette](https://fs.knesset.gov.il/25/law/25_lsr_14308264.pdf), SH 3572. An earlier reading checked the enactment note on p. 992, §124 on p. 1032 and §138(a)–(g) on pp. 1035–36. §124 changes only the title of the communications law cited in item 12 of the second schedule, two years after publication, so the present text keeps the old title.
+
+[SH 2054](https://olaw.org.il/laws/law-2054.pdf) pp. 279–281 supplies the 2006 amendments in §§32–43, which the mirror omits. The funding extension to 15 June 2027 is a pinned annotation and not part of §27. Earlier amendments are not consolidated here, so the rules on the distribution fund (§§20, 27A), objectors (§18(d1)) and later schedule items should not be used for days before those amendments.
+
+## How to supply records
+
+Dates are `YYYYMMDD`. A question about a day reads events up to and including it. One proceeding is one application with the action certified from it. Give a combined case one ID per cause and remedy, since item 11 restitution excludes the customer route. Each settlement version, published notice, regulation and meeting has its own ID.
+
+Filings, decisions, appointments, notices, payments and registers are closed and must be complete. Evaluations are open: common questions, prospects, adequate representation, prima facie damage, special circumstances, fairness of a settlement. Missing dates for the start of the registry, the accrual of a cause, the end of limitation and the end of collection have separate open findings, read only when no date is recorded.
+
+Record each fee determination as an addition to the permitted total. Payments of the same amount to one person on one day, or to one member at all (`שולם_לחבר`), must be merged. `סוף_ההתיישנות` is the last day under general limitation law, without §26.
+
+## Reading by section
+
+* **2, 4** Standing is tested on the filing day. An organization needs a full year of activity that has not ended.
+* **3, second schedule** Defendant classes and causes are lists. Whether a matter is between the business and a customer, and whether a payment was compulsory, stay open.
+* **5–7** “Earlier” means an earlier filing day. Applications filed on the same day need an outside decision. Actual court jurisdiction beyond the administrative route is external.
+* **8** Certification is a power. With every condition met but no applicant with standing, certification with replacement is a duty.
+* **9, 45(d)(3)** Day 90 is included. Renewed collection before the determining date undoes a cessation. Older applications count from 12 March 2006.
+* **10–12, 24, 26** One membership definition serves judgment, relief and limitation. The section 26 year includes its anniversary. While an application is pending the claim is treated as preserved, since each outcome preserves it.
+* **16** Request, approval, actual withdrawal and benefit are separate. Representation of a subclass is not modelled in the replacement route.
+* **18–19** Approval waits for the objection period to end. The text implies this and does not say it.
+* **20–23** The considerations for reward and fee amounts are left to the court. Conditional fees under §§19(f) and 23(d) are not modelled.
+* **27** Seven years are read through 12 March 2013. Rules on the budget programme and assistance criteria are external.
+* **28, 45(a)** Registry duties start on day 30 after the registry opened.
+* **32–43** Only the repeal date, the environmental reward and the links still used by this law are stated.
+
+External: contents of ministerial regulations (§§5, 6, 25, 31), forms of publication (§25(e)), and appeals other than leave under §8(d).
+
+## Questions for review
+
+1. **§21** An authority kept collecting after the application was filed. Does the 24-month limit also exclude those later payments? The draft excludes only payments older than 24 months. `restitution.facts` shows the lower boundary.
+2. **§20(e)** Does the exception for accessibility claims cover exemplary damages as well as damages without proof? The draft applies it to both. See `relief.facts`.
+3. **§45(a)** The registry duties commence “within thirty days” of its opening. Does a filing on day 10 already require a search? The draft says no. See `priority.facts`.
+4. **§9(b)** An authority stops collecting on day 60 and resumes on day 80. The draft lets certification proceed. See `authority.facts`.
+5. **§26** A proposed member sues alone while the application is pending, after ordinary limitation has ended. The draft treats the claim as preserved. See `transition.facts` for the limits.

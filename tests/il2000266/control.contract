@@ -1,0 +1,8 @@
+define case1()
+  under "A lawful holding becomes forbidden when its permit expires" if החזקה_אסורה(@כללית,@מרפאה,@19970602) and not החזקה_אסורה(@כללית,@מרפאה,@19970601)
+define case2()
+  under "A lawful holding becomes forbidden when its permit expires (2)" if חובת_השרים_להורות(@כללית,@מרפאה,@19970602) and הפרה_לפי_47ב(@כללית,@19970602)
+define case3()
+  under "Nineteen per cent of one class is too little, and a permit after the purchase is too late" if החזקה_אסורה(@לאומית,@מעבדה,@19970501) and החזקה_אסורה(@לאומית,@מכון,@19970501)
+define case4()
+  under "Two funds may hold half of a foreign company together" if not (החזקה_אסורה(@מכבי,@בית_חולים_זר,@19970501))

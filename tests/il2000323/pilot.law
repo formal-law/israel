@@ -1,0 +1,35 @@
+# Written by tools/cases.py from pilot.facts. Change that file.
+סוג אדם = רות, טל
+סוג אירוע = אין
+סוג בקשה = אין
+סוג בקשת_צו = אין
+סוג גוף = אין
+סוג הוראה = אין
+סוג ישיבה = אין
+סוג כמות = 0
+סוג כתב = אין
+סוג לשכה = אין
+סוג מידע = אין
+סוג מסמך = אין
+סוג מעשה = אין
+סוג נזק = אין
+סוג פעולה = אין
+סוג צו_בדיקה = אין
+סוג שנה = 0
+סוג שנים = 0
+סוג תאריך = 20170531, 20170601, 20130101, 20130630, 20130701
+
+# During the pilot the law reached only those who agreed in writing, and from June 2017 everyone
+כן התקיים_תנאי(תקנות_סעיף_35א,20130101)
+כן נכנס_צו_מבחן(20130630)
+כן נרשם_במרשם(רות,20130101)
+כן נרשם_במרשם(טל,20130101)
+כן הסכים_למבחן_בכתב(רות,20130701)
+
+# Refusing the pilot costs no rights, though faster service for card holders is not a loss of rights
+כן נשללה_זכות(טל,20130701)
+כן בשל_אי_הסכמה(טל,20130701)
+
+# A resident outside the pilot may still receive a biometric passport without storage in the database
+כן זכאי_למסמך_נסיעה(טל,20130701)
+כן תימנע_כניסה_למדינה(טל,20130701)

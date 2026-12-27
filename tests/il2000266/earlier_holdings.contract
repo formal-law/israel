@@ -1,0 +1,8 @@
+define case1()
+  under "Management in Judea and Samaria is not abroad, but incorporation under foreign law is" if תאגיד_חוץ(@תחנה_זרה) and not תאגיד_חוץ(@תחנה)
+define case2()
+  under "A holding lawful before commencement is protected for one year" if החזקה_אסורה(@מכבי,@ותיקה,@19980101) and not החזקה_אסורה(@מכבי,@ותיקה,@19971231)
+define case3()
+  under "A holding lawful before commencement is protected for one year (2)" if across some record (החזקה_אסורה(@מכבי,@מסופקת,@19971231)) and across some record (not (החזקה_אסורה(@מכבי,@מסופקת,@19971231)))
+define case4()
+  under "A holding lawful before commencement is protected for one year (3)" if החזקה_אסורה(@מכבי,@מסופקת,@19971231) or הוחזקו_כדין_ערב_התחילה(@מכבי,@מסופקת)
