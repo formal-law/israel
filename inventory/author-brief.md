@@ -42,6 +42,8 @@ old structure cannot carry the distinction. Do not polish wording.
 8. **Commencement.** A date guard on every rule can erase earlier rights. Apply an amendment to what its clause
    says it applies to. If the earlier wording is unavailable, use an explicit open finding for the prior law.
    If a right needs two events, test both on the day asked about, so that it starts at the later one.
+   When an appeal or extension moves a period, the original deadline must stop applying, also while the appeal is pending.
+   A cure, answer or repayment counts only for a notice that came before it.
 9. **Boundaries.** “Within”, “at least”, “before”, “more than” each decide the last day. Compute anniversaries by
    calendar day, never by the order of events within a day.
 
