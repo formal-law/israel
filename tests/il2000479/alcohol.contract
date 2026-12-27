@@ -1,0 +1,4 @@
+define case1()
+  under "A father giving beer in a park is excused only in the family circle and with the guardian's consent" if not (קטין_שישה(@אב,@פיקניק,@נער))
+define case2()
+  under "A father giving beer in a park is excused only in the family circle and with the guardian's consent (2)" if קטין_שישה(@אב,@מפגש,@נער)

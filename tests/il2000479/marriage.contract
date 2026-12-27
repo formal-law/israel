@@ -1,0 +1,4 @@
+define case1()
+  under "A second marriage in Israel is bigamy unless the first ended by proof before it" if ריבוי_חמש(@דן,@נישואי_דן_לרות,@רות,@נישואי_דן_לתמר,@תמר)
+define case2()
+  under "A second marriage in Israel is bigamy unless the first ended by proof before it (2)" if not (ריבוי_חמש(@אור,@נישואי_אור_לרות,@רות,@נישואי_אור_לתמר,@תמר))

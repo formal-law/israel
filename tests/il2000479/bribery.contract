@@ -1,0 +1,8 @@
+define case1()
+  under "Asking for a bribe is taking one even when it is refused" if מאסר_חלופי(@פקיד,@קבלן,@בקשת_הפקיד,@120)
+define case2()
+  under "Asking for a bribe is taking one even when it is refused (2)" if not (מאסר_חלופי(@שכן,@קבלן,@בקשת_השכן,@120))
+define case3()
+  under "The alternative fine is the higher of five times the tariff and four times the benefit" if קנס_חלופי(@פקיד,@קבלן,@בקשת_הפקיד,@1200000)
+define case4()
+  under "The alternative fine is the higher of five times the tariff and four times the benefit (2)" if not (קנס_חלופי(@פקיד,@קבלן,@בקשת_הפקיד,@1130000))

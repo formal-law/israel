@@ -1,0 +1,6 @@
+define case1()
+  under "A family offence against a child can be charged until ten years after the thirty fourth birthday" if אישום_אפשרי(@קרוב,@תיק_ראשון,@מעשה_ישן,@נפגעת,@20020501)
+define case2()
+  under "A family offence against a child can be charged until ten years after the thirty fourth birthday (2)" if not (אישום_אפשרי(@קרוב,@תיק_מאוחר,@מעשה_ישן,@נפגעת,@20020501))
+define case3()
+  under "A family offence against a child can be charged until ten years after the thirty fourth birthday (3)" if not (אישום_אפשרי(@קרוב,@תיק_בלי_אישור,@מעשה_ישן,@נפגעת,@20020501))

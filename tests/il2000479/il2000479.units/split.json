@@ -1,5 +1,6 @@
 {
   "parts": [
+    "calendar",
     "pn01",
     "pn02",
     "pn03",
@@ -21,8 +22,16 @@
     "pnIntent"
   ],
   "assemblies": {
+    "calendar": {
+      "books": [
+        "calendar.law"
+      ],
+      "record": "calendar.cases.law",
+      "contract": "calendar.contract"
+    },
     "pn01": {
       "books": [
+        "pn01-deps.law",
         "pn01.law"
       ],
       "record": "pn01.cases.law",
@@ -30,6 +39,7 @@
     },
     "pn02": {
       "books": [
+        "pn02-deps.law",
         "pn02.law"
       ],
       "record": "pn02.cases.law",
@@ -37,6 +47,7 @@
     },
     "pn03": {
       "books": [
+        "pn03-deps.law",
         "pn03.law"
       ],
       "record": "pn03.cases.law",
@@ -44,6 +55,7 @@
     },
     "pn04": {
       "books": [
+        "pn04-deps.law",
         "pn04.law"
       ],
       "record": "pn04.cases.law",
@@ -51,6 +63,7 @@
     },
     "pn05": {
       "books": [
+        "pn05-deps.law",
         "pn05.law"
       ],
       "record": "pn05.cases.law",
@@ -58,6 +71,7 @@
     },
     "pn06": {
       "books": [
+        "pn06-deps.law",
         "pn06.law"
       ],
       "record": "pn06.cases.law",
@@ -65,6 +79,7 @@
     },
     "pn07": {
       "books": [
+        "pn07-deps.law",
         "pn07.law"
       ],
       "record": "pn07.cases.law",
@@ -72,6 +87,7 @@
     },
     "pn08": {
       "books": [
+        "pn08-deps.law",
         "pn08.law"
       ],
       "record": "pn08.cases.law",
@@ -79,6 +95,7 @@
     },
     "pn09": {
       "books": [
+        "pn09-deps.law",
         "pn09.law"
       ],
       "record": "pn09.cases.law",
@@ -86,6 +103,7 @@
     },
     "pn10": {
       "books": [
+        "pn10-deps.law",
         "pn10.law"
       ],
       "record": "pn10.cases.law",
@@ -93,6 +111,7 @@
     },
     "pn11": {
       "books": [
+        "pn11-deps.law",
         "pn11.law"
       ],
       "record": "pn11.cases.law",
@@ -100,6 +119,7 @@
     },
     "pn12": {
       "books": [
+        "pn12-deps.law",
         "pn12.law"
       ],
       "record": "pn12.cases.law",
@@ -107,6 +127,7 @@
     },
     "pn13": {
       "books": [
+        "pn13-deps.law",
         "pn13.law"
       ],
       "record": "pn13.cases.law",
@@ -114,6 +135,7 @@
     },
     "pn14": {
       "books": [
+        "pn14-deps.law",
         "pn14.law"
       ],
       "record": "pn14.cases.law",
@@ -121,6 +143,7 @@
     },
     "pn15": {
       "books": [
+        "pn15-deps.law",
         "pn15.law"
       ],
       "record": "pn15.cases.law",
@@ -128,6 +151,7 @@
     },
     "pn16": {
       "books": [
+        "pn16-deps.law",
         "pn16.law"
       ],
       "record": "pn16.cases.law",

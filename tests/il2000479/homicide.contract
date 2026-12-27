@@ -1,0 +1,8 @@
+define case1()
+  under "A planned killing carries mandatory life and a reckless one is not murder" if מחמיר_חיים(@דן,@ירי_דן,@קורבן)
+define case2()
+  under "A planned killing carries mandatory life and a reckless one is not murder (2)" if רצח(@דן,@ירי_דן,@קורבן)
+define case3()
+  under "A mother who kills a baby in post birth distress gets five years only before the first birthday" if תינוק_חמש(@תמר,@מעשה_תמר,@תינוק)
+define case4()
+  under "A mother who kills a baby in post birth distress gets five years only before the first birthday (2)" if not (תינוק_חמש(@אור,@מעשה_אור,@תינוקת))

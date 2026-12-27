@@ -1,0 +1,4 @@
+define case1()
+  under "Signing up fifty voters is presumed to give marked influence and forty nine is not" if השפעה_ניכרת(@דן,@מועמדת,@סיכום_דן)
+define case2()
+  under "Signing up fifty voters is presumed to give marked influence and forty nine is not (2)" if not (השפעה_ניכרת(@רות,@מועמדת,@סיכום_רות))

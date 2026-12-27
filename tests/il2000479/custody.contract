@@ -1,0 +1,8 @@
+define case1()
+  under "A child may be placed with a relative until sixteen when the innocent parent cannot be found" if מסירה_לאדם(@דוד_הילד,@תיק_א,@תקיפה,@ילד,@צו_א,@סבתא)
+define case2()
+  under "A child may be placed with a relative until sixteen when the innocent parent cannot be found (2)" if not (מסירה_לאדם(@דוד_הילד,@תיק_א,@תקיפה,@ילד,@צו_ב,@סבתא))
+define case3()
+  under "A present and uninvolved parent blocks the order" if הורה_חוסם(@אב,@נערה,@תיק_ב,@הזנחה)
+define case4()
+  under "A present and uninvolved parent blocks the order (2)" if not (תנאי_מסירה(@שכן,@תיק_ב,@הזנחה,@נערה,@צו_ג))
