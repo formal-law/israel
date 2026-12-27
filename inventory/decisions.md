@@ -127,6 +127,7 @@ including where they differ from a provisional recommendation. These are languag
 | Earlier transactions and concurrent amendments | [Housing and students](questions/continuation.md) |
 | Which version governs an earlier event | [Effective dates](questions/effective.md) |
 | Timing, proof and responsibility for transactions | [Transport and consumers](questions/allocation.md) |
+| Elections, group thresholds and collection | [Minimum corporate tax](questions/corporate.md) |
 
 ## Three comparisons with the preceding rules
 
