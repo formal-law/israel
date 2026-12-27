@@ -27,6 +27,6 @@ Each cheque, presentation, transfer of a customer's activity, printout and rule-
 
 1. Section 5ב(א)(1): during the period the draft treats only the receiving bank as drawee. A refusal by the original bank then creates no notice duties. Another reading leaves both as drawees (`switching`).
 2. Section 5ג: the supervisor had reasonable grounds and later facts show no breach. The draft lets the sanction power stand and flags the mismatch (`refusal`).
-3. Section 2(ב): how soon must the reason be sent? The text gives no time. The draft shows the duty as open from the day of refusal (`refusal`).
+3. Section 2(ב): how soon must the reason be sent? The text gives no time. The draft shows the duty as open from the day of refusal (`refusal`). For the same reason a customer who is told months later has been told: `הפר` then finds no breach under section 5ג(א)(1), and likewise for a late printout under 5ג(א)(2). If notice must be given within a reasonable time, the late notice leaves the breach in place.
 4. Section 5ג(א)(1): the refusal came before 1 May 2021 and the customer has still not been told. The draft finds no breach under section 5ג.
 5. Section 2(א)(2): a transferred image lacks the crossing. The draft allows no electronic presentation, although the paper cheque may still be deposited (`refusal`).
