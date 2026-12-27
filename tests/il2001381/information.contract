@@ -1,0 +1,8 @@
+define case1()
+  under "Information demands and the end of an investigator's authority" if חייב_למסור_מידע(@ד1,@רשת,@20250301) and not חייב_למסור_מידע(@ד1,@רשת,@20250401)
+define case2()
+  under "Information demands and the end of an investigator's authority (2)" if הפר_דרישת_מידע(@ד1,@רשת,@20250401) and not הפר_דרישת_מידע(@ד1,@רשת,@20250301)
+define case3()
+  under "Information demands and the end of an investigator's authority (3)" if עיצום_על_אי_מסירת_מידע(@רשת,@ד1,@300000) and not עיצום_על_אי_מסירת_מידע(@רשת,@ד1,@300001)
+define case4()
+  under "Information demands and the end of an investigator's authority (4)" if not (הפר_דרישת_מידע(@ד2,@רשת,@20250402))
