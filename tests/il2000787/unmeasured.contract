@@ -1,0 +1,4 @@
+define case1()
+  under "Neither count is available. No other person supplies numbers in this record" if across some record (מינוי_שר_לחמש_שנים_מתחדש(@דן,@מינוי)) and across some record (not (מינוי_שר_לחמש_שנים_מתחדש(@דן,@מינוי)))
+define case2()
+  under "Neither count is available. No other person supplies numbers in this record (2)" if across some record (עילת_פקיעה(@דן,@כהונה)) and across some record (not (עילת_פקיעה(@דן,@כהונה)))

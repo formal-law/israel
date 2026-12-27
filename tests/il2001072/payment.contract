@@ -1,0 +1,6 @@
+define case1()
+  under "Payment intervals are specific to the payer even on the same sale" if not (בזמן_ראשוני_מסמ(@דן,@מכר,@בית))
+define case2()
+  under "Payment intervals are specific to the payer even on the same sale (2)" if בזמן_ראשוני_מסמ(@טל,@מכר,@בית)
+define case3()
+  under "Payment intervals are specific to the payer even on the same sale (3)" if across some record (בזמן_ראשוני_מסמ(@גל,@מכר,@בית)) and across some record (not (בזמן_ראשוני_מסמ(@גל,@מכר,@בית)))
