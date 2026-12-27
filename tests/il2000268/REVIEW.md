@@ -30,7 +30,7 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 
 ### Provisions held by the amended title
 
-Checked by section, and by key figure where the section has one that decides, against the latest `rules.law` of each title. They have only their start here.
+Checked by section, and by key figure where the section has one that decides, against the latest `rules.law` of each title. They have only their start here. Most of telecommunications 4–5א and Second Authority 34–55 was matched by label, without reading the full clauses.
 
 * Income Tax Ordinance 9א, 9ב. Municipalities 9א, 146א. Local Councils 39א. Planning: 12א of the third schedule is repealed there too.
 * Interest on municipal debts 1, 4 (0.5 percent monthly, 18 yearly). Traffic 16א–16ב. Water 35א. Cleanliness 11א–11ב, 11יא.
@@ -42,7 +42,7 @@ Replaced later, so only the newer wording is there: telecommunications fines 37�
 
 ### Provisions kept here because no other title has a rule
 
-2(6) limited care benefit in an unstable condition, 2(7) and 2(10) the slice between four and five average wages, 8(2) shared income for a local council, 13(1) definition of a central station, 17א(14) and 17א(24) quotas, hours and languages of the schedule, and in 21 the limits on deductions, social payments to the fund, the 15 percent tax and imprisonment for offences in a business. They keep the 2000 wording without an end date and do not show later law.
+2(6) limited care benefit in an unstable condition, 2(7) and 2(10) the slice between four and five average wages, 8(2) shared income for a local council, 13(1) definition of a central station, 17א(14) and 17א(24) quotas, hours and languages of the schedule, and in 21 the limits on deductions, social payments to the fund, the 15 percent tax, imprisonment for offences in a business, the deposit in place of severance pay (new 1יא(ו)(3)), the payment in place of housing (new 1ה(ג)(2)) and the January updates of fees and deposit (new 1י(ד), 1יא(ח)). The fee update names the October index “of the same year”, not yet published in January, so the record supplies the two indices used. They keep the 2000 wording without an end date and do not show later law.
 
 Several of the rules kept here because no other title holds them have no question of their own, and they state no end date. Sections 17 and 19–20 were read quickly.
 

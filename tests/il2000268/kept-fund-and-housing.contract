@@ -1,0 +1,6 @@
+define case1()
+  under "An exempt employer who gives no housing pays for it instead, once the sum has been set" if חייב_לשלם_במקום_מגורים(@ע1,@20000901) and not חייב_לשלם_במקום_מגורים(@ע1,@20000831) and not חייב_לשלם_במקום_מגורים(@ע1,@20000701) and not חייב_לשלם_במקום_מגורים(@ע2,@20000901) and not חלה_על_המעביד(@ע1,@מגורים_הולמים,@20000901)
+define case2()
+  under "The deposit takes the place of severance pay for its month and up to its amount" if פיצויי_פיטורים_אינם_חלים_עד(@ע1,@200103,@700) and not פיצויי_פיטורים_אינם_חלים_עד(@ע1,@200103,@701) and not פיצויי_פיטורים_אינם_חלים_עד(@ע1,@200104,@700)
+define case3()
+  under "The January update follows a rise and ignores a fall" if בתוך_הסכום_המעודכן(@אגרה_שנתית,@2001,@3033) and not בתוך_הסכום_המעודכן(@אגרה_שנתית,@2001,@3034) and בתוך_הסכום_המעודכן(@פיקדון_חודשי,@2002,@700) and not בתוך_הסכום_המעודכן(@פיקדון_חודשי,@2002,@701)
