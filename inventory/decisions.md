@@ -120,6 +120,7 @@ including where they differ from a provisional recommendation. These are languag
 | Enforcement, classification and statutory exceptions | [Land and enforcement powers](questions/sanctions.md) |
 | Territorial reach and limits on institutional powers | [Heritage and international rules](questions/territory.md) |
 | Orders, permissions and gaps between versions | [Trade and temporary measures](questions/permits.md) |
+| Authority to decide and the effective date | [Public and local administration](questions/authority.md) |
 
 ## Three comparisons with the preceding rules
 
