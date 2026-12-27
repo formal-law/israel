@@ -1,0 +1,6 @@
+define case1()
+  under "Twenty percent is deducted, up to thirty for stated special reasons, counting earlier reductions" if הפחתה_תקינה(@ה1,@200) and not הפחתה_תקינה(@ה2,@300) and הפחתה_תקינה(@ה3,@300) and הפחתה_תקינה(@ה4,@150)
+define case2()
+  under "The guarantee charge can reach 7,000 for the association when the organisation's part is not full" if חלף_ערבות_תקין(@נ1) and חלף_ערבות_תקין(@נ2) and not חלף_ערבות_תקין(@נ3)
+define case3()
+  under "Write-off is capped at forty percent except on the confrontation line" if מחיקה_תקינה(@ה1) and not מחיקה_תקינה(@ה2) and מחיקה_תקינה(@ה5)

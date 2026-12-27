@@ -1,0 +1,8 @@
+define case1()
+  under "Cosmetics change band above 96 percent and other uses pay the low rate" if בלו_לקילוגרם(@מנה1,@340) and not בלו_לקילוגרם(@מנה1,@360)
+define case2()
+  under "Cosmetics change band above 96 percent and other uses pay the low rate (2)" if בלו_לקילוגרם(@מנה2,@360)
+define case3()
+  under "Cosmetics change band above 96 percent and other uses pay the low rate (3)" if בלו_לקילוגרם(@מנה3,@10)
+define case4()
+  under "Cosmetics change band above 96 percent and other uses pay the low rate (4)" if הנחה_אפשרית(@מנה3,@19700201) and not הנחה_אפשרית(@מנה3,@19700131)

@@ -1,0 +1,6 @@
+define case1()
+  under "Doubt about the farming source of one debt leaves only the freeze on that debt open" if אסור_להמשיך_הליך_אחר(@ח1,@20100101)
+define case2()
+  under "Doubt about the farming source of one debt leaves only the freeze on that debt open (2)" if across some record (אסור_להמשיך_הליך_אחר(@ח2,@20100101)) and across some record (not (אסור_להמשיך_הליך_אחר(@ח2,@20100101)))
+define case3()
+  under "Doubt about the farming source of one debt leaves only the freeze on that debt open (3)" if אסור_להמשיך_הליך_אחר(@ח2,@20100101) or not נובע_מעיסוק_חקלאי(@ח2)

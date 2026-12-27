@@ -1,0 +1,6 @@
+define case1()
+  under "Nothing opens from 13 March 2018, and rehabilitators finish six months later" if הליך_נפתח_כדין(@ה1) and not הליך_נפתח_כדין(@ה2)
+define case2()
+  under "Nothing opens from 13 March 2018, and rehabilitators finish six months later (2)" if משקם_בתפקיד(@נעה,@20180913) and not משקם_בתפקיד(@נעה,@20180914)
+define case3()
+  under "Nothing opens from 13 March 2018, and rehabilitators finish six months later (3)" if ועדה_רשאית_לפעול(@ו1) and not ועדה_רשאית_לפעול(@ו2)

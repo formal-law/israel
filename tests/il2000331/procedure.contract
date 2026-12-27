@@ -1,0 +1,6 @@
+define case1()
+  under "A neighbour has sixty days from the last notice and the city engineer sixty days from personal notice" if רשאי_להתנגד(@שכן,@דרום,@20140501) and not רשאי_להתנגד(@שכן,@דרום,@20140502)
+define case2()
+  under "A neighbour has sixty days from the last notice and the city engineer sixty days from personal notice (2)" if רשאי_להתנגד(@מהנדסת,@דרום,@20140502) and not התנגדות_במועד(@שכן,@דרום)
+define case3()
+  under "With no timely objection the plan is approved by law after thirty more days" if אושרה_מכוח_החוק(@דרום,@20140602) and not אושרה_מכוח_החוק(@דרום,@20140601)

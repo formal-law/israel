@@ -1,9 +1,32 @@
-Compared the mirror transcription with the [original gazette](https://fs.knesset.gov.il/23/law/23_lsr_597194.pdf). Sections 1 and 4 of the 2021 publication. Title effective on publication, sanctions on 1 May 2021, switching provisions tied to the 2018 Economic Plan Act. Post Office transition shares the determining-day dependency of the State Loan Act, il2001002. Governor rules, transfer windows, extension orders and cross-referenced banking standards are external. Consolidation [revision](https://he.wikisource.org/w/index.php?oldid=2984899), CC BY-SA 4.0.
+# Cheque Clearing Act 2016 (il2002353)
 
-## Independent identity review
+First approximation. Author checks only. No lawyer has reviewed it. Informed by the refrigerator safety and military rescue examples at `1a55bdb5` through the author brief.
 
-§5ב applies to the same customer's transferred account including its first and last day. A different account's longer period cannot extend it. Original-bank collection is a separate route from being deemed drawee. The dated transfers assume the external switching regime is in effect. §2 requires both banks to inform their own customers and print for an entitled requester. A refused electronic presentation and missing print can engage §5ג from 1 May 2021 only with the appropriate supervisor. Silence about performance stays open.
+## Sources
 
-Each cheque represents one presentment, scan and refusal episode. Bank and customer role lists, statutory transfers, Governor windows and supervisory inquiries are complete. The inquiry date represents the breach date. Separate reasonable grounds are required for each suspected breach. Rule violations are assessed directly for the bank regardless of a customer request. Foreign and Postal transitions, the separate enforcement procedures and actual damages remain externally assessed.
+* [Consolidated text](https://he.wikisource.org/w/index.php?oldid=2984899), CC BY-SA 4.0.
+* [2021 amendment](https://fs.knesset.gov.il/23/law/23_lsr_597194.pdf), sections 1 and 4. The new title applied on publication, 9 February 2021, and section 5ג from 1 May 2021. The provisions on switching banks began with chapter 2 of the 2018 Economic Plan Act.
+* The publication day of the original 2016 Act and the start day of the switching provisions are not in the pinned text. They are supplied in each record. The days in the test records are examples, not findings.
 
-12 contracts. Replacing `מפקח_מוסמך_לסוג_הבנק(ב,פ)` with `קיים ג:מוסד (מפקח_מוסמך_לסוג_הבנק(ג,פ))` failed rules. Replacing `י <= ז` with `י < ז` failed case4, collect. Replacing `חשד_פלט(מ,ב,פ,ל,י) וגם י >= 20210501` with `חשד_פלט(מ,ב,פ,ל,י) וגם י > 20210501` failed authority.
+## How to supply records
+
+Each cheque, presentation, transfer of a customer's activity, printout and rule-making act is separate. Banks, customers for each cheque, notices, approvals and office holders are closed registers. Faithful scanning, the customer's right to a printout, the four safeguards and a foreign body's powers may stay open. A transfer needs its end date as set by the Governor.
+
+## Reading by section
+
+* 1–2: a scanned cheque may be presented if it was deposited, or if the image was transferred and the cheque is crossed and marked non-transferable. For Israeli currency this is mandatory once the choice period ends. For foreign currency it is optional.
+* 2(ב)–(ג): the drawee sends the reason to the collecting bank. Each of the two banks informs its own customer. A printout is owed to an entitled customer who asked.
+* 3: a printout counts as a cheque when all four safeguards hold.
+* 3(ב), 4, 5א, 5ב(ב), 6, 8: each kind of rules has its own maker and approvals, all obtained by the day it was made.
+* 5: the bank is liable to its own customer for loss from not keeping the cheque.
+* 5ב: from the transfer to the end of the period the receiving bank stands as drawee for that customer's cheques. It may refuse cash for an uncrossed cheque and may collect cheques deposited at the original bank.
+* 5ג: the matching supervisor with reasonable grounds may impose NIS 50,000. `הפר` tests the breach on the record separately.
+* 7–8: in force six months after publication. Electronic presentation was optional for 18 more months, and for six more under a valid order.
+
+## Questions for review
+
+1. Section 5ב(א)(1): during the period the draft treats only the receiving bank as drawee. A refusal by the original bank then creates no notice duties. Another reading leaves both as drawees (`switching`).
+2. Section 5ג: the supervisor had reasonable grounds and later facts show no breach. The draft lets the sanction power stand and flags the mismatch (`refusal`).
+3. Section 2(ב): how soon must the reason be sent? The text gives no time. The draft shows the duty as open from the day of refusal (`refusal`).
+4. Section 5ג(א)(1): the refusal came before 1 May 2021 and the customer has still not been told. The draft finds no breach under section 5ג.
+5. Section 2(א)(2): a transferred image lacks the crossing. The draft allows no electronic presentation, although the paper cheque may still be deposited (`refusal`).

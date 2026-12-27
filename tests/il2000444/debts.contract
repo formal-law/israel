@@ -1,0 +1,6 @@
+define case1()
+  under "The basic debt looks to 1987, the total debt to the end of 1991, and tax is outside both" if חוב_בסיסי(@ח1) and not חוב_בסיסי(@ח2) and חוב_בסיסי(@ח3) and not חוב_בסיסי(@ח5)
+define case2()
+  under "The basic debt looks to 1987, the total debt to the end of 1991, and tax is outside both (2)" if חוב_כולל(@ח2) and not חוב_כולל(@ח4) and not חוב_כולל(@ח5)
+define case3()
+  under "An organisation in part B is covered only for debts of its members" if חוב_כולל(@ח6) and not חוב_כולל(@ח7)

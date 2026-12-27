@@ -1,0 +1,6 @@
+define case1()
+  under "An unpaid award is enforceable after the transition. The sum itself cannot be changed" if פסק_לביצוע(@פ1,@20181001) and not פסק_לביצוע(@פ2,@20181001) and not פסק_לביצוע(@פ1,@20180913)
+define case2()
+  under "An unpaid award is enforceable after the transition. The sum itself cannot be changed (2)" if רשם_ההוצאה_רשאי_לשנות(@צו1,@20181001) and not רשם_ההוצאה_רשאי_לשנות(@סכום1,@20181001)
+define case3()
+  under "An unpaid award is enforceable after the transition. The sum itself cannot be changed (3)" if רשאי_לבקש_ביטול_צו(@צו2,@20181001) and not רשאי_לבקש_ביטול_צו(@צו1,@20181001)

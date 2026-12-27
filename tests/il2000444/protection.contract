@@ -1,0 +1,6 @@
+define case1()
+  under "A home stays protected in enforcement on request, and restrictions wait a year" if אסור_לרשם_לממש(@פ1,@דירה) and not אסור_לרשם_לממש(@פ1,@מגרש)
+define case2()
+  under "A home stays protected in enforcement on request, and restrictions wait a year (2)" if אסור_להטיל_הגבלות(@פ1,@20191001) and not אסור_להטיל_הגבלות(@פ1,@20191002)
+define case3()
+  under "A home stays protected in enforcement on request, and restrictions wait a year (3)" if מותר_לממש(@ה1,@מגרש) and not מותר_לממש(@ה1,@דירה) and not מותר_לממש(@ה1,@מטע)

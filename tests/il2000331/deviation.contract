@@ -1,0 +1,6 @@
+define case1()
+  under "Two timely demands bring in the subcommittee and one does not" if אסור_לאשר_בסטייה(@דרום,@20140509) and not אסור_לאשר_בסטייה(@צפון,@20140509)
+define case2()
+  under "Silence for fifteen working days is approval by the subcommittee" if אושרה_בוועדת_המשנה(@דרום,@20140602) and not אושרה_בוועדת_המשנה(@דרום,@20140601)
+define case3()
+  under "Silence for fifteen working days is approval by the subcommittee (2)" if not (אסור_לאשר_בסטייה(@דרום,@20140602))

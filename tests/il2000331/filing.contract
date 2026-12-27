@@ -1,0 +1,6 @@
+define case1()
+  under "An evacuation and rebuilding plan may never deviate from the district plan" if אסור_לאשר_בסטייה(@מערב,@20140509)
+define case2()
+  under "Private owners who hold eighty percent of the private land may file when the Lands Authority is silent for thirty days" if הוגשה_בידי_בעלי_קרקע(@עמק)
+define case3()
+  under "Private owners who hold eighty percent of the private land may file when the Lands Authority is silent for thirty days (2)" if אסור_להפקיד(@עמק,@20140509)

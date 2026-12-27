@@ -1,0 +1,6 @@
+define case1()
+  under "Whether the freeze outlives the closed route is an open question for a debt that never entered it" if אסור_להמשיך_הליך_אחר(@ח1,@20180913)
+define case2()
+  under "Whether the freeze outlives the closed route is an open question for a debt that never entered it (2)" if across some record (אסור_להמשיך_הליך_אחר(@ח1,@20180914)) and across some record (not (אסור_להמשיך_הליך_אחר(@ח1,@20180914)))
+define case3()
+  under "Whether the freeze outlives the closed route is an open question for a debt that never entered it (3)" if אסור_להמשיך_הליך_אחר(@ח1,@20180914) or not הקפאה_חלה_אחרי_סגירת_המסלול(@ח1)

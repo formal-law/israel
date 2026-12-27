@@ -1,0 +1,6 @@
+define case1()
+  under "Four months run from the notice. Without an award or a request the proceeding stops" if רשאי_לבקש_העברה(@ה1,@20180720) and not רשאי_לבקש_העברה(@ה2,@20180721)
+define case2()
+  under "Four months run from the notice. Without an award or a request the proceeding stops (2)" if בית_המשפט_דן(@ה1,@20180914) and not ההליך_הופסק(@ה1,@20180914)
+define case3()
+  under "Four months run from the notice. Without an award or a request the proceeding stops (3)" if ההליך_הופסק(@ה2,@20180914) and not ההליך_הופסק(@ה2,@20180913)

@@ -1,0 +1,6 @@
+define case1()
+  under "A farmer can leave within thirty days of the notice, and creditors are told within seven days" if יצא_מהחוק(@דן,@20100131) and not יצא_מהחוק(@דן,@20100130) and not יצא_מהחוק(@רות,@20100208)
+define case2()
+  under "A farmer can leave within thirty days of the notice, and creditors are told within seven days (2)" if not (יצא_מהחוק(@גיל,@20100208))
+define case3()
+  under "A farmer can leave within thirty days of the notice, and creditors are told within seven days (3)" if הודעה_לנושים_באיחור(@דן,@20100208) and not הודעה_לנושים_באיחור(@דן,@20100207)
