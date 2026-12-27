@@ -1,0 +1,2 @@
+define case1()
+  under "Construction visa decision on day 45" if החלטת_פנים(@דן,@גל,@פנים,@דרום,@טופס,@2025021599) and not החלטת_פנים(@דן,@גל,@פנים,@דרום,@טופס,@2025021600)

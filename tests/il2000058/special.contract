@@ -1,0 +1,6 @@
+define case1()
+  under "Telecom filings before and after appointment in the second ministry" if not (חובת_רישיון_בזק(@דן,@דרום,@מוקדם,@2025010199))
+define case2()
+  under "Telecom filings before and after appointment in the second ministry (2)" if רישיון_בשישים(@דן,@דרום,@מאוחר,@2025030200) and not רישיון_בשישים(@דן,@דרום,@מאוחר,@2025030300)
+define case3()
+  under "Telecom filings before and after appointment in the second ministry (3)" if חובת_רישיון_בזק(@דן,@דרום,@מאוחר,@2025030300) and not חובת_רישיון_בזק(@דן,@דרום,@מאוחר,@2025030301)
