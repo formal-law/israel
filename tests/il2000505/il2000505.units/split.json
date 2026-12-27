@@ -1,0 +1,130 @@
+{
+  "parts": [
+    "calendar",
+    "base",
+    "lic",
+    "appr",
+    "choice",
+    "pay",
+    "sev",
+    "join",
+    "inv",
+    "stab",
+    "ops",
+    "sanc",
+    "misc",
+    "trans"
+  ],
+  "assemblies": {
+    "calendar": {
+      "books": [
+        "calendar.law"
+      ],
+      "record": "calendar.cases.law",
+      "contract": "calendar.contract"
+    },
+    "base": {
+      "books": [
+        "base.law"
+      ],
+      "record": "base.cases.law",
+      "contract": "base.contract"
+    },
+    "lic": {
+      "books": [
+        "lic-deps.law",
+        "lic.law"
+      ],
+      "record": "lic.cases.law",
+      "contract": "lic.contract"
+    },
+    "appr": {
+      "books": [
+        "appr-deps.law",
+        "appr.law"
+      ],
+      "record": "appr.cases.law",
+      "contract": "appr.contract"
+    },
+    "choice": {
+      "books": [
+        "choice-deps.law",
+        "choice.law"
+      ],
+      "record": "choice.cases.law",
+      "contract": "choice.contract"
+    },
+    "pay": {
+      "books": [
+        "pay-deps.law",
+        "pay.law"
+      ],
+      "record": "pay.cases.law",
+      "contract": "pay.contract"
+    },
+    "sev": {
+      "books": [
+        "sev-deps.law",
+        "sev.law"
+      ],
+      "record": "sev.cases.law",
+      "contract": "sev.contract"
+    },
+    "join": {
+      "books": [
+        "join-deps.law",
+        "join.law"
+      ],
+      "record": "join.cases.law",
+      "contract": "join.contract"
+    },
+    "inv": {
+      "books": [
+        "inv-deps.law",
+        "inv.law"
+      ],
+      "record": "inv.cases.law",
+      "contract": "inv.contract"
+    },
+    "stab": {
+      "books": [
+        "stab-deps.law",
+        "stab.law"
+      ],
+      "record": "stab.cases.law",
+      "contract": "stab.contract"
+    },
+    "ops": {
+      "books": [
+        "ops-deps.law",
+        "ops.law"
+      ],
+      "record": "ops.cases.law",
+      "contract": "ops.contract"
+    },
+    "sanc": {
+      "books": [
+        "sanc-deps.law",
+        "sanc.law"
+      ],
+      "record": "sanc.cases.law",
+      "contract": "sanc.contract"
+    },
+    "misc": {
+      "books": [
+        "misc-deps.law",
+        "misc.law"
+      ],
+      "record": "misc.cases.law",
+      "contract": "misc.contract"
+    },
+    "trans": {
+      "books": [
+        "trans-deps.law",
+        "trans.law"
+      ],
+      "record": "trans.cases.law",
+      "contract": "trans.contract"
+    }
+  }
+}

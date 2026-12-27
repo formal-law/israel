@@ -1,0 +1,4 @@
+define case1()
+  under "Money of members who were sixty at the end of 2007 stays in old accounts" if not (קרן_מעבירה(@מה4,@מקיפה2))
+define case2()
+  under "Money of members who were sixty at the end of 2007 stays in old accounts (2)" if קרן_מעבירה(@מה4,@כללית2)

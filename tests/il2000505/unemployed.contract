@@ -1,0 +1,8 @@
+define case1()
+  under "Two of the last three tax years, and the higher of two ceilings" if מספר_תשלומים_באבטלה(@ב1,@3)
+define case2()
+  under "Two of the last three tax years, and the higher of two ceilings (2)" if not (סכום_אבטלה_מותר(@ב2))
+define case3()
+  under "Two of the last three tax years, and the higher of two ceilings (3)" if מספר_תשלומים_באבטלה(@ב3,@1) and not מספר_תשלומים_באבטלה(@ב3,@3)
+define case4()
+  under "Two of the last three tax years, and the higher of two ceilings (4)" if not (משיכה_באבטלה_מותרת(@ב4))
