@@ -16,11 +16,11 @@ Dates are YYYYMMDD. Number moments in ascending order and give each a day and a 
 - **§§3–4, 39.** Registration takes effect when the notice is posted. Particulars under §4 prevail over any other register (`register`).
 - **§§5–8.** Each kind of order has its own giver and approval. The minister's declaration lapses after seven days unless approved (`declaration`).
 - **§40.** Each way of delivery has its own time. A notice on the door supports only seizure (`notice`). Ordinary post and broadcasts can be rebutted (`presumption`).
-- **§§9–12, 14–16.** Repairs, seizure, call-up of the holder, volunteering and return.
+- **§§9–12, 14–16.** Repairs, seizure, call-up of the holder, volunteering and return. An instruction to leave army accessories in place binds after service ends, until permission. The holder on the day of a demand, or of the item going out of use, must return them even after parting with the item. Breach of either duty is an offence (`accessories`).
 - **§13.** Inspections count towards the yearly days. Mobilisation under §8 does not (`period`).
 - **§§17–26.** Due dates differ for short service, long service and compensation (`payment`). Fee rates, valuations, monthly instalment dates and interest amounts come from outside. The balances carried over the 2025 change follow SH 3117 §117 and are not calculated. The label of the interest changes on 1 January 2025.
 - **§§27–32.** Surplus equipment may be held 48 hours, or longer with consent, and never beyond 35 days (`surplus`).
-- **§§33–35.** Offences are derived from the breached order or export prohibition. A §8 order in force raises the maximum (`offence`).
+- **§§33–35.** Offences are derived from the breached order, the export prohibition or the §9(b) accessories duties. Breach of the other duties is not modelled as an offence. A §8 order in force raises the maximum (`offence`).
 - **§§41, 43–47.** Licensing orders and expiring licences (`licence`), contracts, regulations and old orders.
 
 The fine under Penal Law §61(a)(3) and the content of regulations stay outside.
