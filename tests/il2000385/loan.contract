@@ -1,0 +1,8 @@
+define case1()
+  under "A later verification fails even on the transfer day. The capital market sanction leaves the commissioner’s corrective power intact" if not (הפרת_הלוואה(@אשראי,@ראשונה,@מכר))
+define case2()
+  under "A later verification fails even on the transfer day. The capital market sanction leaves the commissioner’s corrective power intact (2)" if הפרת_הלוואה(@אשראי,@שנייה,@מכר) and סמכות_תיקון_ממונה(@אשראי,@שנייה,@מכר)
+define case3()
+  under "A later verification fails even on the transfer day. The capital market sanction leaves the commissioner’s corrective power intact (3)" if עיצום_גוף_מפוקח(@אשראי,@מכר,@1000000)
+define case4()
+  under "A later verification fails even on the transfer day. The capital market sanction leaves the commissioner’s corrective power intact (4)" if not (עיצום_הלוואה(@אשראי,@שנייה,@מכר,@50000))

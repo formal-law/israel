@@ -1,0 +1,8 @@
+define case1()
+  under "Death on 8 October and the same family after a later linked event without captivity" if זכאות_משפחה(@טל,@נועם,@ראשונה,@מידע) and not זכאות_משפחה(@רבקה,@נועם,@ראשונה,@מידע)
+define case2()
+  under "Death on 8 October and the same family after a later linked event without captivity (2)" if זכאות_משפחה(@רבקה,@דוד,@מאוחרת,@מידע) and not זכאות_משפחה(@טל,@דוד,@מאוחרת,@מידע)
+define case3()
+  under "Death on 8 October and the same family after a later linked event without captivity (3)" if זכאי_לעניין(@טל,@ראשונה,@מידע) and not זכאי_לעניין(@נועם,@ראשונה,@מידע)
+define case4()
+  under "Cohabitants at two years and one year" if זוג(@טל,@רבקה) and not זוג(@דוד,@רבקה)

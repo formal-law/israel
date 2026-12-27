@@ -1,0 +1,8 @@
+define case1()
+  under "The complainant receives the decision a day late. The decision itself was timely" if נותר_להחליט_בערר(@גל,@שוד,@ערר,@2026022800) and not נותר_להחליט_בערר(@גל,@שוד,@ערר,@2026022801)
+define case2()
+  under "The complainant receives the decision a day late. The decision itself was timely (2)" if נותר_למסור_למתלונן(@גל,@שוד,@ערר,@2026022802) and not איחור_בערר(@גל,@שוד,@ערר,@2026022802)
+define case3()
+  under "The complainant receives the decision a day late. The decision itself was timely (3)" if איחור_בערר(@גל,@שוד,@ערר,@2026030100) and נותר_למסור_למתלונן(@גל,@שוד,@ערר,@2026030100)
+define case4()
+  under "The complainant receives the decision a day late. The decision itself was timely (4)" if איחור_בערר(@גל,@שוד,@ערר,@2026030101) and not נותר_למסור_למתלונן(@גל,@שוד,@ערר,@2026030101)
