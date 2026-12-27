@@ -1,0 +1,4 @@
+define case1()
+  under "A pending application for a non-conforming use lifts the bar of the zoning only, not of a building put up without a permit" if not (חסום_זולת_אישור(@בק1,@20250601))
+define case2()
+  under "A pending application for a non-conforming use lifts the bar of the zoning only, not of a building put up without a permit (2)" if חסום_זולת_אישור(@בק2,@20250601)

@@ -1,0 +1,6 @@
+define case1()
+  under "A refusal long after the time for an answer does not end a deemed permit, and its holder is bound by the conditions of the law" if רואים_כבעל_רישוי(@אבי,@קפה,@20250731)
+define case2()
+  under "A refusal long after the time for an answer does not end a deemed permit, and its holder is bound by the conditions of the law (2)" if דרישה_לתיקון(@דוח1,@מטף,@20250731)
+define case3()
+  under "A refusal long after the time for an answer does not end a deemed permit, and its holder is bound by the conditions of the law (3)" if עיסוק_בניגוד_לתנאים(@אבי,@קפה,@20250731)

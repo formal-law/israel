@@ -1,0 +1,4 @@
+define case1()
+  under "An applicant whose expedited permit was cancelled a year ago cannot prove accessibility by an affidavit alone" if not (הוכחה_נגישות(@בק1,@בר))
+define case2()
+  under "An applicant whose expedited permit was cancelled a year ago cannot prove accessibility by an affidavit alone (2)" if הוכחה_נגישות(@בק2,@גלידה)

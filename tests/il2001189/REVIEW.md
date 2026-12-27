@@ -18,6 +18,7 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 * List as `יום_לא_נמנה` every day that §41א leaves out. List the Thursday before a sale after midnight.
 * Record the date when the expedited tracks and the public-event rule took effect. Without it they do not apply.
 * The end of the time for argument under §29טז is recorded as a date.
+* Record a refusal of an expedited or affidavit application as a notice under §6א1(ד). A bare decision to refuse counts only for an ordinary application.
 * Keep a record to about five people and six dates. The whole law is loaded, and larger worlds pass the engine limits.
 * Amounts are those printed in the law. Indexed amounts under §29כ are not computed.
 
@@ -33,6 +34,7 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 * **§§28–29יא1.** Inspectors and defence plants.
 * **§§29יב–29כח.** Financial sanctions. With both schedules empty only the NIS 1,000 sanction of §29יד can arise.
 * **Simplified.** Conditions of a licence given under the pre-1968 ordinances are not carried over as licence conditions (§42(ב)). The force of a regulation committee decision despite a defective appointment (§12ב(ב)(6)), §27א(ב) and the notice before an individual's name is published (§29טו(ב)(5)) are not modelled. The committee's composition and publication duties, the details of a stop order's location, feeding of animals (§26(2)) and the exact interest are not modelled. Repeated violations are followed per business and not per violator.
+* **Choices.** The same condition on the same licence stands for "the same circumstances" (§7(א3)). The exception of §8א1(ד) lifts only the ground of §8א1(א)(3), so a recorded prohibited use under (א)(6) still bars the permit. A sanction that a court only reduces (§29כה(ג)) is not modelled.
 
 The measurement audit lists nothing to justify.
 
@@ -43,3 +45,7 @@ The measurement audit lists nothing to justify.
 3. **§41א.** Are Saturdays among the "rest days set by an enactment"? A 14-day period from 1 June 2025 ends one day later for each Saturday left out. The draft leaves the list to the record. `counted_days.facts`.
 4. **§36.** A municipality runs a cafe in its own area. The draft needs no licence and only applies the approvers' conditions and the regulations. The other reading adds these duties to an ordinary licence. `licence.facts`, last situation.
 5. **§2(א1)(2)(ג)(2).** Wine is sold at 01:59 on a Friday. The draft treats this as the night that began on Thursday, so the sale may be allowed. If each date stands alone, the hours before 02:00 on Thursday itself would qualify instead. `alcohol.facts`, first situation.
+
+## Reading audit
+
+A second same-provider model read the law beside the rules without the engine and reported 17 mismatches. All 17 are repaired, each with a regression situation (§§4, 6, 6א1, 6א3, 7, 7א–7ג, 8א1, 8ב, 8ד, 14, 23, 28א, 29ה, 29ט, 29יא1, 29כה, 29כז), and none remains open. No lawyer reviewed it.

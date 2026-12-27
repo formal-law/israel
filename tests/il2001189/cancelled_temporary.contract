@@ -1,0 +1,4 @@
+define case1()
+  under "A temporary permit cancelled in its second year does not turn into a deemed licence" if not (רואים_כבעל_רישוי(@אבי,@קפה,@20260115))
+define case2()
+  under "A temporary permit cancelled in its second year does not turn into a deemed licence (2)" if רואים_כבעל_רישוי(@אבי,@בר,@20260115)

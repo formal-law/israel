@@ -1,0 +1,4 @@
+define case1()
+  under "A closure order that the court cancelled binds only until the cancellation" if עבר_עבירה(@אבי,@אי_קיום_צו_מינהלי,@בר,@20250604)
+define case2()
+  under "A closure order that the court cancelled binds only until the cancellation (2)" if not (עבר_עבירה(@אבי,@אי_קיום_צו_מינהלי,@בר,@20250606))

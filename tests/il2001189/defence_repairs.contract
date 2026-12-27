@@ -1,0 +1,8 @@
+define case1()
+  under "No licence for a defence plant before the mayor had a chance to be heard" if חסום_זולת_אישור(@בק1,@20250701)
+define case2()
+  under "No licence for a defence plant before the mayor had a chance to be heard (2)" if not (חסום_זולת_אישור(@בק1,@20250702))
+define case3()
+  under "An inspector may demand a document from a defence plant and may not enter it" if רשאי_לפקח(@פז,@מפעל,@דרישת_ידיעה_או_מסמך,@20250701)
+define case4()
+  under "An inspector may demand a document from a defence plant and may not enter it (2)" if not (רשאי_לפקח(@פז,@מפעל,@כניסה_למקום,@20250701))

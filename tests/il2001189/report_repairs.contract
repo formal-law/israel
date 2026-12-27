@@ -1,0 +1,4 @@
+define case1()
+  under "An unmet demand condemns the owner it was handed to, and not the sleeping partner" if עבר_עבירה(@אבי,@אי_קיום_דרישת_תיקון,@קפה,@20250715)
+define case2()
+  under "An unmet demand condemns the owner it was handed to, and not the sleeping partner (2)" if not (עבר_עבירה(@שותף,@אי_קיום_דרישת_תיקון,@קפה,@20250715))

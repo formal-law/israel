@@ -1,0 +1,6 @@
+define case1()
+  under "A later order replaces the shorter period for licences given after it" if תם_הרישיון(@רש1,@20240101)
+define case2()
+  under "A later order replaces the shorter period for licences given after it (2)" if not (תם_הרישיון(@רש2,@20270101))
+define case3()
+  under "A later order replaces the shorter period for licences given after it (3)" if תם_הרישיון(@רש2,@20320101)

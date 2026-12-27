@@ -1,0 +1,8 @@
+define case1()
+  under "A report handed over in September for a visit of June stays late" if דוח_באיחור(@דוח2,@20250902)
+define case2()
+  under "A report handed over in September for a visit of June stays late (2)" if not (דוח_באיחור(@דוח1,@20250902))
+define case3()
+  under "Where the minister set 90 days for the repeat inspection a declaration on day 35 repairs nothing yet" if not (רואים_כמתוקן(@דוח3,@ברז,@20250715))
+define case4()
+  under "Where the minister set 90 days for the repeat inspection a declaration on day 35 repairs nothing yet (2)" if רואים_כמתוקן(@דוח1,@ברז,@20250715)

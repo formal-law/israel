@@ -1,0 +1,4 @@
+define case1()
+  under "A district officer may set the same urgent condition once, not again after it ran out" if תנאי_מחוזי_בתוקף(@רש1,@גדר,@20250301)
+define case2()
+  under "A district officer may set the same urgent condition once, not again after it ran out (2)" if not (תנאי_מחוזי_בתוקף(@רש1,@גדר,@20250401))

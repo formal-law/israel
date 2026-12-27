@@ -1,0 +1,6 @@
+define case1()
+  under "A licence on an affidavit can be cancelled at once after a hearing, an ordinary licence cannot" if בתוקף(@רש1,@20250801)
+define case2()
+  under "A licence on an affidavit can be cancelled at once after a hearing, an ordinary licence cannot (2)" if not (בתוקף(@רש1,@20250802))
+define case3()
+  under "A licence on an affidavit can be cancelled at once after a hearing, an ordinary licence cannot (3)" if בתוקף(@רש2,@20250802)
