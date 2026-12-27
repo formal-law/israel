@@ -1,0 +1,6 @@
+define case1()
+  under "Separate examinations, signatures and register" if זכאי_לתעודת_ביניים(@גל,@ישנה,@דפוס) and not זכאי_לתעודת_מקצוע_ורישום(@גל,@ישנה,@דפוס)
+define case2()
+  under "Separate examinations, signatures and register (2)" if תעודה_טרם_נמסרה(@גל,@חדשה,@נגרות,@2015020101) and תעודה_טרם_נמסרה(@גל,@חדשה,@נגרות,@2015020201)
+define case3()
+  under "Separate examinations, signatures and register (3)" if רישום_הסמכה_חסר(@גל,@חדשה,@נגרות,@2015020301) and not תעודה_טרם_נמסרה(@גל,@חדשה,@נגרות,@2015020301)

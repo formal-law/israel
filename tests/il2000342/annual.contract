@@ -1,0 +1,6 @@
+define case1()
+  under "Delivery to the Minister leaves the committee report outstanding" if אושר_בוועדה(@זמני,@ראשון) and אושר_בוועדה(@קבוע,@ראשון) and not אושר_בוועדה(@קבוע,@שני) and אושר_בוועדה(@רגיל_מקורי,@שני)
+define case2()
+  under "Delivery to the Minister leaves the committee report outstanding (2)" if חובת_דיווח_לוועדה(@א,@2026010100) and חובת_דיווח_לוועדה(@א,@2026020200) and not חובת_דיווח_לשר(@א,@2026020200) and not חובה_לדון_במועצה(@א,@2026020200)
+define case3()
+  under "Delivery to the Minister leaves the committee report outstanding (3)" if not חובת_דיווח_לוועדה(@א,@2026020201) and חובה_לדון_במועצה(@א,@2026020201) and not חובה_לדון_במועצה(@א,@2026020202) and חובת_דיון_והתייעצות_בממשלה(@א,@2026020202)

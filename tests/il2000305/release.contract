@@ -1,0 +1,6 @@
+define case1()
+  under "Release by the apprentice gives the employer a separate obligation" if חניך_יכול_להתיר(@משרה,@דן) and not מעסיק_יכול_להתיר(@משרה,@גל,@דן)
+define case2()
+  under "Release by the apprentice gives the employer a separate obligation (2)" if הודעה_נוספת_חסרה(@משרה,@גל,@עזיבה,@2015010101) and הודעה_נוספת_חסרה(@משרה,@גל,@עזיבה,@2015010201)
+define case3()
+  under "Release by the apprentice gives the employer a separate obligation (3)" if not (הודעה_נוספת_חסרה(@משרה,@גל,@עזיבה,@2015010301))

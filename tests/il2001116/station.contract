@@ -1,0 +1,8 @@
+define case1()
+  under "Unrepresented minor and represented suspect under the ordinary Schedule" if חזותי_חובה_בתחנה(@חדש,@המשך) and not חזותי_חובה_בתחנה(@קודם,@המשך) and not חזותי_חובה_בתחנה(@מוגן,@המשך)
+define case2()
+  under "Unrepresented minor and represented suspect under the ordinary Schedule (2)" if חזותי_חובה_בתחנה(@חמור,@המשך) and חזותי_חובה_בתחנה(@חמורב,@המשך)
+define case3()
+  under "Unrepresented minor and represented suspect under the ordinary Schedule (3)" if חזותי_חובה_בתחנה(@חדש,@תקלה) and not חזותי_חובה_בתחנה(@חמורב,@תקלה)
+define case4()
+  under "Unrepresented minor and represented suspect under the ordinary Schedule (4)" if הוראת_שעה(@20320728) and not הוראת_שעה(@20320729)
