@@ -120,6 +120,9 @@ def complete(rules, situations):
         names[DAY], names[YEAR] = days, sorted({day // 10000 for day in days})
         names[NUMBER] = [spreadsheet_day(day) for day in days]
         lines = ["", "# לוח השנה", *(f"כן {CALENDAR}({day},{spreadsheet_day(day)})" for day in days)]
+    elif "בשנה" in fields and DAY in names and YEAR in names:
+        # A chapter may load only the part of the calendar that reads years from dates.
+        names[YEAR] = sorted({*map(int, names[YEAR]), *(int(day) // 10000 for day in names[DAY])})
     lists = [f"סוג {kind} = {', '.join(map(str, names[kind])) or ('0' if kind in numeric else 'אין')}" for kind in sorted(names) if kind not in declared]
     for heading, facts, _ in situations:
         lines += ["", f"# {heading}", *(fact for fact in facts if not fact.startswith("סוג "))]
