@@ -1,0 +1,8 @@
+define case1()
+  under "The postal bank is the company until 30.12.2026 and the subsidiary from 31.12.2026" if במגזר(@דואר,@בנק_הדואר,@20261230) and not במגזר(@בת_הדואר,@בנק_הדואר,@20261230)
+define case2()
+  under "The postal bank is the company until 30.12.2026 and the subsidiary from 31.12.2026 (2)" if במגזר(@בת_הדואר,@בנק_הדואר,@20261231) and not במגזר(@דואר,@בנק_הדואר,@20261231)
+define case3()
+  under "An unlicensed financial provider is caught, but a bank or portfolio manager in the same business is not caught twice" if במגזר(@חלפן,@שירותים_פיננסיים,@20220101) and במגזר(@תיקאי,@תיקים,@20220101)
+define case4()
+  under "An unlicensed financial provider is caught, but a bank or portfolio manager in the same business is not caught twice (2)" if not (במגזר(@תיקאי,@שירותים_פיננסיים,@20220101) or תאגיד_בנקאי(@עזר_זר,@20220101))

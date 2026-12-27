@@ -1,0 +1,8 @@
+define case1()
+  under "A supervisor's directive binds the body and its staff while in force, and outlives the supervisor's term" if כפוף_להוראה(@פקידה,@הוראה,@20250101) and not כפוף_להוראה(@פקידה,@הוראה,@20250601)
+define case2()
+  under "A supervisor's directive binds the body and its staff while in force, and outlives the supervisor's term (2)" if כפוף_להוראה(@בנק,@הוראה,@20250601) and not כפוף_להוראה(@בנק,@הוראת_פורש,@20250601)
+define case3()
+  under "A supervisor's directive binds the body and its staff while in force, and outlives the supervisor's term (3)" if חייב_לפרסם_הוראה(@הוראה,@הודעה_ברשומות,@20250101) and not חייב_לפרסם_הוראה(@הוראה,@אתר_אינטרנט,@20250101)
+define case4()
+  under "The periodic report to the authority is owed by whoever held the post on its due day" if חסר_דיווח_תקופתי(@מפקח,@20240601,@20250101) and not חסר_דיווח_תקופתי(@מפקח,@20240601,@20250601)
