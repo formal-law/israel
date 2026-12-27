@@ -1,0 +1,8 @@
+define case1()
+  under "Neither interval is measured and no other count is supplied" if across some record (יתרה_בפיגור(@דן,@חוף,@2025)) and across some record (not (יתרה_בפיגור(@דן,@חוף,@2025)))
+define case2()
+  under "Neither interval is measured and no other count is supplied (2)" if not (עבירה(@דן,@חוף,@2025))
+define case3()
+  under "Neither interval is measured and no other count is supplied (3)" if across some record (עיצום_אפשרי(@דן,@חוף,@2025)) and across some record (not (עיצום_אפשרי(@דן,@חוף,@2025)))
+define case4()
+  under "Neither interval is measured and no other count is supplied (4)" if (עיצום_אפשרי(@דן,@חוף,@2025) and טרם_חמש_שנים_באומדן(@דן,@חוף,@2025)) or (not עיצום_אפשרי(@דן,@חוף,@2025) and not טרם_חמש_שנים_באומדן(@דן,@חוף,@2025))

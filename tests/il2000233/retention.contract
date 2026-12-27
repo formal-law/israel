@@ -1,0 +1,4 @@
+define case1()
+  under "Five completed years for one owner do not settle a different owner's retention period" if across some record (עיצום_אפשרי(@דן,@חוף,@2025)) and across some record (not (עיצום_אפשרי(@דן,@חוף,@2025)))
+define case2()
+  under "Five completed years for one owner do not settle a different owner's retention period (2)" if not (עיצום_אפשרי(@רות,@חוף,@2025))
