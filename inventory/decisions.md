@@ -5,6 +5,8 @@ instructions](../REVISING.md#work-across-laws-in-passes) when assigning work.
 
 [Who did what to whom?](questions/roles.md) covers named positions, shared populations,
 directional tests, self-pairs, and routes that leave a participant unconstrained.
+[Does this ground need another person?](questions/alternatives.md) compares narrower
+questions, common conclusions and the effect of adding a name to a record.
 [Does the evidence belong to this case?](questions/scope.md) compares actual outcomes before
 and after carrying the right participant, act, date and authority through a decision.
 [A sample of corporate officers](questions/officers.md) checks the same person in two roles

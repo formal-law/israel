@@ -105,6 +105,11 @@ Keep the next pass through the drafts separate from this review of questions.
    For amounts and percentages add `--all-units` to the screen. For a direct record try
    `python3 -B tools/probe_roster.py ID RECORD.facts SORT VALUE` with a fresh number on
    the other side of the threshold. This extends a single roster without supplying any fact.
+   You can also try a fresh name on a populated person roster. An additional person might
+   be a spouse, a recipient or the subject of an earlier order. Work out which links would
+   have to hold, explicitly exclude those links and try again. Check whether the original
+   question should have required that participant at all. See the
+   [alternative grounds and roster examples](inventory/questions/alternatives.md).
    If a settled answer changes, give that number to an unrelated person or event and check
    again. If a measurement is absent, test a roster containing no qualifying value.
    A uniqueness condition may fix the first failure and leave the second one in place.

@@ -221,3 +221,42 @@ We held back other changes for several reasons.
   `il2000439` could depend on status at a particular date. The draft
   and the review note disagree about the relevant status. Changing the
   direction of the pair would leave that issue unresolved.
+
+### A shared order and the limit on questions
+
+A further experiment kept one ordering key per person and measurement.
+It assumed unique, nonnegative whole numbers on a common scale for
+each measurement. For an unknown value, choose a recorded lower
+reference value or zero, then a nonnegative offset. With n people,
+offsets from zero through n minus one suffice to pack the distinct
+missing levels into each gap while preserving ties. Compare all pairs
+using those same choices. The keys encode possible orders. They are
+not evidence of anybody's actual age.
+
+The three-person trial admitted all thirteen weak orders without
+measurements. Dan at two units, Ruth at one and Gal unknown gave
+five orders with ages unreported, including both ties. With equal
+ages there was no strict intermediate rank between one and two.
+Between one and three it was possible. The earlier cycle disappeared.
+Completely measured twelve-member records worked. The five existing
+chapter contracts also passed in the experiment.
+
+A second reader found a smaller counterexample to adopting it. Give
+Dan service 1 and age 55. Use a single disputed finding to give Ruth
+and Gal service 1 and age 52 together, or service 2 and age 55 together.
+Every measurement is supplied in every alternative. The two members
+tie and Dan chairs exactly in the first alternative. The present
+chair question uses five parameters. The trial needed seventeen, above
+the reference engine's sixteen, even for the direct comparison between
+Ruth and Gal. Its internal choices were also exposed as possible
+evidence. With six wholly unmeasured members the chair question
+required eighteen parameters.
+
+The draft therefore still has the cycle for missing measurements.
+Keep the explicit shared alternatives where the record supplies them.
+An engine or library proposal should reproduce the feasible orders,
+preserve dependencies on shared evidence and keep unrelated queries
+and completed records usable. The [existing order checks](https://github.com/formal-law/hereby/blob/41b7ee3/library/quantity/exact.contract)
+offer a starting point for comparisons. Completing unknown values
+is a separate requirement. This is an experiment by language models
+without legal review.

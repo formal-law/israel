@@ -12,6 +12,11 @@ level of any title.
 
 ## Where a different answer matters
 
+* [Does this ground need another person?](alternatives.md) A donor
+  matters for a prohibited donation. Grant misuse by the same person
+  needs no donor. The follow-up covers the 38 mixed or unclear
+  declarations below and compares what readers could infer from the
+  Hebrew with what the questions actually required.
 * [Does it matter which person?](anyone.md) When a debtor shares a
   dog with another debtor, where is the dog kept? A court order
   against a lease can have no named beneficiary. A public inquiry
@@ -80,6 +85,9 @@ level of any title.
   values still need separate tests.
 
 ## Extent and limits
+
+For the later count of 171 and the remaining cases, see
+[what remains after reviewing the alternatives](alternatives.md#what-remains).
 
 At `0cf5d0806` the work since `924cd5390` changed draft rules in
 **565 titles and 627 editions**. The naming and role-type studies

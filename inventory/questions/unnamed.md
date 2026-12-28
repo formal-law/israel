@@ -1,4 +1,8 @@
-# Which remaining person fields need a decision?
+# Which person fields needed a decision?
+
+The [outcomes and revised records](alternatives.md) cover all nineteen
+titles here. The questions below preserve the earlier definitions and
+comparisons proposed before the work. Some answers require new evidence.
 
 These are the 38 declarations classified as mixed or unclear in the
 [participant study](roles.md#extent-and-limits). Links refer to the

@@ -7,6 +7,26 @@ All readings are provisional. No lawyer has checked them.
 
 ## Current checkpoint
 
+The [review of alternative grounds](inventory/questions/alternatives.md)
+compares `92ebfc296` with `5cee90ba5` on this branch. It revisits the
+38 mixed or unclear declarations in nineteen titles and follows related
+questions into fifteen others. The 34 titles overlap earlier work.
+Among 13,394 declarations with repeated person fields, 171 in 64 titles
+still have a blank or single-letter position. Many are interchangeable.
+Test which actor, transaction and date a decision concerns before
+renaming more positions. See the
+[record migration examples](inventory/questions/alternatives.md#direction-and-symmetry).
+
+All 13,371 draft jobs passed, with 278 fresh runs and 13,093 matching
+results reused. The 537 facts files in the 34 titles regenerated.
+All 121 tool tests passed. The register reader checked 41 changed
+editions. Four additional person-roster experiments reached engine
+limits. The [ranking trial](inventory/questions/reciprocity.md#a-shared-order-and-the-limit-on-questions)
+still breaks a fully specified three-member example. No review grade
+or lawbook release changed.
+
+## Earlier participant study
+
 The [participant study](inventory/questions/roles.md) on `revision/primary`
 covers **565 titles and 627 changed editions** between `924cd5390` and
 `0cf5d0806`. In 379 titles the parsed rules match after normalizing
@@ -34,8 +54,8 @@ try [one file and two debtors](inventory/questions/anyone.md),
 [one worker with two employers](inventory/questions/large-roles.md)
 and [two acts on the same day](inventory/questions/counting.md).
 Check whether an alternative needs a different set of participants
-before naming the arguments. The [38 unresolved declarations](inventory/questions/unnamed.md)
-include proposed comparisons. A clearer label can expose an omission
+before naming the arguments. The [38 earlier questions](inventory/questions/unnamed.md)
+include the proposed comparisons. A clearer label can expose an omission
 while leaving the answer unchanged.
 
 The first pass covers **1,088 of 1,088 titles**, all 1,201 editions and 5,495,227 words in the latest
