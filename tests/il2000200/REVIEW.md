@@ -18,6 +18,14 @@ Author checks only. No lawyer reviewed this. The refrigerator safety example at 
 - §§26–29 separate exposure to imprisonment or fines, confiscation after conviction or in the specified exceptional cases, officer defences and composition bounds with consent and any required discontinuance. §§30–31 distinguish delegation excluding §15(b) and implementation including licensing fees. No currency conversion, aggregate penalties, or delegated regulations are calculated.
 - The 2023 amendment §17 changes the §1 definitions and §§25C–25E on 1 January 2025. Dates are YYYYMMDD and ordered events append a two-digit within-day rank. Closed logs include the events relevant to each inquiry. The receipt day is day zero. transition.facts keeps unchanged service and payment rules across the boundary. New relief events, including decisions in pending proceedings under §117(c), use actual paid amounts with shekel interest from payment to refund. Earlier wording is represented by the old interest category only. Pre-existing refunds still outstanding at commencement, capitalization under §117(b)(1) and post-judgment interest calculations are outside this model.
 
+## Officers under §28
+
+Supply the body's offence for each act. For that offence, record whether the person qualifies as the body's manager, partner, bookkeeper or other responsible official. This working reading allows a change of office between acts. The text gives no express appointment cutoff, so the draft takes the finding for each act without computing it from dates.
+
+The role and both proof inputs now take the officer, body and act in that order. When migrating a role finding add the relevant act. For proof of lack of knowledge or of all appropriate measures insert the body whose offence the proof covers. Repeat a finding only where the evidence applies. Omitted findings remain open. The liability question keeps its argument order.
+
+In the earlier draft a single role finding covered both company offences and a defence for a shared act covered both bodies. [officers.facts](officers.facts) separates the two acts, gives two officers opposite results for the two bodies and checks missing evidence.
+
 ## Questions for review
 
 Does shared §117(b)(2) classify a balance already overdue on 31 December as old default interest for the preceding interval despite old §25C naming indexation and interest? transition.facts retains the old provision's label and starts the new regime and three-month count on 1 January for a surviving overdue balance. Classification under the former interest statute could change the earlier calculation here and in other amended laws.
