@@ -18,7 +18,7 @@ Dates are YYYYMMDD. Closed registers treat what is missing as not having happene
 * **13, 16, 17, 19.** A term is five years and ends early on the listed events. The two absence tests are read together: nine months and three missed meetings, with a proper earlier notice.
 * **14, 18.** Removal of the chair needs two thirds of all members in a special meeting. Other decisions need a majority of votes cast. One third may demand a meeting and may call it themselves after 14 full days.
 * **20.** Decisions stand despite defects in an appointment. The draft does not extend this to a decision that never had the required votes.
-* **21–22.** Interests in a company count above five percent. A role in the represented body does not count.
+* **21–22.** List managers, responsible employees and shares of capital or profits for each relevant day. The last argument is the day of the conflict check (§21) or the date recorded for the contract party (§22). Shares count above five percent. Use separate records if any §21(d)(1) relationships, including family ties, change. A role in the represented body does not count as another role under §21(a).
 * **24–26.** The Minister's powers need a demand and a missed date. Dissolution also needs a hearing and a written warning.
 * **29–36.** Two different signatories, completed procedures and a budget item. Next year's budget is due with the ministers by 30 November.
 * **37A.** Five sections apply from 11 October 2022 and the rest from 11 July 2023, also to earlier contracts. Steps taken earlier stand.
@@ -33,5 +33,5 @@ Left out: contents of the municipal ordinance chapters, planning appeals and the
 1. **§19(a).** A member misses three meetings in seven months. The draft keeps the seat until nine months pass. The words could also end it at the third meeting. See `council.facts`, last situation, and `absence.facts`.
 2. **§20.** A person whose appointment was defective casts the seventh vote. The draft does not count the vote for §11, although §20 may save the decision. No record tests this. The first situation of `votes.facts` shows the ordinary count.
 3. **§11(2)(b).** A lease lasts exactly five years. The draft requires seven votes and no approval of the Minister. See `votes.facts`, first situation.
-4. **§22.** A member's brother owns six percent of a supplier. The draft bars the contract, because "relative" includes such companies. See `absence.facts`, second situation.
+4. **§§21–22.** In `absence.facts` a member's brother owns six percent of a supplier. The draft counts the company as a relative and bars the contract. In `company-dates.facts` the brother becomes a manager between two separate contracts. Only the October contract is barred. The draft requires abstention on that supplier's issue only in October and on another supplier's issue only in July, when the member still held six percent. The checks leave changes during a continuing contract unresolved.
 5. **§37A.** The transition preserves collection steps "taken before" commencement. The draft uses 11 July 2023 for every step, even under sections that began in October 2022. See `shore.facts`, last situation.
