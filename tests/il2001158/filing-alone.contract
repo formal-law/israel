@@ -1,0 +1,4 @@
+define case1()
+  under "At month 55 the ordinary filing deadline has passed, but filing is unknown" if across some record (איחור(@מערב,@ברוש)) and across some record (not (איחור(@מערב,@ברוש)))
+define case2()
+  under "At month 55 the ordinary filing deadline has passed, but filing is unknown (2)" if across some record (רשאי_לבטל_ללא_הפרה(@מערב,@ברוש,@דן)) and across some record (not (רשאי_לבטל_ללא_הפרה(@מערב,@ברוש,@דן)))

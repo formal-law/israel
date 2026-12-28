@@ -1,0 +1,4 @@
+define case1()
+  under "Extension by a year, no observation at month 66 and no finding on filing" if across some record (איחור(@דרום,@אורן)) and across some record (not (איחור(@דרום,@אורן)))
+define case2()
+  under "The same facts at month 65 leave time for filing" if not (איחור(@צפון,@אלון))
