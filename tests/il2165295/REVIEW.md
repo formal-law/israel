@@ -16,6 +16,8 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 * Dates are year, month, day. An end date is the first day on which the state no longer holds. The exceptions are the last day of access, of an authorisation, of a deadline and of the need for data (`יום_אחרון_שנדרש`): these are the last day included.
 * A closed relation is a complete list. Regulations, orders and exemptions are closed too: what is not listed was not made. Evaluations by a regulator or court are open.
 * A licence, approval, suspension or revocation takes effect as recorded. Whether it was lawful is asked separately (`הופסק_כדין`).
+* For §§8(a) and 17, give each commitment its own identifier. Record (provider, customer, commitment, day made) and
+  (commitment, first day no longer outstanding). When one act fulfils several commitments, record each affected identifier.
 * The seventh business day after a given day comes from an outside calendar. `חסר_יום_עסקים` reports a missing one.
 * Requests for one customer within ten minutes are recorded as one cluster. Holdings are in hundredths of a percent, volumes in millions of shekels.
 * A sanction record says which schedule item the act matches. The breach itself is examined in the other parts.
@@ -24,6 +26,10 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 
 * §§1–3: service means collection through the interface. Access with the customer's credentials is governed by §§60 and 81. A bank with a licence from the Authority but no approval is not authorised.
 * §§4–8, 13–20: the approval needs only §4(א)(3). Suspension on the spot needs a hearing within 30 days. A repair order holds back measures until its deadline. §20 duties run from the event until the report.
+* §§8(a), 17. [Commitments](commitments.facts) distinguishes an outstanding promise from one that keeps the provider bound.
+  Only a promise made before the effective suspension or cancellation counts for that event. When the earlier of two promises
+  to Dan ends, the later one can still count at a subsequent suspension. The same rule applies to approvals. At day precision,
+  a promise dated on the day of suspension cannot establish that it came first.
 * §§9–12: no permit is needed after a transfer by operation of law. A sale order by the chairman needs reasons and a hearing.
 * §§21–28, 38: each act is tested against a written agreement, its chosen uses and sources. Withdrawal by the customer starts the two-day notice and the deletion period. Secrecy outlives the agreement.
 * §§29–37: the recipient's standing is tested on the day of transfer. A contract signed after day 30 does not excuse a financial body from deletion. Exactly 20 percent makes a related party.

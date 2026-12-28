@@ -27,6 +27,7 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 * 85-105: every answer, payment and entry is tied to one declaration. Money duties and leaving are separate.
 * 106-109, 129: a false statement is recorded as a fact. The mental element is left to general criminal law.
 * 131: conduct grounds are tested on the day the claim is filed, the need grounds on the day asked. A former tenant's debt or breach does not count against a successor.
+* **§§131(10)–(11), 133(d).** Give each project a name, lease and ground. Link claims to their projects. Record intent or need by project and day instead of lease and day. Enter each permit against every project it covers with its issue date. Give replacements distinct IDs and record expiry by permit and day. The complete register treats an expired permit as unavailable that day. A replacement for the same work ends the basis for postponement. [Permits](permits.facts) checks two claims on one lease, a joint replacement and garden work. The lease can still have a ground that does not support the particular claim.
 * 138-161: composition, transfer between courts, experts and ministers' powers. Section 159 status is not carried into the other chapters. Discretion over costs, compensation and conditions is stated only as a power.
 
 Untested provisions include §§22, 28(a), 31–32, 36–40, 44, 47–48, 49(a), 51, 56–61 except the reduction by a third, 65–67, 69–73, 90, 95(b), 97, 100, 105–106, 111–119, 135–136, 150, 153–155, 158–159 and the ministers' powers.
