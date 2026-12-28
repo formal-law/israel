@@ -1,0 +1,8 @@
+define case1()
+  under "B has two certificate ages at a different transaction" if not (חומרה_מיוחד(@A,@X) or חומרה_מחמיר(@S,@A,@X))
+define case2()
+  under "B has two certificate ages at a different transaction (2)" if חומרה_עולה_חדש(@B,@Y) and חומרה_מיוחד(@B,@Y)
+define case3()
+  under "For C a second certificate is known but its date is missing" if across some record (חומרה_עולה_חדש(@C,@X)) and across some record (not (חומרה_עולה_חדש(@C,@X)))
+define case4()
+  under "For C a second certificate is known but its date is missing (2)" if (חומרה_עולה_חדש(@C,@X) and חומרה_פחות_מחמש_שנים_כשחסר_מניין(@C,@X)) or (not חומרה_עולה_חדש(@C,@X) and not חומרה_פחות_מחמש_שנים_כשחסר_מניין(@C,@X))

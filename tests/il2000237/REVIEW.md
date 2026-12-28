@@ -40,10 +40,20 @@ for six. Each supplier, customer and transaction identifies one pool and relevan
 Use a separate observation for another period. Both rules use a separate open threshold finding
 only when the exact measurement is missing.
 
-The numerical screen still flags certificate ages and the two marketing-consent periods.
-A customer may have more than one document or approval. The present inputs do not identify
-individual certificates, consents and renewals. Their treatment needs a separate review before
-assuming one duration per transaction or call.
+The [certificate](certificate.facts) and [consent](consent.facts) records and their missing-value
+controls add 17 questions per edition. Under §§22כז and 14ג1(a), record elapsed years for
+each relevant certificate at the customer's transaction. Four qualifies and five does not.
+Under schedule 6 items 3 and 4, record elapsed months at each call for that trader, customer
+and transaction. Keep separate written approval or renewal apart from consent initiated by
+the customer. The draft retains the inclusive twelve-month comparison. In the §16ג checks,
+the third call's renewal and fresh consent leave both earlier calls prohibited.
+
+List all measured durations for each route. Any one within the limit satisfies that time
+test. If another relevant document or consent has an unknown date, mark that additional
+unmeasured event on the same route. The threshold finding stays open for unmeasured events,
+including when no duration is supplied. Supply a negative finding if none qualifies.
+The other conditions still apply to the call as a whole. The draft cannot distinguish
+individual consents with different withdrawal or form histories at the same call.
 
 ## Questions for review
 

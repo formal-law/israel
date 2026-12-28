@@ -1,0 +1,4 @@
+define case1()
+  under "No certificate age is supplied for A and the other aggravating grounds are absent" if across some record (חומרה_מיוחד(@A,@X)) and across some record (not (חומרה_מיוחד(@A,@X)))
+define case2()
+  under "No certificate age is supplied for A and the other aggravating grounds are absent (2)" if across some record (חומרה_מחמיר(@S,@A,@X)) and across some record (not (חומרה_מחמיר(@S,@A,@X)))

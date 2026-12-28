@@ -1,6 +1,6 @@
 {
   "book": "../../publications/2026-07-28-3572-0992/files/חוק-הגנת-הצרכן/rules.law",
-  "rules": "8ce3a129c3e37c2ba7691017c4c7ac6c262cc106875e88c4ce13af832f6bc83a",
+  "rules": "a8821cc16e28e893061e7e3e728a1605127be73de221452f3b119d215f8ff237",
   "spec": "c68c6623ec5cedc05b4842606f48e2af3c72fbfe71da6bfa2071ea1a6d9303d1",
   "files": {
     "cp01.law": "de7ea1f7e84e21335a8a66e1f7b2c3e5ccedcf47e4740d87238cf3c2b96badad",
@@ -27,7 +27,7 @@
     "cp08.law": "65292d8df7250c1a343565591e338392470047d97421976d7bd852bc8e311fea",
     "cp08.cases.law": "6d31544b1e73c3006eda13c7c87cc0850ce4b372372cc9a38da67b714de8ce86",
     "cp08.contract": "7e20b209a35642f1b73a4e6b27c1febf0591f903eee2ce391883b0abf119ba26",
-    "cp09.law": "cd8d321b2df63e85f7276c840c3df696be7e54b5cfa3bac03c6c444eedcc0fe6",
+    "cp09.law": "ebe1e490e3f862a117e5d1f6d468047b110ee2b1a71ed872818b12e041954dbb",
     "cp09.cases.law": "b63368e1f77b48b5b0c5eec17bb7bc25b2b8bd19be12be4b8266af6f606dfe30",
     "cp09.contract": "eb92e629fb3e0af258f8cd57fa302863b7989d9dcee6736de570403b8ee51648",
     "cp10.law": "d3d1931ea11528531f8a650da2451e28019ba7fe2901ebe27a80ca0d560c7a28",
@@ -36,7 +36,7 @@
     "cp11.law": "b0fa723fb11ec166f41df5753f7d3e969e76b4a9f210279da2f098fc444c9407",
     "cp11.cases.law": "693a85d9e04aab08263a523b0fd3a140f900dcaf53e8aa45d0be2cc8ef05c5b4",
     "cp11.contract": "b876d4661f3f0c9dcc41ddfb31ea2edb5aa78522d4c6fb61f6dbe031e7f6d6cb",
-    "cp12.law": "e55ec1768e2f016a8dbb5125e294729203e31fdf2191f46fb818a77412c7f6b4",
+    "cp12.law": "c4ded65ebb25bcaa68365ccef214124dd1ce31659f2bbb7fa8d18c83c791eb2c",
     "cp12.cases.law": "3d9d12e4e8a56e0b536324da4399cceb8b7d5002a997d9c601776d98fb9300e0",
     "cp12.contract": "09cba7315723d1b641a4166e7f201f48ffbe488006dacccc30669bfa56f56d1a",
     "joinedService-deps.law": "8d272305974d87d65b0eb60ebafbb2e7cccbd8af30811258a5c6a82fbb6b0829",
@@ -57,7 +57,7 @@
     "cp01-deps.law": "6fe9ecde2d08d56dd75c4b6b223608c0fdb080be808128c581586185e4d5276e",
     "cp02-deps.law": "ddddf03221688f60530479db8e7ec03dca0d3cdf1b6799dc819cdeac0f20dda3",
     "cp03-deps.law": "2d2f3b5785e5e7402b322718979738a02e569e15b6ad508d71d9d6a99b2bb66c",
-    "cp04-deps.law": "30bbc4de5264bd29b4e5f3fc98324032dca2af09ce9d0675ef458a98d130e083",
+    "cp04-deps.law": "a86fb7ccacd219dd8d73769248c0b16195e27632bb11c01fa76c32d103ce9ff8",
     "cp05-deps.law": "a0de0fc304a7012fe38dc02aa3c2d4c48a1c525a262f17322658415fbfb26d87",
     "cp07-deps.law": "115935c9bb19ed3424f528bb31a456080f8fe964fb4cea91117ca12603a2ecda",
     "joinedPrice-deps.law": "808d4173a66e32fb2c81b880fcec594a9d2da0cef1ffcb3c6c0a8ca31234e248"
