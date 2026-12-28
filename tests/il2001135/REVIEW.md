@@ -12,6 +12,10 @@ The 4 May 2026 amendment §5(2) changes §3(1) of the 31 March temporary statute
 
 In §§7 and 7B, `workload` uses one monthly-hours measurement per employer and worker at the relevant schedule. Another employee's 174 hours cannot supplement a recorded 173. If the measurement is missing, the 174-hour condition remains open. Full-time status still suffices independently. Use a separate record for a changed monthly schedule.
 
+Under §7B(a)(2) the draft counts the wait at the employer where the worker seeks the hour. The first schedule names the workplace. Use the existing declaration log to record each worker, recipient, arrangement and delivery date. The draft checks that the partner notified an employer of her own and assumes one schedule per arrangement. Whether she must notify every employer needs review.
+
+In `delivery`, Nati notifies Gad on 1 April and Dan on 8 April. Ruth’s notice to Dan cannot start her wait because only Gad employs her. She notifies Gad on 7 April. On 28 April the answer at Gad depends on Nati’s hours there. The earlier rules also allowed the hour at Dan that day. The draft allows it there from 29 April.
+
 Use YYYYMMDD for calendar days. The two extra digits on מועד order same-day events. Give each action, absence, procedure and employee its own identity. The usual order is employer then worker, reversed for worker notices. Closed logs list all relevant events. Supply undated facts at the episode in question, including seniority at departure, an inspector's appointment at the visit, any applicable exclusions and whether a permit already covers that act. Use separate records if that status changes. Do not combine alternative lengths for an absence.
 
 - §§1–4A. Risk and night regulations, hiring refusal, exceptions, regional jurisdiction and the three-day written response. `consent` distinguishes a newspaper role and a new night demand. Single-parent hours differ from §10.

@@ -33,6 +33,14 @@ Record proof of causation for each action, asset and loss. A missing finding rem
 
 In `burdens.facts`, §§38–40 ask whether the named defendant faces the burden in any such action. An owner and custodian can face different actions. In `inference.facts`, §41 also requires the named claimant. Lack of knowledge or lack of ability to know suffices for that element. A trustee can be the claimant without suffering personal loss. These checks concern the burden of proof alone.
 
+## National insurance deductions under §82
+
+Replace the combined insured-or-dependant finding with Part B coverage for the worker and, for a dependant’s claim, §22(b) dependency in claimant–worker order. Supply both findings for the loss in question. These are external findings. Section 78 kinship alone does not establish dependency. A worker can claim directly without a dependency finding.
+
+Use the worker to identify who owes premiums, including when §13 extends the employer test to another defendant. Keep damages and the benefit with the claimant for the same event. Use separate loss entries for claims through different workers in one incident. The rule tests deduction and non-transfer without calculating amounts.
+
+In `benefits.facts` two defendants owe damages to one dependant. Only the defendant who owes premiums for the relevant worker qualifies. Another incident tests direct claims, §13 and a deduction that turns on an unresolved dependency.
+
 ## Questions for review
 
 1. §21. The same crash breaks the debtor’s machine and injures the debtor. `trustee.facts` separates the property loss from pain. A whole-action reading could transfer both. Check decisions on mixed causes and the trustee’s right of recovery. Similar splits arise on statutory succession.
