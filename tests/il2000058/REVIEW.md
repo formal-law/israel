@@ -26,7 +26,11 @@ Use YYYYMMDDnn for events and supply the matching YYYYMMDD dates. The last two d
 
 In a §28B(c)(3) comparison, a licence with a 25-month breach lost a definite revocation requirement when a second licence supplied 24 months. revocation.facts fixes one measured duration per licence and period of continuous breach. Count partial months up so that two years and a day exceeds 24. An unmeasured duration leaves the two-year finding open absent other evidence. Use separate records for different breaches or assessment dates on one licence.
 
-The 48 author checks retain the 17 earlier questions, including the equivalence between frequency compliance and the missing committee finding. An earlier temporary inclusive purchaser threshold failed different(). The combined check reached a grounding limit on one record. The visa and telecom questions now have separate records with the same appointments. Reader structure and author checks only.
+In [§35(2)–(3)](vat.facts), give each transaction its own operation identifier, even when the parties and goods recur. Keep the same goods identifier. Each operation concerns one zone participant, zone and goods item. Record the other party when known. Either party may be the seller. Supply export status, the other party's operator status and regulatory compliance for that transaction. Record an explicit negative for a known nonparty or domestic destination. Missing evidence remains open. The export-only question needs no named buyer.
+
+The earlier draft applied the export rate to a local purchase of the same machine. The purchase now gives the full rate and the export gives zero in this record. The goods-level export input still serves §§34 and 43–46. Supply it consistently with the separate §35 evidence. The rules do not reconcile the two inputs or enforce unique transaction identifiers.
+
+The 48 earlier author checks retain the original 17 questions, including the equivalence between frequency compliance and the missing committee finding. The VAT record adds 19 checks. An earlier temporary inclusive purchaser threshold failed different(). The combined check reached a grounding limit on one record. The visa and telecom questions now have separate records with the same appointments. Reader structure and author checks only.
 
 ## Questions for review
 
