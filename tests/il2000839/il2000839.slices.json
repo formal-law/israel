@@ -1,6 +1,6 @@
 {
   "book": "../../../lawbook-israel/חוק-הגנה-על-בריאות-הציבור-מזון/rules.law",
-  "rules": "97d4a312cc1f68ab4f8e2212e5f5f47842580030b09bbd30f6981517a3cc6824",
+  "rules": "edadf639fda2a2b2fe74ed2d9b6e326195c98afb03c0d6fc4b0fa3715e749c82",
   "spec": "e5aa919dfe88a4e67d54e443a79562e72f73d54d8fef669803cfb67dfed7852e",
   "files": {
     "fd01.law": "5182ee32f5586f633bf387095d9db8df6565ec1a314ba895927949cc1273d45b",
@@ -42,7 +42,7 @@
     "fd13.law": "e3c7f400b24fdba7fdbb93244028655f8aabf52bfc1653a684a7a99a9df8f0d9",
     "fd13.cases.law": "d8a8477f8623f1f59f7fc7cd295d16c4e4191ba6a2013d2e3dba0d2b074d5ac6",
     "fd13.contract": "1b734985f30bb84538bec54574b8f7c35cc977f39edf78c176bf29aae644a349",
-    "fd14.law": "0e25bcc2f05c96a08ec4d935c557d42d440d36e7368f6ea335483493ed1aeefb",
+    "fd14.law": "ebfe8f540a66c89e4770f686c8b9b5af6c97cee99505f7210520d612f3e9c932",
     "fd14.cases.law": "cfb0755841f700af15ce30c192eaca0ec601ebc6e8de6809f456ddb2cf7e3d04",
     "fd14.contract": "92b8ff352f736dd85881ca372c644da2dc335c464df8e8a9bd4b331bdbb3af81",
     "fd15.law": "a94b3fef6ae10a299a76c7f72a69aad6e8348219d32305beb31f8209f2e0dede",
@@ -72,7 +72,7 @@
     "fdImport.law": "d91e32e50ffd4f03b86be5600a108ab86f1a43088a9e67e2351cfa074d412362",
     "fdImport-merged.cases.law": "6d765a7b53dda4cf9c15f82972dd50ad88dd63f1cec7a2d1ffcaa2155b7799de",
     "fdImport.contract": "273461b12b7eae6593708248ab2bbe1d1be0feefea1ad898de5c0c48a019712d",
-    "fdFine-deps.law": "369adc172185fabcf59127eaa37d8032deeccd8520dc175643b56f1b94b88932",
+    "fdFine-deps.law": "32c9612028fb1c0534b668be6354a09b8d478dba0b15f429cdeac09ddbc004a8",
     "fdFine.law": "dfb13f7e4b3697b89371deb74c1b1b903f08c7808905e99df1ff539dd368c637",
     "fdFine-merged.cases.law": "777a139b47f4a07c09f0a9aff59eb86d58c2e1988927ea39662950a2297b83b7",
     "fdFine.contract": "bf71fb3e8de1381201f18cd6ac645fdced9c7293d7bfa87f65e9e0b86856b9f2",

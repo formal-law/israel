@@ -1,0 +1,21 @@
+# slice 2026-07-28-3572-0992.slices.json cp08
+## After a timely argument the demand selects the rate
+סוג הליך_כסף = 1
+סוג הליך_רגע = 1
+כן הליך_נמסרה_כוונה(S,X,Call,Notice)
+כן הליך_טען_בדרך_שנקבעה(S,Notice,30)
+כן הליך_נמסרה_דרישה(S,X,Call,Notice,60)
+לא הליך_ערער_על_דרישה(S,Notice)
+? yes: הליך_יום_דרישה(@S,@X,@Call,@Notice) and not הליך_יום_כוונה(@S,@X,@Call,@Notice)
+## Without argument the rate follows the original notice despite the later deemed demand
+כן הליך_נמסרה_כוונה(S,Y,NoHearing,Silent)
+לא הליך_ערער_על_דרישה(S,Silent)
+? yes: הליך_דרישה_מכוח_שתיקה(@S,@Y,@NoHearing,@Silent,@45) and הליך_יום_כוונה(@S,@Y,@NoHearing,@Silent) and not הליך_יום_דרישה(@S,@Y,@NoHearing,@Silent)
+## A stayed appeal moves the rate to the appeal decision
+כן הליך_נמסרה_כוונה(S,Z,Appeal,Stayed)
+כן הליך_טען_בדרך_שנקבעה(S,Stayed,30)
+כן הליך_נמסרה_דרישה(S,Z,Appeal,Stayed,60)
+כן הליך_ערער_על_דרישה(S,Stayed)
+כן הליך_צו_שיפוטי(S,Stayed)
+כן הליך_החלטה_בערעור(S,Stayed)
+? yes: הליך_יום_החלטת_ערעור(@S,@Stayed) and not הליך_יום_דרישה(@S,@Z,@Appeal,@Stayed) and not הליך_יום_כוונה(@S,@Z,@Appeal,@Stayed)

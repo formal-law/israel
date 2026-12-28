@@ -18,6 +18,12 @@ Each part has its own inputs. The joint parts connect the date rule to food, the
 
 Every event has its own date. Notices, payments, decisions and orders are complete lists, and evaluations (danger, suitability, breach of an outside regulation) stay open.
 One `תיקמזון` is one act, notice, application or order. In `fdFine` the act and the sanction file share one identifier.
+For §285 in `fd14` and `fdFine`, supply `תזונהנ_הוטל_עיצום_לפי_חוק_אחר` with the offender, the same act and the
+day the other law's monetary penalty was imposed. The former two fields alone cannot distinguish a penalty
+before notice from one after demand. Recover the date from the evidence. Omission means no other penalty.
+For §270(a), use `תזונהנ_החלטה_אחרי_שקילת_הטענות` for the former `תזונהנ_החלטה_כדין` check on the official and
+consideration of arguments. Use `תזונהנ_החלטה_להטיל_כדין` with offender, act and decision day to test imposition
+after timely argument. A decision against imposition still requires the written reply.
 Declared item numbers: `fd12` uses 100+n for §256(א) and 200+n for §256(ב). `fd13` uses 100+n for §261 and 200+n for §262, and lettered items add 1000 to 5000. `fd19` uses 1–40 for schedule 2B.
 Measures are in tenths where the comments say so: symbol sizes, figures, sugars, acidity.
 List every food category a product belongs to. A category that is not listed is taken as absent.
@@ -40,6 +46,13 @@ List every food category a product belongs to. A category that is not listed is 
 
 ### Parts fd10–fd19 and fines
 
+- §§268–270, 273–276, 285. The draft checks for another penalty when the notice is served and again at
+  imposition. An intervening penalty leaves the notice valid but prevents a second penalty. After argument, the
+  draft uses the decision day and requires timely argument by that day. Without argument, conversion occurs at
+  the end of the last permitted day including any extension. The day of notice sets the amount only if the
+  notice converts. A later penalty bars another imposition but leaves collection of the first intact. Section
+  285 gives no cancellation or refund procedure. The draft does not decide the effect of the second penalty
+  under the other law.
 - §319: general commencement 30 September 2016, alcoholic drinks 28 February 2019. The postponements made are already in these dates.
 - §320: transition from 1 March 2016 to 29 February 2020.
 - §321א: 1 January 2025 to 31 August 2029. The determining date is 1 January 2028 unless postponed.
@@ -63,6 +76,12 @@ List every food category a product belongs to. A category that is not listed is 
 8. §§227(2), 233: seven working days of silence. The draft gives silence the effect stated there, without a decision. Record: `fd10b`.
 9. §§270(ד), 274: a notice that becomes a demand because no arguments came. The draft counts the 45 payment days from the end of the argument period. Record: `fd14a`.
 10. §266: a foreign body (§264) is not doubled for danger, because §266 names only §§261 and 262. Record: `fd14b`.
+11. §§270, 285. Does imposition occur at the express decision or on service of the demand? The draft gives
+    priority to a decision on 15 January over another penalty on 16 January even when service follows on 17
+    January. It counts another penalty on the same day as notice or decision as already imposed. The record has
+    no order within a day. In the automatic route, a penalty on day 60 prevents conversion with a 15-day
+    extension, but arrives after conversion with a 14-day extension. See [the decision](fd14-decision.facts) and
+    [the automatic demand](fd14-priority.facts). These are model readings without legal review.
 
 ## Sources
 

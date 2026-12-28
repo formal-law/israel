@@ -1,0 +1,28 @@
+# Written by tools/cases.py from tariff-event-3572.facts. Change that file.
+סוג הליך_יום = 30, 60, 45
+סוג הליך_כסף = 1
+סוג הליך_מסמך = Notice, Silent, Stayed
+סוג הליך_מספר = 0
+סוג הליך_מעשה = Call, NoHearing, Appeal
+סוג הליך_רגע = 1
+סוג הליך_תוספת = 0
+סוג צרכ_עסקה = X, Y, Z
+סוג צרכ_צד = S
+
+# After a timely argument the demand selects the rate
+כן הליך_נמסרה_כוונה(S,X,Call,Notice)
+כן הליך_טען_בדרך_שנקבעה(S,Notice,30)
+כן הליך_נמסרה_דרישה(S,X,Call,Notice,60)
+לא הליך_ערער_על_דרישה(S,Notice)
+
+# Without argument the rate follows the original notice despite the later deemed demand
+כן הליך_נמסרה_כוונה(S,Y,NoHearing,Silent)
+לא הליך_ערער_על_דרישה(S,Silent)
+
+# A stayed appeal moves the rate to the appeal decision
+כן הליך_נמסרה_כוונה(S,Z,Appeal,Stayed)
+כן הליך_טען_בדרך_שנקבעה(S,Stayed,30)
+כן הליך_נמסרה_דרישה(S,Z,Appeal,Stayed,60)
+כן הליך_ערער_על_דרישה(S,Stayed)
+כן הליך_צו_שיפוטי(S,Stayed)
+כן הליך_החלטה_בערעור(S,Stayed)

@@ -1,0 +1,6 @@
+define case1()
+  under "After a timely argument the demand selects the rate" if הליך_יום_דרישה(@S,@X,@Call,@Notice) and not הליך_יום_כוונה(@S,@X,@Call,@Notice)
+define case2()
+  under "Without argument the rate follows the original notice despite the later deemed demand" if הליך_דרישה_מכוח_שתיקה(@S,@Y,@NoHearing,@Silent,@45) and הליך_יום_כוונה(@S,@Y,@NoHearing,@Silent) and not הליך_יום_דרישה(@S,@Y,@NoHearing,@Silent)
+define case3()
+  under "A stayed appeal moves the rate to the appeal decision" if הליך_יום_החלטת_ערעור(@S,@Stayed) and not הליך_יום_דרישה(@S,@Z,@Appeal,@Stayed) and not הליך_יום_כוונה(@S,@Z,@Appeal,@Stayed)

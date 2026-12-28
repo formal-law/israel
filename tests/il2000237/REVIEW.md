@@ -31,6 +31,25 @@ The twelve chapter records combine local hypotheses. Repeated names across examp
 * **cp11, schedules 1–3.** Tourist displays, freight terms and applicable exchange rates are evidence. In `joinedService` compare cable, satellite, paid-only and internet providers on 27 and 28 July 2028, personal and commercial users, and an excluded provider. §18B telephone availability precedes inquiry. Status is assessed on the relevant day. One active continuous medical agreement counts at supplier level here.
 * **cp12, schedules 4–9.** Vacation and gym rights precede written exercise. Supply contractual thirds, end dates, value used and index data on one money scale. Proof of disability is separate from the right. Consent and withdrawal attach to the particular contact. Aggravation and turnover use the relevant breach, advertising exception and estimated bands. The recording list uses the marketing history through the call. Outside licensing and accessory links need evidence.
 
+The [call rates](call-rate.facts) and [tariff events](tariff-event.facts) records add
+17 questions per edition. Under §22C(b)(16C–G), supply the duty and failure for the
+same trader, customer, sale and call on the day of the breach. For a missed recording
+this is the call day. For an overdue copy it is the day of default. The classifications
+still ask about that exact day. The penalty and rate questions keep their argument
+order and use the day selected under §22I. A qualifying breach on or before that day
+can support the rate for the same trader, customer and sale. In earlier records that
+repeated a breach on the assessment day, retain only the actual breach date. List
+negative findings explicitly when ruling out other grounds or dates.
+
+The procedure chapter selects the event. With timely arguments use service of the
+payment demand, without arguments use service of the notice of intent, and on a
+stayed appeal use the appeal decision. Supply that event's calendar date to the rate
+question separately. The procedure's elapsed days do not establish it. For the same
+unrecorded call on 1 November 2027, demands served on 30 December and 2 January
+use illustrative rates of 54,000 and 55,000 respectively. An unspecified later rate
+remains open. This checks a possible base amount for the selected assessment.
+It does not count separate penalties or establish service.
+
 The [age](age.facts) and [pool season](season.facts) records, their unknown-only checks and
 their July counterparts add 11 questions per edition. Section 22 kaf-zayin imports the §14C1(a)
 threshold of 65. The age of one customer at the selected transaction cannot change when another

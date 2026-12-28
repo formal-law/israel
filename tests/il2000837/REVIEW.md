@@ -42,6 +42,13 @@ The three editions differ only in the part `schedule`.
   before the order no longer excuses.
 * §20: measures need a declaration in force on the day of the order. Quarantine and body inspection have their own authority.
 * §§20א–20ח: rules apply only on days within the declaration. The double fine under §20ד(ג)(1) needs the same offence.
+* §§20B and 20E. Ask about authority to impose a fine on the proposed day of imposition. Keep the existing
+  role and offence arguments. Record the official's role on that day and the declaration's first and last
+  days, both inclusive. With no start in the complete register, the model finds no §20E authority.
+  In [the boundary checks](corona.facts) the role alone previously sufficed before the first day for masks
+  and after the last day for police and government designees. All three routes now require an active declaration.
+  The model assumes a government designation covers all four offences. Limited designations and enforcement
+  of earlier fines under other powers remain outside this check.
 * §20H(a)–(e). Give each proposed information request in an inquiry an identifier. Keep it for renewed attempts to
   obtain that information. Use a different one for unrelated information or another inquiry. Insert it before the day
   in the question about authority, the need for the information and the respondent's choice. Identify the person

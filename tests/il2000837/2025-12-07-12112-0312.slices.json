@@ -1,6 +1,6 @@
 {
   "book": "../../publications/2025-12-07-12112-0312/files/פקודת-בריאות-העם-1940/rules.law",
-  "rules": "6a5d9c2e8edd8dd76792a75dc29f3c8fbdbc0cc2117303f2f7df5d06e74bfe97",
+  "rules": "e99ee57585cd29eabd40eb712f3784681eb890e5bfc30d78d4f97a939fe369c2",
   "spec": "ed54bf46bc5ee50ecb5d07d618e50f0ca49f37b55d0864b09a223978c3afed8a",
   "files": {
     "base-deps.law": "b527f903d5ec856f7099afe6634c92388035ebecf43e24c2ecf391f05b9f7261",
@@ -35,9 +35,9 @@
     "exposure.contract": "391e8983b62f01230fe886da6b3d1eb99674066a8d52b5f7fee2d12aea29d627",
     "exposure.law": "c00943b54b7781f05ca0dc2d0f4b87b68793e8ba6d01edd9a9313fdcbe3c4209",
     "corona-deps.law": "3fbe57f7ab4496ed4243982e86cadf06b8ae7019799f432cc550c3d863bd048b",
-    "corona.cases.law": "06ca88f6486a503d3e07a675984ee170263e1b1c1b8baf95092b350ccfba304c",
-    "corona.contract": "fa92a981cdb248178e7be2c306416287d6958b9dfdf6e350030bf1a64bd37c67",
-    "corona.law": "e0df93675bbfbfcce838626ebb953f90251d02b9c48ed3e6b506d14693312453",
+    "corona.cases.law": "8610c7fb3f402510e92913c4487e6c378cda0320b8c46be9cadb1104d146d4c7",
+    "corona.contract": "703b0de1c2394c9690b132eeec989ed7a8fb153a4e84f7ccb879f485fa143b9f",
+    "corona.law": "c444efa78abaec5450727e01f596dcfcfce2c247e5f45d7202e7a5d48c6f2c8e",
     "hospital-deps.law": "3acffabe5b4d4ab74a94c8ddd15374f4ab27757c96b26584f1bb2d8911811ee1",
     "hospital.cases.law": "4f93bc78be02a5ce1654ceecce8108983663b06a5078f9a36ea64780d7c82824",
     "hospital.contract": "acdb4cb7c077741f6861d36abe96d4a4d54c152518d5cf2b58c0f9072ee25a4b",

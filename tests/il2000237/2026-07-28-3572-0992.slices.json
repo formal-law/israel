@@ -1,6 +1,6 @@
 {
   "book": "../../publications/2026-07-28-3572-0992/files/חוק-הגנת-הצרכן/rules.law",
-  "rules": "a8821cc16e28e893061e7e3e728a1605127be73de221452f3b119d215f8ff237",
+  "rules": "43e675f00ae370676e6f40f6213327c204e6dfcace618014bea655bbf28d70b2",
   "spec": "c68c6623ec5cedc05b4842606f48e2af3c72fbfe71da6bfa2071ea1a6d9303d1",
   "files": {
     "cp01.law": "de7ea1f7e84e21335a8a66e1f7b2c3e5ccedcf47e4740d87238cf3c2b96badad",
@@ -21,7 +21,7 @@
     "cp06.law": "5605f6d537b50c431272074cd1194fdfc7b04e6756b5a56e07bb368682eebeb0",
     "cp06.cases.law": "b4d002cb21a1a94ea01123b3a8bc8650ab15ffead36f393ea0c4aa2455f78cff",
     "cp06.contract": "4de6b88cda346b780c09f015132c7e9e221c89266cfd36a8164cc3e03b62844b",
-    "cp07.law": "a5b461e44949b08fe4154a4f50d10a23edd94accea4d5185081fbb89735787ed",
+    "cp07.law": "4e69ec05aee97bb7fb0d4a092c62c5eed47d1ed458e986cb846891c20877db9a",
     "cp07.cases.law": "ddf36bce0cfbbc98757a5016852709c5028243fbd79e3ce9aa0ce5aace8412cf",
     "cp07.contract": "91e6cf2fb546ecca50d5ba7519c595ddd7f72c251cd1a151d2aa0df6bebec36b",
     "cp08.law": "65292d8df7250c1a343565591e338392470047d97421976d7bd852bc8e311fea",
