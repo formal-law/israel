@@ -24,6 +24,14 @@ Sections 22–25 distinguish general offenses and reporting breaches, the dealer
 
 Sections 4(b) and 5(a)–(b) use the known number of days from agreement to tax liability. For a single charge, supply one duration per sale. If charges arise separately, give each delivered part its own goods identifier and duration. Once any part is measured, use only part measurements on that sale. Compare [days 60 and 61](intervals.facts) and [an unmeasured interval](unmeasured.facts). The alternative approved period remains a separate finding. This duration check leaves the monetary totals over potentially different periods of up to four years in §5A3 unresolved.
 
+## Annual turnover
+
+For §§5A2(f) and 5A3(d) the draft uses the dealer's turnover for the tax year at issue. Enter a known annual total in `מחזור` in the order dealer, year, amount in shekels. Exactly 3,000,000 falls within the exclusion. Each dealer and year can have at most one total. A separate check supplying both 3,000,000 and 3,000,001 for Dan in 2024 was rejected as having no admissible world.
+
+If the exact amount is unknown, omit the row. Use `מעל_שלושה_מיליון_כשחסר_סכום` for the same dealer and year only when there is evidence about exceeding the threshold. Otherwise leave it open. A recorded amount takes precedence. This follows the [missing duration example](../il2001396/duration.facts) at 2b1ed80b7. The same finding governs reporting advice, timing from receipt, a provider's notice, reporting a contrary position and the related §22 fines.
+
+[Two dealers and two years](turnover.facts) check the threshold and one shekel above it together. Another dealer's total or the same dealer's later total used to turn a definite exclusion into an open answer. [Missing turnover](turnover-unknown.facts) leaves the duties and fine open even when the record contains no number over three million. These checks concern turnover only. They leave the separate tax benefit amounts under §5A3 unchanged.
+
 ## Proof about a particular offense
 
 For §§22(e) and 23, record each finding in the order of the person offering proof, the person or body that committed the offense, and the proceeding. A proceeding can cover several actors. Use a separate proceeding identifier for each independently assessed offense by the same actor. When converting older two-field findings, add the actor and identify which standard of conduct the evidence addresses.
