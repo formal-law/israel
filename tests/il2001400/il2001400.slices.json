@@ -1,6 +1,6 @@
 {
   "book": "../../../lawbook-israel/חוק-שירות-הקבע-בצבא-הגנה-לישראל-גמלאות-נוסח-משולב/rules.law",
-  "rules": "27da6cf88ec14af5a1ee4c0dded113a5f714616560d2154869fc63f07995bcc3",
+  "rules": "14e37919d2952b12356e1af93ac554b5ddbc4684eec888ff99fe6f4834ed7e16",
   "spec": "89923f5e4f879d0dd94384a827c8614de8dc84878969fce7b9f859d6bd4cfe67",
   "files": {
     "base-deps.law": "b527f903d5ec856f7099afe6634c92388035ebecf43e24c2ecf391f05b9f7261",
@@ -54,18 +54,18 @@
     "share.cases.law": "d95b6759996e2a82ec735c07d1e7ca648543cfa5cd130b53a8d73f7a5c3b5782",
     "share.contract": "897fb379f231321b3f56f83e2a3fcee2481c5e157f6501073c2b9a550d8bdbb9",
     "share.law": "eb66083ba9a439cdb7910ec783680df215e74c74ce989231c66470ecafee8271",
-    "amount-deps.law": "2f45d78be79434ad68770c59fd9056c6fab0d5369cc84849aa2ea81f3c7cb15f",
+    "amount-deps.law": "0b36e3b4fd783be10ebeba92d2b109f9bfb7a435e2b8caf2cd7e4ebfa571cc2f",
     "amount.cases.law": "5120dec10475cb743b668c0fa4dafc1164283932cd3a01bbdcb1d21cdde700f8",
     "amount.contract": "edb1cf38f44e165a491716501c58fd2089ea44778d9cdc2da6956fe6feca6abb",
-    "amount.law": "8d2db379c1bc16865c649aceb63eef1b6d05b2bb52e5cf66cd1d14c6c3c87171",
+    "amount.law": "8beed5f0e890de4e368380c1d5634ada5056dbb87f80f62967d13c9db7bd7d91",
     "surv-deps.law": "4f3718fe360758986c8a45e9ebe6e822f3d3535f46b2375bc64138ad12352b94",
     "surv.cases.law": "23056e3bee5d19cec40db3b5fc611109ffe17a2d5a0b32a4a11c3c527780fc78",
     "surv.contract": "edbea858324482e7203df921d958bc5ecfe2b45f58073dc0c89b61dadb5a8ebf",
-    "surv.law": "6a99d1374d8255f9686305106398f6a7036771e78446e866f239f50e819732cf",
-    "choice-deps.law": "f3c6b58ad2df4a6d92f1faafe5688c02f55d9952f91255fc1a22647faeff446b",
+    "surv.law": "4693ad1a2f4f7d82d1dbb23648bd15850a3d896cd14adc5e0afe0c6fda86f3ee",
+    "choice-deps.law": "595880a77ce8e1fdc1d6f25ae9e2f3c238fe2794f03005b16a5b12a0ccdf6e00",
     "choice.cases.law": "27127594ed8a7fd8984e08f1ed5fe7baa98bcbe14af96d015f2b9f98367ce388",
     "choice.contract": "240d6369ce6539d9ed924e2b58cb9563a31f0f9b6d8204418624ddcbd0b6ae0e",
-    "choice.law": "fc83ff5b3040c671b1e2d2439e0a4f602c6fd11736cd3f9522adb1ccfe68bcdd",
+    "choice.law": "f41e2a7cf0770211aaa449bcd112b2ce1b07337d3777058dad1101780aaa40d6",
     "start-deps.law": "69f92c06c91544d79c042ddf27925ab3aafe91899efbc79801659f4a54ce9575",
     "start.cases.law": "5ce72eb46fbbe93fc4f114f7ba0772bc26c2096e3128151de1e03e569d6e20b8",
     "start.contract": "17ad6744c01d14eb573dadbb693c07d41444e2aafaccd642959d5b314188ce53",
@@ -93,10 +93,10 @@
     "pay-deps.law": "4cdf987f3ef19bcdfaef586d5b8b3285ee5a246c6aebbea94e4bf859c644bbce",
     "pay.cases.law": "7c8fa88f036ab6a936d29e7531ebeb5a0e777a9417116d3a5c16eb4b5ae11dec",
     "pay.contract": "abe65bd4a3688aa86ef10624733fcb0a3b1d71879e63a34f9dd0dac00373aa7a",
-    "pay.law": "8ef55c05313662dbfdab724c911d3f0319a5ce8d17015155bd48d3540e301c1e",
+    "pay.law": "eb149e32dabda8f976a09884358bf2a6eedae9c4bec930d45c7db5ece01443f6",
     "third-deps.law": "23e13500127d2892bbca5c0fb4f90d2e7e44f59f27e9bdc3308cfb8364081792",
     "third.cases.law": "ea432d005b249a8b3cb4d3a22cc888a92d6d62764b3b761763e821c68030af90",
     "third.contract": "abca3a97060638e8ee6461969364489358fc7d8d8fea5223baf3067865dc67f5",
-    "third.law": "5a9a1f7e7d74e3b3d9adf66fa17fc3f8c17c8fd332bfd18206d8627b5d18b949"
+    "third.law": "c22cee1784c4181890da5401cb9a6d098eba57129ff7fc129e3015da45c79d4a"
   }
 }
