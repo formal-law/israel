@@ -8,7 +8,13 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 
 ## How to supply records
 
-Dates are YYYYMMDD. Closed registers treat what is missing as not having happened, so all appointments, meetings, attendance and votes must be listed. A meeting is identified by its day. A place is one point on the map, on land or in the lake. A contract's period includes every option to extend. Authorities and companies are recorded as persons where they are parties. Unrecorded loan figures leave only that year open.
+Dates are YYYYMMDD. Closed registers treat what is missing as not having happened, so all appointments, meetings, attendance and votes must be listed. A meeting is identified by its day. The record can distinguish at most one council meeting per day, including any special meeting. A place is one point on the map, on land or in the lake. A contract's period includes every option to extend. Authorities and companies are recorded as persons where they are parties. Unrecorded loan figures leave only that year open.
+
+## Absence notices under §19
+
+Supply the member and sending date for both `נשלחה_הודעת_היעדרות` and `ההודעה_מפרטת_כנדרש`. The latter now takes the date as its second argument. It records whether that notice lists the missed meetings and sets out §19. For the notice check `הודעת_היעדרות_כדין`, give the member, start of the absence and sending date. Enter the contents of each notice on its own sending date. A later correction cannot supply an earlier omission. If several notices go to the member on the same day, record whether any one of them contains all required particulars. Mark disputed evidence as variable.
+
+In [the notice record](absence-notice.facts), a complete 1 September warning can support loss of the seat on 1 October. A warning first sent on 2 October cannot. The record also tests a correction, disputed contents, a justified absence and attendance at the third meeting. Dates are inclusive. The draft checks the eight-month and two-meeting thresholds when the warning is sent. Whether a warning sent late can take effect from its own date remains unresolved. The draft still accepts it from that date if the other conditions hold.
 
 ## Reading by section
 
