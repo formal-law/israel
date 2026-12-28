@@ -1,6 +1,6 @@
 {
   "book": "../../../lawbook-israel/חוק-משק-הגז-הטבעי/rules.law",
-  "rules": "a7a067821a1b763d054831224001904477657c0abcdb3bccbc37649bb95260c2",
+  "rules": "344fc99d4f712b7f4d89e18faecf92f2fa423958645ceb78e4323844075f1f99",
   "spec": "0d1a6fdb12549b71808af6a04bb9b8751cb721890c182cb71e00cb0785449d2b",
   "files": {
     "after-deps.law": "b15edc132e4a78fd18aa382ca117e3f269041ae9dfc4ae75e7788afc427c78e2",
@@ -53,7 +53,7 @@
     "org-deps.law": "8bd0cfe1b038f96599e755cdbb16cbeeb921d9d70da5e7232e706ae9848a3a51",
     "org.cases.law": "f889e6b9344b4288a2279b701ab6c871576e450bddea354c8ae8101693100909",
     "org.contract": "66e9ded0ec12963bff3b237b4906b5619b2898cc53d008481d37adc78104ce1f",
-    "org.law": "1dec3dfb3ebe60cbf4e1332a9545b691d58abb71f747fd2d78f31f101b6028c5",
+    "org.law": "26e78c54ad6c6a2f91efa2c7d3370aaf86f5cf7cd981fed77331384887428f52",
     "sanction-deps.law": "3bc811b98f27cd210cbe6a9d179350e7761ee7cbad22bb1a74cc06320100b596",
     "sanction.cases.law": "f4327440fc90d65080ffe76e7ef42389f6979e3eed900d963e5fa47965a79596",
     "sanction.contract": "014772c2c3d78291d9121987ad1a1818d1828c888ff492a302a42fa84c76cb22",

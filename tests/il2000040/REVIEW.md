@@ -10,6 +10,8 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 
 Dates are YYYYMMDD. Record each event once, with its day. All registers of events are closed. Include every calendar day that must itself be found, such as the 101st day of substitution, the day a dissolution order takes effect, the day two days after a letter and each Tuesday before an election. Letters of resignation or removal use ordered moments with a day and a minute. For a monthly debate, record the first day of the month.
 
+For §24 give the start and cause of each absence and the day the minister returned or was replaced. A return or replacement closes the outstanding absence and its designation on that day. Record a government designation for the period it covers. The draft treats successive absences separately. It does not resolve overlapping assignments or a standing designation that expressly covers several trips.
+
 ## Reading by section
 
 - **§§1–4.** Status, seat and responsibility are short definitions. Accountability is joint, and a minister answers for the assigned office.
@@ -20,6 +22,7 @@ Dates are YYYYMMDD. Record each event once, with its day. All registers of event
 - **§§17–23, 27.** A minister's office ends with a judgment finding turpitude. A Prime Minister's ends by the Knesset's vote after a hearing, or when the judgment is final (`conviction`). Dissolution power ends with resignation or judgment until the Knesset decides (`dissolve`).
 - **§§22, 26.** Forty-eight hours run from delivery to the right person after the required notices. An end on a rest day moves to the next working day. The exact hour then is left to statute (`letters`, `rest`).
 - **§§24–25, 30a–30b.** Acting ministers, the quota of deputies, and membership renewed under Basic Law: The Knesset §42c (`acting`).
+- **§24.** In `minister-absence` Ruth travels in January. Her later incapacity gives Dan, the Prime Minister, no power in January. Dan substitutes during both February and March incapacities. Tal substitutes during the April trip by government decision. After Ruth returns, Dan substitutes again in May. The three-month cap applies only when a minister ceases to serve.
 - **§§31–37.** Knesset approval is needed only for the listed reorganisations. Contrary statutory intent and judicial character are open findings on the particular power (`powers`).
 - **§§38–41.** Declarations, regulations and military decisions are separate items (`emergency`, `regulations`, `war`). Suitability, necessity and proportion are open findings.
 - **§§42–47.** The monthly debate, the majority in each reading and committee silence are in `knesset`. §45 is kept as enacted in 2001. Later changes to Basic Law: The Knesset are outside this text. Pay under §36 is limited to its lawful sources.

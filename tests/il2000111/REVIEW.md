@@ -32,6 +32,7 @@ Consolidated Hebrew text: https://he.wikisource.org/w/index.php?oldid=3081404 (C
 * **§§16–20א.** Shares follow weighted members. The weights themselves come from regulations and the Institute's data.
 * **§§21–23א.** Arrears do not excuse a refusal. A clinic may close when three months have passed since notice to the Director and to every patient of the preceding six months.
 * **§§24–32ו.** A holding needs both Ministers' permit and the substantive conditions. A duty of a fund also binds a dedicated dental corporation where the text does not exclude it.
+* **§28.** Record each appointment and departure of a complaints officer. In [Reappointment](reappointment.facts), Dan leaves in February and the same fund council appoints him again in March. With no other officer, the fund must fill the vacancy in February and again after he leaves in April. The draft treats a departure on the appointment date as ending that term because the record gives no order within a day.
 * **§§33–39.** Measures follow warning, board, committee, findings, order and fourteen days. An accompanying accountant serves one year, two with extensions, and longer only after a committee's findings.
 * **§§40–52.** Donations are added up by donor, recipient and year, and the updated threshold must be recorded. A corporate officer is liable unless both elements of the defence are proved.
 * **§§53–61.** The waiting period is applied in a separate conclusion, `אחראי_בפועל`, which combines §3 with §58. Use it, and not the general duty in §3, for a person with absence years.

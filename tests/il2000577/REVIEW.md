@@ -59,6 +59,8 @@ The check covers the general attribution rule. The linked-company and largest-ho
 
 **Schedules.** The first schedule's quota is 74 or 111 hours, and the second schedule's is 180 hours unless the Council adjusted it. The Council's adjustment is recorded, not computed. Indexation is stated as a rule about which index applies, and updated amounts are recorded. Under the third schedule the editor needs 75 percent of all directors and the consent of one protected director.
 
+**Third Schedule, paragraphs 3 and 7.** Record each election and departure for the same director and company. In [the return to the board](sched3-reelection.facts), Dan leaves in April and is elected again in July. He has no seat in May. His January vote the following year gives Yael three votes out of four, including Noa's protected vote. The old draft still excluded Dan and counted two out of three. A disputed February departure leaves Dan's March membership open. The election method has no date, so the record cannot distinguish changes of method. A departure on election day ends service that day.
+
 ## Questions for review
 
 1. **§41(ב2)(1)–(2).** A shareholder with an interest in an applicant also holds shares in another channel. Do those shares count as the applicant's own? The draft says no, because otherwise the higher thresholds in paragraph (3) would have no work left. See `ba04-ownership.facts`.

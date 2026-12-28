@@ -17,6 +17,7 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 * Control, a control core and means of control follow the Banking (Licensing) Law and the Companies Law. Record the result for the relevant day.
 * Business days and working days are numbered by the record: give each date its serial number, and give a non-working day the number of the working day before it.
 * A licence identifier may also stand for a pending application. An activity, a condition, an entry and a damage demand each have an identifier of their own.
+* Record each effective appointment and departure of an appointed council member with its day. The record supplies the validity of any reappointment under the external provisions incorporated by §65. A departure ends service on that day.
 
 ## Reading by section
 
@@ -31,6 +32,7 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 * **47–55.** Entry needs approval of the facility, notice to each required recipient, 15 full days, leave after a timely objection, and security approval where relevant.
 * **55א–55ז.** The incorporated sections of the Government Companies Law are external. One person sitting in two seats is counted once for the quorum.
 * **59–66.** Qualifications, terms, quorum, conflict of interest and the chair's casting vote are rules. The Electricity Sector Law provisions adopted by section 65 are external.
+* **63–64.** In `council-return` the Finance representative leaves in May and serves again after a valid July appointment. In August that member, a public representative and the director make up a quorum of three out of five.
 * **67–90.** Each information duty, seized item, defect notice and breach has its own clock. Sanctions are multiples of the fine in section 61(א)(3) of the Penal Law, whose amount is external. Section 75 was repealed, so a notice becomes final when the objection route ends.
 * **91–106 and the schedules.** The schedules' document lists are kept at the level on which validity depends. Reports to the Knesset under 104א are checked for time and not for contents.
 

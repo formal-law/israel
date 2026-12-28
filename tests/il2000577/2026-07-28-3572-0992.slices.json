@@ -1,6 +1,6 @@
 {
   "book": "../../publications/2026-07-28-3572-0992/files/חוק-הרשות-השנייה-לטלוויזיה-ורדיו/rules.law",
-  "rules": "27a44b40e22b8ad770628117d913e5d152162ceb97941fb56069e02d882c46ba",
+  "rules": "913dd2f0cbd0e0c55bbef362968e745f84828273cc7de8717b4dc08cf6e1a472",
   "spec": "8893c9294c43b4727e1a9bf6fbaa13d6bdda192f1f2e0523e5fc1912577180f7",
   "files": {
     "ba01.law": "3ecda93bbcad785db5d27c9dc754242d2fac29d61f5e86e5a65375135f7c2957",
@@ -73,6 +73,6 @@
     "sched3-deps.law": "5b94ac63f51f5c4ac6859b3b709b89b049568a62b8b10d86eb530b02298a7881",
     "sched3.cases.law": "754dcd230fc0a4ba2c801b2828e17bdbda010e2246c2517e7ad056f3f5c1c76f",
     "sched3.contract": "2baa4cd41a449d4b88e27db29ea3512ef3a10b8ecd66530d79f9046fb23cc9fe",
-    "sched3.law": "79ce2d188fc18653d177c07089ba6632268fd570d44f7804eaaeb22342ebb553"
+    "sched3.law": "c9720e2d3beff7edea428238452cbedb17a47d4ee7be829a3f6f6b89a86cad37"
   }
 }
