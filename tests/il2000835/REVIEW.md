@@ -18,6 +18,8 @@ This first approximation has author checks only. No lawyer reviewed it. The two 
 
 Keep asking `בן_זוג` in either order. Replace a positive input with `כן נמצא_שהם_בני_זוג` and a negative one with `כן נמצא_שאינם_בני_זוג`, followed by the two names in parentheses. Omit both for an unresolved pair. One finding covers both orders. Conflicting findings are inconsistent. The pair must be two different people. Use separate records if their status changes between losses.
 
+When converting a spouse finding that shared a key `K` with another fact, keep that link. If true means confirmed and false means denied, give the confirmation `= K` and the denial `= אינו K` for the same pair in the same record. Swap the keys for the opposite meaning. A confirmation alone leaves the false branch unresolved.
+
 In [spouses.facts](spouses.facts), Dan is named first and Yael is injured. Previously this left both compensation and property payment open. Both now follow. A negative finding for Dan and Ruth rules out both routes in the absence of another ground. With no finding, Ruth and Gil have one unresolved status in both orders. Only the helper for an individual order has limited coverage. Injury, insured status and impossibility of suit remain separate findings.
 
 ## Questions for review

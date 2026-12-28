@@ -3,7 +3,7 @@
 סוג בקשה = אין
 סוג גיל = 0
 סוג דוח = אין
-סוג דירה = אין
+סוג דירה = בית
 סוג הליך = אין
 סוג חודשים = 0
 סוג ימים = 0
@@ -17,7 +17,7 @@
 סוג שיעור = 0
 סוג שנה = 0
 סוג תאריך = 20240101
-סוג תקופה = 20080401, 20080501, 20080601, 20080701, 20080801
+סוג תקופה = 20080401, 20080501, 20080601, 20080701, 20080801, 20080901
 
 # Dan is named first in April and Gal is named first in May
 כן נמסר_שהם_בני_זוג(דן,גל,20080401)
@@ -32,3 +32,11 @@
 כן נמסר_שאינם_בני_זוג(גל,דן,20080701)
 
 # August has one unresolved answer whichever person is asked about
+
+# Neither silence nor an entry repeating one name can establish a couple
+כן נמסר_שהם_בני_זוג(דן,דן,20080801)
+
+# The two accounts in September agree that marriage and residence here stand or fall together
+משתנה נמסר_שהם_בני_זוג(דן,גל,20080901) = together
+משתנה נמסר_שאינם_בני_זוג(דן,גל,20080901) = אינו together
+משתנה גר(גל,בית,20080901) = together

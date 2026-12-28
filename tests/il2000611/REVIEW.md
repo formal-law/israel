@@ -20,9 +20,11 @@ For §§4–6 enter the first of each benefit month and include 1 April 2008. Mo
 
 ## The shared receiver under §4, incorporated §3(b)(4)
 
-[Couple status](couple.facts) has one answer for the pair each month, in either order. The former open input let a reversed entry leave the other spouse's exemption undecided. In [transition.facts](transition.facts) Dan supplies the personal entitlement. Gal shares the exemption only at their common dwelling with the receiver. The finding gives Gal no independent entitlement.
+[Couple status](couple.facts) requires two distinct people and has one answer for the pair each month, in either order. Repeating one name cannot establish a couple. No one needs a finding denying marriage to themselves. In [transition.facts](transition.facts) Dan supplies the personal entitlement. Gal shares the exemption only at their common dwelling with the receiver. The finding gives Gal no independent entitlement.
 
-The former input name now asks the joint question. Migrate each yes to a positive report and each no to a negative report, keeping both people and the month. Enter **yes** on the corresponding closed list in either order. Opposite reports for the same pair and month conflict. Omit both for uncertainty. The helper for one order answers only within the coverage of a report in that order. If both orders lack a report the joint test uses the same two unresolved answers whichever person comes first.
+The former input name now asks the joint question. Migrate each yes to a positive report and each no to a negative report, keeping both people and the month. Enter **yes** on the corresponding closed list in either order. Opposite reports for the same pair and month conflict. Omit both for independent uncertainty. The helper for one order answers only within the coverage of a report in that order. If both orders lack a report the joint test uses the same two unresolved answers whichever person comes first.
+
+If the same disputed evidence decides another fact too, preserve that link. In the September example one account establishes both marriage and Gal's residence, the other denies both. Use the same key for residence and the positive report, and its complement for the negative report. Without the latter the second account would leave marriage open. The link comes from these accounts alone.
 
 ## Questions for review
 

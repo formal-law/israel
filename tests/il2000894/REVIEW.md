@@ -35,7 +35,11 @@ In `burdens.facts`, §§38–40 ask whether the named defendant faces the burden
 
 ## Spouse findings under §§18, 41B and 78–79
 
-Keep asking `זוג` with two people and the incident. Replace a positive input with `כן נמצא_שהם_בני_זוג` and a negative one with `כן נמצא_שאינם_בני_זוג`, followed by the same arguments. One finding settles both orders for that incident. Opposite findings conflict even if the names are reversed. Omit both entries for an unresolved relationship. The two orders then share one answer in each possible world.
+Keep asking `זוג` with two people and the incident. Replace a positive input with `כן נמצא_שהם_בני_זוג` and a negative one with `כן נמצא_שאינם_בני_זוג`, followed by the same arguments. One finding settles both orders for that incident. Opposite findings conflict even if the names are reversed. Omit both entries for an unresolved relationship between different people. The two orders then share one answer in each possible world.
+
+When converting a spouse finding that shared a key `K` with another fact, keep that link. If true means confirmed and false means denied, give the confirmation `= K` and the denial `= אינו K` for the same pair and incident. Swap the keys for the opposite meaning. A confirmation alone leaves the false branch unresolved.
+
+In [distinct.facts](distinct.facts), Dan cannot be his own spouse even if a report names him twice. With the parent and child routes excluded, he cannot qualify as his own dependant. Ran’s standing for Gal follows both outcomes of the disputed marriage.
 
 In [spouses.facts](spouses.facts), Ran represents Dan’s estate. The earlier draft left Ran’s standing open when the spouse finding named Gal first. Either order now lets Ran sue for Gal. Neither Gal nor Nir, who represents another estate, can file for Gal the day after Dan dies. A negative finding in either order excludes Yael once the parent and child routes are ruled out. With no finding and those routes excluded, [spouse-unknown.facts](spouse-unknown.facts) leaves Ran’s standing for Gal open.
 
