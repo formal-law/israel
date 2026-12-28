@@ -1,6 +1,6 @@
 {
   "book": "../../publications/2026-07-28-3572-0992/files/חוק-ההוצאה-לפועל/rules.law",
-  "rules": "b74db2c42d9b92f2ddb901f14ccf880a8eca401f13b491bff50db581aed8035c",
+  "rules": "06679f94fcad71c06cbce8d9fe155af3308d2ab2f17176fb36c61640de450a64",
   "spec": "1d0fa2629ad90085a54d1b9bc9cf64a61c4ce71d79d2a4ead4ec9d7ed6b885d7",
   "files": {
     "office.law": "977af7d9a7f64b55bcb40ff3105b6aa7302cd7741982a1815f7fc40ece5a3684",
@@ -75,8 +75,8 @@
     "trader.law": "8d426787d333fa375690c2f98afc1f27862b64a41082447bd3ce410ea67e47c0",
     "warrants-deps.law": "8938eee285939d920a8575f8740edf834b3ac1d68803404eb5c1eabf2ecc3462",
     "recognition-deps.law": "98b76d02dfd1ff6800371b565a50f22a6ff590fe2f65b2199e5da8b5af92370c",
-    "recognition.cases.law": "6b8a48255c4f0d0b30b134cb2ee69e196431230a77a93abdd830a167e34d0b60",
+    "recognition.cases.law": "f1ae20d60cc442b52602c0891c9b4d93f21e2754bb4347d0b8b9a678ed63a2cf",
     "recognition.contract": "e4a2ac3b57fe6fb58abfc03aee5f6b7018082400f087249363670e34822e9d28",
-    "recognition.law": "1a009bd08b7b83f8b40cc173b5920ee9dd6a765c52a589e6c86be9f397cfdeab"
+    "recognition.law": "05024ade9ece6b4108ed2dd4a2d84b4b28bc54ec07544952e577df4a9b172d0b"
   }
 }

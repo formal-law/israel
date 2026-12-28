@@ -1,0 +1,8 @@
+define case1()
+  under "One payment under an order is insufficient for the recognition actually recorded" if not (הכרה_כדין(@תיק_א,@דן,@20250201))
+define case2()
+  under "One payment under an order is insufficient for the recognition actually recorded (2)" if not (רשאי_לבטל_הכרה(@רשם_א,@תיק_א,@דן,@20250204))
+define case3()
+  under "One payment under an order is insufficient for the recognition actually recorded (3)" if רשאי_לבטל_הכרה(@רשם_א,@תיק_א,@דן,@20250205)
+define case4()
+  under "One payment under an order is insufficient for the recognition actually recorded (4)" if not (רשאי_לבטל_הכרה(@מנהלת,@תיק_א,@דן,@20250205))

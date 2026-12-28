@@ -1,0 +1,8 @@
+define case1()
+  under "An outsider challenges original eligibility. The creditor alleges later arrears" if not (בקשת_ביטול_של_זוכה(@בקשת_טל,@תיק_א,@דן,@20250201,@אי_קיום_תנאי_ההכרה,@20250204))
+define case2()
+  under "An outsider challenges original eligibility. The creditor alleges later arrears (2)" if בקשת_ביטול_של_זוכה(@פיגורים,@תיק_א,@דן,@20250201,@פיגור_לאחר_ההכרה,@20250204)
+define case3()
+  under "An outsider challenges original eligibility. The creditor alleges later arrears (3)" if not (ההכרה_בתוקף(@תיק_א,@דן,@20250304))
+define case4()
+  under "After recognition takes effect a new filing alone cannot suspend it. Day 30 is absent from the record" if ההכרה_בתוקף(@תיק_א,@דן,@20250307)
