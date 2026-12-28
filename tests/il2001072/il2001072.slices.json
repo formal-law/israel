@@ -1,6 +1,6 @@
 {
   "book": "../../../lawbook-israel/חוק-מיסוי-מקרקעין-שבח-ורכישה/rules.law",
-  "rules": "49652a0864fb0a68f3623d73af6a76a24e7923a6b16d92a1fe24f200757c38f3",
+  "rules": "0dfd2f349c082a4cd311de1702e08d7eedf6e6c9d3e20de704bb948f698f1536",
   "spec": "5f67b054fe1c0b728abc5c55dac710d828472b980e4f9aa1daaa1f129b7b74a8",
   "files": {
     "t01.law": "cf54c239cd21a4b31305ea05e447456f38971dd48ec15e90598ffd40a982cc73",
@@ -39,7 +39,7 @@
     "t12.law": "5db33627a47514da499d3a7cffb181d4d2fad17076a222839a859ef0fb12ba93",
     "t12.cases.law": "62bfeebdba61bc50c26a55d2b65def895f04ac740825cf1507f62e0bdfc0871d",
     "t12.contract": "644ee89e3cb57f2479dfed82099c06002aabb64ba43262161825d0a2e993238d",
-    "t13.law": "2dba2c7b246e13ab2a4f73cb3dd82ed85346cbccfddd40d97aec822571b94a68",
+    "t13.law": "ab75a1b8098d0cdafedf7a427a78a9755415dfb635147fff7ad76c96b74d3f8c",
     "t13.cases.law": "7bc8d34bd15fe8a004a1cc6d23f6e7a4fa9e97116a4fa3110fb0153dd7a11cb4",
     "t13.contract": "964f171d0de95955408e488d00e5ae18cc1b917310664b95a402529b801c8575",
     "t14.law": "95d683d30886beac328749d84dfcb135d85d8999f00ed5dec211e7066dcfa371",
