@@ -42,6 +42,16 @@ The three editions differ only in the part `schedule`.
   before the order no longer excuses.
 * §20: measures need a declaration in force on the day of the order. Quarantine and body inspection have their own authority.
 * §§20א–20ח: rules apply only on days within the declaration. The double fine under §20ד(ג)(1) needs the same offence.
+* §20H(a)–(e). Give each proposed information request in an inquiry an identifier. Keep it for renewed attempts to
+  obtain that information. Use a different one for unrelated information or another inquiry. Insert it before the day
+  in the question about authority, the need for the information and the respondent's choice. Identify the person
+  asking first and the respondent second. Record whether each assistant helps an epidemiological investigator
+  on that matter that day. This finding can be unknown. Several assistants may help, and authority can be tested
+  before anyone asks. The investigator's own route needs no assistance finding.
+  [Inquiries](inquiries.facts) checks two assistants and two requests to Gad. The earlier person-day question gave
+  both assistants the same answer. Now Gad's choice to give school information only to an investigator leaves
+  both assistants able to ask him about the market. [The acquaintance check](corona_order.facts) uses the same
+  request for two respondents.
 * §§24א–25א: the fifth schedule is given as numbers. An objection does not delay a closure order. The last day is the
   matching day three months later.
 * §25ב, sixth schedule: qualification, supervision, the July 2024 seniority and the two transition dates are separate routes.
@@ -73,3 +83,7 @@ The three editions differ only in the part `schedule`.
    illness at home? The draft puts no limit on the child's own illness. Record: `exposure.facts`, third situation.
 5. §71א(ב): a person ignores a nuisance notice. Is prison under §71א(א) still possible beside the doubled fine? The draft gives
    no prison term for that route. `sanctions.facts` tests the fine only.
+6. §20H(e). Record a notice given in response to an assistant's request. The draft treats it as limiting further
+   demands by any assistant for that information from that person, starting on the notice day. It cannot order
+   the initial request and the response within that day. Whether the notice limits only delivery is unresolved.
+   The record supplies the investigator assistance relationship, without identifying the supervising investigator.
