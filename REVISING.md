@@ -19,7 +19,9 @@ first, then the [language manual](../hereby/docs/books.md) and [what the languag
   different outcomes. A link to a person cannot help if the decisive fact still applies to everyone in the file.
 * **Check both directions.** Use `python3 -B tools/audit_roles.py ID` to trace
   [repeated participants](inventory/questions/roles.md). Distinguish a person's identity from the capacity
-  being tested. Reverse just two people in a record and ask the question again. On each route check
+  being tested. Reverse just two people in a record and ask the question again. For a direct generated record,
+  [probe one fact](inventory/questions/directions.md) with `python3 -B tools/probe_roles.py ID RECORD.facts LINE`.
+  Keep both people fixed and change just one trial, transaction or object. On each route check
   whether a position can be left out. Review pure renames with `python3 -B tools/check_role_edits.py`
   before changing sorts or meaning.
 * **Tests that pass say little.** They were written with the rules by the same model. In a sample of 45 laws,

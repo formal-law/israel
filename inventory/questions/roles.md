@@ -142,6 +142,38 @@ every use.
 | [Bee protection](../../tests/il2001264/roles.facts) | The order goes to the beekeeper. The report goes back. A report in the other direction leaves the duty in place. |
 | [Cinema](../../tests/il2001309/roles.facts) | Both people have search authority. Only one has grounds concerning the other's involvement. Quorum remains symmetric. |
 
+### Ten more titles
+
+The [second group](https://github.com/formal-law/israel/commit/a233237f2)
+covered 60 inputs and 49 definition heads. Of these, 57 inputs and 41 heads
+had a missing or one-letter position. None remained in this group after
+review. All 53 draft jobs passed. In these two groups together, the count
+of declarations with a short or absent name fell from 194 to nine out of
+211. A named position can still be used incorrectly.
+
+* [Names](../../tests/il2000598/family.facts) uses one operation for the
+  notifier's choice. Changing the spouse on that choice breaks the link
+  to the notice, even when the notifier and wedding date stay fixed.
+* [Marriage age](../../tests/il2000145/roles.facts),
+  [parental illness](../../tests/il2000161/spouse.facts) and
+  [religious community](../../tests/il2069958/roles.facts) separate an
+  applicant or family member from the person named in a particular test.
+* [Special education](../../tests/il2000664/roles.facts) distinguishes
+  the pupil from the parents' representative.
+  [Registration](../../tests/il2000665/destinations.facts) puts the pupil
+  before the person who registered the pupil in the missing-declaration test.
+* [Dairy planning](../../tests/il2000029/roles.facts),
+  [signs](../../tests/il2000245/roles.facts),
+  [forests](../../tests/il2000870/roles.facts) and
+  [enforcement](../../tests/il2001044/enforcement.facts) distinguish a
+  person from the body through which that person acts. In the forests
+  example both bodies employ the buyer. Only the direction of management
+  distinguishes the two questions.
+
+A [separate comparison of 34 inputs](directions.md) replays one reversed
+fact at a time. See the table for examples where the same relationship
+appears in different orders.
+
 ## Scope questions to keep open
 
 The branch scan at `5707960f1` found at least one route omitting a
