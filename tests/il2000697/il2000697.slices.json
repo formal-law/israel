@@ -1,6 +1,6 @@
 {
   "book": "../../../lawbook-israel/חוק-יסודות-התקציב/rules.law",
-  "rules": "5dcf5acab3e38c858dbf219c4a43dd7585897a4cee7f5699298fc0c8574d548f",
+  "rules": "6c3e2a204313e1406d5af3cd670cf7fac659ae0109a6772c777d84c76b7c5c2b",
   "spec": "1617089e3b026f0ee2dff5ac769b6692526b26c27c96cc8a215e9b3b76cbe3f6",
   "files": {
     "base-deps.law": "c9560821903fbdbb7165dd59e9a4f9b961d64d323ff057abcc4caa950e3ae2c5",
@@ -39,9 +39,9 @@
     "corp.contract": "cb6bd1cc638ab76227b242902a79d222d1b1c2456afe46140b397ecc29f63bba",
     "corp.law": "94bef20c301a0fd74ecfa438c432e44f48488387a74048a1ce9e8498054509da",
     "dev-deps.law": "21a5b41dc0dbb044537d38eb26cac1903be934289e67cdcd3b990de327adf16e",
-    "dev.cases.law": "f61aba5570f5a9df7d2d706721f951b53fdff4cc05b0f27b61253ead34241d90",
+    "dev.cases.law": "1b570caaed99b25c66b90e073a13632e900babd989093b48b9182814b9e88c94",
     "dev.contract": "7e1a1e628fe776eeb7ccca2207223df71f19fa9367cebc768d0308ff765f341b",
-    "dev.law": "bf188a465316e223f369dc1dbcc2f1342f4f56463cf78e40746da253fea764c7",
+    "dev.law": "c11c0770657c06240a5a9ab615aeddfa04ff7de00ad5df3724b6907547c2c632",
     "reports-deps.law": "0b0f98bdc43327a9fc2f838865935a94cefc2afd5ddfd8216a07bd172b027f00",
     "reports.cases.law": "5b9f83555153a1d27608d3bf4cd2c4804a523e11b4eab3e6323a63a609360f64",
     "reports.contract": "d7f5ec05d5f9d191033013d45e2c5bd7638c750806c454c7f53b0d13d206652c",

@@ -1,5 +1,5 @@
 # Written by tools/cases.py from 2017-03-30-2621-0536.facts. Change that file.
-סוג אדם = עדי, יואב
+סוג אדם = עדי, יואב, יעל
 סוג התחייבות = חוזה, תשלום, לפני, אחרי, חוב
 סוג חודשיום = 331, 401
 סוג ישיבה = ישיבת_יוני, ישיבת_יולי
@@ -104,3 +104,12 @@
 כן הוגש_לרשם_דוח_ואישור_האסיפה(2019050100)
 
 # The first budget cycle follows the operative commencement date
+
+# A first renewal requires membership even within the ordinary limit
+משתנה חבר_מועצה(יעל) = member
+לא התפטר_בכתב(יעל)
+לא חדל_תנאי_הייצוג(יעל)
+לא הרשעה_פוסלת(יעל)
+לא אישום_פוסל(יעל)
+לא ניגוד_תדיר(יעל)
+לא מכהן_מטעם_סעיף_אחד_או_שלושה(יעל)

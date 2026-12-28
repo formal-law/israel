@@ -1,5 +1,5 @@
 # Written by tools/cases.py from office.facts. Change that file.
-סוג אדם = רן, מיכל, חבר, עובדת, חברה
+סוג אדם = רן, מיכל, חבר, עובדת, חברה, נועם, דנה
 סוג התחייבות = אין
 סוג חודשיום = 0
 סוג ישיבה = דיון, אחר
@@ -10,7 +10,7 @@
 סוג שנה = 0
 סוג תאריך = 20180701, 20220701
 סוג תחרות = אין
-סוג תקופה = 4, 1, 13, 11, 3, 5, 15, 0, 14
+סוג תקופה = 4, 1, 13, 11, 3, 5, 15, 0, 14, 2
 
 # Approval of a four-year appointment is limited to one renewal
 כן הליך_איתור(רן)
@@ -47,3 +47,25 @@
 כן דרישה_בכתב_ליושב_ראש(אחר,3,11)
 כן התקיימה_כעבור_ימים(אחר,5)
 כן התקיימה_כעבור_ימים(דיון,15)
+
+# Actual removal ends incumbent renewal even for a continuing special officeholder
+כן מכהן_מטעם_סעיף_אחד_או_שלושה(חבר)
+לא אישום_פוסל(חבר)
+לא ניגוד_תדיר(חבר)
+
+# Either resignation or a disqualifying charge blocks the first renewal
+כן חבר_מועצה(נועם)
+משתנה התפטר_בכתב(נועם) = resigned
+לא חדל_תנאי_הייצוג(נועם)
+לא הרשעה_פוסלת(נועם)
+משתנה אישום_פוסל(נועם) = charge
+לא ניגוד_תדיר(נועם)
+
+# An ordinary member can renew once. A further renewal turns on the same person's office
+כן חבר_מועצה(דנה)
+לא התפטר_בכתב(דנה)
+לא חדל_תנאי_הייצוג(דנה)
+לא הרשעה_פוסלת(דנה)
+לא אישום_פוסל(דנה)
+לא ניגוד_תדיר(דנה)
+משתנה מכהן_מטעם_סעיף_אחד_או_שלושה(דנה) = office

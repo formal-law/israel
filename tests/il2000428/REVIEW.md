@@ -10,6 +10,14 @@ Consolidation: [Wikisource 2971162](https://he.wikisource.org/w/index.php?oldid=
 
 Days are `YYYYMMDD`, and `cases.py` fills in the calendar. Licences, orders, exclusivity documents, signatures, notices, hearings and votes are closed registers. A matter (`עניין`) is a transaction or a committee topic. One complaint concerns one act of one broker. An authority's findings are entered as findings. Ownership shares are in thousandths. Fine ceilings are supplied from the Penal Law.
 
+### Committee appointments and removals
+
+Under §§4(g) and 14ו(b), the minister may remove a serving member by written notice. The question `רשאי_השר_להעביר` now takes the member, committee and day. Record appointments and early endings, including automatic departures under §4(f), in the closed registers. A ground for removal alone leaves service unchanged. Service ends on the recorded departure day or the term anniversary. See `removal.facts` for one member serving on the two committees at different times.
+
+Add the relevant committee and assessment day to each incapacity finding. Append the day to findings of unfitness and frequent conflict, including for appointments. Keep missing findings open. Append the day to each advisory attendance count. Supply the consecutive count for that term and match annual absences to the total for the same year. The record supports one annual comparison per member per assessment day. The previously undated attendance example in `appointments.facts` uses 1 January 2023, during both terms.
+
+Sections 4(c), 14ג(1) and 14ו(b)(3) distinguish conviction from final judgment. Supply `יום_ההרשעה` for the advisory appointment and `פסק_דין_סופי` for disciplinary finality, each keyed to the conviction. If the conviction date is missing, an advisory appointment can remain open until the final judgment establishes that conviction has occurred. Record a separate court finding without conviction in `קבע_בית_המשפט_שעבר_עבירה_פוסלת` with person, affected committee and finding day. The tests in `committee-offence.facts` isolate these grounds. Pending proceedings can independently bar an appointment or allow suspension.
+
 ## Reading by section
 
 * **§§1–2, 13, 15, 17–18, 20–21.** Acting needs a licence in force and paid fees, unless the exemption that ended on 28 January 1998 applies. An administrative employee needs no licence.
