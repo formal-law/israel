@@ -10,10 +10,12 @@ Latest edition: [Gazette 2410, pp. 29–30](https://fs.knesset.gov.il/19/law/19_
 
 Days are `YYYYMMDD`. Each event is one marriage or one divorce with one district. Enter every copy with its writer, day, signature and stamp, and the groups of details it contains. Offices, copies, deliveries, payments and requests are closed registers. Amounts remain in nominal prutot, and their present value is external.
 
+Enter a joint request to marry once for the couple on the request date. Either applicant may appear first. Record each applicant's status separately.
+
 ## Reading by section
 
 * **§2.** The registering authority is the person who arranged the ceremony while holding the matching office. Validity of marriages and the offices themselves are external. A civil marriage has no route of its own here.
-* **§2א.** Residence and place of ceremony are irrelevant and are therefore not requested. Whether each person is Jewish for this purpose is an open finding.
+* **§2א.** Residence and place of ceremony are irrelevant and are therefore not requested. Whether each person is Jewish for this purpose is an open finding. In `joint-request.facts`, Dan and Ruth may choose Levy in either order. The request must match the couple and the day, and the rabbi must hold an appointment that day. A negative finding for Yael excludes permission for Gal and Yael. Tamar's missing finding leaves both orders open.
 * **§§3, 5.** Four signed and stamped copies written at the ceremony are needed. Divorce omits the parents' details. The duty continues while registration is defective.
 * **§4.** The district copy is overdue once the month has ended. Each spouse's copy is due on payment of 100 prutot. Another district's or another spouse's act does not discharge a duty.
 * **§4א.** Marriages only. For days before 1 September 2013 an open finding covers whether the section was already in force.

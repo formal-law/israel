@@ -32,3 +32,9 @@ The earlier calculation compared event positions across dates. Seven pairs of re
 [Additions](additions.facts) and [absence](absence.facts) count a full year at the start of the anniversary day. [Renewal](renewal.facts) tests expiry, reappointment later that day and the three-term limit. [Expiry](expiry.facts) separates the director's status from early termination by resignation, vote or conviction. Actual acts retain their order within each day. Assume a missing February 29 anniversary falls on March 1. Use ordinary four-year anniversary dates within 1901–2099. Unusual breaks and the legal counting convention still need review.
 
 All 81 earlier author checks and 20 additional checks passed. The updated reader retained citations for all 31 sections.
+
+## Family interests under §22
+
+The relationship register is complete at each moment. The relation describes the second person in relation to the first. One entry suffices for spouses, siblings or a parent and child. Section 22(d) includes both sides of these ties. For dependency, enter the supporter first and the dependent second. The dependent’s interest can count for the supporter. The reverse needs a separate basis.
+
+In [kinship](kinship.facts), Samah holds a voting right in a body interested in a contract. Given the conflict risk, Rami may neither handle the matter nor take part in the discussion or vote. This holds whether the record names him as Samah’s brother or her as his sister. Risk still needs a finding for the particular person, source and matter. The 12 checks include a rejected risk, an unresolved one and a one-way dependency.

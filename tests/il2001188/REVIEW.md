@@ -10,6 +10,12 @@ First approximation. The earlier comparison with the [original Gazette](https://
 - §§7–10 and 14. Model disciplinary rules, training breaches, recommendations, actual ministerial decisions and appeal eligibility. The single-judge district disposition is final. Appeal procedure and reversals are outside the model. Count separate council seats, with actual appointments supplied independently. The late-list alternative is explicit only for the §6 committee. Advisory duty, fee powers and regulatory powers are distinct. Supply complete event records and non-overlapping credentials. Remaining validity and compliance may be open.
 - Earlier tests for trade, family, experience, missing evidence, licence cancellation, punishment and shop identity now use dated records. Earlier mutation results belong to the old model.
 
+## Family permission under §4
+
+Record the spouses once in either order at the time of death. The register is complete for that moment. An earlier entry alone gives no permission. Record a son before his parent and an employer before the responsible worker.
+
+In [family.facts](family.facts), Gil employs a licensed woodworker after Tal dies. Listing Tal first used to deny Gil permission and trigger the §11 penalty for independent practice. Both orders now give permission and no penalty. Tal’s former spouse and parent each employ a licensed worker but neither qualifies. Gil loses permission when the worker becomes Gil’s employer. [holders.facts](holders.facts) checks a son continuing the craft.
+
 ## Questions for review
 
 1. §5(b). With two craft licences, one supporting registration is cancelled. Does this void all licences held under the Act? The model follows the particular basis only. It lifts derivative suspension when that basis returns, subject to other validity and discipline. Cancellation has no automatic revival. Check administrative linkage and restoration rules. See credentials.facts and holders.facts. Other derivative licences can raise the same issue.
