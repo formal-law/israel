@@ -1,0 +1,6 @@
+define case1()
+  under "Two payments to Gal while Gal operates an exempt generator" if תשלום_בפיקוח(@ייצור,@רשת) and תשלום_שלא_לפי_התעריף(@אחר,@רשת)
+define case2()
+  under "Date alone or a different actor cannot supply the link" if not (תשלום_בפיקוח(@נפרד,@רשת) or תשלום_בפיקוח(@מוטעה,@רשת) or תשלום_בפיקוח(@מאוחר,@רשת))
+define case3()
+  under "Dan is a consumer but this generation exceeds the exemption limit" if תשלום_בפיקוח(@ייעודי,@רשת) and not תשלום_בפיקוח(@סתמי,@רשת)
