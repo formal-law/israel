@@ -16,6 +16,8 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 - A report, consent, holding, credit item, complaint and sanction proceeding is a named thing. Its parties, kind and dates are separate facts. A report has one requester, one customer, one deal and one bureau.
 - Offices are recorded by entry and exit. The commissioner, database manager and privacy officer also need employment at the Bank and appointment by the Governor then in office.
 - Closed facts mean "recorded or it did not happen". Findings that need judgment are open, for example exceptional circumstances (20, 54), signs of default (22), the mental element (89) and a reasonable basis for a sanction (93).
+- For §§11(a) and 87B(c), give each proposed cancellation or suspension its own identifier and insert it before the date in the permission question. Replace the person-and-day hearing entry for these questions with one licence or examiner entry per covered ground. Give the affected person, proposal, ground and date of the opportunity to respond. Section 11(a) requires a reasonable opportunity. If one opportunity covers two proposals or grounds, record both. Omission means no opportunity. Mark disputed coverage as variable.
+- For §87B(c), record findings about the information used to grant approval, a breach of a condition in §87B(a), loss of an additional applicable qualification or other circumstances making the examiner unsuitable by examiner, proposal and decision date. These findings are open. The breach finding concerns the specific breach in that proposal. For loss of an additional qualification under §87B(a)(4)–(5), include the computer skill requirement only for the powers named in (5).
 - Holdings are in hundredths of a percent. Record a new share on each change.
 - Business days (56) come from outside. Record the fourteenth business day after the referral, or leave the finding open.
 - Three texts are kept: until 25 January 2027, from 26 January 2027 and, for the four delayed provisions, from 26 July 2027. An approved order moves section 22 separately.
@@ -33,6 +35,16 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 - 60–88ב: directives, inspections, examiners and orders need the officeholder of that day and the required consultation or hearing.
 - 89–105: each breach belongs to the person who committed it. Offences also need the mental element. A sanction needs the section 97 regulations, a notice and the end of the reply period.
 - 106–126: compensation differs for an individual and a corporation. Old databases stay with the registrar for two years.
+
+**Which proposal could proceed?**
+
+Both permissions require the current commissioner and at least one ground that holds on the decision date and that the person had an opportunity to address in that proposal by then. The opportunity can precede the finding. Permission leaves the licence or approval in force. Record an actual decision separately. The general person-and-day hearing entry still serves §§7B and 88B.
+
+In [the licence record](revoke.facts), two years without starting service give a ground on 2 March. The general question about grounds can already answer yes. A hearing about a preventive order and a chance to address an unfounded allegation of deception each leave cancellation unavailable. In April the bureau can address the two-year ground in a separate proposal. That opportunity leaves the deception proposal unsupported. In May the proposal alleging deception also covers the two-year ground and can proceed on that ground alone.
+
+In [the examiner record](examiner.facts), an appointment hearing and a disproved conflict allegation cannot support cancellation for loss of residency. Section 87B(c) also allows action on independent grounds. An examiner who qualifies again can still face cancellation for false information used to grant approval. Another such allegation with the facts missing stays open. The record also tests breach and other circumstances. The separate §87B(b) notification question still tests the recorded qualifications. It does not settle every possible bar to service.
+
+The match distinguishes categories of grounds. The existing licence and qualification facts do not distinguish repeated events within one category, successive instruments for the same holder or several related people implicated in the same kind of disqualification. Use a record where those facts identify the matter unambiguously. The model cannot order events within a day.
 
 **Questions for review**
 
