@@ -9,13 +9,31 @@
 * §§4V–4W. The open-space fund contribution depends on income. Its report remains annual. From 21 July 2026 assess solar projects by one operator, filing year and particular project per application. Supply complete local tract inventory, plans, actual votes and prior three fiscal years of grants. Keep the earlier rank, contiguity, authority, grid, refusal, share, silence and 750-dunam checks. The earlier strict cap excluded the boundary incorrectly. Compare actual dates of filing, assessment and Council rules. Use the agricultural fallback after three months until rules take effect. The land tender waiver can be assessed before allocation. The municipal developer still needs a public tender and payments independent of earnings. Supply cumulative transfers per profit period. Use consecutive days for project events and full elapsed months for ministerial silence. Report actual timely delivery of the decision separately from response status at the inquiry.
 * §§5–8. Retain the incorporated large-tract and representation effects as enacted subject to later target law, joint regulations and separate successors per transaction at 1 January 2010. Other provisions are assumed unchanged at the 2026 comparison. External instruments, title and eligibility findings require evidence.
 
+## Prior rights and orders under §4Q(f)
+
+This model reading has had no lawyer review. A grant carries the other person's right over to the ownership the lessee acquires. An attachment carries the attaching party's right. For an order issued by a court or other authority, the order itself applies to the ownership. The record needs no named beneficiary.
+
+Use the same argument order for the evidence and its consequence.
+
+| Prior finding | Question about ownership | Arguments |
+| --- | --- | --- |
+| `הענקה_קודמת_של_זכות_בחכירה` | `הזכות_שהוענקה_חלה_על_הבעלות` | lessee, grantee, tract |
+| `עיקול_קודם_כדין_של_זכות_החכירה` | `זכות_המעקל_חלה_על_הבעלות` | lessee, attaching party, tract |
+| `צו_קודם_כדין_לגבי_זכות_החכירה` | `הצו_חל_על_הבעלות` | lessee, tract, order document |
+
+Supply a complete list of grants, lawful attachments and lawful orders affecting the lessee's leasehold before acquisition. The record supplies the sequence and validity. Exclude measures first imposed after acquisition. Use at most one lease and acquisition per lessee and tract and a distinct document key per order. Repeated rights of one kind held by the same party on that lease are grouped. The rules do not determine priority, expiry or discharge.
+
+The draft uses `נרשם_כבעלים_במסלול` for the same lessee and tract as evidence of acquisition under §4Q. It cannot decide a gap between acquisition and registration. Exclude ordinary conveyances outside this section and the individual-appraisal-only route in §4Q(i). The duty to explain §4Q(f) in the notice remains independent of any particular right, order or later registration.
+
+For older records, check each combined entry and question against its source. The former input put the other person first and the lessee second. Reverse those positions for a grant or attachment and keep the lessee first in the question. For an order recover the document identity. Do not substitute an issuer or a presumed beneficiary. A combined entry alone cannot determine which effect to ask about.
+
+In [lease.facts](lease.facts), both roof leases are subject to grants to Yael, attachments by the bank and separate orders. Only Dan acquires ownership there. Both orders against his lease carry over. Naming Dan as his own grantee fails the requirement of another person. Shai acquires the garden, where only the garden order applies.
+
 ## Ownership transfers under §4R
 
 This provisional model reading has had no lawyer review. The new record convention puts the transferor first and the transferee second in both `העברת_בעלות` and `פטור_מתשלומי_חובה`. The text specifies the eligible parties but leaves the recording order to the author. Check earlier records against the conveyance and adjust both facts and questions if they used the opposite order. Where direction is unknown, entering both orders would assert two transfers.
 
 In [transfers.facts](transfers.facts), the State conveys North to the Development Authority and receives South from it. Reversing the parties on either tract asks about a different transfer. Both recorded transfers qualify unless the government orders the reduction in Jewish National Fund representation under §4A(a1). A municipality falls outside the three listed bodies. The question concerns the transfer itself and leaves the identity of any payer unresolved. Use separate records if the reduction status changes between transactions.
-
-The §4Q(f) attachment in [lease.facts](lease.facts) names the bank before the lessee in the evidence and the registered former lessee before the bank in the question. An order against the lease may have no identified beneficiary. The combined input leaves the other person's role on that route unresolved.
 
 ## Questions for review
 
