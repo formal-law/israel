@@ -1,6 +1,6 @@
 {
   "book": "../../../lawbook-israel/חוק-הגז-הפחמימני-המעובה/rules.law",
-  "rules": "fdf48ac304010aff3ef070208dce86aacb6322a214f7ff821ebb702802ac22df",
+  "rules": "b1bc72f448575f41aa6dc2e5728f0a9ffdea4fd1d10158bc7d984dedf35bab24",
   "spec": "252c14933f428aecbad9bf7207869656030a8962b83ed0e7fcd587e1f0fcab93",
   "files": {
     "acts-deps.law": "32bda1d04f672296a8257efa495ebc4dc2b696358fc3e023fb8c627bd123e126",
@@ -29,7 +29,7 @@
     "insure-deps.law": "3cc6323f537f5abdada431b37c790b3df919dcaa3a5b08d59a98b636439af635",
     "insure.cases.law": "170bada2e893c233e5f30b4a76fcacf9ea6a87aca5d7172dceaf1e025fa59485",
     "insure.contract": "723a477691012213b087b14e08b6027c28fbde3b01f188554efc9735de436a6a",
-    "insure.law": "d461879a0007c0e6ea59ec8eeb68cdcfbf43db103d5fc39b46af35bfb3aebe30",
+    "insure.law": "70a2a81e80eda9c8617c646bf5d11b4f8a9c80ff2f75735260cd4f4852abf879",
     "defer-deps.law": "d8c00ab3515ebbff7379c3e0654b2dc0ec9595840e53a3eb5e168362ced0df38",
     "defer.cases.law": "963a70dc4e47526ca80de5513a94e7138553d972bf642e41d125303396f7aef1",
     "defer.contract": "7ba6bde21002313025902b80715bd60ae5357d9af991fa41c77ec0809a964bdb",
