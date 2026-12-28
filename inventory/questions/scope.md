@@ -128,6 +128,10 @@ against someone outside the purchase. We found no transfer of a buyer's
 protection to another person. The negative test alone would not settle
 either issue.
 
+The [follow-up on negative conditions](negative.md) checked more
+standalone questions. The general charge in `il2000886` survives,
+but its separate priority comparison needed an actual buyer payment.
+
 A [separate sample of corporate officers](officers.md) tests how far the
 same approach carries over to other laws, including records in which
 one person acts for two companies.
