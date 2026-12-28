@@ -12,6 +12,11 @@ level of any title.
 
 ## Where a different answer matters
 
+* [One worker with two employers](large-roles.md). The elapsed time
+  could run from a declaration to the other employer. Trace a participant
+  through each call, including calls that only ask if someone qualifies.
+  An act targeting two people can involve an injury to just one.
+
 * [Two trials with the same accused and signer](scope.md). No value
   for the old request could produce different outcomes in the two
   trials. Giving the request a trial identifier made the distinction
@@ -43,20 +48,20 @@ level of any title.
 
 ## Extent and limits
 
-At `86843f1f7` the work since `924cd5390` changed draft rules in
-**152 titles and 168 editions**. The naming and role-type studies
-covered 68 titles. The studies changing the conditions or answers
-covered 100. Sixteen titles are in both sets. The naming studies
+At `195f08af7` the work since `924cd5390` changed draft rules in
+**155 titles and 171 editions**. The naming and role-type studies
+covered 75 titles. The studies changing the conditions or answers
+covered 106. Twenty-six titles are in both sets. The naming studies
 compared parsed structure separately from changes to premises or
 types. The [housing pilot](#when-should-the-checker-enforce-the-direction)
 uses existing Hereby types to catch a reversed variable at compile time.
 
 | Across all 1,088 latest drafts | Before | After |
 | --- | ---: | ---: |
-| Declarations with repeated person positions | 13,114 | 13,219 |
-| Of those, at least one blank or single-letter field | 11,419 | 10,855 |
-| Titles with at least one such declaration | 537 | 517 |
-| Calls using a single letter in such positions | 14,125 of 16,026 | 13,496 of 16,212 |
+| Declarations with repeated person positions | 13,114 | 13,235 |
+| Of those, at least one blank or single-letter field | 11,419 | 8,003 |
+| Titles with at least one such declaration | 537 | 509 |
+| Calls using a single letter in such positions | 14,125 of 16,026 | 9,932 of 16,261 |
 
 The denominator changes with new definitions. Some positions are
 interchangeable. A long name can still be wrong. These counts identify
@@ -77,7 +82,10 @@ credited both roles in 19 or 20 of the 22 earlier passages and in all
 22 revised passages. All three unchanged controls worked in both
 versions. Those titles had only changes of names in parsed comparisons.
 The test concerned who would act if a condition held. It cannot tell
-whether the condition should apply.
+whether the condition should apply. In a [second sample of twelve
+titles](large-roles.md#can-we-reuse-the-names), both judges credited 7 of
+12 earlier readings and all 12 revised ones. Both exercises used language
+models and selected examples.
 
 ## How to review a pair
 

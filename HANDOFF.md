@@ -8,14 +8,14 @@ All readings are provisional. No lawyer has checked them.
 ## Current checkpoint
 
 On `revision/primary`, the [participant study](inventory/questions/roles.md)
-covers 152 titles in 168 editions since `924cd5390`. Of those, 68 are in the
-naming or type studies, 100 in studies of substantive conditions, 16 in both.
-At `86843f1f7` the full draft run passed all 13,100 jobs. The final invocation
-ran 131 and reused 12,969 with matching inputs. Across the 152 titles, 2,466
-facts files regenerate, with 5,321 examples and 16,434 questions. All 119
+covers 155 titles in 171 editions since `924cd5390`. Of those, 75 are in the
+naming or type studies, 106 in studies of substantive conditions, 26 in both.
+At `195f08af7` the full draft run passed all 13,126 jobs. The final invocation
+ran 201 and reused 12,925 with matching inputs. Across the 155 titles, 2,552
+facts files regenerate, with 5,611 examples and 17,174 questions. All 119
 tool tests passed. The reader comparison found two lost section citations,
 Customs §§170 and 171, both repealed in the supplied text. The count audit
-leaves 10,855 of 13,219 repeated person declarations with at least one
+leaves 8,003 of 13,235 repeated person declarations with at least one
 unnamed or single-letter field. The studies concern selected provisions only.
 No review levels or release changed.
 
@@ -24,7 +24,11 @@ with [a directed act](inventory/questions/directions.md). Hold both people
 fixed and try [two demands](inventory/questions/settlement.md) or [two acts
 on the same day](inventory/questions/counting.md). Name each role only as
 far as the evidence supports. The [reading exercise](inventory/questions/field-reading.md)
-concerns the effect of naming on the same renderer.
+concerns the effect of naming on the same renderer. Follow [the same
+worker across two employers](inventory/questions/large-roles.md) to see
+when carrying a position through a helper matters. The publisher drops
+stale planner lists for Keepers and for Families of Fallen Soldiers on
+these drafts. The latter list compiled before the field changes.
 
 The first pass covers **1,088 of 1,088 titles**, all 1,201 editions and 5,495,227 words in the latest
 texts. The queue first reached zero at `28d9cc325` on 27 December 2026. The content checkpoint after
