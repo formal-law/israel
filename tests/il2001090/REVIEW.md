@@ -22,6 +22,8 @@ For consultation, list every minister who must be consulted (`שר_שיש_להי
 
 * **1, 2, 15** A user whose main use is domestic is not an energy consumer.
 * **2ג** Individual exemptions and directions on declaration data cannot be delegated. Enforcement can go only to a senior subordinate in charge of sanctions.
+  Record the date each appointment or delegation was made, including attempted grants. The recipient must already work for the ministry that day. List all employment starts and departures. Each departure ends the role and all delegations. Return alone restores neither. A cancellation ends the named power. Dates include the first day of employment and exclude the day of departure or cancellation.
+  [Office](office.facts) tests late entry, rehire, fresh acts and termination. Only qualifying §2C acts require publication under §2C(c). One publication for a person covers all that person's outstanding appointments and delegations. The register does not order events within a day. The act inputs assume the proper grantor, and subordination, seniority and responsibility for sanctions must be stable across the delegations assessed together. Existing inputs keep their argument order.
 * **3, 3ב** Consultation ends by a position or by silence after 45 days. One extension of up to 30 days counts only if requested in time.
 * **3ד2** Silence of the exceptions committee is a recommendation in favour after 60 days. Government silence is approval after 21 days, or up to 63 if extended.
 * **3ג–3ה** Import, transfer and marketing need a valid approval or an exemption with documents. Registry proof needs both the printout and the link.
