@@ -39,6 +39,8 @@ Consolidated Hebrew text: https://he.wikisource.org/w/index.php?oldid=3081404 (C
 * **§§62–66** state only that the amendments took effect. **§§67–71** cover commencement, the first registration and the interim period.
 * **Schedules 2 and 3.** The existing item rules were kept. Each says whether the described service and findings match an item. That is not by itself an entitlement. Five age or month measurements were limited to one value per encounter. Three schedule records gained explicit negative entries for the other values. No measurement flag remains.
 
+* **Schedule 2, part I, item 24A.** In the prescription records the first person is the prescriber and the second is the intended patient. Supply the same encounter. The separate test asks whether the prescriber is this patient's treating physician or a clinical dietitian. A prescription alone does not establish either qualification. In the item questions the patient appears first. In other schedules keep the person recommending a service distinct from the person approving it, even if one individual can occupy both positions.
+
 Unresolved limits: the general rule in §3 does not know about the waiting period, only two bridge rules connect schedule items to requests (a clinic visit and a child's extraction), and other schedule items must be recorded as listed services.
 
 ## Annual family records
