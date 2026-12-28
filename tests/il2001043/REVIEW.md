@@ -14,6 +14,12 @@ At `1a55bdb5` refrigerator safety informed the separation of a restriction from 
 - §§9–12. Separate costs to the state or injured parties from compensation to anyone hurt by filing. Amounts remain discretionary. Test the listed sole grounds for abstention, preserve other law and require committee approval for the particular regulations.
 - §§13–14. Show order powers within the supplied Youth Law and family proceedings and the separate bar on withholding family relief. The heading change is textual. The other statutes' procedures and eligibility are external. Closed lists require complete relevant histories and snapshots. Use variable entries for disputed events.
 
+## Family membership under §§3 and 14
+
+The ordinary family entry puts the respondent first and the alleged victim second. It establishes that the latter qualifies as a family member of the former. The [imported definition in §1](../../publications/2023-08-06-3085-0672/files/חוק-למניעת-אלימות-במשפחה/text.he.txt) lists descendants broadly but names grandparents specifically. The draft leaves that assessment external and does not infer that every finding holds in reverse.
+
+When both people qualify in relation to each other, use one mutual entry in either order for the moment in question. Record siblings, spouses, parent and child, or another relationship established both ways. In [family](family.facts), either order of the sibling entry preserves jurisdiction, the distance restriction power and authority in protection proceedings. Gal remains the alleged victim. A separate finding about Dan as Yael’s family member supports only the corresponding request. Magistrate jurisdiction remains independent.
+
 ## Questions for review
 
 - §8(a). A complaint names someone subject to an order, but no violation is shown. Does the allegation suffice? The draft requires a breach, without requiring a prior judicial finding. In `enforcement.facts` remove the bound person's act while keeping the complaint. Compare other arrest powers triggered by reports.

@@ -12,6 +12,12 @@ The changed name takes effect on 1 January 2010. The Israel Land Authority may b
 
 Dates are `YYYYMMDD`. List who held each ministry on each relevant day, and enter a minister with two offices twice. Each appointment has its appointing person or source body and its day. State which seat a member fills and whom the member represents. A person with two seats of one kind is not counted twice. For a director record the day the term starts, not the day of the vote. Boundaries of the Northern District, conformity with economic policy, permanent incapacity and reasonableness of expenses may stay open.
 
+## Family ties under §§12(b) and 18
+
+Enter each direct family tie once in the complete register. Spouses and siblings can appear in either order. For a parent or child, the kind describes the second person's relation to the first. Both generations are on the list, so one entry establishes direct kinship for both. The list also reaches the spouse of a direct relative. It does not automatically reach a spouse's sibling, and following a marriage back to the same person supplies no additional relative. Agency still identifies the agent first and the principal second.
+
+In [the original record](interest.facts) and [the reversed family entries](kinship.facts), Dan must disclose his sister's husband's deal and breaches the attendance ban when he attends. Previously reversing only the sibling entry lost both results.
+
 ## Reading by section
 
 * **§§1–4.** The Authority is a corporation subject to audit. The Galilee is the Northern District under the boundaries then in force.
