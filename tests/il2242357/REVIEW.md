@@ -14,6 +14,12 @@ This first approximation has author checks only. No lawyer reviewed it. The refr
 - §§54–60 and schedule. Separate processing priority, deemed land authority consent, development contracts, data requests, disclosure restrictions and publication. A public information request has one requester, responding authority, owner and area, with several items possible. Use ordered moments for these exchanges and supply elapsed calendar days independently. A second request is distinct. Supply qualifying public bodies, confidentiality safeguards and reported contacts. The deputy office ends on 27 November 2028.
 - §§61–64. The draft covers fund participation, the tax transition for older contracts whose sale day had yet to arrive, the administrative jurisdiction exclusion and temporary planning extensions. Include 28 February and 31 May 2026. Further ministerial extensions require evidence. The affected statutes and later implementing orders are not reconstructed.
 
+## Renewed offers under §43(b)(2)
+
+The [renewed-offer record](renewed-offers.facts) uses the same developer in three areas. Supply elapsed working days from local publication of the manager's finding under §43(b)(1). The offer window includes day 30 and excludes day 31. An apartment or plot must link the recipient to that area under §2. An existing recovery or exit agreement with that developer in the area excludes the recipient. Unknown ownership or agreement can leave the answer open.
+
+The question covers the recipient and the window. It does not track performance, compute the terms under §43(a)(3), or distinguish agreements on different properties of the same person in one area.
+
 ## Questions for review
 
 - §36(a). The owner signs an enhanced exit with the original developer after sending written cancellation earlier on day 40. The draft requires agreement by the notice. A later cure within 50 days could validate the earlier notice if permitted. Compare deals.facts.
