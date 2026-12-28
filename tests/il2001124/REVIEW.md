@@ -10,6 +10,10 @@ Gazette 2702 p.278 §§70 and 73: https://fs.knesset.gov.il/20/law/20_lsr_491910
 
 Dates are YYYYMMDD. Decisions, appointments, customs actions, documents and offences have identifiers. Give each decision its maker, subject, status, measure, ground and day. Registers of events are closed and must be complete. State residence on each day tested. A customs action needs its performer, the person in whose name it was done and the client.
 
+For §3א the draft checks authority for a recorded act. Give the performer twice when acting in their own name. When an agent acts in a company’s name, give the agent first and the company second. Record the client separately in both cases.
+
+In `principal-company` and `principal-self`, Dan signs the same declaration for Ruth. Only the name under which he signs changes. Dan and Alfa both have permission to act that year. The first record establishes authority for Dan acting in Alfa’s name alone, the second for Dan acting in his own name alone. Neither record establishes a prohibited act.
+
 For §22 give each personal tax assessment a distinct identifier, even when the same agent and taxpayer appear again. Record its maker, agent, taxpayer and day together. Use that identifier for the appeal, final judgment and finding on cancellation. A missing cancellation finding leaves liability open after judgment on that assessment.
 
 ## Reading by section

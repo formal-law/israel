@@ -1,6 +1,7 @@
 # Written by tools/cases.py from works.facts. Change that file.
 סוג אדם = יער, שר, תמר
 סוג אספה = אין
+סוג הרשאה = אין
 סוג כפר = אין
 סוג מודעה = מודעה1
 סוג מספר_יום = 45292, 45323

@@ -19,6 +19,7 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 - The spouse's average need not be whole when household income is within the ceiling. The spouse's yearly total is compared with the ceiling times the months. A positive excess must be whole and listed, otherwise the warning is given.
 - With an adjusted minimum wage no yearly amount is computed and the warning is given. Only the adjusted threshold is available.
 - Closed facts are treated as false when absent. Falsity of a claim and fraud are open.
+- For §16(c), replace the former account entry keyed only to the deceased and date with `מסר_פרטי_חשבון`. Give the person supplying the details to the director, the deceased worker, the account holder and the date, in that order. Record each heir's relationship to the deceased separately.
 
 ## Reading by section
 
@@ -27,6 +28,12 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 - 3, 7, 17–17א: exclusions, claim and reports.
 - 9–14: decision, objection, payment dates, overpayment and shortfall. The debt follows from the two amounts, and their difference need not be listed.
 - 15–16: false claims, protection, heirs. 6ג and 26–27: early years.
+
+### Who supplies the bank details under §16(c)
+
+The provision gives the heirs a collective right, then uses one singular subject for presenting the succession or probate order and supplying the bank details. I read this as requiring the same heir to do both. The account can belong to any heir of that worker. A competing reading would let different heirs complete the two steps independently for the estate.
+
+In [heir.facts](heir.facts), David filed his claim before death. Ruth supplies the order and Dan independently submits his bank details. Neither qualifies on June 2. Ruth's submission of a non-heir's account also fails. When Ruth supplies Dan's details on June 4 she qualifies, and Dan qualifies when he supplies both items himself. The collective reading would allow the split submissions on June 2. This record leaves open how to attribute submissions made through a representative.
 
 ## Questions for review
 

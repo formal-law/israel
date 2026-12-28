@@ -11,7 +11,15 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 
 ## How to supply records
 
-Every event carries a day. Periods of one and two months are counted by the calendar, so a claim on the same day of the second month is in time. Notices, service, orders, claims, registrations, residents, votes and days of work are closed registers. The forest officer's opinion, the state of the land, the fairness of terms and the registrar's view of title may stay open. An order names one person and one parcel. Add the calendar year to the list of years when asking about days of work.
+Periods of one and two months are counted by the calendar, so a claim on the same day of the second month is in time. Notices, service, orders, claims, registrations, residents, votes and days of work are closed registers. The forest officer's opinion, the state of the land, the fairness of terms and the registrar's view of title may stay open. An order names one person and one parcel. Add the calendar year to the list of years when asking about days of work.
+
+### Authorization to sue under section 14(2)
+
+Give each authorization its own identifier. The first closed register records one grantor, one claimant and one grant date for that identifier. The rules check that the grantor held the chief forest office on the grant date and that the grant had already been made by the inquiry date. The second closed register records which debtor and workday the same grant covers on the inquiry date. Supply each covered combination, including for a general grant. A missing entry gives no authority through that grant. The extent and continuing force of a grant, including after a change of officeholder, require evidence.
+
+The village head's filing flag is a snapshot for the debtor and workday. Supply its value as of the inquiry and use separate records if it changes. A filing blocks both the chief and an authorized claimant. The village head's own route remains separate.
+
+In `authorization`, Ruth can claim Avi's first unpaid day through Yaar's grant. Dan is the village head, so his grant to Gal cannot supply the chief's authorization. Yaar later authorizes Gal for Avi's second day. On 3 April each claimant can sue for only the day covered. The head's suit against Beni blocks both Yaar and Ruth for Beni, and payment on 4 April ends the claim for Avi's first day.
 
 ## Reading by section
 

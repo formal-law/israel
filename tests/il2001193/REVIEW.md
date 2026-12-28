@@ -10,6 +10,8 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 
 Dates are YYYYMMDD. Number moments in ascending order and give each a day and a minute of the day. One mobilisation covers one item for one period. One payment is one component of one mobilisation. An order has a giver, items, approvals, a signature and separate deliveries to each person. Record days of service and inspection per year. Event registers are closed. Proof that an order did not arrive, harm from repairs, knowledge of particulars and a manager's defences are open findings.
 
+For §3A, supply one registration per item and each owner's actual receipt date. The onward notice now takes the owner, item, rights holder and notice date in that order. If a representative gives notice, enter the owner represented. Record a joint notice once for each owner it covers. Count notice from the day that owner received the registration notice through the day in question. The test concerns an outstanding duty and leaves promptness open.
+
 For §12(2), give each fresh demand an identifier and link it to the applicable §8 declaration. Record the contact, item, demand and day for each request and each complete response. A reminder keeps the original identifier and request day. Record each demand covered by a joint reply. Delivery on the demand day counts. The register assumes an authorized request to the designated contact when the holder was absent at call-up. It leaves the location, documents, authority of the requester and completeness of the reply to the supplier of the record.
 
 ## Reading by section
@@ -35,3 +37,4 @@ The fine under Penal Law §61(a)(3) and the content of regulations stay outside.
 3. **§40(d)(3).** After a notice on the door the owner does nothing. Is that an offence, or only a ground for seizure? The draft allows seizure only (`notice`).
 4. **§13(a).** May two extensions together exceed 35 days in a year? The draft says never (`period`).
 5. **§22(a)(3).** Does interest on compensation run from the appraisal even before payment is due? The draft follows the words and says yes (`payment`).
+6. **§3A.** Does informing a rights holder discharge every owner who received a registration notice? The draft treats each owner's duty as personal. In `register.facts` Dan's notice to Tamar on 4 January clears his duty alone. The company's duty remains until its officer gives notice for it on 1 February.
