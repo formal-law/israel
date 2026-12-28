@@ -31,7 +31,11 @@ first, then the [language manual](../hereby/docs/books.md) and [what the languag
   employers](inventory/questions/large-roles.md), does a wait start after
   telling any employer, or the one named in the question?
   For [a relationship stated either way](inventory/questions/couples.md), test a single
-  negative finding and a missing one. If people act twice, try [one reply covering both
+  negative finding and a missing one. If a conditional finding means a
+  denial when false, keep the denial on the complementary branch.
+  Check [which parts can be reversed](inventory/questions/reciprocity.md)
+  separately. Changing the order of two owners should carry their sites along.
+  If people act twice, try [one reply covering both
   demands](inventory/questions/settlement.md) and one covering only the second.
   Try [the same appointment again](inventory/questions/renewals.md). Ask one question
   before the break, one in the gap and one after return. Does the earlier

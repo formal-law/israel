@@ -12,6 +12,15 @@ level of any title.
 
 ## Where a different answer matters
 
+* [What do the clauses imply?](decisions.md) Two new readers per
+  question assessed 24 situations, without the rules or proposed
+  answers. Both readers agreed with the revised answer on 23. Both
+  questioned how to combine two awards against one pension.
+* [What can we reverse?](reciprocity.md) Reversing a joint request
+  used to change permission to register a marriage. An employer who
+  is a parent can have two reasons to receive the same notice. See
+  also the unresolved three-member cycle in the committee example.
+
 * [Who acts for whom?](acting.md) Two people receive a registration.
   One gives notice. Does that cover both? The same question arises when
   an agent or an heir supplies a document.
@@ -68,26 +77,32 @@ level of any title.
 
 ## Extent and limits
 
-At `195f08af7` the work since `924cd5390` changed draft rules in
-**155 titles and 171 editions**. The naming and role-type studies
-covered 75 titles. The studies changing the conditions or answers
-covered 106. Twenty-six titles are in both sets. The naming studies
-compared parsed structure separately from changes to premises or
-types. The [housing pilot](#when-should-the-checker-enforce-the-direction)
+At `28fab4035` the work since `924cd5390` changed draft rules in
+**565 titles and 627 editions**. The naming and role-type studies
+covered 547 titles. Comparing the parsed drafts across all changed
+editions, 380 titles had the same structure after ignoring names,
+and 185 had further differences. Of these, 167 also had naming work.
+The differences include conditions, evidence formats, helpers and
+types. They are not a count of incorrect legal outcomes. The
+[housing pilot](#when-should-the-checker-enforce-the-direction)
 uses existing Hereby types to catch a reversed variable at compile time.
 
 | Across all 1,088 latest drafts | Before | After |
 | --- | ---: | ---: |
-| Declarations with repeated person positions | 13,114 | 13,235 |
-| Of those, at least one blank or single-letter field | 11,419 | 8,003 |
-| Titles with at least one such declaration | 537 | 509 |
-| Calls using a single letter in such positions | 14,125 of 16,026 | 9,932 of 16,261 |
+| Declarations with repeated person positions | 13,114 | 13,351 |
+| Of those, at least one blank or single-letter field | 11,419 | 214 |
+| Titles with at least one such declaration | 537 | 82 |
+| Calls using a single letter in such positions | 14,125 of 16,026 | 648 of 16,536 |
 
-The denominator changes with new definitions. Some positions are
-interchangeable. A long name can still be wrong. These counts identify
-where to read. They say little about how often a legal result is right.
-The edits concern selected records and provisions. Most of the naming
-work remains.
+The denominator changes with new definitions. At this checkpoint 160
+of the remaining 214 declarations matched an earlier judgment of
+interchangeability by title, declaration name, kind and field names.
+Some pairs need two names for the same capacity, particularly if a
+third party is involved. For example the two applicants for marriage
+can be interchanged while the registrar has a different role. With two
+owners and two sites, keep each owner with the right site when reversing
+the order. Other positions remain ambiguous or vary by branch. These
+counts guide review. A long name can still be wrong.
 
 For the evidence behind a name, compare [opposite argument orders](directions.md),
 [frequently used inputs](callers.md), [three or four people](several-people.md)
@@ -159,6 +174,14 @@ questions and passed the self-pair. With two role types the checker
 rejected the swapped call at its first argument. Both correct variants
 passed all three questions. A constant from the common population can
 still occupy either slot. Keep the directional tests.
+
+A [second example](../../tests/il2001171/complaint.facts) starts with
+a complaint and its reply. Both calls reverse the positions from the
+question about who owes the reply. Trying to swap either pair of
+variables failed type checking. The next two tests showed that an
+unappointed recipient could still acquire that duty. A separate change
+tests the addressee's appointment. The [record instructions](reciprocity.md#when-nobody-has-specified-the-order)
+explain why the original order was open to interpretation.
 
 Use typed roles when those positions stay consistent throughout a small
 set of declarations. A person changing capacity across calls may otherwise
