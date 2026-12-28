@@ -23,6 +23,7 @@ Days are YYYYMMDD. A procedure is one donation with at most one donor, recipient
 * §§16, 29. The ceiling is the lower of two eggs and one fifth. It applies separately to freezing and to research.
 * §19. An approval used for one act does not cover another act of the same kind. If two acts on one day cite it, both fail.
 * §§30–40. Disclosure rules turn on a finding that the statutory purpose covers the recipient. A medical waiver changes nothing. Registry steps are dated duties.
+* §36(c)–(d). Give each joint kinship request a distinct identifier and record the two people once in either order. Assume they meet the description in §36(c)(1). A single sibling entry also suffices in either order. In [kinship.facts](kinship.facts), Dan and Ruth receive information about the type of kinship through a social worker. Dan and Yael receive only a notice of no kinship. Changing the request identifier or naming one person twice defeats the match. These checks concern the couple's own request. The draft does not separately route a notice to a marriage registrar who applied under §36(c)(2).
 * §§42–44. The child is the recipient's, subject to religious law on marriage. Compensation is the approved amount, or half for a patient. Withdrawal from implantation must precede fertilisation and leads to repayment. Destruction is allowed on day 90 and required then if requested in writing.
 * §§1, 6, 10, 17–18, 25–28, 45–53 are short duties, powers or amendments. Forms, regulations, actual amounts and the terms of other laws are external.
 

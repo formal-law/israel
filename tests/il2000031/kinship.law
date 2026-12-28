@@ -1,0 +1,32 @@
+# Written by tools/cases.py from kinship.facts. Change that file.
+סוג אדם = דן, רות, יעל
+סוג אישור = אין
+סוג גוף = אין
+סוג הליך = אין
+סוג ועדה = אין
+סוג כמות = 0
+סוג מחלקה = אין
+סוג מידע = אין
+סוג מספר_יום = 45292
+סוג מעשה = אין
+סוג משלוח = אין
+סוג עסקה = אין
+סוג פנייה = ראשונה, שנייה, שלישית
+סוג קביעה = אין
+סוג שנה = 2024
+סוג שנת_דיווח = אין
+סוג שקלים = 0
+סוג תאריך = 20240101
+
+# לוח השנה
+כן מספרו_בלוח(20240101,45292)
+
+# Dan and Ruth make a joint request and one sibling entry establishes kinship
+כן ביקשו_בירור_קרבה(ראשונה,דן,רות)
+כן אח_של(רות,דן)
+
+# A different pair receives only the negative notice under its own request
+כן ביקשו_בירור_קרבה(שנייה,יעל,דן)
+
+# One person named twice cannot make a joint request
+כן ביקשו_בירור_קרבה(שלישית,דן,דן)
