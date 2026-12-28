@@ -20,6 +20,14 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 - Evaluations stay open until someone records them: a reasonable basis, a national goal, a suspicion that false invoices will continue.
 - Records that the affected person must produce count as absent when they are not recorded: a permit, proof of theft, a certificate for more water.
 
+## Inspection of quarry records
+
+Section 2 inserts §§122 and 125(a)–(b) into the Mines Ordinance. The inspection question takes the inspecting person, owner, quarry and inspection date. Check the commissioner's office or delegation on that date. The draft allows inspection and copying of records already covered for that owner and quarry, including after a sale. It asks about authority to inspect the owner's covered records generally. It does not decide whether a particular document exists or how long it must be kept.
+
+Existing period-end ownership and regulation entries still cover a completed reporting period. For access during a period, also supply `הפיק_בתקופת_מיחזור` with the owner, quarry, period and date of extraction of the specified material. Record ownership on that date. Include the first such extraction under the applicable regulation. The regulation must have been made by the relevant date. Use separate period identifiers when the applicable rules change. Without a qualifying extraction or period end by the inspection date the draft finds no authority under this provision.
+
+[Successive owners](mining-inspection.facts) checks historical access, an active period and delegation. [Two sites](mining-inspection-scope.facts) checks a later regulation and an open finding on the required consideration of environmental and economic effects.
+
 ## Reading by section
 
 - **1–5** Quarry rehabilitation, fund payments, fines and the landfill levy. Each breach has one site and one period.

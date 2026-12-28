@@ -1,0 +1,8 @@
+define case1()
+  under "Two quarries during an ongoing period. Only one regulation has been made" if רשאי_לעיין_ברישום(@גיל,@דן,@צפון,@20110511)
+define case2()
+  under "Two quarries during an ongoing period. Only one regulation has been made (2)" if not (רשאי_לעיין_ברישום(@גיל,@דן,@דרום,@20110511))
+define case3()
+  under "Upon further extraction only the southern regulation's evaluation remains open" if across some record (רשאי_לעיין_ברישום(@גיל,@דן,@דרום,@20110512)) and across some record (not (רשאי_לעיין_ברישום(@גיל,@דן,@דרום,@20110512)))
+define case4()
+  under "Upon further extraction only the southern regulation's evaluation remains open (2)" if (רשאי_לעיין_ברישום(@גיל,@דן,@דרום,@20110512) and נשקלו_סביבה_וכלכלה(@דרומית)) or (not רשאי_לעיין_ברישום(@גיל,@דן,@דרום,@20110512) and not נשקלו_סביבה_וכלכלה(@דרומית))
