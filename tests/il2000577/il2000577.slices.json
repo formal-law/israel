@@ -1,12 +1,12 @@
 {
   "book": "../../../lawbook-israel/חוק-הרשות-השנייה-לטלוויזיה-ורדיו/rules.law",
-  "rules": "1cc5469fd02431eb12fa32f0093200d7e1bdf4d5a97e275907c796626e94d70d",
+  "rules": "a93bb75c018bb42fbdac78146ee1def67353c8d5e310839d1f824d41bad42df4",
   "spec": "8893c9294c43b4727e1a9bf6fbaa13d6bdda192f1f2e0523e5fc1912577180f7",
   "files": {
     "ba01.law": "35dd26faf19fad6050d4d19aee9def4813515b689ebb78206704a77cf8c49cf8",
     "ba01.cases.law": "4bfdc975764db26088ec3889f71eba8344b49c76788f9c81942b40c74894f556",
     "ba01.contract": "15c32677da89165bcac68bdaf1c6676fd1c570ed9120f8ee385ecf7df5596b2a",
-    "ba02.law": "23ff585a2fbfd88104b455c537c5c5f8f1ae416b8c16b099ea5add03cc7e5b4b",
+    "ba02.law": "aeab7cb4bd18106412262e50a9dc43055a0feb444590067529e15ab9fe71a42e",
     "ba02.cases.law": "0c66940c1399fe8929dd4d57d19c247ab9a5acea0250548c4c23dc78170502f8",
     "ba02.contract": "dab5e58edbae5ed31a4dfb41470a8770893e88adb87af789de1c279b6a51ade4",
     "ba03.law": "43a74fa896bb39658f5e8dd734343e6a719af4fecb4cdb98ee0eb58555efd7ec",

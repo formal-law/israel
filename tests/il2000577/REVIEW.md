@@ -21,6 +21,7 @@ Gaps: the chain of publications before 2026 was not rebuilt. Acts done between J
 * Record each distinct block once with its holder, company, kind of control, percentage and mode of holding. Mark each tested day on which the block is held. Flag uncertain dates explicitly. A block with no recorded kind or percentage contributes nothing to the interest totals. Record the end of a licence after working out its term under §§34–37.
 * Income is recorded for each calendar year. The small-licence test in §71ו looks at the year before the day tested. If no figure is recorded, the result depends on an open finding.
 * Money is in shekels, before indexation. Shares are whole percentages.
+* For §36(b)(2), one entry in either order records regular coordination between two buyers. It applies throughout the record. Use separate records if coordination changes.
 * An amount or a date used in a question must appear in the record or in its list of values.
 * Sections 59 and 62ג, and §71ח(ג)(1), take compliance with the schedules as a recorded finding. The schedules are tested by their own questions, and their result is entered there by hand.
 * A measuring period for advertising (§85) belongs to one broadcaster and is an hour, a day or a month.
@@ -36,6 +37,8 @@ Gaps: the chain of publications before 2026 was not rebuilt. Acts done between J
 **§§7–31.** A council serves until the next is appointed. The quorum counts serving members. The year in the absence rule is the calendar year to date. A breach of §14 is also the offence in §94.
 
 **§§32–37ה.** A licence is needed for each act. Terms run from the grant for franchises and from the first broadcast for television licences. Section 35(ד) extends radio franchises in force on 19 July 2026 to the end of 2032. A deposit for the third channel may follow until 2 March 2010.
+
+**§36(b)(2).** In [the two purchases](ba02-coordination.facts), Ruth and Noa each buy six percent of the same company’s voting rights from different sellers. The earlier draft required prior consent for Noa’s purchase only when Noa came first in the coordination entry. Either order now brings the total to twelve percent. Without coordination neither purchase needs consent.
 
 **§§38–50, 56.** Each limit in §41(ב2) is a separate ground, so that relief from one leaves the others in place. Relief comes only from §71י and, in the July edition, from §146.
 

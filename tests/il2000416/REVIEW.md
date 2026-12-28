@@ -19,6 +19,12 @@ Each measured lease term, apartment tally, sale interval and price, or ramp dime
 
 Survey and engineering evidence, substantive requirements under the Communications Law, voting totals on a common denominator, precise scope of special bylaws, procedural regulations and title chains need external evidence. Debt allocation, special building projects, bylaw mechanics, registration remedies and saving clauses have selected routes. An attributed decision, filing, claim or continuing right requires evidence specific to the relevant house and stage. The draft does not reconstruct a full register or all simultaneous claims.
 
+## Adversaries and claimants under §§72–73
+
+Record each pair of adversaries once per dispute, in either order. Both people must qualify for the same building. In [forum.facts](forum.facts), reversing the pair used to defeat the representatives' standing on the network dispute. Either order now preserves standing, the inspector's jurisdiction and any applicable arbitration agreement.
+
+For the personal choice of forum under §72(b), also list the claimant for that dispute in the complete claimant register. The first person in the choice question is the person claiming trespass. This identifies who can choose before filing. No filing or choice is inferred. Older records asking about the choice need this additional fact. Haggai claims trespass over the passage and Ruth over the parking space, although their names appear in the same order on both adversary rows. The representatives' standing under §73(2) depends on the dispute and the building they represent.
+
 ## Questions for review
 
 * Under §§72–73 and 77A–B, take a permanent two-unit building in an area covered by a §170 order. An occupier can rely on the ownership presumption unless disproved. A separate claim under Communications §21D enters the inspector list on 4 July 2024, assuming publication and the date the dispute is brought govern. Section 21B remains listed. The amendment gives no explicit direction for pending proceedings. The forum checks leave existing arbitration agreements intact. An occupier who disproves ownership may still qualify as acting for the owner under §72(c).

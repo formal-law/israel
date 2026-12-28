@@ -1,0 +1,43 @@
+# Written by tools/cases.py from spouses.facts. Change that file.
+סוג אדם = רון, גל, דן
+סוג גיל = 0
+סוג הליך = תיקא, תיקב, תיקג, תיקד, תיקה
+סוג מדינה = אין
+סוג מטרה = אין
+סוג מניין_חודשים = 0
+סוג מניין_שנים = 0
+סוג מסמך = אין
+סוג מספר_יום = 45292
+סוג משך = 17
+סוג עמותה = אין
+סוג פרסום = אין
+סוג צו = אין
+סוג שנה = 2024
+סוג שנת_אימוץ = 0
+סוג תאריך = 20240101
+
+# לוח השנה
+כן מספרו_בלוח(20240101,45292)
+
+# Only Ron is a parent or prior adopter and Dan is seventeen years older than Gal
+כן הורה(רון,גל)
+לא הורה(דן,גל)
+לא אימץ_בעבר(דן,גל)
+לא הורה(גל,גל)
+לא אימץ_בעבר(גל,גל)
+כן גדול_בשנים(דן,גל,17)
+לא סטייה_מהפרש(דן,גל,תיקא)
+לא סטייה_מהפרש(דן,גל,תיקב)
+לא סטייה_מהפרש(דן,גל,תיקג)
+לא סטייה_מהפרש(דן,גל,תיקד)
+לא סטייה_מהפרש(דן,גל,תיקה)
+
+# A single confirmation in either order establishes the age exception
+כן אושרה_זוגיות(דן,רון,תיקא)
+כן אושרה_זוגיות(רון,דן,תיקב)
+
+# A single denial in either order excludes that route
+כן נשללה_זוגיות(דן,רון,תיקג)
+כן נשללה_זוגיות(רון,דן,תיקד)
+
+# A fifth proceeding lacks a finding, and both directions share the same uncertainty
