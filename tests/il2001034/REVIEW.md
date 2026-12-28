@@ -31,11 +31,21 @@ interpreted. Each example had two clean model readings.
   another coastal point. An existing twelve-mile or wider extent receives no reset.
   Record each provision version's start and first day out of force. Split multiple
   limits by sea area. A measurement from another point cannot displace the specified one.
-- Dates use YYYYMMDD. Distances use thousandths of a nautical mile. Open findings
-  include whether a limit is absent. Supply one consistent measurement, identify the
-  controlling origin and rule out competing shorter measurements and origins in the
-  record when known. Missing alternatives can leave an answer open. The draft does
-  not validate conflicting measurements or calculate geographic boundaries.
+- Dates use YYYYMMDD and distances use thousandths of a nautical mile. Supply one
+  controlling distance per site and day for §1. A later survey can supply a different
+  distance. For §2 record one prescribed limit per provision version, area and origin.
+  Identify the controlling origin and record separately whether the provision sets
+  any limit. Distances from different points remain separate. The model takes
+  the controlling figures as evidence and does not resolve competing surveys.
+- Explicit denials covered only the distances already listed. Adding another site's
+  11.999 miles could reopen the classification at 13 miles and reopen a prescribed
+  limit of 12. The [distance checks](distance.facts) exercise both comparisons.
+  Under §1 exactly 12 miles is inside. Under §2 exactly 12 needs no extension.
+- [Missing measurements](unmeasured.facts) leave each threshold open even when no
+  shorter distance appears in the record. For §2 a possible exact answer must be
+  the sole matching candidate and agree with the threshold finding. The true limit
+  may fall outside the supplied numbers. Use the recorded measurement input for a
+  known value. The old measurement question now reads the resulting definition.
 
 ## Questions for review
 
