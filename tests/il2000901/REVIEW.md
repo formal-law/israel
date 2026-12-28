@@ -20,6 +20,14 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 - Give birth dates for minors, schools and a trafficker's children.
 - Two records named after the earlier editions test them. They have no `.facts` file because `cases.py` reads only the latest rules.
 
+### Investigations before indictment under §36(b)
+
+In all three editions, insert a proceeding name (`הליך`) between the seized item and date in `נפתחה_חקירה_נגד_חשוד` and `נסגרה_חקירה`. The opening records an investigation against a suspect without requiring the suspect's name. Give independently closable investigations different names even when they open together. Record a joint closure for each item and investigation it covers. A closure on or after opening ends that investigation on the closure day. The record cannot order events within a day.
+
+[Investigations](investigations.facts) checks both errors from counting dates. Two openings on one day could make the first closure end both investigations. Two closures on one day could leave an investigation running. The second item has an explicitly disputed closure. [Forfeiture](forfeiture.facts) retains the single investigation and the separate safeguards after indictment under §36(a). The investigation bar concerns destruction alone.
+
+One question remains open. Does an indictment on a separate matter concerning the same seized item end the §36(b) bar while another suspect remains under investigation without charge? The draft retains the existing check for any indictment concerning that item. It does not match an indictment to an investigation.
+
 ## Reading by section
 
 - **§1, schedules.** Isomers, esters and ethers count in every division except the first of part A. Derivatives count only where the item says so and by a listed group. Only the 2025 additions are listed one by one, from 8 June 2025.
