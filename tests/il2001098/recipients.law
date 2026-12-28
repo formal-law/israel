@@ -1,0 +1,62 @@
+# Written by tools/cases.py from recipients.facts. Change that file.
+סוג אדם = רות, דן, גל, מיה, נועם, רון
+סוג גיל = 25
+סוג הכרעה = אין
+סוג מועד = 0
+סוג מניין = 0
+סוג משך = 1
+סוג סכום = 0
+סוג פנייה = אין
+סוג רגע = 0
+
+# Ruth receives compensation for Dan’s death and has Gal in her care
+כן מקבל_תגמול(רות,דן)
+לא בן_משפחה(רות,דן)
+כן בן_משפחה(גל,דן)
+כן חייב_במזונות_או_השגחה(רות,גל)
+לא פרנס(רות,גל)
+
+# Only another person receives compensation for Gal
+כן מקבלים_תגמול_בעדו(גל,דן)
+לא מקבל_תגמול(גל,דן)
+לא מקבל_הטבה(גל,דן)
+כן מרצה_מאסר(גל)
+
+# Maya receives only a benefit and also owes Gal maintenance
+כן בן_משפחה(מיה,דן)
+לא מקבל_תגמול(מיה,דן)
+לא מקבלים_תגמול_בעדו(מיה,דן)
+כן מקבל_הטבה(מיה,דן)
+כן מרצה_מאסר(מיה)
+כן חייב_במזונות_או_השגחה(מיה,גל)
+לא פרנס(מיה,גל)
+
+# Ruth also has Noam in her care but the family and payment concern different deaths
+כן חייב_במזונות_או_השגחה(רות,נועם)
+לא פרנס(רות,נועם)
+לא בן_משפחה(נועם,דן)
+כן בן_משפחה(נועם,רון)
+לא מקבל_תגמול(רות,רון)
+
+# Support given or no duty or supervision
+כן חייב_במזונות_או_השגחה(רות,מיה)
+כן פרנס(רות,מיה)
+כן מקבל_תגמול(נועם,רון)
+כן בן_משפחה(גל,רון)
+לא חייב_במזונות_או_השגחה(נועם,גל)
+לא פרנס(נועם,גל)
+
+# Ruth and Noam receive compensation but only Noam is serving a sentence
+לא מרצה_מאסר(רות)
+כן מרצה_מאסר(נועם)
+לא מקבל_הטבה(נועם,רון)
+לא מקבלים_תגמול_בעדו(נועם,רון)
+
+# One payment for Ron’s death is confirmed but its recipient is uncertain
+משתנה מקבל_תגמול(גל,רון) = direct
+משתנה מקבלים_תגמול_בעדו(גל,רון) = אינו direct
+לא מקבל_הטבה(גל,רון)
+כן חייב_במזונות_או_השגחה(גל,נועם)
+לא פרנס(גל,נועם)
+
+# No evidence of Maya receiving compensation for Ron’s death
