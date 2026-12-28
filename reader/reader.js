@@ -420,7 +420,7 @@ function rule(r){
   const text=result?.text;
   if(text){
     const c=r.clauses[0];
-    const separator=(phrased||statement)&&!result.coverage&&text.startsWith('אם ')?' ':' – ';
+    const separator=result.continuesHeading?' ':' – ';
     return '<div class="definition">'+title+separator+text+(text.endsWith('</ol>')?'':'.')+
       (c.sections.length===1&&c.label.split(' ')[0]===c.sections[0]?'':' '+cite(c))+signature(r)+'</div>';
   }
