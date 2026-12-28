@@ -1,0 +1,36 @@
+# Written by tools/cases.py from complaint.facts. Change that file.
+סוג אדם = רות, דן, גל, נועה
+סוג אירוע = אין
+סוג חיה = מיצי, רקס
+סוג מסמך = אין
+סוג מספר = 0
+סוג מספר_יום = 45667
+סוג מעשה = אין
+סוג מקום = אין
+סוג רגע = 1
+סוג שנה = 2025
+סוג תאריך = 20250110
+
+# לוח השנה
+כן מספרו_בלוח(20250110,45667)
+
+# Dan and Gal complain to Ruth about the same animal. Only Dan receives Ruth's answer after review.
+כן יום(1,20250110)
+כן וטרינר(רות)
+כן עובד_שירותים(רות)
+כן מינוי_מנהל(רות)
+כן בעל_חוליות(מיצי)
+כן בעל_חוליות(רקס)
+כן התלונן_על_סירוב_אזורי(דן,רות,מיצי)
+כן התלונן_על_סירוב_אזורי(גל,רות,מיצי)
+כן תשובת_ממונה_אחרי_בדיקה(דן,רות,מיצי)
+
+# Dan's complaint about Rex remains pending despite a reply with the two people reversed
+כן התלונן_על_סירוב_אזורי(דן,רות,רקס)
+כן תשובת_ממונה_אחרי_בדיקה(רות,דן,רקס)
+
+# An allegation needs no finding of discrimination. A separate complaint to Noa remains pending.
+כן וטרינר(נועה)
+כן עובד_שירותים(נועה)
+כן מינוי_מנהל(נועה)
+כן התלונן_על_סירוב_אזורי(דן,נועה,מיצי)

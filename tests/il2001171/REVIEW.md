@@ -1,6 +1,6 @@
 [Gazette](https://fs.knesset.gov.il/23/law/23_lsr_578535.pdf), [print archive](https://olaw.org.il/laws/law-2834.pdf), [pinned consolidation](https://he.wikisource.org/w/index.php?oldid=2934006) CC BY-SA 4.0. SH 2834 p. 296 amendment 11 §1 checked. [Original print](https://olaw.org.il/laws/law-1447.pdf), SH 1447 p. 59 §§20–23 checked by print extraction and rendered pages. The printed year 1993 inside §20 survives despite January 1994 publication. Original §22 was superseded. The mirror's inconsistent year in §8(a) remains for review.
 
-This first approximation has 48 author checks and no lawyer review. Refrigerator safety at `1a55bdb5` informed separating custody, actual delivery and later money claims. Military rescue at that revision informed recording roles at each act, then checking each claimant and notice individually.
+This first approximation has 57 author checks and no lawyer review. Refrigerator safety at `1a55bdb5` informed separating custody, actual delivery and later money claims. Military rescue at that revision informed recording roles at each act, then checking each claimant and notice individually.
 
 ## Scope and records
 
@@ -11,6 +11,12 @@ This first approximation has 48 author checks and no lawyer review. Refrigerator
 - §§14–15, 20–21, 23. Keep budget appropriations, use restrictions and annual reporting separate. Use original publication on 18 January 1994 and defer §15 complaints to 18 July. [Orders](orders.facts) also checks the separate injunction route. The criminal procedure schedule retains §15 conditions.
 - §§17–17B and schedule. Penalty references identify alternatives without computing imported fines. Rebuttable presumptions, supervision duties and actual violations remain distinct. Supply completed judgments and injunction events. The seven-day test measures the outer hearing limit. Numbered letters use ordinal subdivisions. A whole scheduled regulation covers all its subdivisions.
 - §§17B(e), 19. [Committee checks](term.facts) apply temporary substitution from publication on 29 July 2020 while Knesset 23 is in office, using supplied term evidence. The shorter committee name in §§14 and 19 remains unchanged. Group implementing subjects together, with separate tests for agricultural considerations, food, foreign trade and local fees. Certificate, training and notice details require the regulations. Use the supplied consolidation outside the isolated historical tests. No reconstruction of intervening versions.
+
+## §4A(b) complaint and reply
+
+The law gives the commissioner the duty to examine the complaint and answer the complainant. The old rules reversed two unnamed arguments in both calls. No other caller or record identified either argument. The following order is an author convention. Enter both facts with the complainant first, the complaint addressee second and the animal last. For the reply, this puts the recipient before the sender. Ask both questions with the addressee first. The complaint input assumes delivery to the commissioner. The rules do not yet check that appointment.
+
+The [complaint record](complaint.facts) keeps Dan’s answer separate from Gal’s and from replies concerning another animal or addressee. A reply with the people reversed leaves the duty pending. In separate trials, reversing the variables in either input call produced a type error. Constants can still fill either position. Use one complaint per combination of people and animal.
 
 ## Questions for review
 
