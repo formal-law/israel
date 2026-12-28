@@ -1,0 +1,3 @@
+book il2000111.units/nh02-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2000111.units/nh02.law lexicon ../../../hereby/lexicons/he.txt
+record family-links.law lexicon ../../../hereby/lexicons/he.txt

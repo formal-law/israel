@@ -1,0 +1,6 @@
+define case1()
+  under "A spouse in a different fund cannot supply a missing parent link" if not (בן_משפחה(@גל,@דן,@צפון,@20250101))
+define case2()
+  under "A spouse in a different fund cannot supply a missing parent link (2)" if בן_משפחה(@גל,@דן,@צפון,@20250102) and בן_משפחה(@רות,@דן,@צפון,@20250102)
+define case3()
+  under "A spouse in a different fund cannot supply a missing parent link (3)" if not (בן_משפחה(@גל,@דן,@צפון,@20250103))
