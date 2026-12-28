@@ -19,6 +19,12 @@ The earlier 20 checks passed, and a temporary change to a strict vacancy thresho
 
 Records are closed except explicit unknowns. Years of age, elapsed days and other durations refer to the named office or act. Recorded service and publication use day ordinals. Historical cutoff and amendment dates use YYYYMMDD. The examples make no claim that every official occupied all illustrated offices simultaneously.
 
+## Order of the two presidencies under §17
+
+Enter the two chief rabbis once in either order. The end of their week for agreement, the existence of a timely agreement and equal judicial service each accept a single entry in either order. Longer judicial service still names the longer-serving chief first. A choice by agreement or by the older chief names the chief selected to begin as court president first. A timely choice by agreement itself establishes agreement. If only the existence of an agreement is known, it blocks the default but supplies no name.
+
+In [the original order](presidency.facts) and [the reverse order](presidency-reversed.facts), Aharon starts as court president because he has longer service. Baruch takes over for the second half. Reversing the chief pair or the elapsed week previously lost Aharon's precedence. The records also check a tie, a timely agreement, and the period before the week ends. As elsewhere, the record supplies consistent choices and the term half for each observation.
+
 ## Questions for review
 
 * §§4(a)(4), 22(b). Suppose the chief military rabbi qualified before appointment. The model includes him in the membership count but gives him speaking rights without a vote under §22. An invitation rule confined to nonmembers would change [council.facts](council.facts). Legislative history on that seat might settle this local issue.

@@ -1,0 +1,42 @@
+# Written by tools/cases.py from presidency-reversed.facts. Change that file.
+סוג אדם = ברוך, אהרן, גדי, דוד, הלל, זאב, יוסף, מאיר, נתן, עוז
+סוג בחירות = ראשונה, שנייה
+סוג הצעה = אין
+סוג חודשים = 0
+סוג יום = 0
+סוג ימים = 0
+סוג מניין = 0
+סוג עניין = אין
+סוג רשות = אין
+סוג שנים = 0
+סוג שעה = 0
+סוג תאריך = 20240101
+
+# Aharon has longer judicial service and the week expired without agreement
+כן זוג_ראשיים(ברוך,אהרן)
+כן תם_שבוע_להסכמה(ברוך,אהרן)
+כן ותק_דיינות_ארוך_יותר_בישראל(אהרן,ברוך)
+כן מחצית_ראשונה(ראשונה)
+לא מחצית_ראשונה(שנייה)
+
+# The older chief chooses Gadi after a tie
+כן זוג_ראשיים(גדי,דוד)
+כן תם_שבוע_להסכמה(גדי,דוד)
+כן וותק_שווה_לרבות_אפס(דוד,גדי)
+כן הקשיש_בחר_בו(גדי,דוד)
+
+# A timely agreement blocks the fallback even if the selected chief is unreported
+כן זוג_ראשיים(הלל,זאב)
+כן תם_שבוע_להסכמה(הלל,זאב)
+כן הסכמה_תוך_שבוע(זאב,הלל)
+כן ותק_דיינות_ארוך_יותר_בישראל(הלל,זאב)
+
+# A named choice by agreement suffices without a second entry for the agreement
+כן זוג_ראשיים(יוסף,מאיר)
+כן תם_שבוע_להסכמה(יוסף,מאיר)
+כן הוסכם_תוך_שבוע_שיתחיל(מאיר,יוסף)
+כן ותק_דיינות_ארוך_יותר_בישראל(יוסף,מאיר)
+
+# A longer term of judicial service alone does not settle the order during the week
+כן זוג_ראשיים(נתן,עוז)
+כן ותק_דיינות_ארוך_יותר_בישראל(נתן,עוז)

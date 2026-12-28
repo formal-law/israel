@@ -18,6 +18,12 @@ The [2025 transition in amendment 18](https://fs.knesset.gov.il/25/law/25_lsr_77
 
 Incident and proposal records are closed except explicit uncertainty. An incident has a single time, place category, subject and vehicle context. The officer's employment and qualifications are evaluated for that episode. Separate dated events use YYYYMMDD through the stated day, assuming statutory sequence for same-day acts and ordinary anniversary dates. Fresh appointments denote effective appointments. A proposal for cancellation, a notice and actual cessation remain separate. The model uses one continuous operating period per authority and one commission per officer in each episode. No inference about earlier extensions is made.
 
+## Contact searches under §§13(c)(2) and 14(a)(1), (4)
+
+Record the same-sex finding once per pair in either order. The register is closed. Omission counts as no, as in [the original hospital record](il2000749.facts). For a genuinely unknown finding, supply one variable for that pair. Keep weapons suspicion and the inability to arrange a same-sex search tied to the officer, subject and incident.
+
+In [contact.facts](contact.facts), Dan has grounds to search Tal and Ron. The earlier draft denied both search and reasonable force when Tal came first in the finding. Either order now supports a contact search. Force still requires refusal. Both answers for Gal depend on one unresolved finding. The reversed account of unavailability cannot justify Dan searching Ruth even when delay creates unreasonable risk.
+
 ## Questions for review
 
 * §§11, 13A–B. A trained officer checking commercial waste has no independent violence, theft, damage or vehicle-danger purpose. Does the special purpose suffice? The model retains the full §11 purpose requirement because amended Cleanliness Law §12B(f) requires all its conditions. This may narrow the standalone powers. A ruling on the incorporated condition could also inform the alcohol and hazard provisions.
