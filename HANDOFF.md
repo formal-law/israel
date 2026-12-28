@@ -20,8 +20,9 @@ No review grades or release changed.
 The full draft run passed all 13,319 jobs. The last invocation ran
 six and reused 13,313 matching results. Across the changed titles
 7,163 facts files regenerate, with 14,807 records and 49,209 questions.
-All 119 tool tests passed. The draft reader comparison with the
-released lawbook lost citations to Customs §§170 and 171, both
+All 119 tool tests passed. Reader structure passed for all 1,201
+draft editions. Compared with the released lawbook, the latest
+drafts lost citations to Customs §§170 and 171, both
 repealed in the supplied text. The publisher skips seven outdated
 word lists among these 565 titles. Those lists are optional.
 
@@ -33,7 +34,8 @@ try [one file and two debtors](inventory/questions/anyone.md),
 [one worker with two employers](inventory/questions/large-roles.md)
 and [two acts on the same day](inventory/questions/counting.md).
 Check whether an alternative needs a different set of participants
-before naming the arguments. A clearer label can expose an omission
+before naming the arguments. The [38 unresolved declarations](inventory/questions/unnamed.md)
+include proposed comparisons. A clearer label can expose an omission
 while leaving the answer unchanged.
 
 The first pass covers **1,088 of 1,088 titles**, all 1,201 editions and 5,495,227 words in the latest

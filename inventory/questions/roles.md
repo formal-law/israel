@@ -108,8 +108,8 @@ owners and two sites, keep each owner with the right site when reversing
 the order. Other positions remain ambiguous or vary by branch. These
 counts guide review. A long name can still be wrong.
 
-Of the other 51, the earlier readings found mixed uses in 19 and
-could not settle another 19. The remaining 13 had no exact match
+Of the other 51, the earlier readings found [mixed uses in 19 and
+could not settle another 19](unnamed.md). The remaining 13 had no exact match
 in that comparison. A useful question for a combined condition is
 whether every branch even has a second participant. See the
 [leasehold example](anyone.md#when-a-person-is-optional).
