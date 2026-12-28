@@ -12,6 +12,10 @@ level of any title.
 
 ## Where a different answer matters
 
+* [Two positions in one condition](role-checks.md). Can a reader tell
+  which person is the inspector? Forty comparisons and eight controls
+  also revealed an ambiguity in the answer key.
+
 * [The same person comes back](renewals.md). A departure can end the
   first appointment and leave the second intact. Ask which earlier
   permissions survive the break and which duties start again.
