@@ -102,7 +102,10 @@ The register vocabulary opts the sort `תאריך` into Gregorian YYYYMMDD
 presentation. Other clocks and invalid dates (including year-only codes
 with zero months) remain numeric.
 The uncustomized reading keeps the original number. The register check
-compares each projected comparison operator and call in source order.
+checks that calls and comparisons are registered in source order. A
+bound on the number of qualifying people or dates can appear above
+their conditions. The check follows each displayed comparison to its
+own source expression, including comparisons inside those conditions.
 The browser check exercises both strict and inclusive dates.
 
 In the Judiciary example, open `#judiciary?rule=לפחות_שבעה_חברים`.

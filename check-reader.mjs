@@ -395,7 +395,7 @@ for(const book of index.books)for(const edition of book.editions){
       grounds+=groups.items.length;
     }else assert.equal(sites.length,0);
     registered.length=0;
-    const calls=[],contexts=[];
+    const calls=[],contexts=[],comparisonsInSourceOrder=[];
     const wording=reading(r,lex,(node,env,origin)=>{
       registered.push(origin);
       contexts.push(env);
@@ -420,7 +420,11 @@ for(const book of index.books)for(const edition of book.editions){
       }
       calls.push(node);
       return calls.length;
-    },record);
+    },piece=>{
+      record(piece);
+      if(piece.kind==='compare')return comparisonsInSourceOrder.push(piece.source);
+      return 0;
+    });
     if(wording){
       projected=true;
       checkOutput([wording],registered);
@@ -439,17 +443,24 @@ for(const book of index.books)for(const edition of book.editions){
       assert.equal(wording.split('data-call=').length-1,calls.length);
       const operators=[];
       function collect(node){
-        // The page prints a comparison between its two sides.
+        // Registration follows the source, even when a count threshold
+        // is displayed above a list containing its own comparisons.
         node.forEach((child,i)=>{
-          if(node[0]==='compare'&&i===3)operators.push(node[1]);
+          if(node[0]==='compare'&&i===3)operators.push(node);
           if(Array.isArray(child))collect(child);
         });
       }
       collect(r.clauses[0].body);
-      const actual=Array.from(wording.matchAll(/data-comparison="([^"]+)"/g),m=>
-        m[1].replace('&lt;','<').replace('&gt;','>'));
-      assert.deepEqual(actual,operators,r.name);
-      comparisons+=actual.length;
+      assert.equal(comparisonsInSourceOrder.length,operators.length,r.name);
+      operators.forEach((op,i)=>assert.equal(comparisonsInSourceOrder[i],op,r.name));
+      const remaining=new Set(operators);
+      for(const [,sign,key] of wording.matchAll(/data-comparison="([^"]+)" data-logic="(\d+)"/g)){
+        const op=comparisonsInSourceOrder[Number(key)-1];
+        assert(remaining.delete(op),r.name);
+        assert.equal(sign.replace('&lt;','<').replace('&gt;','>'),op[1],r.name);
+      }
+      assert.equal(remaining.size,0,r.name);
+      comparisons+=operators.length;
       factored++;
       shortened+=calls.length;
     }else assert.equal(calls.length,0);
