@@ -10,6 +10,12 @@ The examples use a closed event list with an explicit unknown site, ordered mome
 * §§4–5. [Notice](notice.facts) separates the duty to serve a written direction, timely compliance through the final instant, substitute performance and the expenses actually incurred. The severe branch operates independently. A written clearance must match the item and holder and follow the disease occurrence. Later appointment cannot validate an earlier certificate. Each visit has one request for credentials at entry.
 * §§6–9. [Imports](imports.facts) tests the 60-day certificate boundary on distinct lots. Each stated interval concerns one shipment and its attached origin certificate. The 60 preceding days exclude shipment day. [Without an interval](interval.facts) a separate open finding supplies the certificate's coverage. Advance notice, examination and other import conditions are evidence. Seizure authority, disposal and exclusion of compensation are distinct. Foundation standards cover import, manufacture and sale or display. The one-month penalty describes exposure at the act, using express omission findings. Regulations and detailed operational instructions remain external.
 
+## Direction of the duties
+
+Under §3(c) the record lists the issuer first for both directions and the addressee first for both duties.
+In [the reversal check](roles.facts), Dan directs Gal to report and to destroy. Only Gal has these duties.
+Dan's report to Gal leaves the reporting duty in place. Gal's report to Dan ends it.
+
 ## Questions for review
 
 * §4(f). A grower completes the work after the deadline but before substitute performance. The model keeps the statutory default, with no civil debt until actual expense and performance. An interpretation based on the remaining need could end intervention on late cure. Administrative guidance on substituting after a missed deadline could also matter for other inspection powers.

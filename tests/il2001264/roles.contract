@@ -1,0 +1,6 @@
+define case1()
+  under "Dan issues both directions to Gal" if דיווח(@גל,@דן,@דוח,@2) and not דיווח(@דן,@גל,@דוח,@2)
+define case2()
+  under "Dan issues both directions to Gal (2)" if not (דיווח(@גל,@דן,@דוח,@3))
+define case3()
+  under "Dan issues both directions to Gal (3)" if השמדה_בדרישה(@גל,@דן,@ביעור,@1) and not השמדה_בדרישה(@דן,@גל,@ביעור,@1)

@@ -18,6 +18,12 @@ First approximation. Author checks only. No lawyer review. At revision 1a55bdb5 
 * §§7–8. Suspension and revocation are dated. A restored licence starts a new episode. Return to the responsible authority and production to the individual demanding inspection are distinct. The returns file follows one suspension through delivery to another office and tests a later request for the same paper. Treat the issuing office as a continuing institution across changes of personnel.
 * §§9–10. Actual unlicensed grazing is tested only for loose sheep and the listed forms of feeding, driving or allowing onto pasture. Other breaches and conviction are findings for the specific act, one act per person per instant. Amounts are nominal. Forms, charges, terms and flock limits depend on external rules.
 
+## Order of participants
+
+In §4 the licence goes from returner to recipient. A permit proposal names the candidate before the proposed issuer.
+When Dan receives his own licence, the main record allows Gad to substitute with Dan as issuer. Reversing the pair makes Dan his own substitute, which fails. Gad can fill both roles.
+In §8 the requester addresses the claimant. The claimant presents the document to the requester.
+
 ## Questions for review
 
 1. Under §4, does a seven-day permit issued late on Monday run through Sunday or into the next Monday? The main record counts calendar dates beginning with issue. Check any prescribed permit form and time convention.

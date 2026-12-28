@@ -12,6 +12,11 @@ Current text from [Hebrew Wikisource contributors](https://he.wikisource.org/w/i
 - §4. Use each postal dispatch and address separately. Link the old address to its replacement registration, which may predate the digital change. Supply only addresses still former at dispatch. §§5–7 preserve registry rules, require committee approval for the precise schedule change and keep implementation and regulations with the Interior Minister.
 - Dates use YYYYMMDD. Supply complete daily snapshots, registrations, dispatches and proof findings. Mark uncertain evidence explicitly. Registry classifications, guardianship restrictions and digital compliance come from outside this law.
 
+In §2(a) the notice gives the filer first and the person whose address changed second. They may be the same person.
+The care relation gives the dependent first and the responsible person second.
+In `roles.facts`, Gal files for Gal and for Noam. Reversing Gal and Noam fails for Noam's change.
+In §2A the parent comes before the child. Tal applies for Noam, while the letter about Noam is addressed to Gal.
+
 ## Questions for review
 
 §4. Mail sent exactly 50 days after the matching registration attracts the presumption in `delivery.facts`. A reading requiring the end of the fiftieth day would start the next day. Check the statutory convention for elapsed periods before applying this reading to other deadlines.

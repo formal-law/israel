@@ -13,6 +13,13 @@ This first approximation has author checks only. No lawyer reviewed it. At 1a55b
 * §§24–26. Cover member immunity, improper influence, one public review round per item, interim directions, expiry, the historical code additions and unauthorized publication. Membership qualifications and consultation, hearing and balancing findings are evidence inputs. Apply permission to the particular disclosure. Government orders need parliamentary committee approval. Repeated access reviews, precise expiry dates and external criminal procedure need further evidence.
 * §§27–31. Distinguish Treasury expenses from discretionary remuneration. Keep ministerial inquiry powers only until appointment on that subject. Preserve transferred witness powers, the nondelegation rule, repeal and Justice Minister's implementation role. No compensation arithmetic.
 
+## Person order
+
+§4(b) compares a member with the chair candidate in the second position. §6(a) records the replacement first and the member replaced second.
+§15 puts the person at risk first and the addressee second. Direct notice uses the same person twice.
+In `evidence.facts` the daughter receives notice concerning the witness. Reversing the pair fails because the commission made no such decision.
+An unrecorded choice of relative remains open.
+
 ## Questions for review
 
 §11(e). Two summonses for the same matter arrive before the first absence. orders.facts requires renewed process after the first failure. It treats the second refusal's lack of reasonable justification as decisive. Case law could require both failures to be unjustified or allow different demands in the same inquiry.

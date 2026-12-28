@@ -1,0 +1,4 @@
+define case1()
+  under "Both members may search, but only Dan has grounds to arrest the other" if מעצר(@דן,@גל,@ערב)
+define case2()
+  under "Both members may search, but only Dan has grounds to arrest the other (2)" if not (מעצר(@גל,@דן,@ערב))

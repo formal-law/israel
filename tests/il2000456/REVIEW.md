@@ -11,6 +11,13 @@ The earlier reading checked the [official fee limits law](https://fs.knesset.gov
 
 Use YYYYMMDDnn with nn ordering events within a day. Supply current findings for each assessment, including statuses without independent dates. Use a fresh matter for a renewed request. The fee-only route assumes no other ground excluding §4. Unrestricted schedule queries need evidence ruling other categories in or out to stay within engine limits. Refrigerator safety informed matching appointments and awards. Military rescue informed timing across changes of office. Both had two clean model readings at `1a55bdb5`. The previous strict-age mutation concerned the prior draft. Author checks only. No lawyer has reviewed this work.
 
+## Order of the people
+
+The §5 decision records the decision maker first. The appeal takes the applicant first.
+In [the appeal test](appointment.facts), Gad can appeal Dan's decision. Reversing their names in the question gives no.
+The §2 service duty belongs to the bureau. Its second person identifies the means assessor only on the ordinary route.
+On the exempt route the rules leave that person unconstrained, even allowing the person whose file it is.
+
 ## Questions for review
 
 - §6B. A successor approves release from a predecessor's appointment. The draft follows the appointing individual and requires office at approval. Treating the office as continuing would let the successor approve the earlier appointment. [Two appointments](appointment.facts) distinguish these outcomes. Review succession separately wherever the statute names the appointing official.

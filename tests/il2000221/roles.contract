@@ -1,0 +1,6 @@
+define case1()
+  under "Only the order of the two adults in the co-parent record varies" if across some record (שירות(@רות,@בית,@20260305)) and across some record (not (שירות(@רות,@בית,@20260305)))
+define case2()
+  under "Only the order of the two adults in the co-parent record varies (2)" if not הורה_אחר(@חן,@רות,@דן) or שירות(@רות,@בית,@20260305)
+define case3()
+  under "Only the order of the two adults in the co-parent record varies (3)" if not (הורה_אחר(@חן,@דן,@רות) and שירות(@רות,@בית,@20260305))

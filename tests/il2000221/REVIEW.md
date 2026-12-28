@@ -17,3 +17,10 @@ The earlier reading compared the [Knesset publication](https://fs.knesset.gov.il
 1. If an employee was absent during a notified closure on 31 March, may an employer dismiss for that absence in October after the six-month tail? This reading tests the temporary wording at dismissal. An accrued protection reading would preserve the prohibition. See `school.facts`. Other sunset provisions can raise the same issue.
 2. For §2(b3), if the declaration ends between evacuation and absence, which certificate suffices? The model chooses by absence date. A rule tied to departure or submission would change the answer. See `il2000221.facts` for delivery to different employers.
 3. Can §16 extend wage protection beyond 31 August 2006 despite §22(c)? The engine caps the chapter at that express expiry even where thirty days would run later. Express survival for a valid extension could change this. See `pay.facts` for the distinct original wage and dismissal periods.
+
+## Family roles
+
+In §2(b4) the co-parent record takes the child, worker and other parent in that order.
+In `family.facts` Ruth cares for the pupil and Dan serves. In `roles.facts` swapping
+only the adults removes Ruth’s service ground. The school care arrangement pairs
+the worker with the child, even when the care is at the spouse’s workplace.

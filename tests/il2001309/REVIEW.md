@@ -9,7 +9,13 @@ This first approximation uses the [typed Knesset publication](https://fs.knesset
 - §§6 and 10 use separate applications in application.facts. Filing, screening on demand, decision on each item, refusal certificate on request and full refund on presentation and export proof are separate stages. Presentation means a valid certificate for that application. The refund concerns the import of that film. Amounts and payee are unspecified. Fee debt starts at filing for each item and ends on payment or an actual waiver with both purposes established by district certificate at the time.
 - §§8–9 distinguish mark offences, residual fines, further proceedings subject to the double punishment bar, ordinary entry, search, seizure and arrest. The text supplies historical penalty alternatives. Other offences, sufficient grounds and involvement remain findings. The two-person test expressly concerns §4. The separate act of showing in §8 is supplied directly.
 
-The refrigerator example at 1a55bdb5 informed matching each mark and object. The military rescue example there informed separating a demand from later performance. Both examples received two clean model readings without legal review. The 35 checks here are author checks only. No lawyer reviewed this draft.
+The refrigerator example at 1a55bdb5 informed matching each mark and object. The military rescue example there informed separating a demand from later performance. Both examples received two clean model readings without legal review. The 37 checks here are author checks only. No lawyer reviewed this draft.
+
+## Person order
+
+The two §3(2) quorum positions are interchangeable. Under §7(1) delivery lists the sender first and the recipient second.
+Under §9(2) the first person assesses grounds for believing the second was involved.
+In roles.facts both may search the same showing, but only Dan has grounds to arrest Gal.
 
 ## Questions for review
 
