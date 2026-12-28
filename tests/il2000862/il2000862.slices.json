@@ -1,6 +1,6 @@
 {
   "book": "../../../lawbook-israel/פקודת-החברות-נוסח-חדש/rules.law",
-  "rules": "eba0e08dffd0edc6e63a0b1e6bea0869a70d1040545cd75851e3d6306133cb10",
+  "rules": "c7cb7cf5e70122625798443cd078b228af048dc2cd0eb5eb043ba6ce97b863e6",
   "spec": "173e31848b7ea8fc583b1459ba891bd3d03cd93c1af52a354daa3fc4b2d9c6c0",
   "files": {
     "articles-deps.law": "d19832e59d4fe64fe35cb585cf445692c136821ad7ab8a6cd6d56588a2a6e163",
@@ -28,7 +28,7 @@
     "contrib-deps.law": "d6b3a979e78df8a820862b842b8b7520db66e416b01637845729342f2ced064d",
     "contrib.cases.law": "2a6384968185a2c2b3621ccc604f5948dcff3c643d00f4b5899d8bb3ce583556",
     "contrib.contract": "44041757c1894d7573404cf46bf4dbdbffd01a6f9c4d243eb205e7f86648c3fb",
-    "contrib.law": "18d7b567aca2967b8199ba4d6572f58821aede99c67fa2e0406f07c9cb4f82a0",
+    "contrib.law": "77fff2f92af836a4368d0395b51257d825bcb057fc8045ce8c2187826e1c4fa6",
     "court-deps.law": "c6d10c1df296ed1f92b4460d46ce84285060a18fc8084b572f37866b69338869",
     "court.cases.law": "28f1f44160240c2fd7f76cbecb2ace9e3a60682195b09c8e53170646f108337e",
     "court.contract": "d55c8ead081bcd6e53e0a156cac0ddb49ed529f0aa19398f843d70b92168c995",
@@ -48,7 +48,7 @@
     "liquid-deps.law": "3e78e33bb1ffd3b3fa37ac2d131324903920144e67599cf3e89a587d930945aa",
     "liquid.cases.law": "718213c0ffcaf69a8ddf3e5c7c9dd465585f9e4b2f6ee5a345ac00e17ab1cec0",
     "liquid.contract": "ce87bf608551cde9ff381fd77981989d2a186bcb75b9f0a6880ccce7c21fe83a",
-    "liquid.law": "ad106e929e38902a9700e1f8c704d40a5f8317d91b71ef7415c1120e6e728d0f",
+    "liquid.law": "931cce6db5e41857f68940e43c30ac381034690987bc4c6cd95a6ca2f5c873a3",
     "model-deps.law": "89ff4210876acd797946f40c75837549d32f817a32f0911dbc2a888c3c6c3f07",
     "model.cases.law": "7ce9218f500cb43f99d3b53227c3a508fa3436c4614f5622a224d010621c19d5",
     "model.contract": "ee7523646783546b68f00db375a5f380fab0301bb05525972fa4529a5bd79a62",
