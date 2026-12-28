@@ -9,6 +9,7 @@ Gazette pages checked in the earlier draft: S.H. 3571 cover, p. 948 and p. 985 (
 ## How to supply records
 
 * Days are `YYYYMMDD`. Status and office have a start and an end. A reappointment is a new start.
+* For each government approval under §29(a), give `אישרה_הממשלה` the appointee, appointing minister, appointment day and approval day in that order. The first three fields identify the appointment. The register is closed. If one decision covers several appointments, enter one row per covered appointment with the same approval day.
 * Give every act, crossing, deal, service, report, order, proceeding and disclosure its own name. Record a joint act once per participant.
 * Closed registers must be complete: holders of 25% and more and anyone larger, reports, orders, committee members and votes, owners and claimants. Reporting deadlines come from orders: without one, no breach by lateness is shown.
 * For one crossing give one total for each kind of funds, and say whether the person carried them.
@@ -24,6 +25,7 @@ Gazette pages checked in the earlier draft: S.H. 3571 cover, p. 948 and p. 985 (
 * **12–20.** A sanction needs a proper committee, a finding, two votes of three, a prior hearing and power over that person. After a stay the fine rate is that of the appeal decision, even if higher. Questions ask whether a given sum is within the power. A repeat breach compares the provision recorded, not the whole section. Part payment, criteria and interest are not computed. An annulled sanction no longer justifies holding seized money.
 * **21–23.** Section 21's wide notion of a convict's property is not carried into section 22, where ownership is an open finding. When the criminal court moves the claim to civil proceedings, section 21(c) goes with it, for the convict's own property too.
 * **28–31c.** Transfers are tested by recipient, purpose, request and privacy. A demand under section 31 that harms privacy more than needed is treated as not binding.
+* **29(a).** The draft recognizes the head once both the appointment and an approval covering it have occurred. In [appointment.facts](appointment.facts), advance approval covers Lior’s first appointment only. After Lior leaves and Yael appoints Lior again, the answer is still no on 15 June 2025 and becomes yes on 1 July when the government approves the second appointment.
 * **33(c).** Amounts are rounded to the nearest 5,000.
 * **35.** Chapters 3–5 are taken to be in force from 17.2.2002, the last day the text allows, or from an earlier ordered day. Section 4 waits for the section 6(b) regulations, supplied as a finding.
 * **37–39** amend the Dangerous Drugs Ordinance, the Mutual Legal Assistance Law and the Privacy Protection Law. Only what they say about this law is here.
@@ -37,3 +39,4 @@ Some smaller definitions have no question in the records: the powers in section 
 3. **9(c), fourth schedule.** 12,000 sent by post from Gaza. Does the lower amount apply to a parcel? The draft applies it only to a person who enters or leaves (`crossing`).
 4. **8a(c)(2)(b).** The exchange has not answered the Authority's demand for entry data. May its members still rely on its badge? The text lists the delivery among the conditions, but it also reads as a separate duty. The draft keeps the relief and states only the duty (`stones`).
 5. **9(c).** Cash arrives by post and the sender reports the next day. Does the duty carry the time "on entry"? The draft says yes, so the report is late. The regulations were not checked, and no record shows this case.
+6. **29(a).** Can one approval cover successive appointments, and must approval precede appointment? The text requires government approval without specifying the sequence. The draft takes the scope of the decision from the record and checks both dates as of the day asked about.

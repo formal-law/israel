@@ -19,11 +19,13 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 ## Reading by section
 
 * **§§1–3.** The operating carrier owes the data. Crew have no booking part. Check-in requires only the travel document and flight parts. Security, completeness and accuracy are one finding for each stage.
+* **§3(b).** Record the operating carrier's complete response to the centre for a person and flight. In [Demand](demand.facts), Yael asks about Noa again after receiving an answer. The second response settles that demand and leaves Gil's information outstanding. Count a response from the demand date through the question date. The draft cannot separate overlapping demands for different details about the same person on the same flight or judge how promptly the carrier responded.
 * **§§4–6.** The duty to have a representative and the duty to give notice of the representative are separate. A demand is valid only if made by the head or deputy after a failure.
 * **§12, fifth schedule.** An offence must be in the list and also carry three years. Whether an act falls within a listed statute is an input.
 * **§§9, 13.** Consent of the head of the centre, authorization and posting are separate events. External data stays closed to a centre worker until the supplying authority permits access. Entry control data is excepted.
 * **§§16, 22.** Results may enter another database or support action against a person only after individual examination by a competent person and a finding of need.
 * **§17.** Six months run from the last transfer for the flight. Five years run from receipt of the item.
+* **§19.** In [Inspection](inspection.facts), one disclosure in the original language answers both pending requests from Dan for the same item. His later request for that retained item requires fresh access. Disclosure of his name leaves his seat information outstanding. Earlier access still lets him seek a correction. The draft counts same-day access as an answer and checks the conditions and payment under §19(f) separately.
 * **§§29–30.** All conditions for a foreign transfer must be met. Transfer of an authority's own results is a separate power.
 * **§§31–47.** Amounts are before annual indexation. Silence turns the notice into a demand after the argument period, and payment has another thirty days. The deputy may impose a sanction but §46(ב) gives consent to a stay to the head alone.
 * **§§48–54.** The head of the Privacy Protection Authority has the supervisory powers from 14 August 2025. Until then they belonged to the registrar of databases. Procedures were due by 3 October 2023.

@@ -27,7 +27,7 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 * **Decisions, transfers, publications and guard actions** are each one object with one day.
 * **Events** that were not recorded are taken not to have happened. **Judgments** the law leaves to a court or an officer (reasonable suspicion, bias, real public interest) stay open until recorded, for that case and person only.
 * **Hours.** The 48 hours of §70(ד1) and the 24 hours of §70(ה1) are supplied without Sabbaths and holidays.
-* **Capital declarations.** List the anniversary dates that matter as dates of the record.
+* **Capital declarations.** List the anniversary dates that matter as dates of the record. Include an overdue day before a late filing so that a past breach can be checked. For §21ג(א)(3), record a move to a covered post on its actual date. The draft connects it to the most recent departure on or before that day. Record only transfers made in connection with leaving judicial office.
 * **Periods.** The day of the event is not counted and the last day is included. A duty continues until it is performed.
 
 Files ending in `-july` run the July edition. The others run December.
@@ -50,6 +50,12 @@ Files ending in `-july` run the July edition. The others run December.
 * **Administration and transition, §§82–83, 107–111** (`regulations`). Where the law requires committee approval, regulations without it are outside the power.
 * **Repealed §§66 and 92–94** are cited as repealed and give no right.
 * **Left out.** Written notices to the parties (§§33, 43, 73(ג)), the considerations for a transfer, and details of form.
+
+## Repeated departures
+
+In `exits.facts` Dana transfers on her first departure and Neta files promptly. Each leaves again on 1 October 2026. Both owe a declaration on 30 December. Without filing or extension, both first breach the duty on 31 December. Yael transfers on the second departure and still owes her first declaration. In `declaration.facts` a late filing ends the outstanding duty while the earlier breach remains.
+
+The §21ג(ד) extension limit and the ordinary deadline are measured from the same departure as the outstanding filing duty. The evidence still gives one justification finding per person and kind of declaration. It cannot distinguish overlapping extensions or filings for different outstanding departures. The connection between a later move and the most recent departure needs legal review.
 
 ## Questions for review
 

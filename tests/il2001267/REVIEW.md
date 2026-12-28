@@ -31,6 +31,7 @@ The text file uses the reader's numbered paragraphs. Part and subdivision headin
 * Some facts describe one day only and must be repeated for each day asked: the district police inspector, the Chief Secretary, holder of a title, representation by counsel, closed sessions. Citizenship on a day is open, so an omitted day never shows a non-citizen.
 * Hours in custody and the days after the first month of a seizure are supplied as counts. Controls report a missing count.
 * A general order has no recorded addressee. An order to submit material records each person in the class it names.
+* **133A.** Record each fresh direction to leave Israel by Chief Secretary, recipient and day served. Count a duplicate only once. Supply actual departures separately. The draft assumes departure satisfies every outstanding direction to leave, with any same-day departure following service. It does not determine travel arrangements, individual deadlines or reentry. The nonessential presence finding is shared across notices to the same person.
 
 ## Reading by section
 
@@ -54,6 +55,7 @@ All eight findings were checked against this edition. The new records are author
 * Finding 3. Under §46B(2), two distinct government doctors' dated testimony and the Minister's satisfaction trigger a duty to direct trial. `fitness.facts` separates that duty from its performance and the special verdict under paragraph 1. I assume the detention for unfitness lasts until an actual direction or release. The text does not specify the precise endpoint.
 * Findings 4 and 5. `detention.facts` checks searches of people leaving different places without individual suspicion (§§75–76) and the same soldier on and off duty (§132). Supply presence or departure and duty status on the relevant day.
 * Finding 7. `harbour.facts` records the actor's role on the vessel for each act. Under §138A(III) a master or person in charge can breach an entry ban or direction. A worker can breach a direction only. A passenger without such a role incurs neither offence.
+* In `return.facts` Dan leaves under the first notice and returns. Under §133A the new ministerial order alone leaves him free of the earlier duty. Fresh service on 15 January binds him again until his next departure. The two acts of staying test §133A(3) before and after fresh service, assuming the new direction required departure by the second act.
 
 ## Questions for review
 
