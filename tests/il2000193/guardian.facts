@@ -1,0 +1,15 @@
+## Both children turned eighteen yesterday and still live permanently with Ruth
+כן תאריך_לידה(נעם,20070403)
+כן תאריך_לידה(גל,20070403)
+כן ילד_לפי_חוק_הביטוח(נעם)
+כן ילד_לפי_חוק_הביטוח(גל)
+כן ילד_בהחזקה(נעם,רות,20250404)
+כן ילד_בהחזקה(גל,רות,20250404)
+# Ruth's appointment for Noam ended only because Noam turned eighteen
+כן אפוטרופוס_של(רות,נעם)
+# Her appointment for Gal ended earlier for an independent reason
+לא אפוטרופוס_של(רות,גל)
+? yes: ילד_עמו(@נעם,@רות,@20250404)
+? no: ילד_עמו(@גל,@רות,@20250404)
+? yes: יש_ילד_עמו(@רות,@20250404) and not כמה_ילדים_עמו(@רות,@20250404)
+? yes: הרכב_המשפחה(@רות,@יחיד_וילד,@20250404)

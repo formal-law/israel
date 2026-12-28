@@ -14,6 +14,12 @@ This first approximation has author checks only. No lawyer reviewed it. The two 
 - §§39–50. Separate accident reporting from delayed personal production, certificate fraud, seizure, identification and responsibility of driver and owner. Supply the 24-hour assessment and elapsed days. Historic sanctions retain printed units. Actual charges, court decisions, custody and cumulative amounts are inputs. The draft tests principal grounds and ceilings, leaving procedural detail and ancillary court directions outside scope.
 - §45. Keep one encounter per officer and certificate in each record. No input changes are needed. In [summons.facts](summons.facts) Dan presents a certificate to Ori, who has grounds to seize it and takes it from Tal. The draft reads the request to explain possession as directed to Tal. A prior charge against Dan alone leaves Tal's summons due. A charge against Tal under §§42–44 for that certificate removes it. Missing evidence of Tal's charge leaves the answer open. The same rule covers seizure directly from Dan.
 
+## Spouse findings under §21
+
+Keep asking `בן_זוג` in either order. Replace a positive input with `כן נמצא_שהם_בני_זוג` and a negative one with `כן נמצא_שאינם_בני_זוג`, followed by the two names in parentheses. Omit both for an unresolved pair. One finding covers both orders. Conflicting findings are inconsistent. The pair must be two different people. Use separate records if their status changes between losses.
+
+In [spouses.facts](spouses.facts), Dan is named first and Yael is injured. Previously this left both compensation and property payment open. Both now follow. A negative finding for Dan and Ruth rules out both routes in the absence of another ground. With no finding, Ruth and Gil have one unresolved status in both orders. Only the helper for an individual order has limited coverage. Injury, insured status and impossibility of suit remain separate findings.
+
 ## Questions for review
 
 - §24. Is cancellation opposable on the date exactly 21 days from verified receipt? The draft accepts 21 completed days. Counting through the end of that date could leave a daytime casualty protected. The applicable time-counting convention would decide the boundary in judgments.facts.

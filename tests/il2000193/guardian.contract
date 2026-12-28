@@ -1,0 +1,8 @@
+define case1()
+  under "Both children turned eighteen yesterday and still live permanently with Ruth" if ילד_עמו(@נעם,@רות,@20250404)
+define case2()
+  under "Both children turned eighteen yesterday and still live permanently with Ruth (2)" if not (ילד_עמו(@גל,@רות,@20250404))
+define case3()
+  under "Both children turned eighteen yesterday and still live permanently with Ruth (3)" if יש_ילד_עמו(@רות,@20250404) and not כמה_ילדים_עמו(@רות,@20250404)
+define case4()
+  under "Both children turned eighteen yesterday and still live permanently with Ruth (4)" if הרכב_המשפחה(@רות,@יחיד_וילד,@20250404)
