@@ -1,0 +1,6 @@
+define case1()
+  under "A 21 micron bag leaves 19 and 51 outside the single-use band" if חד_פעמית(@בתחום,@הזמנה) and פחות_מעשרים_מיקרון(@דקה)
+define case2()
+  under "A 21 micron bag leaves 19 and 51 outside the single-use band (2)" if not (חד_פעמית(@דקה,@הזמנה) or חד_פעמית(@עבה,@הזמנה))
+define case3()
+  under "A 21 micron bag leaves 19 and 51 outside the single-use band (3)" if not (דקה_אסורה(@רשת,@הזמנה))
