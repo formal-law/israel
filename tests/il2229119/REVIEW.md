@@ -15,7 +15,7 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 * A feeding is one act. Record the added storey, the kind of hive, its height and the weight of that storey.
 * A body that is asked and answers without approving has answered. Record the answer and the approval separately.
 * A permit application names one applicant, one point and one procedure.
-* Record each committee appointment, including a fresh term, with its date and role. For a replacement, give the outgoing person's name and the day the successor took office. Record the successor's own appointment separately. A replacement has no role field, so the draft cannot separate simultaneous vacancies for one person.
+* Record each committee appointment, including a fresh term, with its date and role. For a replacement, supply the outgoing person, the role being filled and the day the successor took office, in that order. Record the successor's own appointment separately. Two changes in the same role on one day cannot be ordered. Resignations and hearings still have no separate role field.
 
 ## Reading by section
 
@@ -42,6 +42,8 @@ Under §15, [Dan resigns twice](committee-resignations.facts). Gil replaces him 
 Under §15(c), [Ruth's earlier opportunity to be heard](committee-removal.facts) cannot support removal in a later term. If a fresh opportunity is disputed, both service and the duty to replace her can remain open. The record cannot distinguish hearings on separate matters within a single term. The finding on each ground for removal is undated.
 
 For a public representative, §15 concerns departures before the four years end. Under §14, [Gila serves again after Maya](committee-holdover.facts). Gila stays in office after her second four-year term while the minister must seek a replacement. The earlier draft let her first replacement end both her service and the minister's duty. The separate test for more than two consecutive terms still counts earlier appointments across a break and needs review.
+
+Under §§12, 14 and 15, a replacement fills the outgoing person's vacancy in a particular role. [Gila leaves the public seat](committee-role-change.facts) in June and joins the committee as a ministry employee in July. Her undated ministry qualification applies to the new appointment. Maya fills the public seat in August. Gila's September resignation ends her ministry service and leaves a vacancy. The committee still has a majority. If [Maya starts in October](committee-vacancies.facts), the ministry vacancy still needs filling. In the reverse sequence, [Rachel stays in the public seat](committee-public-term.facts) after four years even though someone has filled her earlier ministry vacancy.
 
 ## Questions for review
 

@@ -32,7 +32,7 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 * **§17.** Three grounds need a demand and a missed date, unless compliance is impossible.
 * **§§19–20, 37(c).** Staff serve from appointment until the day before departure. In `rehire.facts` Noa returns on December 1. The draft requires fresh ministerial authorization to inspect, given December 10. The text leaves renewal open.
 * **§§21–22.** A dwelling needs coordination or a court order. An officer's delay needs a ground that exists.
-* **§23.** Reasons must be sent at least seven days before the hearing.
+* **§23.** Reasons must be sent at least seven days before the hearing. Record each decision with its maker and day, even when the maker’s authority is in dispute. A termination counts for §23(b)(2) on the day the director makes a valid decision. In `termination.facts` the director’s 9 January decision remains valid on 19 January. Noa’s decision on 19 January creates no new termination that day because she holds no appointment. The notice of 18 January has already discharged the duty.
 * **§§36–37.** The law applies through 31 August 2026. After that it applies to a person who started before that day, until service ends. The transition track covers starts through 30 June 2014.
 
 The amounts of the stipend, the regulations, security procedures and the applied provisions of other laws are external evidence.
