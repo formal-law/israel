@@ -78,6 +78,23 @@ class Probe(unittest.TestCase):
         with self.assertRaisesRegex(SystemExit, "Invalid swapped record"):
             self.run_probe()
 
+    def test_select_two_of_three_people_by_absolute_position(self):
+        self.rules.write_text(RULES.replace("to:Recipient", "to:Recipient,via:אדם"))
+        self.generate("## Delivery\nכן sent(A, Box, B, C)\n"
+                      "? yes: sent(@A,@Box,@B,@C)\n"
+                      "? no: sent(@A,@Box,@C,@B)\n"
+                      "? no: sent(@C,@Box,@B,@A)\n")
+        with self.assertRaisesRegex(ValueError, "positions"):
+            self.run_probe()
+        for pair in [(2, 4), (1, 1), (0, 3), (3, 5)]:
+            with self.assertRaisesRegex(ValueError, "different person"):
+                probe.probe("sample", "one.facts", 2, pair)
+        with redirect_stdout(StringIO()) as output:
+            probe.main(["sample", "one.facts", "2", "--positions", "4", "3"])
+        self.assertIn("positions 3 and 4", output.getvalue())
+        self.assertIn("case1 (question line 3), case2 (question line 4)", output.getvalue())
+        self.assertNotIn("case3", output.getvalue())
+
     def test_bad_baseline_stale_sliced_and_other_manifests(self):
         self.generate(FACTS.replace("? yes:", "? no:"))
         with self.assertRaisesRegex(ValueError, "Original contract"):
