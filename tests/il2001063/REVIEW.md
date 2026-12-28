@@ -22,7 +22,7 @@ Sections 22–25 distinguish general offenses and reporting breaches, the dealer
 
 ## Pricing intervals
 
-Sections 4(b) and 5(a)–(b) use the known number of days from agreement to tax liability. For a single charge, supply one duration per sale. If charges arise separately, give each delivered part its own goods identifier and duration. Once any part is measured, use only part measurements on that sale. Compare [days 60 and 61](intervals.facts) and [an unmeasured interval](unmeasured.facts). The alternative approved period remains a separate finding. This duration check leaves the monetary totals over potentially different periods of up to four years in §5A3 unresolved.
+Sections 4(b) and 5(a)–(b) use the known number of days from agreement to tax liability. For a single charge, supply one duration per sale. If charges arise separately, give each delivered part its own goods identifier and duration. Once any part is measured, use only part measurements on that sale. Compare [days 60 and 61](intervals.facts) and [an unmeasured interval](unmeasured.facts). The alternative approved period remains a separate finding.
 
 ## Annual turnover
 
@@ -30,7 +30,26 @@ For §§5A2(f) and 5A3(d) the draft uses the dealer's turnover for the tax year 
 
 If the exact amount is unknown, omit the row. Use `מעל_שלושה_מיליון_כשחסר_סכום` for the same dealer and year only when there is evidence about exceeding the threshold. Otherwise leave it open. A recorded amount takes precedence. This follows the [missing duration example](../il2001396/duration.facts) at 2b1ed80b7. The same finding governs reporting advice, timing from receipt, a provider's notice, reporting a contrary position and the related §22 fines.
 
-[Two dealers and two years](turnover.facts) check the threshold and one shekel above it together. Another dealer's total or the same dealer's later total used to turn a definite exclusion into an open answer. [Missing turnover](turnover-unknown.facts) leaves the duties and fine open even when the record contains no number over three million. These checks concern turnover only. They leave the separate tax benefit amounts under §5A3 unchanged.
+[Two dealers and two years](turnover.facts) check the threshold and one shekel above it together. Another dealer's total or the same dealer's later total used to turn a definite exclusion into an open answer. [Missing turnover](turnover-unknown.facts) leaves the duties and fine open even when the record contains no number over three million.
+
+## Advice and contrary positions
+
+Use one opinion identifier per provider and qualifying group under §5A2(a). Keep opinions separate from positions. Use a new identifier for a separate engagement with the same recipient or a different two-year assessment. For a shared opinion, each recipient can agree to a different fee. When converting older records, put the recipient before the opinion in both `שכר_מרבי` and `תלות_בחיסכון`. The amount is the agreed fee for maximum total tax savings, in shekels. The fee route requires at least 100,000 and some dependence on the recipient's savings. [Advice tests](advice-thresholds.facts) compare 99,999 and 100,000, separate agreements, and qualifying groups of two and three.
+
+For §5A3(a), enter each amount in shekels in the order person, position, reporting year, amount. Use one annual benefit in `יתרון_שנתי`. In `יתרון_עד_ארבע_שנים` enter the largest benefit for any qualifying period of up to four years relevant to that assessment. The test is strictly over 2,000,000 for the year or strictly over 5,000,000 for a qualifying period. [Benefit tests](position-benefits.facts) compare the limits and one shekel over, holding the person, year or position fixed. They also check the §22 fine where the other conditions hold.
+
+Several periods can overlap. The record supplies the maximum because one qualifying period suffices. Do not add overlapping totals together. Likewise, `מספר_מקבלים_שונים_בתנאים` is the largest number of distinct qualifying recipients in any applicable two-year period for that opinion. Which periods apply, the amounts attributable to them and the evidence of recipient qualifications remain external. The draft does not infer one amount from another or decide when benefits from several years must be reported.
+
+Each measurement takes at most one exact value. Separate checks confirmed that two different values for the same annual benefit, maximum period benefit, fee or maximum count each make the record inadmissible. With incomplete evidence, omit the exact value. If one period already proves a crossing, set the corresponding finding below to yes. A single low observation is insufficient to set it to no when another eligible period remains unknown. A known exact value controls even if the finding is omitted.
+
+| Missing value | Threshold finding with the same identifiers |
+| --- | --- |
+| Annual benefit | `יתרון_שנתי_מעל_שני_מיליון_כשחסר_סכום` |
+| Maximum benefit over up to four years | `יתרון_מעל_חמישה_מיליון_כשחסר_סכום` |
+| Agreed fee | `שכר_לפחות_מאה_אלף_כשחסר_סכום` |
+| Largest qualifying group | `לפחות_שלושה_כשחסר_מניין` |
+
+[Missing measurements](reporting-unknown.facts) leave the corresponding questions open even when no number in the record crosses a threshold. The tests also check which way the answer changes with the missing finding.
 
 ## Proof about a particular offense
 
