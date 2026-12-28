@@ -13,6 +13,7 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 ## How to supply records
 
 * The Act began on 25 May 2008. A `שימוש` is one act, in one work, of one kind, on one day. Record a use that continues after a notice, a transfer or the end of a licence as a further use. All uses are in Israel.
+* Record a separate use per maker, even for one joint broadcast. Link each use to the same course of conduct where appropriate. Record each authorization on the use it concerns, even if no maker is named. The identifier convention allows joint activity.
 * List every creator, publication, transfer, licence and death. These registers are closed. Name the country of Israel with `ישראל_היא`.
 * `פורסמה` already means publication under §1: a reasonable number of copies, with the holder's permission.
 * Employment, terms of office and transactions have a start and an end. The last day is included.
@@ -25,6 +26,7 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 * **33–37.** The first owner is derived. A transfer needs writing or operation of law, and must come from someone who still holds that right. A second transfer by the same person fails, and a right returns when a limited transfer ends. An oral exclusive licence works as permission but gives no right to sue. Each co-owner's permission is needed, also from another co-owner.
 * **38–44.** Every term runs to 31 December. The last author's death governs a joint work. An anonymous author who is revealed within the term gets the ordinary term. For recordings eligible for an extension, the last 20 years depend on distribution and making the recording available.
 * **18–32.** Each permission is tested for one use and joined to its maker where the Act asks for that. Duties to destroy copies or pay a royalty are separate.
+* **47(a).** Ask `ברשות` about a person's participation in the specified use. The owner's authorization covers its recorded maker and authorizers. The draft assumes that authorizing a licensed maker's act is permissible. It does not resolve more limited terms between the participants.
 * **45–51.** The moral right stays with the creator after a transfer. Whether an author may consent to an act under §46 is not modelled.
 * **52–60.** Uses in one course of conduct carry one statutory award. An innocent infringer pays no damages but may face an injunction.
 * **53א, 60א–60ח.** Findings the court must reach are open. The content of the order, expert fees and the detailed §60ה hearing are left out.
@@ -36,6 +38,8 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 
 Still a first approximation. No lawyer has reviewed these repairs.
 
+* **§47(a).** In `broadcast.facts` Tamar authorizes Ron's licensed contribution and makes her own without permission. The owner's §54 claim against her concerns only her contribution. An unrelated person gains no permission from the owner's consent to another performance. An authorization with no named maker can still infringe, depending here on fair use.
+* **Record check.** The engine rejects two definite makers on one use. The varying second maker in `broadcast.facts` tests this constraint within an admissible record. Splitting a joint act requires linking each relevant use to the claim and repeating any authorization that covers both.
 * **1, 2, 6.** The 2017 transition note under §41 is read as keeping fifty years from creation for recordings made before 1968. Old photographs use the supplied earlier-law expiry even for the State. `transition.facts` contrasts 1967 with 1968 and tests shorter and longer photo terms. The name on an old record can establish ownership under §64(4) without establishing producer status under §78(j). `old_record.facts` also checks a dispute between claimants.
 * **3, 5.** `claims.facts` tests an exclusive copying licensee suing over an infringing copy. For §§53 and 57 the same use or act must connect the plaintiff to that defendant. Pending proceedings under §78(g) still take standing from an earlier-law finding for the claim.
 * **4.** `orders.facts` tests a rise and a fall in the ceiling. The latest order effective by filing governs, assuming one ceiling per effective date. The text does not settle the choice of filing day.
