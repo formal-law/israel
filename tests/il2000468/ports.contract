@@ -1,0 +1,8 @@
+define case1()
+  under "Both registrars cover both vessel classes, each at a different port" if חובת_מסירת_מידע(@רם,@דן,@גל,@20240101)
+define case2()
+  under "Both registrars cover both vessel classes, each at a different port (2)" if not (חובת_מסירת_מידע(@טל,@דן,@גל,@20240101))
+define case3()
+  under "Both registrars cover both vessel classes, each at a different port (3)" if חובת_מסירת_מידע(@טל,@דן,@רוח,@20240101)
+define case4()
+  under "Both registrars cover both vessel classes, each at a different port (4)" if not (חובת_מסירת_מידע(@רם,@דן,@רוח,@20240101))
