@@ -1,6 +1,6 @@
 # Police Ordinance (New Version), 1971
 
-First approximation by language models. Author checks only. No lawyer has reviewed it. The refrigerator safety example at `1a55bdb5` informed separate permission, performance and persistence checks. Military rescue at the same revision informed changes of participants and the treatment of later harm.
+First approximation by language models. Author checks only. No lawyer has reviewed it. Examples at `1a55bdb5` informed permission, performance and persistence (refrigerator safety) and changing participants and later harm (military rescue).
 
 ## Sources
 
@@ -8,17 +8,18 @@ First approximation by language models. Author checks only. No lawyer has review
 
 SH 3572 §132 changes only the Communications Law title in §90C(c). Section 138 gives two years from publication, with no applicable exception identified. July projects the shorter name from 28 July 2028. December's retrospective repeal from 28 July 2026 removes that switch. Both contracts hold the public broadcasting and Second Authority references fixed. No general validation of intervening acts or resolution of accrued rights is inferred.
 
-The earlier author reported that moving the 48-hour boundaries broke the absence and expiry checks and that the July rules failed the later broadcast controls. Current author records retain those contrasts and the council-publication equivalence.
+Earlier checks detected shifted 48-hour absence and expiry limits and July’s failure on later broadcast controls. These contrasts and council-publication equivalence remain tested.
 
 ## How to supply records
 
-Use YYYYMMDD, ordered moments for licence actions and elapsed hours from operative emergency notice. List all closed events, including prior service, returns and cancellations. Each equipment item identifies one requisition. Each warrant identifies a subject, application and execution. Give each deployment, inspection item, proposed term and encounter its own identifier. Supply one current snapshot for undated ranks, findings, decisions and completed acts. Use separate records if these change. Day-level acts on one date count together. Licence actions use strict order. Month periods end on the corresponding day or month end. A one-year warrant cap includes the anniversary, through February 28 after leap day. Numeric threshold questions allow alternative observations. Recorded totals are unique where used to infer a threshold. Include explicit zero amounts in agorot. Unmeasured evaluations can remain open.
+Use YYYYMMDD, strict order for licence actions and hours from operative emergency notice. Other same-day acts count together. List all closed events including prior service, returns and cancellations. Identify each deployment, inspection item, proposed term and encounter. Each equipment item identifies one requisition. Each warrant identifies a subject, application and execution. Use separate snapshots for changing ranks, findings, decisions and completed acts. Months end on the corresponding day or month end. The one-year warrant cap includes the anniversary, February 28 after leap day. Thresholds allow alternative observations with one recorded total per measurement. Include zero agorot. Unmeasured evaluations can remain open.
 
 ## Reading by section
 
 * §§1–10 distinguish requests, impediments, proof of signature and website effectiveness. External powers, supervision and personnel procedures remain partial.
 * §§10A–10X and schedules 4–6 separate placement, use and retention. Supply consistent approval lengths, end dates and cumulative operation. Technical standards, reporting details and exceptions for investigations, facilities and other authorities are partial.
-* §§11–49 and schedule 3 cover renewal, discharge, equipment, vetting, short terms and appointments. Supply statutory role classes. Committee substitutions, confidential transfers, village assessments and special pay arrangements remain partial.
+* §§11–49 and schedule 3 cover renewal, discharge, equipment, vetting, short terms and appointments. Supply statutory roles. Committee substitutions, confidential transfers and village assessments remain partial.
+* §46(a). Both editions now ask whether the guard’s village or group lies in the current commissioner’s district, commissioner first. We infer this link from §§1 and 41–46. Both roles remain necessary. Successors qualify. [Guard pay](guard-pay.facts) rejects cross-district pairs and leaves missing links open. Treasury advances (§46(b)) and special pay (§49(b)) fall outside this rule.
 * §§49A–49K and schedule 1 distinguish service routes, endings, penalties and investigative exceptions. Local budgets and delegated authority are partial.
 * §77H distinguishes warrant duration, custody and review. Supply procedural findings. Forms, force, hearing outcomes and detention conditions are partial. §77K uses one suspension per officer.
 * §§78–90 use supplied notice scope and licence conditions. Recording follows the use date. Evidence access remains subject to other laws.
