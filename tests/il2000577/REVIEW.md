@@ -18,7 +18,7 @@ Gaps: the chain of publications before 2026 was not rebuilt. Acts done between J
 * People and companies share one kind of object. Mark companies as such. A holding, a licence, a breach, a complaint, a bid and a debt are each separate objects with their own dates.
 * Registers of acts must be complete. An act left out is treated as not done. Where a fact is in doubt, record it as unknown, and the answer stays open.
 * Evaluations, such as similarity of programmes or harm to competition, are open findings. They are never inferred.
-* Record a holding for each day that is tested. Record the end of a licence after working out its term under §§34–37.
+* Record each distinct block once with its holder, company, kind of control, percentage and mode of holding. Mark each tested day on which the block is held. Flag uncertain dates explicitly. A block with no recorded kind or percentage contributes nothing to the interest totals. Record the end of a licence after working out its term under §§34–37.
 * Income is recorded for each calendar year. The small-licence test in §71ו looks at the year before the day tested. If no figure is recorded, the result depends on an open finding.
 * Money is in shekels, before indexation. Shares are whole percentages.
 * An amount or a date used in a question must appear in the record or in its list of values.
@@ -28,6 +28,10 @@ Gaps: the chain of publications before 2026 was not rebuilt. Acts done between J
 ## Reading by section
 
 **§§1–6.** Control is presumed for the largest holder of any one means of control and for whoever can block business decisions, unless rebutted. A holder is credited with the holdings of relatives and of companies that the holder controls. An investment of ten percent of capital is enough for a linked company, but a holding must exceed ten percent.
+
+**§1, direct interests.** In [the attribution example](ba01-attribution.facts), Dan holds two and three percent of Arbel’s votes on the same day. Together they reach five percent, so Arbel is credited with Dan’s separate holding in Barak. Previously the draft tested each block alone at this step. Dan’s profit rights and Ruth’s votes cannot top up his voting share. If the second block’s activity is uncertain, the credit depends on that fact. Once Arbel is listed, ten percent falls short and eleven qualifies. A director or general manager can qualify by office alone.
+
+The check covers the general attribution rule. The linked-company and largest-holder tests still compare individual blocks. Whether they should also combine blocks needs review. The separate applicant question under §41 remains below.
 
 **§§7–31.** A council serves until the next is appointed. The quorum counts serving members. The year in the absence rule is the calendar year to date. A breach of §14 is also the offence in §94.
 
