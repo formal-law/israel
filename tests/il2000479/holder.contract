@@ -1,0 +1,8 @@
+define case1()
+  under "Only the identity of the holder changes" if not (אופי_שנה(@דן,@דן,@הצגה,@אישור))
+define case2()
+  under "Only the identity of the holder changes (2)" if across some record (אופי_שנה(@דן,@רות,@הצגה,@אישור)) and across some record (not (אופי_שנה(@דן,@רות,@הצגה,@אישור)))
+define case3()
+  under "Only the identity of the holder changes (3)" if across some record (מאסר_בהוראה_מרמה(@דן,@הצגה,@12)) and across some record (not (מאסר_בהוראה_מרמה(@דן,@הצגה,@12)))
+define case4()
+  under "Only the identity of the holder changes (4)" if (מאסר_בהוראה_מרמה(@דן,@הצגה,@12) and תעודת_אופי(@רות,@אישור)) or (not מאסר_בהוראה_מרמה(@דן,@הצגה,@12) and תעודת_אופי(@דן,@אישור))

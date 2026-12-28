@@ -1,0 +1,31 @@
+# Written by tools/cases.py from mutual-agreement.facts. Change that file.
+סוג אדם = דן, רות, גל
+סוג הליך = אין
+סוג חודשי_מאסר = 240, 84, 24
+סוג יעד_מטבע = יעד, אחר
+סוג מספר_מטבע = 0
+סוג מעשה = הסכם, הכנה, ביצוע, חדש
+סוג מקום = חיפה
+סוג נכס = אין
+סוג סנטימטרים = 0
+סוג שנה = 2024
+סוג תאריך = 20240101
+
+# One agreement covers both people and each later act has its own participants
+כן ישראל(חיפה)
+כן מקום_יעד(יעד,חיפה)
+כן פשע_בישראל(יעד)
+כן חודשי_יעד(יעד,240)
+כן נמצא_שהסכימו_ביניהם(דן,רות,הסכם,יעד)
+כן קידום(יעד,הכנה)
+כן צד_לפי_פרק_ה(רות,הכנה)
+כן מימוש(יעד,ביצוע)
+כן צד_לפי_פרק_ה(דן,ביצוע)
+
+# A finding against agreement on a second objective and a fresh agreement on it
+כן סיכול_דין(אחר)
+כן נמצא_שלא_הסכימו_ביניהם(רות,דן,הסכם,אחר)
+כן נמצא_שהסכימו_ביניהם(רות,דן,חדש,אחר)
+
+# Two known pairs do not determine a third and both orders share the uncertainty
+כן נמצא_שהסכימו_ביניהם(גל,דן,הסכם,יעד)

@@ -18,6 +18,22 @@ The law is sliced into a calendar and sixteen parts. Every facts file names its 
 
 Conduct, dates, offices, relationships and measurements are closed registers. Findings on intent, reasonableness, honesty, danger, consent and special reasons are open. A missing finding leaves the result open, so record a negative finding when one was made. For a group attack under §335 also record whom each member did not injure. Otherwise the open findings can exceed the engine's limit of 16. Procedures that depend on a conviction need the conviction itself. A punishment result states the section's own maximum and is not a sentence.
 
+## Which person or act does the evidence identify?
+
+**§51ט(א), (ד1).** In `service-decision` the commissioner offers the worker a hearing before an authorized senior prison officer. Record the official offering the opportunity first and the worker second. The entry covers a hearing before that official or an authorized senior officer. It does not identify the separate listener. Only the commissioner or a duly authorized officer of the required rank can decide that service will not start or will end and the sentence or remainder will be served in prison. Record the decision separately. Without a petition the imprisonment order takes effect the day after the petition period expires.
+
+**§249A.** The record assumes one group per act. Record each person who joined and was present, including the person who acted, with the same group size of at least two. A companion's raised term under §§245, 246 or 249 requires that one of those people committed the offence. A weapon can raise the actor's term on its own. An outsider carrying one does not implicate the group. Membership is closed, so mark a disputed entry explicitly. The record cannot distinguish two groups of equal size for one act. See `witness.facts` and `companions.facts`.
+
+**§329.** In [aggravated.facts](aggravated.facts) the arrest-related intent with conduct under §329(a)(3) or (5) supports the 240-month maximum even if nobody is identified as a target. For a named person, record whom the act was directed against in `הפיצוץ_או_ההנחה_כלפי`, giving actor, act and person. Omission supplies no link on this route. Mark a disputed link explicitly with `משתנה`. The personal injury intent can identify its own target. The §382(b) family entry `משפחה_שפב` identifies a family member against whom this actor committed this act. Kinship alone is insufficient. The family consequences still require the underlying offence and are subject to the separate exceptions in §329(b) and (c).
+
+**§354(d).** Record one police complaint date for each proceeding, act and affected person. The person is the one the complaint concerns, whoever filed it. The complaint leading to the charge must meet both the age and elapsed-time conditions. In `complaints.facts` both people had turned eighteen, but only the later complaint came after the ten-year period. Only that charge requires corroboration under this subsection.
+
+**§382(a).** Use one group per act. Record everyone who joined and was present, including the assailant. Use separate act identifiers for independent groups. The person whose doubled maximum is tested may be the assailant. In `assault-group.facts`, Dan and Ruth joined the assault. Dan’s assault supports a 48-month maximum for Ruth. Only Or caused actual injury. The 72-month maximum for Ruth depends on whether Or joined their group.
+
+**§445.** Record who used the character certificate and whose certificate it was. Use to obtain work falls under this section only when those people differ. In `holder.facts` only the holder changes. In `reference.facts` the purpose of using someone else’s certificate can remain open.
+
+**§§499–500.** For each pair, act and objective, record a finding of mutual agreement or a finding against it in the corresponding complete register. Either order suffices. Contradictory findings are inconsistent. If neither finding exists, both orders share the same open answer. One person's assent alone leaves mutual agreement unresolved. The [agreement checks](mutual-agreement.facts) keep different objectives and pairs separate. Under §499(b), participation in a later act is assessed for each person and each act.
+
 ## Reading by section
 
 * **§§1–17.** Enactments, repeal and lighter penalties compare the act day, the change day and final judgment. Foreign acts need their own ground and consent to prosecute. See `territory.facts`.

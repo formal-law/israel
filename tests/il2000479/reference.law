@@ -1,0 +1,28 @@
+# Written by tools/cases.py from reference.facts. Change that file.
+סוג אדם = דן, רות
+סוג הליך = אין
+סוג חודשי_מאסר = 12
+סוג מספר_יום = 45292
+סוג מספר_ימים_בצו = 0
+סוג מעשה = הצגה_א, הצגה_ב, הצגה_ג
+סוג נכס = אישור_דן, אישור_רות
+סוג עובדים_בתאגיד = 0
+סוג שנה = 2024
+סוג שקלים = 0
+סוג תאריך = 20240101
+
+# לוח השנה
+כן מספרו_בלוח(20240101,45292)
+
+# Presenting one's own character certificate to obtain work
+כן תעודת_אופי(דן,אישור_דן)
+כן ניפק_מרמה(דן,הצגה_א,אישור_דן)
+כן להשיג_עבודה(דן,הצגה_א)
+
+# The same applicant presents someone else's certificate for work
+כן תעודת_אופי(רות,אישור_רות)
+כן ניפק_מרמה(דן,הצגה_ב,אישור_רות)
+כן להשיג_עבודה(דן,הצגה_ב)
+
+# The purpose of using another person's certificate is unsettled
+כן ניפק_מרמה(דן,הצגה_ג,אישור_רות)
