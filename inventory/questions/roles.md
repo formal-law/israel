@@ -12,6 +12,10 @@ level of any title.
 
 ## Where a different answer matters
 
+* [Does it matter which person?](anyone.md) When a debtor shares a
+  dog with another debtor, where is the dog kept? A court order
+  against a lease can have no named beneficiary. A public inquiry
+  can concern the inquirer or someone else.
 * [What do the clauses imply?](decisions.md) Two new readers per
   question assessed 24 situations, without the rules or proposed
   answers. Both readers agreed with the revised answer on 23. Both
@@ -77,11 +81,11 @@ level of any title.
 
 ## Extent and limits
 
-At `28fab4035` the work since `924cd5390` changed draft rules in
+At `0cf5d0806` the work since `924cd5390` changed draft rules in
 **565 titles and 627 editions**. The naming and role-type studies
 covered 547 titles. Comparing the parsed drafts across all changed
-editions, 380 titles had the same structure after ignoring names,
-and 185 had further differences. Of these, 167 also had naming work.
+editions, 379 titles had the same structure after ignoring names,
+and 186 had further differences. Of these, 168 also had naming work.
 The differences include conditions, evidence formats, helpers and
 types. They are not a count of incorrect legal outcomes. The
 [housing pilot](#when-should-the-checker-enforce-the-direction)
@@ -89,13 +93,13 @@ uses existing Hereby types to catch a reversed variable at compile time.
 
 | Across all 1,088 latest drafts | Before | After |
 | --- | ---: | ---: |
-| Declarations with repeated person positions | 13,114 | 13,351 |
-| Of those, at least one blank or single-letter field | 11,419 | 214 |
-| Titles with at least one such declaration | 537 | 82 |
-| Calls using a single letter in such positions | 14,125 of 16,026 | 648 of 16,536 |
+| Declarations with repeated person positions | 13,114 | 13,355 |
+| Of those, at least one blank or single-letter field | 11,419 | 211 |
+| Titles with at least one such declaration | 537 | 80 |
+| Calls using a single letter in such positions | 14,125 of 16,026 | 647 of 16,540 |
 
 The denominator changes with new definitions. At this checkpoint 160
-of the remaining 214 declarations matched an earlier judgment of
+of the remaining 211 declarations matched an earlier judgment of
 interchangeability by title, declaration name, kind and field names.
 Some pairs need two names for the same capacity, particularly if a
 third party is involved. For example the two applicants for marriage
@@ -103,6 +107,26 @@ can be interchanged while the registrar has a different role. With two
 owners and two sites, keep each owner with the right site when reversing
 the order. Other positions remain ambiguous or vary by branch. These
 counts guide review. A long name can still be wrong.
+
+Of the other 51, the earlier readings found mixed uses in 19 and
+could not settle another 19. The remaining 13 had no exact match
+in that comparison. A useful question for a combined condition is
+whether every branch even has a second participant. See the
+[leasehold example](anyone.md#when-a-person-is-optional).
+
+Three further readers examined those 13 individually. Seven describe
+a relationship in either order. Six retain the order in which evidence
+was supplied. For those six, asking for a row backwards can give a
+different answer while the eventual conclusion about the pair must
+remain the same.
+
+| Finding | What happens on reversing the people? |
+| --- | --- |
+| [Joint inquiry](../../tests/il2000031/kinship.facts) and [two representatives](../../tests/il2000136/replacement.facts) | The pair stays the same. The decision about which representative to replace still identifies one person. |
+| [Two parties to a dispute](../../tests/il2000416/forum.facts) | The dispute is shared. A claimant's power to select the forum can be personal. Use a genuine pair of adversaries. The draft does not exclude a person listed as their own adversary. |
+| [Degree of kinship](../../tests/il2000602/degree.facts) | Two inputs and two helpers keep the reported order. The conclusion combines both orders, including when the finding is unresolved. |
+| [Spouses in enforcement](../../tests/il2000249/kinship.facts) and [kinship for an application](../../tests/il2001043/family.facts) | The two input rows preserve order. Each caller accepts either order. The latter model assumes one respondent and proposed victim per application. |
+| [Spouses at a date](../../tests/il2000606/spouses.facts), [a spouse finding](../../tests/il2000835/spouses.facts) and [a corporate group](../../tests/il2001102/group.facts) | The three conclusions apply in both directions. Other tests can distinguish a claimant, injured person or seller. |
 
 For the evidence behind a name, compare [opposite argument orders](directions.md),
 [frequently used inputs](callers.md), [three or four people](several-people.md)
@@ -121,6 +145,57 @@ whether the condition should apply. In a [second sample of twelve
 titles](large-roles.md#can-we-reuse-the-names), both judges credited 7 of
 12 earlier readings and all 12 revised ones. Both exercises used language
 models and selected examples.
+
+## What changes in Hebrew when only the names change?
+
+For the 379 titles with matching parsed structure we exported the
+latest edition from both revisions with the
+[same reader](https://github.com/formal-law/reader/tree/a36c1d0/register)
+and the same publisher. The names of the definitions and their order
+matched. Comparing the displayed text without link numbers showed
+**3,555 different readings out of 34,090**, in 374 titles. In five
+titles a change to a formal name left every reading unchanged.
+
+Of those changes, 3,548 used the ordinary structured reading on both
+sides. The other seven in `il2000673` switched from an annotated
+sentence to the ordinary reading. The publisher rejects a vocabulary
+that no longer fits. In the paragraph on the burden of proof at line
+216 this changed the order of the links, retaining the same five
+declarations and the same section. In `il2000435` 258 paragraphs had
+links to different line numbers. All reached the same declarations
+in the same order. These counts concern drafts. They are separate
+from the published reading totals.
+
+### Where a clear name can still be misleading
+
+An earlier comparison at `f02df7ef6` included the land title before
+the [three branches](anyone.md#when-a-person-is-optional) were split.
+With reader `b19865e`, 3,564 of 34,220 readings changed in 375 of 380
+titles. We looked for a newly visible definite role noun alongside
+words suggesting negation or an exception in passages shorter than
+690 characters. From 609 candidates in 169 titles we sampled 24
+titles and one passage per title. Four language model readers each
+saw six definitions with the formal clause and both versions in
+order. They flagged five possible new assumptions and three earlier
+ambiguities. No one reported two participants being merged, a
+negation reversed or an alternative lost in this sample.
+
+For example, “the supplier is a supplier” can make an independent
+status test sound automatic. “The buyer” is easier to follow through
+a contract, yet the rule still has to check buyer status **under that
+contract**. The [editorial comparisons](https://github.com/formal-law/formal-law.github.io/blob/main/HEBREW-LABELS.md#when-the-title-is-itself-a-condition)
+support neutral wording when a person can be identified without a
+label. A second person may still need a name. All five examples below
+involve multiple participants. The open questions remain worth
+checking against the declarations.
+
+| Draft and line at `f02df7ef6` | What the label might suggest | What to check |
+| --- | --- | --- |
+| `il2000541` 111 | Already carrying out the role | Is the person the appointee or acting on the appointee's behalf? |
+| `il2001217` 120 | Established employment | Does this employee work for this employer at the relevant time? |
+| `il2000255` 221 | Supplier status already follows from the contract | Is the separate supplier condition met? |
+| `il2000506` 303 | Actual performance of the act | Is performance established for this person and this act? |
+| `il2000385` 250 | Established buyer status | Is the person the buyer under this particular agreement? |
 
 ## How to review a pair
 

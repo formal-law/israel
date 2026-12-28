@@ -7,28 +7,34 @@ All readings are provisional. No lawyer has checked them.
 
 ## Current checkpoint
 
-On `revision/primary`, the [participant study](inventory/questions/roles.md)
-covers 155 titles in 171 editions since `924cd5390`. Of those, 75 are in the
-naming or type studies, 106 in studies of substantive conditions, 26 in both.
-At `195f08af7` the full draft run passed all 13,126 jobs. The final invocation
-ran 201 and reused 12,925 with matching inputs. Across the 155 titles, 2,552
-facts files regenerate, with 5,611 examples and 17,174 questions. All 119
-tool tests passed. The reader comparison found two lost section citations,
-Customs §§170 and 171, both repealed in the supplied text. The count audit
-leaves 8,003 of 13,235 repeated person declarations with at least one
-unnamed or single-letter field. The studies concern selected provisions only.
-No review levels or release changed.
+The [participant study](inventory/questions/roles.md) on `revision/primary`
+covers **565 titles and 627 changed editions** between `924cd5390` and
+`0cf5d0806`. In 379 titles the parsed rules match after normalizing
+names across every changed edition. The other 186 include changes
+to conditions, evidence, helper rules or types. Of 547 titles with
+naming or role-type work, 168 are in that second group. The audit
+leaves 211 of 13,355 repeated person declarations with an unnamed
+or single-letter position. Many of the pairs are interchangeable.
+No review grades or release changed.
 
-For further work compare [reversing a relationship](inventory/questions/couples.md)
-with [a directed act](inventory/questions/directions.md). Hold both people
-fixed and try [two demands](inventory/questions/settlement.md) or [two acts
-on the same day](inventory/questions/counting.md). Name each role only as
-far as the evidence supports. The [reading exercise](inventory/questions/field-reading.md)
-concerns the effect of naming on the same renderer. Follow [the same
-worker across two employers](inventory/questions/large-roles.md) to see
-when carrying a position through a helper matters. The publisher drops
-stale planner lists for Keepers and for Families of Fallen Soldiers on
-these drafts. The latter list compiled before the field changes.
+The full draft run passed all 13,319 jobs. The last invocation ran
+six and reused 13,313 matching results. Across the changed titles
+7,163 facts files regenerate, with 14,807 records and 49,209 questions.
+All 119 tool tests passed. The draft reader comparison with the
+released lawbook lost citations to Customs §§170 and 171, both
+repealed in the supplied text. The publisher skips seven outdated
+word lists among these 565 titles. Those lists are optional.
+
+Start with [24 questions about outcomes](inventory/questions/decisions.md).
+Read the pension example before relying on a total across two
+awards. The [committee example](inventory/questions/reciprocity.md)
+still admits a cycle with missing comparisons. When adding examples
+try [one file and two debtors](inventory/questions/anyone.md),
+[one worker with two employers](inventory/questions/large-roles.md)
+and [two acts on the same day](inventory/questions/counting.md).
+Check whether an alternative needs a different set of participants
+before naming the arguments. A clearer label can expose an omission
+while leaving the answer unchanged.
 
 The first pass covers **1,088 of 1,088 titles**, all 1,201 editions and 5,495,227 words in the latest
 texts. The queue first reached zero at `28d9cc325` on 27 December 2026. The content checkpoint after
@@ -153,8 +159,10 @@ collected cases (`lastday`, `seats`, `officialacts`, `crossing`, `wording`, `car
 * `il2000862` §§25–33, 164–255 and 277–319 had no second reading.
 * `il2001104`: the unit `sc02` is almost at the expression-node limit, and one finding on §35יד(ד) is unrepaired.
 * `il2000323` §6א refers to §6(א)(10), which the text lacks.
-* Eleven titles have planner words that no longer fit their rules, and the publisher omits those lists: `keepers`, `usedcars`, `il2000024`,
-  `il2000131`, `il2000278`, `il2000338`, `il2000593`, `il2000851`, `il2000869`, `il2012974` and `il2230587`.
+* The publisher omits 13 optional word lists that no longer fit the drafts.
+  The affected titles are `keepers`, `usedcars`, `il2000024`, `il2000131`,
+  `il2000278`, `il2000338`, `il2000593`, `il2000673`, `il2000851`,
+  `il2000869`, `il2001098`, `il2012974` and `il2230587`.
 * `il2000529` says little about special polling stations, and `il2000191` tests a recorded allocation of seats
   and does not compute it.
 * `il2001207` and `il2000697` depend on dates that are not in their texts. Their `REVIEW.md` names them.

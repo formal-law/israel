@@ -24,6 +24,9 @@ first, then the [language manual](../hereby/docs/books.md) and [what the languag
   Keep both people fixed and change just one trial, transaction or object. On each route check
   whether a position can be left out. Review pure renames with `python3 -B tools/check_role_edits.py`
   before changing sorts or meaning.
+  When a clause [compares someone with themselves](inventory/questions/anyone.md),
+  try one object shared by two people. A right may be public, or the condition may
+  depend on which person keeps the object or holds its documents.
   Even when both positions appear, [two appointments on one day](inventory/questions/connections.md)
   may only establish authority to act. Trace the actual demand, recipient and response separately.
   Change one party in a shared file and let a different official take over the case.
