@@ -14,7 +14,7 @@ Earlier extracts checked: [3315](https://olaw.org.il/laws/law-3315.pdf) §3 p. 7
 * Record every opening, indictment, closing, stay, acquittal and judgment. An omitted completion of a punishment leaves the entry unlapsed.
 * One punishment linked to several convictions counts in full for each. An order made on a conviction is linked to it and to its punishment. Record a fine as a separate punishment from a suspended term.
 * Schedule items are numbers: 513 is item 5(13) of schedule one, 604 is item 4 of schedule six.
-* A request has one applicant, one person and one legal route. Record the right it concerns, otherwise consent and notice are not required. Record a new start of an office, guardianship, power of attorney or set of guidelines only after the previous one ended. For helpers, record every attempted grant and cancellation.
+* A request has one applicant, one person and one legal route. Record the right it concerns, otherwise consent and notice are not required. Record a new start of an office, guardianship or set of guidelines only after the previous one ended. For helpers, record every attempted grant and cancellation.
 * For each §4 inspection or printout supply the viewer or recipient, subject and date. Record which entries appeared that day in `הוצג_בעיון` or `נכלל_בתדפיס` for that person and channel. Missing contents remain open. A later first case opening rules out inclusion before that day. An entry can cover both the police file and the later judgment, so identify the information actually disclosed when recording inclusion.
 * Give each disclosure its own identifier, sender, recipient, entry and day. For §39, record whether this disclosure of this entry serves the assigned task in `גילוי_לצורך_הסיוע`. Supply the disclosure, entry, principal and helper in that order even when the helper reports back. A missing finding stays open. Use separate identifiers for different purposes on the same day.
 * Record the postponement of commencement, and the last day set by regulations under 30(ג) for each unindicted file.
@@ -31,6 +31,16 @@ Earlier extracts checked: [3315](https://olaw.org.il/laws/law-3315.pdf) §3 p. 7
 * **Left to external evidence**: content of regulations, police orders and other enactments, the biometric regime in 15(ו), definitions borrowed from other laws, rules on corporations, fees, the manner of viewing on a screen. 58(ב), a duty to submit first regulations, has no rule.
 * **45–56**: the amendments belong to the named titles.
 * The number audit lists schedule item codes, 8400 (84 months times 100) and nothing else.
+
+## Powers of attorney and printouts (§4(b), (d))
+
+Give each power of attorney an identifier before the principal, representative and grant date. Record revocation by that identifier and day. The model allows one current grant per pair and one new grant per pair per day. Enter a later grant only if the prior term has ended or the new grant replaces it. Section 4 does not settle overlapping mandates. In [replacement](replacement.facts) revoking the second grant ends authority without reviving the first. A revocation takes effect on its date, including when a different grant starts that day.
+
+Mark the grant identifier for special printout authority instead of marking a pair. Use the identifier in place of the subject in the representation record and add it after trainee and employer in the employment record. Supply the employment and representation applicable to that mandate. A trainee's employer must be the lawyer authorized by the subject.
+
+Keep each actual printout delivery for disclosure history. Separately link the recipient, mandate and delivery date for every representation it covered. A purpose link alone supplies no receipt. A delivery under a continuing grant can cover several courts. A change of court alone creates no new mandate here. The text gives no refresh interval. The record does not track changes of employer during a mandate. Same-day delivery counts from the grant day.
+
+In [mandates](mandates.facts), January's printout could not contain the March entry. After revocation the April mandate at the same court requires its own delivery. A subsequent ordinary grant carries no special permission. In [trainees](trainees.facts), a different lawyer's grant cannot supply the trainee's authority. A copy for another purpose still establishes receipt of its contents.
 
 ## Disclosure through a helper (§§4, 35, 39 and 42)
 
