@@ -1,6 +1,7 @@
 # Written by tools/cases.py from fourth.facts. Change that file.
 סוג אדם = רות
 סוג בקשה = אין
+סוג הליך = אין
 סוג לירות = 0
 סוג מדגם = פמוט, אגרטל, מגש
 סוג מעשה = אין

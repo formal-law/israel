@@ -12,6 +12,8 @@ Earlier publications are gaps: the original (1933-12-31, p. 1053) and amendments
 
 Days are YYYYMMDD. One design record is one application or registration in one class. Another class of the same mark is a second design linked by `סוג_נוסף_של`. Events, offices, payments, deeds and notices are closed registers, so list all of them. Legal evaluations are open. An alleged infringing act has one doer, one day and one design. A deed is one document creating a right.
 
+For §§46–47, give each proceeding before the registrar its own identifier and link it to the design. Supply the complete party list for each day queried, repeating continuing parties. The party input now takes person, proceeding and day. The regulatory exception, decision to take oral evidence and oral testimony use the proceeding in place of the design. In each of the three queries insert the proceeding immediately after the design.
+
 ## Reading by section
 
 - **2.** Work for pay belongs to the person who ordered it. Ownership then follows transfers. A partial purchase gives ownership only in its measure and is a separate result.
@@ -23,6 +25,7 @@ Days are YYYYMMDD. One design record is one application or registration in one c
 - **35.** Website publication overrides secrecy from 7 August 2018, with delay counted from 7 September 2018 for older registrations.
 - **37.** Fixed damages are in the liras of the text, at most 50 for each act and 100 for the design. When the claims together exceed 100, no act's claim is confirmed, since the text gives no order of reduction. Preparations under Designs Law §131(c) protect only their maker.
 - **37A.** Applies to infringements from 7 August 2017. Asset orders follow the end of the hearing and the court's weighing. The market purchaser rule of the Sale Law is an open finding.
+- **46–47.** The costs question tests whether the official may name the proposed payer in that proceeding. An award, its amount and its recipient remain outside the model. [Two challenges to one design](proceedings.facts) have different challengers and a shared party. Only the first has oral evidence. A third proceeding tests the open regulatory exception and a delegated adjudicator. The draft retains its assumption that either a decision to hear oral evidence or testimony already taken suffices for the power to compel witnesses. Section 47(2) expressly mentions evidence already taken, so the decision alone needs review.
 - **50.** Fee schedules and prescribed forms are external throughout.
 
 Sections 25, 34, 38 and 57–68 are repealed. Dates of repeal other than §55 are not in the source, so they are only asked from publication of this text.

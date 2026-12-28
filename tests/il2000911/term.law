@@ -1,6 +1,7 @@
 # Written by tools/cases.py from term.facts. Change that file.
 סוג אדם = רות
 סוג בקשה = אין
+סוג הליך = אין
 סוג לירות = 0
 סוג מדגם = כד, קערה
 סוג מעשה = אין

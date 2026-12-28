@@ -1,6 +1,7 @@
 # Written by tools/cases.py from office.facts. Change that file.
 סוג אדם = רות, גיל, אור, נועה
 סוג בקשה = אין
+סוג הליך = אין
 סוג לירות = 0
 סוג מדגם = כד, ספל
 סוג מעשה = אין

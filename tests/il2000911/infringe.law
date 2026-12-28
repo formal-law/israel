@@ -1,6 +1,7 @@
 # Written by tools/cases.py from infringe.facts. Change that file.
 סוג אדם = דן, אור, גיל, רות
 סוג בקשה = אין
+סוג הליך = אין
 סוג לירות = 50, 51
 סוג מדגם = כד, פמוט
 סוג מעשה = מ1, מ2, מ3, מ4, מ5

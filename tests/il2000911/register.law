@@ -1,6 +1,7 @@
 # Written by tools/cases.py from register.facts. Change that file.
 סוג אדם = רות, גיל, דן, אור
 סוג בקשה = ז1, ז2
+סוג הליך = אין
 סוג לירות = 0
 סוג מדגם = מנורה, שעון, ספל
 סוג מעשה = אין
