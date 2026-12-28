@@ -1,0 +1,6 @@
+define case1()
+  under "Only the owner is named. Exercise in person needs no proxy or appointment." if השתתפות_והצבעה_בעצמו_או_בשלוח(@רות,@אור,@בחירה)
+define case2()
+  under "Only the owner is named. Exercise in person needs no proxy or appointment. (2)" if not (השתתפות_והצבעה_בעצמו_או_בשלוח(@רות,@אור,@תקציב))
+define case3()
+  under "The same person and the same type of meeting in another building." if not (השתתפות_והצבעה_בעצמו_או_בשלוח(@רות,@טל,@בחירות))

@@ -1,0 +1,24 @@
+# Written by tools/cases.py from arrest.facts. Change that file.
+סוג אדם = דן, רות, אור, תמר
+סוג הליך = ראשון, שני
+סוג חודשי_מאסר = 0
+סוג מספר_מדינה = 0
+סוג מעשה = אין
+סוג מקום = אין
+סוג נכס = אין
+סוג תאריך = 20240101
+
+# Ruth and Or may each order Dan's arrest but only Ruth did
+כן חשד_ב_או_ד(דן,ראשון)
+כן טרם_שופט(דן,ראשון)
+כן קצין_בכיר(רות,ראשון)
+כן קצין_בכיר(אור,ראשון)
+כן צו_מעצר_קצין(דן,רות,ראשון)
+
+# Ruth's order concerning Tamar in the same proceeding is disputed
+כן חשד_ב_או_ד(תמר,ראשון)
+כן טרם_שופט(תמר,ראשון)
+משתנה צו_מעצר_קצין(תמר,רות,ראשון) = issued
+
+# In a second proceeding Or issued an order concerning Dan
+כן צו_מעצר_קצין(דן,אור,שני)

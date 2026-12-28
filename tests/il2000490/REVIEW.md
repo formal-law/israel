@@ -14,6 +14,14 @@ The earlier comparison covered p. 346 title, §1 and adoption footnote, 366 §25
 
 [Discovery](discovery.facts) and [sales](sales.facts) use complete event histories. Time is a consecutive day number times 100 plus event order. Count through the end of day 15 following the trigger day. The expropriation change uses YYYYMMDD. Use a single waiver per object and one valid discovery notice per find. Snapshot rules for a holder assume that person's possession at assessment. All seven earlier checks remain, including the approval dependency. An earlier strict 90 day variant failed the loan case.
 
+## Section 37(c) purchases
+
+The [purchase checks](purchases.facts) fix a purchase at 201. Moving the seller’s acknowledgment from 301 to 200 changes the buyer’s §37(c) ground from yes to no. An acknowledgment for another seller or proposal has no effect. The specific penalty question takes buyer, seller, buyer’s licence, object, proposed year of creation, transfer and purchase time. It checks §1 status as well as the §20A seller restriction. A dealer’s purchase of a vessel dated to 1700 without designation fails the antiquity test.
+
+For the general question supply person, object, year of creation and assessment time. Omit the former discovery argument. Only the §3 ground looks for a matching discovery whose reporting deadline was missed. The purchase ground looks for an offending purchase at that moment. It does not carry a previous purchase forward to a later one. An unlisted purchase stays open, so include negative findings for competing sales where needed. Use consistent dealer and licence snapshots for the relevant time.
+
+Replace the former combined breach finding with purchase evidence and separate open findings for §15 trade and §19(c)(1) advance notice. A bare positive cannot identify which ground to enter. These two findings still require evidence of the actual breach in the assessment. The draft lacks a complete trade history tied to licensed premises and a record of compliance with the separate national value notice duty. The other undated grounds also use snapshots.
+
 ## Questions for review
 
 - Sections 3 and 6. A worker uncovers an artifact during licensed excavation. Section 6 expressly orders a report. The draft reads the reference to §3 as importing the reporting method and period. Importing the licensed excavation exception too would remove that duty. The discovery example concerns unlicensed work.

@@ -1,0 +1,22 @@
+# Written by tools/cases.py from unpriced.facts. Change that file.
+סוג אדם = רות, גל
+סוג מוסד = אין
+סוג מספרים = 0
+סוג נכס = גן, כרם, פרדס
+סוג סכסוך = אין
+סוג פעולה = אין
+סוג רגע = 2024070400
+סוג תאריך = 20240704
+
+# No valuation. Gal may owe Ruth for use, and Ruth owes Gal for retention.
+כן חוב_מחוברים_בהעדר_פירוט(רות,גל,גן)
+כן החוב_בעד_ההשקעה_או_שווי_המחוברים(רות,גל,גן)
+משתנה חוב_מחוברים_בהעדר_פירוט(גל,רות,גן) = award
+כן החוב_בשל_רכישה_או_שכר_שימוש(גל,רות,גן)
+
+# The existence of a debt leaves its source unresolved.
+כן חוב_מחוברים_בהעדר_פירוט(גל,רות,כרם)
+לא החוב_בעד_ההשקעה_או_שווי_המחוברים(גל,רות,כרם)
+
+# A separate co-ownership account with only one debt established.
+כן חוב_שיתוף_בהעדר_פירוט(רות,גל,פרדס)

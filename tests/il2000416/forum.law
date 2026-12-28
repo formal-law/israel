@@ -45,3 +45,7 @@
 כן נוגע_לבית(מחסן,אור)
 כן הסגת_גבול_דירה_או_משותף(מחסן)
 כן תובע_בסכסוך(רות,מחסן)
+
+# An erroneous entry against oneself does not add a dispute or defeat the real pair
+כן יריבים(חגי,חגי,רשת)
+כן יריבים(חגי,חגי,מעבר)
