@@ -12,6 +12,11 @@ level of any title.
 
 ## Where a different answer matters
 
+* [Who paid and who received the service?](participants.md) A claim can
+  turn on a different person from the client. Follow the exact application
+  through payment, objection and decision. The study also compares names
+  to independent readings of earlier rules in 88 titles.
+
 * [One worker with two employers](large-roles.md). The elapsed time
   could run from a declaration to the other employer. Trace a participant
   through each call, including calls that only ask if someone qualifies.
