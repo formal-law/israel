@@ -18,6 +18,8 @@ Use YYYYMMDD, one dated role per decision and one registration year per school r
 
 [Measurements](measure.facts) use one share of hours per school and programme, one week per school timetable and [one age per pupil](periods.facts) for the registration year. A 25% programme leaves the 26% programme outside the limit. Count school years from the textbook decision for that book and school. For §18A measure the hearing interval from the operative receipt of responses for that employee and decision. Give separate proceedings different decisions. Use a fresh snapshot for another textbook adoption, timetable or assessment period. [Missing observations](unmeasured.facts) leave their thresholds open.
 
+For §4B(a)(2) assess one request per school in a record. Give a later request or a changed pupil population a separate record. [Demand checks](demand.facts) count the share of all pupils whose parents requested designation. Supply at most one exact whole percentage per school. The only official school in its authority needs at least 90%. Other official schools need at least two thirds. [Without an exact percentage](demand-unmeasured.facts), including a fractional share, give the finding for the applicable threshold or leave it open. Do not round across a threshold.
+
 ## Targeted comparison
 
 The engine reproduced 13 differences in 45 answers across 27 runnable submissions. Five other submissions were refused for negative day counts or malformed date queries. The first corrections resolved eight differences. Replaying the same 27 records unchanged after the measurement correction resolved nine in total, left four and introduced none. This sample gives limited evidence about the provisions tested.

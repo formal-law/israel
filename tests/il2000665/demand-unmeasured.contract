@@ -1,0 +1,6 @@
+define case1()
+  under "No percentages recorded. A finding about two thirds leaves the sole school's higher threshold open." if across some record (דרישה_מספקת(@גליל,@צפון)) and across some record (not (דרישה_מספקת(@גליל,@צפון)))
+define case2()
+  under "The applicable threshold can be known without an exact percentage" if דרישה_מספקת(@נגב,@דרום)
+define case3()
+  under "The applicable threshold can be known without an exact percentage (2)" if דרישה_מספקת(@נוף,@עיר)
