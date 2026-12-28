@@ -1,5 +1,6 @@
 # Written by tools/cases.py from choice.facts. Change that file.
 סוג אדם = דן, גל, טל, שיר
+סוג אישום = אין
 סוג הליך = אין
 סוג חופשה = קיץ
 סוג מספר_יום = 46193, 46222, 46223, 46224, 46225

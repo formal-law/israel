@@ -1,5 +1,6 @@
 # Written by tools/cases.py from service.facts. Change that file.
 סוג אדם = דן, גל, טל
+סוג אישום = אין
 סוג הליך = אין
 סוג חופשה = אין
 סוג מספר_יום = 46387

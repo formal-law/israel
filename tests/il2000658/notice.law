@@ -1,5 +1,6 @@
 # Written by tools/cases.py from notice.facts. Change that file.
 סוג אדם = דן, גל, רון, טל
+סוג אישום = אין
 סוג הליך = אין
 סוג חופשה = אין
 סוג מספר_יום = 46192, 46194, 46222, 46223

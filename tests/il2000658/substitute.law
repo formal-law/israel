@@ -1,5 +1,6 @@
 # Written by tools/cases.py from substitute.facts. Change that file.
 סוג אדם = דן, גל
+סוג אישום = אין
 סוג הליך = אין
 סוג חופשה = אין
 סוג מספר_יום = 46023
