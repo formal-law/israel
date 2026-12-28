@@ -1,6 +1,6 @@
 {
   "book": "../../../lawbook-israel/חוק-מס-ערך-מוסף/rules.law",
-  "rules": "1183e572d5d4862a6bd6a1b740deef6142d60942bfaab5e91a4becdc0e69d561",
+  "rules": "e3b167fa82fabd88841b5e7e9e48bddd062a719930ced66f6086d07544ad16f8",
   "spec": "17e62272fa3536a0739c99a1e0ff2d1c631b8040dacf4373312f10be32109151",
   "files": {
     "calendar.law": "eb5f570eab74736f10370a0adc8d1f71c056e43cb4d044be8b2be0dff6e11bd1",
@@ -39,7 +39,7 @@
     "p09-deps.law": "e3824e656056f326d897deed509b69231f7f30431cf9af77c47e76a8ebefdf0d",
     "p09.cases.law": "241f799661990b59287c7884cc7dec5cb61ee09e520a88c68db0432781ad4682",
     "p09.contract": "1e31a2cbfa55d190d539373e03949f2f61cfca85565acccbec081984f54b256c",
-    "p09.law": "8b8a59827eb4aace7ceb0b642d7cb811f016b5e409edc347e088cc6d9e930e51",
+    "p09.law": "a1d1f5ac395081faa1fbfcb89971f46d2451b7d619eb9d42a5c48bb03ea78a29",
     "p09b-deps.law": "47e1b4f0987220bc46ed7b25a24fe7b78703f98fc9f79fe24044cdcfcfefa738",
     "p09b.cases.law": "5d0c32ba665e916e8b32a58f0cca669641cbef2863de601af95af9f116cc82b6",
     "p09b.contract": "bcb747a0a031777a8db3f7c634edab9ee1db874e62d1bf4c7bedb8ae763d0d3f",

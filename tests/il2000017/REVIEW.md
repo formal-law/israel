@@ -16,6 +16,7 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 * Amendment 27 starts on 27 January 2028 and the payment mechanism on 27 July 2029. A deferral needs the order, the committee's approval and the finding that preparation requires it.
 * Give each load of waste, container, placement, licence, application, order and sanction file its own name. One container covers skips, vehicles, trains and vessels.
 * Offices are held from a day to a day. A decision by someone who did not hold the office has no effect.
+* For §7ב(ד), record each report with the operator, the day of the lapse it covers and the day of reporting. For a combined notice list each covered lapse day. Multiple losses on one day are treated together.
 * Whether someone acts by way of business, whether steps were reasonable, and whether damage was grave are open findings. The answer stays open until they are recorded.
 * If a volume or area was not measured, record the finding that it does or does not exceed the threshold.
 * The penalty part starts from an act, its day and the paragraph of section 13. The other parts decide whether a duty was broken, and their labels name the paragraph. Carry that conclusion into the penalty record. The sanction part works the same way.
@@ -27,6 +28,7 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 * **2–6, 9**: a load thrown from a vehicle is attributed to the driver, the person responsible or the owner, with the defences they must prove. Fires, signs and marking of containers are separate duties.
 * **7**: councils fix and publish sites. Unloading elsewhere is prohibited. A regional council is treated as a local council.
 * **7א–7ה, amending 30(ב)**: registration of businesses and of containers, with the interim right of an existing business until a decision.
+* **7ב(ד)**. Check registration when a condition lapses or the business stops. In `lapses` a registered operator reports one loss, restores compliance and loses the condition again. The second loss needs its own report. A report counts from the day of the loss. The draft tracks outstanding duties during an uncured lapse and leaves any consequences of earlier delay to separate review.
 * **7ו–7טז, amending 30(ג)**: licences, guarantees, applications, silence, cancellation and suspension. Director's conditions concern the service and not prices. Commissioner's conditions concern the environment and health.
 * **7יז–7יח, 7כה–7כז, amending 30(ד)**: joint permits, business licences, and the bar on links between a site and a haulier. An existing operator may complete the conditions within a year.
 * **7יט–7כב**: tracking, shipping note, and access to personal data.

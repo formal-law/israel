@@ -15,6 +15,7 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 * A feeding is one act. Record the added storey, the kind of hive, its height and the weight of that storey.
 * A body that is asked and answers without approving has answered. Record the answer and the approval separately.
 * A permit application names one applicant, one point and one procedure.
+* Record each committee appointment, including a fresh term, with its date and role. For a replacement, give the outgoing person's name and the day the successor took office. Record the successor's own appointment separately. A replacement has no role field, so the draft cannot separate simultaneous vacancies for one person.
 
 ## Reading by section
 
@@ -33,6 +34,14 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 * **§57.** An old permit in force on 30 June 2026 continues until permits are given in the first procedure. The path without a landholder's approval ends on 30 June 2031.
 
 The regulations, individual permit terms, the applied provisions of other laws and the mental element of offences are external evidence.
+
+## Returning to the committee
+
+Under §15, [Dan resigns twice](committee-resignations.facts). Gil replaces him in September 2026. Dan returns by appointment in July 2027. His August resignation requires another replacement until Gil returns in September. The earlier draft excluded Dan in July and treated the first replacement as enough for both vacancies. A departure ends service that day. A replacement appointed that day can fill the vacancy.
+
+Under §15(c), [Ruth's earlier opportunity to be heard](committee-removal.facts) cannot support removal in a later term. If a fresh opportunity is disputed, both service and the duty to replace her can remain open. The record cannot distinguish hearings on separate matters within a single term. The finding on each ground for removal is undated.
+
+For a public representative, §15 concerns departures before the four years end. Under §14, [Gila serves again after Maya](committee-holdover.facts). Gila stays in office after her second four-year term while the minister must seek a replacement. The earlier draft let her first replacement end both her service and the minister's duty. The separate test for more than two consecutive terms still counts earlier appointments across a break and needs review.
 
 ## Questions for review
 

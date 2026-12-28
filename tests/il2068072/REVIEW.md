@@ -15,6 +15,7 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 
 * One proceeding (`הליך`) is one application about one debtor. A temporary stay, an arrangement and later insolvency proceedings each have their own identifier. `הליך_המשך` links a stay to the proceedings that followed. Winding up under the Companies Law is a `פירוק`.
 * A debt, an asset, a claim, a contract, a plan and a transaction are each one named thing. Give each its events by day. Rules ask about a day and read only earlier events or events of that day.
+* Give each separate examination under §281 a name within its proceeding, including two on the same day. Record the examinee and date, and mark examinations actually conducted through the trustee under the court's direction. Link each delivered transcript to its examination, recipient and delivery day. For a combined delivery, list each transcript it contains. Whether deferral is necessary stays open for each examination unless recorded.
 * Offices are held from appointment until removal. An approval belongs to one act.
 * Events, registers and amounts are closed. Findings of degree are open: a real prospect, harm to creditors, good faith, special reasons, equivalent value, suitability.
 * When a total is not measured, a separate open finding asks whether the threshold was passed.
@@ -34,6 +35,7 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 * **§§209–229 and the second schedule.** The estate follows purchase and transfer dates. Mortgage enforcement leaves the home protection of §229 to its own chapter.
 * **§§230–256.** Rank is given to each component of a debt. A floating charge is capped at 75% of net proceeds, except where §374 keeps the old law.
 * **§§257–292.** Filed claims vote before approval. A de facto director is an officer. The person who asked for the relief and the day are recorded.
+* **§281(d)–(e).** In `ins10c-transcripts.facts` the trustee examines Ori twice. A second copy of the first transcript on 7 June leaves the second transcript due. Delivery on 8 June clears it. For a third examination the duty depends on the need for deferral until the investigations end on 12 June. The draft uses the recorded end of the inquiries and investigations for the proceeding. It addresses only the transcript right under this section. Any separate right to a court record when the court examines Tal directly is outside this rule.
 * **§§293–317 and the third schedule.** Registration is presumed to be the centre of interests. Recognition of a main proceeding brings a stay. Other relief needs protection for everyone concerned.
 * **§§318–319כט.** The two tracks share a request but have different time limits: 45 days for a company and 90 for an individual, up to 120 and 135. The court's end date cannot pass the ceiling. §319כח moves the first day of insolvency back to the stay, but claims still run from real publication.
 * **§§320–345.** An individual's creditor compares the arrangement with a rehabilitation order. Bond meetings wait for the opinion and the distribution findings. The protected negotiation chapter ended after four years.

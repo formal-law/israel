@@ -1,6 +1,6 @@
 {
   "book": "../../../lawbook-israel/חוק-שמירת-הניקיון/rules.law",
-  "rules": "057bd5026aef607199df194be2d75dd90e7f723473f06ec793c44fdc97ad119f",
+  "rules": "635d3d393c599caf4a853e060d8c4ed55d9dfe1c4d1955112c7ffc7da4398093",
   "spec": "2b39e211ed5678989a797be7d0a8e020f02607ce74fb49e77ab96c85b5a332a4",
   "files": {
     "base.law": "0015a3244320de512ebebae046726174e1310188a4a834c741e99f811cb073ff",
@@ -22,9 +22,9 @@
     "sites.contract": "475b4eb50fbd12bf5ab5395b2a12560f6cc59c4b80afbc559900548199a11f55",
     "sites.law": "4b3f60b6e7375c3bd62857d0dae748f12a96c115ce340d21f533b8e668175871",
     "register-deps.law": "cff7f9dc8e35c5e79986a68ee51b114b489def44c9e6b8ccdc8012a975e70559",
-    "register.cases.law": "817bedd99b2f35ab29dfdcd0674bb6f92f6c9c3da41ded731aac12ca35017ae8",
+    "register.cases.law": "1c348535fc804c66a91cf3c04ca87aba0733c55fcdd01a4252df6be655422970",
     "register.contract": "b65bf93123c6104c2d3c3158fcabed0d9dd7ed2d7c14e4075c8e9a31f30eba70",
-    "register.law": "96d079fee4e3654385bc767f38a7f77d0f207ad53d0379e95fb2bc08cf6aff84",
+    "register.law": "e91b982f83dc4313f5ba8a9f1e19d57f35e720671701de98ecfd5389e634943b",
     "track-deps.law": "fa5eb906431e22426bc871fb0dcaabe86f3ddf9daab0070ab3996d0d788f3948",
     "track.cases.law": "d3b67d1a061ad624243fca3c160e69363919691b5ed8b5825eb0da3e7e2f39b6",
     "track.contract": "4d5c2b5642784e4c19a4aaadc26b1a60a988148df811cebb57db3b73009c7483",

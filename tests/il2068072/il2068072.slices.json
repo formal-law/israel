@@ -1,6 +1,6 @@
 {
   "book": "../../../lawbook-israel/חוק-חדלות-פירעון-ושיקום-כלכלי/rules.law",
-  "rules": "ff103ddf35e70e07f02d1c2bcbd204a211bcb19291753e8124a0d769de20c880",
+  "rules": "041dcf9bdd96746168656160914012f9f647361853db6f4399bd8e585f369d0a",
   "spec": "052e37c37ec81ea77831a1e83b8612b33695544fb7d27ee87d0433f927d25369",
   "files": {
     "ins01.law": "e005e9a8cf7dd03eabc25a68689ea932c942afc1330059deabbaaa685805569b",
@@ -125,9 +125,9 @@
     "ins10b.contract": "cff3a7fb214c36beeca77430bac1ecc43eac2413bd3b88ede5e12390eda90612",
     "ins10b.law": "10e9c528cb75790b95a8dc664e5ebe49d2b71ddd0f578a77c2d8e91006746c7e",
     "ins10c-deps.law": "e7df1be54891a4c93591edae800e9d75c3dac55fc506a186a39ea928c033017f",
-    "ins10c.cases.law": "0d5fbfec64fe76ddf127a92b47bfd548a1acb0a5510609266210d3d2d11f4ac9",
+    "ins10c.cases.law": "8197da160ce04e51da550f0b77c33f39598e4728205a8f6ade94573040513d72",
     "ins10c.contract": "4723509960c0a62d7a0f46662b2f0960e9a542f584a588ff67e0c4f9e748796f",
-    "ins10c.law": "5c55ba6dad9233c5a95d304fd9248eb333b7ad0f2a48b0a1d3eacbe00b42744b",
+    "ins10c.law": "03203d2604e24674f38344a28fbc252520547c7f9cdb49fe3880327ab212037c",
     "ins11b-deps.law": "3f74680e0cc87962f73d08e4302f0218ad23bbe053459fb05e05797c6f97cf9d",
     "ins11b.cases.law": "842affb86389d4048909a0fbb4c80614209d2705d8877739a14c7c7ebf258b98",
     "ins11b.contract": "1fb7a3ed76311fcea177f1976f6cbe46bf4ebba05a2227e49388407ee0cb30fd",
