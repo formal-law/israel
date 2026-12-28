@@ -12,7 +12,7 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 
 - Dates are YYYYMMDD. A `תרומה` is one living donor's offer of one organ. An `אבר` comes from one person. Record its source, whether it came from the dead, and its recipient or intended recipient.
 - Every payment or promise is one item with its payer, payee and organ. Promise and payment have separate dates.
-- Record family ties once, in either direction. A recognised partner is a spouse.
+- Record family ties once, in either direction. A recognised partner is a spouse. For siblings or spouses, enter a positive row in the register confirming or excluding first-degree kinship. Either order suffices. Omission leaves one open answer for the pair. Conflicting findings are inconsistent. For alternatives that affirm and deny, use a shared variable and its complement.
 - Acts, notices, appointments and decisions are closed registers. Clinical, psychiatric and factual findings of a committee are open, one finding per condition of §15 and per decision maker.
 - Record a birth date, or an age finding for the day. Committee appointments are recorded only if made and approved as §14 requires.
 - The 24-hour limit is measured by an hour count, since dates cannot decide it.
@@ -27,6 +27,7 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 - §§24–27: notice to a protected patient, a guardian, or without one both the carer and anyone the patient named. Preserved organs follow §§24–26 only if regulations say so.
 - §§28–29 and 43: consent from 17. Death before 18 removes its effect. Earlier consents need the Ministry's register. Only a recognised corporation may pay for consent.
 - §36: narrower than the prohibition. A donor paid for the donor's own organ, a recipient paying for the recipient's own transplant and first-degree relatives commit no offence under (a)(1)–(2).
+- In [degree.facts](degree.facts) the brother and spouse both make prohibited payments. An adverse finding for the brother and a favourable one for the spouse leave only the brother liable under §36(a)(2). The recipient's earlier donation counts for the spouse alone under §9(b)(4). The findings are hypothetical. In [trade.facts](trade.facts) the brother's status and offence stay open.
 - §§1 and 42: offences and duties to report cover acts from 1 May 2008. §§39–41 amend other laws and are cited only for their effect here.
 - External: anatomy law, medical registration, regulations, guidelines, fees, amounts, judicial procedure and clinical judgment.
 
