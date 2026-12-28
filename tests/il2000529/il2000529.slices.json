@@ -38,7 +38,7 @@
     "vote-deps.law": "dd2c6a2a1a7864501fa76fce2f1480da0b09f3611ce8b38e3b91ac829f876982",
     "vote.cases.law": "656d95013aad591d43a04c35aeae969e814ef27d356d0b48e503a6cc69d6d01f",
     "vote.contract": "e44c097cc1751d6c96228ddf73ddd189ea9c4112d71eacc20fa1ce52ba2873e0",
-    "vote.law": "8591ec3d6137d072091c85e1c4b4f16f09a19d9d619b4a93e521aececedfb93f",
+    "vote.law": "2eb762751a18b18a6fe4d4362dbf420c050f9bea0a53a84173d848635a156e09",
     "appeal-deps.law": "0a5b8a2aba973add275bad26d63a60e32b5f1c72507bae2fbbe3e41e3b20a33f",
     "appeal.cases.law": "8fe9f9009a9f83863b5db8cb023337b697125d9a458d475dbc341beac8541100",
     "appeal.contract": "7b000bbdd2bc4c9fcc69ca0ab8ed1569c4e4ec052559975a169da409d5ceaa2b",
@@ -60,6 +60,6 @@
     "special.contract": "cbd58c23d294aceecce6e1767068b25cf82f8665599de0fc14bae3a50897ea1a",
     "special.law": "9358991119a928ca84e1f97d49d6b2f57b8a84aa6d55cbfce1e237ab9a64779d"
   },
-  "rules": "2f1ad39c9f60751b7491dac4b081d528424fcc60fbe8e1ac551a6eb8a6c8c1d7",
+  "rules": "050a0817481ef71fc1d63eba76358044a1d18e0bb4412667ef303778395633e2",
   "spec": "b944a0a366eefa3a30147964a14900ab26a78247d868ebc59b4af1b6fa3e2784"
 }

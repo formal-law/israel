@@ -1,0 +1,46 @@
+# Written by tools/cases.py from companions.facts. Change that file.
+סוג אדם = דן, רות, גיל, יעל, נועה, גד, אבי
+סוג בחירות = אין
+סוג זכאים = 0
+סוג כותב = אין
+סוג מספר_יום = 45292
+סוג מעטפה = אין
+סוג סיעה = אין
+סוג פתק = אין
+סוג קלפי = אין
+סוג רשימה = אין
+סוג שנה = 2024
+סוג שעה = 0
+סוג שעות_אחרי_סגירה = 0
+סוג שעות_רצופות = 0
+סוג תאריך = 20240101
+
+# לוח השנה
+כן מספרו_בלוח(20240101,45292)
+
+# Ruth helped Dan and a doubt arose about that pairing
+כן אינו_מסוגל_להצביע_לבדו(דן)
+כן מחמת_מחלה_או_מום(דן)
+כן ליווה(רות,דן)
+כן התעורר_ספק_בתנאי_הליווי(דן,רות)
+לא התעורר_ספק_בתנאי_הליווי(רות,דן)
+
+# Gil works at Dan's institution and there was no doubt about this pair
+כן מנהל_או_עובד_במוסדו(גיל,דן)
+לא התעורר_ספק_בתנאי_הליווי(דן,גיל)
+
+# Yael may help Dan but the record is silent about doubt
+
+# Ruth also helped Noa without any doubt, reaching two voters
+כן אינו_מסוגל_להצביע_לבדו(נועה)
+כן מחמת_מחלה_או_מום(נועה)
+כן ליווה(רות,נועה)
+לא התעורר_ספק_בתנאי_הליווי(נועה,רות)
+
+# A dispute over a third voter does not lift Ruth's limit
+כן אינו_מסוגל_להצביע_לבדו(גד)
+כן מחמת_מחלה_או_מום(גד)
+כן התעורר_ספק_בתנאי_הליווי(גד,רות)
+
+# Whether Avi needs help is itself disputed before Yael assists
+כן התעורר_ספק_בתנאי_הליווי(אבי,יעל)
