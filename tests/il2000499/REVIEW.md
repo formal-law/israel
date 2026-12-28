@@ -26,6 +26,13 @@ The start and end of the state of emergency are listed. The end is the first day
 
 The repealed sections are cited together. They create no offence even where §§39, 39D and 41 still mention them. Fines are not converted, and later general laws on fines are not applied.
 
+## Demands and questioning
+
+* **§31(a).** In [Demands](demands.facts) Ruth and Avi can each demand Tal’s ledger. Only Ruth asks on 2 March. The former person-only finding made Tal owe both officials and also gave a duty on 1 March. Give each proposed demand its own identifier for one item and addressee. Record the issuing official and day when the demand is actually made. Supply that official’s assessment of the item for that day. The power can be checked before issue. The duty names the addressee first and the requester second. Its three-place form asks whether any item remains due to that requester on the given day.
+* Record delivery for the same demand, naming the person who delivers, the recipient and the day. The recipient may be the requester or an agent authorised in writing to receive for that requester and demand on that day. Delivery to either discharges the one duty. For same-day events enter only deliveries following the demand. Assess one emergency period at a time. The model checks authority at issue and does not resolve later revocation or an interruption of the emergency. The handling of samples under §31(c) is outside this check.
+* **§32(a).** In [Questioning](questioning.facts) Avi and Dan have written authority. Only Avi thinks Tal knows about a particular sale. The former witness-only input gave both permission. Supply the investigator, person to be questioned, suspected act under this law and day for both the finding and permission. The question concerns matters related to that act. It requires no prior questioning or conviction. The recording and signature procedure in §32(c) remains outside this check.
+* Both former single-person inputs are now open findings on the stated facts. Missing evidence can leave the answer open. The written-authority register still assumes one appointing minister per delegate across the grants in a record.
+
 ## Questions for review
 
 1. **§§20(b), 39(a)(1).** A shop sells a controlled commodity above a reasonable profit. §39(a)(1) mentions §20A, which is not in the text. The draft puts §20 in the residual class of §39(c)(4), with one year. See `goods.facts`, fourth situation.

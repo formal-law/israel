@@ -14,6 +14,8 @@ The wording of §2(a) before 10 August 2014 is not in the file. Results under it
 
 Dates are `YYYYMMDD`. Each lot of produce has one name. A permit, an application and a decision each have their own name. Findings on production and inspection are dated, one per relevant day. Record appointments of the director and inspectors with the minister who made them. The basic fine under §61(a)(2) of the Penal Law must be supplied for the day. Diameter is in millimetres. The organic procedure, compliance with regulations, likelihood of deception and suspicion may stay open.
 
+For §12(a)(2), identify the requested material within one inspection matter. Give the same document a different ID in another matter. Replace each person-only finding of involvement with a finding for the recipient, that information ID and the day. Missing involvement stays open.
+
 ## Reading by section
 
 * **§§1, 4, schedule.** Both marks are needed. The uniform mark needs at least 20 mm, the right shape and permitted colours, unless an order replaced it.
@@ -23,7 +25,7 @@ Dates are `YYYYMMDD`. Each lot of produce has one name. A permit, an application
 * **§8.** Lawful marks survive the end of the body's approval.
 * **§§9–10, 18–19.** Objection within fourteen days, then an administrative appeal.
 * **§10A.** Permits appear on the website. Approvals of bodies and their end also appear in the Gazette.
-* **§§11–13.** Inspectors need prior training. A dwelling needs a court order.
+* **§§11–13.** Inspectors need prior training. A dwelling needs a court order. In `information.facts` either inspector can seek records from someone involved in the matter. The material must independently concern produce or preparations. Section 12(b)(1) still models general investigation authority only.
 * **§§14, 17.** A corporation's fine is double.
 * **§§15–16, 20–21.** Consultation and committee approval depend on the paragraph. Commencement may be postponed by up to six months.
 

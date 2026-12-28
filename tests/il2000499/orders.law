@@ -1,6 +1,7 @@
 # Written by tools/cases.py from orders.facts. Change that file.
 סוג אדם = רות, טל, גל, דר
 סוג בנייה = אין
+סוג דרישה = אין
 סוג הוראה = אין
 סוג הליך = אין
 סוג חפץ = אין

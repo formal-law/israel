@@ -1,6 +1,7 @@
 # Written by tools/cases.py from enforcement.facts. Change that file.
 סוג אדם = רות, אבי
 סוג בנייה = מגדל, צריף
+סוג דרישה = אין
 סוג הוראה = אין
 סוג הליך = אין
 סוג חפץ = שקים, ארגזים, פירות

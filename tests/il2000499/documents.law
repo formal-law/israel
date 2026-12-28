@@ -1,6 +1,7 @@
 # Written by tools/cases.py from documents.facts. Change that file.
 סוג אדם = מאפיות
 סוג בנייה = אין
+סוג דרישה = אין
 סוג הוראה = אין
 סוג הליך = אין
 סוג חפץ = אין

@@ -1,6 +1,7 @@
 # Written by tools/cases.py from company.facts. Change that file.
 סוג אדם = מספנות, גל, דר, רות, נעם
 סוג בנייה = אין
+סוג דרישה = אין
 סוג הוראה = אין
 סוג הליך = פירוק_א, פירוק_ב
 סוג חפץ = אין
