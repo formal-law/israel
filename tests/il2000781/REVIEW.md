@@ -15,6 +15,7 @@ Applications, approvals, payments, demands and appeals are complete registers. W
 ## Reading by section
 
 * **3, 5–16.** One table assigns powers to the ministers, director, administration and council. The council has 12 to 15 public representatives.
+* **14(a)–(b).** [Council meetings](council.facts) counts distinct convenings in the calendar year. Two can share a date. Supply the complete register with one identifier and convening date per meeting in `מועד_ישיבת_מועצה`. The former date input `ישיבת_מועצה` is now a derived question. Record a continued meeting once. The council's procedures and any applicable regulations determine whether a later sitting counts as a separate convening. The annual test requires no ordering within a day. Mark uncertain occurrences explicitly. Section 15 expenses remain separate.
 * **4, 20.** A small plan is up to 500,000 shekels, as printed, unless a regulation amount is supplied.
 * **18–19.** Power to approve needs production means, a tax officer's certificate and a listed purpose. An approval actually given is effective until cancelled, even if a threshold was missed.
 * **20–22, 40.** Objection is possible through day 60 after delivery. The forum depends on the kind of decision.
