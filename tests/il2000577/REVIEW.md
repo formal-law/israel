@@ -47,7 +47,9 @@ Gaps: the chain of publications before 2026 was not rebuilt. Acts done between J
 
 **§§81–98.** The six-minute limit applies per hour unless the Council allowed a daily total. Radio is tested by the month if the holder moved its minutes, and otherwise also by the hour. An officer must prove both ignorance and every reasonable measure.
 
-**§§99–106.** Each charge has its own payments. Debts from before amendment 32 are deferred only if the core debt was paid on its commencement and notice was given by 24 January 2010. Commencement of amendment 32 is recorded, not assumed.
+**§§99–106.** Each charge has its own payments. Debts from before amendment 32 are deferred only if the core debt was paid on its commencement and notice was given by 24 January 2010. Supply the commencement date of amendment 32.
+
+**§102A1.** Each concessionaire has one historic balance. Paragraph (d) concerns one excess over the combined deferrals. Under (f), replace the general profit event with two dates for the same concessionaire and fiscal year. Record when the debt was deferred under (c)(2) and when the audited annual report showing profit was filed with the director. Include a calendar date in each year. A payment on or after deferral can settle that share, including additions, before filing. Filing again does not reopen it. Record each year a joint payment settles. Record payment of the entire deferred balance separately. It clears every share. [The two reports](finance-years.facts) illustrate the separate 30-day deadlines. [The balance](finance-balance.facts) tests (d), uncertain payment and acceleration of the entire remainder under (g).
 
 **§§107–142.** A complaint is heard up to the last day of three months. Section 122 leaves existing remedies as they were. Sections 130–133 only point to the laws that they amended. The interim period ended at the latest on 31 October 1993.
 
