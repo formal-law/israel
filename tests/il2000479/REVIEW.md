@@ -28,6 +28,10 @@ Conduct, dates, offices, relationships and measurements are closed registers. Fi
 
 **§354(d).** Record one police complaint date for each proceeding, act and affected person. The person is the one the complaint concerns, whoever filed it. The complaint leading to the charge must meet both the age and elapsed-time conditions. In `complaints.facts` both people had turned eighteen, but only the later complaint came after the ten-year period. Only that charge requires corroboration under this subsection.
 
+**§379.** The draft reads “this offence” as the assault on the particular person. Section 380 likewise asks whom the assailant injured. In [assault-victims.facts](assault-victims.facts), Dan pushes his former partner Tamar and another person, Or, in one act. Only Or suffers actual injury. The simple assault on Tamar still supports doubling for Ruth, who joined Dan, under §382(a) and for Dan under §382(b). The record treats intent under §381 as common to the act.
+
+For a penalty under another chapter, supply the assailant, act and person assaulted in `עונש_תקיפה_בפרק_אחר`. Add the third field to older entries and to queries about `עונש_אחר_בנסיבות`. Identify each covered person from the evidence. This register is closed. Mark a disputed entry explicitly, as in the second incident where only Or’s case remains open.
+
 **§382(a).** Use one group per act. Record everyone who joined and was present, including the assailant. Use separate act identifiers for independent groups. The person whose doubled maximum is tested may be the assailant. In `assault-group.facts`, Dan and Ruth joined the assault. Dan’s assault supports a 48-month maximum for Ruth. Only Or caused actual injury. The 72-month maximum for Ruth depends on whether Or joined their group.
 
 **§445.** Record who used the character certificate and whose certificate it was. Use to obtain work falls under this section only when those people differ. In `holder.facts` only the holder changes. In `reference.facts` the purpose of using someone else’s certificate can remain open.
