@@ -1,0 +1,4 @@
+define case1()
+  under "One candidate in the record does not establish an unreported amount" if הגנת_הקונה(@מוכר,@דירה,@דן)
+define case2()
+  under "One candidate in the record does not establish an unreported amount (2)" if across some record (סכום_מוגן_כלפי_קונה(@מוכר,@דירה,@דן,@105)) and across some record (not (סכום_מוגן_כלפי_קונה(@מוכר,@דירה,@דן,@105)))
