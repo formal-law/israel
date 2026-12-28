@@ -1,6 +1,7 @@
 # Written by tools/cases.py from cars.facts. Change that file.
 סוג אדם = דן, רות, גל
 סוג אחוזי_גמלה = 0
+סוג דרישת_פרטים = אין
 סוג חודשי_גמלה = 0
 סוג ימי_חוץ = 0
 סוג יציאות = 0

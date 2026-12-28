@@ -24,6 +24,14 @@ The rules stand in fifteen parts under `il2000191.units`. A facts file names its
 - **Hours** are numbers such as 700 or 2200. Opening hours of military booths are counted back from the latest ordinary closing time.
 - **Offences.** Record the act by its factual element. The answers give the maximum penalty that the text attaches to it. Intent and guilt are for the court.
 
+### Repeated inquiries and elections
+
+Under §33(a), record the caller, the person asked about, a fresh request identifier and the day on both the inquiry and its answer. They may be the same person. A complete reply counts from the day of inquiry onward, including that day. [Inquiries](inquiries.facts) checks repeat contacts and two questions about the caller. The existing summary asks whether any inquiry for that pair still awaits an answer. It does not decide the general right to make a first inquiry.
+
+Under §84(c), include the election between the recipient and delivery date. Count only a properly signed certificate for that election. The draft checks outstanding delivery from publication and assumes the record identifies valid deliveries. It does not require reissuing a valid certificate solely because it preceded publication. [Certificates](certificates.facts) tests reelection, a duplicate and an uncertain delivery. The summary covers any outstanding election for the recipient.
+
+For a single response or delivery covering several matters, enter each matter it covers. Missing delivery rows count as absent. Use `משתנה` for explicit uncertainty.
+
 ## Reading by section
 
 - **§§1–7, 141–143.** Voting right, register and territory. Deadlines move to the next working day under §141, and by up to five days under §142. Petitions and appeals are never extended (§143), except the election appeal, for which §86(ב) has its own power.

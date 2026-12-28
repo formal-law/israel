@@ -29,6 +29,10 @@ rescue examples at `1a55bdb5` through the author brief.
   with start and end. Whoever leaves on a day no longer holds office on that day.
 * Acts, dates, registers and measurements are closed: what is not recorded did not happen. Evaluations are open.
   Aircraft weight and study hours have an open finding used only when nothing was measured.
+* For §39(33), identify each injection licence by document version. List the monitoring results it requires, distinguishing
+  site, measurement and period within that licence. Record its holder on each demand day. Record a demand received from
+  the director and a delivery to the director separately, each by person, licence, result and day. Enter every item covered
+  by a joint report. The general production and injection counts cannot identify a particular licence.
 * `תחילת_תקנות_ראשונות` holds the day on which the pharmacists' regulations, the college tender regulations or the listed
   provisions of planning amendment 84 began. Without it those amendments are not in force.
 * Money is whole shekels in tax and disaster records, agorot per square metre in municipal rates, agorot in pensions and
@@ -59,6 +63,11 @@ rescue examples at `1a55bdb5` through the author brief.
 * **39–40.** Water rules cover incidents, orders and costs, licences, rules and their approvals, objections, intervention and
   publication, and the authority's council and director. The many replacements of “commissioner” or “minister” by the new
   bodies are represented by who may set rules. Three ministers approve farm tariffs made from 1 January 2007 to 30 June 2011.
+* **39(33), 56.** Water Law §44G(a)(5)–(7) places monitoring terms in the injection licence. Transmission depends on a demand.
+  The draft uses receipt from 1 January 2007. In [monitoring.facts](monitoring.facts), sending A's quality data leaves B's due.
+  Sending B's quality data leaves its quantity due. One delivery answers all pending demands for that item. Record a reminder
+  of a completed demand only as part of the original request. A fresh demand requires a fresh response. Same-day delivery counts.
+  [water.facts](water.facts) checks the holder's overall duty before and after full delivery.
 * **41–52.** Selected conditions only: commissioner, licensing, boundary changes, §§42, 76 and 103. The remaining
   substitutions in these laws are not rules here.
 * **53–56.** The original deadline stops only for a postponement brought in time, approved, and no longer than a year in total.

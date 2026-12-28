@@ -37,6 +37,16 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 
 The content of regulations is not modelled.
 
+### Requests for reasons and fine demands
+
+For §§61 and 203א, insert a demand name between the person and the date in the facts below. Use a distinct name for each matter, even on the same day. If one document or hearing covers several matters, record that event on the same date against each matter it covers. The older person-and-day questions ask whether any matching demand qualifies. Use the questions with a demand argument to distinguish simultaneous answers.
+
+[Reasons](reasons.facts) treats `דרישת_נימוקים` as a request by a captain or another person concerned about a particular stoppage or prohibition. Record `נמסרו_נימוקים` when the written reasons for that request reach that person, on or after the request day. Delivery to another requester leaves the first person's question outstanding. The record does not decide entitlement to another copy of an answer already received.
+
+For a fine, use the same name for the opportunity to respond, receipt of the written demand, payment, appeal, stay, end of stay and successful appeal. The person is the addressee whose fine is at issue, including where someone else pays it. Record full settlement only. Separate demands for distinct fines can have different outcomes. The draft assumes one demand per fine, one stay at a time on that demand, and the same day for receipt and notice of imposition. Payment and appeal periods can have different starting events in §203א(a) and (c)(1). A recorded successful appeal supplies its own evidence of the outcome.
+
+[Fine appeals](fine_appeal.facts) treats Ruth's single February opportunity as covering both demands. The original record did not specify its scope. The March fine stays cancelled when the June demand arrives. On June 2 neither fine attracts a surcharge. By August only the second does. [Separate demands](fine_demands.facts) gives Noa an opportunity on just one demand. Dan pays one fine and successfully appeals the other, with no payment to refund on that appeal. For Gal the court lifts only one of two stays. The surcharge then depends on the expressly disputed payment. Omitted payment or response facts otherwise count as absent.
+
 ### Proof of agency
 
 [Agency](agency.facts) separates permission to act under §168 from an officer's discretion to refuse recognition under §169. Record each proposed or actual demand separately, even on the same day. Supply the agent's claim for that occasion and any demand by a serving customs officer for proof from the named principal. Omitted claims and demands count as absent. A failure to show written authority on that demand permits refusal. Missing evidence of the response leaves that power open. Filing authority under §168 does not settle what was shown on demand.

@@ -1,6 +1,6 @@
 {
   "book": "../../../lawbook-israel/חוק-הבחירות-לכנסת-נוסח-משולב/rules.law",
-  "rules": "f0e78425c6e68e645f79915c4800bbca27b444432dba1085bcaa20380a4a7633",
+  "rules": "7e787c1e05d4d9b0dc70ad4864e14994e5ade965f22d6f70e965de210bdbff04",
   "spec": "8038d7f56c9dffd76b82c9775b37209be0f8634b7a9524c88a117e1db1e2ed7c",
   "files": {
     "calendar.cases.law": "4dd625dc2dbec006a3a3d110ef5735b13d9eec57dc4400e8fbeef36ff0e26a66",
@@ -21,7 +21,7 @@
     "roll-deps.law": "bf5a0682b0f16ea3e778b70be8b8406f99938966a7d448783220f89c5d2f3c07",
     "roll.cases.law": "0329ac70bbd1d8b9ba3471bd00a19172b5bb3e9123371f00cf70e583cf6fe710",
     "roll.contract": "6db94d8c60a31c5feb9960ab37c7d7a76c709f5014cd3a69e18598247b7c3105",
-    "roll.law": "4edb40f652c399aa048c0b5b12df7ca61391142d4deae06cde76f75a7c7041a3",
+    "roll.law": "0db5e39bd986afa436281aac9118decce5b10d1c97dac87b09e74d2990e217df",
     "cand-deps.law": "d44eff5f60d293bfe4d03584b83152622985fae36893896aeb41b428209d944e",
     "cand.cases.law": "7908ad86b93756442edaf7484f9ff0b820d7c20f3fb6fd0440b6b056dae53b1f",
     "cand.contract": "a61fe826c18a9b00bcb92982e9a8f872e25ffccbd5223389da2409e274c417ab",
@@ -57,7 +57,7 @@
     "results-deps.law": "9a15eb87403f9e7e230d0f7ac7aea940d0ffbac08ac5701703f4cb4beb9e3418",
     "results.cases.law": "e6d1b840d0c26d5683c683d25bcb84b4bb8d65cfa9048cdc273f45a9b4f3720d",
     "results.contract": "5790c119a7e1eb16b7240b1ff74531b31e73608f84da03faeea85052f546e398",
-    "results.law": "e96ba49c78d8fab6df81e365dbcc3d112b97a21d67e1a53a5388a13956ea1ebe",
+    "results.law": "e0d76a1f3c31c1825c16c67fc3dade0447be4eed0d7a4ac5fb375af528b4e16b",
     "end-deps.law": "5c25ad2d6127c6bc4f540a1122e367c392c3187137e538332ffb55b255da8661",
     "end.cases.law": "d43dddc74d3c58d3c31159d5cc5a85aa2aa08903aad9e920f03644d37b3711a7",
     "end.contract": "7b26237948020c029c5a71e3e0efb2f93954657bc81db34eb97ddceb6b8c5b17",

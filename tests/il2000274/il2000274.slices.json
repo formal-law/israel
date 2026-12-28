@@ -1,6 +1,6 @@
 {
   "book": "../../../lawbook-israel/חוק-הסדרים-במשק-המדינה-תיקוני-חקיקה-להשגת-יעדי-התקציב-והמדיניות-הכלכלית-לשנת-הכספים-2006/rules.law",
-  "rules": "0b6b220637c934771090e939309b31c754291a639bcf6199df2c48684e1454d8",
+  "rules": "9b15b3efbba4cfffb4627f0d0d2b0d3b52754653c5fb404937110e07e68276c1",
   "spec": "cb7f5cb424d6c88ad8668aecedcad06ba455167a37226a88a5eb5b750edd74f6",
   "files": {
     "agri-deps.law": "b527f903d5ec856f7099afe6634c92388035ebecf43e24c2ecf391f05b9f7261",
@@ -72,9 +72,9 @@
     "trans.contract": "13e3d6326f6b97f4b7f4476a6997f18f7591d38fe07b1bcc879e35585bae7192",
     "trans.law": "f72a45cf5d5c07768de377ac6d99dc597f6a0624d01c7d447d20957e4c4d709c",
     "water-deps.law": "1fb0da1adf83ef875fc5f27941e51dbb5159e6fef7e3e9bef4da74da3476c0ec",
-    "water.cases.law": "0ea183d06e1bbf9e67f1f261d032f7641cea6d8ca28ad3209f2cbb2ad9c9ebef",
+    "water.cases.law": "f731c7ed908577fe83132bb3f20ed9abcc63d9029aa14727ab1a59ecc812d6fa",
     "water.contract": "785bf0126e3eece345c462c9dcd32953be11ee1159d7b7d71f565fa07956dd49",
-    "water.law": "a105b298c0534a1be08b82b6bf149cc6a3e07ed6646daef4d2f50f328385e7e3",
+    "water.law": "0dc083e4171b57fb474967a0d0a0e1d0665b610b841e32f038aa8e435e750cac",
     "wauth-deps.law": "f21f938b039d1bdbe83c80d6ccbdffdde5cd171cd8f084c259a12295dfc45470",
     "wauth.cases.law": "c4eb082d525afb23bb757a3b3150ee81e930ff7b6734a70c6ef0f08c6b531106",
     "wauth.contract": "8957eff345be229d6ec79e86287191d464fba21fe6e0ab7383b2ae693d80fc55",
