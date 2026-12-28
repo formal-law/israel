@@ -27,6 +27,11 @@ first, then the [language manual](../hereby/docs/books.md) and [what the languag
   Even when both positions appear, [two appointments on one day](inventory/questions/connections.md)
   may only establish authority to act. Trace the actual demand, recipient and response separately.
   Change one party in a shared file and let a different official take over the case.
+  For [a relationship stated either way](inventory/questions/couples.md), test a single
+  negative finding and a missing one. If people act twice, try [one reply covering both
+  demands](inventory/questions/settlement.md) and one covering only the second.
+  Where a question counts dates, try [two events on one day](inventory/questions/counting.md)
+  and the same events one day apart. Change their order if a run or a warning matters.
 * **Tests that pass say little.** They were written with the rules by the same model. In a sample of 45 laws,
   one part of a rule at a time was taken out, and the tests noticed one time in five.
   `python3 -B tools/weaken.py LAW` tries this on a law.

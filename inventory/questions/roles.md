@@ -25,6 +25,17 @@ level of any title.
   status](negative.md). All three satisfied a negative condition.
   Requiring membership for that election changed the answers from
   three affirmatives to yes, no and open.
+* [A couple in the same apartment](couples.md). Reversing the record of
+  the couple used to change who qualified as a resident. The revised
+  model treats the relationship as mutual. Consent to entry still
+  belongs to each person.
+* [Two demands, one response](settlement.md). A reply on day 31 can
+  answer a demand and still miss its deadline. Which demands did the
+  reply cover? Which annual debt did the payment settle?
+* [Two investigations opened together](counting.md). Closing one left
+  the other active. Counting dates could give the wrong answer for
+  two beginnings or two endings on one day. A separate test of meeting
+  rules found the same issue in attendance counts.
 * [One extra measurement](measurements.md). In 128 trials, adding
   one unrelated number changed 22 answers in 11 titles. The revised
   models kept those answers stable. Missing evidence and conflicting
@@ -32,20 +43,20 @@ level of any title.
 
 ## Extent and limits
 
-At `4fd2b473c` the work since `924cd5390` changed draft rules in
-**121 titles and 131 editions**. The naming and role-type studies
+At `86843f1f7` the work since `924cd5390` changed draft rules in
+**152 titles and 168 editions**. The naming and role-type studies
 covered 68 titles. The studies changing the conditions or answers
-covered 66. Thirteen titles are in both sets. The naming studies
+covered 100. Sixteen titles are in both sets. The naming studies
 compared parsed structure separately from changes to premises or
 types. The [housing pilot](#when-should-the-checker-enforce-the-direction)
 uses existing Hereby types to catch a reversed variable at compile time.
 
 | Across all 1,088 latest drafts | Before | After |
 | --- | ---: | ---: |
-| Declarations with repeated person positions | 13,114 | 13,202 |
-| Of those, at least one blank or single-letter field | 11,419 | 10,906 |
-| Titles with at least one such declaration | 537 | 518 |
-| Calls using a single letter in such positions | 14,125 of 16,026 | 13,567 of 16,158 |
+| Declarations with repeated person positions | 13,114 | 13,219 |
+| Of those, at least one blank or single-letter field | 11,419 | 10,855 |
+| Titles with at least one such declaration | 537 | 517 |
+| Calls using a single letter in such positions | 14,125 of 16,026 | 13,496 of 16,212 |
 
 The denominator changes with new definitions. Some positions are
 interchangeable. A long name can still be wrong. These counts identify
@@ -59,6 +70,14 @@ and [cases where every caller agreed](positions.md). In the last group,
 authors revised 23 of 77 proposed name pairs after reading the text.
 Using those guesses in the public wording would silently present a
 further conclusion about the person.
+
+In a [separate reading exercise](field-reading.md), eight readers
+assigned roles to pairs of people from Hebrew passages. Two judges
+credited both roles in 19 or 20 of the 22 earlier passages and in all
+22 revised passages. All three unchanged controls worked in both
+versions. Those titles had only changes of names in parsed comparisons.
+The test concerned who would act if a condition held. It cannot tell
+whether the condition should apply.
 
 ## How to review a pair
 

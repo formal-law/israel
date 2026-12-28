@@ -32,6 +32,11 @@ old structure cannot carry the distinction. Do not polish wording.
    Try [two qualified people on the same day](questions/connections.md). Let just one make the demand.
    Can both collect the answer? Let the other handle a different matter. If several grounds can support
    a decision, have a party answer one allegation that fails and leave a different ground unaddressed.
+   For [a mutual relationship](questions/couples.md), check that both orders agree even on a negative or
+   unknown finding. Keep each person's acts separate. Try [two demands on one day](questions/settlement.md)
+   and one joint answer. Can the record distinguish an answer covering just the second demand?
+   When [counting dates](questions/counting.md), check whether the unit is a day or an event.
+   Try two meetings on a day with attendance at just one of them.
    Ask whether there is a single ground that both holds and has been put to the party.
 2. **No time.** Date events. A state starts with an event and ends with another. Ask on a day and read only events
    up to that day. Later events must never change an earlier answer.
