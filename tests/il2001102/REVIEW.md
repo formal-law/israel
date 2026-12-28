@@ -10,6 +10,7 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 
 * Days are `YYYYMMDD`. Closed inputs are complete registers. Open inputs are evaluations and stay unknown when nobody recorded them.
 * Every licence, application, episode of activity, sale, transaction, instrument, appointment, decision and entry has its own name. Generation and the sale of that electricity are two episodes joined by `מקור_החשמל`.
+* Give each payment one ID, day, payer and payee. Record the principals even if another collects for a licensee. Supply consumer status for the period examined, the activity paid for and any demand-management arrangement. A licence must be active on the payment day. The linked generation or storage may precede settlement.
 * A bill names the first day of its month. Price and charge use the same money unit. A charge is excessive only if it exceeds the exact amount by a whole unit.
 * Power is in kilowatts. Market volumes are for the date examined. `חסר_נתון_נתח`, `חסר_נתון_תקרה`, `חסר_תעריף_לתשלום` and `חסר_הספק_המיתקן` report missing measurements.
 * Hours of an urgent entry are counted from one origin. A limit on its length is recorded as a stop order.
@@ -38,6 +39,7 @@ Untested: partial combinations of transmission and supply licences, an approved 
 * **3, §49A(b)–(c).** Record actual work under the urgent power by entry and hour. `urgent` separates the original entry from work after 96 hours or a stop order. Later approval works only from its hour. Conditions on continuation other than time limits remain external.
 * **4, §22(c), (e).** `observer` bars a third full consecutive term, with a control for an early departure. Continuity uses exact three-year anniversaries. Shortened terms followed by immediate reappointment and leap-day adjustments remain unresolved.
 * **7, §64(1).** The receiving title applies the special fitness tests for Authority representatives and the chair. See `tests/il2000291/electricity.facts` for the 24-year-old nominee and the five-year experience threshold.
+* **§§2, 17(c)–(c1), 52(a).** [Tariffs](tariffs.facts) compares payments on the same day to a licensee and an unrelated cleaner. The missing-tariff warning now applies only to the covered payment. Incoming payments require a consumer or licensee. [Payment purpose](tariff-purpose.facts) ties exempt activity to the payee, distinguishes payments to a consumer for generation or demand management, and tests which supplier collects. Only collection feeds this offence. [Supplier](supplier.facts) records both consumers explicitly.
 
 ## Questions for review
 
@@ -46,3 +48,4 @@ Untested: partial combinations of transmission and supply licences, an approved 
 3. **§6A.** Does the bar on generation bind the electricity company while it holds the old unified licence, or only after separate licences under §4(b1)(2)? The draft applies it at once, since §60A(f) grants permissions despite §6A (`transition`).
 4. **§3(b)(1)(a) and (g).** A small producer sells to a neighbour under the Authority's rules. Paragraph (g) exempts the supply, but paragraph (a) keeps the generation exemption only for sales under (c) or (d). The draft requires a generation licence (`exemptions` shows the sale without any rules).
 5. **§25(a).** Three members serve and two seats are vacant. Do two members present form a quorum? The draft counts a majority of serving members because of §26. Counting five seats would require three (`meetings`).
+6. **§§2 and 17(c1).** The tariff definition expressly includes exempt generators and storage operators, while §17(c1) names licensees and consumers. The model includes payments linked to the exempt activity. It keeps the state-tender exception for all outgoing payments. Whether this exception reaches the separate consumer clause, or an intermediary has independent duties when collecting for a licensee, remains open.
