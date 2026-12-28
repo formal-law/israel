@@ -20,6 +20,12 @@ At 1a55bdb5 the refrigerator safety example helped separate the two recipients o
 
 [Age and support](measurements.facts) uses one age per person and proceeding at the decision stage. Keep the §4 difference for each applicant and child separate from the §6 months of support since notice in that proceeding. Reassess at a later stage with a fresh observation. A §25 departure is separate from meeting the ordinary period. [Unknown ages](unmeasured.facts) leave both age thresholds open, with adulthood implying age nine or above. The age at publication is still a separate observation.
 
+### Measuring periods
+
+* In [§13(a)(4)–(6)](spells.facts) supply each continuous period in months for the person tested as a parent and the child. Separate spells of missed contact, neglected duties or placement outside the home never add up. Record a period only with the accompanying statutory circumstances, including the required lack of justification. Each of the two lists is complete for the pair at the assessment. Equal lengths in one list need only one row. A new assessment needs a fresh snapshot.
+* In [§28ז(a)](residence.facts) enter one pair of month counts per applicant and application, first over five years and then over eighteen months. Either 36 in the first window or 12 in the second suffices. In [§28לט(a)(3)](placement.facts) the observation is years in this applicant’s home in Israel before commencement, once per applicant and child. Exactly five years falls short. The years and months have separate numeric domains.
+* If there is no complete measurement, omit that list or observation and give the corresponding threshold finding if known. For example, if a stay exceeded five years by a month, record that it exceeded the threshold without rounding to five years. Missing findings [stay open](unmeasured.facts) even with no numeric observations. An explicit negative finding excludes a ground without enumerating possible lengths.
+
 ## Questions for review
 
 **§34(b2) and amendment 11.** A chief worker finds an entry on 11 July 2023 and has yet to tell the Attorney General by 12 July. [Register](register.facts) preserves the triggered duties across expiry and ends the relative-notice power. An immediate end to all duties or a saved pending inquiry would change the result. Authority on temporary enactments and pending requests could inform other laws as well.

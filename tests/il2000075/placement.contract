@@ -1,0 +1,4 @@
+define case1()
+  under "Six months of support for another child do not extend a five-year stay" if תקופת_מבחן(@דן,@שי,@אחר)
+define case2()
+  under "Six months of support for another child do not extend a five-year stay (2)" if not (חריג_ישן_ללא_תסקיר(@גל,@טל,@תיק))
