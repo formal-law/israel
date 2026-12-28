@@ -18,6 +18,14 @@ Author checks only. No lawyer reviewed this. The refrigerator safety example at 
 - §§26–29 separate exposure to imprisonment or fines, confiscation after conviction or in the specified exceptional cases, officer defences and composition bounds with consent and any required discontinuance. §§30–31 distinguish delegation excluding §15(b) and implementation including licensing fees. No currency conversion, aggregate penalties, or delegated regulations are calculated.
 - The 2023 amendment §17 changes the §1 definitions and §§25C–25E on 1 January 2025. Dates are YYYYMMDD and ordered events append a two-digit within-day rank. Closed logs include the events relevant to each inquiry. The receipt day is day zero. transition.facts keeps unchanged service and payment rules across the boundary. New relief events, including decisions in pending proceedings under §117(c), use actual paid amounts with shekel interest from payment to refund. Earlier wording is represented by the old interest category only. Pre-existing refunds still outstanding at commencement, capitalization under §117(b)(1) and post-judgment interest calculations are outside this model.
 
+## Marked fuel sales under §25A(a)
+
+Use one applicable Penal Law §61(a)(3) rate per record. Supply it in `קנס_שלוש` and the total excise saved in `נחסך` for each seller and sale. Separate records if rates differ. The draft does not select a rate date. These inputs record reported amounts. A second rate or a second total for the same seller and sale makes the record inadmissible. Both conflicts were checked separately.
+
+Omit an unknown amount. An open candidate supplies a missing value only when it is unique in that alternative. If no savings amount is available, the comparison with the fine stays open even without a small amount in the roster. For a proposed sanction above the fine, include its one-third savings candidate when testing the tripling branch. Leave the candidate and comparison inputs open for missing evidence. Negative rows on the two reported inputs alone no longer rule out possible values when the total is unknown.
+
+With 100 saved and a fine of 400, adding 2 to [procedure.facts](procedure.facts) used to admit a second fine and reopen 300. [Sale amounts](sale-amount.facts) checks 400 against 300 and another sale's 600. With other grounds excluded, issuing a demand for 300 leaves the 400 demand available. A valid demand received remains a separate input for payment. [Missing rate](sale-rate.facts) and the unmeasured sale check uncertainty and the lower bound from each known amount.
+
 ## Officers under §28
 
 Supply the body's offence for each act. For that offence, record whether the person qualifies as the body's manager, partner, bookkeeper or other responsible official. This working reading allows a change of office between acts. The text gives no express appointment cutoff, so the draft takes the finding for each act without computing it from dates.

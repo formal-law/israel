@@ -1,0 +1,8 @@
+define case1()
+  under "Unknown fine with measured savings" if across some record (עיצום_מכירה(@ראובן,@מכירה,@400)) and across some record (not (עיצום_מכירה(@ראובן,@מכירה,@400)))
+define case2()
+  under "Unknown fine with measured savings (2)" if across some record (עיצום_מכירה(@ראובן,@מכירה,@300)) and across some record (not (עיצום_מכירה(@ראובן,@מכירה,@300)))
+define case3()
+  under "Unknown fine with measured savings (3)" if not (עיצום_מכירה(@ראובן,@מכירה,@100))
+define case4()
+  under "Unknown fine with measured savings (4)" if not (עיצום_מכירה(@ראובן,@מכירה,@400) and עיצום_מכירה(@ראובן,@מכירה,@300))
