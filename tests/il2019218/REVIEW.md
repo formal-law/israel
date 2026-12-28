@@ -13,11 +13,13 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 * Record every price order with its day, coverage, maximum price and basket items. Record every request for a camp and every alternative given.
 * A violation has one violator, one provision and one day. Record continuing days as one number.
 * Committee members vote only at meetings they attended.
+* Record every appointment, departure, inspector authorization and cancellation with its date. Inspector qualifications and the scope of powers have no dates, so a single record assumes they stay the same across terms.
 
 ## Reading by section
 
 * **1.** A body counts as public when a local authority holds at least half of the capital, votes or appointments. Control, state support and public buildings are classifications to be supplied.
 * **2–4.** Three of the four members form a quorum and a decision. The interior ministry must be among the supporters. A demand binds a public body until it answers.
+* **2, 9.** In `reappointment`, the Finance member and the inspector both lose their status on 1 February. They regain it on 1 March through separate fresh grants. A departure or cancellation takes effect on its date, even if a grant falls on that date. A fresh authorization leaves an inspector’s status open if training remains unknown.
 * **5.** The governing order is the last one made by 1 February. An order made later in February waits for the next year.
 * **6–7.** The exception for a special camp needs a regular camp that was actually offered, and every requester must have received one in the zone of residence. The other ministry's exception removes only the basket duty, and one ministry must meet all three conditions.
 * **9–12.** Powers depend on the day of action, a badge, a certificate and the scope of the appointment. Homes require a court order.

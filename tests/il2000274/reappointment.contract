@@ -1,0 +1,8 @@
+define case1()
+  under "A serving director appoints the same senior employee again after the first appointment ends" if חבר_הוועדה_המקצועית(@עדי,@מנכל_התחבורה,@20060915) and not חבר_הוועדה_המקצועית(@רון,@מנכל_התחבורה,@20060915)
+define case2()
+  under "A serving director appoints the same senior employee again after the first appointment ends (2)" if חבר_הוועדה_המקצועית(@רון,@מנכל_התחבורה,@20061115) and not חבר_הוועדה_המקצועית(@עדי,@מנכל_התחבורה,@20061115)
+define case3()
+  under "A serving director appoints the same senior employee again after the first appointment ends (3)" if חבר_הוועדה_המקצועית(@עדי,@מנכל_התחבורה,@20061215)
+define case4()
+  under "A serving director appoints the same senior employee again after the first appointment ends (4)" if not (חבר_הוועדה_המקצועית(@רון,@מנכל_התחבורה,@20061215))

@@ -1,6 +1,6 @@
 {
   "book": "../../../lawbook-israel/חוק-שירות-הקבע-בצבא-הגנה-לישראל-גמלאות-נוסח-משולב/rules.law",
-  "rules": "170a8920b9e036baf3d93b8e76699c4113bc1eea8c6d4ca514ee540d0241e84e",
+  "rules": "4778e44ae21ba1d12c26349c2b6ce8a60a3af88a55b359fc5b9195e74bd1a905",
   "spec": "89923f5e4f879d0dd94384a827c8614de8dc84878969fce7b9f859d6bd4cfe67",
   "files": {
     "base-deps.law": "b527f903d5ec856f7099afe6634c92388035ebecf43e24c2ecf391f05b9f7261",
@@ -81,7 +81,7 @@
     "claims-deps.law": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "claims.cases.law": "8f10f53319894f62bcf10cf540c992e5aa43e70f61384fffd8edfc60faf5db54",
     "claims.contract": "e8f0897840466cb0ac9b4506cfa4f43ea3cb8a2fe183b8d8fb093838f9fc09fb",
-    "claims.law": "b9d1bf03b5dd16a4597340c55a0430f261114a2914e863791fbd4abf24acc4b8",
+    "claims.law": "0f1dee3d6b9938ea6fbef3d365ed8714114e0e0fa51fa1026e93037307418611",
     "court-deps.law": "f124ae80924a6c0d8b8b6a9d361dde0e5e4f3a2139ceb403f3aadc2254bc02ac",
     "court.cases.law": "2dad3da04edd4b276f6f92eb1b50c8930990c3a620d4bb02275871002a7a9b29",
     "court.contract": "4a217b78d83998f0f3d6adde0026955e66afcd59c4ad6b4b55f39b2fb65c9ae2",
@@ -93,7 +93,7 @@
     "pay-deps.law": "4cdf987f3ef19bcdfaef586d5b8b3285ee5a246c6aebbea94e4bf859c644bbce",
     "pay.cases.law": "7c8fa88f036ab6a936d29e7531ebeb5a0e777a9417116d3a5c16eb4b5ae11dec",
     "pay.contract": "abe65bd4a3688aa86ef10624733fcb0a3b1d71879e63a34f9dd0dac00373aa7a",
-    "pay.law": "3e69c307a4e86b386bdb6d56ce92930d3a139f646066b4ea70036698d3be2bd1",
+    "pay.law": "dbf52c5988773c4f5bc19b0d3ab8bb0e5fc8e75439a43f5b3693e51e6e2c12a0",
     "third-deps.law": "23e13500127d2892bbca5c0fb4f90d2e7e44f59f27e9bdc3308cfb8364081792",
     "third.cases.law": "ea432d005b249a8b3cb4d3a22cc888a92d6d62764b3b761763e821c68030af90",
     "third.contract": "abca3a97060638e8ee6461969364489358fc7d8d8fea5223baf3067865dc67f5",

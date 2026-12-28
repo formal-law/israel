@@ -13,6 +13,7 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 
 - One company name stands for one winding up. Two proceedings against one company need two records.
 - Every question about a state has a day. The answer uses only what had happened by that day. An order reaches back to the start of the winding up, but is unknown before it is given.
+- Record each period as a creditor, member or officer of the same company. Give the office held for each appointment and departure. Record a creditor's departure only when the person ceases to be a creditor altogether. The dates describe changes of status and cannot distinguish concurrent debts or appointments of the same kind. An end takes effect on its date, even if a start is recorded that day. A later start counts again.
 - Closed inputs are registers, dates, filings, votes and amounts. Whatever is not listed did not happen. Open inputs are findings: good faith, intent, insolvency, justice, a proper reason. An unrecorded finding leaves the answer open.
 - The day of a meeting, its notice, and the votes for and against are supplied. The rules compute the majority. Abstentions are not votes.
 - An act that a period measures is its own event. Record the dates on which it was done, not whether it was late.
@@ -37,6 +38,10 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 - Second schedule, regulations 23–29, 51, 58 and 91: they apply only to a company that a record marks as still governed by them.
 
 What each court may do in its discretion is stated as a power with its preconditions. The rules do not predict the decision. Contents of forms, fees and procedural regulations stay outside.
+
+## Returning to the same company
+
+Under §173(a), `debent-returning` assumes inspection during permitted hours. Dana lends again after repayment and Ron rejoins after leaving. Each can inspect copies of charge documents on 10 January and 13 March. Neither has that right on 14 February. Under §§1 and 173(b), Galit serves as a director in January, leaves in February and returns in March. Her personal refusal in March to let Yael, a continuing creditor, inspect those copies now attracts the fine. Previously all three March answers were negative because the February departures still counted against the new periods.
 
 ## Transition
 

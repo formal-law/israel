@@ -1,0 +1,6 @@
+define case1()
+  under "Noa and Gil remain on the committee while Dan, its sole soldier, leaves and is later reappointed" if הרכב_כשר(@ועדה_א,@20240315)
+define case2()
+  under "Noa and Gil remain on the committee while Dan, its sole soldier, leaves and is later reappointed (2)" if not (הרכב_כשר(@ועדה_א,@20240415))
+define case3()
+  under "Noa and Gil remain on the committee while Dan, its sole soldier, leaves and is later reappointed (3)" if הרכב_כשר(@ועדה_א,@20240515)

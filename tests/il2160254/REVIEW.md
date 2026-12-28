@@ -10,12 +10,14 @@ Hebrew text: [Wikisource 2934218](https://he.wikisource.org/w/index.php?oldid=29
 
 Days are `YYYYMMDD`. Members, founders, notices, changes, orders and punishable acts are closed registers. Record the particulars of each founding notice. A club is entered as such and needs no further test under §1. Which present body is “the authority” or “the government” is a matter for outside evidence.
 
+Record each committee entry and departure under the same person and committee. Service counts from the day of entry through the day before departure. A departure on the entry date ends service that day.
+
 ## Reading by section
 
 * **Scope.** Before 1 April 1981 the law covers every society. From then it covers a society founded and notified earlier, until registered as an amutah or struck off, and organisations of employees or employers founded before 1 April 1984. For political parties founded before 1 April 1983 an open finding asks whether §67(1) was still in force.
 * **§§2, 6.** No licence is needed. Founders owe a complete notice from the day of founding, and an incomplete one does not discharge it. “Immediately” is not turned into a number of days. Publication by one founder is enough. A change binds third parties only from its notice.
 * **§§3–4.** Each ground is an open finding for the society.
-* **§7.** The two-member minimum is applied to the central committee. The special register of changes in §6 can also be demanded.
+* **§7.** The two-member minimum is applied to the central committee. In `management.facts`, Dan stays throughout. Ruth leaves on 3 January and rejoins on 5 January. The committee falls short only on 3 and 4 January. Previously the first departure excluded Ruth even after she returned. The special register of changes in §6 can also be demanded.
 * **§8.** Capacity needs a complete notice and ends with a ban. The amount of 24 liras is nominal, and its present value is external.
 * **§§9–11.** The signatory must hold office and be named in the bylaws. Leaving takes effect once dues that fell due that year are paid. All three conditions are needed for sporting weapons.
 * **§§12–13.** Fines are stated as ranges in liras. Their conversion and the relation to modern penal law are external. Repetition is tested by the same section and person.

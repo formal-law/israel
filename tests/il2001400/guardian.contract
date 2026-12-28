@@ -1,0 +1,8 @@
+define case1()
+  under "Dan is entitled to payment. Or serves as his guardian twice with a gap." if אפוטרופסו(@דן,@אור,@20240315) and הגמלה_משולמת_לידי(@דן,@האפוטרופוס,@20240315)
+define case2()
+  under "Dan is entitled to payment. Or serves as his guardian twice with a gap. (2)" if not אפוטרופסו(@דן,@אור,@20240415) and הגמלה_משולמת_לידי(@דן,@הזכאי_עצמו,@20240415)
+define case3()
+  under "Dan is entitled to payment. Or serves as his guardian twice with a gap. (3)" if אפוטרופסו(@דן,@אור,@20240515) and הגמלה_משולמת_לידי(@דן,@האפוטרופוס,@20240515)
+define case4()
+  under "Dan is entitled to payment. Or serves as his guardian twice with a gap. (4)" if not (הגמלה_משולמת_לידי(@דן,@הזכאי_עצמו,@20240515))

@@ -15,6 +15,7 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 * Suspension or cancellation of an approval is recorded with its ground, the day set for cure, the cure and the hearing.
 * Annual numbers of referrals are supplied as totals. If no total exists, an open finding on exhaustion is used.
 * Months served are supplied for each placement. The servant's chosen hours and months are recorded once.
+* Record all staff appointments, departures and inspector authorizations. Inspector qualifications are undated.
 * An inspection is one act on one day. Record the four parts of identification.
 
 ## Reading by section
@@ -29,7 +30,8 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 * **§12.** Four acts follow completion and each stays due until done.
 * **§14.** An approval lasts at most five years. Whether its conditions were met when it was given is a separate finding. An approval given without them stands until removed under §17.
 * **§17.** Three grounds need a demand and a missed date, unless compliance is impossible.
-* **§§20–22.** A dwelling needs coordination or a court order. An officer's delay needs a ground that exists.
+* **§§19–20, 37(c).** Staff serve from appointment until the day before departure. In `rehire.facts` Noa returns on December 1. The draft requires fresh ministerial authorization to inspect, given December 10. The text leaves renewal open.
+* **§§21–22.** A dwelling needs coordination or a court order. An officer's delay needs a ground that exists.
 * **§23.** Reasons must be sent at least seven days before the hearing.
 * **§§36–37.** The law applies through 31 August 2026. After that it applies to a person who started before that day, until service ends. The transition track covers starts through 30 June 2014.
 

@@ -11,6 +11,7 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 * Dates are `YYYYMMDD`. One activity is one holding or one study, by one person in one place. An approval belongs to that activity.
 * Record the agent of the schedule that a material is or contains. Names follow the printed spelling, including its misprints.
 * Record members of an internal committee and of the council individually. The external committee is tested by the places its members hold on the council.
+* Record each ministerial suspension of a council member and the first day it no longer applies. The dates distinguish successive periods. They cannot distinguish overlapping orders or a restart on the day a suspension ends.
 * Danger, purpose and professional suitability are findings to be supplied. Missing findings stay open.
 * An affidavit, a report or a hearing that is not recorded did not take place.
 
@@ -21,6 +22,7 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 * **3.** Research whose only purpose is harm is forbidden for every agent. Dangerous findings in an unlisted agent stop the study until approval or interim guidance.
 * **4.** Recognition ends only after grounds, consultation and a hearing.
 * **6–11.** The council has fifteen places. A term lasts four years and may be renewed once. A quorum is more than half of the members in office.
+* **7(b)–(c).** A suspension lasts until final judgment in that case. In `suspensions`, Gad returns to his seat in April after a final acquittal. A fresh ministerial order on a different indictment suspends him again in July within the same term.
 * **16–17.** The committee reports in three days. The director may suspend in 14 days, then decides in 21 days, and decides an objection in 30.
 * **18–20.** Homes need a warrant. Seizure needs a hearing or urgency.
 * **21–23.** An officer is presumed in breach unless shown to have done everything possible.

@@ -39,6 +39,13 @@ The law is cut into 24 parts, each with a record in `il2001400.units/`. The othe
 
 Amounts have been checked only against the author's own examples.
 
+## Reappointment under sections 44 and 56
+
+Record each appointment and each end of service with its date. Keep the same people and committee across successive terms. An end takes effect on its date and closes any appointment through that day. Use distinct dates when the order of events matters.
+
+* In [guardian.facts](guardian.facts), Dan receives payment directly between Or's two terms as guardian. The second appointment directs payment back to Or. The Commissioner has not taken over the benefit.
+* In [panel.facts](panel.facts), the appeals committee has only two members after its sole soldier leaves. His fresh appointment restores the three members required by section 44(b).
+
 ## Questions for review
 
 1. **10(a)(5).** A soldier is dismissed for a disability below 35%. Does "dismissed for another reason" include that dismissal? The draft says no, because disability is a listed reason. See `disability.facts`.

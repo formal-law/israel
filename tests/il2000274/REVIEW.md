@@ -27,6 +27,8 @@ rescue examples at `1a55bdb5` through the author brief.
   (`חיווה_דעה_או_נועץ`) name the office, the document and the day. Enter an act of an office only if the person held it that day.
 * The consumer commissioner, both authorities' accountants, council members and representatives are recorded personally
   with start and end. Whoever leaves on a day no longer holds office on that day.
+  Record each fresh appointment or authorization with its own date. An end or revocation takes effect that day.
+  The register cannot order a grant and a revocation within one day. The draft gives the end priority.
 * Acts, dates, registers and measurements are closed: what is not recorded did not happen. Evaluations are open.
   Aircraft weight and study hours have an open finding used only when nothing was measured.
 * For §39(33), identify each injection licence by document version. List the monitoring results it requires, distinguishing
@@ -56,6 +58,12 @@ rescue examples at `1a55bdb5` through the author brief.
   Regulation tariffs of 2000 are external. §19 increases are given in hundredths of a percent.
 * **20–23.** Regional councils fall outside §9ב because its definition names only municipalities and local councils.
 * **24–30.** A representative on the professional committee keeps the seat when the appointing director is replaced.
+  Under §24(5), Ron appoints Adi, the appointment ends, then Ron appoints Adi again. The seat belongs to Adi in
+  September, Ron in November and Adi in December ([reappointment.facts](reappointment.facts)). The appointer is
+  recorded by representative without a date, so the example keeps the same director throughout.
+  Under §25(6), Tom can demand documents again after Ruth restores his authority. His November demand during
+  the gap still fails in December. The December demand binds Hanan for the receipt. Whether he must also deliver
+  the diary depends on its relevance to the violation ([reauthorization.facts](reauthorization.facts)).
 * **31–33.** 180 hours equal 8,640 net minutes, since an hour in the quota is at least 48 minutes. Genre is a recorded finding.
   The amounts allowed in a reduction permit are external.
 * **34–38.** An appeal stays with the committee competent on the filing day. New plan powers skip plans submitted and not approved

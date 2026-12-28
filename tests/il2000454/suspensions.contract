@@ -1,0 +1,8 @@
+define case1()
+  under "One four-year appointment with two ministerial suspensions on separate indictments" if not (חבר_מועצה_במקום(@גד,@משרד_הבריאות,@20170202))
+define case2()
+  under "One four-year appointment with two ministerial suspensions on separate indictments (2)" if חבר_מועצה_במקום(@גד,@משרד_הבריאות,@20170402)
+define case3()
+  under "One four-year appointment with two ministerial suspensions on separate indictments (3)" if not (חבר_מועצה_במקום(@גד,@משרד_הבריאות,@20170702))
+define case4()
+  under "One four-year appointment with two ministerial suspensions on separate indictments (4)" if מושעה(@גד,@20170702)
