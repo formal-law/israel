@@ -24,6 +24,40 @@ At 1a55bdb5 the refrigerator safety example helped separate the two recipients o
 
 [Age and support](measurements.facts) uses one age per person and proceeding at the decision stage. Keep the §4 difference for each applicant and child separate from the §6 months of support since notice in that proceeding. Reassess at a later stage with a fresh observation. A §25 departure is separate from meeting the ordinary period. [Unknown ages](unmeasured.facts) leave both age thresholds open, with adulthood implying age nine or above. The age at publication is still a separate observation.
 
+### Publication under §34(a)
+
+Each question concerns exposure to six months’ imprisonment for a particular act on one ground. All four grounds require unlawful publication without leave. Consent can defeat one ground while another still applies. The record supplies leave covering that act directly. A dated grant in the §34(b1) history alone does not settle its scope or whether it preceded the act.
+
+Replace `מאסר_שישה_לפרסום` with the questions supported by the source record. The existing publication inputs keep their order and defaults.
+
+| Paragraph | Question | Arguments |
+| --- | --- | --- |
+| (1) | `מאסר_שישה_לפרסום_פרטי_מאמץ_או_מאומץ` | adopter, adoptee, publication |
+| (2) | `מאסר_שישה_לפרסום_פרטי_הורה_ביולוגי` | biological parent, publication |
+| (3) | `מאסר_שישה_לפרסום_פרטי_מועמד_או_הורה_בהליך` | candidate or biological parent covered by the application, publication |
+| (4) | `מאסר_שישה_לפרסום_תוכן_מסמכי_משפט` | publication |
+
+Only (1) uses the former pair. For (2) and (3), check whom the second position identifies before dropping the first. In (2) key both identification and the combined adulthood and consent finding to the identified parent, since the exception requires that parent’s own consent. The adoptee’s adulthood and any additional required consents remain part of that finding. Check older entries against their source if they might name the child. Separate details involving different children of one parent when the findings differ. Supply the complete list for (3), as in [Tal’s case](il2000075.facts).
+
+For a named person’s exposure, change `לפרסום` to `למפרסם` in the question name and put the alleged publisher first. Supply `פרסם` for that person and publication. Its omission leaves participation open. Use separate acts for different occasions and whenever unlawfulness or judicial leave differs between publishers. Never infer a publisher from an old position for an adopter or a protected person.
+
+[Court papers](documents.facts) require no person in the question. Previously the combined question required two names and could return yes for either order solely because of the papers. In [one article](publication.facts), the papers engage (4), consent suffices for Tal under (1), and Shai’s refusal at nine brings (1) into play for Shai. Dan published it, Or only read it and Yael’s participation is unknown. A later publication about Tal depends on fresh consent. These are author checks of a model reading without legal review.
+
+### Disclosure under §34(b)
+
+Replace `מאסר_שישה_לגילוי` with the applicable questions below. Each starts with the discloser and ends with the communication. Supply unlawful disclosure for that actor, and judicial leave as of the act. Use one communication per recipient and scope of leave. For (1)–(3) give the relationship of that recipient to the discloser in `גילוי_לקרוב_משפחה_או_לידיד_קרוב`. Missing findings remain open.
+
+| Question | Person identified between those arguments | Who can use the family or close-friend exception |
+| --- | --- | --- |
+| `מאסר_שישה_לגילוי_פרטי_הורה_ביולוגי` | Biological parent | That parent or the adoptee born to that parent |
+| `מאסר_שישה_לגילוי_פרטי_מאומץ` | Adoptee named or identifiable as the biological parent’s child | That adoptee or their adopter |
+| `מאסר_שישה_לגילוי_פרטי_מועמד_או_הורה_בהליך` | Candidate or biological parent covered by an application | That subject or another listed party to the same application |
+| `מאסר_שישה_לגילוי_תוכן_מסמכי_משפט` | None | Nobody under (4) |
+
+Recheck the source for the former `מזהה_אדם_מוגן` and `גילוי_בידי_צד_מותר_לקרוב_או_ידיד` findings. Neither identifies the subject or establishes all the needed links. Give the actor’s role relative to that subject at the time, separately for each child or application if findings differ. In (3) supply identification in the disclosure itself. The closed list for publication under (a)(3) does not answer this question.
+
+In [one conversation](disclosure.facts), Or tells a close friend about Tal and Yael. Or adopted Tal, so (2) has an exception. Or is neither Yael nor her adoptee, so (1) still applies. The former single flag gave one answer for both. This reading applies the recipient limit to both speakers in (1), as in (2). Reading the comma in (1) to exempt the adoptee regardless of recipient would also protect Tal’s letter to a stranger. In (3) this reading allows Yael to identify another listed party to the same application to her family. A self-identification-only reading would exclude that exception. Both points need legal review.
+
 ### Measuring periods
 
 * In [§13(a)(4)–(6)](spells.facts) supply each continuous period in months for the person tested as a parent and the child. Separate spells of missed contact, neglected duties or placement outside the home never add up. Record a period only with the accompanying statutory circumstances, including the required lack of justification. Each of the two lists is complete for the pair at the assessment. Equal lengths in one list need only one row. A new assessment needs a fresh snapshot.
