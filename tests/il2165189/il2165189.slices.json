@@ -1,6 +1,6 @@
 {
   "book": "../../../lawbook-israel/חוק-רכבת-תחתית-מטרו/rules.law",
-  "rules": "2221ec2f6d7a5fcc84b228c40bae6e6742fcc6f15f350b20e5f07a79a98e3523",
+  "rules": "ba3f600c731fdcf4182a97932c7d49bb3c328dce06a1de09dac67a0a7b9a1c6f",
   "spec": "53fb92700751e5eebf18ecea5607472790b7aeb473abf43ba23b110b759154ff",
   "files": {
     "auth.cases.law": "f68a50d77af6e505b188fcebc4550fc2b046a8da1def6b3bab8e93e1a5dbbb22",
@@ -14,7 +14,7 @@
     "cal.law": "d5654e136916e413ba26edc64fadb992bb82cade6987b4c0a77c4242d7a44473",
     "council.cases.law": "e5a4c0a75d67889e39bc3b677428cd5da73f86588dc67a44802bd3befe632a2c",
     "council.contract": "9e01a12fab7fe573e66bcf358760068eece2adb97b6bd73254234183636977bd",
-    "council.law": "86ddfaecfc5ef5b3f9f3b78eec363223b4e94d7dc825886663a95ab933ca289c",
+    "council.law": "d5cacd391bd6a9177d4c99a933121ca5d61eb9a15519b5b1d18719d8eac43a9d",
     "budget.cases.law": "d32f5a262f23c9bf34e6c4ec9f8fc332a2f21525633406199cc9e920014c5c0d",
     "budget.contract": "e7839323ae78b2f8ae2452c76f9df1ae6364ab5d98eba18fb47a4482800ac1ed",
     "budget.law": "ac32a69d0308e51008bf54f2f0bf55765b8812b5b78f91998b784212ecbc2bf1",

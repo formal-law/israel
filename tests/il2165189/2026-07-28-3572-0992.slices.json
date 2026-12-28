@@ -1,6 +1,6 @@
 {
   "book": "../../publications/2026-07-28-3572-0992/files/חוק-רכבת-תחתית-מטרו/rules.law",
-  "rules": "2221ec2f6d7a5fcc84b228c40bae6e6742fcc6f15f350b20e5f07a79a98e3523",
+  "rules": "ba3f600c731fdcf4182a97932c7d49bb3c328dce06a1de09dac67a0a7b9a1c6f",
   "spec": "53fb92700751e5eebf18ecea5607472790b7aeb473abf43ba23b110b759154ff",
   "files": {
     "auth.cases.law": "f68a50d77af6e505b188fcebc4550fc2b046a8da1def6b3bab8e93e1a5dbbb22",
@@ -32,7 +32,7 @@
     "coord.law": "c4954a3912be51825e34604bd9340cfeaeed891e110383c2d1825d155fd9b6e4",
     "council.cases.law": "e5a4c0a75d67889e39bc3b677428cd5da73f86588dc67a44802bd3befe632a2c",
     "council.contract": "9e01a12fab7fe573e66bcf358760068eece2adb97b6bd73254234183636977bd",
-    "council.law": "86ddfaecfc5ef5b3f9f3b78eec363223b4e94d7dc825886663a95ab933ca289c",
+    "council.law": "d5cacd391bd6a9177d4c99a933121ca5d61eb9a15519b5b1d18719d8eac43a9d",
     "dev-deps.law": "f9b6a0f0ca60ef8c294a718a535a3b67a29803cadc907848545668d47bb12aee",
     "dev.cases.law": "31d95fbad006192f1d503fcf146d847f6be8cb02fdad1e6400722a72c8f0400c",
     "dev.contract": "45c0e54d9a29a5185b9b1cb7790293c0fb98d1f6fd533ed34cd2ff2de03ad826",
