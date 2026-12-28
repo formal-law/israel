@@ -18,6 +18,12 @@ For §4 distinguish the 1992 agreement from BEG. Evidence.facts retains the earl
 
 For §§4–6 enter the first of each benefit month and include 1 April 2008. Moments are YYYYMMDD with two order digits. Give the filing year and one filing and determination per application. Treat filings, determinations, transfers and settlement entries as complete. A missing waiver leaves completeness open. The authority's duty follows receipt. The substantive tests are retrospective and use the recorded decision and any adverse finding for the assessment. Arrears.facts separately tracks when a decision actually supports payment of a pre-April pension. Recorded special reasons let a 2009 filing qualify for that branch only. A matching interim payment excludes a second payment. The new 2008 grant displaces the old grant, falls due 1 April and includes no convalescence. Transition.facts checks recognition without refiling and the distinct start years and months. Duties.facts follows pending referrals, reporting and housing rules. Subsequent changes on appeal and individual enforcement of the recurring reporting timetable are outside this pass.
 
+## The shared receiver under §4, incorporated §3(b)(4)
+
+[Couple status](couple.facts) has one answer for the pair each month, in either order. The former open input let a reversed entry leave the other spouse's exemption undecided. In [transition.facts](transition.facts) Dan supplies the personal entitlement. Gal shares the exemption only at their common dwelling with the receiver. The finding gives Gal no independent entitlement.
+
+The former input name now asks the joint question. Migrate each yes to a positive report and each no to a negative report, keeping both people and the month. Enter **yes** on the corresponding closed list in either order. Opposite reports for the same pair and month conflict. Omit both for uncertainty. The helper for one order answers only within the coverage of a report in that order. If both orders lack a report the joint test uses the same two unresolved answers whichever person comes first.
+
 ## Questions for review
 
 Does §6(c) by itself give a survivor recognized only under decision 2898 arrears for October 2007? The draft starts that presumption in April. Section 5(c)(1) names prior recognition under §5(b)(2) or an approved application. A further bridge would affect unpaid months. Does printed §5(c)(3) mean §5א(b) as the parallel list and §5(b)(3) suggest? That reading gives the special route the fee exemption and grant from January 2008.

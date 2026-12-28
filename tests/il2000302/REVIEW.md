@@ -14,6 +14,14 @@ First approximation with author checks only. No lawyer has reviewed it. At `1a55
 
 YYYYMMDD is a calendar date. YYYYMMDDnn adds sequence within the day. Supply final inclusive dates, including the calendar anniversary, any leap-day adjustment, the extended deadline and the seventh workday, independently of that sequence. Other clocks use completed months and days, with the trigger day zero. Closed lists require complete events. Open evidence may be unresolved. Use separate snapshots for changes in ownership, status and proof.
 
+## Spouses in §§14–15 and 41A2
+
+Section 14(a)(1) names wife or husband. Section 41A2(b) protects a worker dismissed because of a spouse's reserve service. Both use the same spouse finding for two distinct people in one assessment. The record supplies this status. It does not determine which relationships qualify or when a relationship began or ended. Use separate snapshots if the status differs.
+
+Keep asking `בן_זוג` in either order. Replace a positive input with `כן נמצא_שהם_בני_זוג` and a negative input with `כן נמצא_שאינם_בני_זוג`, followed by the pair in parentheses. One entry covers both orders. Opposite findings for the same pair are inconsistent. If unresolved, omit both entries. The helper for one order has coverage only if the record supplies a finding in that order. With no report the joint test reads both unresolved answers, giving the same result in both orders in each possible world.
+
+In [pair.facts](pair.facts) Dana seeks employment on the strength of Ron's service. Her own dismissal by another employer concerns Ron's reserve service. Both routes work with one spouse entry. Reversing the worker and service member in the questions changes the answers. [findings.facts](findings.facts) separates negative from missing evidence and checks the independent routes for a dependent stepchild and for co-parents. Parentage, support, residence with a child, service and written notice retain their own directions.
+
 ## Questions for review
 
 - Amendment 19 §15. A foster parent on indefinite leave since January reports a spouse's emergency service on 29 April. Amendment 265 expressly adds the new group to §15(a). The draft carries the linked deeming and foster provisions of §15(b)–(c) with it. A narrow reading could exclude the foster parent or the deemed violation. Late filing closes the outstanding task but preserves failure to apply on time. The effect of a notice already given before revival remains outside this calculation.

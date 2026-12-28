@@ -18,7 +18,7 @@
 סוג תאריך = 20260428, 20260529, 20260101, 20260528, 20260510
 
 # Existing leave and a qualifying foster child. Two applications on either side of the seventh workday
-כן בן_זוג(רון,דנה)
+כן נמצא_שהם_בני_זוג(רון,דנה)
 לא ילד_עמו(דנה,טל)
 כן אומן_באישור_מגורים(דנה,טל)
 כן גיל(טל,13)

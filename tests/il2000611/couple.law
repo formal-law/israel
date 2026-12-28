@@ -1,0 +1,34 @@
+# Written by tools/cases.py from couple.facts. Change that file.
+סוג אדם = דן, גל
+סוג בקשה = אין
+סוג גיל = 0
+סוג דוח = אין
+סוג דירה = אין
+סוג הליך = אין
+סוג חודשים = 0
+סוג ימים = 0
+סוג כסף = 0
+סוג מדד = 0
+סוג מחנה = אין
+סוג פעולה = אין
+סוג צו = אין
+סוג רגע = 0
+סוג רשות = אין
+סוג שיעור = 0
+סוג שנה = 0
+סוג תאריך = 20240101
+סוג תקופה = 20080401, 20080501, 20080601, 20080701, 20080801
+
+# Dan is named first in April and Gal is named first in May
+כן נמסר_שהם_בני_זוג(דן,גל,20080401)
+כן נמסר_שהם_בני_זוג(גל,דן,20080501)
+
+# The couple finding does not confer personal eligibility
+לא אזרח(גל,20080401)
+לא הוכר_לפי_2898(גל)
+
+# A negative finding in either order settles just that month
+כן נמסר_שאינם_בני_זוג(דן,גל,20080601)
+כן נמסר_שאינם_בני_זוג(גל,דן,20080701)
+
+# August has one unresolved answer whichever person is asked about
