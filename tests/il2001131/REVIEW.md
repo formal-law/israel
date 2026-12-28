@@ -13,6 +13,12 @@ First approximation with author checks only. No lawyer has reviewed it. At `1a55
 - §§6(d)–(e), 14. Substituted §3(a)(4) gives public-body officers detention powers under §6. In [Officer](officer.facts), the safeguards apply to Gad and Tal until police arrive, although only Tal also qualifies as a general guard. Dan refuses detention by Gad alone. Only Gad gains §6(e) authority on that refusal.
 - §§5(b), 14. Keep the general search refusal and add whether it concerned a body search, with the same person, officer and place. Leave that finding open if the scope is unknown. Dan refuses a body search by Gad and only a vehicle search by Tal. Both have body search authority and weapons suspicion. Only Gad may proceed with a body search despite refusal.
 
+## Contact searches under §§3(c)(1) and 14
+
+For the same-sex condition, record a positive finding with `נמצא_שהם_מאותו_מין` or an adverse finding with `נמצא_שאינם_מאותו_מין`. Enter either as a positive row in its own register, once per pair in either order. These replace yes and no entries on `אותו_מין`, which is now a conclusion. Omit both findings when the answer is unknown. The two orders then share the same uncertainty. Conflicting reports for a pair are inconsistent. The record describes one snapshot. Contact, suspicion and search authority still distinguish the searcher from the person searched.
+
+In [contact.facts](contact.facts), delaying the search carries no unreasonable risk. Gad can search Dan with contact and cannot search Ruth that way. The earlier rule left both questions open when the person searched came first in the finding. Tal's authority regarding Dan stays open. A separate example tests the exception when no same-sex searcher is available and delay creates unreasonable risk.
+
 ## Questions for review
 
 **§§5, 14.** Ruth is near the office. Gad may request identification but lacks grounds to search her. Substituted §3(a)(3) refers to §5 on refusal without repeating its legality condition. [Officer](officer.facts) records that reference on refusal of the search and denies §5(b) authority. Whether the reference itself requires a lawful demand remains open. It supplies no decision on the specific §5(a) measures available to the officer.

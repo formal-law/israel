@@ -33,6 +33,12 @@ Record proof of causation for each action, asset and loss. A missing finding rem
 
 In `burdens.facts`, §§38–40 ask whether the named defendant faces the burden in any such action. An owner and custodian can face different actions. In `inference.facts`, §41 also requires the named claimant. Lack of knowledge or lack of ability to know suffices for that element. A trustee can be the claimant without suffering personal loss. These checks concern the burden of proof alone.
 
+## Spouse findings under §§18, 41B and 78–79
+
+Keep asking `זוג` with two people and the incident. Replace a positive input with `כן נמצא_שהם_בני_זוג` and a negative one with `כן נמצא_שאינם_בני_זוג`, followed by the same arguments. One finding settles both orders for that incident. Opposite findings conflict even if the names are reversed. Omit both entries for an unresolved relationship. The two orders then share one answer in each possible world.
+
+In [spouses.facts](spouses.facts), Ran represents Dan’s estate. The earlier draft left Ran’s standing open when the spouse finding named Gal first. Either order now lets Ran sue for Gal. Neither Gal nor Nir, who represents another estate, can file for Gal the day after Dan dies. A negative finding in either order excludes Yael once the parent and child routes are ruled out. With no finding and those routes excluded, [spouse-unknown.facts](spouse-unknown.facts) leaves Ran’s standing for Gal open.
+
 ## National insurance deductions under §82
 
 Replace the combined insured-or-dependant finding with Part B coverage for the worker and, for a dependant’s claim, §22(b) dependency in claimant–worker order. Supply both findings for the loss in question. These are external findings. Section 78 kinship alone does not establish dependency. A worker can claim directly without a dependency finding.

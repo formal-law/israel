@@ -1,0 +1,4 @@
+define case1()
+  under "No spouse finding and no other family route for Gal" if across some record (תובע_לתלויים(@דן,@רן,@גל,@תאונה,@20240901)) and across some record (not (תובע_לתלויים(@דן,@רן,@גל,@תאונה,@20240901)))
+define case2()
+  under "No spouse finding and no other family route for Gal (2)" if (תובע_לתלויים(@דן,@רן,@גל,@תאונה,@20240901) and זוג(@גל,@דן,@תאונה)) or (not תובע_לתלויים(@דן,@רן,@גל,@תאונה,@20240901) and not זוג(@גל,@דן,@תאונה))
