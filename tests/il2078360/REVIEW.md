@@ -15,6 +15,7 @@ Earlier extracts checked: [3315](https://olaw.org.il/laws/law-3315.pdf) §3 p. 7
 * One punishment linked to several convictions counts in full for each. An order made on a conviction is linked to it and to its punishment. Record a fine as a separate punishment from a suspended term.
 * Schedule items are numbers: 513 is item 5(13) of schedule one, 604 is item 4 of schedule six.
 * A request has one applicant, one person and one legal route. Record the right it concerns, otherwise consent and notice are not required. Record a new start of an office, guardianship, power of attorney, helper or set of guidelines only after the previous one ended.
+* Give each disclosure its own identifier, sender, recipient, entry and day. For §39, record whether this disclosure of this entry serves the assigned task in `גילוי_לצורך_הסיוע`. Supply the disclosure, entry, principal and helper in that order even when the helper reports back. A missing finding stays open. Use separate identifiers for different purposes on the same day.
 * Record the postponement of commencement, and the last day set by regulations under 30(ג) for each unindicted file.
 
 ## Reading by section
@@ -29,6 +30,12 @@ Earlier extracts checked: [3315](https://olaw.org.il/laws/law-3315.pdf) §3 p. 7
 * **Left to external evidence**: content of regulations, police orders and other enactments, the biometric regime in 15(ו), definitions borrowed from other laws, rules on corporations, fees, the manner of viewing on a screen. 58(ב), a duty to submit first regulations, has no rule.
 * **45–56**: the amendments belong to the named titles.
 * The number audit lists schedule item codes, 8400 (84 months times 100) and nothing else.
+
+## Disclosure through a helper (§§4, 35, 39 and 42)
+
+In `helper.facts` Gadi receives Uri’s printout as his lawyer. The earlier rules let Gadi pass it to the commission once appointed as its helper. With evidence that this disclosure falls outside the task, the draft now prohibits it and retains the 12-month result for the stated facts. Gadi can still return it to Uri under §4(e).
+
+Section 39 addresses receipt on behalf of the principal. The draft assumes both directions of exchange are covered for the assigned work during an active appointment. Whether a return disclosure needs a separate ground remains open. The record supplies the connection to that work. Neither a general finding that assistance is essential nor a separate use of the same entry establishes it.
 
 ## Questions for review
 
