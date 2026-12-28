@@ -36,6 +36,14 @@ Amendment 9 was enacted on 29 December 2025 and published on 30 December 2025 wi
 - **§§29–32.** The full price is the sum of unavoidable components.
 - **§§33–48.** Silence turns the notice into a demand at the end of the hearing period. Partial reductions on appeal, interest amounts and rounding are external.
 
+## Waiting for details under §17(e)
+
+The text sets one 90-day period per application and excludes elapsed time waiting for necessary details. Section 21C(b2) applies the same rule to the covered pharmacy applications. The text is silent on concurrent demands. The draft accepts a record with more than one outstanding demand and counts each day of waiting once. It leaves the propriety of any further demand to the record.
+
+Give each application one filing date. Record each day on which the commissioner requested necessary details for that application in `נדרשו_פרטים`. In `התקבלו_הפרטים`, insert the request date between the application and the receipt date. Combine requests on the same day for one application and give the day the last required detail arrived. A joint reply completing requests from different days needs an entry for each request date. Leave out a receipt while details are missing. Mark a disputed receipt as variable.
+
+Waiting starts with the first outstanding demand and ends when all are answered. A same-day response adds zero days. Only the event and question dates are needed. In [the overlap record](decision-waits.facts), the requests of 11 and 16 January receive answers on 21 and 26 January. The wait lasts 15 days. From a 1 January filing, 16 April is counted day 90 and 17 April is day 91. The record also checks nested and separate waits, a joint reply, a request after the deadline and uncertain receipt. [The single wait](decision.facts) covers the original 30-day interruption.
+
 ## Questions for review
 
 1. **§55(c).** A retailer becomes large in 2025 and has never received a notice. Does it need approval for every further large shop? The draft says yes until a first notice, relying on the literal words. It may only cover the law's first months. Record: `demand`, opening פ5.
