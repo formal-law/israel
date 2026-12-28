@@ -18,8 +18,9 @@ and prefix every constant with @, including dates and amounts. Every משתנה 
 Here = אינו payer12 gives the opposite of the same finding. Use fresh keys for independent unknowns.
 All situations in a file share one world. Give people and things distinct names across situations.
 
-Add extra values with סוג KIND = NAME, NAME. With calendar.law the list of years is rebuilt
-from dates. To include a missing year, add a date in it, for example סוג תאריך = 20240101.
+Add extra values with סוג KIND = NAME, NAME. For roles, add values to their shared base type.
+With calendar.law the list of years is rebuilt from dates. To include a missing year,
+add a date in it, for example סוג תאריך = 20240101.
 Use # for comments. For tests of your own, use ## TITLE and ? yes: EXPR, ? no: EXPR or ? open: EXPR.
 
 To use only one chapter, start the file with # slice NAME.slices.json ASSEMBLY
@@ -96,13 +97,26 @@ def complete(rules, situations):
 
     fields = {name: [field.split(":")[-1].strip() for field in arguments_of(roles)]
               for name, roles in re.findall(r"^(?:נתון|הגדרה) ([^\s(]+)\(([^)]*)\)", rules, re.M)}
-    declared, numeric = (set(re.findall(rf"^{word} (\S+) =", rules, re.M)) for word in ("סוג", "יחידה"))
-    names = {kind: {} for roles in fields.values() for kind in roles}
+    declared, numeric = (set(re.findall(rf"^[ \t]*(?:{word})[ \t]+([^\s=#]+)[ \t]*=", rules, re.M))
+                         for word in ("סוג", "יחידה|נקודה"))
+    # Signatures keep their role types. Only roster membership uses the shared carrier.
+    carriers = {}
+    for role, base in re.findall(r"^[ \t]*תפקיד[ \t]+([^\s=#]+)[ \t]*=[ \t]*([^\s=#]+)", rules, re.M):
+        require(role not in carriers, f"Duplicate role type {role}")
+        require(role not in declared, f"Role {role} already has a domain")
+        carriers[role] = base
+    for role, base in carriers.items():
+        require(base not in carriers, f"Role {role} needs a base domain, got role {base}")
+    domains = {carriers.get(kind, kind) for roles in fields.values() for kind in roles}
+    names = {kind: {} for kind in domains.union(carriers.values())}
     for heading, facts, questions in situations:
         for more in [fact for fact in facts if fact.startswith("סוג ")]:
             kind, members = more[4:].split("=")
-            require(kind.strip() in names and kind.strip() not in declared, f"{heading}: the rules leave no names to add to {kind.strip()}")
-            names[kind.strip()].update(dict.fromkeys(word.strip() for word in members.split(",")))
+            kind = kind.strip()
+            if kind in carriers:
+                raise ValueError(f"{heading}: role {kind} shares the {carriers[kind]} roster")
+            require(kind in names and kind not in declared, f"{heading}: the rules leave no names to add to {kind}")
+            names[kind].update(dict.fromkeys(word.strip() for word in members.split(",")))
         for text in [fact for fact in facts if not fact.startswith(("#", "סוג "))] + [question[2] for question in questions]:
             for relation, arguments in re.findall(r"([^\s(),@]+)\(([^()]*)\)", text):
                 arguments = arguments_of(arguments)
@@ -111,7 +125,7 @@ def complete(rules, situations):
                 asked = text in [question[2] for question in questions]
                 for word, kind in zip(arguments, fields[relation]):
                     if not asked or word.startswith("@"):
-                        names[kind][word.lstrip("@")] = None
+                        names[carriers.get(kind, kind)][word.lstrip("@")] = None
     lines = []
     if DAY in names and not names[DAY]:
         names[DAY]["20240101"] = None
