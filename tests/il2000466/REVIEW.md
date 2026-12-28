@@ -16,6 +16,8 @@ Use YYYYMMDD and the calendar. Closed registers list every act, office, status, 
 
 Use whole metres or the threshold finding for fractional lengths. Supply gross tons, elapsed periods and proposed terms. Money uses integer units, interim pay half units. Split partially paid awards. Link slips to paydays, otherwise a slip covers the latest payment of one payer.
 
+Under §§3(a), 165, supply whether the appointment covers an exit order at issue time, in order of inspector, seafarer and proceeding. Record yes for general appointments and covered matters, no for exclusions. Omission leaves scope open. `il2000466.facts` now confirms Rivka's scope for Shai. In `appointments.facts` she handles books only. Previously both inspectors could order the same delay. Now only Ran can, and his scope differs across proceedings. The tribunal head acts separately under §164. Other inspector functions still assume coverage.
+
 ## Reading by section
 
 * §§1–35, 221–227. Supply the fishing order, permit conditions, delegation and fitness findings. Partial and defence exemptions require external checks. §224 is repealed.

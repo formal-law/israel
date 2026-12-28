@@ -12,6 +12,7 @@ Not traced here: the original publication of 31 December 1933 (page 476), the am
 
 * Days are `YYYYMMDD`. Give each tenant's first day of holding and working the farm.
 * A farm includes plots between which the owner moved the tenant. Each plot has its own name, linked by a transfer record.
+* Existing questions keep their arguments. For §15 supply `המשק_במחוזו_של_הממונה` (commissioner, farm, day). A missing district match stays open. For plots spanning districts supply the finding externally.
 * Notices, copies, council decisions, deposits and claims are closed records. Compensation is recorded for each head as deposited, not deposited, or decided as not due.
 * The true purpose of a notice, sufficient reasons, adequacy of land and direct loss are open.
 * Money has no currency. Only the setoff in §12 is calculated.
@@ -25,6 +26,7 @@ Not traced here: the original publication of 31 December 1933 (page 476), the am
 * §6: an eviction order needs the notice and deposits. For a tenant who paid, it also needs subsistence land.
 * §§10–11: claims within three months. Part A improvements need earlier written consent. Part B improvements need two months' notice.
 * §13: an increase starts a full year after the 1 October following the decision.
+* §15 applies the district definition in §2 to the farm requested back. In [territory.facts](territory.facts) two commissioners can each permit return of a different farm. The district test also applies when the minister designates commissioners after the transfer. The 1964 amendment assigns the power separately to an appointed ministry employee without specifying a district.
 * §18: five continuous years within the seven before the request.
 * Left outside: contents of council assessments, regulations and land registry procedure.
 
