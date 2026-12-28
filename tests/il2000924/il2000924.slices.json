@@ -1,6 +1,6 @@
 {
   "book": "../../../lawbook-israel/פקודת-הרוקחים-נוסח-חדש/rules.law",
-  "rules": "320e3e0b593fbbeb642234925f71850b6a6c66558f05f71f916b19dada15aeba",
+  "rules": "859019fd57314ac6f5b480211a74f8d2fac0f1ea965eaa6c306eba61469481e7",
   "spec": "cb07abd048aa90469912c88393ae399711ff2d5c57299c046f0c8ce882ca6782",
   "files": {
     "rx01.law": "7830644004a55a2717b607b17ad6a25c0d48bc7bf2108b54893cacb3b2ccdf93",
@@ -24,7 +24,7 @@
     "rx07.law": "dd0f0b988a3995060b7131532554896de383899ff1f8b0952e61a19bc96e69ab",
     "rx07.cases.law": "acfaf29bd184516fef4af6166cfd7d88bbc3efc801db612bfbb4955f1365e4ea",
     "rx07.contract": "5a34e3d0a55be87c7c52abb6796cd4f9a28e6eed9a05b5a5cb13ed97e8abd683",
-    "rx08.law": "706275e3ebe8fdeb46dffbb54a1e640d756ed606c18befd69655cc70875c720d",
+    "rx08.law": "5776c98447add9cf62e344f57ca0456ea916ce6dc5e2dcab6b3c5124dfb6f9f9",
     "rx08.cases.law": "a337fcfda8b67c745dd7787ed65e875c2b2c2ce0b20653c01bb7195bb5205729",
     "rx08.contract": "4f1af1dada7fd28c4a4ea5a15477fe7b9715dbacf943d72db0e25fbdf2c51126",
     "rx09.law": "5f9dcca56a8b086e71ef7deb256dbed8c2125fdee23e7b1ffd93f5e50ee8b148",
@@ -122,7 +122,7 @@
     "rx09m-deps.law": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "rx09m.cases.law": "423fc546d584e55c049977d196ff5568a78622f64603093071372daf79e57bba",
     "rx09m.contract": "e125fba12637217839e09bae6283adb9638eaf5647e4a237bd8872405cfb438d",
-    "rx09m.law": "f21f42f1c9fcfa80c49d27d1f7fe562712745aeed411b02232da0bd498c90384",
+    "rx09m.law": "1b83bc953ba85338da570de871848a8eabe99c587efc4f5bc935d1eee501dd4a",
     "rx10-deps.law": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "rx10co-deps.law": "a8cab22607ec0395df733ba1f83a5432aeee82c592fe9a23442a41ec814389e8",
     "rx10co.cases.law": "db6936c9132546c52b124831bd5ceaa80633d7b803887eb181100aeddf8d9898",
