@@ -20,8 +20,16 @@ def verify(manifest, contract, count):
     report = json.loads(run.stdout)
     require(report["format"] == "law.verify/1", "Unexpected verification format")
     result = run.returncode, report["status"]
-    if result == (1, "error") and report["failure"]["reason"] in ("invalid", "inconsistent"):
-        return None
+    if result == (1, "error"):
+        failure = report["failure"]
+        if failure["reason"] in ("invalid", "inconsistent"):
+            return None
+        if failure["reason"] == "limit":
+            resource = failure.get("resource")
+            requested, bound = failure.get("requested"), failure.get("bound")
+            if (isinstance(resource, str) and re.fullmatch("[a-z ]+", resource)
+                    and isinstance(requested, int) and isinstance(bound, int)):
+                raise ValueError(f"Engine limit for {resource} ({requested} requested, bound {bound}). No comparison.")
     require(result in ((0, "verified"), (2, "counterexample")), "Engine failed to complete verification")
     check, = report["contracts"]
     require(check["source"] == str(contract) and len(check["properties"]) == count > 0,

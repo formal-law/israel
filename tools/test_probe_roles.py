@@ -133,6 +133,22 @@ class Probe(unittest.TestCase):
         self.rules.write_text(self.rules.read_text().replace("פתוח", "סגור"))
         self.assertIn("No change", trial(15))
 
+    def test_extra_recipient_can_reopen_a_denial(self):
+        self.rules.write_text(RULES.replace("סגור", "פתוח"))
+        self.generate("## Everyone in this record was ruled out\nלא sent(A,Box,A)\nלא sent(A,Box,B)\n"
+                      "? no: some q:Recipient (sent(@A,@Box,q))\n? no: sent(@A,@Box,@B)\n")
+        originals = {p: p.read_bytes() for p in self.folder.iterdir()}
+        with redirect_stdout(StringIO()) as output:
+            probe_roster.main(["sample", "one.facts", "אדם", "נוסף"])
+        self.assertIn("case1 (question line 4)", output.getvalue())
+        self.assertNotIn("case2", output.getvalue())
+        self.assertEqual(originals, {p: p.read_bytes() for p in self.folder.iterdir()})
+        for invalid in ["A", "A, B", "C\nכן sent(A,Box,C)", "אין", "-1", 1]:
+            with self.assertRaises(ValueError):
+                probe_roster.extend((self.folder / "one.law").read_text(), "אדם", invalid)
+        with self.assertRaisesRegex(ValueError, "populated"):
+            probe_roster.extend("סוג אדם = אין\n", "אדם", "C")
+
     def test_negative_duplicate_variable_and_identical(self):
         groups = [dict(kind="input", name="sent", positions=[1, 3])]
         negative = "לא sent(A, Box, B) # keep this comment"
@@ -151,6 +167,14 @@ class Probe(unittest.TestCase):
             result = CompletedProcess([], code, json.dumps(data).encode(), b"failed at case1")
             with patch.object(probe_record.subprocess, "run", return_value=result), self.assertRaises(ValueError):
                 probe_record.verify("manifest", "contract", 1)
+
+    def test_limit_reports_why_the_comparison_did_not_finish(self):
+        data = dict(format="law.verify/1", status="error",
+                    failure=dict(reason="limit", resource="parameters", requested=21, bound=16))
+        result = CompletedProcess([], 1, json.dumps(data).encode(), b"")
+        with patch.object(probe_record.subprocess, "run", return_value=result), self.assertRaisesRegex(
+                ValueError, "parameters .*21 requested, bound 16.* No comparison"):
+            probe_record.verify("manifest", "contract", 1)
 
 
 if __name__ == "__main__":
