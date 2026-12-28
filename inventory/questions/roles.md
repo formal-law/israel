@@ -180,6 +180,11 @@ the ten inputs with at least seven distinct calling definitions in a
 separate sample. The study traces one role across the whole definition,
 including alternatives in which the person acts in another capacity.
 
+[Comparing declarations with their callers](positions.md) shows why
+the same name can appear in every call and still overstate the input.
+For [three and four people](several-people.md), the order can change
+again when someone receives a report and forwards it.
+
 ## When a name cannot repair the rule
 
 [Contrasting records and changes to outcomes](scope.md) show what

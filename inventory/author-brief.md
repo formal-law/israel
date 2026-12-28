@@ -26,6 +26,9 @@ old structure cannot carry the distinction. Do not polish wording.
    A receipt goes back to the sender. Follow each binder through its own scope and try reversing the pair.
    Use distinct Hereby roles over one population when positions stay fixed across calls. Test constants
    in both orders even then. Leave symmetric positions neutral and record any unresolved direction.
+   Name the capacity supported by this fact. The recipient of a letter can be someone whose office
+   still needs checking. Where [three people](questions/several-people.md) appear together, exchange
+   two at a time. A person who failed to act may be a stranger. Check why the duty applies to them.
 2. **No time.** Date events. A state starts with an event and ends with another. Ask on a day and read only events
    up to that day. Later events must never change an earlier answer.
 3. **A duty that dies or never ends.** Fix the deadline from the original trigger. The duty exists before anyone
@@ -89,14 +92,17 @@ other title holds, and list both groups in `REVIEW.md`. No test shows such a los
 * `@קבוע` is a constant. Two names may be the same person: write `אינו א = ב`. No unconditional clause: use `אם 1 = 1`.
 * Labels are unique across everything loaded together, and start with the section number, which the reader cites. Several
   sections take a comma without a space: `"6(ב),22(ב) כותרת"`. A schedule without an ordinal is `"1 (תוספת) …"`.
-  Keep every section cited that was cited before.
+  Preserve the links to the provisions supplying each rule. Check a citation against the supplied edition
+  before carrying it over. In particular a repealed section cannot supply a new operative condition.
 * `הנחה` reads inputs only. No recursion through `אינו`. Keywords cannot be names: סוג נתון סגור פתוח כן לא משתנה
   הגדרה כאשר לפי עבור אם וגם או אינו קיים כל מספר סכום גודל הנחה חל תיעוד עם מין תפקיד יחידה נקודה קטגוריה הרחבה.
 * A role type that no input or definition uses, or a numeric comparison across units, is an error. The number types
   of a rule are filled from the record, so a constant only in a rule comparison is fine.
 * **Size.** The engine multiplies whole types and adds up every declaration loaded, used or not: about 65,536 input
   tuples, 32,768 heads, 131,072 clause applications (head times `עבור`), 524,288 quantifier branches and 2 million
-  expression nodes. Keep inputs and heads to three fields. Give an act its own name and one small fact per attribute.
+  expression nodes. Aim for three fields where practical. Keep the details needed to distinguish two cases.
+  To reduce the number of fields, give an act its own name and link the relevant people and attributes to it.
+  If the same act concerns two companies, check which findings can differ between them.
   Use one or two `עבור`, with the closed input first, and `קיים` around the rest. Move “ended by day T” into its own
   definition. Keep a facts file to about six people and twelve dates.
 * A number variable ranges only over the values in the record. If the law fixes the values, declare them
@@ -175,7 +181,9 @@ python3 -B tools/audit_measurements.py ID
 python3 -B tools/audit_numbers.py ID        # numbers in the rules that the text does not explain: read each
 ```
 
-The reader check must list no lost section. Justify any remaining measurement flag in `REVIEW.md`.
+Inspect each lost citation and restore any missing coverage. Explain corrections to inherited citations
+in `REVIEW.md` with the source passage, as for [Customs §§170–171](../tests/il2000883/REVIEW.md).
+Justify any remaining measurement flag there too.
 
 `REVIEW.md` has these headings and stays under about 700 words (1,500 for a sliced law):
 
