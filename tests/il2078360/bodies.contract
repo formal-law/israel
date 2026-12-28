@@ -1,7 +1,7 @@
 define case1()
   under "A body bound by guidelines needs an information officer in office; a helper needs police approval and direction" if חייב_להסמיך_ממונה(@נציבות,@20230401) and not חייב_להסמיך_ממונה(@נציבות,@20230301) and הממונה_טעון_הכשרה(@מירב,@20230201) and not הממונה_טעון_הכשרה(@מירב,@20230301)
 define case2()
-  under "A body bound by guidelines needs an information officer in office; a helper needs police approval and direction (2)" if גורם_מסייע(@גדי,@נציבות,@20230301) and not גורם_מסייע(@גדי,@נציבות,@20230201)
+  under "A body bound by guidelines needs an information officer in office; a helper needs police approval and direction (2)" if not גורם_מסייע(@גדי,@נציבות,@20230201) and not גורם_מסייע(@גדי,@נציבות,@20230301) and גורם_מסייע(@גדי,@נציבות,@20230401)
 define case3()
   under "A body bound by guidelines needs an information officer in office; a helper needs police approval and direction (3)" if טעונה_פרסום(@נציבות,@גדי,@20230301) and not טעונה_פרסום(@נציבות,@גדי,@20230401)
 define case4()

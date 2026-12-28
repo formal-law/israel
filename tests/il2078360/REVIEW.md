@@ -14,7 +14,8 @@ Earlier extracts checked: [3315](https://olaw.org.il/laws/law-3315.pdf) §3 p. 7
 * Record every opening, indictment, closing, stay, acquittal and judgment. An omitted completion of a punishment leaves the entry unlapsed.
 * One punishment linked to several convictions counts in full for each. An order made on a conviction is linked to it and to its punishment. Record a fine as a separate punishment from a suspended term.
 * Schedule items are numbers: 513 is item 5(13) of schedule one, 604 is item 4 of schedule six.
-* A request has one applicant, one person and one legal route. Record the right it concerns, otherwise consent and notice are not required. Record a new start of an office, guardianship, power of attorney, helper or set of guidelines only after the previous one ended.
+* A request has one applicant, one person and one legal route. Record the right it concerns, otherwise consent and notice are not required. Record a new start of an office, guardianship, power of attorney or set of guidelines only after the previous one ended. For helpers, record every attempted grant and cancellation.
+* For each §4 inspection or printout supply the viewer or recipient, subject and date. Record which entries appeared that day in `הוצג_בעיון` or `נכלל_בתדפיס` for that person and channel. Missing contents remain open. A later first case opening rules out inclusion before that day. An entry can cover both the police file and the later judgment, so identify the information actually disclosed when recording inclusion.
 * Give each disclosure its own identifier, sender, recipient, entry and day. For §39, record whether this disclosure of this entry serves the assigned task in `גילוי_לצורך_הסיוע`. Supply the disclosure, entry, principal and helper in that order even when the helper reports back. A missing finding stays open. Use separate identifiers for different purposes on the same day.
 * Record the postponement of commencement, and the last day set by regulations under 30(ג) for each unindicted file.
 
@@ -33,7 +34,11 @@ Earlier extracts checked: [3315](https://olaw.org.il/laws/law-3315.pdf) §3 p. 7
 
 ## Disclosure through a helper (§§4, 35, 39 and 42)
 
-In `helper.facts` Gadi receives Uri’s printout as his lawyer. The earlier rules let Gadi pass it to the commission once appointed as its helper. With evidence that this disclosure falls outside the task, the draft now prohibits it and retains the 12-month result for the stated facts. Gadi can still return it to Uri under §4(e).
+Section 39 requires police approval and guidance before appointment. In `bodies.facts` the former March answer counted guidance given after the February grant. March now fails. A fresh April grant qualifies. The principal must have authority at grant and on the day asked about. A cancellation ends grants through that day. In `grants.facts` a later grant can qualify afresh. If approval or guidance first occurs on the grant date, supply its order relative to that grant or leave it open.
+
+In `helper.facts` Gadi receives Uri’s printout as his lawyer. He can return it to Uri under §4(e). Even a genuine task for the commission does not release that private copy. In `inspection.facts`, a screen viewing alone can support a prohibition but the §42(c) test requires delivery of the disclosed entry. An earlier printout for the same subject cannot establish delivery of a new case.
+
+Record independent receipt through the request or the existing other-receipt input. When the sender also obtained that entry by §4 inspection or printout, `גילוי_ממקור_נפרד_מהעיון` identifies whether this disclosure used the independent source. In `provenance.facts`, omitting that finding leaves the result open. The model groups inspections of the same entry by person, day and channel. It cannot distinguish multiple copies within one such group.
 
 Section 39 addresses receipt on behalf of the principal. The draft assumes both directions of exchange are covered for the assigned work during an active appointment. Whether a return disclosure needs a separate ground remains open. The record supplies the connection to that work. Neither a general finding that assistance is essential nor a separate use of the same entry establishes it.
 
