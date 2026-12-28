@@ -57,7 +57,9 @@ For each request and court permission enter the representative, client and case 
 
 In [the joint claim](repeat.facts) the court approves both requests. Only Ruth grants and files a power. The friend may represent only Ruth. In another case both clients grant powers but only Dan's is filed. Only Dan may be represented there. The earlier record could only show that the friend had a filing in the case. Both editions also test permission limited to one client for a friend, a lawyer and a designated organization.
 
-The model still assumes that special reasons and disqualifications, including payment, apply to a representative throughout one case. It does not distinguish successive instruments for the same pair in the same claim. The separate rule on an opposing party assumes that distinct parties are on opposing sides. It needs more evidence to distinguish co-claimants.
+List the parties to each case and record every pair of opponents once, in either order. When the court approves a designated organization to represent Ruth, the duty to allow representation benefits Gal as her opponent. Co-claimant Dan is on her side. In the second case the parties change sides and Dan qualifies instead. The record assumes that approval for the requested organization suffices to trigger the duty.
+
+For §63(b)(1) record habitual practice for the representative at the time of the case. That bar applies to every client there. For §63(b)(2) and (3) record ordinary business activity or payment for each representation it covers. If one fee covers both clients, enter both. Whether a joint engagement can be split needs review. The model still assumes special reasons for a lawyer apply throughout the case. It does not distinguish successive instruments for the same pair in the same claim.
 
 ## Repeated departures
 

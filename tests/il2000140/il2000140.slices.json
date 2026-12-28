@@ -1,6 +1,6 @@
 {
   "book": "../../../lawbook-israel/חוק-בתי-המשפט-נוסח-משולב/rules.law",
-  "rules": "860d637f3716fffafd1aaa872f4e75812db05d38caf760c56ec12ff4aeb088fb",
+  "rules": "5c2605c54bcc34daf2ce8657b1e35a9b11fae84a60552b683c8cf9572c67f467",
   "spec": "3862ee32b309e7d0d3e9460c0fcb36629415c82106e24270205ccf4155c1f00f",
   "files": {
     "base.cases.law": "ce18e937042ffd76b8804f677413e1d2eb018b742cf65999dd5a0c4034be46d1",
@@ -46,9 +46,9 @@
     "hearing.contract": "a881bf4a5c93dacdcae28e1d87c224f006cc26f90fac19d1dc55202a75c357fa",
     "hearing.law": "42b95954ea6316a170dd6b2cd912e832971107546f3ff3ef7a868278b553080d",
     "small-deps.law": "45a077f25ac4b4876a6c542e32f863354e49e4d437e5f7f41423573184db98ee",
-    "small.cases.law": "31333c77ac429584de52352199338ed3dbc61a1860219a36bbc92cf0c575cf67",
-    "small.contract": "c6f88fed4a07978ed405fd29e709c60a9f2893de2d7acefce398b5b6b3224837",
-    "small.law": "dac63cbcf5873e4fed340b4366428ec930f355606abd3fc8d55b8ab4b08c57c6",
+    "small.cases.law": "1dd53da1d813b5004cdab1e5f969d53ca5837e9cc499df4f09327889cec0b1ee",
+    "small.contract": "34c55766234c623b05f2603d5f6577286b482bb07253727ad30bc70a53baa2d2",
+    "small.law": "3e5c681942f917738593c78c5677ce35ba498c14be21b150cd198e4cd6e15179",
     "publish-deps.law": "77413378e8c8252921ad6bdf661744fc2e6a648724aea50c2cabdf416e163e9d",
     "publish.cases.law": "2a72c918b20ba26007df7ab53afc2ceb21ab2394a13be77f58d09958c0bbd997",
     "publish.contract": "dec73e475e0db21b06d659f0a4d4f56eccc111ea4dbe7e618c894ecdd9ea72ae",
