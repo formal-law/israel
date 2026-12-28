@@ -29,12 +29,20 @@ rescue examples at `1a55bdb5` through the author brief.
   of a run in the chapter 3 records.
 * A claim has one claimant, business, chapter and period. An isolation period belongs to one worker or self-employed person and
   one obligation. The other parent has a separate period, linked to the first.
+* For §2 registration, receipt of registration information and proof of nonemployment, insert a date between the insured
+  person and the event date. Use the employment cessation date for registration, the registration date for receipt and
+  the claimed day for proof. Treat one person's registrations on one date as a single registration. For evidence covering
+  several claimed days, repeat the proof date for each day covered. One registration can serve several days of the same spell.
 
 ## Reading by section
 
 * **§1.** Limits are in basis points of the base year named by the amended law. Other fiscal data are external.
-* **§2.** The first qualifying publication in each range decides. Registration within seven days may follow the claim.
-  Conditions of the amended insurance law that the text only names are inputs.
+* **§2.** The first qualifying publication in each range decides. Registration within seven days may follow filing but
+  must have occurred by assessment. For §179B(c) require proof covering the period claimed. If the person had registered
+  for this spell by filing, the institute must still lack information on that registration at assessment.
+  [The two-spell test](unemployment-spells.facts) separates a delayed receipt
+  for August from September's registration and tests proof for different days. Other routes to unemployment status
+  remain outside this question. Conditions of the amended insurance law that the text only names are inputs.
 * **§3.** The determining period begins on 1 March 2020, taken from the amended law because this text is silent. Early low
   unemployment does not end it before 31 December 2020. The reduced rate applies to whole months.
 * **§§4–5.** Withdrawals accumulate against the ceiling. A soldier discharged after 20 July 2020 counts as one for whom eighteen

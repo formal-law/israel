@@ -1,6 +1,6 @@
 {
   "book": "../../publications/2026-07-28-3572-0992/files/פקודת-התעבורה/rules.law",
-  "rules": "11722f76656e8e1c79a61ebfc5c1d6e71b1bf9b375e954fc6e421baaf67d4829",
+  "rules": "b12b9f06075c4da252eecf98ea8ed1f694bb5e39062e4e084c2e6cfe02afc324",
   "spec": "421bde693a8b4167045a4a1af6a238f2097af92da924eaf813db7bc489b0695c",
   "files": {
     "driving.law": "2982a1085a6e98913758cf26d8e5caf8f9e7cafc235433a97004b691d7ff2b95",
@@ -121,7 +121,7 @@
     "bus-deps.law": "103933263fce17db76722c20c4e0f6cf019a4050b5151a24c61e8865d33a0f59",
     "bus.cases.law": "ec66dc7e70a0b80c2bbdd2bda275fdc2f61a849e5207b98fa963602a6155db0d",
     "bus.contract": "e55cd3c9a1b85500c7d5e185e02b56a5f72cde0690e5a39ed6626a8b85964e4f",
-    "bus.law": "e39f1a22df5e85669253bc8e7d11f7b57d1fb369d5cb9c8a5a32dfeae118129b",
+    "bus.law": "336701b2e1449f0288e1de5566348d2688da822aff89083fb1c4b7977b51d674",
     "data-deps.law": "514c7dd6ebeedc4d7875cb1a01e0ba748501cbe006d3cc8f40f38cb5a3624c37",
     "data.cases.law": "c80876182158fdc3ca2fd301b6e40b7419c39a40d08adec34795a49cb2046771",
     "data.contract": "cd957ad22d47ba3eec0b78a4034fdfb4322d51f76593bb911701e2640b32bdae",

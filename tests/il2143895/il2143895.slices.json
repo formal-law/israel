@@ -1,6 +1,6 @@
 {
   "book": "../../../lawbook-israel/חוק-התכנית-לסיוע-כלכלי-נגיף-הקורונה-החדש-הוראת-שעה/rules.law",
-  "rules": "3d3d3e8abe6ded079c48e8b797b03acf6ff5686f79fa2c13457918b011fb197f",
+  "rules": "3290c16dab430eb0530d31f3cb58b914354db09ac107d8fae698db29447114fb",
   "spec": "af928e09cf4f047e6dad40ec0fcb70de0efd9ae664ec6bb6e0e5d055975f5b34",
   "files": {
     "advance-deps.law": "8c67dc9da050ab03e6f59e09c5f899d61aefdc8e386b0c11e2005cac3d69e0c3",
@@ -77,7 +77,7 @@
     "work67-deps.law": "04a291ddb307e000f9d01054a415f5154fc766c8cd05c9a7922e9f06b6946665",
     "work67.cases.law": "eb6fcb0018c5b104fd499ef09354041f80170d4e164d26f42e27b29c73f71bdc",
     "work67.contract": "4e385af560cb26d9a3dfa4462b80ddbb66559d8b8ad2e50a23d255723ba87f1a",
-    "work67.law": "8c65cdf4c92e4927150fc998186fda96e33342cd58f073802efe53f9d8f1764b",
+    "work67.law": "b4def55791e0cb4b701a3d16882d6d405b9413516bc274cbd2955760bbd6e2b6",
     "worker-deps.law": "e2c458d47169b9c6977e286e455c244ea96fe5b01a833d8703c8a4d69d1d4059",
     "worker.cases.law": "9d15ddebae3968b350b5b30bdbd11556f505cbae6e120e6321f6eae73bdac11e",
     "worker.contract": "92a067461ec0d88112b5bbfba950bcb54f91a8442ef6249ae9992fc2c4104d29",

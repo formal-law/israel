@@ -10,6 +10,7 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 
 * Dates are `YYYYMMDD`. All event registers are complete and an unlisted event did not happen. Evaluations (unfit, reasonable, conflict, special gravity) are open findings on the person, offence or case.
 * One act of representation has one `פעולה`, with its authority and enactment. One complaint has one `הליך`. One appointment has one `מינוי`. One examination has one `בחינה` with its organizer and one mark. Without a mark the finding `עמד_בבחינה_ללא_ציון_רשום` stays open.
+* For a resignation delivered to the minister or a ministerial removal, enter the member, the affected body and the effective day. Add the body between the two fields of older records. The [chair’s resignation](council.facts) concerns the council. If a single act expressly covers both bodies, record each effect. The draft does not order events within a day or distinguish separate terms of the same body in the exit record.
 * Completed months of traineeship are supplied for each trainer and summed.
 * The text does not state the date of commencement. Supply `יום_התחילה` from outside, or §40 gives nothing.
 
@@ -20,7 +21,7 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 * **§8.** The quorum is a majority of sitting members, or five of nine.
 * **§§10–11.** Marks of 60 pass. The three matriculation subjects must come from one organizer. Trainers are tested on the first day of the traineeship. Months with a second trainer count only with earlier approval (§11(ג)).
 * **§§14–16.** Court leave protects only disclosures made after it. Each disciplinary ground is separate.
-* **§§17–20.** Terms last three years. One further term needs a recommendation, and another appointment needs a three-year break. A member may finish a started case after the term, but not after resigning or being removed.
+* **§§17–20.** Terms last three years. One further term needs a recommendation, and another appointment needs a three-year break. Under §18(b), when a term expires normally the member may finish a hearing begun during that term. The draft treats [early departure from the committee](committee-exit.facts) under §19 as ending that authority. [Two former members](successive-offices.facts) later join the council with no §3 conflict. Their council exits under §5 trigger replacement under §6 without affecting the earlier hearing. They cannot take a new case. Section 17(c) still bars appointment to the committee while serving on the council. The example assumes consecutive offices and leaves simultaneous service unresolved.
 * **§§22–24.** Five years run from the first day the council knew. After cancellation or suspension, one year is an additional limit.
 * **§§29–32, 37.** Sanctions bind from the decision unless stayed. An appeal alone changes nothing. Interim suspension covers the last day of the three months and lapses the next day unless extended by then.
 * **§38.** Shekel interest accrues from 1 January 2025, and the former interest and linkage before that. Rates and the principal rules of §117 of the 2023 law are external.

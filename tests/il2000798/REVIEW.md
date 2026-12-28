@@ -33,6 +33,14 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 
 The measurement audit has no flags.
 
+## Section 88 and outstanding debts
+
+Give each fee or reimbursable expense its own debt identifier, even for the same service on the same day. Use one lawyer, client and accrual date per debt. In `חוב_שכר_או_הוצאות`, insert the identifier before the date. Replace `שילם_את_חוב_השכר` with `שילם_את_חוב_השכר_או_ההוצאות` and `הגיש_תביעת_שכר` with `הגיש_תביעה_על_שכר_או_הוצאות`. Insert that same identifier before each date. Accrual and filing take the lawyer first, payment takes the client first. Enter one row per debt covered by a joint payment or filing. A payment row records full discharge of that debt. Mark disputed evidence as variable. The record supplies the allocation and the draft does not compute partial balances.
+
+Section 85 distinguishes fees from expenses and §88 allows retention to secure either. The general question about outstanding debt remains available alongside a question for each debt. In [the fee record](fees.facts), Ruth pays only the fee. The document may still be retained through the deadline for the unpaid expense. A claim for the paid fee alone cannot extend that period. The lawyer’s late expense claim against Gal also fails the deadline. One timely action covering both of Yael's debts still supports retention after she pays the fee. A disputed expense payment leaves the later answer open.
+
+Supply claims for the debt they actually concern. The draft checks the three-month upper limit, including the last day, and keeps the existing treatment of a claim already filed before the written demand. Whether such a claim suffices remains a review question. Each demand identifies the property. The record assumes the debts and property concern the same service and does not settle whether retention extends across unrelated engagements. Events on the same day have no finer order.
+
 ## Questions for review
 
 1. **11ב(ד).** Eleven members attend, five vote for, four against, two abstain. The text speaks of a majority of the members taking part. The draft adopts the decision because votes for exceed votes against. Record `meetings`.

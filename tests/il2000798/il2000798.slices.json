@@ -1,6 +1,6 @@
 {
   "book": "../../../lawbook-israel/חוק-לשכת-עורכי-הדין/rules.law",
-  "rules": "fcccf899bb490c73123057d956ae75cc9bab70d6a8186fdfe17200a8b63d6bfd",
+  "rules": "38c40a25e1acabf4a70801bfd57fa6e1564c5c512b21f9288f7c211cdedd5175",
   "spec": "fb8d9b7f265df9db7dcd7b88ddf31050fe07cd56707e42f6cd1aed972b11fccd",
   "files": {
     "admission-deps.law": "7b2b9b7d57ab72fc8c9858a7b6d696dca6d68d51ef7c50fbd2e3ffe9c19ce28b",
@@ -56,9 +56,9 @@
     "ethicsbodies.contract": "c38452d0fbe49f5ba1c8633ba092dbffaa1818a601755f5f9ce62b3a4dfb555b",
     "ethicsbodies.law": "5b2462f9889639bc17e37f6c60afc3b37fda8907443648c90919899a646d7d35",
     "fees-deps.law": "189be72346d0fdb567f20c29082115bf42ccf90ce9d5497bf0db5a514547c014",
-    "fees.cases.law": "3833e9a0fc4e6daf7e0308a79765abd954902d7b3edf735b8472d92ab9507182",
-    "fees.contract": "77fbb54f24d9ef5c486d44abfeed901b9646ec7d0e09fcf9314e067fd271f0a0",
-    "fees.law": "3b4b46e795a1cd1b67c2193f9234f8bd336642c2cce572ed2933a572ee0beca7",
+    "fees.cases.law": "56c6d329dde2f6b33819080371a9dc8199e817ef9c9333747efd15ede69b02e7",
+    "fees.contract": "b245ac3c16153d5d36b73351948541a5ea3b8998126ab1f91ff5217471af20ec",
+    "fees.law": "09e1d0b7338078b614b0506feb50195057dafbfb7af3081dd98a75dee7c73339",
     "foreign-deps.law": "0740109959aef0ad1f81ecb23bf36bdd6991e377b39c4890d30002d2cbfb0042",
     "foreign.cases.law": "637484b544c30218a7238582a4949c0058800898abc3da9b8bb1fc2fb54ed394",
     "foreign.contract": "7e3816e1a296d667b16fc0a03c338f354012243faf306718015ead00a8c902d9",
