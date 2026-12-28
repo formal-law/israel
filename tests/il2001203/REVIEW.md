@@ -14,6 +14,7 @@ The two editions differ only in the telegram rule. `2026-07-28-3572-0992` tests 
 ## How to supply records
 
 * Record events with their dates. Office, licence, employment, delivery and deadlines are derived for the day asked about.
+* §§1, 88יג–88יד, 88כב. Record every appointment and departure in sequence, including appointments whose validity is disputed. The register establishes tenure. For a financial supervisor's decision, find the last appointment on or before that decision and check eligibility at appointment. In `reappointment.facts` Michal's first valid term previously qualified her second appointment outside Ministry employment. Rejoining the Ministry cannot cure it. A fresh appointment can qualify. The model cannot distinguish several appointments to the same post on one day.
 * A decision or regulation is one object with a giver, a day and a subject. It counts only if the giver held the office that day and the required consents and hearing are recorded.
 * One person may be sender, addressee, employee and offender. Give an item, a service and a payment separate names.
 * A deadline of so many days counts the day after the event as day one. The last day is in time.
