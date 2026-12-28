@@ -25,6 +25,14 @@ An opportunity must precede the decision and cover the issue being decided. Weig
 
 In `views.facts` Tal and Uri both gave permission. Only Tal gave due weight to Lia's views and only Uri attended, so valid permission exists but the presence requirement fails. A second hearing separates permission from conditions and two offences. The court has its own findings even when the investigator considered the child's views. In `hearing.facts` Tal may set conditions for Lia at 14 and Uri may not. The court can stop testimony even without ordinary permission.
 
+## Notice to an alternative adult under §4E
+
+When the parent cannot be located with reasonable effort, I read §4E(a)–(b) as requiring notice to one qualifying adult. Section 5C(a) also refers to notice to one of them. The question for each candidate asks whether that person can still satisfy the outstanding duty. The residence manager's notice remains separate.
+
+The inputs are unchanged. For each interview and child, record separately whether each adult qualifies and whether that adult received notice. Eligibility includes hearing the child about that adult and being able to locate the adult. Both findings can remain open. To establish that notice is still due, rule out a qualifying receipt for each person in the record.
+
+In [notice.facts](notice.facts), Ruth and Gil both qualify in the second interview. Notice to Ruth ends the substitute notice duty. Only Ruth has the receipt used for attendance and consultation under §5C. In the third interview only Gil qualifies, so notice to Ruth leaves the duty outstanding. The last two interviews leave Ruth's receipt or eligibility unresolved.
+
 ## Questions for review
 
 * §§4C and 9 with amendment §§2,13. An autistic child without intellectual disability gives a recorded account on 28 July 2027 to a child investigator lacking the additional credential. I test qualifications at interview, so a later trial preserves that route. The identical interview on 29 July lacks the ordinary §9 route. Testing at trial would exclude both. Conversely treating §9 as testing only the manner of recording could preserve both. See [the two interviews](proof.facts). This question recurs when professional qualifications change.
