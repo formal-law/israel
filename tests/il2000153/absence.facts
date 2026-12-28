@@ -34,3 +34,5 @@
 ? yes: רשאי_להעביר(@גדי,@20250101)
 ? yes: רשאי_להעביר(@דני,@20241101) and not רשאי_להעביר(@דני,@20250301)
 ? yes: פקעה_כהונת(@דני,@20250201) and not פקעה_כהונת(@גדי,@20250201)
+## The only January absence was excused. Two later absences cannot count yet.
+? no: רשאי_להעביר(@בני,@20250101)

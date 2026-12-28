@@ -14,6 +14,7 @@ Omitted forms in schedules 1 and 4 were restored by OCR from the 1933 file, PDF 
 
 * Each permit, licence, lease or water right is one item with its kind, grantor, holder, day, land and mineral. Transfers, renewals, terminations and registration are separate dated events.
 * Record appointments and their ends. Authority is tested on the day of the act.
+* For Schedule II §9, give each manager certificate an identifier, one holder, one issuer and its issue date. Move the mine from the grant record to a coverage entry for that certificate. List every mine it covers. Record effective suspensions, cancellations and restorations against each certificate affected, including all those covered by one order. Use the date of restoration when a temporary suspension ends. These lists are complete. On a day with both events the draft treats restoration as last.
 * Areas are in dunams, pit depth in centimetres, wall and post sizes in inches. An unrecorded area gives no entitlement. An unmeasured pit stays open.
 * A distance not recorded means no protected site nearby. Unrecorded acts and filings did not happen. Evaluations such as good faith or a suitable applicant stay open until supplied.
 * Demands, defects, debts, notices, orders and sanction proceedings are items, so performance counts only for the same item.
@@ -28,6 +29,12 @@ Omitted forms in schedules 1 and 4 were restored by OCR from the 1933 file, PDF 
 * **108–120א.** Quarry licences, own use, deliveries, corporate officers, vehicles, stop orders, restoration and the Fund. Fines are counted in halves of the Penal Law sums.
 * **121–146.** In force before 27 January 2028, or a later day in an approved order, at most one year on. A violation is judged on its own day.
 * **Schedules.** Numerical safety limits are computed. Qualitative regulations use two open findings: whether the rule applies and whether it was met. Fees and rents are April 1998 base sums. Indexing is external. Royalties are computed per unit from recorded prices and expenses.
+
+## Manager certificates
+
+Schedule II §9(1) tests personal fitness for the particular mine. Section 13 separately permits management of several mines in specified circumstances. The inquiry in §9(2) concerns the person, but the court deals with the certificate surrendered to it. Section 9(3) permits restoration of a certificate. The draft takes the affected credentials and their coverage from the record. The text does not settle whether a single credential covers several mines or whether a particular finding reaches every permission held by that person.
+
+Previously one suspension disabled the manager at every mine. In `manager-certificates.facts` two certificates issued on the same day can be suspended and restored separately. For a shared certificate both mines follow its status. The person-level question asks whether any certificate remains suspended. The original `mine-safety.facts` still checks qualification for the specified mine alone.
 
 ## Questions for review
 

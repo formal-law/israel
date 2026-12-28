@@ -9,14 +9,14 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 
 ## How to supply records
 
-Every decision, appointment, meeting and vote is a separate object with a day. Decisions, consultations, approvals, office holders, attendance, votes and departures are closed registers. List all members and all meetings of the year being checked. The five conditions for recognition are findings attached to the decision and may stay open. A condition that later fails is recorded on the day it failed. Name the people and years used in the questions.
+Every decision, appointment, meeting and vote is a separate object with a day. Decisions, consultations, approvals, office holders, attendance, votes and departures are closed registers. List all members, meetings and accepted excuses, including prior meetings needed to check a run across New Year. For each pair on the same day add `קדמה_באותו_יום` with the earlier meeting first. Missing or inconsistent tie orders invalidate the record. No new rows are needed on single-meeting days. The five conditions for recognition are findings attached to the decision and may stay open. A condition that later fails is recorded on the day it failed. Name the people and years used in the questions.
 
 ## Reading by section
 
 * 2: recognition needs a request, consultation, all listed conditions and 3,000 species. Fewer species suffice when the Council approved and the minister has reasons. A purpose fixed by order needs a valid order.
 * 3: recognition ends only by a decision after consultation and on a ground that existed that day. Suspension is treated like cancellation from its day on.
 * 4–8: an appointment needs the Agriculture Minister, consultation with the Academy, a fitting person and no bar. It lasts four years, with one further term. A replacement serves out the predecessor's term. The professional member may not be a State employee, and a public member leaves on becoming one.
-* 8(ב): four meetings missed in a row without good reason, or more than a third of the year's meetings. An excused absence breaks the run.
+* Section 8(b) counts meetings. In [share](share.facts), two unexcused absences among six meetings on five days equal exactly one third. An excused meeting stays in the denominator. [Run](run.facts) distinguishes four consecutive misses over three dates from a run broken by an excuse. Attendance also breaks a run. Dani misses both January meetings and one in March, three of seven meetings on six days. The annual share uses the calendar year through the question day. [Absence](absence.facts) excludes two later misses. Day questions still ask whether any meeting or run fits those dates. Use these counts within one continuing term. The absence rule checks appointment and start, leaving departures outside that check.
 * 9–10: a quorum is more than half the serving members with the chair or the permanent deputy. A tie passes only with the chair's additional vote. `ההחלטה_מוגנת` counts members whose appointment was defective.
 * 11: a member is barred when the matter touches the member, a relative or their body and a conflict is likely. The member must tell the chair once this becomes known.
 * 12–19: support criteria, inspection at a reasonable time, pay rules by the Finance Minister, regulations, publication and the first regulations by 4 October 2006.

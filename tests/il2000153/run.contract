@@ -1,0 +1,6 @@
+define case1()
+  under "Only Beni misses four consecutive meetings without an excuse" if רשאי_להעביר(@בני,@20250615)
+define case2()
+  under "Only Beni misses four consecutive meetings without an excuse (2)" if not (רשאי_להעביר(@גדי,@20250615))
+define case3()
+  under "Only Beni misses four consecutive meetings without an excuse (3)" if רשאי_להעביר(@דני,@20250615)
