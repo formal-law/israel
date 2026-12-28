@@ -1,0 +1,6 @@
+define case1()
+  under "Only Or may use this agent. Only Gal contracted with the first customer" if ספק_החוזה(@מכר1,@אור) and not ספק_החוזה(@מכר1,@גל)
+define case2()
+  under "Only Or may use this agent. Only Gal contracted with the first customer (2)" if הספקה_בלא_מסמכים(@מכר1,@20250207)
+define case3()
+  under "Only Or may use this agent. Only Gal contracted with the first customer (3)" if not (הספקה_בלא_מסמכים(@מכר2,@20250207))

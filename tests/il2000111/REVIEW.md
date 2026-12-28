@@ -45,6 +45,14 @@ Consolidated Hebrew text: https://he.wikisource.org/w/index.php?oldid=3081404 (C
 
 Unresolved limits: the general rule in §3 does not know about the waiting period, only two bridge rules connect schedule items to requests (a clinic visit and a child's extraction), and other schedule items must be recorded as listed services.
 
+## Instructions from an accompanying accountant under §37C(4)
+
+In `נתן_הוראה` supply a distinct instruction identifier, accountant, addressee, fund, category and issue day. Use a separate identifier for each addressee and each distinct instruction, even in one category on the same day. The draft checks the accountant's incumbency and the recipient's managerial role on the issue day. Supply instructions within the accountant's powers. The day of issue starts each duty. The section supplies no fixed number of days for compliance.
+
+In `מילא_הוראת_חשב` give the instruction identifier, person performing, fund and performance day. Enter each instruction a joint reply satisfies. Only performance by the addressee for that fund from the issue day through the observation day counts. The record cannot order acts within one day. Ask `חובת_ציות_להוראה` for the instruction, addressee, fund, category and day. The existing `חובת_ציות_לחשב` asks whether an instruction of that category remains outstanding.
+
+In [two instructions](instructions.facts), Or owes an invoice and a receipt. The April 3 reply contains the receipt. The duty remains exactly when that reply omits the invoice. By April 4 both have been supplied. The earlier draft cleared both requests on April 3 whenever either was answered.
+
 ## Annual family records
 
 * Give each family one account per fund and calendar year. Use that account in place of the former head of family in both refund records and balance questions. [Years](family-years.facts) keeps an unpaid balance past New Year and allocates a later refund to the older account. The day of payment can differ from the year of liability.

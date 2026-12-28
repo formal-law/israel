@@ -1,0 +1,6 @@
+define case1()
+  under "Only Or may use this agent. Only Gal holds a permit for the first installation" if היתר_תקף(@ה1,@20250201) and היתר_תקף(@ה2,@20250201)
+define case2()
+  under "Only Or may use this agent. Only Gal holds a permit for the first installation (2)" if בלא_היתר_למיתקן(@הפעלה1)
+define case3()
+  under "Only Or may use this agent. Only Gal holds a permit for the first installation (3)" if not (בלא_היתר_למיתקן(@הפעלה2))

@@ -38,6 +38,14 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 
 The measurement audit lists nothing to justify.
 
+## Written advice at a joint service centre under §7C6(d)
+
+Give each delivery its own event identifier in `נמסר_מידע`, followed by giver, recipient, business and day. Use separate entries for each recipient and for separate items on the same day. Enter `המידע_בכתב` for each delivery made in writing. The register is complete. An omitted entry means no written delivery. The draft checks the giver's authority on that day. Supply advice given at the centre within the official's remit to an owner or applicant. The draft does not independently establish those circumstances.
+
+Ask `רשאי_להסתמך_על_המסירה` for that delivery, recipient, business and day. The existing question `רשאי_להסתמך_על_מידע` asks whether any delivery qualifies. Record a change of guidance against each affected delivery and the day of change. The finding on compelling circumstances and timely notice uses those same two fields and stays open if omitted. Supply changes by an authorized official within §7C6(d)(2). The draft does not distinguish multiple changes to the same delivery on one day.
+
+In [written advice](written-advice.facts), Ada receives a letter and a separate oral answer on March 3. Only the letter qualifies. Dan receives oral advice that day and can rely on his own letter from March 4. A change on March 5 affects only his letter. The earlier business and giver fields let Ada's letter qualify Dan's oral advice.
+
 ## Identification of a peddler
 
 Under §27A(a)(1) ask `רשאי_לעצור_לזיהוי` for the actor, peddler and [encounter](peddler_identity.facts). The earlier two-person check admitted both people authorized to seize goods and excluded the licensing authority itself. Goods seizure remains separate. Give each encounter one event ID, peddler, business and day. [Unsettled evidence](peddler_evidence.facts) stays open. The condition is failure to identify oneself with the statutory identity card. It requires no finding of deliberate refusal or prior demand.

@@ -51,6 +51,14 @@ Files ending in `-july` run the July edition. The others run December.
 * **Repealed §§66 and 92–94** are cited as repealed and give no right.
 * **Left out.** Written notices to the parties (§§33, 43, 73(ג)), the considerations for a transfer, and details of form.
 
+## Small claims representation under §63
+
+For each request and court permission enter the representative, client and case in that order. Enter a grant of power of attorney with the client first, then the representative and case. A filing names the representative first, then the client and case. Record each client covered by a joint document or decision. Keep all four lists complete.
+
+In [the joint claim](repeat.facts) the court approves both requests. Only Ruth grants and files a power. The friend may represent only Ruth. In another case both clients grant powers but only Dan's is filed. Only Dan may be represented there. The earlier record could only show that the friend had a filing in the case. Both editions also test permission limited to one client for a friend, a lawyer and a designated organization.
+
+The model still assumes that special reasons and disqualifications, including payment, apply to a representative throughout one case. It does not distinguish successive instruments for the same pair in the same claim. The separate rule on an opposing party assumes that distinct parties are on opposing sides. It needs more evidence to distinguish co-claimants.
+
 ## Repeated departures
 
 In `exits.facts` Dana transfers on her first departure and Neta files promptly. Each leaves again on 1 October 2026. Both owe a declaration on 30 December. Without filing or extension, both first breach the duty on 31 December. Yael transfers on the second departure and still owes her first declaration. In `declaration.facts` a late filing ends the outstanding duty while the earlier breach remains.

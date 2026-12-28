@@ -52,6 +52,13 @@ The three editions differ only in the part `schedule`.
   both assistants the same answer. Now Gad's choice to give school information only to an investigator leaves
   both assistants able to ask him about the market. [The acquaintance check](corona_order.facts) uses the same
   request for two respondents.
+* §20H(f)–(g). For each use of information obtained under this section give the user, person the information
+  concerns, a distinct use identifier and the day, in that order. Use the same four fields for its purpose and
+  the question about prohibited use. A request can lead to several uses. A source can report on another person.
+  The complete purpose register marks uses to locate the patient's whereabouts or close contacts to curb spread.
+  Mark uncertainty explicitly. In [the use tests](corona.facts) tracing leaves a second use for marketing prohibited
+  on the same day. A third use with a disputed purpose stays open. Under §20B the test applies during the
+  declaration. Any continuing duties of secrecy after it ends, storage restrictions and disclosure are separate.
 * §§24א–25א: the fifth schedule is given as numbers. An objection does not delay a closure order. The last day is the
   matching day three months later.
 * §25ב, sixth schedule: qualification, supervision, the July 2024 seniority and the two transition dates are separate routes.
