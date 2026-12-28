@@ -22,6 +22,10 @@ old structure cannot carry the distinction. Do not polish wording.
 
 1. **One “case” for everybody.** A fact with no person, thing, act or document lets one party's evidence decide
    another's answer. Give each input the fields the text distinguishes, and join them in the rule.
+   Name [repeated positions](questions/roles.md) such as sender and recipient in both inputs and definitions.
+   A receipt goes back to the sender. Follow each binder through its own scope and try reversing the pair.
+   Use distinct Hereby roles over one population when positions stay fixed across calls. Test constants
+   in both orders even then. Leave symmetric positions neutral and record any unresolved direction.
 2. **No time.** Date events. A state starts with an event and ends with another. Ask on a day and read only events
    up to that day. Later events must never change an earlier answer.
 3. **A duty that dies or never ends.** Fix the deadline from the original trigger. The duty exists before anyone

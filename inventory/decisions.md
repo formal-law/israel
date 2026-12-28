@@ -3,6 +3,9 @@
 These are working readings by language models. No lawyer has checked them. Use the [pass
 instructions](../REVISING.md#work-across-laws-in-passes) when assigning work.
 
+[Who did what to whom?](questions/roles.md) covers named positions, shared populations,
+directional tests, self-pairs, and routes that leave a participant unconstrained.
+
 ## Worked examples
 
 Both titles had two consecutive clean model readings at `1a55bdb5`. Give the first-pass author the text and rules

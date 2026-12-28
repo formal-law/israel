@@ -7,6 +7,13 @@ All readings are provisional. No lawyer has checked them.
 
 ## Current checkpoint
 
+The [participant study](inventory/questions/roles.md) on `revision/primary`
+adds a worklist, a check of scoped renamings, shared roster support and
+directional examples in eight drafts. The public housing receipt uses
+two Hereby roles over one person domain. At `5707960f1` all 36 selected
+jobs passed, with no loss of cited sections. These focused checks leave
+title levels unchanged. The draft changes are outside the released book.
+
 The first pass covers **1,088 of 1,088 titles**, all 1,201 editions and 5,495,227 words in the latest
 texts. The queue first reached zero at `28d9cc325` on 27 December 2026. The content checkpoint after
 repairs is `9dda4334f`. The [27 December release](https://github.com/formal-law/lawbook-israel/commit/4389117661b253ade5036450e9eed2f57f4ee67f)

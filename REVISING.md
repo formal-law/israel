@@ -17,6 +17,11 @@ first, then the [language manual](../hereby/docs/books.md) and [what the languag
   The survey can miss [numeric dates, timestamps and tax years](inventory/decisions.md#six-survey-flags-for-missing-dates).
 * In 335 laws a fact referred to a “case” or “file”. Test whether two people, objects or events in one file can have
   different outcomes. A link to a person cannot help if the decisive fact still applies to everyone in the file.
+* **Check both directions.** Use `python3 -B tools/audit_roles.py ID` to trace
+  [repeated participants](inventory/questions/roles.md). Distinguish a person's identity from the capacity
+  being tested. Reverse just two people in a record and ask the question again. On each route check
+  whether a position can be left out. Review pure renames with `python3 -B tools/check_role_edits.py`
+  before changing sorts or meaning.
 * **Tests that pass say little.** They were written with the rules by the same model. In a sample of 45 laws,
   one part of a rule at a time was taken out, and the tests noticed one time in five.
   `python3 -B tools/weaken.py LAW` tries this on a law.
