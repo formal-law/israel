@@ -1,0 +1,3 @@
+book il2001392.units/cs04b-deps.law lexicon ../../../hereby/lexicons/he.txt
+book il2001392.units/cs04b.law lexicon ../../../hereby/lexicons/he.txt
+record cs04b-missing-rate.law lexicon ../../../hereby/lexicons/he.txt

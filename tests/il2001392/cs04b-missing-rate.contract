@@ -1,0 +1,8 @@
+define case1()
+  under "The second award qualifies but its transfer rate is missing" if not (some a:כסף (ניכוי_בשל_לשעבר(@ש1,a) or סכום_לבן_זוג(@ש1,@20300801,a)))
+define case2()
+  under "The second award qualifies but its transfer rate is missing (2)" if not (some a:כסף (סך_הקצבאות(@ש1,@20300801,a) or סך_שהממונה_חייב_לקבוע(@ש1,@20300801,a)))
+define case3()
+  under "The second award qualifies but its transfer rate is missing (3)" if לשעבר_מזכה(@פ3,@ש1) and סכום_ללשעבר(@פ2,@ש1,@800)
+define case4()
+  under "The second award qualifies but its transfer rate is missing (4)" if סכום_לבן_זוג(@ש1,@20300615,@4000)
