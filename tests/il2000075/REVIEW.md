@@ -23,10 +23,13 @@ At 1a55bdb5 the refrigerator safety example helped separate the two recipients o
 ### Measuring periods
 
 * In [§13(a)(4)–(6)](spells.facts) supply each continuous period in months for the person tested as a parent and the child. Separate spells of missed contact, neglected duties or placement outside the home never add up. Record a period only with the accompanying statutory circumstances, including the required lack of justification. Each of the two lists is complete for the pair at the assessment. Equal lengths in one list need only one row. A new assessment needs a fresh snapshot.
-* In [§28ז(a)](residence.facts) enter one pair of month counts per applicant and application, first over five years and then over eighteen months. Either 36 in the first window or 12 in the second suffices. In [§28לט(a)(3)](placement.facts) the observation is years in this applicant’s home in Israel before commencement, once per applicant and child. Exactly five years falls short. The years and months have separate numeric domains.
+* In [§28ז(a)](residence.facts) enter one pair of nonnegative month counts per applicant and application, first over five years and then over eighteen months. Both periods immediately precede filing. The recent count is at most 18 and is included in the five-year total. Only 42 earlier months remain, so 42 and 0 is possible, but 43 and 0 is impossible. The total cannot exceed 60. Either 36 in the first window or 12 in the second meets the duration test.
+* In [§28לט(a)(3)](placement.facts) the observation is years in this applicant’s home in Israel before commencement, once per applicant and child. Exactly five years falls short. The years and months have separate numeric domains.
 * If there is no complete measurement, omit that list or observation and give the corresponding threshold finding if known. For example, if a stay exceeded five years by a month, record that it exceeded the threshold without rounding to five years. Missing findings [stay open](unmeasured.facts) even with no numeric observations. An explicit negative finding excludes a ground without enumerating possible lengths.
 
 ## Questions for review
+
+**§13(a)(6).** Paragraphs (4) and (5) explicitly require consecutive months. Paragraph (6) refers to six months beginning before age six. The model reads this as a single period outside the home. If the child returned home between two three-month placements that both began before age six, a cumulative reading could satisfy the duration test. The current reading would exclude it.
 
 **§34(b2) and amendment 11.** A chief worker finds an entry on 11 July 2023 and has yet to tell the Attorney General by 12 July. [Register](register.facts) preserves the triggered duties across expiry and ends the relative-notice power. An immediate end to all duties or a saved pending inquiry would change the result. Authority on temporary enactments and pending requests could inform other laws as well.
 
