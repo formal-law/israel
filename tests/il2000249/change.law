@@ -1,5 +1,7 @@
 # Written by tools/cases.py from change.facts. Change that file.
 סוג אדם = רשם_א, ילדה, חייב_א
+סוג בקשת_הסדר = אין
+סוג הסדר_תשלומים = אין
 סוג לשכה = אין
 סוג מידע = אין
 סוג מסמך = אין

@@ -1,0 +1,6 @@
+define case1()
+  under "The Institute asks for seven days against Dan alone and only the first registrar examined both debtors" if רשאי_לתת_צו_מאסר(@רשם_א,@תיק_א,@דן,@ראשון,@20250411)
+define case2()
+  under "The Institute asks for seven days against Dan alone and only the first registrar examined both debtors (2)" if not (רשאי_לתת_צו_מאסר(@רשם_ב,@תיק_א,@דן,@ראשון,@20250411))
+define case3()
+  under "The Institute asks for seven days against Dan alone and only the first registrar examined both debtors (3)" if not (רשאי_לתת_צו_מאסר(@רשם_א,@תיק_א,@גל,@שני,@20250411))

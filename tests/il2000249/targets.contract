@@ -1,0 +1,8 @@
+define case1()
+  under "Both debtors miss the inquiry but the creditor seeks a production order only against Dan" if רשאי_לתת_צו_הבאה(@רשם_א,@רגיל,@דן,@20250411)
+define case2()
+  under "Both debtors miss the inquiry but the creditor seeks a production order only against Dan (2)" if not (רשאי_לתת_צו_הבאה(@רשם_א,@רגיל,@גל,@20250411))
+define case3()
+  under "In the maintenance file the creditor seeks imprisonment only for Gal" if not (רשאי_לתת_צו_מאסר(@רשם_א,@פרטי,@דן,@ראשון,@20250411))
+define case4()
+  under "In the maintenance file the creditor seeks imprisonment only for Gal (2)" if רשאי_לתת_צו_מאסר(@רשם_א,@פרטי,@גל,@שני,@20250411)
