@@ -1,0 +1,4 @@
+define case1()
+  under "Only Dan, acting with written authority, demands the ledger from Yael" if not (מסירה(@יעל,@דן,@פנקס))
+define case2()
+  under "Only Dan, acting with written authority, demands the ledger from Yael (2)" if מסירה(@דן,@יעל,@פנקס)

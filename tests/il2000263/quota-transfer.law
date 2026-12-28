@@ -1,0 +1,43 @@
+# Written by tools/cases.py from quota-transfer.facts. Change that file.
+סוג אגודה = אין
+סוג אדם = דן, רות, גל
+סוג אחוז = 0
+סוג דיון = אין
+סוג חודש = 0
+סוג יום = 0
+סוג מועד = 0
+סוג מין = ביצים
+סוג מכסה = אין
+סוג מספרים = 0
+סוג מקום = אין
+סוג נכס = אין
+סוג סכום = 0
+סוג סעיף_פיתוח = 0
+סוג עסקה = מזערית, מרבית, קצה, בירור
+סוג ערכאה = אין
+סוג צו = אין
+סוג שימוש = אין
+סוג שקל = 0
+
+# Giving Ruth three units would take Dan below the minimum
+# Each direction is a separate proposal under the same procedure.
+# The minimum is 10 and the maximum is 30. Dan holds 12, Ruth 20 and Gal 28.
+כן בעל_מכסה_אישית(דן,ביצים)
+כן בעל_מכסה_אישית(רות,ביצים)
+כן בעל_מכסה_אישית(גל,ביצים)
+כן לפי_נוהל_העברה_שפורסם(מזערית)
+כן חריגה_מהגבולות_התקפים(מזערית,ביצים,דן,רות)
+לא חריגה_מהגבולות_התקפים(מזערית,ביצים,רות,דן)
+
+# Three units from Ruth would take Gal above the maximum
+כן לפי_נוהל_העברה_שפורסם(מרבית)
+כן חריגה_מהגבולות_התקפים(מרבית,ביצים,רות,גל)
+לא חריגה_מהגבולות_התקפים(מרבית,ביצים,גל,רות)
+
+# Two units from Dan to Gal leave both exactly at their limits
+כן לפי_נוהל_העברה_שפורסם(קצה)
+לא חריגה_מהגבולות_התקפים(קצה,ביצים,דן,גל)
+
+# A new proposal has a finding only for the transfer from Ruth to Dan
+כן לפי_נוהל_העברה_שפורסם(בירור)
+לא חריגה_מהגבולות_התקפים(בירור,ביצים,רות,דן)

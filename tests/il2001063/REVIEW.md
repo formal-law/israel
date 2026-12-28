@@ -53,6 +53,14 @@ Each measurement takes at most one exact value. Separate checks confirmed that t
 
 [Missing measurements](reporting-unknown.facts) leave the corresponding questions open even when no number in the record crosses a threshold. The tests also check which way the answer changes with the missing finding.
 
+## Demands for information and documents
+
+For §17(c), enter the official making the demand first, the person addressed second and the item third in both `דרישת_מנהל_או_מוסמך` and `מסירה`. This order is a new author convention. Earlier declarations left the two roles unnamed. Check the underlying evidence before importing older records. This is a provisional model reading without lawyer review.
+
+Record a demand by the Director or someone the Director authorized in writing. Include the requester's assessment that the item helps enforce the law in that finding. A positive answer means the second person must supply the item. An agent may receive it. The rule leaves actual delivery, form and timing to separate evidence. Section 18(b) also covers people required to provide information or documents under §17. The draft's full-answer rule currently requires an investigation.
+
+In [the first record](demand.facts) Yael demands the ledger from Dan. In [the reverse record](demand-reversed.facts) Dan demands it from Yael. Only the addressee owes delivery in each case. The first record also varies the official and addressee separately. Privilege under §19A defeats the duty for the protected item. Missing evidence about a demand or privilege can leave the answer open.
+
 ## Proof about a particular offense
 
 For §§22(e) and 23, record each finding in the order of the person offering proof, the person or body that committed the offense, and the proceeding. A proceeding can cover several actors. Use a separate proceeding identifier for each independently assessed offense by the same actor. When converting older two-field findings, add the actor and identify which standard of conduct the evidence addresses.
