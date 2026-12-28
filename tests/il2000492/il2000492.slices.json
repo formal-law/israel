@@ -1,6 +1,6 @@
 {
   "book": "../../../lawbook-israel/חוק-הפטנטים/rules.law",
-  "rules": "a740f5e7e8d5a3d8afef7a3af77f9c5554a51f79aeb672978698a69ac9fe4a92",
+  "rules": "c7f023e5b9016ceef5e7e1d260f7e62e7554a8a1a62be7147eca14880cde7229",
   "spec": "01a9cb66bafdd9d2b0758f3365ac02106c6cdd6daa216a940b7cf3844242a189",
   "files": {
     "amend-deps.law": "d8c1b295526bc4386172ca2520d310500c72ebe71b1fc185b14884a3a65c5a14",
@@ -33,7 +33,7 @@
     "extend-deps.law": "dec55de1abf241e8b9c9cfad8b740ad2424dba9bea00e82b5c8b3baecfee9bfb",
     "extend.cases.law": "46da62faaee469b0dd7181e37912439f4fbac239ea67c6f322c3607317719809",
     "extend.contract": "60b99a636072e23925fe261412c7023f4f00886b6af954257c4c7835d98c0a59",
-    "extend.law": "b77cbc6ed18f01a925d32eb649e68a6690cda386deff8232e8842dca7f8940b5",
+    "extend.law": "6f18c300c3e06862e7a51b5fde33973016b3e602da37fc47d6b79ded4cd190b0",
     "filing-deps.law": "599e88a72fb57dde4f23a15aa08f09e3a8c584395de1f3e65c1012eb9d04e70b",
     "filing.cases.law": "b75412109d31c1a629c0c9be909c3ed5db53cfb98b81ca2fade8dd026e44201b",
     "filing.contract": "52499e9858a6860acf128a8c8d6ce43a3c15b5317a1367062a48329bcb008964",
