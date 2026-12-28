@@ -1,0 +1,31 @@
+## Ruth's interest creates a frequent conflict for Dan in either order of the spouse entry
+משתנה קרוב_מסוג(דן,רות,בן_זוג) = danFirst
+משתנה קרוב_מסוג(רות,דן,בן_זוג) = אינו danFirst
+כן עניין_אישי(רות,מיזם)
+כן ניגוד_באופן_תדיר(דן,מיזם)
+כן ניגוד_באופן_תדיר(אבי,מיזם)
+? open: קרוב_מסוג(@דן,@רות,@בן_זוג)
+? yes: אינו_כשיר_בשל_ניגוד(@דן)
+? no: אינו_כשיר_בשל_ניגוד(@אבי)
+? no: קרוב(@דן,@דן) or קרוב(@רות,@רות)
+
+## Tal and Dan are siblings and their spouses qualify in either order
+משתנה קרוב_מסוג(טל,דן,אח_או_אחות) = talFirst
+משתנה קרוב_מסוג(דן,טל,אח_או_אחות) = אינו talFirst
+משתנה קרוב_מסוג(יעל,טל,בן_זוג) = yaelFirst
+משתנה קרוב_מסוג(טל,יעל,בן_זוג) = אינו yaelFirst
+? yes: קרוב(@דן,@טל) and קרוב(@טל,@דן)
+? yes: קרוב(@דן,@יעל) and קרוב(@טל,@רות)
+? no: קרוב(@יעל,@דן) or קרוב(@יעל,@רות)
+
+## Gal is Dan's parent, but Or is a descendant whose generation is unspecified
+כן קרוב_מסוג(דן,גל,הורה)
+כן קרוב_מסוג(דן,אור,צאצא)
+? yes: קרוב(@דן,@גל) and קרוב(@גל,@דן) and קרוב(@גל,@רות)
+? yes: קרוב(@דן,@אור)
+? no: קרוב(@אור,@דן) or קרוב(@אור,@רות)
+
+## Avi supports Yael, so Yael and her spouse count for Avi
+כן קרוב_מסוג(אבי,יעל,סמוך_על_שולחנו)
+? yes: קרוב(@אבי,@יעל) and קרוב(@אבי,@טל)
+? no: קרוב(@יעל,@אבי) or קרוב(@טל,@אבי)

@@ -10,6 +10,8 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 
 Dates are `YYYYMMDD`. A term is entered with its first day and the first day after it. List all appointments, meetings, attendance, notices and recommendations. List office holders for each day on which they act or a duty is asked about. Enter the Hebrew date and weekday of each relevant day and the next day where the text shifts a date. Budget years name the fiscal year. Each budget version, topic, interest and expense has its own identifier.
 
+For §8, enter the person being checked first and their relative second. One entry in either order suffices for siblings or spouses. Parent, descendant and dependent describe the second person in relation to the first.
+
 ## Reading by section
 
 * **§§1–2.** One stated purpose suffices. Whether an activity advances it is open.
@@ -17,7 +19,7 @@ Dates are `YYYYMMDD`. A term is entered with its first day and the first day aft
 * **§5.** Half is measured against members serving on the day of the demand. The chair must then convene a later meeting. The calendar year is used for the two yearly meetings.
 * **§6.** Reimbursement needs the expense, membership on that day, the Prime Minister's determination and the Finance Minister's approval.
 * **§7.** Terms separated by less than three years belong to one run of at most three. A second run after the break is the last. Resignation takes effect only when delivered to the Prime Minister. A conviction creates a duty to remove, and the member serves until removed.
-* **§8.** Interests of relatives, their spouses and connected bodies count. An interest of the represented body connected with this law is excused only as such. Another link to the same interest still counts. Notice to anyone but the serving chair does not end the duty.
+* **§8.** Interests of relatives, their spouses and connected bodies count. Dan’s vote on the tour tender is prohibited whether the sibling entry names [Dan first](conflict.facts) or [his sister first](kinship.facts). Her spouse holds shares in the tour company. Following a spouse link back to the same person creates no separate relative. A person who supports Dan does not qualify on that ground alone. An interest of the represented body connected with this law is excused only as such. Another link to the same interest still counts. Notice to anyone but the serving chair does not end the duty.
 * **§9.** Only a vacancy or a defect in appointment or continued service is covered.
 * **§§10–12.** Each body has its own duty on each day. The army and state bodies act on Jabotinsky Day, schools study on 12 Tevet and also hold activities on Jabotinsky Day. On the present Hebrew calendar 29 Tammuz never falls on Saturday, so §10(c) is tested with a hypothetical day.
 * **§§13–15.** Scholarship rules, support criteria and regulations need the right office holder and earlier consultation or approval. The amount of funding and the content of the rules are external.

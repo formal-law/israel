@@ -12,13 +12,15 @@ The text file prints the operative paragraph of §15 twice. The rules treat it a
 
 Dates are `YYYYMMDD`. A term is entered with its first day and the first day after it. List all appointments, meetings, attendance, notices, recommendations and consultations. List office holders for each day on which they act or a duty is asked about. Enter the Hebrew date and weekday of each relevant day, and the pair of adjacent days where the text shifts a date.
 
+For §8(d) list each family tie once. The relationship describes the second person relative to the first. Either order suffices for spouses and siblings. A parent entry also identifies a child of that parent. A descendant may be a grandchild, so that entry alone cannot establish parenthood in reverse. Put the provider of support before the dependent. Use a fresh record if the ties change.
+
 ## Reading by section
 
 * **§§1–2.** One stated purpose suffices. Whether an activity advances it is open.
 * **§3.** The 21 seats follow the four groups. Public members are not civil servants and are appointed after consulting the World Zionist Organization. Three of them must be academics. `מינוי_כשר` tests a proper appointment. `חבר` tests who sits, including someone appointed irregularly, because §9 protects the council's acts.
 * **§5.** Half is measured against members serving on the day of the demand. The calendar year is used for the two meetings.
 * **§7.** Terms separated by less than three years belong to one run of at most three. A second run after the break is the last. The first term is exactly three years and later ones may be shorter.
-* **§8.** Interests of relatives and connected bodies count. An interest of the represented body connected with this law is excused only as such.
+* **§8.** Interests of relatives and connected bodies count. An interest of the represented body connected with this law is excused only as such. In [Relatives](relatives.facts), the earlier draft missed Dan’s frequent conflict when the entry named his spouse Ruth first. Both orders now count, including when checking a sibling’s spouse. The spouse extension runs once and cannot make Dan his own relative.
 * **§§10–11.** Herzl Day moves from Saturday to Sunday. The ceremony moves from Friday to Thursday. The earlier wording for ceremonies before 26 July 2007 is an open finding.
 * **§§12–14.** Scholarships, support criteria and regulations need the right office holder and earlier consultation or approval. Amounts are external.
 * **§13(a).** Current commemoration and guidance on Mount Herzl can be funded from the 2017 amendment under an agreement. Any further activity also needs a government decision.
