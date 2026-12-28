@@ -1,0 +1,6 @@
+define case1()
+  under "Five absences within one year, with no run longer than two" if not (היעדרות_מחייבת_הודעה(@דן,@מעיין,@20250401))
+define case2()
+  under "Five absences within one year, with no run longer than two (2)" if היעדרות_מחייבת_הודעה(@דן,@מעיין,@20250501)
+define case3()
+  under "Five absences within one year, with no run longer than two (3)" if not (היעדרות_מחייבת_הודעה(@דן,@מעיין,@20260101))

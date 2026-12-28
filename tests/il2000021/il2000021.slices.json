@@ -1,6 +1,6 @@
 {
   "book": "../../../lawbook-israel/חוק-תאגידי-מים-וביוב/rules.law",
-  "rules": "8d9be328ea994d889d0d3838400d91ea9ad5ee2d36cdec06da9cfa96efd162d4",
+  "rules": "e0f5808cc18d90efa2ba515b7cda91fc04a9da2f53c3e36f93436d99de5ddcff",
   "spec": "e454169988c160e6de4c06e8458870f5931fe40a259648042589a43b625130d6",
   "files": {
     "base-deps.law": "d27f2f2ecc5d9e99d2f97b22082bb9d2b48971454f8d2e88ff9126b6c7a49c02",
@@ -29,7 +29,7 @@
     "governance-deps.law": "f3de641c9faee774cfe66a1af6000fd9b6280524277c53d0a554c990ff011a9b",
     "governance.cases.law": "a30c3ee4a5d761a6c62730f1c6be3014abde49efc1461dfb015d7c3d0b67b553",
     "governance.contract": "24a642cc0f838f385ed95459134a906e1b697a770575676b12a44dd5d052bf59",
-    "governance.law": "7ffb6dbf9f4cb926ff2db4106b79518448a02f594eadda6b5991a8e2dd82d071",
+    "governance.law": "5bfc69ea273fcc260a89785a66c7fb01544393cca8e93f29074f85754ad78398",
     "land-deps.law": "47e9ecf737451254f8653a84e6c2cd2a9218c4cc9066771f330f91d991c9c7bd",
     "land.cases.law": "712b6f1db518f6a7e5fe4bb6ec6aad33d2399e14a5d9c0c5766580645b5d33f9",
     "land.contract": "6e9e2a4619b5f40b4f51cba4d387183ff8da3bb343b74fb38f2e85447a502dd7",
