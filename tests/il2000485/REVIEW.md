@@ -15,6 +15,7 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 * Associations, public-benefit companies and other bodies are one type. A member that is a corporation is also a person with `הוא_תאגיד`.
 * Every appointment has its own identity, with office, day and manner. Record every appointment. Mark at least one appointment from each election of a whole board or audit committee. Leave the mark off individual replacements and additions. For a founder serving without an appointment, record an effective resignation or removal separately. A stand-in whose colleague returned is recorded as removed.
 * Every version of the bylaws lists the matters it regulates. A missing or flawed matter falls to the first schedule.
+* For §18 use `נרשם_בפנקס_החברים` for name, address and identity number. For membership dates use `נרשם_תאריך_בפנקס_החברים` with the member, association, start or expiry field, day membership began and day the entry was made. Supply the start of the relevant period even for a late entry of its expiry. The record attests that the date entered was correct. Membership periods for the same person and association are distinguished by their start day.
 * Record receipts by calendar year. A date in the following year must appear. Where receipts or the published threshold are missing, an open finding decides. The threshold of §19(c) is recorded in tens of shekels.
 * Two repayments of the same sum on the same day need one combined entry.
 * For §39B, give the place, association and day for `פועלת_בו_עמותה_או_יש_יסוד_להניח`, including for entry. Give the person, association and day for `יסוד_להניח_שהוא_עובד_או_בעל_תפקיד`. Both findings are open. They cover reasonable grounds, including grounds concerning an office holder or another role under §39B(b)(1). Supply the supervision purpose and compliance with the registrar's procedures for the proposed issuer, addressee, association, place and day. Neither finding says a demand occurred.
@@ -25,6 +26,7 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 * **1–8**: every founder is an adult human being. The registrar's duty is decided from the listed conditions, not from the registrar's opinion.
 * **11, 13**: a majority of all votes entitled, a presentation of assets for purposes and for the destination of assets, and effect from registration.
 * **16**: resignation depends on notice only. An unreasonable period in the bylaws is replaced by thirty days.
+* **18.** In `member-dates` Dana rejoins in March. Her name remains on file. The January membership still lacks an expiry entry and the March membership lacks a start entry. The association fills both gaps on 5 March. Dana's second departure in April requires its own expiry entry.
 * **19, schedule 2**: only §19(c) is indexed. The amounts 750,000 in schedule 2 and 300,000 in §36A are fixed. Proceeds from fixed assets are deducted.
 * **26, 28**: holding over, resignation, removal, and dismissal of the whole committee pending a new election.
 * **34C–34D**: each recipient owes what they received, less repayments. The committee member bears the burden, so defences are closed.

@@ -1,6 +1,6 @@
 {
   "book": "../../../lawbook-israel/חוק-התקנים/rules.law",
-  "rules": "47ebe24152e5211516ac8101fc03bd6748dad720c5aacb1d4fa4d092caae34b2",
+  "rules": "cec81f9269ae8b9a48eda4098e1392fc6bb5ab6492c0858956a63423c01e0c11",
   "spec": "26e941a59f6e3e46a787bcb28478d234735f6cef8e8e1f716e13449f198f2eb9",
   "files": {
     "std01.law": "a947a896508c159b75a28668e9c1f736f35bd6e7313c2d2efc616b0c01cf02f8",
@@ -24,7 +24,7 @@
     "std07.law": "ca8c9da5b9a2909e00196404885acc81758f9e33911b988111975aa4877c425b",
     "std07.cases.law": "e3795add94b2e161ddddc4e232c3d862ddd716ab6a383743ce0731a2250f6939",
     "std07.contract": "f0c305320e43c8e2fa5eddd44f7c58746d38c430da014163207eb8ef5989e5f8",
-    "std08.law": "2b9b1c8441a5749c147418ae7af0cdc8c7631dfd08751b3bf787e9bf3356b8d4",
+    "std08.law": "cf20999aab458a0eadaad2089f8592ae135a91f287589b1a7b0ee698f3c6e9c0",
     "std08.cases.law": "ae663dc24cc73d57be23f91fa944d598930f5a8e757c6ca77be78583e782b868",
     "std08.contract": "a81541a90622493d91a25bce0140cc3d7c75cd6ecf3aaa5682f3d4206766e233",
     "std09.law": "621d34ef4bbe4d23f9ab77294f853df9aa70ce6ec1e240d3cf3d5c369b7d7599",

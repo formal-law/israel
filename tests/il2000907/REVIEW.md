@@ -25,6 +25,12 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 * A number that the law computes, such as residents plus two for each housing unit, must also be listed as a value of its type, or a rule that reads it finds nothing. See `mu01c-count`.
 * Regulations, ministerial orders and professional opinions are supplied as events or findings.
 
+### Inspection of municipal documents under §140א
+
+In both editions, supply `(member, document, request ID, day)` for the request, availability, referral to the commissioner and the commissioner's demand. The four registers now take the ID before the date. Each member's request for a particular document has one filing day. Use a new ID for a new request and keep the original for reminders. Record the member's office and oath on each filing day. If one offer of access covers several requests, record it against each. The record author judges what access covered and whether it continued.
+
+In `mu02p-access.facts` Yael inspects a ledger on 2 January and returns it. Her 10 January request for the same ledger remains outstanding on 15 January, when she asks the commissioner to intervene. Access on 18 January ends that duty but leaves a historical delay. A complaint about that delay cannot advance her 26 January request. After a fresh referral and a demand on 2 February, an order is due on 10 February and ceases to be due when access is given on 11 February. The draft allows a referral from filing onward but requires the three days to have expired by the commissioner's demand. Whether an early referral needs renewal remains for review.
+
 ### Municipal directors under §§122, 122א and 249א(5)
 
 In both editions the contract assembly uses the municipal corporation and board appointment rules from `mu08b`. Supply the corporation, formation under §249(30), the city's capital or voting share, any special company approval and the representative's capacity and appointment date. These registers are closed. Check external exclusions before using §249א. The shared model assumes one founding city per corporation and has no end date for an appointment.

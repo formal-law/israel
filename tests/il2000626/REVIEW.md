@@ -18,6 +18,7 @@ Older wording was not reconstructed. Ask about days from 22 July 2026.
 
 * Name real people, products, standards and documents. Offices are held through dated appointments, and a signature counts only on a day the signer held the office.
 * An order is a document with a signature, consents, committee approval and publication, each with its own date.
+* For §10(d), give each fresh demand by a qualifying authority its own identifier. This identifies the occasion even if the demand was oral. A reminder keeps the original identifier and date. Both the demand and the presentation now take the demand identifier first, followed by the person, product and date of that act. Record each demand and product the presentation addressed. These lists are complete.
 * The start of amendment 21 is derived. Supply a postponement order only if one was made. It works only if it was published before the start it postpones.
 * Professional findings stay open: conformity, danger, necessity, impression on buyers. Recorded test results in schedule 3 are closed, so an unrecorded result counts as not met.
 * Working days, committee members present, votes and index changes come from the record.
@@ -44,6 +45,7 @@ Choices worth knowing:
 * §9(a)(1)(b): schedule 3 closes the route only for a product that meets its row. The result of the schedule part is supplied to §9 as a fact. In the same way, findings on schedules 4, 5 and 8 are supplied to §9.
 * §9א2: an added condition in schedule 5 needs the exceptions committee but not the Economy Committee. In schedule 8 it needs both.
 * §9א6 and §9א12: a timely application suspends the duty to amend. A late one is heard without suspending it.
+* §10(d). In `presentation.facts`, Dan shows a certificate on 23 December. When the municipality asks again on 25 December, he owes another presentation. He may show the same certificate. A presentation counts from the demand date onward, including that day. Showing it to the municipality on 29 December leaves a separate government demand pending until 30 December. The pipe bearing a standard mark is exempt throughout.
 * §10ב(c): an urgent order binds before the hearing, and the hearing remains owed.
 * §16א: amounts are those printed for 2026. Another year needs the amount published by the Commissioner. The breach is recorded by kind, and its elements are tested in the earlier parts.
 * §17א(a)(1): defects under the European or American route are not this offence.

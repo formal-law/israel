@@ -19,6 +19,7 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 * Employment, terms of office and transactions have a start and an end. The last day is included.
 * Originality, a substantial part, fairness, reasonableness and "should have known" are open.
 * Turnover is a closed number, with an open finding that is read only when no number is recorded.
+* For §60C, record the application, respondent, order identifier and date for each order and each delivery. Give each fresh direction its own identifier even within one application. A reminder uses the original order and date. Record a delivery against every order whose required details it supplies. The registers are closed. A delivery counts from the order date, including that day. The record does not resolve the sequence of events within a day.
 
 ## Reading by section
 
@@ -37,6 +38,8 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 ## Findings checked on the engine
 
 Still a first approximation. No lawyer has reviewed these repairs.
+
+* **§60C(b–c).** In [further_details](further_details.facts), Gil delivers identifying information on 2 February and tells the court he has more. After hearing the parties the court orders him to supply those further details on 4 February. Repeating his first delivery on 5 February leaves the second duty outstanding. Previously the first delivery cleared both. On 6 February he supplies the additional details. The test assumes valid orders and records which details each delivery covers. It does not decide whether the court needed further information.
 
 * **§47(a).** In `broadcast.facts` Tamar authorizes Ron's licensed contribution and makes her own without permission. The owner's §54 claim against her concerns only her contribution. An unrelated person gains no permission from the owner's consent to another performance. An authorization with no named maker can still infringe, depending here on fair use.
 * **Record check.** The engine rejects two definite makers on one use. The varying second maker in `broadcast.facts` tests this constraint within an admissible record. Splitting a joint act requires linking each relevant use to the claim and repeating any authorization that covers both.

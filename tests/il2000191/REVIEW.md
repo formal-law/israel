@@ -32,6 +32,12 @@ Under §84(c), include the election between the recipient and delivery date. Cou
 
 For a single response or delivery covering several matters, enter each matter it covers. Missing delivery rows count as absent. Use `משתנה` for explicit uncertainty.
 
+### Identity card applications
+
+Under §140, record each valid application and each card issued with the person's name and the date. A reminder keeps the original application date. Enter a new date for a fresh application, including an accepted replacement application after loss. The rules assume that one card issued to that person satisfies all applications pending that day, including one filed that day. They do not decide eligibility for a replacement or distinguish events within a day.
+
+In [Identity cards](id-cards.facts), Yael loses the card issued in August and applies for a replacement on October 13. The registry must issue the replacement by October 26, the day before voting. Issuance on October 28 ends the duty but leaves the missed deadline on record. Lior's October 26 issuance meets the deadline. Ron applies on October 14, too late for §140 to require issuance before voting.
+
 ## Reading by section
 
 - **§§1–7, 141–143.** Voting right, register and territory. Deadlines move to the next working day under §141, and by up to five days under §142. Petitions and appeals are never extended (§143), except the election appeal, for which §86(ב) has its own power.

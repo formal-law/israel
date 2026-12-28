@@ -1,6 +1,6 @@
 {
   "book": "../../../lawbook-israel/חוק-הבחירות-לכנסת-נוסח-משולב/rules.law",
-  "rules": "7e787c1e05d4d9b0dc70ad4864e14994e5ade965f22d6f70e965de210bdbff04",
+  "rules": "9a90845cba1f285ca195e356ec9a1b5929fa740da05806ef009c4eee527aabde",
   "spec": "8038d7f56c9dffd76b82c9775b37209be0f8634b7a9524c88a117e1db1e2ed7c",
   "files": {
     "calendar.cases.law": "4dd625dc2dbec006a3a3d110ef5735b13d9eec57dc4400e8fbeef36ff0e26a66",
@@ -61,6 +61,6 @@
     "end-deps.law": "5c25ad2d6127c6bc4f540a1122e367c392c3187137e538332ffb55b255da8661",
     "end.cases.law": "d43dddc74d3c58d3c31159d5cc5a85aa2aa08903aad9e920f03644d37b3711a7",
     "end.contract": "7b26237948020c029c5a71e3e0efb2f93954657bc81db34eb97ddceb6b8c5b17",
-    "end.law": "bf1d6b2964fbf73ca9de0b6eea007e1e718fe4a65e75d3303ee5607167864c19"
+    "end.law": "29560b6be7b340c0da5f9abb4c652220e0f4201c5947457ee9fc6ab76346268f"
   }
 }
