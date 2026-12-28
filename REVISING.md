@@ -80,6 +80,14 @@ Keep the next pass through the drafts separate from this review of questions.
    measurements and use a separate open finding only for an unmeasured case. See the
    [service periods](tests/il2001396/duration.facts). A repeated event may supply several
    measurements. The screen uses names and simple comparisons and can miss other forms.
+   For amounts and percentages add `--all-units` to the screen. For a direct record try
+   `python3 -B tools/probe_roster.py ID RECORD.facts SORT VALUE` with a fresh number on
+   the other side of the threshold. This extends a single roster without supplying any fact.
+   If a settled answer changes, give that number to an unrelated person or event and check
+   again. If a measurement is absent, test a roster containing no qualifying value.
+   A uniqueness condition may fix the first failure and leave the second one in place.
+   Check whether the evidence represents an exact total, several occurrences, or a finding
+   by a fixed deadline before choosing a representation.
    When digits in a date encode the order of events within a day, renumber one earlier event from
    00 to 99 without changing its order relative to any other event. Ask at 50 on the anniversary.
    A calendar limit should give the same answer in both records. Explain whether the anniversary

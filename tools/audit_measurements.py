@@ -4,6 +4,7 @@
     python3 -B tools/audit_measurements.py
     python3 -B tools/audit_measurements.py il2000601 il2001396
     python3 -B tools/audit_measurements.py --csv
+    python3 -B tools/audit_measurements.py --all-units il2001063
 
 Add a different duration for an unrelated event and ask the first question again.
 A new number can become an alternative value even for a known measurement.
@@ -13,7 +14,10 @@ One constraint can cover several measurements. Only simple count bounds on a
 single fact are recognized here. Check the object, event and unit before adding
 a bound, and keep missing measurements open. The screen uses names, the last
 argument and a positive witness on one clause line. It can miss other spellings,
-arithmetic and indirect tests. Dates and general amounts are outside the scope.
+arithmetic and indirect tests. Use --all-units to include dates, amounts and
+other sorts in the same threshold search. It still skips simple count bounds.
+Also test missing evidence in bounded relations. Uniqueness alone cannot
+make a value above the threshold possible when the roster lacks one.
 """
 import argparse
 import csv
@@ -56,7 +60,7 @@ def witnesses(text):
         yield FIELD.findall(fields), body
 
 
-def candidates(source):
+def candidates(source, *, all_units=False):
     """Yield one pair of 1-based declaration and use lines per matched fact and clause."""
     facts, bounded, clauses = {}, set(), []
     for line, raw in enumerate(source.splitlines(), 1):
@@ -64,7 +68,7 @@ def candidates(source):
         if match := OPEN.match(text):
             name, fields = match.groups()
             kind = fields.split(",")[-1].split(":")[-1].strip()
-            if DURATION.search(kind) or (NUMBER.search(kind) and DURATION.search(name)):
+            if all_units or DURATION.search(kind) or (NUMBER.search(kind) and DURATION.search(name)):
                 facts[name] = line, kind
         elif text.startswith("הנחה "):
             for var, kind, name, args in COUNT.findall(text.partition("#")[0]):
@@ -102,6 +106,7 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("ids", metavar="ID", nargs="*", help="show candidate lines for these reader IDs")
     parser.add_argument("--csv", action="store_true", help="one row per declaration and use")
+    parser.add_argument("--all-units", action="store_true", help="include other sorts such as amounts and percentages")
     args = parser.parse_args(argv)
     ids = {name: item[0] for name, item in TITLES.items()}
     ids.update(json.loads((ROOT / "inventory/mapping.json").read_text())["folders"])
@@ -120,7 +125,7 @@ def main(argv=None):
     rows = []
     for name, path in editions:
         edition = path.parts[-4].encode("ascii", "backslashreplace").decode()
-        rows.extend((name, edition, decl, use) for decl, use in candidates(path.read_text()))
+        rows.extend((name, edition, decl, use) for decl, use in candidates(path.read_text(), all_units=args.all_units))
     rows.sort()
     if args.csv:
         writer = csv.writer(sys.stdout)

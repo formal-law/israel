@@ -11,7 +11,9 @@ from unittest.mock import patch
 
 import audit_roles
 import cases
+import probe_record
 import probe_roles as probe
+import probe_roster
 
 
 RULES = """תפקיד Sender = אדם
@@ -38,14 +40,14 @@ class Probe(unittest.TestCase):
         published = book / "mail" / "rules.law"
         published.parent.mkdir(parents=True)
         published.write_text("# Only the draft defines the input under test.\n")
-        for module in (probe, audit_roles):
+        for module in (probe_record, audit_roles):
             self.enterContext(patch.object(module, "ROOT", root))
-        self.enterContext(patch.object(probe, "BOOK", book))
+        self.enterContext(patch.object(probe_record, "BOOK", book))
         self.enterContext(patch.object(audit_roles, "titles", return_value={"mail": "sample"}))
         self.enterContext(patch.object(audit_roles, "latest", return_value={"mail": self.rules.parent}))
         self.folder.mkdir(parents=True)
         relative = lambda path: os.path.relpath(path, self.folder)
-        lexicon = relative(probe.LEXICON)
+        lexicon = relative(probe_record.LEXICON)
         (self.folder / "one.parts").write_text(
             f"book {relative(published)} lexicon {lexicon}\nrecord one.law lexicon {lexicon}\n")
         self.generate(FACTS)
@@ -93,6 +95,27 @@ class Probe(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Sliced"):
             self.run_probe()
 
+    def test_extra_candidate_can_change_a_different_measurement(self):
+        self.rules.write_text("""נתון days(Worker,Days) פתוח
+הגדרה long(w:Worker)
+  לפי "14" אם קיים d:Days (days(w,d) וגם d > 14)
+""")
+        self.generate("## One known absence\nכן days(A,14)\n? no: long(@A)\n")
+        original = (self.folder / "one.law").read_bytes()
+        def trial(value):
+            with redirect_stdout(StringIO()) as output:
+                probe_roster.probe("sample", "one.facts", "Days", value)
+            return output.getvalue()
+        self.assertIn("case1 (question line 3)", trial(15))
+        self.assertIn("No change", trial(13))
+        self.assertEqual(original, (self.folder / "one.law").read_bytes())
+        with self.assertRaisesRegex(ValueError, "already present"):
+            trial(14)
+        with self.assertRaisesRegex(ValueError, "numeric roster"):
+            probe_roster.probe("sample", "one.facts", "Worker", 15)
+        self.rules.write_text(self.rules.read_text().replace("פתוח", "סגור"))
+        self.assertIn("No change", trial(15))
+
     def test_negative_duplicate_variable_and_identical(self):
         groups = [dict(kind="input", name="sent", positions=[1, 3])]
         negative = "לא sent(A, Box, B) # keep this comment"
@@ -109,8 +132,8 @@ class Probe(unittest.TestCase):
         for code, status in [(1, "error"), (-9, "counterexample"), (0, "counterexample"), (2, "verified")]:
             data = dict(format="law.verify/1", status=status, failure={"reason": "limit"})
             result = CompletedProcess([], code, json.dumps(data).encode(), b"failed at case1")
-            with patch.object(probe.subprocess, "run", return_value=result), self.assertRaises(ValueError):
-                probe.verify("manifest", "contract", 1)
+            with patch.object(probe_record.subprocess, "run", return_value=result), self.assertRaises(ValueError):
+                probe_record.verify("manifest", "contract", 1)
 
 
 if __name__ == "__main__":

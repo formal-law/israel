@@ -59,6 +59,13 @@ class Measurements(unittest.TestCase):
 """
         self.assertEqual(list(audit.candidates(source)), [])
 
+    def test_all_units_keeps_each_comparison_and_the_bound_check(self):
+        source = OFFER.replace("שנים_בין_סמוכים", "הפקדה").replace("מספר", "סכום")
+        bound = LIMIT.replace("שנים_בין_סמוכים", "הפקדה").replace("ד:מספר", "ד:סכום")
+        self.assertEqual(list(audit.candidates(source)), [])
+        self.assertEqual(list(audit.candidates(source, all_units=True)), [(1, 3)])
+        self.assertEqual(list(audit.candidates(bound + source, all_units=True)), [])
+
 
 class Reports(unittest.TestCase):
     def setUp(self):
