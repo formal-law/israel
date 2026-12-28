@@ -1,6 +1,6 @@
 {
   "book": "../../../lawbook-israel/פקודת-מסילות-הברזל-נוסח-חדש/rules.law",
-  "rules": "9767fbaf209fc4760e3ced65be4c7f0f4f00355babb0f9094a314590a58c9cbb",
+  "rules": "d7918429f7260514582d04af6258012080f64884f356478d65c3c64ec795ebfc",
   "spec": "77299b30e639cf48009b6fc70dccb840024e4810832cc5284f7158ded0b46af9",
   "files": {
     "calendar.cases.law": "817dcc2fb16cfceb0fc4a482df17595a201049578fd3c098c31da66a72f0b21b",
@@ -21,7 +21,7 @@
     "entry-deps.law": "ade45b024476215f7ce60a8de5cd6b9f3efbefd6a28308448af46361bd4f504b",
     "entry.cases.law": "a943060c2378b492b9356f155ec9349292720a01c09a785594fb7bebf265b0fd",
     "entry.contract": "b2a702d83bde1763f2328ac72ff1dc04e69d8f5970b100d3fc688baddc3898ca",
-    "entry.law": "227c94faba11bddc1898b39b16e25e772aa5d6ffb0c9745a9253ba21d6dd698c",
+    "entry.law": "cc4f08c6684936f46c53b8c411195611bce7ef488412e3a666f2fa6c09eca682",
     "urgent-deps.law": "fcc0ce96db79590a359b9902fdea8ae85400190222367f2711896b69299de7e9",
     "urgent.cases.law": "47d0f157b89b03a807af1058771e1ad98d0a5f9a12b994958e4e2cb39ac43dcc",
     "urgent.contract": "61b159f3c8c4c839ae51a54f72b3067042f968fa8251112f81339006caf00961",
