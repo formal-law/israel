@@ -26,9 +26,11 @@ Sections 4(b) and 5(a)–(b) use the known number of days from agreement to tax 
 
 ## Proof about a particular offense
 
-For §§22(e) and 23, record each finding in the order of the person offering proof, the person or body that committed the offense, and the proceeding. Older two-field findings need the actor added. A proceeding can cover several actors. Use a separate proceeding identifier for each independently assessed offense by the same actor. Section 25 still takes one maximum fine per proceeding, so split proceedings if the applicable maxima differ.
+For §§22(e) and 23, record each finding in the order of the person offering proof, the person or body that committed the offense, and the proceeding. A proceeding can cover several actors. Use a separate proceeding identifier for each independently assessed offense by the same actor. When converting older two-field findings, add the actor and identify which standard of conduct the evidence addresses.
 
-The draft requires the dealer to establish both lack of knowledge and reasonable preventive measures for that agent's offense. For an officer, either lack of knowledge or appropriate compliance measures suffices. Supply the qualifying position in the body at commission. The [test with two agents and two bodies](offense-proofs.facts) checks that proof follows the person offering it, the actor and the proceeding. A missing finding stays open when it can change the answer.
+Both sections use the same wording for lack of knowledge of the offense. The draft shares that finding for the same person and offense. Section 22(e) requires the dealer to prove both lack of knowledge and all reasonable measures to secure compliance. Section 23 accepts either lack of knowledge or all appropriate measures by an officer. Supply the qualifying position in the body at commission. The text uses different terms for the measures and gives no rule equating them. The [proof tests](offense-proofs.facts) allow the findings to differ even when the dealer is also an officer of the corporate agent. A missing finding stays open when it can change the answer.
+
+For §25 the draft checks a direct offense or suspicion for the person and proceeding. It does not carry dealer or officer responsibility into that check. Enter any independent grounds for composition for that person. Even with collection, detention and a payment within the maximum fine, release stays open if the underlying offense and suspicion are unknown. Use separate proceeding identifiers for distinct charges against one person even with the same maximum fine. Each identifier also takes a single fine ceiling, so separate charges with different maxima.
 
 ## Questions for review
 
