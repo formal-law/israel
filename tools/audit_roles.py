@@ -20,9 +20,11 @@ order. This can be intentional. The scan sees only calls within this file,
 does no linking and cannot judge the meaning or direction of a role.
 
 Omissions report a position absent from at least one route in a clause
-body. Follow conjunctions, alternatives and positive existentials. Count
-all mentions within other tests together. Check the coverage, caller and
-actual evidence separately before drawing a conclusion.
+body. A separate list shows positions present on every route but mentioned
+only under a negation on some route. A missing agreement, for instance,
+cannot by itself establish that a person is an eligible owner. Follow
+conjunctions, alternatives and positive existentials. Treat other tests
+as units. Check the coverage, caller and actual evidence separately.
 """
 import argparse
 from collections import defaultdict
@@ -71,19 +73,21 @@ def one_letter(name):
     return len(name) == 1 and name.isalpha()
 
 
-def mentioned(tree, *, routes=True):
-    """Names used on every positive route, without expanding a disjunction."""
+def mentioned(tree, *, routes=True, skip_negated=False):
+    """Names on every route, optionally ignoring negated tests as a whole."""
     if not isinstance(tree, list) or not tree:
         return set()
     tag = tree[0]
     if tag == "role":
         return {tree[1]}
-    if routes and tag == "and":
-        return mentioned(tree[1]) | mentioned(tree[2])
-    if routes and tag == "or":
-        return mentioned(tree[1]) & mentioned(tree[2])
+    if routes and tag == "not" and skip_negated:
+        return set()
+    if routes and tag in ("and", "or"):
+        left = mentioned(tree[1], skip_negated=skip_negated)
+        right = mentioned(tree[2], skip_negated=skip_negated)
+        return left | right if tag == "and" else left & right
     if routes and tag == "some":
-        return mentioned(tree[3])
+        return mentioned(tree[3], skip_negated=skip_negated)
     return set().union(*(mentioned(child, routes=False) for child in tree))
 
 
@@ -101,14 +105,20 @@ def groups(source, doc, sort=PERSON):
                     continue
                 fields = {i: item["roles"][i - 1][0] for i in indices}
                 omissions = []
+                negated_only = []
                 for clause in item.get("clauses", []):
                     needed = mentioned(clause["body"])
                     absent = [i for i, role in fields.items() if role not in needed]
                     if absent:
                         omissions.append(dict(line=clause["line"], positions=absent))
+                    indirect = needed - mentioned(clause["body"], skip_negated=True)
+                    positions_in_negation = [i for i, role in fields.items() if role in indirect]
+                    if positions_in_negation:
+                        negated_only.append(dict(line=clause["line"], positions=positions_in_negation))
                 by_name[item["name"]].append(dict(
                     kind=kind, name=item["name"], line=item["line"], sort=t, positions=indices,
-                    sorts=[item["roles"][i - 1][1] for i in indices], omissions=omissions,
+                    sorts=[item["roles"][i - 1][1] for i in indices],
+                    omissions=omissions, negated_only=negated_only,
                     roles=list(fields.values()), unnamed=[i for i, r in fields.items() if not r],
                     one_letter=[i for i, r in fields.items() if one_letter(r)], calls=[]))
     if not by_name:
@@ -173,6 +183,7 @@ def totals(books):
                   groups=len(rows), calls=len(uses), local=sum("local" in c["origins"] for c in uses),
                   reversed=sum(c["reversed"] for c in uses),
                   omissions=sum(bool(r["omissions"]) for r in rows),
+                  negated_only=sum(bool(r["negated_only"]) for r in rows),
                   one_letter_calls=sum(bool(c["one_letter"]) for c in uses))
     for kind in ("input", "derived"):
         selected = [r for r in rows if r["kind"] == kind]
@@ -196,6 +207,9 @@ def worklist(book):
               "one-letter calls", numbers(c["line"] for c in uses if c["one_letter"]))
         for omission in row["omissions"]:
             print("  clause", omission["line"], "a route omits positions", numbers(omission["positions"]))
+        for finding in row["negated_only"]:
+            print("  clause", finding["line"], "a route mentions only under negation, positions",
+                  numbers(finding["positions"]))
 
 
 def main(argv=None):
@@ -224,6 +238,7 @@ def main(argv=None):
     print("{calls} calls to groups, {one_letter_calls} with one-letter arguments, "
           "{local} with local roles, {reversed} reversing head positions.".format(**counts))
     print("{omissions} groups have a clause route omitting at least one position.".format(**counts))
+    print("{negated_only} groups have a route using a position only under negation.".format(**counts))
     if args.ids:
         for book in books:
             worklist(book)

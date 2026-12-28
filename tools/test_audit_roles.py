@@ -101,7 +101,26 @@ class Roles(unittest.TestCase):
         sent, complete = result["books"][0]["groups"]
         self.assertEqual(sent["sorts"], ["Sender", "Recipient"])
         self.assertEqual(complete["omissions"], [{"line": 6, "positions": [2]}])
+        self.assertEqual(complete["negated_only"], [{"line": 7, "positions": [2]}])
         self.assertEqual(result["totals"]["omissions"], 1)
+        self.assertEqual(result["totals"]["negated_only"], 1)
+
+    def test_negative_route_can_lack_an_ownership_check(self):
+        path = audit.latest()["one"] / "rules.law"
+        path.write_text("""נתון approved(p:אדם) סגור
+נתון signed(x:אדם,p:אדם) סגור
+נתון owns(x:אדם,k:Unit) סגור
+הגדרה offer(x:אדם,p:אדם)
+  לפי "1" אם approved(p) וגם אינו signed(x,p)
+  לפי "2" אם approved(p) וגם קיים k:Unit (owns(x,k) וגם אינו signed(x,p))
+  לפי "3" אם approved(p) וגם קיים k:Unit (owns(x,k) או אינו signed(x,p))
+  לפי "4" אם approved(p) או אינו signed(x,p)
+""")
+        _, offer = json.loads(self.report("--json", "il1"))["books"][0]["groups"]
+        self.assertEqual(offer["negated_only"], [
+            {"line": 5, "positions": [1]}, {"line": 7, "positions": [1]},
+            {"line": 8, "positions": [2]}])
+        self.assertEqual(offer["omissions"], [{"line": 8, "positions": [1]}])
 
     def test_unknown_id_and_missing_lines_fail(self):
         with redirect_stderr(StringIO()) as errors, self.assertRaises(SystemExit):
