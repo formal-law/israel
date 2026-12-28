@@ -24,6 +24,12 @@ Sections 22–25 distinguish general offenses and reporting breaches, the dealer
 
 Sections 4(b) and 5(a)–(b) use the known number of days from agreement to tax liability. For a single charge, supply one duration per sale. If charges arise separately, give each delivered part its own goods identifier and duration. Once any part is measured, use only part measurements on that sale. Compare [days 60 and 61](intervals.facts) and [an unmeasured interval](unmeasured.facts). The alternative approved period remains a separate finding. This duration check leaves the monetary totals over potentially different periods of up to four years in §5A3 unresolved.
 
+## Proof about a particular offense
+
+For §§22(e) and 23, record each finding in the order of the person offering proof, the person or body that committed the offense, and the proceeding. Older two-field findings need the actor added. A proceeding can cover several actors. Use a separate proceeding identifier for each independently assessed offense by the same actor. Section 25 still takes one maximum fine per proceeding, so split proceedings if the applicable maxima differ.
+
+The draft requires the dealer to establish both lack of knowledge and reasonable preventive measures for that agent's offense. For an officer, either lack of knowledge or appropriate compliance measures suffices. Supply the qualifying position in the body at commission. The [test with two agents and two bodies](offense-proofs.facts) checks that proof follows the person offering it, the actor and the proceeding. A missing finding stays open when it can change the answer.
+
 ## Questions for review
 
 - Under temporary §§1–2 a period ending 22 March would reach 1 June after the exclusion, before publication on 21 July. The draft applies the enacted calculation retrospectively. Whether an already final determination can reopen requires separate authority. See the earliest expiry in freeze.facts and check finality rules across the shared amendment.
