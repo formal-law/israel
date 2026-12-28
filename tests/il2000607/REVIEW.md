@@ -22,6 +22,16 @@ The fourteen earlier comparisons remain, with the guardian example in a separate
 
 Sections 7(h), 7D1 and 7D2 use one observation per person in this snapshot. Supply known ages in completed years, completed months or both consistently. Use a fresh snapshot for a later assessment. [Ages](ages.facts) compares different people at 24 and 25 and either side of infant thresholds. Missing ages leave the [age windows](unmeasured.facts) open. The adult windows may overlap, but neither can coincide with the young child supplement. Zero completed years alone leaves the first three months uncertain.
 
+## Appeal days, disability grade and financial changes
+
+Supply at most one exact value for each of these measurements. A second, different value for the same observation makes the record inconsistent.
+
+- §11(d) counts days from knowledge for each appellant, decision and appeal. Two appellants can learn of the same decision on different days. Writing is a separate question.
+- §4(c) and incorporated §44C(a) use one head or mental injury grade per person and injury at the assessment. A later assessment needs a fresh snapshot. The combined grade alone cannot establish the 35% threshold.
+- §19F and the second schedule use one change amount per recipient and change, and one basic amount per change. Use the same units for both. Give changes with different applicable basic amounts separate identifiers. The change must exceed 9% for an individual or 13% with a child or spouse.
+
+When the count, grade or either amount is missing, a separate open finding asks whether the applicable threshold is met. Supply a negative finding if the threshold is known to fail even without a number, as for Gad's grade in the [main record](il2000607.facts). Exact measurements take precedence. [Missing values](missing.facts) checks uncertainty and [measurements](measurements.facts) includes unrelated ages 0 and 36. Adding those numbers alone left the main and [aid](aid.facts) answers unchanged. Separate temporary records adding a conflicting day count, grade, change amount or basic amount were each rejected.
+
 ## Questions for review
 
 - Section 4(c) and incorporated §44C(a). The family check with 34% head injury and combined 35% fails. A reading using overall disability once any head injury contributes could allow it.
