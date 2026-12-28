@@ -16,6 +16,12 @@ Use one assessment per suspect and proceeding, one action per distinct move, ord
 
 Refrigerator safety informed matching each act to its subject. Military rescue informed authority and timing. Both examples received two clean model readings at `1a55bdb5`. All 83 author checks passed. The reader retained 106 of 106 section references. The measurement screen flagged no declarations. No lawyer has reviewed this work.
 
+## Limited searches under §72A
+
+Record a same-sex finding once per pair in either order. Use a positive entry in the register for a match or a positive entry in the register for a mismatch. Leave both registers empty for that pair when unknown. Conflicting reports are inconsistent. The former open input is now a conclusion shared by both orders. A negative entry against the match register alone does not establish a mismatch.
+
+In [one escorted entry](search.facts) the suspect resists and neither exception applies. A match allows a limited search and reasonable force, a mismatch excludes both and a missing finding leaves both open. Putting the suspect first in a report used to leave both answers open even for a known match or mismatch. Only the relationship is mutual. Informed consent at a later entry permits the search by the named officer and there is no resistance to justify force.
+
 ## Questions for review
 
 - §16B(e). The equality-law adjustments are met but a separately required investigation adjustment remains unavailable. Treat each applicable source as binding, counting a source with no requirement as satisfied. An alternative reading of “or” would allow the hearing on the first basis alone. [The earlier hearing](il2001118.facts) distinguishes these outcomes.
