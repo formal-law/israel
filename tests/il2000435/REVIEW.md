@@ -10,6 +10,10 @@ First approximation. Author checks only. No lawyer has reviewed it. The refriger
 
 Identify one proceeding stage per decision, charge or order, one interview stage per person and one placement incident per stay or use of force. Use distinct stages as circumstances change. Supply the current roles, effective orders, requests, notices and completed acts at each stage. Closed lists must be complete. Supply classification under external statutes, comparative seriousness, professional judgments and valid extension orders separately. Dates use YYYYMMDD, clocks HHMM, ages completed years. Supply exact elapsed or proposed totals including the proposed increment. Missing measurements generally use open findings, which need consistent answers across thresholds. Events on the same day need explicit precedence for successive interviews.
 
+For §§13(b1) and 34B(e), set `עצורה` for a girl in detention or serving a sentence. Record her custody status separately with `עצור` or `במאסר`. Set `בגירה_עצורה` for the girl and the particular adult woman proposed as her cellmate, whether the woman is detained or serving a sentence. Record actual sharing with `הוחזקו_יחד`. The findings assume the appropriate official made them. The rules do not check that official’s identity.
+
+For a girl serving a sentence, the first marker also allows placement outside a separate youth wing. Sharing a cell still requires consent and the director’s findings. If the safety finding is missing, permission remains open when the other conditions hold. Once the pair share a cell, the decision must still go to court for approval within 24 hours of the start of sharing.
+
 ## Reading by section
 
 * §§1–9,45–49 distinguish current, offence and filing ages. Give forum and applicable special procedure explicitly. Military, traffic and saved proceedings have separate tests. Their exceptions are not propagated through every general rule. §11 remains repealed. §46 retains the care statute amendment. Supply ordinary commencement one month from original publication and any applicable special order. No inference about unrecorded historical versions.
