@@ -14,6 +14,7 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 
 - The law is split into 31 parts. Edit `il2002363.units/PART.law`, then run `tools/reslice.py il2002363 --sync`. The first line of each facts file names the part it loads.
 - A report, consent, holding, credit item, complaint and sanction proceeding is a named thing. Its parties, kind and dates are separate facts. A report has one requester, one customer, one deal and one bureau.
+- For §§33–34, record each business assignment in the existing order of assignee, person owing payment, supply deal and date. No inputs change. Multiple obligations of the same debtor on one deal remain indistinguishable.
 - Offices are recorded by entry and exit. The commissioner, database manager and privacy officer also need employment at the Bank and appointment by the Governor then in office.
 - Closed facts mean "recorded or it did not happen". Findings that need judgment are open, for example exceptional circumstances (20, 54), signs of default (22), the mental element (89) and a reasonable basis for a sanction (93).
 - For §§11(a) and 87B(c), give each proposed cancellation or suspension its own identifier and insert it before the date in the permission question. Replace the person-and-day hearing entry for these questions with one licence or examiner entry per covered ground. Give the affected person, proposal, ground and date of the opportunity to respond. Section 11(a) requires a reasonable opportunity. If one opportunity covers two proposals or grounds, record both. Omission means no opportunity. Mark disputed coverage as variable.
@@ -35,6 +36,14 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 - 60–88ב: directives, inspections, examiners and orders need the officeholder of that day and the required consultation or hearing.
 - 89–105: each breach belongs to the person who committed it. Offences also need the mental element. A sanction needs the section 97 regulations, a notice and the end of the reply period.
 - 106–126: compensation differs for an individual and a corporation. Old databases stay with the registrar for two years.
+
+**Whose data may the bureau request?**
+
+From 26 January 2027, §33(a) describes the assignment of another person's obligation. The draft lets an assignee ask about either [borrower in one sale](reports-assignment.facts) when the purpose and notice requirements hold for each. Whether §33(a) itself requires a closer link remains open to review.
+
+Section 34 expressly identifies the customer's obligation. Only Tamar's obligation was assigned. The bureau may ask the Bank for Tamar's data and cannot ask for Dana's on that basis. For [a company and its guarantor](reports-assignment-company.facts), the assignment must concern the company named in the request, even when seeking the guarantor's data. The draft checks the assignment by the day the bureau approaches the Bank.
+
+The lender in the deal still qualifies independently. Sections 33(b)–(c) treat [another person covered by special rules](reports-assignment-other.facts) as a customer. That route stays open when the necessity finding is missing.
 
 **Which proposal could proceed?**
 

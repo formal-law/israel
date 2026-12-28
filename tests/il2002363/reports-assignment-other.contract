@@ -1,0 +1,8 @@
+define case1()
+  under "A separate regulation can authorize an indication on another person if needed for the deal" if across some record (רשאי_לבקש_חיווי(@נמחה,@דנה,@מכר,@20270201)) and across some record (not (רשאי_לבקש_חיווי(@נמחה,@דנה,@מכר,@20270201)))
+define case2()
+  under "A separate regulation can authorize an indication on another person if needed for the deal (2)" if across some record (רשאית_לפנות_לבנק(@חיווי_דנה,@דנה,@20270201)) and across some record (not (רשאית_לפנות_לבנק(@חיווי_דנה,@דנה,@20270201)))
+define case3()
+  under "A separate regulation can authorize an indication on another person if needed for the deal (3)" if רשאית_לפנות_לבנק(@חיווי_דנה,@דנה,@20270201) or not נדרש_לשם_העסקה(@דנה,@מכר)
+define case4()
+  under "A separate regulation can authorize an indication on another person if needed for the deal (4)" if not (רשאית_לפנות_לבנק(@חיווי_דנה,@דנה,@20270201) and not נדרש_לשם_העסקה(@דנה,@מכר))
