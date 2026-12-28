@@ -1,6 +1,6 @@
 {
   "book": "../../../lawbook-israel/חוק-המים/rules.law",
-  "rules": "f2f4dfb01baf1a3318bbfeeb6c7f0d2b529e1d9fa54151a8c4014eedb0487333",
+  "rules": "b03e69e54da4ab2814285e6e4e6ec6869e7bfd7d7661bce90aaee107d0205744",
   "spec": "4865b5e5a8b09f6ca8b2d9016469eee1c7b3c97ae367656ca2ab0eb55fcc1d1c",
   "files": {
     "base-deps.law": "f9713e9929a5a49e86ff59e841af257c42ebf733431d62efe3854e6621877be3",
@@ -69,7 +69,7 @@
     "tariff-deps.law": "0282f1008fdb3b4560fab0a90dfc9734481eb88645b018ef38a9e05bfb8de761",
     "tariff.cases.law": "55d7ca715012799d522c4ee498ab48cbf26d8087e4f6e3abb51a93ab8af22ddb",
     "tariff.contract": "bf71bbfc8c218ceac1c6867704eb3c163790f6df32ad14815f36bf1c424e5231",
-    "tariff.law": "f76e9a3041aa080a295410a56ebba2e0c626817a764a3461f9cd157c478c981e",
+    "tariff.law": "f6d52ab3ae30c8f86af186b8b38613e28de46b5ed1b9899906c3ba9db41efcb9",
     "final-deps.law": "df45e81f83aa803487ff9f9e3d199fb029241104069532c3b76338da7f337454",
     "final.cases.law": "ef834d3b0cdf95ceb8a097764d95ee9b6b2e7dc14ad02923f9a94b28c7e8dde0",
     "final.contract": "88af69198d4205fb08dcb31a3eb3b6f42736204ddb40b19d68bc1a9e05a0dc2c",

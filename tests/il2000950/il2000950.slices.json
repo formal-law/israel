@@ -1,6 +1,6 @@
 {
   "book": "../../../lawbook-israel/פקודת-מסילות-הברזל-נוסח-חדש/rules.law",
-  "rules": "9ee88fb3a1a98ee8e4d4ee55a3b834d46dd761c61c820255d0542a84c77c8036",
+  "rules": "9767fbaf209fc4760e3ced65be4c7f0f4f00355babb0f9094a314590a58c9cbb",
   "spec": "77299b30e639cf48009b6fc70dccb840024e4810832cc5284f7158ded0b46af9",
   "files": {
     "calendar.cases.law": "817dcc2fb16cfceb0fc4a482df17595a201049578fd3c098c31da66a72f0b21b",
@@ -81,6 +81,6 @@
     "supervision-deps.law": "70883a5fbe95e9afa82418502d954ea5b71986592c159d2a9fec04c97bd9f51e",
     "supervision.cases.law": "958b3e5c0d593b431d2ab771c10fa64da824d31043c1f6c683aaff3843b49624",
     "supervision.contract": "4a138fe8549f1c48f0071af4bcc54b60ebfe5521ab6ab8f68927b8e62e497af5",
-    "supervision.law": "5e3018935d0480cdfb3eb4afeccdf2e27bdbb2c302460520dd0086246fca9542"
+    "supervision.law": "dc931d222d018d56862a37a8ffa0174084e443569fac50cb67fc0197389d5eb7"
   }
 }
