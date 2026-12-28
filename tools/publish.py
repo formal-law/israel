@@ -143,7 +143,7 @@ def copy_assets(destination):
             shutil.copyfile(asset,destination/asset.name)
     for script in ['distinctions.mjs','keys.mjs','scope.mjs','reading.mjs']:
         shutil.copyfile(ROOT.parent/'lawbook-tools'/script,destination/script)
-    for script in ['structure.js','plan.js','subjects.mjs','declarations.js','layout.js','atom.js','vocabulary.js','hebrew-terms.js','descriptions.js','measurements.js','fields.js','hebrew.js','prose.js','inflection.js','verbs.js']:
+    for script in ['structure.js','plan.js','subjects.mjs','declarations.js','layout.js','atom.js','vocabulary.js','hebrew-terms.js','descriptions.js','measurements.js','attributes.js','relationships.js','fields.js','hebrew.js','prose.js','inflection.js','verbs.js']:
         shutil.copyfile(ROOT.parent/'reader/register'/script,destination/script)
 
 
