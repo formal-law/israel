@@ -43,6 +43,14 @@ Each part has its own records file. The files ending in `-first-edition` run the
 * **General and transition, §§52–65 and schedules** (`transition`, `transition-amendment76`, `transition-trial`, `list`, `list-cancellation`, `list-residual`). Schedule four takes the breach of §§4ז and 51א–51ה from those sections, so it cannot disagree with them.
 * **Repealed sections** (among them §§37ב2, 37ח, 39, 46–52א, 53ב, 55, 59א and 64) are cited as repealed and give no right or duty.
 
+## Local production orders and fines (§§6ה1(d), 37ב1, 37ג–37ה)
+
+The former undated order made the bar apply before the council acted, and the fine rule never consulted the bar. In both editions of `production`, the breach occurs on 21 December 2026. A council order on 24 December to produce or buy twice the shortfall bars a new fine on the 24th and 25th for that holder and breach. A fine imposed on the 23rd remains payable when its demand arrives on the 25th. A second breach and a second holder have separate evidence.
+
+* Replace `תקשד_הוטל_כפל_לאותה_הפרה` with `תקשד_הוטל_כפל_ביום` for the holder, breach and day of the first such order. Record the breach day separately. The council's licence classification or a cable licence in force on the breach day identifies a cable holder. Supply consistent evidence. The bar starts on the order day, assuming the order comes first if a fine is proposed that day. Events within the day and the validity of the order itself require separate review.
+* If the date is missing, leave the timing open. For a negative finding, give the last day covered by that finding in `תקשד_נשלל_כפל_עד_יום`. An unrecorded order on any remaining day from the breach through the query stays possible. Dated orders take precedence. In the July edition the draft applies the 1 January 2027 cutoff to the bar and to new fines based on this section. Whether earlier cases survive that change remains unresolved.
+* For `תקשיד_גורם_מוסמך`, `תקשיד_עיצום_פי_שבעה` and the dependent additions, demand and collection questions, give the proposed imposition day. The licence and two-year repeat test use the breach day. A debt now requires the actual imposition day in `תקשיד_הוטל_עיצום_ביום` by receipt of the demand. Both `oversight` records supply that day and exclude a production order through it. The model assumes one fine per holder and breach. It does not date all the other findings about authority, service and criminal charges.
+
 ## Questions for review
 
 1. **§4ה1(ו), observer's notice.** The observer tells the company on 1 August and the ministers on 5 August. Do the ten days run from the notice to the company, or only once everyone was told? The draft counts from the notice to the company. `labs-essential` shows the ten days from a notice to the company.
