@@ -11,6 +11,8 @@ Consolidation: https://he.wikisource.org/w/index.php?oldid=2975194 (CC BY-SA 4.0
 * Days are `YYYYMMDD`. A site is one point beside one sea. Give its distance inland in metres from the statutory coastline, or record that it is in the water.
 * Give the commencement day for each sea. The three days differ.
 * Each act has one actor, one site and one day. A permit is recorded with the person who holds it.
+* For §8 enter each corporate actor and each corporate employer in the closed corporation register. Both routes require that entry. List employment and officer positions at each act in separate closed registers. Give separate act identifiers even on the same day. The draft takes employment at the act as the link. Whether the employee must also act on the company's behalf remains unresolved.
+* Give the clerk's area finding and the officer's proof of doing everything possible separately for each person, company, act and §7(a) offence type. Both findings are open. Where the same proof covers several offences, supply it for each.
 * Permits, restoration, orders, police replies and convictions are closed records. Significant change, risk, necessity, compliance with permit terms, permission to drive and suspicion are open.
 
 ## Reading by section
@@ -20,12 +22,16 @@ Consolidation: https://he.wikisource.org/w/index.php?oldid=2975194 (CC BY-SA 4.0
 * §4A: driving on the strip or a declared beach is presumed harmful unless permission is proved. The presumption supplies only the harm. The other parts of §4 are tested as usual.
 * §5: the strip is open to walkers, with listed exceptions. A separate right of way survives them.
 * §7: penalties are stated as multiples of the fine in §61(a)(4) of the Penal Law. Liability is strict.
-* §8: an officer is presumed to have failed to supervise unless the officer proves otherwise.
+* Under §8 the draft tests the presumption for each company. Active managers and nonlimited partners qualify by position. A clerk must be responsible for the field of the particular offence. The officer and act question asks whether the presumption survives for any company. Coverage is limited to §7(a). The draft omits §7(b) order defaults here and does not separately decide the preventive duty or fine.
 * §§9–10: an order must be served before an indictment. Failure to comply doubles the costs of carrying it out. A stay given without hearing the other side needs a hearing within seven days.
 * §12: police clearance must arrive within three months. Only inspectors from the Nature and Parks Authority may question and search.
 * §14: §§3–4 do not apply to defence facilities or to defence activity in a closed area.
 * §20: earlier permits, plans and signed state commitments are taken as recorded findings.
 * Left outside: the content of the levy regulations, sentencing, and procedure borrowed from other laws.
+
+## Officer checks
+
+The former company-wide clerk entry applied the presumption to both excavation and fencing. In `officer-scope.facts` the clerk covers excavation alone. The record also checks an unknown field and two offences arising from one act. In `officer-employers.facts` a worker has two employers and later leaves one. The clerk's responsibilities and the partner's proof differ by company. The final pair of questions checks that an employment entry alone cannot establish corporate status. The manager in `harm.facts` retains the same answers with the act, company and offence specified.
 
 ## Questions for review
 
