@@ -66,6 +66,7 @@
     },
     "jf08": {
       "books": [
+        "jf08-deps.law",
         "jf08.law"
       ],
       "record": "jf08.cases.law",
