@@ -1,0 +1,10 @@
+# slice il2000529.slices.json reg
+## Dan asks about unrelated Ruth, who may also ask about Dan
+? yes: זכאי_לברר(@דן,@רות,@בטלפון)
+? yes: זכאי_לברר(@דן,@רות,@בכתב)
+? no: זכאי_לברר(@דן,@רות,@אחר)
+? yes: זכאי_לברר(@רות,@דן,@בטלפון)
+## Dan asks about himself
+? yes: זכאי_לברר(@דן,@דן,@בטלפון)
+? yes: זכאי_לברר(@דן,@דן,@בכתב)
+? no: זכאי_לברר(@דן,@דן,@אחר)

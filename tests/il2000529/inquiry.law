@@ -1,0 +1,19 @@
+# Written by tools/cases.py from inquiry.facts. Change that file.
+סוג אדם = דן, רות
+סוג בחירות = אין
+סוג בקשה = אין
+סוג גוף = אין
+סוג מבקש = אין
+סוג מניין = 0
+סוג מספר_יום = 45292
+סוג קלפי = אין
+סוג רשות = אין
+סוג שנה = 2024
+סוג תאריך = 20240101
+
+# לוח השנה
+כן מספרו_בלוח(20240101,45292)
+
+# Dan asks about unrelated Ruth, who may also ask about Dan
+
+# Dan asks about himself
