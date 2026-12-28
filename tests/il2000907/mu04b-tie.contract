@@ -1,0 +1,8 @@
+define case1()
+  under "Two farmer representatives have served for two years and one year" if not (הרכב_חקלאי_פגום(@צפון))
+define case2()
+  under "Gal and Dan have equal service and age, so neither outranks the other" if not (קודם_בוותק(@דן,@גל) or קודם_בוותק(@גל,@דן))
+define case3()
+  under "Gal and Dan have equal service and age, so neither outranks the other (2)" if (ותק_בוועדה(@גל,@2) and יושב_ראש_חקלאי(@גל,@צפון,@20261221) and יושב_ראש_חקלאי(@דן,@צפון,@20261221) and not יושב_ראש_חקלאי(@רות,@צפון,@20261221))
+define case4()
+  under "Gal and Dan have equal service and age, so neither outranks the other (3)" if not ((קודם_בוותק(@דן,@רות) and קודם_בוותק(@רות,@גל) and קודם_בוותק(@גל,@דן)) or (קודם_בוותק(@דן,@גל) and קודם_בוותק(@גל,@רות) and קודם_בוותק(@רות,@דן)))
