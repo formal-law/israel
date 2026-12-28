@@ -1,0 +1,8 @@
+define case1()
+  under "Dan leaves the director's office and the minister proposes him again" if not (חובת_נשיא_למנות_מנהל(@דן,@דן,@הנהלה))
+define case2()
+  under "Dan leaves the director's office and the minister proposes him again (2)" if not (חובת_נשיא_למנות_מנהל(@דן,@רות,@הנהלה))
+define case3()
+  under "Tal leaves a trusteeship and the minister proposes Tal again" if not (חובת_נשיא_למנות_חליף(@טל,@טל,@נאמנות))
+define case4()
+  under "Tal leaves a trusteeship and the minister proposes Tal again (2)" if not (חובת_נשיא_למנות_חליף(@טל,@גל,@נאמנות))

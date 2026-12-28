@@ -1,0 +1,8 @@
+define case1()
+  under "Ruth is proposed for the vacancy left by director Dan" if חובת_נשיא_למנות_מנהל(@דן,@רות,@הנהלה)
+define case2()
+  under "Ruth is proposed for the vacancy left by director Dan (2)" if not (חובת_נשיא_למנות_מנהל(@רות,@דן,@הנהלה))
+define case3()
+  under "Gal is proposed for the vacancy left by trustee Tal" if חובת_נשיא_למנות_חליף(@טל,@גל,@נאמנות)
+define case4()
+  under "Gal is proposed for the vacancy left by trustee Tal (2)" if not (חובת_נשיא_למנות_חליף(@גל,@טל,@נאמנות))
