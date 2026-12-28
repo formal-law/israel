@@ -1,6 +1,6 @@
 {
   "book": "../../../lawbook-israel/פקודת-פשיטת-הרגל-נוסח-חדש/rules.law",
-  "rules": "326bc62aba2705a03bcd6a206db7ea5559ca1f132659a4bb4fae64fc5e8d524f",
+  "rules": "7b96d13f1274c6348d47b49fab309a7a112f159196000e54e9ac57dd4f37243a",
   "spec": "477ea1afa152ae8259be810b8fe4a3c26b84b925ad965e829b4180ffeae59f74",
   "files": {
     "base-deps.law": "c9560821903fbdbb7165dd59e9a4f9b961d64d323ff057abcc4caa950e3ae2c5",
@@ -37,7 +37,7 @@
     "control-deps.law": "d0fcaa92d834979ab9527750846771ccd814d9c132b83e9b68fbd01ae632e644",
     "control.cases.law": "b83770a62890b3cbaa53705f49ffa03be0d90291cede1c57195def9a6d5aca1b",
     "control.contract": "45b6eed3eb47d3bca5aedee90f73ecf43cf794f25ee099a5467ff7d9464ccefd",
-    "control.law": "cdc112c31e8d6f7e053ee2730e9b38d4158991041fe81d332a5de509135dcd77",
+    "control.law": "b6be9a7fc1b12c8755837dcc4f8237647fffd65e948efdee9171e4f45d19d0c9",
     "discharge-deps.law": "5a44c047817b28b17bdb5f268feba41bb1f48238cd039a3de8c59bd985fbc5fe",
     "discharge.cases.law": "7b8aa75d37d45774da6488bd8b03f4b401f8cb9818cd5e15dd0daed3a0e22364",
     "discharge.contract": "44d9c9e89f98f294a581695fd74e8e34136e5d4358aaf95fbd1af4a2c85ce197",
