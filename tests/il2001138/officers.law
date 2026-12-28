@@ -1,0 +1,50 @@
+# Written by tools/cases.py from officers.facts. Change that file.
+סוג אדם = אלף, שי, דן, בית
+סוג אירוע = ראשון, שני, שלישי, רביעי
+סוג בקשה = אין
+סוג זמן = 2024022101
+סוג מסמך = אין
+סוג מספר = 0
+סוג מספר_יום = 45343
+סוג סכום = אין
+סוג עובד = אין
+סוג פיקדון = אין
+סוג שנה = 2024
+סוג שנת_דוח = 0
+סוג תאריך = 20240221
+
+# לוח השנה
+כן מספרו_בלוח(20240221,45343)
+
+# The same officer rebuts the presumption for only one of two corporate offences
+כן עבירת_תאגיד_שתיים_עד_ארבע(אלף,ראשון)
+כן עבירת_תאגיד_שתיים_עד_ארבע(אלף,שני)
+כן נושא_משרה(שי,אלף,ראשון)
+כן נושא_משרה(שי,אלף,שני)
+כן הוכיח_מניעה_כנדרש(שי,אלף,ראשון)
+לא הוכיח_מניעה_כנדרש(שי,אלף,שני)
+
+# Another officer qualifies only at the first event and cannot use the first officer's proof
+כן נושא_משרה(דן,אלף,ראשון)
+לא נושא_משרה(דן,אלף,שני)
+לא הוכיח_מניעה_כנדרש(דן,אלף,ראשון)
+לא הוכיח_מניעה_כנדרש(דן,אלף,שני)
+
+# Only the first corporation committed the second offence
+כן נושא_משרה(שי,בית,שני)
+לא עבירת_תאגיד_שתיים_עד_ארבע(בית,שני)
+לא הוכיח_מניעה_כנדרש(שי,בית,שני)
+
+# An employee alone committed the third offence
+כן נושא_משרה(שי,אלף,שלישי)
+לא עבירת_תאגיד_שתיים_עד_ארבע(אלף,שלישי)
+לא הוכיח_מניעה_כנדרש(שי,אלף,שלישי)
+
+# The fourth event lacks a rebuttal finding for one officer and a status finding for another
+כן נושא_משרה(שי,אלף,רביעי)
+כן עבירת_תאגיד_שתיים_עד_ארבע(אלף,רביעי)
+לא הוכיח_מניעה_כנדרש(דן,אלף,רביעי)
+
+# Whether the second corporation also committed the fourth offence remains undecided
+כן נושא_משרה(שי,בית,רביעי)
+לא הוכיח_מניעה_כנדרש(שי,בית,רביעי)
