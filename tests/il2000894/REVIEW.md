@@ -25,6 +25,14 @@ Each מעשה identifies conduct and a particular head of loss. Use distinct ent
 - §§78–87. `family.facts` checks living beneficiaries, six calendar months from death and individual particulars. Insurance, monetary benefits, employer deductions and contribution have distinct tests. `awards.facts` uses one ID per award, a common injured person and loss for related suits, and gross figures for qualifying employer decisions. A variation changes the amount from its date. Cancellation removes the award from the ordering.
 - §§88–93. `dates.facts` checks the police stay across the insolvency change, continuing conduct, discovery and the ten-year limit from damage. Supply actual discovery even when immediate. The last corresponding day counts, using month end if missing. Other limitation periods and tolling are outside scope. Admiralty, state procedure, diya, schedule amendments and the 1968 start are distinct from later commencement.
 
+## Proof burdens in §§38–41
+
+The earlier rules could shift the burden without a filed action. In §41 even a bystander who knew nothing about the incident could take the claimant’s place. Record each filed damages demand in `הוגשה_תובענה_על_הנזק` with its action, claimant, defendant and head of loss. Under §2 give a counterclaim or set-off its own ID, using the parties in that direction. An omitted filing is absent from the complete history. Use a varying row for a disputed filing. This record supplies the action at the stage under review. It does not decide standing or check filing dates against §89.
+
+Record proof of causation for each action, asset and loss. A missing finding remains open. The court’s §41 comparison concerns this defendant in that action for that loss. Use separate IDs for demands with distinct findings. Incident facts such as control and the claimant’s knowledge are shared across actions about the same loss. The model does not distinguish courts’ differing assessments of those facts.
+
+In `burdens.facts`, §§38–40 ask whether the named defendant faces the burden in any such action. An owner and custodian can face different actions. In `inference.facts`, §41 also requires the named claimant. Lack of knowledge or lack of ability to know suffices for that element. A trustee can be the claimant without suffering personal loss. These checks concern the burden of proof alone.
+
 ## Questions for review
 
 1. §21. The same crash breaks the debtor’s machine and injures the debtor. `trustee.facts` separates the property loss from pain. A whole-action reading could transfer both. Check decisions on mixed causes and the trustee’s right of recovery. Similar splits arise on statutory succession.
