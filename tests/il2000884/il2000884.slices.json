@@ -1,6 +1,6 @@
 {
   "book": "../../../lawbook-israel/פקודת-המכרות/rules.law",
-  "rules": "80a653bec587faa92e7c99aeac0bfde2874f10f0a3f059244592e412c6a73190",
+  "rules": "20b4ab28e2380f9fbf460cf259727bead0eff50971b998355a832486d0972b40",
   "spec": "0aa4747d18cefab2b2a28580c9ee04129cab767ae10b2dca7040f5d70dea854e",
   "files": {
     "calendar.cases.law": "4daca4d4a697da14a80c6f22ecbd148d4521fa43968e8ffe7135f42fbdf1ee68",
@@ -13,7 +13,7 @@
     "control-deps.law": "8b25a7748f354fbb6fda45fe49cd7f3f3b68ee925c9e1aba6d41d6e278e21377",
     "control.cases.law": "cead31f3e7d433512f55f026cacbcc4bac3005d92a9a4177482d5085cfbd3e84",
     "control.contract": "c5e86a982b0d8025c1922cbc9e10ee454ec90a08829c1e2fe3c854fb6775dc8d",
-    "control.law": "e6b818e9097ad0d44e1bce51f6f8d6c493f4e5e248dfb3ac2780710194e9dbe5",
+    "control.law": "843294707b704a27ad6cd654cf9ae2711b0776bd65a4eec2f03beb97b6b97a3f",
     "dealers-deps.law": "43511a681c0c462f0e6d8bb115b23e7c517fcb1cdea7d483ea1fafac2a228f9e",
     "dealers.cases.law": "9ace20a6745751e292c507c5acc16cde033506abbcd3d8fbf08832f0fb537ce6",
     "dealers.contract": "2c4a4460abf2378ac9218e8d00bdec235c81d0e72d3f1def943d8dcf9684a306",
