@@ -10,7 +10,9 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 
 Days are YYYYMMDD. Give each reporting year its first and last day. Acts, appointments, reports, demands, payments and weights are closed registers, so list all of them. Weights are whole tonnes, one value per person, stream, place and year. Mark one place as the national total and enter total marketing there. For noncommercial imports enter first use there. Enter marketing to one business separately. If a weight is missing, leave it out and use the open finding on the target. An unlisted appointment, permit or payment did not happen.
 
-For §7(b), give each permit its own identifier. Record whether it covers the batch and whether its terms cover the particular transfer by that owner from that business to that recipient by that method on that day. Supply a finding for each transfer even under a general permit. Missing scope evidence stays open. Two transfers with identical fields on one day cannot be distinguished.
+For §7(b), give each written instrument its own identifier. Record whether it covers the batch and whether its terms cover the particular transfer by that person from that business to that recipient by that method on that day. Supply a finding for each transfer even under a general permit. Missing scope evidence stays open. Two transfers with identical fields on one day cannot be distinguished.
+
+Supply the grantee's §2 roles at the business of origin on the issue day. The model checks the officer and grantee on that day. Section 7(b) leaves the effect of a grant to an ineligible person unsettled in this reading. A separate finding can resolve that defect for the instrument, grantee, business, issue day and transfer day. Without it, a matching document issued to an ineligible person leaves permission and the §15(a)(3) factual element open. Discharging the duty also requires owner status at transfer.
 
 ## Reading by section
 
@@ -30,6 +32,8 @@ For §7(b), give each permit its own identifier. Record whether it covers the ba
 The measurement screen has no unresolved flag. The records also test the change of officer, both sides of 1 July 2013 and refunds.
 
 In [the permit regression](removal-permit.facts), the former batch test allowed a landfill transfer on 2 July 2013 and ended Dan's duty. The revised model flags the factual element of §15(a)(3) that day. The covered transfer to North on 3 July ends the duty. The test varies one field at a time, checks that the second permit cannot supply the first one's scope and leaves the outcome for a second batch open.
+
+In [the grantee regression](permit-holder.facts), Dan qualifies at a different branch on the issue day. The earlier scope check accepted the document at both locations. The corrected check leaves his garage transfer unresolved even after he becomes manager there the next day. Gal's duty continues on the issue day because Dan held none of the four roles at that garage.
 
 ## Questions for review
 
