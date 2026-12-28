@@ -1,0 +1,4 @@
+define case1()
+  under "No population measurement or other qualifying number is supplied" if across some record (בכיר_מקומי(@מועצה)) and across some record (not (בכיר_מקומי(@מועצה)))
+define case2()
+  under "No population measurement or other qualifying number is supplied (2)" if across some record (יגיש_למפקח(@מועצה,@שופט_מקומי)) and across some record (not (יגיש_למפקח(@מועצה,@שופט_מקומי)))
