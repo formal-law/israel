@@ -17,6 +17,7 @@ Use YYYYMMDD, strict order for licence actions and hours from operative emergenc
 ## Reading by section
 
 * §§1–10 distinguish requests, impediments, proof of signature and website effectiveness. External powers, supervision and personnel procedures remain partial.
+* §10(1). In both editions, record separately whether each serving officer began service outside a special contract. Without a vacancy this finding is required for the proposed special contract. Omission leaves it open. [Special contracts](special-contract.facts) checks both entry histories, missing evidence and ordinary and special recruitment to a vacancy. Renewal rights remain outside this test.
 * §§10A–10X and schedules 4–6 separate placement, use and retention. Supply consistent approval lengths, end dates and cumulative operation. Technical standards, reporting details and exceptions for investigations, facilities and other authorities are partial.
 * §§11–49 and schedule 3 cover renewal, discharge, equipment, vetting, short terms and appointments. Supply statutory roles. Committee substitutions, confidential transfers and village assessments remain partial.
 * §46(a). Both editions now ask whether the guard’s village or group lies in the current commissioner’s district, commissioner first. We infer this link from §§1 and 41–46. Both roles remain necessary. Successors qualify. [Guard pay](guard-pay.facts) rejects cross-district pairs and leaves missing links open. Treasury advances (§46(b)) and special pay (§49(b)) fall outside this rule.
