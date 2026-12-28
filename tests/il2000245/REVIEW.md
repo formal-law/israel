@@ -15,6 +15,12 @@ Record installation responsibility once for each person and sign in `אחראי_
 In [roles.facts](roles.facts), Tal installs the sign as an employee, triggering the supervision rule for Gal as manager. Reversing Gal and the company fails the officer test.
 In [installation.facts](installation.facts), the former role made the §9C[2] charging test pass for both employees on both signs. It now passes only for each employee’s assigned sign and still passes for the manager on both. Noa has responsibility without employment and proves both elements of the defence only for the second sign.
 
+## Matching an offence under §9C
+
+Identify a §9B offence by actor, sign and kind. Use separate records for repeated acts with the same three values if the evidence differs. For supervision, also name the corporation. A field official needs both an assignment and an offence in that field at that corporation. Supply every applicable field, marking uncertain links with `משתנה`. Active managers and non-limited partners need no field match. [The field checks](fields.facts) separate installation from permit compliance and leave a possible second field open.
+
+Give the officer’s rebuttal for that corporation and offence. Give both elements of the charging defence for the same defendant and offence. Each sign-level question asks whether at least one offence qualifies. In [the two-offence record](defence.facts), the defences succeed on the permit breach while the failure to remove still supports both findings. The record also tests two actors and two employers. The model covers the supervision presumption only. It leaves direct proof of breach and the officer’s separate fine unresolved.
+
 ## Reading by section
 
 * **2, 14.** A sign needs both a permit and the name of the person who ordered it. Signs standing before publication came under the law after six months.
