@@ -1,6 +1,6 @@
 {
   "book": "../../../lawbook-israel/פקודת-העיריות/rules.law",
-  "rules": "20fc29b4de74266c73cd4b64cb95d7b37bb58b620445b76e90af2ae028af801c",
+  "rules": "1f7dc9b86775ee30957fdd9fa4dfbdea517f830f21758887bc1801129e942dc5",
   "spec": "76dd39c6b0332a310492c74f8dd3143688708c4d44502efe3fc32573e0166611",
   "files": {
     "mu01.law": "e3bcc8f9dd11d4672e2d7bc3c97965369bc83eba4c305682992c694ced182b78",
@@ -81,10 +81,10 @@
     "mu02f.cases.law": "b19f93826ef3eb11b27fec56bf0a0405207597567a0e87548046b109e848b872",
     "mu02f.contract": "1afb2bf1ad7123d678118e1820b2bd58dcce680de9f1827b8ca2fe6d560455a3",
     "mu02f.law": "ba2c2f15a967e95db25cc8f34c7badb2f13cbad16ad51d4787b5725b8e8f9922",
-    "mu02k-deps.law": "af5a278a22cecfdc8cc823c91e2d82477ff8a5fcb73c0060aeb692c6c4cf6a91",
+    "mu02k-deps.law": "d06b649ea7a6555d6510a42b28fab05c23034dc368f1d17194fce0f4bbd9b217",
     "mu02k.cases.law": "11ff807bf35bbd3abbace3aa09f582951fe948feaf5ab4600025e72e39ba490c",
     "mu02k.contract": "592ec8c76f76703db6960b348ea485c78f6174ed95eb6595478708dc71818be3",
-    "mu02k.law": "df20b4ba7deaf051db9a83543bfaf5494ff1fa7c8070d41a278a2695fa3501a5",
+    "mu02k.law": "3bc6be9286bece03d70ba106142d504fb373067d349b449a3b258028328aa9eb",
     "mu02p-deps.law": "9dea4bbb3a56334a06c6189ad13f8df354135a7b21ad586748bccd1dd0bf2b04",
     "mu02p.cases.law": "852f4232e1821bcd85ae5e84163f3f0f795e545fe280d375dca1d6c74c3a4c9a",
     "mu02p.contract": "70c2b11d8e18a330457fcbaae3fb9bb2813ca5755c5a3708e9fec0c5e9416b1f",

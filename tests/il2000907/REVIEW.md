@@ -25,6 +25,14 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 * A number that the law computes, such as residents plus two for each housing unit, must also be listed as a value of its type, or a rule that reads it finds nothing. See `mu01c-count`.
 * Regulations, ministerial orders and professional opinions are supplied as events or findings.
 
+### Municipal directors under §§122, 122א and 249א(5)
+
+In both editions the contract assembly uses the municipal corporation and board appointment rules from `mu08b`. Supply the corporation, formation under §249(30), the city's capital or voting share, any special company approval and the representative's capacity and appointment date. These registers are closed. Check external exclusions before using §249א. The shared model assumes one founding city per corporation and has no end date for an appointment.
+
+Record actual management or responsible employment in `מנהל_או_פקיד_אחראי`, including a directorship held as representative. For a council member or city employee on the board, supply `מכהן_רק_מכוח_ייצוג_העירייה(person, corporation, city, day)` when the evidence settles it. Give yes if every such office held by this person on that day derives solely from current representation of this city. Give no if an independent office remains. Withhold the finding if uncertain. Record capital or profit interests separately, including zero when known. Reassess in a separate record if undated management, holdings or relationships change.
+
+The undated `צד_אסור` checks the underlying link. The dated `צד_אסור_במועד` excludes only the particular representative office. In [the board cases](mu02k-board.facts), Yael's sole representative role supplies no ground to cancel the first contract or excuse restitution under §122א(ג). A separate office at the second signing permits both consequences after the minister acts. The third result stays open without the finding. A special company falls outside §249א. In [the stake cases](mu02k-stakes.facts), 11% independently triggers the bar and a missing stake leaves it open. A relative's separate office still counts. Section 122 continues to restrict participation in the discussion.
+
 ## Reading by section
 
 * **§§1–35.** Creation, merger and boundary change. Succession of rights, staff and pending proceedings. Population thresholds count two residents for each delivered housing unit only when both the 1,000 and the five per cent tests are met.
@@ -48,3 +56,4 @@ Left to external evidence: grounds such as "special reasons", public benefit, pr
 3. **§125ב(ג).** The mayor is silent for thirty days and then refuses. Does the late refusal open a new petition period? The draft takes the earlier date and does not extend it. Record `mu02f`.
 4. **§170ג(ד).** The mayor's remarks reach the committee late. Does its five-month period move? The draft does not move it. Record `mu05c`.
 5. **§330ד(ד).** More than a year has passed since the demand without an attachment, and the debtor received a yearly notice. The draft lets the old demand stand only while yearly notices continued, and leaves it open if nobody recorded them. Record `mu11`.
+6. **§122א(ה), §249א(5).** For a pre-term contract, which date controls the representative office? The draft assesses the link on entry to office because the duty to notify arises then. An independent role acquired afterwards leaves that initial assessment intact. Contracts made during the term use the signing date. The effect of a later change on continuing abstention warrants review. Records `mu02k-board`, `mu02k-stakes`.
