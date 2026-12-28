@@ -10,6 +10,13 @@ This first approximation retains the earlier actor, operation, permit, charge an
 - §§6–8A. Distinguish the offence, the captain's proof and the charge. The defence concerns dumping. A separate loading or authorization breach remains possible. Give the current role for each corporate officer, the judicial sentencing ceiling, the external corporate fine base and the benefit recipient. Money is in NIS. The ordinary amount is the baseline for comparison with enhanced penalties. General Penal Law powers, specific relief and Water Law procedures are outside the draft.
 - §§9–13, 15. Use actual convictions and one expense per payer and operation. Allocation includes joint liability and apportionment. Use elapsed months from first return after timely departure, rounding a partial month up. Record separate court debts, due dates reached and any later full discharge. The matching craft's equipment follows its collection route. The fund takes fees and fines. Other enforcement and legal routes remain available. Regulations cover implementation, including treaty-compatible materials, permits and fees.
 
+## Participant roles
+
+The permit coverage input in §§2 and 4 puts the holder before the performer. They can coincide.
+Section 6(c) tests the first person's role in the body named second. The draft checks incorporation separately under §6(e).
+In [enforcement](enforcement.facts) both the company and its manager face liability. The record shows a gain from the company's offence for the manager under §6(f). Reversing them defeats that additional fine.
+Section 5A distinguishes authority to execute an order from performing it. Section 9 keeps the expense claimant separate from the two conviction checks.
+
 ## Questions for review
 
 1. **§2(a).** An Israeli ship has lawful treaty approval abroad. [Operations](il2001044.facts) exempts the nationality route while a local-water or Israeli loading ground independently applies. Extending that approval to all three routes would change the coastal result. Check how other transport laws locate exceptions within lists.

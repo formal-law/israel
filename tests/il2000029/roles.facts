@@ -1,0 +1,6 @@
+## Both are corporations and only Shaked is a general partner in Rimon
+כן תאגיד(שקד)
+כן תאגיד(רימון)
+כן שותף_לא_מוגבל(שקד,רימון)
+? yes: נושא_משרה(@שקד,@רימון,@שיווק_א)
+? no: נושא_משרה(@רימון,@שקד,@שיווק_א)

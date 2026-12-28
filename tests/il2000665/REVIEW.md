@@ -28,6 +28,13 @@ The engine reproduced 13 differences in 45 answers across 27 runnable submission
 * §34. The listed matters are examples. Other regulations implementing this Act qualify. Identify all openings under §§23–24 so that the integrated school safeguards apply even when another ground also holds. See destinations.facts.
 * §4(c). The textbook answer changed from open to no. Five completed school years now exclude the shorter period even when a different school has used the book for four years. [The earlier check](hiring.facts) excluded the shorter value explicitly.
 
+## Registration roles
+
+The parent relation puts the parent first. Registration and notice inputs put the actor before the pupil.
+The paired questions in §§20–27 put the pupil first. Section 1 includes both children and adolescents.
+In [destinations.facts](destinations.facts), David registers Chen. Ruth’s notice leaves David’s declaration missing under §23. Reversing Chen and David gives no missing declaration.
+Prior registration can be recorded for a pupil without naming a parent. Section 33 asks about a parent and looks up a pupil at the school.
+
 ## Questions for review
 
 Under amendment §4(a), does an incumbent who also completed the qualifying study need the certificate condition in a new appointment? The text applies the condition to a person within paragraph (2). The draft requires it for that new decision while leaving continuing employment alone. Exemption solely under paragraph (1) could dispense with the condition. See teachers.facts. Guidance on renewals and on overlap with the distinct management route could clarify both.

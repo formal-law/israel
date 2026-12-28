@@ -10,6 +10,11 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 
 A sign is one installation at one place. The record says who installed it, when, what it shows and in which kind of area it stands. Whether drivers see it from a given road is open evidence. The road has the day on which it became an interurban road. Permits, approvals, appeals and warnings each have a day. Closed registers treat what is missing as not having happened. The amount of the fine in §61(a)(4) of the Penal Law is supplied.
 
+Both §9C provisions put the person whose role is checked before the corporation. Employment puts the employee before the employer.
+In `roles.facts`, Gal manages the company. Reversing the pair fails the officer test.
+Tal installs the sign as an employee, triggering the supervision rule for Gal. Tal's responsibility for installation supports the separate charging rule. That rule checks the responsibility field. It does not separately check employment or require that Tal performed this installation.
+The role and employment inputs have no dates, so the model cannot distinguish a change of personnel around the offence.
+
 ## Reading by section
 
 * **2, 14.** A sign needs both a permit and the name of the person who ordered it. Signs standing before publication came under the law after six months.

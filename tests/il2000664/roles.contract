@@ -1,0 +1,6 @@
+define case1()
+  under "Yael represents the parents at Uri's hearing" if עיון_מלא(@אורי,@יעל,@דיון) and not עיון_מלא(@יעל,@אורי,@דיון)
+define case2()
+  under "The pupil and parent can each challenge the team decision" if השגה_לוועדה(@אורי,@אורי,@צוות,@21) and השגה_לוועדה(@אורי,@טל,@צוות,@21)
+define case3()
+  under "The pupil and parent can each challenge the team decision (2)" if not (השגה_לוועדה(@אורי,@יעל,@צוות,@21))

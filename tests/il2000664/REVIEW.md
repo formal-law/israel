@@ -15,6 +15,12 @@ The [consolidation](https://he.wikisource.org/w/index.php?oldid=2967452) is cred
 
 Use one decision per pupil and determination, complete dated event lists, YYYYMMDD, Hebrew school years by ending year and elapsed calendar days. Snapshot and dated questions are separate. Supply findings as of the decision, real school-year dates and deadline calculations. A plan comparison covers one school year. The two pupil records explicitly exclude other disability-level pairs for tractability.
 
+## Pupil, parent and representative
+
+In [the role check](roles.facts), the §9(d) appointment pairs Uri, the pupil, with Yael, the professional. It does not identify which parent appointed her.
+Uri and his parent Tal can each challenge the team decision under §20E. Yael's appointment alone gives her no such standing.
+[The plan record](plans.facts) lists the parent first on a sent copy and the pupil first when asking whether a copy is still due.
+
 ## Questions for review
 
 Section 7(b)(2) speaks of notifying and §7(b)(4) expressly uses receipt. In choice.facts the parents notify on day fourteen and the committee receives it two days later. Treat effective notice as timely and give a further fourteen days from receipt for a hearing opportunity. If notification itself requires receipt, the committee may instead choose with priority for inclusion. Service rules could settle the distinction.

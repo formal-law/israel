@@ -1,0 +1,4 @@
+define case1()
+  under "Both are corporations and only Shaked is a general partner in Rimon" if נושא_משרה(@שקד,@רימון,@שיווק_א)
+define case2()
+  under "Both are corporations and only Shaked is a general partner in Rimon (2)" if not (נושא_משרה(@רימון,@שקד,@שיווק_א))

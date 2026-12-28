@@ -1,0 +1,8 @@
+define case1()
+  under "Tal applies for permission for Neta to marry" if רשאי_להגיש_בקשת_היתר(@חדש,@נטע,@טל)
+define case2()
+  under "Tal applies for permission for Neta to marry (2)" if not (רשאי_להגיש_בקשת_היתר(@חדש,@טל,@נטע))
+define case3()
+  under "Tal applies for permission for Neta to marry (3)" if בית_משפט_משפחה_רשאי_להתיר(@חדש,@נטע,@2024010103)
+define case4()
+  under "Tal applies for permission for Neta to marry (4)" if not (בית_משפט_משפחה_רשאי_להתיר(@חדש,@טל,@2024010103))

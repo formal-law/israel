@@ -13,6 +13,12 @@ This first approximation has author checks only. No lawyer reviewed it. At 1a55b
 
 Use complete dated filings and delivery records. The reporting controls distinguish missing content, recipient, date, delivery and form. Reported values are unaudited. An overdue submission can clear the outstanding duty while failing the exact date check.
 
+## Person order
+
+Under §5A the permit record and filing question put the subject first and the filer second. Both may be the same person.
+The parent, guardian and prospective spouse relations put the potential filer first. In roles.facts Tal seeks to marry Neta and applies for Neta. Reversing the pair changes the answer.
+Under §3 the first person married as a minor. The age limit applies to that person's age at filing. The filer comes second. The worker seeking to appear is tested separately.
+
 ## Questions for review
 
 §5. A child applies at sixteen and turns seventeen before decision. The draft uses age at decision, since the restriction addresses deciding. Filing-age guidance would change whether the statutory report is required. permits.facts checks hearing and report order.

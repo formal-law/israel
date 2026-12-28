@@ -79,3 +79,6 @@
 כן תנאי_4ב(מאושר)
 כן אישור_ועדת_חינוך(מאושר)
 ? yes: תקנות_לביצוע(@נוסף) and not תקנות_לביצוע(@פתיחה) and תקנות_לביצוע(@מאושר)
+
+## David registered Chen, so the missing declaration concerns Chen as pupil and David as parent
+? yes: חסרה_הודעת_הרושם(@חן,@דוד,@עיר) and not חסרה_הודעת_הרושם(@דוד,@חן,@עיר)

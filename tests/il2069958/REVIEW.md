@@ -12,6 +12,10 @@ Historical gaps: the 1933 original (chapter 127 p. 1269, [scan](https://fs.kness
 
 Each conversion has its own identifier, one convert, one former and one new community and one day. Days are `YYYYMMDD`. List all acts, appointments and district officers. An unlisted act did not happen. Residence, heads of communities, parentage, guardianship and satisfaction as to identity are open. Record a birth day only when it is undisputed. A certificate of acceptance is listed only if it attests acceptance in that very conversion.
 
+The §3(1) notice identifies whose consent was reported, then the addressee. The record does not identify the sender.
+The first person must have consented as the convert's parent or guardian. The second must have authority on the notice date.
+In [two records](roles.facts), Ruth consents as Dan's guardian. Only the notice naming Ruth first and the district officer second counts.
+
 ## Reading by section
 
 * §2(1). Certificate and notice are conditions of legal effect. The issuer is the head of the new community, or a local head whom that head appointed or recognised for the branch covering the convert's home. Office is tested on the day of the act.

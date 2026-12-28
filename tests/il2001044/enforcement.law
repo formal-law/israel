@@ -85,3 +85,5 @@
 # Enforcement before a later suspension. A challenge by someone other than the recipient
 כן שר_מבצע(דנה,הפסקה,5)
 כן חלפה_תקופה_ממסירה(הפסקה,חברה,5)
+
+# Both the company and its manager face liability. Only the manager received the gain

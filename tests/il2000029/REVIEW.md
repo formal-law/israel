@@ -26,6 +26,11 @@ Dates are YYYYMMDD. Closed registers treat what is missing as not having happene
 * **36.** A relative's holding binds a director only if the relative is an interested party. The duty to report does not depend on the exceptions.
 * **41–46.** The Law applies from 6 October 2011, six months after publication. §§42 and 44(b) apply from publication. The cost periods and reductions of amendment No. 5 are applied to the dates they name.
 
+**Order of parties.** In §7(e)(2) the quota candidate comes first and the rule checks the partner's producer status.
+In §32 the rule tests whether the first person is an officer of the second. In the [reversal check](roles.facts) both are corporations and only one is a general partner in the other.
+The manager and partner branches leave the act unused. The employee branch checks responsibility for the relevant area. A different employee may have performed the act.
+In §36 the relative or dependant comes before the person whose [conflict](council.facts) is being assessed.
+
 ## Questions for review
 
 1. **§8(b), 8(f).** A farmer milks one litre over quota under a Council instruction. The draft allows it. A strict reading of §8(b) forbids it although §8(f) assumes such instructions. See `production.facts`, first situation.

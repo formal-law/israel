@@ -16,6 +16,12 @@ Use one snapshot per parcel, interest, event and relevant decision. A person may
 
 Tree.facts preserves the eight earlier expectations and the strict 20 cm boundary detected by the earlier reading. It adds dates, earlier issue, appointment and an independent protection path. Duties.facts checks separate performance and replacement planting.
 
+In §17A the possible office holder comes first and the body second. The act may be the corporation's own or an employee's.
+[Roles](roles.facts) reverses the manager and the corporation while holding the employee's purchase fixed. Employment alone leaves the employee's own duty open.
+The second pair isolates management order. Both bodies employ the buyer, neither has another ground for supervision or rebuts the presumption, and only the association manages the company. This tests the model's direction without deciding whether a body can hold that office.
+In §10 one position links the community to its annual notice. The representative has no separate field.
+In §22 the record identifies the accused. The accused appears only in the check for absence of a request to have the report signer attend. The request puts the accused first. It names the signer but no specific report or proceeding, so a request can affect several reports for that pair.
+
 ## Questions for review
 
 * §15(b). The issuing officer posts the decision online just after the stated effective time. The draft finds late publication and takes the licence interval separately. Treating publication as constitutive would also affect criminal liability across similar licensing statutes. See duties.facts.

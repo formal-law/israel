@@ -18,6 +18,15 @@ Use the registered publication date 3 August 1956 for commencement. The survivin
 * **§§15–19, 22.** Supply actual qualifying choices and changes in addition to any eligibility facts. Separate written notice, grounds for disqualification, the minister's act and the special adult-conviction test. A court-approved change keeps notice and public registration where required. The certificate clock starts on receipt. Earlier public-document use may support backdating. Other rights and obligations survive. The rules assume a complete history of exercises and substantive validity for events supplied as completed outside the tested conditions.
 * **§§23–26.** Transfer of a listed power, publication and the delegate's actual decision have different effects. A person who considers themselves injured can seek the minister's final decision only on enumerated delegated subjects. Treat publication as a duty. Regulations remain with the minister, with consultation for marriage notices. The 1921 notice is repealed.
 
+## Person order
+
+In `il2000598.facts` Dan adopts Li. Under §1 Dan counts as Li’s parent and the reverse fails. The §5 surname question takes the child first, then the adopter.
+The later §5 order connects Dan to Gal, the deceased parent, through Li. The earlier provision can also use a recorded mother or father without a death record.
+For §6(b), the operation identifies the person who notified the registrar. The choice row records that person’s operation, the spouse and the notifier’s own choice.
+In `family.facts` Li gives notice and marries Dan. Naming Uri in the spouse field of Li’s choice prevents the wedding-date effect. The marriage and expiry rows follow Li’s perspective.
+The model assumes Li reported the recorded choice to the registrar. The notice record omits the option, and the rules do not compare the actual surnames to verify a change.
+The guardian comes first in §14. The person represented in `representatives.facts` is an adult.
+
 ## Questions for review
 
 1. **§5(b)–(c).** An unrelated adopter adopts a bereaved child on 29 April. Reading the reference in (c) to import every condition of (b) would leave no qualifying adoption. `il2000598.facts` imports bereavement and substitutes the adopter condition. For an earlier order without an opt-out, the complete deleted tail is needed.

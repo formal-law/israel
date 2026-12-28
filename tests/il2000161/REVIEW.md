@@ -28,3 +28,10 @@ One absence belongs to one worker on one day, with the minutes missed and the mi
 3. Section 1(א): half a day of the quota is left and the worker misses a whole day. The draft refuses that absence as a whole. The worker may record half of it as a separate absence.
 4. Section 1: "a year" is read as a calendar year (`days`). A year of employment is another reading.
 5. Section 1א: the parent of the spouse donates an organ. The draft gives nothing (`donation`).
+
+## Family roles
+
+The parent record takes the parent first and the child second. The child can be
+the worker or the spouse. In `spouse.facts` the illness rule links Ruth to Dan’s
+father through Dan and links Dan to his father directly. Both reversed pairs
+return no. The donation rule checks the worker’s own parent.

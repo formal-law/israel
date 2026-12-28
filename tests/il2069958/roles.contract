@@ -1,0 +1,4 @@
+define case1()
+  under "Two records differ only in whose consent was reported and who received notice" if דווחה_הסכמה(@ה1,@19640406)
+define case2()
+  under "Two records differ only in whose consent was reported and who received notice (2)" if not (דווחה_הסכמה(@ה2,@19640406))
