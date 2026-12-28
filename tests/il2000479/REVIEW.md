@@ -40,6 +40,12 @@ The measurement audit reports no remaining candidate, so no flag needs a justifi
 
 A second same-provider model compared the penalties, ages and time limits of all sections and the elements of the offences in chapters 7–11 with the text by reading; it found no wrong penalty and four mismatches in elements (§§146, 249א, 292 with 294, 335), now repaired; no lawyer reviewed it.
 
+## Supervisors under §424A(a), (b) and (f)
+
+One reply can concern two companies. Record direct reporting in the order officer, company, recipient and act. When migrating a three-field entry, insert the company where the officer was directly subject to the recipient's instructions. The officer, recipient and act alone cannot establish which company's reporting relationship applies. Supply the complete list of direct reporting relationships. Give CEO status separately for each officer, company and act. For a CEO use the company's board or its designee. An equivalent body or its designee qualifies where the company has no board.
+
+In [supervisor.facts](supervisor.facts), Dan gives Ruth a misleading reply concerning both companies, but reports directly to her only at Aleph. The same reply to Ruth satisfies the supervisor requirement only there. On a later omission at Bet, intent to deceive is established and awareness of possible serious harm remains open. Supply the right to withhold information separately for each officer, company, recipient and act. Under §424A(c) intent concerns the act of publishing a notice. Use separate acts for publications with different intentions.
+
 ## Questions for review
 
 1. §354(ו): the abuse ended when the victim was a child, and the old count from age 28 had run out only under the old §354 itself. Is that offence closed? The draft reads the law on the eve of the amendment with the old ages 28 and 23, so it stays closed. See `eve.facts`.
