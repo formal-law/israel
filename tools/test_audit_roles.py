@@ -104,6 +104,32 @@ class Roles(unittest.TestCase):
         self.assertEqual(complete["negated_only"], [{"line": 7, "positions": [2]}])
         self.assertEqual(result["totals"]["omissions"], 1)
         self.assertEqual(result["totals"]["negated_only"], 1)
+        self.assertEqual(complete["separate_people"], [])
+
+    def test_qualifications_shared_day_and_shared_matter(self):
+        path = audit.latest()["one"] / "rules.law"
+        path.write_text("""נתון appointed(x:אדם,t:תאריך) סגור
+נתון applied(x:אדם,t:תאריך) סגור
+נתון served(x:אדם) סגור
+נתון party(x:אדם,m:Matter) סגור
+נתון request(x:אדם,y:אדם) סגור
+הגדרה answer(x:אדם,t:תאריך,y:אדם)
+  לפי "1" אם appointed(x,t) וגם applied(y,t)
+  לפי "2" אם appointed(x,t) וגם served(y)
+  לפי "3" אם appointed(x,t) וגם קיים m:Matter (party(x,m) וגם party(y,m))
+  לפי "4" אם appointed(x,t) וגם applied(y,t) וגם אינו request(x,y)
+הגדרה matched(x:אדם,t:תאריך,y:אדם) כאשר request(x,y)
+  לפי "5" אם appointed(x,t) וגם applied(y,t)
+""")
+        result = json.loads(self.report("--json", "il1"))
+        _, answer, matched = result["books"][0]["groups"]
+        self.assertEqual(answer["separate_people"], [
+            {"line": 7, "positions": [1, 3], "via_date": True},
+            {"line": 8, "positions": [1, 3], "via_date": False}])
+        self.assertEqual(matched["separate_people"], [])
+        self.assertEqual(result["totals"]["separate_people"], 1)
+        self.assertIn("clause 7 person positions 1,3 linked only through head dates", self.report("il1"))
+        self.assertIn("clause 8 person positions 1,3 no shared chain of tests", self.report("il1"))
 
     def test_negative_route_can_lack_an_ownership_check(self):
         path = audit.latest()["one"] / "rules.law"

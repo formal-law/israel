@@ -34,6 +34,10 @@ level of any title.
    known. Never decide who acted by position alone. If changing direction
    would correct the rule, separate that repair from any renaming and
    show the changed answers.
+6. Try two people with the same qualification. Which one received
+   the request, handled the matter or made the decision? A common
+   date alone may be enough for general powers. A duty to respond
+   may belong only to the person asked.
 
 ### When should the checker enforce the direction?
 
@@ -92,6 +96,12 @@ positions appear out of order. Omissions flag positions missing from a
 whole clause or a path through its positive alternatives, including inside
 an existential. A second list reports positions used only under a
 negation on some route. Each other test is taken as a unit.
+For the remaining definitions, `separate_people` lists pairs with no
+chain of shared tests in a clause, or a chain only through dates in
+the head. It includes the coverage condition and joins across
+alternatives. For example, two people linked through the same file
+are connected even if the file has several unrelated applications.
+A repeated spelling in different scopes can hide a gap too.
 This is a way to locate passages to read. It cannot identify an actor or
 infer the legal effect of an omission.
 
@@ -217,3 +227,33 @@ that the neighbouring rules are sound.
 A useful control keeps every person and their position fixed, then adds
 one value for another case. [These comparisons](measurements.md) show
 how that can change the answer even when the people are joined correctly.
+
+## Reading earlier rules
+
+The first audit was run before the tool was committed. To reproduce
+the comparisons from this study, use the current audit with the drafts
+stored in Git. The title IDs and paths were stable across these
+revisions. This recipe applies only while those paths still match.
+Run it from the repository root with a revision such as `924cd5390`,
+`36b22dafa` or `3e8f479ea` as the first argument. Save the output
+outside the checkout. Each temporary file contains one edition.
+
+```python
+import json, subprocess, sys, tempfile
+sys.path.insert(0, "tools")
+import audit_roles as audit
+
+revision = sys.argv[1]
+books = []
+ids = audit.titles()
+for name, folder in audit.latest().items():
+    path = str((folder / "rules.law").relative_to(audit.ROOT))
+    data = subprocess.check_output(["git", "show", revision + ":" + path])
+    with tempfile.NamedTemporaryFile(suffix=".law") as f:
+        f.write(data)
+        f.flush()
+        doc = json.loads(audit.law("--lexicon", audit.LEXICON, "structure", f.name))
+    groups = audit.groups(data.decode(), doc)
+    books.append(dict(id=ids[name], path=path, groups=groups))
+json.dump(dict(books=books, totals=audit.totals(books)), sys.stdout)
+```

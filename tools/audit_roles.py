@@ -25,9 +25,15 @@ only under a negation on some route. A missing agreement, for instance,
 cannot by itself establish that a person is an eligible owner. Follow
 conjunctions, alternatives and positive existentials. Treat other tests
 as units. Check the coverage, caller and actual evidence separately.
+
+For other person groups, look for two positions in a clause that share
+no chain of tests, or only share one through dates in the head. Try two
+qualified officials on the same day. General powers often apply to both.
+An actual request, order or response can belong to just one of them.
 """
 import argparse
 from collections import defaultdict
+from itertools import combinations
 import json
 from subprocess import TimeoutExpired
 import sys
@@ -37,6 +43,7 @@ from history import ROOT, require
 from test import LEXICON, latest, law
 
 PERSON = "אדם"
+DATE = "תאריך"
 
 
 def locate(source, doc):
@@ -91,6 +98,45 @@ def mentioned(tree, *, routes=True, skip_negated=False):
     return set().union(*(mentioned(child, routes=False) for child in tree))
 
 
+def tests(tree):
+    """Variables in each test. Combine alternatives and retain negative tests."""
+    if not isinstance(tree, list) or not tree:
+        return
+    tag = tree[0]
+    if tag in ("and", "or"):
+        yield from tests(tree[1])
+        yield from tests(tree[2])
+    elif tag in ("some", "every"):
+        yield from tests(tree[3])
+    elif tag == "not":
+        yield from tests(tree[1])
+    else:
+        yield mentioned(tree, routes=False)
+
+
+def connected(edges, start, skip):
+    reached = {start}
+    while True:
+        size = len(reached)
+        for edge in edges:
+            if edge & reached:
+                reached.update(edge - skip)
+        if len(reached) == size:
+            return reached
+
+
+def separate_people(relation, fields):
+    """Screen whole clauses conservatively. A shared spelling can mask a gap."""
+    dates = {name for name, sort in relation["roles"] if sort == DATE}
+    coverage = list(tests(relation["coverage"]))
+    for clause in relation["clauses"]:
+        edges = coverage + list(tests(clause["body"]))
+        for i, j in combinations(fields, 2):
+            if fields[j] not in connected(edges, fields[i], dates):
+                via_date = fields[j] in connected(edges, fields[i], set())
+                yield dict(line=clause["line"], positions=[i, j], via_date=via_date)
+
+
 def groups(source, doc, sort=PERSON):
     assumptions = locate(source, doc)
     carriers = {name: spec[1] for name, spec in doc["types"]["sorts"] if spec[0] == "role"}
@@ -115,10 +161,13 @@ def groups(source, doc, sort=PERSON):
                     positions_in_negation = [i for i, role in fields.items() if role in indirect]
                     if positions_in_negation:
                         negated_only.append(dict(line=clause["line"], positions=positions_in_negation))
+                separate = []
+                if kind == "derived" and t == PERSON and not (omissions or negated_only):
+                    separate = list(separate_people(item, fields))
                 by_name[item["name"]].append(dict(
                     kind=kind, name=item["name"], line=item["line"], sort=t, positions=indices,
                     sorts=[item["roles"][i - 1][1] for i in indices],
-                    omissions=omissions, negated_only=negated_only,
+                    omissions=omissions, negated_only=negated_only, separate_people=separate,
                     roles=list(fields.values()), unnamed=[i for i, r in fields.items() if not r],
                     one_letter=[i for i, r in fields.items() if one_letter(r)], calls=[]))
     if not by_name:
@@ -184,6 +233,7 @@ def totals(books):
                   reversed=sum(c["reversed"] for c in uses),
                   omissions=sum(bool(r["omissions"]) for r in rows),
                   negated_only=sum(bool(r["negated_only"]) for r in rows),
+                  separate_people=sum(bool(r["separate_people"]) for r in rows),
                   one_letter_calls=sum(bool(c["one_letter"]) for c in uses))
     for kind in ("input", "derived"):
         selected = [r for r in rows if r["kind"] == kind]
@@ -210,6 +260,9 @@ def worklist(book):
         for finding in row["negated_only"]:
             print("  clause", finding["line"], "a route mentions only under negation, positions",
                   numbers(finding["positions"]))
+        for pair in row["separate_people"]:
+            link = "linked only through head dates" if pair["via_date"] else "no shared chain of tests"
+            print("  clause", pair["line"], "person positions", numbers(pair["positions"]), link)
 
 
 def main(argv=None):
@@ -239,6 +292,8 @@ def main(argv=None):
           "{local} with local roles, {reversed} reversing head positions.".format(**counts))
     print("{omissions} groups have a clause route omitting at least one position.".format(**counts))
     print("{negated_only} groups have a route using a position only under negation.".format(**counts))
+    if sort in (PERSON, None):
+        print("{separate_people} other groups have a person pair with no link beyond possible head dates.".format(**counts))
     if args.ids:
         for book in books:
             worklist(book)

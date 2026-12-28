@@ -39,9 +39,11 @@ the same situation. The agreement counts describe spellings already
 used by authors who could see both sides. They are no measure of
 prediction accuracy.
 
-To reproduce the selection at either revision, save
+For current drafts, save the output of
 `python3 -B tools/audit_roles.py --json` as `audit.json` outside the
-checkout. In the directory with that file, collect each input as follows.
+checkout. For the comparisons below use [the same audit on earlier
+rules](roles.md#reading-earlier-rules). The first snapshot predates the
+tool. In the directory with the JSON file, collect each input as follows.
 
 ```python
 import json
