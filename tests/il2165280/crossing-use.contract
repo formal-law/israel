@@ -1,0 +1,4 @@
+define case1()
+  under "One finding about time. The taxi makes a licensed service trip only on the outward crossing" if פטור_סמוכים(@מונית,@מזרחה)
+define case2()
+  under "One finding about time. The taxi makes a licensed service trip only on the outward crossing (2)" if not (פטור_סמוכים(@מונית,@מערבה))

@@ -1,0 +1,8 @@
+define case1()
+  under "The first appointment is made on the following day" if מועד_מינוי(@חברה)
+define case2()
+  under "A 31 minute gap is supplied in reverse order" if not (פטור_סמוכים(@רכב,@מזרחה))
+define case3()
+  under "A 31 minute gap is supplied in reverse order (2)" if not (פטור_סמוכים(@רכב,@מערבה))
+define case4()
+  under "A 31 minute gap is supplied in reverse order (3)" if מרווח_בין_חציות(@מזרחה,@מערבה,@31) and מרווח_בין_חציות(@מערבה,@מזרחה,@31)

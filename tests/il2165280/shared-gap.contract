@@ -1,0 +1,8 @@
+define case1()
+  under "With no gap evidence both answers remain open but cannot disagree" if across some record (פטור_סמוכים(@רכב,@מזרחה)) and across some record (not (פטור_סמוכים(@רכב,@מזרחה)))
+define case2()
+  under "With no gap evidence both answers remain open but cannot disagree (2)" if across some record (פטור_סמוכים(@רכב,@מערבה)) and across some record (not (פטור_סמוכים(@רכב,@מערבה)))
+define case3()
+  under "With no gap evidence both answers remain open but cannot disagree (3)" if not (פטור_סמוכים(@רכב,@מזרחה) and not פטור_סמוכים(@רכב,@מערבה))
+define case4()
+  under "With no gap evidence both answers remain open but cannot disagree (4)" if not (פטור_סמוכים(@רכב,@מערבה) and not פטור_סמוכים(@רכב,@מזרחה))
