@@ -43,3 +43,11 @@
 לא ברשות(גד,חצר)
 
 # An earlier certificate during a change of office
+
+# The yard served exclusively as a permanent place of worship
+כן פולחן_בלעדי_קבוע_בהכרעת_דתות_אם_נחלקו(חצר)
+לא בעלות_מקורית(גד,חצר)
+לא בעלות_מקורית(דן,חצר)
+לא בעלות_מקורית(שר,חצר)
+לא בעלות_מקורית(נאמן,חצר)
+לא בעלות_מקורית(יורש,חצר)

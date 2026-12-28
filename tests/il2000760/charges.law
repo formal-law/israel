@@ -1,0 +1,22 @@
+# Written by tools/cases.py from charges.facts. Change that file.
+סוג אדם = טל, דן, גל
+סוג גיל = 0
+סוג הוצאה = אין
+סוג מועד = 2020121000
+סוג תיק = א, ב, ג, ד
+
+# A section 2 charge in one file and only pre-charge proceedings in another
+כן נאשם_בעבירה_אחרת_לפי_החוק(א,טל)
+כן הליך_לפי_החוק_לפני_אישום(ב,טל,2020121000)
+
+# Rebuttal on the sole charge leaves section 27 applicable to the accused
+כן נאשם_בסיוע_או_במסחר(ג,טל,מחסה,דן)
+כן הוכחה_נגד_ידיעה(ג,טל,מחסה,דן)
+
+# Separate findings for sections 6 and 8 in another file with the same parties
+כן נאשם_בסיוע_או_במסחר(ד,טל,מחסה,דן)
+כן נאשם_בסיוע_או_במסחר(ד,טל,חוזר,דן)
+משתנה הוכחה_נגד_ידיעה(ד,טל,מחסה,דן) = rebuttal
+
+# A second accused in the same file has no rebuttal for the same recipient
+כן נאשם_בסיוע_או_במסחר(ד,גל,מחסה,דן)

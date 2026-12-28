@@ -1,5 +1,7 @@
 # Written by tools/cases.py from closure.facts. Change that file.
 סוג אדם = רות, דן
+סוג דיווח = אין
+סוג דרישת_מידע = אין
 סוג כמות = 11
 סוג מוסד = כללי, דתי
 סוג מממן = אין

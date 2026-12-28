@@ -16,6 +16,16 @@ The [amending Act](https://fs.knesset.gov.il/24/law/24_lsr_635944.pdf) passed 27
 
 Use one inquiry per reporting event and separate decisions, measures and dockets. Lists of dated events are complete except explicit disputes. Undated roles and professional or judicial findings refer to the act under review. A standing appointment fact applies to an isolated snapshot. Dated worker appointments govern the reporting and referral sequence. Same-day performances here follow their matching triggers.
 
+## Penalty questions under §18
+
+Choose the ground when migrating a question. For obstruction under §18(a)(1) or refusal, nonattendance or disobedience under §18(b)(2)–(3), [ask about the actor alone](actor.facts). The findings cover the qualifying conduct, including the relevant function, summons, direction or question. They do not identify separate incidents.
+
+For [disclosure under §18(a)(2)](penalties.facts), retain the person disclosing, recipient and act in that order. This covers prohibited disclosure under §17. In the example Dan obstructed and refused. Both old questions therefore returned yes even for a disclosure to a recipient with a justified interest and a pending report with no punishable omission. Both specific grounds now give no.
+
+For [failure to report under §18(b)(1)](omissions.facts), keep reporter and subject first. Append the §3 inquiry and the alleged omission day to both the finding and the question. Use a separate finding and question for the appointed doctor, with the doctor first and the same subject and inquiry. If an older finding names only the pair, establish the stage, inquiry and day before assigning it. A January encounter with no duty cannot borrow one from a March encounter. A pending duty requires a separate finding of omission because §3(a) sets no express deadline. Delivery through the day in question counts. Later delivery leaves an earlier finding intact.
+
+I include the doctor's duty to forward the same notification because §18(b)(1) refers to delivery of the §3 notification by whoever owes it. A narrower reading would cover only the initial report. The worker's immediate §3(b) notice concerns receipt of that report. I model the worker's duty separately and leave its inclusion in the penalty for review. These are model readings without legal review.
+
 ## Questions for review
 
 * §7A(e) still refers to repealed subsection (c). Does a newly eligible resident attract local cofunding? The calculation uses a quarter of the cost remaining after personal participation if the reference reaches the person. I leave that threshold open. Reading it literally could exclude new cases.

@@ -1,5 +1,7 @@
 # Written by tools/cases.py from notices.facts. Change that file.
 סוג אדם = דן, רות
+סוג דיווח = אין
+סוג דרישת_מידע = אין
 סוג כמות = 11
 סוג מוסד = מקיף
 סוג מממן = אין

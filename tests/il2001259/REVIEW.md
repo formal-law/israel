@@ -14,11 +14,30 @@ The earlier comparison of the [pinned mirror](https://he.wikisource.org/w/index.
 
 ## Information demands under §§5–6 and 11
 
-Determine authority and responsibility on the demand date. Each lawful request stays pending for its original addressee until a full reply to that requester, using the prescribed form where applicable. Supply all requests and answers, matching the two people, school, topic and demand date. Use one request per such combination. Changes of personnel may require a separate assessment.
+Determine authority and responsibility on the demand date. Each lawful request stays pending for its original addressee until a full reply to that requester, using the prescribed form where applicable. Supply all requests and answers. A request is identified by the two people, school, topic, request identifier and demand date. Changes of personnel may require a separate assessment.
+
+To migrate a record, insert the request identifier after the topic in `דרש_מידע`, `דרישת_מידע_כדין`, `מסר_מידע_כנדרש` and `מנע_מידע_במענה_לדרישה`. Keep the requester first on the demand and the addressee first on the reply or withholding. If the same official made several requests on the same topic that day, recover each from the source and record a reply against each request it fully answers. A combined entry cannot tell which requests it covered. Ask `מידע_נדרש_לפי_דרישה` with the arguments of the demand followed by the inquiry date for one request. The shorter `מידע_נדרש` still asks if any information on that topic remains due.
 
 An unanswered demand alone does not establish a §11 failure. Match any withholding to the dated lawful demand and the day of failure. An earlier full reply defeats a later allegation concerning that request. A later answer leaves an established earlier failure intact. For a failure and reply on the same day the draft assumes the failure came first. Use separate records for other sequences.
 
-A two-question check found that an unanswered attendance request disappeared the next day. Both answers now match on the original record. `attendance.facts` checks the wrong recipient, a repeated demand and separate findings of withholding. `religion.facts` checks an earlier request after exemption.
+In [attendance.facts](attendance.facts) Dan requests two classes' attendance records on the same day. He receives only class A's reply the next day. Class B's reply goes to Tal. Previously the reply to Dan cleared both requests and defeated the third-day withholding allegation. The request for class B now stays pending. Withholding its records on the third day supports the fine even after Dan receives them on the fourth. A new request for class B has its own response. In [religion.facts](religion.facts) a demand made before exemption survives the grant. A fresh demand on the grant date fails.
+
+## Grounds for the §11 fine
+
+This model reading has no legal review. The manager or person in charge must be responsible on the day of the act. Ask `קנס_ביקורת` with that person, school and day for any §11 ground. The 750-lira amount in `קנס` is unchanged. The draft does not count penalties for multiple acts.
+
+The former four-place question used its second person for three different roles. To recover a particular ground, use the corresponding question below. Entry and withholding evidence retain their original order of people.
+
+| Question | Arguments |
+| --- | --- |
+| `קנס_סירוב_כניסה` | responsible person, entrant, school, day |
+| `קנס_מניעת_מידע` | responsible person, requester, school, topic, request identifier, demand day, failure day |
+| `קנס_מידע_כוזב` | speaker, school, statement, day |
+| `קנס_מידע_כוזב_לנמען` | speaker, recipient, school, statement, day |
+
+Section 11 specifies the authorised entrant and ties withholding to information owed under §§5–6. The final clause separately says the speaker knowingly supplies false information. The draft requires actual communication in the context of oversight, including a visit or health inspection. It requires neither a prior request nor identification of the recipient. A narrower reading requiring delivery to the requesting official would exclude the statement to Tal in [inspection.facts](inspection.facts). Dan requested attendance information and was refused entry. The former combined answer for Dan was yes even while withholding was uncertain. The withholding answer now varies with the evidence.
+
+For each old `מידע_כוזב_ביודעין` entry, recover the individual statements from the source. List each communication in `מסר_מידע_לעניין_הביקורת`, using a separate identifier per statement by that speaker at that school on that day. Record falsity in `דיווח_כוזב` and the speaker's knowledge of that falsity at delivery in `ידע_שהדיווח_כוזב` with the same arguments. Record the recipient second in `נמען_הדיווח` when known. A negative or disputed combined entry alone cannot determine which finding failed or remains uncertain. Missing findings remain open. The test separates three statements to Tal, checks a delivery with an unidentified recipient and leaves Ruth's fine dependent on her own knowledge.
 
 ## Questions for review
 

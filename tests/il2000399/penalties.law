@@ -1,0 +1,41 @@
+# Written by tools/cases.py from penalties.facts. Change that file.
+סוג אדם = דן, רות, גל
+סוג בחירות = אין
+סוג בקשה = אין
+סוג גוף = אין
+סוג מאית = 100
+סוג מספר = 1
+סוג מפלגה = אין
+סוג נכס = אין
+סוג סכום = 1
+סוג עת = 2026071600
+סוג פעולה = חופשה, דפוס, שי, שני, נסיעה, מתנה
+סוג רשם = אין
+סוג שימוש = אין
+סוג שעה = 0
+
+# Dan spent grant money on a holiday. Neither Gal nor Ruth made that payment to him
+כן ניצל_מענק_למטרה_זרה(דן,חופשה)
+לא ניצל_מענק_למטרה_זרה(דן,דפוס)
+לא ניצל_מענק_למטרה_זרה(רות,חופשה)
+לא קיבל_מהתורם(דן,גל,חופשה)
+לא קיבל_מהתורם(דן,רות,חופשה)
+
+# Only Dan received the gift from Gal, a minor
+כן קטין(גל,שי)
+כן העברה_למועמד(דן,גל,שי)
+כן קיבל_מהתורם(דן,גל,שי)
+לא קיבל_מהתורם(דן,רות,שי)
+לא קיבל_מהתורם(גל,דן,שי)
+
+# Receipt of a second gift from Gal and misuse of a grant for travel are independently unresolved
+כן קטין(גל,שני)
+כן העברה_למועמד(דן,גל,שני)
+
+# For Ruth's gift the sole question under the source restriction is whether her identity and address were verified
+כן קיבל_מהתורם(דן,רות,מתנה)
+כן העברה_למועמד(דן,רות,מתנה)
+לא תורם_תאגיד(רות)
+לא קטין(רות,מתנה)
+לא אנונימי(מתנה)
+לא מזומן_מעל_מאתיים(מתנה)

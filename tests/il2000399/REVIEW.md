@@ -13,6 +13,25 @@ At `1a55bdb5` refrigerator safety informed evaluating each asset and the authori
 - §§28כט–28מא. In `grants` separate candidate voting rights from party membership totals. Require both recipients to have all three documents at filing and include the entire twentieth day before the primary. A late document cannot cure the earlier application here. Keep grants, loans and their performance separate. In `renew` supply the first instant of the four-month anniversary and check thirty further days, then the forfeiture warning and fourteen days. Late replacement does not automatically reverse acceleration. In `admission` test actual entry through the anniversary of the opening sitting, balances, collection and the half-salary ceiling. Retain the 60% floor, loan offset and earlier partial grant. Supply actual deductions, repayment amounts, adjusted guarantees and notice details. Protection against assignment, installment calculations, later refunds, and net awards are incomplete.
 - §§29–35. Public inspection and original consequential amendments, including list signatures, concern this enactment. No inference about the later state of recipient statutes. Justice Minister regulations require approval. Publication 9 April 1992, commencement one year later.
 
+## Possible recipients of an allocation under §28כה3(a)(2)
+
+The model allows Gal to operate the camera in Dan's assigned office. The exception depends on who could hold that asset at the time of use. With incomplete evidence an additional person can still be a qualifying holder. In the earlier [filming](filming.facts) and [warehouse](il2000399.facts) records, adding a name alone left the crew and warehouse penalties and the later prevention order open. Denying both kinds of allocation to that person restored all three answers.
+
+Where the evidence identifies **all possible recipients**, set `רשימת_מקבלי_הקצאה_אפשריים_מלאה` for that asset and instant and enter each possible recipient in `ברשימת_מקבלי_הקצאה_אפשריים` (person, asset, instant). Include every actual recipient. The model excludes anyone omitted from a declared complete list, even if other entries conflict. Each listed person's status and actual allocation still need evidence. Earlier records without a completeness finding retain their open allocation inputs.
+
+In `filming`, the list for the crew budget is incomplete before the amendment. Adi's allocation then depends on the State allocation finding. Only Dan is a possible recipient of the budget at the later instant. In the warehouse test Dan and Ruth are both possible recipients. The State assigned it to Dan and the office finding concerns Ruth. Adding Adi to the record leaves the penalty intact.
+
+## The two grounds tested under §28כו(a)
+
+This is a model reading without legal review. Replace questions about `שלוש_שנים_או_קנס` according to the act alleged. The inputs keep their order and remain open when omitted.
+
+- For (1), ask `שלוש_שנים_או_קנס_על_קבלת_תרומה` with recipient, donor and transaction. The penalty concerns the recipient. Both actual receipt and the §28ד restriction must match that direction and transaction. Giving is a separate question under (d)(2).
+- For (3), ask `שלוש_שנים_או_קנס_על_שימוש_במענק` with the grant recipient and the particular use. Drop the second person. Supply `ניצל_מענק_למטרה_זרה` for each use to indicate whether that recipient used a grant received under division D for a purpose outside their campaign in the primary it funded. Give different uses separate identifiers.
+
+In [penalties.facts](penalties.facts), Dan's holiday expense triggered the old combined answer with either Gal or Ruth in the donor position, despite both receipts being denied. Only grant misuse is established for that expense. A separate gift from Gal engages the receipt penalty for Dan. An old positive answer alone cannot identify the ground. Check the underlying facts or ask both questions.
+
+These tests cover only the source restriction and the supplied grant finding. Loans, other receipt restrictions, (a)(2), the giver's penalty and use outside the election period solely as a timing issue remain outside these two rules.
+
 ## Questions for review
 
 §7. The registrar refuses despite no objections. The draft awaits Supreme Court resolution because §6(d) requires referral. A literal disjunction in §7 could compel registration immediately. `registration` isolates this conflict. Practice when refusal coincides with an empty docket would distinguish the readings.

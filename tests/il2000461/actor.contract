@@ -1,0 +1,6 @@
+define case1()
+  under "Section 18 with only the actor identified" if מאסר_ששה_חודשים_על_הפרעה(@דן)
+define case2()
+  under "Section 18 with only the actor identified (2)" if across some record (קנס_500_לירות_על_סירוב_או_אי_התייצבות_או_אי_ציות(@דן)) and across some record (not (קנס_500_לירות_על_סירוב_או_אי_התייצבות_או_אי_ציות(@דן)))
+define case3()
+  under "Section 18 with only the actor identified (3)" if (קנס_500_לירות_על_סירוב_או_אי_התייצבות_או_אי_ציות(@דן) and סירוב_או_אי_התייצבות_או_אי_ציות(@דן)) or (not קנס_500_לירות_על_סירוב_או_אי_התייצבות_או_אי_ציות(@דן) and not סירוב_או_אי_התייצבות_או_אי_ציות(@דן))

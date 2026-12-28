@@ -11,6 +11,21 @@ At `1a55bdb5` refrigerator safety informed separating a permitted appointment fr
 - §§15–20A. Reimbursement is discretionary for §§13–14. Keep closed proceedings, exceptions for attendance, medical autonomy, the four offence routes and individual or corporate sanctions. Statutory welfare powers, ministry responsibilities and the chief worker's role are separate. Report completeness is tested per reporting year. Apply amendment §20 on publication. Compare §16(b)'s former Labour and Welfare committee with the former combined annual-report committee, assuming no temporary override. The three-child order needs instrument-specific approval and submission from 1 August 2023. The earlier wrong-order mutation failed the other-instrument check.
 - §§21–24. Checked the incorporated text in [SH 1577, pp. 180–181](https://fs.knesset.gov.il/13/law/13_lsr_211736.PDF). Population registration remains separate from §16 entry. Include temporary registration rulemaking and family jurisdiction. Model qualifying receipt of custody for original insurance and employment coverage. Outside formulas, leave duration, insurance payment timing and later changes in those laws remain external.
 
+## Offences and penalties under §19
+
+Model reading only, without lawyer review. For each former six-field offence, imprisonment or fine question, identify the alleged conduct. Use the corresponding offence below and the same arguments for its `מאסר_שנה_בשל_…` and `קנס_שישים_ואחת_א_ארבע_בשל_…` questions. Check each relevant ground separately. A combined answer alone cannot identify it.
+
+| Provision | Offence | Arguments in order |
+| --- | --- | --- |
+| §19(1), §2 | `עבירת_הפריה_או_השתלה` | actor, act, carrier, agreement, institution |
+| §19(2), §6(b) | `עבירת_תמורה` | actor, act, agreement |
+| §19(3), §7 | `עבירת_הסכם` | actor, act, agreement |
+| §19(4), §10(c) | `עבירת_העברה_למשמורת` | actor, act, agreement, child |
+
+Use a fresh act for each distinct transaction or procedure, including separate handovers of twins. Supply `מבצע` for each actual actor. Either giving or receiving counts for payments and custody. These facts do not distinguish the two directions. A carrier, intended parent or bystander has no presumed conduct. In [offences](offences.facts) reversing the actor and carrier defeats the charge. A missing corporate finding leaves the two penalties dependent on opposite answers for the same actor. The draft does not decide corporate attribution or calculate the external fine.
+
+For §6(b), replace `תמורה_מצד_או_מועמד_או_אליו_בישראל` from the underlying evidence. Record whether the agreement is in Israel, whether the consideration is for performance, and whether the actor is a party to that version or seeking to become one at that payment. Supply actual approval under §6(a) separately. Missing findings remain open. In [consideration](consideration.facts) the combined fact formerly made the outside payer liable through the recipient's status. Under this reading only the qualifying actor who gave or received the payment commits this offence. The model leaves capacity to seek entry to the record.
+
 ## Questions for review
 
 §11(a). The parents miss seven days but the court accepts a late application before the worker files. The draft ends the need for duplicate filing and retains the missed deadline. A mandatory independent filing would change that result. Court practice handling late applications would help. See the timely filing and missed deadline in `applications`.

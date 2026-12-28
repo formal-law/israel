@@ -22,6 +22,17 @@ Ordinary findings are snapshots for the identified application, act or proceedin
 
 In `experience.facts` the representative has four years and a different candidate has five. Adding the second value previously left the first result open. Each person and profession identify one experience measurement at nomination and one transition assessment date. The dated threshold comparisons hold experience fixed. A missing exact measurement leaves the applicable experience band or side of the amendment open. Conditions during a permit or under a postponement may hold on several dates.
 
+## Physician associate permissions under §§26A–26C
+
+Replace a question about `היתר_עמית` with the applicable grounds below. Combine them with “or” for the former question about a named grant or emergency relief. Both require the associate’s certificate and exclude Schedule 4.
+
+- `היתר_עמית_בהרשאה` keeps the order associate, specialist, profession, act. The specialist must have issued the approved personal authorization for that act and supervised it. The evidence for both goes specialist first. Check each relevant specialist separately. Searching every person for a possible grant would let an unrelated person with missing evidence reopen a denial.
+- `היתר_עמית_בחירום` takes associate, profession, act. The urgent treatment and medical emergency remain one finding. Section 26A(c) names §26A(a) and §§26B–26C. The draft consequently waives supervision and both sets of conditions on this ground, even when a grant exists.
+
+Recheck the evidence behind `תנאים_והגבלות_קויימו`. Record compliance with the grant including its site in `תנאי_ההרשאה_לרבות_המקום_קויימו` (specialist, associate, act). Record compliance with applicable §26C restrictions and conditions in `הגבלות_ותנאי_התקנות_קויימו` (associate, act), true if none apply. Leave unknowns open. In `supervision.facts` Dan and Ruth both authorize and supervise a visit. Only Dan’s grant covers the site. A single finding for the visit could never distinguish them. On another act Dan authorizes and Ruth supervises, so neither ground based on a grant succeeds.
+
+This model assumes one relevant grant per specialist, associate and act. It treats §26C findings as shared across grants for that associate and act. Different restrictions by grant or multiple concurrent grants from one specialist would need finer evidence. Section 27 discipline and §58A transitional practice remain separate questions.
+
 ## Questions for review
 
 - §§8, 10 and 45(c). Does a finding of conditional fitness itself bar an application, or require the director to adopt the specified conditions after hearing the holder? The draft reserves the §8 bar for unfitness and matches the direction to the finding. A practice permitting cancellation despite conditional fitness would alter `orders.facts`. Earlier assessments and retroactivity of pending matters remain open outside the paired dates.
