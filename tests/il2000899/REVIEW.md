@@ -22,6 +22,7 @@ Dates are YYYYMMDD. An end date is the first day out of office or work. One dema
 * §14: homes are open only for a census.
 * §15א: each ground belongs to its named official.
 * §§17–18: every person whom an item concerns must have consented or be covered by a permit. A permit never covers personal information. Consent does not open a personal report to inspection.
+* §18(c) separately permits the statistician to send census names, identity numbers and addresses to a serving chief registrar. Replace each undated registrar entry with an effective appointment date and any first day out of office. Supply complete terms under the Population Registry Law and the collection date of each item. [Registry](registry.facts) changes registrars on 3 September. The successor can receive an earlier name immediately, and a later address only from collection on 4 September. Classification of a collected item may remain open. Same-day collection precedes disclosure. The registry's subsequent use under Chapter V is outside this model.
 * §18א: an institution without its own power needs both notices. The second notice removes the duty to answer.
 * §§20–22: status, publication and duty are tested on the day of the act.
 * External: secrecy duties in other laws, the privacy definition, business classification, permit conditions and regulations.
