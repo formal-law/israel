@@ -1,0 +1,6 @@
+define case1()
+  under "Continued election in year six prevents the derivative exclusion" if תחולה_בחירה(@יעד,@קבוצה,@שנה)
+define case2()
+  under "Continued election in year six prevents the derivative exclusion (2)" if not (תחולה_מוחרגת(@יעד,@קבוצה,@שנה))
+define case3()
+  under "Continued election in year six prevents the derivative exclusion (3)" if תחולה_בחירה(@אחרת,@קבוצה,@שנה)
