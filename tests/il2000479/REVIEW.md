@@ -14,7 +14,7 @@ Historical gaps: 6002 / 2002251, binding 45066, [issue 864 p. 226](https://fs.kn
 
 ## How to supply records
 
-The law is sliced into a calendar and sixteen parts. Every facts file names its part. A person comes first, then the act, then the victim, thing or place. Days are `YYYYMMDD`. Enter births, the day of each act and the day a proceeding was filed once, and ages and periods follow. Sums are in new shekels, one per thing or act. Punishments are in months, in `מאסר_בהוראה_*` and `תקרת_*`, with life and death in separate definitions.
+The law is sliced into a calendar and sixteen parts. Every facts file names its part. Use the named fields in each declaration, in their printed order. Often the first person is the person being assessed, followed by the act and its subject. The order changes with the relation. A field name identifies a position under consideration. It does not establish guilt, injury, age or any other condition of liability. Days are `YYYYMMDD`. Enter births, the day of each act and the day a proceeding was filed once, and ages and periods follow. Sums are in new shekels, one per thing or act. Punishments are in months, in `מאסר_בהוראה_*` and `תקרת_*`, with life and death in separate definitions.
 
 Conduct, dates, offices, relationships and measurements are closed registers. Findings on intent, reasonableness, honesty, danger, consent and special reasons are open. A missing finding leaves the result open, so record a negative finding when one was made. For a group attack under §335 also record whom each member did not injure. Otherwise the open findings can exceed the engine's limit of 16. Procedures that depend on a conviction need the conviction itself. A punishment result states the section's own maximum and is not a sentence.
 
