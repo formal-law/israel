@@ -1,0 +1,8 @@
+define case1()
+  under "Whether the special meeting came first determines whether the last three meetings were missed" if not (היעדרות_מצדיקה_ביטול(@מי2,@20240401))
+define case2()
+  under "Whether the special meeting came first determines whether the last three meetings were missed (2)" if across some record (היעדרות_מצדיקה_ביטול(@מי2,@20240501)) and across some record (not (היעדרות_מצדיקה_ביטול(@מי2,@20240501)))
+define case3()
+  under "Whether the special meeting came first determines whether the last three meetings were missed (3)" if היעדרות_מצדיקה_ביטול(@מי2,@20240501) or not קדמה_באותו_יום(@מיוחדת,@רגילה)
+define case4()
+  under "Whether the special meeting came first determines whether the last three meetings were missed (4)" if not (היעדרות_מצדיקה_ביטול(@מי2,@20240501) and קדמה_באותו_יום(@רגילה,@מיוחדת))

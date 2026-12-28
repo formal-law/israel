@@ -1,0 +1,4 @@
+define case1()
+  under "Reverse the January order in mu02-meetings. Attendance at A now breaks the run and the excuse at B precedes two absences." if not (יש_לשלוח_אזהרה(@צפון,@יעל,@20240415))
+define case2()
+  under "Reverse the January order in mu02-meetings. Attendance at A now breaks the run and the excuse at B precedes two absences. (2)" if יש_לשלוח_אזהרה(@צפון,@גל,@20240415)
