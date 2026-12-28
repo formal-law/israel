@@ -1,0 +1,6 @@
+define case1()
+  under "Only 44 and 45 occur in the record" if across some record (תנאי_העברה_זמנית(@דן,@גל,@זמנית)) and across some record (not (תנאי_העברה_זמנית(@דן,@גל,@זמנית)))
+define case2()
+  under "Only 44 and 45 occur in the record (2)" if across some record (מועד_המלצה_לאחר_טיעון(@דן,@ראשון)) and across some record (not (מועד_המלצה_לאחר_טיעון(@דן,@ראשון)))
+define case3()
+  under "Only 44 and 45 occur in the record (3)" if not (מועד_המלצה_לאחר_טיעון(@דן,@שני))

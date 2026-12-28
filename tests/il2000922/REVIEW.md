@@ -21,6 +21,14 @@ Use one application, authorization version, committee examination or disciplinar
 
 [Measured intervals](measurements.facts) uses one elapsed interval since notice of the §41 order for each affected person and appeal assessment under §47(a). Give separate proceedings for different orders and assess each proposed filing on its own date. Count consecutive terms per member and committee at reappointment under §25. For §44(b) give the complete list of legally effective notices for that person and order. A second delivery need not match the first. Any timely delivery suffices. Record recognized study periods with their diploma and completion requirements separately for each applicant under §21. A missing count leaves its corresponding [threshold open](unmeasured.facts).
 
+## Transfer, notice and recommendation periods
+
+* For [§17G(a)(6–7)](transfer.facts) use one authorization identifier per proposed transfer assessment and calendar year. Include the proposal in both exact totals. The associate's days include other transfers that year. The substitute specialist's authorization count includes the transfer. Supply each total independently. The draft does not sum intervals across records.
+* For [§17H(d)](notice.facts) the specialist gives notice to the associate. For each change use a separate authorization version. Supply one applicable month count for that pair and the complete list of effective notice periods for that change. Any sufficient delivery counts. Thirty days suffice even without a month count. If no periods are recorded, the separate finding can rule out timely notice.
+* For [§44D(e)(1)](recommendation.facts) give one elapsed interval from appointment to recommendation per physician and proceeding. Record the length of the single special extension, or record that none was granted. Omission leaves the extension uncertain. Days 15 through 44 can depend on it. Day 45 is late even without extension evidence. The opportunity for both sides to speak remains a separate requirement.
+
+Conflicting totals for the same assessment are inadmissible records. [Sparse records](sparse.facts) check that a missing measurement leaves the threshold open when the known facts do not settle it, even if all numbers supplied elsewhere exceed the limit.
+
 ## Controls and questions for review
 
 Physician.facts preserves the earlier nine expectations including the inclusive delegation date, objection limits, source and person matching, special licence supervision and three-month emergency ceiling. It adds comparisons across publication and later evidence delivery. Authority.facts checks order within a day, the anniversary, an earlier institutional act and a late hearing. Review.facts checks actual examination, earliest notice and separate recipients and documents.

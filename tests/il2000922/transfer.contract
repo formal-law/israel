@@ -1,0 +1,8 @@
+define case1()
+  under "Each transfer includes its own cumulative days and authorization count" if תנאי_העברה_זמנית(@דן,@גל,@גבול)
+define case2()
+  under "Each transfer includes its own cumulative days and authorization count (2)" if not (תנאי_העברה_זמנית(@דן,@גל,@חריגת_ימים))
+define case3()
+  under "Each transfer includes its own cumulative days and authorization count (3)" if not (תנאי_העברה_זמנית(@דן,@גל,@חריגת_מכסה))
+define case4()
+  under "Unknown cumulative days and a known authorization count" if across some record (תנאי_העברה_זמנית(@דן,@גל,@חסר)) and across some record (not (תנאי_העברה_זמנית(@דן,@גל,@חסר)))
