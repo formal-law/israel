@@ -12,6 +12,8 @@ Date every question. Registers of acts, documents, offices, messages and transfe
 
 Record each ownership filing, its end and each notice to the officer by owner, firearm and day. A notice can cover an act on the same day or an earlier day. Dates cannot distinguish overlapping suits, same-day refiling or which of several earlier acts a notice describes.
 
+For §11א, date each new danger assessment and each new fact learned about an application or possession. Enter continuing knowledge once. The draft assumes earlier findings remain relevant. One notice to the proper director covers all that reporter's information about the person through the notice date. The record cannot distinguish partial reports or order events within a day.
+
 For §11א(ב)(2)(א), list all relevant family ties, including former ones. One entry in either order suffices for spouses or siblings. For other ties, enter the patient first and describe the second person's relationship to that patient. If each is a patient, supply each applicable direction separately.
 
 Without a birth date, age thresholds fail except licensing at 21, which stays open. Supply measured spray weight and concentration. Use open findings only when unmeasured. Section 15 counts hours from one starting point per record. Date professional opinions when formed. Diligence, reasonable safekeeping and the need for authorization stay open.
@@ -22,7 +24,8 @@ Without a birth date, age thresholds fail except licensing at 21, which stays op
 * §§2–6: import and inheritance give thirty days, with the day of the event not counted. Inheritance needs lawful possession by the deceased. The buyer's licence and the seller's check are separate.
 * §§9–10ג: an authorization ends with its parent licence and, for plants, ministries and security firms, with employment. Area, place and time limits are tested on the day of carrying.
 * §§11–12: `אסור_לתת` lists each statutory obstacle. `רשאי_לתת` means only that none applies and leaves the discretion of §12(א). A licence issued in spite of an obstacle stands until it is revoked.
-* §11א: each duty has its own addressee. A report to the wrong director does not end it. Learning of a weapon after a first report calls for a further one. The welfare director examines, asks, waits for a positive reply and then reports.
+* §11א. A report to the wrong director leaves the duty outstanding. In [renewed-health.facts](renewed-health.facts), a doctor must report a fresh danger assessment. One notice also covers possession learned of that day. Later news of another instance of possession requires a further report.
+* In [renewed-welfare.facts](renewed-welfare.facts), Shira reports Dan's application while treating his spouse. A year later, while treating their daughter, she learns of his possession and finds fresh danger. She must report again. The welfare director examines, asks, waits for a positive reply and then reports.
 * In [family.facts](family.facts), two social workers each treat one former spouse. Both must report the other spouse's application on the evidence given. A sibling also qualifies. Avner's granddaughter qualifies as his descendant, while Avner as her grandfather falls outside the list.
 * §12(ג1): a decision after 45 days remains late.
 * §13ב: a stop order covers the three days after its date, or less if the authority decides.
