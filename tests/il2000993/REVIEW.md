@@ -12,6 +12,10 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 
 One test is one sample of one person for one purpose, with its day and place. Consents, explanations, licences, orders, results, disclosures and dealings by employers and insurers are closed registers. An order lists what the court found in `קבעה_הערכאה`. Whether consent was informed, harm, the scope of a profession and the needed extent of a disclosure may stay open. Give birth days of minors. Use a separate name for each disclosure and its recipient.
 
+Keep `עשה` for employer acts. For each insurer question or request, use of information or transfer, enter `פעולת_מבטח` with a fresh event identifier, insurer, act category and insured person or applicant. Enter the relationship in `מבטח_של`. Even repeated acts on the same day between the same parties need distinct identifiers. For each event record one day in `יום_המעשה` and supply the proposal, mortgage and content findings for that event. Repeat applicable findings for each act on the same proposal. An omitted day gives no basis for the temporary exception. Mark disputed findings explicitly as variable.
+
+For §30(d) the proposal finding covers life, illness or disability cover over the prescribed threshold and the prescribed disease. The record supplier checks the threshold, disease, three years before the proposal and the mortgage conditions in §30(d)(3). Distinguish asking whether the person had the specified test or knew its results from requesting the results or a new test. For use, record whether the information used came from results the person presented to this insurer. A refusal alone does not establish that fact. For transfers the person slot identifies the insured person whose information was transferred. The draft still relies on the supplier to identify transfers covered by §30(e).
+
 ## Reading by section
 
 * 3–8, 43: tests are done in a genetic institute that meets the conditions or a laboratory licensed for three years. The Director acts after a hearing on a listed ground. An appeal is open for 30 days.
@@ -19,7 +23,7 @@ One test is one sample of one person for one purpose, with its day and place. Co
 * 11–13, 24–27: an adult gives informed consent, in writing for research. Under 16, or with a guardian, the responsible person signs and a listed ground is needed. From 16 both sign after an explanation. A test to help another needs a listed aim and no harm.
 * 14–23: results, separation and deletion of identifying details, secrecy, and the separate grounds for passing information on.
 * 28א–28טז: family tests need an order. The rules follow consent, hearing, pregnancy, registered fatherhood, fear for marriage under religious law, tests without consent, place, refusal, evidence and transfer between courts.
-* 29–30: employers and insurers may not ask or use. The insurance exception ended on 25 December 2003.
+* Sections 29–30 and 51. The insurance exception applies from 25 December 2001 until the end of 24 December 2003. In [insurance](insurance.facts), Shahar's use of Dan's results on 24 December qualifies. The old rule also exempted Shahar's question to Ruth the next day. The draft now tests each act before determining whether the insurer committed an offence under §38(d). Ofek's two questions to Yael fall on opposite sides of expiry. Gal's two uses for Leah on one day differ because only one concerns results she presented.
 * 32–37: security authorities follow chapter 7 only.
 * 38–39: offences are linked to penalty classes, without fines in money. An officer is presumed in breach until prevention is shown.
 * 40–51: reports, regulations and transition.

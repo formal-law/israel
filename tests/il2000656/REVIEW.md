@@ -13,6 +13,8 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 * A permit has a kind, a holder, a giver, a place, and its materials or a general scope. Authority is tested on the day it was given.
 * One sanction file `תיק` covers one violation. `סכום_בסיס` is the published updated amount, one million before any update.
 * A reporting year is the year reported on.
+* Give each attempted delegation of a particular power to one recipient a separate `העברת_סמכות` key. Append it to `העביר_סמכות`, `פורסמה_הודעה` and the question `העברת_סמכות_כשרה`. Record the transfer day in `יום_העברת_הסמכות` and the office that the transferor held that day in `כיהן`. Publication means a notice in the official gazette covering that attempt and those parties.
+* The defence factory classification and the scope of the government's grant on the transfer day are open findings. For an ordinary power, record a negative defence classification and whether the grant covers the power. Supply the scope of the effective grant, including any limits under §24(b). The draft leaves proof of that grant and its separate §24(c) notice to the record supplier.
 
 ## Reading by section
 
@@ -26,6 +28,7 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 * **§19.** Maximum penalties keep the original lirot. Their present value is external.
 * **§§20א–20ג.** Seats have separate conditions. Cooling off is two years, five for the chair.
 * **§22.** Security bodies are outside the prohibitions but keep the three duties in §22(א)(1).
+* **§§1, 23–24.** In [delegation.facts](delegation.facts), Ruth's published transfer to Gal qualifies on 1 June. Dan's does not because he holds no office. Ruth's second attempt fails after she leaves office even though she receives delegated powers herself. The draft tests the minister's own authority under §23. A limited grant can exclude a power, and disputed coverage leaves the answer open. For a defence factory the defence minister has the relevant authority under §24(d).
 * **External.** Contents of permits, regulations and orders, index updates, reduction rates (§18ו), interest amounts, collection, and kinship (§20ב(ה)). The start of the defence factory chapters is not dated in the text.
 
 ## Questions for review
@@ -35,3 +38,4 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 3. **§12(א2).** An order is given on 1 June and served on 3 June. Argument on 16 June is late in the draft, because the period runs from the giving (`orders.facts`).
 4. **§18א(1).** A defence factory uses explosives without a §8 permit. The list names production, holding, storage, sale, purchase, import and export, not use. The draft allows no sanction for use.
 5. **§18ה.** Must a repeated violation that continues for five days carry daily additions on one million or on two?
+6. **§23.** The check includes publication. Does a transfer take effect before publication? The draft leaves timing, further delegation under other law and the downstream exercise of particular powers unresolved. The earlier permit rules still take receipt of delegated powers as a separate input.

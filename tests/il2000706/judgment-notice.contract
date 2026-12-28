@@ -1,0 +1,8 @@
+define case1()
+  under "The first suit ended, and only notice on or after the later judgment within the deadline bars forfeiture" if across some record (המשטרה_רשאית_לחלט_או_להשמיד(@רובה,@20270610)) and across some record (not (המשטרה_רשאית_לחלט_או_להשמיד(@רובה,@20270610)))
+define case2()
+  under "The first suit ended, and only notice on or after the later judgment within the deadline bars forfeiture (2)" if המשטרה_רשאית_לחלט_או_להשמיד(@רובה,@20270610) or הודיע_לקצין_המשטרה(@רות,@רובה,@20270201) or הודיע_לקצין_המשטרה(@רות,@רובה,@20270202)
+define case3()
+  under "The first suit ended, and only notice on or after the later judgment within the deadline bars forfeiture (3)" if not המשטרה_רשאית_לחלט_או_להשמיד(@רובה,@20270610) or not הודיע_לקצין_המשטרה(@רות,@רובה,@20270201)
+define case4()
+  under "The first suit ended, and only notice on or after the later judgment within the deadline bars forfeiture (4)" if not המשטרה_רשאית_לחלט_או_להשמיד(@רובה,@20270610) or not הודיע_לקצין_המשטרה(@רות,@רובה,@20270202)

@@ -10,6 +10,7 @@ Consolidation: https://he.wikisource.org/w/index.php?oldid=2977032 (CC BY-SA 4.0
 
 * Days are `YYYYMMDD`. A trip has one lane, one vehicle and one day. Each charge has its own name, one debtor and one trip.
 * Registration, tags, agreements, notices, payments and appeals are closed records. Proof of theft, reasonable suspicion, necessity of data and tender compliance are open.
+* Record detention and blocked entry separately. Supply one encounter per trip and one direction per issuer, addressee and kind. Record issuance, refusal and compliance separately as closed events. Each response lists the addressee first.
 * Terms are recorded by their last day. An extension under §7 is recorded by its new last day.
 * The commencement day of the privacy regulations must be supplied. Without it, §§2C(4) and 2C1–2C5 do not apply.
 
@@ -23,6 +24,7 @@ Consolidation: https://he.wikisource.org/w/index.php?oldid=2977032 (CC BY-SA 4.0
 * §§1, 4H: a debt becomes final on the forty-sixth day after notice if no timely appeal was filed. A late appeal does not prevent that.
 * §4B: five different trips of one debtor are counted for the trip vehicle or the linked vehicle. Both notices must be sent at least ninety days ahead.
 * §4C: the police have a full month, by calendar date. Appointment before the month ends is not allowed even without an objection.
+* §§4D–4G. In `inspectors.facts` Gil owes notice of grounds for either intervention. Only detention supports a document demand. Ruth must obey an outstanding direction addressed to her as driver by an appointed, uniformed and badged inspector acting within the relevant power. Refusing documents alone gives no §4D(d) removal power. Refusing the direction to take a specified road does. The draft assumes the §4E traffic purpose and leaves directions to non-drivers unmodeled.
 * §5 and §4B(b): the interest regime changes on 1 January 2025. The transition is stated by day only. Calculation of interest and the toll road provisions applied by §5 are left to those laws.
 * Left outside: tariffs, contents of regulations and tribunal procedure.
 
