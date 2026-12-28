@@ -10,6 +10,56 @@ lawyer has checked them. The examples concern the drafts on
 `revision/primary`. They do not change the released lawbook or the review
 level of any title.
 
+## Where a different answer matters
+
+* [Two trials with the same accused and signer](scope.md). No value
+  for the old request could produce different outcomes in the two
+  trials. Giving the request a trial identifier made the distinction
+  expressible. [One officer at two companies](officers.md) can also
+  have different responsibilities or evidence of precautions.
+* [Two officials in office on the same day](connections.md). A creditor
+  may name only one of two debtors in a shared file. Even
+  when the people match, ask which proceeding or proposal the hearing
+  concerns and which of its grounds was addressed.
+* [An eligible person, an outsider and a person of unknown
+  status](negative.md). All three satisfied a negative condition.
+  Requiring membership for that election changed the answers from
+  three affirmatives to yes, no and open.
+* [One extra measurement](measurements.md). In 128 trials, adding
+  one unrelated number changed 22 answers in 11 titles. The revised
+  models kept those answers stable. Missing evidence and conflicting
+  values still need separate tests.
+
+## Extent and limits
+
+At `4fd2b473c` the work since `924cd5390` changed draft rules in
+**121 titles and 131 editions**. The naming and role-type studies
+covered 68 titles. The studies changing the conditions or answers
+covered 66. Thirteen titles are in both sets. The naming studies
+compared parsed structure separately from changes to premises or
+types. The [housing pilot](#when-should-the-checker-enforce-the-direction)
+uses existing Hereby types to catch a reversed variable at compile time.
+
+| Across all 1,088 latest drafts | Before | After |
+| --- | ---: | ---: |
+| Declarations with repeated person positions | 13,114 | 13,202 |
+| Of those, at least one blank or single-letter field | 11,419 | 10,906 |
+| Titles with at least one such declaration | 537 | 518 |
+| Calls using a single letter in such positions | 14,125 of 16,026 | 13,567 of 16,158 |
+
+The denominator changes with new definitions. Some positions are
+interchangeable. A long name can still be wrong. These counts identify
+where to read. They say little about how often a legal result is right.
+The edits concern selected records and provisions. Most of the naming
+work remains.
+
+For the evidence behind a name, compare [opposite argument orders](directions.md),
+[frequently used inputs](callers.md), [three or four people](several-people.md)
+and [cases where every caller agreed](positions.md). In the last group,
+authors revised 23 of 77 proposed name pairs after reading the text.
+Using those guesses in the public wording would silently present a
+further conclusion about the person.
+
 ## How to review a pair
 
 1. Read the passage, input contract, every relevant call, and at least

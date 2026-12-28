@@ -29,6 +29,10 @@ old structure cannot carry the distinction. Do not polish wording.
    Name the capacity supported by this fact. The recipient of a letter can be someone whose office
    still needs checking. Where [three people](questions/several-people.md) appear together, exchange
    two at a time. A person who failed to act may be a stranger. Check why the duty applies to them.
+   Try [two qualified people on the same day](questions/connections.md). Let just one make the demand.
+   Can both collect the answer? Let the other handle a different matter. If several grounds can support
+   a decision, have a party answer one allegation that fails and leave a different ground unaddressed.
+   Ask whether there is a single ground that both holds and has been put to the party.
 2. **No time.** Date events. A state starts with an event and ends with another. Ask on a day and read only events
    up to that day. Later events must never change an earlier answer.
 3. **A duty that dies or never ends.** Fix the deadline from the original trigger. The duty exists before anyone
