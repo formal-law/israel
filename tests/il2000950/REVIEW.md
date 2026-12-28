@@ -22,6 +22,22 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 * Leave an evaluation such as danger, severe damage, exceptional circumstances or intent unrecorded when it is disputed. The answer then stays open and names it.
 * Qualifying years for an operations manager are recorded as years within the window the section names.
 
+## Freight demands under §20
+
+Give each sum demanded its own identifier. Add it to the demand and payment after the debtor, and list the packages carried for that sum. Record payment against each debt it settles in full. One remittance can settle several debts on the same day. The draft does not allocate partial payments. The person-level debt question still asks whether any sum remains due.
+
+Identify each advance notice, the recipient and delivery day. List each proposed sale the notice covers by demand and package. One notice can cover several combinations. This records scope without assuming the notice must name each package. Give the finding on reasonable lead time for that recipient, notice and proposed sale day. Delivery must precede that day.
+
+In [goods-demands.facts](goods-demands.facts), paying the second demand leaves the first unpaid. The original packages qualify by their connection to that demand. The draft tests another package of the same debtor only after all the listed originals have been removed. Record removal dates, packages on the line at assessment and later arrivals still in the operator's possession with their receipt and assessment days. Use one operator's records together. The day model assumes removal first if receipt falls on the same day. The effect of partial removal remains unresolved.
+
+## School closures under §23ט(d)
+
+Identify the holder and school licence on each plan, interruption and termination. Supply the licence type and holder. Identify a notice by the holder, licence, kind of change, date of the change and delivery date. Repeat a joint notice for every licence it covers. Record interruption length at its start and any urgent circumstances for that change. Assess promptness for the particular notice. The existing holder-level questions ask whether any matching change requires notice or received timely notice.
+
+For surrender, match the termination notice to the actual closure date. Record the supplied third working day and any effective surrender against the holder, licence and closure. A notice of interruption alone cannot trigger surrender. The draft checks for a termination notice by the assessment day independently of the 180-day test. It assumes that an amended date has a corresponding notice and does not decide the effect of a change without one.
+
+In [national-surrender.facts](national-surrender.facts), the holder returns A on its deadline while B remains outstanding after its own deadline. The licence and holder questions concern what remains overdue on the day asked. A later surrender leaves earlier answers intact. The draft does not decide whether a historical breach survives late surrender.
+
 ## Reading by section
 
 * **1–2א, 46ב, 48**: domains of the manager and kinds of line. A marking in the national plan prevails over public service.
