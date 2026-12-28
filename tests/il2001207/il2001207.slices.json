@@ -1,6 +1,6 @@
 {
   "book": "../../../lawbook-israel/חוק-רשות-השידור/rules.law",
-  "rules": "aeb7d43b600b4abdc1fcbe8c2fd3e9c543b7b610da52c752d8361cc933db5de0",
+  "rules": "882293831cf34d8496038ad78655f7dc6e6d0a5cb0c26346d520c99ab2598d88",
   "spec": "f9fa41d587d49645dfbcc67dc0b04a614d8fc5c723d101025430bcdb74656ab6",
   "files": {
     "base-deps.law": "b527f903d5ec856f7099afe6634c92388035ebecf43e24c2ecf391f05b9f7261",
@@ -13,7 +13,7 @@
     "council-deps.law": "4d821f29479be2fc0fc79837f9332442fdb14b1cc7604a825d1d1f01a277db4f",
     "council.cases.law": "b9bf72387752af245b18812b444ddd1e7d1047a36db2c8b8ca216b66377a3fad",
     "council.contract": "8906d87d8184571c41bcb43983c2b0583d26ded6acb0c104bb299a57df77878b",
-    "council.law": "c43c74d395cb8da359135d34d8fe53cdbf267f97f6320191c756853852afb00c",
+    "council.law": "14f439b0867c351a9e52938e4fbf0c7607d419bb55a35928de41339bcf28e40e",
     "misc-deps.law": "179a7e585c6d137f28a7e57209fafeffe30606057102c85780acfc1eed6afdc1",
     "misc.cases.law": "0d0e8ddb2e2271c1a7624cc45877750efd2a58961f48d3c0a45850da2d92da0d",
     "misc.contract": "8906d87d8184571c41bcb43983c2b0583d26ded6acb0c104bb299a57df77878b",
@@ -21,7 +21,7 @@
     "money-deps.law": "1b6ff4fbb2ef4c113417d33ea780e99993b4971cb4d2c4b1825bb428cf78d9d3",
     "money.cases.law": "2e8ff26450f45a80c950b52c47c2b371b6bcf481b290afad63f120e9bc3375f3",
     "money.contract": "8906d87d8184571c41bcb43983c2b0583d26ded6acb0c104bb299a57df77878b",
-    "money.law": "56b520aa36c7461e732b8b33c2924374f14b1ed864af634f4205bf42081f18fe",
+    "money.law": "27553f0cb037484c3ed78011ad2d6a9f6646068c43650b8615a8c2a1df93cd38",
     "prod-deps.law": "971e852493bfc44c0a852bdd9036d693d92ab6593e9af94b2e46eb1f86c3540b",
     "prod.cases.law": "e19a473ce64edcf659ae6ffb750c2d15d5185de69812d6c335647579749745c9",
     "prod.contract": "8906d87d8184571c41bcb43983c2b0583d26ded6acb0c104bb299a57df77878b",

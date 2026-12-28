@@ -1,6 +1,6 @@
 {
   "book": "../../../lawbook-israel/חוק-הסדרים-במשק-המדינה-תיקוני-חקיקה-להשגת-יעדי-התקציב-והמדיניות-הכלכלית-לשנת-הכספים-2006/rules.law",
-  "rules": "5b155335bf9a072cf339abd85d86f0bed455ebe8a106f2eec7fa144128298a1c",
+  "rules": "d5f7451d85c155ee7372e0a4152fc3632101ca976c64c9bb98f8744a7fce37e7",
   "spec": "cb7f5cb424d6c88ad8668aecedcad06ba455167a37226a88a5eb5b750edd74f6",
   "files": {
     "agri-deps.law": "b527f903d5ec856f7099afe6634c92388035ebecf43e24c2ecf391f05b9f7261",
@@ -14,7 +14,7 @@
     "avia-deps.law": "440a7116ee43465945ae6a7ade732d9ee472dd71804f71dd02740a89c9d45a03",
     "avia.cases.law": "f7025f97ffb7a7430d3a297f5c225783c1037dd9f4aa76d12b5cdba938f45451",
     "avia.contract": "fed72d32b520f4cbc57bac68dcea091b30607ab97b904c686ea0ed420995d460",
-    "avia.law": "f35975c485bbc6facc83f73241c905b6054200a52e37900115e84a00702c5f93",
+    "avia.law": "6eb5abd3aabe879a2a1f3cff95ba83e5ee28879d21b705556a349eeb619f9145",
     "bl-deps.law": "c64e94867c57d9731bcb1a2a53544d574f90d0733b5daa5dbffcf4941ece3a77",
     "bl.cases.law": "129cb16157e36a7163654352baf87545d7ce11c4c361e59ffca141f5ceb0b27c",
     "bl.contract": "9f9daa97b1c381f0aeb0d73ac17b366f964490e743745e0a980007b867058797",
@@ -30,7 +30,7 @@
     "cons-deps.law": "4464e6ffb258efcd12a5e0df7dc44004f0b82bc41ea18affa5c51d2704563ebd",
     "cons.cases.law": "b50ef7c9f92b6b5a2c0a7ec5390323ec4ef4605877a40fc6922a761e971c5444",
     "cons.contract": "47959a27025bd2aa47aaa342f489e2fca4b0bda578bfcfebc69d7b5caf8af989",
-    "cons.law": "30421fc07025cee175d3bd09d27395cca03681da1de340d52c40f0b453598d5e",
+    "cons.law": "6bac3e34f94d489b086855472cb1736f6b2ee870065cce5be6ca258969cd540c",
     "corp-deps.law": "1fb0da1adf83ef875fc5f27941e51dbb5159e6fef7e3e9bef4da74da3476c0ec",
     "corp.cases.law": "a4d7b5184310bbab434a65a8f1693190824b42b6aff5ebdfd9191cd3f74485ba",
     "corp.contract": "0ce398c0f619465302cbd8c3c6a88615beba7a39f21bc7ccdcb55041b80395d5",

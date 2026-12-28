@@ -1,6 +1,6 @@
 {
   "book": "../../../lawbook-israel/חוק-יסודות-התקציב/rules.law",
-  "rules": "98b13283d3711d96ccaa5fa73bb73f71ceb57482fad238d472d74ff3e6ff4590",
+  "rules": "f9672c3ac548da92b36b6426fbf4adb1f8ea56cf8490c1d35d88bc63dc889c6e",
   "spec": "1617089e3b026f0ee2dff5ac769b6692526b26c27c96cc8a215e9b3b76cbe3f6",
   "files": {
     "base-deps.law": "c9560821903fbdbb7165dd59e9a4f9b961d64d323ff057abcc4caa950e3ae2c5",
@@ -65,7 +65,7 @@
     "discipline-deps.law": "32eab6d5ae1dbabcf9dcb3af3dbc6b6a1aab9403bfa3be32a75bd9d2db6a2381",
     "discipline.cases.law": "ae215444bcb7199f038246b4eac9e18160d4c7420501bf2882d6ec92d5a17231",
     "discipline.contract": "a7636bd1acb180cd6c0983fa4a5494826bb17abbe9e6f3b662e91e9c05fbb57a",
-    "discipline.law": "6e60e6bb735c0fa8af896fdcf4e1da359d723295016c8cccfc352f1fd2d3d4be",
+    "discipline.law": "70b555c05e95dabb7f592ea37b0bbb106a62b77b5068325dd372c2418d3cb1ce",
     "distress-deps.law": "f35275dee8827e66399d2d016155217ad839db64ca76907eee10485498c2bb93",
     "distress.cases.law": "f8ea2f689c2da4be9f6c4bc2591894399ad97fd2eb6d06b46bfb323cec60c50b",
     "distress.contract": "c4e17c16ae61ae7272dd7bd28b705ae281aaa912efc7649c38ac9dc1c5557dee",

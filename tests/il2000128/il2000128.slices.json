@@ -12,7 +12,7 @@
     "boards-deps.law": "9a3fbe2aabe69911df5c5f6ce07fc465b67da1bdc70c3a3769542953cc69d9fd",
     "boards.cases.law": "ba4a0b7ed9cf82260eceb3b5e3c95ea5f49c6509a60ab91648dfa130249dcedc",
     "boards.contract": "725da3ec77ba564e0b35f547a551c0113523c342e25a85851ac162bbf827a955",
-    "boards.law": "2ca055dad4f947a9ff91778edcb73affc0641f0816631c6784c105d2419766d5",
+    "boards.law": "c2e268ade117af04029c9a0f39961717747e4942be494f6ef775e8eecc32280e",
     "calendar.cases.law": "009ec38d1f81de93457fe86d8f9b2de1dd93657b566744e041103d8d035f3841",
     "calendar.contract": "95845b4a755bf51cca56471ead320bb940636d9b6af05aac06bcf86ddd3482f7",
     "calendar.law": "d20108c7e3f7a27c54d0b4ecc2046519812b66a3ab15a6040a85dadecb5c1c17",
@@ -69,6 +69,6 @@
     "status.contract": "1b3c6a8b214d5669edb619a0cbfd3d4d6b8f06eda1c60e22d2bb441bca4c7179",
     "status.law": "54aebc1ac2c891e1eb23c152b38daaa094390b38d2b4d0a5354c23c875e48550"
   },
-  "rules": "088c38cb2905cc642343e3c6ced33dcfaae6799bacf9be72b7a57b104330fc71",
+  "rules": "a55762694ba2369506466356c5b09658a7a3375c2d28c897a78fb7af7515ac08",
   "spec": "dbd9a21291e27113cdd6c67da7cfa6d2aaeda00537ae3fad257a0d61fbdffacf"
 }
