@@ -12,6 +12,10 @@ level of any title.
 
 ## Where a different answer matters
 
+* [The same person comes back](renewals.md). A departure can end the
+  first appointment and leave the second intact. Ask which earlier
+  permissions survive the break and which duties start again.
+
 * [Who paid and who received the service?](participants.md) A claim can
   turn on a different person from the client. Follow the exact application
   through payment, objection and decision. The study also compares names
