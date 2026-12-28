@@ -19,7 +19,8 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 * A revocation ground is a closed finding attached to the decision. Mark a disputed one `משתנה`.
 * Insurance conditions in §§4, 15 and 29 are findings on the application or contract. The policy itself is tested in the slice `insure`. Keep the two consistent.
 * The first working day of each quarter is supplied, since holidays are outside the law.
-* For §25(i)(2), record each supplier's start and end at the installation. A transfer names the sender, recipient, installation, incoming supplier's start date and delivery date. Record each change whose complete documentation the delivery covers.
+* Number supply periods consecutively from 1 at each installation in the order they began, including starts on the same day. Record the supplier, installation, period number and date for each start and each end. Use the same number for both events. The ordinary dated start and end are derived from these records. If the order of starts is unknown, the record is incomplete for §25(i)(2).
+* For each change whose complete documentation a delivery covers, record the sender, recipient, installation, incoming period number, incoming start date and delivery date, in that order. A supplier who returns gets a new number.
 
 ## Reading by section
 
@@ -30,7 +31,8 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 * **20(b).** The invoice counts through the fifth day. Closeness to the supply is an open finding.
 * **23.** The duty arises on the reporting day for changes in the preceding quarter and stays until a report is made.
 * **25.** Five years run through the anniversary. Deferrals are counted in months from each installation's own date. Each is at most four, and completion extensions total at most eight. Only the Fuel Administration director may grant them, from 21 January 2025.
-* **25(i)(2), (j).** The draft assumes successive exclusive suppliers and a single incoming supplier per change. It uses the first supply start on or after departure as the change date, including after a gap. The same supplier resuming gives no handover. Whether a gap still counts as replacement under the referenced law needs review. In `changes`, Gal's late delivery for April leaves the June duty outstanding. A complete delivery counts for the change it identifies even if made in advance.
+* **25(i)(2), (j).** The draft assumes successive exclusive suppliers and a single incoming supplier per change. A change occurs at the next numbered start when the previous supplier is different and ended that period between its own start and the new start, inclusive. This includes a gap. Whether a gap counts as replacement under the referenced law needs review. A complete delivery counts for the change it identifies even if made in advance.
+* In `successors`, Or delivers to Tal, who then gives way to Gal. Or owes no further delivery, and Tal owes one to Gal even if Tal starts and stops on July 1 and Gal starts that day. Reversing the order of Tal and Gal makes Or's delivery to Tal insufficient. In `repeated`, a delivery for the first of two changes from Or to Tal on July 1 leaves the second outstanding. In `changes`, Gal's late delivery for April leaves the June duty outstanding. Only the handover rule uses the period order. Other duties still use calendar dates.
 * **27.** Lack of access excuses only the refusal ground.
 * **35.** An audit missing a component does not restart the six months. A sample is 1%, at least 10 (or all, if fewer) and never more than 500.
 * **42.** Powers follow the office held on the day of the act. Delegation reaches chapter 8 only.

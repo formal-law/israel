@@ -28,6 +28,7 @@ Consolidated Hebrew text: https://he.wikisource.org/w/index.php?oldid=3081404 (C
 * **§8(a6) and (a8).** The fund returns the excess without a member request. The annual ceiling uses the family definition in §8(a1)(2)(c)(7). The four-child threshold concerns the discount group. The draft handles the annual ceiling under (a6). The other ceiling mentioned in (a8) and ministerial directions about method or timing still need separate treatment.
 * **§9.** The index weighs all six components of schedule 5 and gives no result when one is missing.
 * **§§10–12.** Each version of a supplementary plan needs its own approval. Earlier membership is credited when the member joins within ninety days of registration.
+* **§10(e).** Record two members of the same age group once in either order. Compare their prices for the same plan on the same day. In the [plan record](plan.facts), Dan pays more than Ram on 18 June and less on 19 June. Both differences trigger the rule. Equal prices on 20 June leave only the separate §10(d) finding, recorded as false on all three days.
 * **§§13–15א.** Dues are derived for each status and month. The reduced rate applies from January 2025. The employer owes until it pays for that worker and month.
 * **§§16–20א.** Shares follow weighted members. The weights themselves come from regulations and the Institute's data.
 * **§§21–23א.** Arrears do not excuse a refusal. A clinic may close when three months have passed since notice to the Director and to every patient of the preceding six months.

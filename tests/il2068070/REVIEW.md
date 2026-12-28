@@ -10,7 +10,8 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 
 * Dates are `YYYYMMDD`. Wages are in agorot. Service units are whole numbers.
 * A sports commitment belongs to one allocation and has one day. Record signatures by person and day.
-* For nursing benefits, record each day tested, the level found in the examination, the date of birth and the status on 31 October 2018. Unknown cohabitation stays open.
+* For nursing benefits, record each day tested, the level found in the examination, the date of birth and the status on 31 October 2018. Give each person's eligibility for nursing or special services separately.
+* For §25(d)(1), enter a positive finding of shared residence in the first register in [residence.facts](residence.facts) or a finding of separate residence in the second. Either order of the two names suffices. Convert an old negative answer to a positive entry in the second register. The old residence question is now a conclusion. Leave both registers empty for that pair if residence is unknown. Conflicting findings in either order are inconsistent. Use separate records if living arrangements change.
 * Record each list of buildings with its day, recipients and details.
 * Whether the new conditions for a survivor's or spouse's benefit are met is a classification under the other statutes.
 
@@ -25,6 +26,12 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 * **34.** The employer pays 0.1% of monthly income until the first regulations take effect. Three reporting dates are separate duties.
 * **37.** The first complete list is due by 21 May 2018, then an update every three months. The rules count up to twenty updates.
 * **40, 42.** Old recipients need no application, but must meet the new conditions.
+
+## Shared residence under §25(d)(1)
+
+Sharing a roof is mutual. For a person assessed at level 1, the relevant eligibility is that of the other resident. In [residence](residence.facts), Hadar has neither qualifying benefit. The finding names Hadar first in each pair. Bar lives with Hadar and stays at level 1. Adi lives separately from Hadar and moves to level 2. Whether Adi lives with Gil is open in both orders, and the answers must agree. Gil qualifies, so this uncertainty does not change Adi's level.
+
+Previously, reversing a single finding with an ineligible housemate left both levels open even when the finding ruled out shared residence. The revised rules give the same level in either order for both findings. The original [nursing](nursing.facts) questions still pass, including the unresolved level when Gil may live with Hadar.
 
 ## Questions for review
 

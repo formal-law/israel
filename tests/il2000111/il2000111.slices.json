@@ -1,6 +1,6 @@
 {
   "book": "../../../lawbook-israel/חוק-ביטוח-בריאות-ממלכתי/rules.law",
-  "rules": "7c54cc266b30e1e9f1fb414c163ec28dbd45ca444dc60f88451e9a8be5fdd498",
+  "rules": "1d102722519f1c0b19e8b46e21e964be68571a72ebf77a777b48941680ab1d23",
   "spec": "f6c504ba47113960b6aa7ce0ee2389cfb882063e40492583de1621cb8bd8e083",
   "files": {
     "nh01.law": "496b43c859fe3a24f1d3784dbe15662a3a5040dac1aa0b67428595c63ef00306",
@@ -39,9 +39,9 @@
     "nh02.contract": "509a8a6962f09a6c9e55867fe1ce590ef9cf76eba65543aff9bf5e00157c037e",
     "nh02.law": "745ec1b824a414b7223f69827b644d9fc70873fd82ead8cc9edfeece3483b31e",
     "nh02b-deps.law": "e7640420d3bcbc849ab4aa1853d6c847c589639ba78722754d2aec1085a828de",
-    "nh02b.cases.law": "88fd6cb3d482eda6e0c814f71943a83418830b3c4869c86b6e2bc9c5148f459d",
-    "nh02b.contract": "9f7d87817c16045ce278d629ab0e01ae15033f1976001bfdb0864e65f9df5f4c",
-    "nh02b.law": "c2a8c566e38526569ccb0b7969c12c3886f7b304662907af8ccc7a3a94868c24",
+    "nh02b.cases.law": "b15497a318d459ece076b31aaeac69fcc1fa22d16781044d72cb1b7032a11d04",
+    "nh02b.contract": "4877ec873e023e41becba6c6e01fe45d05093ad8c11bf4d3554f976ecbe7abf8",
+    "nh02b.law": "522de674a35819419e9e97b80e1b4b40afa9382c554831fab2175237f9302b51",
     "nh03-deps.law": "f1bfb3af49d7a822872eb96ef4e9d24f2efd8d1346023a8221c7c24db974dd6a",
     "nh03.cases.law": "2c42a4fb1ff5c26caa2947dd69b11165b89c4c5f5eb6faf6e754d2ba9f90fb7b",
     "nh03.contract": "c1c4a61d256a3980e5b48a6e8f1d5dc5c6e3e3d913d15544a639f2fc10232829",
