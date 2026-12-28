@@ -38,6 +38,12 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 
 The measurement audit lists nothing to justify.
 
+## Identification of a peddler
+
+Under §27A(a)(1) ask `רשאי_לעצור_לזיהוי` for the actor, peddler and [encounter](peddler_identity.facts). The earlier two-person check admitted both people authorized to seize goods and excluded the licensing authority itself. Goods seizure remains separate. Give each encounter one event ID, peddler, business and day. [Unsettled evidence](peddler_evidence.facts) stays open. The condition is failure to identify oneself with the statutory identity card. It requires no finding of deliberate refusal or prior demand.
+
+[Authority](peddler_authority.facts) follows §5. Supply the written authorization effective for that encounter, naming the authority and agent. One grant can cover several encounters. If asked, the agent must already have shown that instrument before acting (§27A(c)). The draft lets either the authority or its authorized agent act on reasonable grounds held by either in this encounter concerning §14 or a §11C bylaw. Requiring personal grounds would change the third mobile-business check.
+
 ## Questions for review
 
 1. **§14(ג).** A friend manages a cafe for a week, unpaid. §14(ב)(3) covers a manager "with or without pay", but §14(ג) exempts whoever worked "without taking a share in the profits". The draft reads (ג) as speaking of partners, so the manager is liable. `offences.facts`, first situation, shows the manager and the partner.

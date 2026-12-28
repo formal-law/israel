@@ -1,0 +1,8 @@
+define case1()
+  under "Missing evidence about identification is not resolved by another encounter" if across some record (רשאי_לעצור_לזיהוי(@יעל,@רן,@ראשון)) and across some record (not (רשאי_לעצור_לזיהוי(@יעל,@רן,@ראשון)))
+define case2()
+  under "Missing evidence about identification is not resolved by another encounter (2)" if (רשאי_לעצור_לזיהוי(@יעל,@רן,@ראשון) and הרוכל_אינו_מזדהה_בתעודת_זהות(@ראשון)) or (not רשאי_לעצור_לזיהוי(@יעל,@רן,@ראשון) and not הרוכל_אינו_מזדהה_בתעודת_זהות(@ראשון))
+define case3()
+  under "Nonidentification is established, but reasonable grounds are unsettled" if across some record (רשאי_לעצור_לזיהוי(@יעל,@רן,@שני)) and across some record (not (רשאי_לעצור_לזיהוי(@יעל,@רן,@שני)))
+define case4()
+  under "An earlier office holder cannot rely on the former office" if not (רשאי_לעצור_לזיהוי(@יעל,@רן,@שלישי))

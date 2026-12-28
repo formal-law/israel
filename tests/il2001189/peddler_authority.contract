@@ -1,0 +1,8 @@
+define case1()
+  under "The licensing authority for a mobile business follows its centre" if רשאי_לעצור_לזיהוי(@יעל,@רן,@ראשון)
+define case2()
+  under "The licensing authority for a mobile business follows its centre (2)" if not (רשאי_לעצור_לזיהוי(@טל,@רן,@ראשון) or רשאי_לעצור_לזיהוי(@גל,@רן,@ראשון))
+define case3()
+  under "Grounds held only by a different authority cannot support the competent authority" if not (רשאי_לעצור_לזיהוי(@טל,@רן,@שני) or רשאי_לעצור_לזיהוי(@יעל,@רן,@שני))
+define case4()
+  under "The agent has grounds and nobody requests the written authorization" if רשאי_לעצור_לזיהוי(@טל,@רן,@שלישי) and רשאי_לעצור_לזיהוי(@יעל,@רן,@שלישי)
