@@ -1,0 +1,8 @@
+define case1()
+  under "One person's one-day delay does not change another person's fine" if סכום_קנס_הצהרה_מסמ(@דן,@מכר,@בית,@620)
+define case2()
+  under "One person's one-day delay does not change another person's fine (2)" if not (חובת_קנס_הצהרה_מסמ(@טל,@מכר,@בית))
+define case3()
+  under "The full first fortnight attracts one charge" if סכום_קנס_הצהרה_מסמ(@גל,@מכר,@בית,@310)
+define case4()
+  under "The full first fortnight attracts one charge (2)" if not (סכום_קנס_הצהרה_מסמ(@גל,@מכר,@בית,@620))

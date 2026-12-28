@@ -1,0 +1,6 @@
+define case1()
+  under "Two complete fortnights with no day count of one in the record" if מניין_שבועיים_מסמ(@דן,@מכר,@בית,@2) and תעריף_מסמ(@דן,@מכר,@בית,@310)
+define case2()
+  under "Two complete fortnights with no day count of one in the record (2)" if סכום_קנס_הצהרה_מסמ(@דן,@מכר,@בית,@620)
+define case3()
+  under "Two complete fortnights with no day count of one in the record (3)" if not (סכום_קנס_הצהרה_מסמ(@דן,@מכר,@בית,@310))
