@@ -1,6 +1,6 @@
 {
   "book": "../../../lawbook-israel/חוק-העונשין/rules.law",
-  "rules": "ed61e6968c76d72c804338e10ae5b4330c6cef73363eae2de6b4c73aa404e3b0",
+  "rules": "844034dad9b1861359e3c04c218c457ac8429e21369025c568bd13e58a0ce38a",
   "spec": "7ae96099d15db7db8b2a6ee2109e8213540baeeee340f917ea1ece0b12efb5e3",
   "files": {
     "pn01.law": "4fb364820141a2ee3107b4f72b7ce9d982e69f00fcb769b801c9878ccab6207d",
@@ -30,7 +30,7 @@
     "pn09.law": "0baf94c55dc5d988b11c58f2016fef36dbf0c1450753e5dd872abe2ccae1d590",
     "pn09.cases.law": "0284507c94f5a21ce2eed72e956b3a8430bc80dd5f60fd3c6accf1252c41b8f4",
     "pn09.contract": "bdc14d6553a947337f0869008cbcf162bbf4b545c24c56b539546546503a877c",
-    "pn10.law": "45ca3463dea28c9f96b4e31f9300323e6e586224a1d5cb899e1affc7e245891c",
+    "pn10.law": "ff0e275ee46afa0b94f24caf9a236f26f5f80b2acc0f91eae20472f5bfd2b2ba",
     "pn10.cases.law": "73046fa801b8d38247ca4f7bcf298a55c3de55ca3d54d8d3267b6b3224c1acc3",
     "pn10.contract": "f5901e7a3e6840b1152ef56e57bc09f268bc547612a2ac8a9c88c88387572f7b",
     "pn11.law": "ed307fd43cc31eac0de9be4a61000407092a47c481de73965f421bcbfa4c21f7",
