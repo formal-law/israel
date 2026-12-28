@@ -19,6 +19,7 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 * A revocation ground is a closed finding attached to the decision. Mark a disputed one `משתנה`.
 * Insurance conditions in §§4, 15 and 29 are findings on the application or contract. The policy itself is tested in the slice `insure`. Keep the two consistent.
 * The first working day of each quarter is supplied, since holidays are outside the law.
+* For §25(i)(2), record each supplier's start and end at the installation. A transfer names the sender, recipient, installation, incoming supplier's start date and delivery date. Record each change whose complete documentation the delivery covers.
 
 ## Reading by section
 
@@ -29,6 +30,7 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 * **20(b).** The invoice counts through the fifth day. Closeness to the supply is an open finding.
 * **23.** The duty arises on the reporting day for changes in the preceding quarter and stays until a report is made.
 * **25.** Five years run through the anniversary. Deferrals are counted in months from each installation's own date. Each is at most four, and completion extensions total at most eight. Only the Fuel Administration director may grant them, from 21 January 2025.
+* **25(i)(2), (j).** The draft assumes successive exclusive suppliers and a single incoming supplier per change. It uses the first supply start on or after departure as the change date, including after a gap. The same supplier resuming gives no handover. Whether a gap still counts as replacement under the referenced law needs review. In `changes`, Gal's late delivery for April leaves the June duty outstanding. A complete delivery counts for the change it identifies even if made in advance.
 * **27.** Lack of access excuses only the refusal ground.
 * **35.** An audit missing a component does not restart the six months. A sample is 1%, at least 10 (or all, if fewer) and never more than 500.
 * **42.** Powers follow the office held on the day of the act. Delegation reaches chapter 8 only.

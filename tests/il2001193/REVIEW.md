@@ -10,6 +10,8 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 
 Dates are YYYYMMDD. Number moments in ascending order and give each a day and a minute of the day. One mobilisation covers one item for one period. One payment is one component of one mobilisation. An order has a giver, items, approvals, a signature and separate deliveries to each person. Record days of service and inspection per year. Event registers are closed. Proof that an order did not arrive, harm from repairs, knowledge of particulars and a manager's defences are open findings.
 
+For §12(2), give each fresh demand an identifier and link it to the applicable §8 declaration. Record the contact, item, demand and day for each request and each complete response. A reminder keeps the original identifier and request day. Record each demand covered by a joint reply. Delivery on the demand day counts. The register assumes an authorized request to the designated contact when the holder was absent at call-up. It leaves the location, documents, authority of the requester and completeness of the reply to the supplier of the record.
+
 ## Reading by section
 
 - **§§1–2, 36–38, 42.** Holder, registered owner and official powers are tested on the day of the act. An ordinary soldier cannot be authorised for equipment that is not surplus (`authority`).
@@ -17,6 +19,7 @@ Dates are YYYYMMDD. Number moments in ascending order and give each a day and a 
 - **§§5–8.** Each kind of order has its own giver and approval. The minister's declaration lapses after seven days unless approved (`declaration`).
 - **§40.** Each way of delivery has its own time. A notice on the door supports only seizure (`notice`). Ordinary post and broadcasts can be rebutted (`presumption`).
 - **§§9–12, 14–16.** Repairs, seizure, call-up of the holder, volunteering and return. An instruction to leave army accessories in place binds after service ends, until permission. The holder on the day of a demand, or of the item going out of use, must return them even after parting with the item. Breach of either duty is an offence (`accessories`).
+- **§12(2).** In [whereabouts](whereabouts.facts), Ruth answers in March. A second declaration on 1 April creates no duty by itself. On 3 April she owes the answer requested on 2 April. Previously the March reply cleared it. After the truck moves again a repeat of her earlier reply leaves the update due until 7 April. The draft tests the same declaration on the demand and query days. Whether a demand can survive its expiry needs review.
 - **§13.** Inspections count towards the yearly days. Mobilisation under §8 does not (`period`).
 - **§§17–26.** Due dates differ for short service, long service and compensation (`payment`). Fee rates, valuations, monthly instalment dates and interest amounts come from outside. The balances carried over the 2025 change follow SH 3117 §117 and are not calculated. The label of the interest changes on 1 January 2025.
 - **§§27–32.** Surplus equipment may be held 48 hours, or longer with consent, and never beyond 35 days (`surplus`).

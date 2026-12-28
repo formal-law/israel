@@ -14,6 +14,8 @@ The sanction amounts are those of the present text, indexed for 2026. The notice
 
 Dates are `YYYYMMDD`. A question about a day reads events up to and including it. `מכשיר` is one model, with at most one listed type. Each approval, regulation, breach and seized appliance has its own ID.
 
+Group deliveries by supplier, marketer, model and transfer day. Record `מסר_תווית` for labels accompanying that delivery. For later completion use `מסר_תווית_באיחור` with the same four fields followed by the completion day. Both registers are closed. For several identical units on one day, record completion only once all labels arrive. The record cannot count individual omissions or order events within a day.
+
 Approvals, notices, transfers, filings, imports, sales and payments are closed and must be complete. Findings are open: suspicion of non-compliance and its basis, test results, low consumption, harm to the energy economy, seniority, immediate danger, reasonable basis for a breach, mitigating circumstances and new facts.
 
 For consultation, list every minister who must be consulted (`שר_שיש_להיוועץ_בו`). Record each month-long continuation with `נמשכה_חודש_מלא`. List the schedule amounts under `סוג שקלים` and all five rates (10, 20, 30, 70, 80) under `סוג אחוזים`. A missing value gives a wrong “no”. Classify a breach of regulations by the groups in `סוג_הפרה`, which follow the amounts in the first schedule.
@@ -28,6 +30,7 @@ For consultation, list every minister who must be consulted (`שר_שיש_להי
 * **3ד2** Silence of the exceptions committee is a recommendation in favour after 60 days. Government silence is approval after 21 days, or up to 63 if extended.
 * **3ג–3ה** Import, transfer and marketing need a valid approval or an exemption with documents. Registry proof needs both the printout and the link.
 * **3ו, 3ז** Approvals given before the amended section began last one year. Later ones end after a notice of at least one year, or six months after the model leaves the registry. A shorter notice ends nothing.
+* **3י, first schedule (4)** The label must accompany each transfer. In [deliveries](deliveries.facts) the March 14 delivery gets its label on March 17. The March 10 duty remains until March 18. Late performance ends the outstanding duty and leaves the original breach intact.
 * **3יא** A remote seller is tested under paragraph (c), not under the physical display rule.
 * **3יב** An order to a marketer requires an earlier order to the importer or manufacturer.
 * **3יג** A finding of breach of trust needs a reasoned notice and a hearing. It bars exemptions and declaration approvals, but not an approval by the supervisor.

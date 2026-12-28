@@ -1,6 +1,6 @@
 {
   "book": "../../../lawbook-israel/חוק-הגז-הפחמימני-המעובה/rules.law",
-  "rules": "e1f4260cdc0bf2987ce8786d1b76a0d89f4a58a6231db09d946bcca56b9c813b",
+  "rules": "bc829c6c093c0d5cbeb4ec83b49bd0b6d391d1b937bfdcb99970434d3c57a89c",
   "spec": "252c14933f428aecbad9bf7207869656030a8962b83ed0e7fcd587e1f0fcab93",
   "files": {
     "acts-deps.law": "5789eea4d3d05883a22d81452c13d56122ac8b207d8fd2ae375bf1c0f003727e",
@@ -43,9 +43,9 @@
     "cut.contract": "72507d8d24b236adaa25043599a6d7e880357306b78b722202ad84308c40ce08",
     "cut.law": "591722341188a891918a952f6aea01f90e005305517b55c487c4270e68520d22",
     "inspect-deps.law": "81cf1063dcacb5000ca6e5e19e338b5aa758367cf4d6cbc4085303664583d65f",
-    "inspect.cases.law": "dbfb15c7929f8a5c80a96fac4e8fe953487c8af450aa337e1299a8cd204a71fb",
+    "inspect.cases.law": "3d555197381cfc5816407894bad981d1f6d90d06de66938b5062dacf416408e0",
     "inspect.contract": "a25ac0f833930de530901656642ae393a6c8c97e83b3800215111f6277232c0e",
-    "inspect.law": "3d3fd4e4471fad99cb0cec64763bee3022f6349956946011ce60dcffa2f817ca",
+    "inspect.law": "299babb7984502867c85f076ec93bf2adf904c5a491e9565b45a84280563da9d",
     "director-deps.law": "61472b587ab1cf1885d91750bdd9fce8760bf6ae9fd97c30bf03186070118b0e",
     "director.cases.law": "4489b6cb4ba1671db84b5f0c182c186179daabadfe493ef80fc240673a9d8efd",
     "director.contract": "99bd359296ab0e1584800020db10d3fd8a389d2e33182e8b9e746d1fe6924217",
