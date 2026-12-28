@@ -17,6 +17,8 @@ Older wording was not reconstructed. Ask about days from 22 July 2026.
 ## How to supply records
 
 * Name real people, products, standards and documents. Offices are held through dated appointments, and a signature counts only on a day the signer held the office.
+* For the European route in §9, record the trader's choice for the product and the day of that choice in `בחר_במסלול`. Give the same product the same name across traders. If listing schedule 5 items in `בתחולת_הפרט`, supply the complete list for that product, the technical findings and each trader's documents. The document register treats possession as constant over the days in the record. Use separate records if possession changes.
+* For a product without an item list, supply the schedule 5 finding for each trader, product and day in `ממצא_התאמה_אירופית_לעוסק`. A missing finding stays open. When items are listed, those items alone determine schedule compliance.
 * An order is a document with a signature, consents, committee approval and publication, each with its own date.
 * For §10(d), give each fresh demand by a qualifying authority its own identifier. This identifies the occasion even if the demand was oral. A reminder keeps the original identifier and date. Both the demand and the presentation now take the demand identifier first, followed by the person, product and date of that act. Record each demand and product the presentation addressed. These lists are complete.
 * The start of amendment 21 is derived. Supply a postponement order only if one was made. It works only if it was published before the start it postpones.
@@ -42,7 +44,8 @@ Older wording was not reconstructed. Ask about days from 22 July 2026.
 Choices worth knowing:
 
 * §9: every official standard that covers the product needs one satisfied route. Food and motor vehicles have only the first route. Fire-safety standards close the international, foreign and European routes, but not the American one.
-* §9(a)(1)(b): schedule 3 closes the route only for a product that meets its row. The result of the schedule part is supplied to §9 as a fact. In the same way, findings on schedules 4, 5 and 8 are supplied to §9.
+* §9(a)(1)(b): schedule 3 closes the route only for a product that meets its row. The result of the schedule part is supplied to §9 as a fact. Findings on schedules 4 and 8 are also supplied to §9.
+* §9(a)(1)(d), §9א1(a) and schedule 5 item 2(b)(2). In [std05.facts](std05.facts) Dan and Ruth both choose the European route for one pacifier and hold the manufacturer’s declaration. Only Dan has the technical file. With all other routes closed, Ruth alone breaches §9 when they sell it. A third trader holds a §12 certificate and can use that route from the day of choosing it.
 * §9א2: an added condition in schedule 5 needs the exceptions committee but not the Economy Committee. In schedule 8 it needs both.
 * §9א6 and §9א12: a timely application suspends the duty to amend. A late one is heard without suspending it.
 * §10(d). In `presentation.facts`, Dan shows a certificate on 23 December. When the municipality asks again on 25 December, he owes another presentation. He may show the same certificate. A presentation counts from the demand date onward, including that day. Showing it to the municipality on 29 December leaves a separate government demand pending until 30 December. The pipe bearing a standard mark is exempt throughout.
