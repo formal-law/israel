@@ -1,0 +1,8 @@
+define case1()
+  under "Months found by the court concern the same couple in either order" if not (פירוד(@דירה,@דן,@יעל,@2024010101))
+define case2()
+  under "Months found by the court concern the same couple in either order (2)" if פירוד(@דירה,@דן,@יעל,@2024100101)
+define case3()
+  under "Nine months from the same couple's proceeding despite the opposite order" if not (פירוד(@אחרת,@רות,@גד,@2024093001))
+define case4()
+  under "Nine months from the same couple's proceeding despite the opposite order (2)" if פירוד(@אחרת,@רות,@גד,@2024100101)

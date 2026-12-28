@@ -1,10 +1,10 @@
 # Public housing tenants' rights
 
-First approximation by language models with 23 author checks, one reversal check and three receipt checks. No lawyer reviewed it. At `1a55bdb5` refrigerator safety illustrated separate duties and performance. Military rescue illustrated matching earlier conduct to the relevant people, timing and evidence.
+First approximation by language models with 23 author checks, one reversal check, three receipt checks and 20 checks of §§1 and 3A. No lawyer reviewed it. At `1a55bdb5` refrigerator safety illustrated separate duties and performance. Military rescue illustrated matching earlier conduct to the relevant people, timing and evidence.
 
 [Consolidation](https://he.wikisource.org/w/index.php?oldid=2933984), CC BY-SA 4.0. [Gazette 3016, publication 2199304](https://fs.knesset.gov.il/25/law/25_lsr_1783627.pdf), enacted 7 February and published 9 February 2023. Section 54 replaces Economics with Interior and Environmental Protection throughout this Act. No separate schedule or delayed operation identified. Section 90 concerns Chapter 4. Related drafts cover §§44, 52 and 59 in il2001091, il2000414 and il2000772. The register gives 26 July 1998 for original publication and 7 April 2016 for the preceding amendment. Earlier timed applications require evidence of corresponding wording. Untimed propositions describe the supplied consolidation.
 
-Use YYYYMMDDnn for ordered events and include each date in the calendar. Give one rental identifier per dwelling, company and principal tenant, and a distinct event per transaction, defect or reporting period. Closed lists give complete roles, statuses and actions. Use varying entries for disputes. Open questions include ministry eligibility, required use, urgency and reasonableness. Company duties are tested separately from individual enforceability.
+Use YYYYMMDDnn for ordered events and include each date in the calendar. Give one rental identifier per dwelling, company and principal tenant if any, and a distinct event per transaction, defect or reporting period where the input takes one. Closed lists give complete roles, statuses and actions. Use varying entries for disputes. Open questions include ministry eligibility, required use, urgency and reasonableness. Company duties are tested separately from individual enforceability.
 
 - **§§1, 1A, 6.** Include qualifying public management, referral or designation. Supply statutory ownership interests of the tenant and relatives at the assessment time. Enter completed residence years including time before commencement. Applications go to Housing and Construction. Its assessment and challenge information must reach the applicant by day 30.
 - **§§2, 7.** Match the correct tenant and defect. Compare initial completion with both signing and start, and ongoing work with knowledge, urgency and advance details. Record the cost separately. Treasury financing follows earlier arrangements unless varied. Actual amounts payable are external. For information duties enter the receipt, decision, demand, expiry or reporting deadline as appropriate. Use the close of 15 January or July for reports and identify the six preceding months. Missing balance delivery by then bars late charges for that period. Business days and internal opinion status are supplied. Test receipt by the submission channel and signs at each office.
@@ -14,8 +14,12 @@ Use YYYYMMDDnn for ordered events and include each date in the calendar. Give on
 
 **Order of parties.** [Repairs](repairs.facts) puts the lessor before the tenant. Swapping them changes the completion duty from yes to no for the same defect and date.
 [Joint residence](family.facts) puts the possible successor before the principal tenant. Under §2(d) the acknowledgment reverses the submission order.
-In §3A(c) the decision favors the first spouse and concerns the second spouse's displacement.
-The two person fields for transfer or waiver under §3A(d) remain unnamed because neither the call nor the records identify which party acts.
+
+**§§1 and 3A.** The [allocation](allocation.facts) and [residence](residence.facts) checks use the public status of the same dwelling. A qualifying company's designation suffices without a lease. The referral route requires a letting by that company. The rental identifier links the referral to the tenant. Neither spouse has to be that tenant. A sheltered unit for older people or a unit in an absorption centre fails both routes.
+
+Under §3A(a) either order identifies the couple in a joint residence record, a judicial finding or a [proceeding](separation-orders.facts). Under §3A(c) the decision favors the first spouse and displaces the second. Reversing the decision changes whose claim is at issue.
+
+Under §3A(d) record a proposed transfer or waiver towards a current or former spouse, or inclusion in resource balancing or division. Each input concerns the residence right in the identified unit. Query the two parties in the order recorded. Their positions do not identify who gives up the right. The result covers either ground for that pair and unit and cannot distinguish repeated proposals. A missing reverse entry says nothing about permission to act.
 
 **§2(d) receipts.** Submitter and recipient are separate roles over the same people. The checker rejects a rule that swaps these variables.
 Ground constants can still be swapped. The [receipt checks](receipt.facts) cover both directions and one person in both roles.
