@@ -1,0 +1,34 @@
+# Written by tools/cases.py from seats.facts. Change that file.
+סוג אדם = אורי, גל, דנה, רון
+סוג גוף = אין
+סוג יום = 20250403, 20250402
+סוג כמות = 1
+סוג מוסד = אין
+סוג מידע = אין
+סוג פעולה = אין
+סוג תחום = שיקום
+סוג תיק = אין
+
+# From 3 April 2025 the record lists both specialist physicians first
+כן רופא_מומחה(אורי)
+כן רופא_מומחה(גל)
+לא רופא_מומחה(דנה)
+כן שיקומית(שיקום)
+כן רשום(גל)
+כן רשום(דנה)
+כן רשום(רון)
+כן רישום_מומחה(גל,שיקום)
+כן רישום_מומחה(דנה,שיקום)
+לא רישום_מומחה(אורי,שיקום)
+# Gal also qualifies as a psychologist. Dana cannot replace either physician.
+# Both physician orders depend on the same missing finding for Ron.
+# In the third seat only Ron's psychology specialty registration is unresolved.
+
+# Before the amendment only the finding for the recorded order is available
+לא הרכב_לפי_הסיפה_הקודמת(אורי,גל,דנה)
+כן הרכב_לפי_הסיפה_הקודמת(אורי,דנה,גל)
+
+# A person cannot occupy two seats under either rule
+כן הרכב_לפי_הסיפה_הקודמת(אורי,אורי,גל)
+כן הרכב_לפי_הסיפה_הקודמת(גל,אורי,גל)
+כן הרכב_לפי_הסיפה_הקודמת(אורי,גל,גל)

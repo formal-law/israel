@@ -43,3 +43,7 @@
 
 ## Conversion takes effect only when this agreement includes the clause
 ? yes: (תוקף_המרה(@תיק,@בנק,@חברה,@חדש,@2026020100) and הוראת_המרה(@תיק)) or (not תוקף_המרה(@תיק,@בנק,@חברה,@חדש,@2026020100) and not הוראת_המרה(@תיק))
+
+## Both parties entered the agreement. Only the bank owes the net balance
+? yes: נחתם(@תיק,@בנק,@חברה,@2025010100) and נחתם(@תיק,@חברה,@בנק,@2025010100)
+? yes: תוקף_סיום(@תיק,@חברה,@בנק,@חדש,@2026020100) and not יתרת_התחייבות(@תיק,@חברה,@בנק,@שקל,@65,@2026020100)

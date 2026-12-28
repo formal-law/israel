@@ -36,3 +36,5 @@
 כן קרוב_מסוג(יעל,גל,הורה)
 כן קרוב_מסוג(נועם,שלי,בן_או_בת)
 כן שלוח_או_שותף_של(יעל,נועם)
+
+# The inverse of an entry naming the child identifies the parent

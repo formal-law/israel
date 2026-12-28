@@ -1,6 +1,6 @@
 # Financial Assets Agreements Law, 2006
 
-First approximation. Language models wrote the rules and 22 author checks. No lawyer has reviewed them. At `1a55bdb5`, refrigerator safety illustrated how to separate a transaction from a continuing state. Military rescue informed portfolio membership, the changing parties to an event and the need for separate evidence of external status. Both examples had two clean model readings.
+First approximation. Language models wrote the rules and 34 author checks. No lawyer has reviewed them. At `1a55bdb5`, refrigerator safety illustrated how to separate a transaction from a continuing state. Military rescue informed portfolio membership, the changing parties to an event and the need for separate evidence of external status. Both examples had two clean model readings.
 
 ## Sources and reach
 
@@ -13,6 +13,14 @@ First approximation. Language models wrote the rules and 22 author checks. No la
 - **§§1–2** — Count at least two qualifying trades between the same parties, retaining the classification at trade time. The first four terms suffice. Currency conversion is protected if included. [Proceedings](proceedings.facts) distinguishes agreement date, opening of proceedings and assessment. Protection does not itself close out positions or shift claim deadlines. Optional signed net values require both supplied gross amounts in the same currency. Market valuation and currency conversion remain external.
 - **§3** — Record a proposed exercise of onerous-property disclaimer authority and its selected trades. Test the actual office holder for the party's proceeding and require both selected and unselected trades. No conclusion about permission to disclaim all.
 - **§§4–6** — A standalone [repo](repo.facts) may qualify by its return option before anyone exercises it. An [exposure transfer](exposure.facts) requires the framework, its agreed trigger, close-out purpose, freedom to deal and no prepayment. Supply commercial acceptability of any alternative method. An express contrary term concerns its originating agreement and transfer. Other-law classification remains external. Separate Justice Minister powers from the tax amendment's enabling provision. Tax loan treatment requires applicable regulations and their conditions.
+
+## §1 formation and membership
+
+`נחתם` asks whether two distinct parties entered the agreement on that date. It assumes no requirement of a written signature. Enter an ordinary agreement once in either order. The formation question now gives the same answer in both orders, as the continuing agreement question already did. The bank in [proceedings](proceedings.facts) still owes 65 to the company alone.
+
+For a clearing arrangement, record the house first and its member second, even when the member acts for someone else. Use `התקשרות_עם_חבר_מסלקה` to ask about those roles. Only after checking the house's own published rules and the member's status does that route establish formation in both orders. A separate ordinary agreement needs its own evidence.
+
+**Migration.** The supplied Securities Law §50A(a) (edition of 2 August 2026) refers to approval by the particular house. Supply the external status under the applicable law at formation. In `חבר_לפי_סעיף_50א`, insert the house between the member and date. Preserve confirmations, denials and conditional findings only for the house they concern. The [exposure](exposure.facts) record identifies one house. Where the old finding cannot be attributed, leave the status open. The [three houses](clearing.facts) show why one answer per member and date cannot represent approval by one house, denial by another and uncertainty at the third.
 
 ## Questions for review
 

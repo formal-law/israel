@@ -12,9 +12,13 @@ The changed name takes effect on 1 January 2010. The Israel Land Authority may b
 
 Dates are `YYYYMMDD`. List who held each ministry on each relevant day, and enter a minister with two offices twice. Each appointment has its appointing person or source body and its day. State which seat a member fills and whom the member represents. A person with two seats of one kind is not counted twice. For a director record the day the term starts, not the day of the vote. Boundaries of the Northern District, conformity with economic policy, permanent incapacity and reasonableness of expenses may stay open.
 
-## Family ties under §§12(b) and 18
+## Family ties under §§12, 16 and 18
 
-Enter each direct family tie once in the complete register. Spouses and siblings can appear in either order. For a parent or child, the kind describes the second person's relation to the first. Both generations are on the list, so one entry establishes direct kinship for both. The list also reaches the spouse of a direct relative. It does not automatically reach a spouse's sibling, and following a marriage back to the same person supplies no additional relative. Agency still identifies the agent first and the principal second.
+Enter each direct family tie once in the complete register. The kind describes the second person's relation to the first. Existing records need no conversion. To reverse a row while describing the same family, keep spouse and sibling unchanged and swap parent with child. A missing tie counts as absent. Use a varying entry for uncertainty. The register describes one family situation and does not check for inconsistent family trees.
+
+In [the direction checks](directions.facts), reversing a parent row alone changes who is the parent. Previously `why` for direct kinship showed “parent” in both directions. The new `קרבה_ישירה` gives the relationship from the requested side. Both generations appear in §12(b), so either way Gal is the spouse of Dan's direct relative Yael. Recording the marriage in either order gives the same result. Gal's deal disqualifies Dan, gives the chair grounds to remove him and requires Dan to disclose and abstain. Dan must also disclose his own possible interest in a different transaction. Gal has no duty to disclose it. The list reaches the spouse of a direct relative and stops there, excluding any path back to the member.
+
+The combined row still identifies the agent or partner first and the person acting through them second. Ron's deal counts for Yael if Ron is her agent. Reversing that appointment removes both the disqualifying link to that deal and the disclosure duty. The register cannot distinguish partnership from agency, so enter each direction supported by the evidence.
 
 In [the original record](interest.facts) and [the reversed family entries](kinship.facts), Dan must disclose his sister's husband's deal and breaches the attendance ban when he attends. Previously reversing only the sibling entry lost both results.
 

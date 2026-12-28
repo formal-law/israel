@@ -14,7 +14,13 @@ First approximation. Author checks only, no lawyer review. The refrigerator exam
 * §§12–14. Six months plus seven days per continuing day concerns the assigned manager of a combined institution and includes arrangements for patients. The finding supplies actual default and its duration as of the query. The rule tests ongoing exposure without calculating historical sentences. §13 is read distributively. The §14(b) reference to an act repealed under 2017 §19 requires external evidence of the responsible minister.
 * §§16–17 represent the historical host-law edits only. They include definitions, referral, exemptions, licensing, inspection, orders, appeals, return deadlines and rulemaking. No reconstruction of intervening host legislation, ministerial term substitutions throughout other provisions, or a complete contemporary licensing decision.
 
-The 23 checks retain the earlier threshold, commencement, split, referral, owner, police, 45-day appeal and missing-finding controls. They also cover an unfiled facility on both sides of the amendment, late performance, wrong recipients, independent orders and assignment to a public authority.
+The 33 checks retain the earlier threshold, commencement, split, referral, owner, police, 45-day appeal and missing-finding controls. They also cover committee seats, an unfiled facility on both sides of the amendment, late performance, wrong recipients, independent orders and assignment to a public authority.
+
+## Committee seats under §2(b)
+
+The supplied 2017 §20 replaces §2(b) without quoting its predecessor. Through 6 February 2018 the two names identify an earlier finding in the order recorded. The earlier seat requirements and even the size of the committee remain unresolved. Evidence for Ruth and Dan leaves Dan and Ruth open. From 7 February the first person must serve by appointment of the Health minister from that ministry and the second by the corresponding Welfare appointment. The model requires distinct people. It checks the proposed pair independently of the classification in a file.
+
+Keep the order of the composition question. Append the day assessed to each earlier finding. Replace undated appointment rows with the ministry, employee and day of service, preserving each positive, negative or unresolved finding only on days it covers. The record supplies snapshots because the amendment gives no term here. Reuse a finding key for a shared uncertainty across days. In [committee.facts](committee.facts) the undated inputs would extend the 6 February finding back to 5 February and the 7 February appointments forward to 8 February. Both adjacent days now stay open.
 
 ## Questions for review
 

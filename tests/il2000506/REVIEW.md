@@ -17,6 +17,15 @@ Author checks only, no lawyer review. This supersedes the earlier snapshot. At 1
 * §§32–46. Supply procedural findings separately from the underlying offence, including actual service and finality. One decision and professional per disciplinary proceeding. Notice distinguishes notifying each complainant on decision from final website publication. The authority to order special publication terms and actual content remain external. Council and disciplinary appointments use qualifications and service at the act. Expiry does not prevent finishing an existing matter.
 * §§47–58. Supply statutory seat groups, conflicts, extensions, absences and representation, current authority, consultation and legal findings. Model council functions, auxiliary courts, sanction categories and commencement. §53 non-delivery needs a demand and actual failure assessed at the relevant date. External fine levels, fee and procedural regulations remain outside. Use elapsed days, months or years as appropriate for each period, measured independently. Compare calendar dates at day end, with valid same-day order supplied. §56 distinguishes early provisions, general commencement and the 90-day transitional application. Historical changes before this amendment are not reconstructed.
 
+## Medical panel seats under §20(a)
+
+This model reading has no legal review. Keep the three candidates in the existing order and keep the date last. The question tests a proposed assignment. The director's appointment is separate.
+
+* From 3 April 2025 the first two positions represent the two specialist physicians in either order. Supply each qualification under the Physicians Ordinance. The third position requires a specialist psychologist under §§1 and 8. This order follows the list in amendment §2(2) and the existing exam record. The new helper names those seats. All three people must be distinct even when someone holds both qualifications.
+* For earlier dates covered by §56 the amendment quotes only the start of the replaced ending, “physicians or of …”. Preserve any finding for the exact triple in the supplied order. A missing finding stays open for three distinct people. The full former wording is needed to decide which seats were interchangeable.
+
+[Seats](seats.facts) checks all three pairs for repeated membership on both dates. Gal qualifies for either profession. Swapping Gal with Dana fails on 3 April because Dana lacks the physician qualification. The same swap on 2 April follows the supplied earlier findings alone. All 13 checks also passed before the clarification. Existing records need no conversion.
+
 ## Questions for review
 
 §26. In request an otherwise relevant document exceeds the necessary scope. The draft refuses a fresh demand but leaves an outstanding 2 April demand in force after 3 April. Reassessing necessity at delivery would preclude it. Check transition or administrative guidance, also for the parallel licensing amendments.
