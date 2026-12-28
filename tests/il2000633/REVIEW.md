@@ -1,6 +1,6 @@
 # Public housing tenants' rights
 
-First approximation by language models with 23 author checks and one reversal check. No lawyer reviewed it. At `1a55bdb5` refrigerator safety illustrated separate duties and performance. Military rescue illustrated matching earlier conduct to the relevant people, timing and evidence.
+First approximation by language models with 23 author checks, one reversal check and three receipt checks. No lawyer reviewed it. At `1a55bdb5` refrigerator safety illustrated separate duties and performance. Military rescue illustrated matching earlier conduct to the relevant people, timing and evidence.
 
 [Consolidation](https://he.wikisource.org/w/index.php?oldid=2933984), CC BY-SA 4.0. [Gazette 3016, publication 2199304](https://fs.knesset.gov.il/25/law/25_lsr_1783627.pdf), enacted 7 February and published 9 February 2023. Section 54 replaces Economics with Interior and Environmental Protection throughout this Act. No separate schedule or delayed operation identified. Section 90 concerns Chapter 4. Related drafts cover §§44, 52 and 59 in il2001091, il2000414 and il2000772. The register gives 26 July 1998 for original publication and 7 April 2016 for the preceding amendment. Earlier timed applications require evidence of corresponding wording. Untimed propositions describe the supplied consolidation.
 
@@ -16,6 +16,9 @@ Use YYYYMMDDnn for ordered events and include each date in the calendar. Give on
 [Joint residence](family.facts) puts the possible successor before the principal tenant. Under §2(d) the acknowledgment reverses the submission order.
 In §3A(c) the decision favors the first spouse and concerns the second spouse's displacement.
 The two person fields for transfer or waiver under §3A(d) remain unnamed because neither the call nor the records identify which party acts.
+
+**§2(d) receipts.** Submitter and recipient are separate roles over the same people. The checker rejects a rule that swaps these variables.
+Ground constants can still be swapped. The [receipt checks](receipt.facts) cover both directions and one person in both roles.
 
 ## Questions for review
 

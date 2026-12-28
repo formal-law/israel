@@ -1,0 +1,6 @@
+define case1()
+  under "Acknowledgment returned to the submitter" if not (חסר_אישור_בדרך_ההמצאה(@דן,@חברה,@טופס,@דואר))
+define case2()
+  under "Acknowledgment sent in the same direction as the submission" if חסר_אישור_בדרך_ההמצאה(@דן,@חברה,@בקשת_סיוע,@דואר)
+define case3()
+  under "One person in both roles with no acknowledgment" if חסר_אישור_בדרך_ההמצאה(@דן,@דן,@הצהרה,@דואר)
