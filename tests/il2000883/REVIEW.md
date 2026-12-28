@@ -43,6 +43,14 @@ The content of regulations is not modelled.
 
 The draft retains the §1 customs agent status check from the §168 context. A claim alone by someone without that status falls outside this test. Section 169 says “agent” and may also cover others, such as a passenger's nominee under §168(d). The reader leaves §§170 and 171 uncited because the supplied edition marks both as repealed.
 
+### Searches and arrest
+
+[Searches](searches.facts) replaces the shared suspicion finding with two open findings per officer, person and day. Section 184(a) concerns unlawful carriage of the listed goods. Section 195 concerns reasonable grounds to believe the person committed, attempted or was involved in smuggling, unlawful transport or possession of smuggled goods. Supply each separately. These routes assume stable grounds during that day.
+
+For §184(b)–(e), use a fresh demand key for each proposed external search, including repeated requests at the same crossing. Record passage at the station, the officer’s grounds and prior request, and any written consent for that search. The date is the day of assessment. The request names the officer first and the written response names the person searched first. Missing grounds stay open. The detailed question in [external_search.facts](external_search.facts) checks one proposal. The older daily question asks whether any proposal qualifies.
+
+The old ordinary assent row did not establish a prior request. The revised example expressly supplies requests for both kinds. Under §184(b) the visual route tests the request and items (2)–(5) also require written consent. The draft assumes a qualifying drug-unit appointment and a designated station when recorded. It does not decide what the separate procedure law referenced by §184(c) requires after a refusal.
+
 ## Questions for review
 
 1. **Section 200א(ג), (ז).** A licensed credit provider's guarantee is lodged on 29 September 2026 and the hold continues the next day. Does it become valid then, or must it be lodged again? The draft looks at the day of lodging. `rights_hold.facts` shows both days.
