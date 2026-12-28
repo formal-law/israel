@@ -175,6 +175,11 @@ A [separate comparison of 34 inputs](directions.md) replays one reversed
 fact at a time. See the table for examples where the same relationship
 appears in different orders.
 
+[Following the same two people through many rules](callers.md) takes
+the ten inputs with at least seven distinct calling definitions in a
+separate sample. The study traces one role across the whole definition,
+including alternatives in which the person acts in another capacity.
+
 ## When a name cannot repair the rule
 
 [Contrasting records and changes to outcomes](scope.md) show what
