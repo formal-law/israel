@@ -1,0 +1,4 @@
+define case1()
+  under "A qualifying pair with no elapsed minutes recorded" if across some record (פטור_סמוכים(@רכב,@הלוך)) and across some record (not (פטור_סמוכים(@רכב,@הלוך)))
+define case2()
+  under "No appointment interval. Only an unrelated appeal supplies a day count" if across some record (מועד_מינוי(@חברה)) and across some record (not (מועד_מינוי(@חברה)))

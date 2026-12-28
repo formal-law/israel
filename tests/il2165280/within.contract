@@ -1,0 +1,6 @@
+define case1()
+  under "The same vehicle has two possible return crossings" if פטור_סמוכים(@רכב,@הלוך)
+define case2()
+  under "First appointment on day 30" if מועד_מינוי(@חברה)
+define case3()
+  under "First appointment on day 30 (2)" if not (מועד_מינוי(@מועמדת))

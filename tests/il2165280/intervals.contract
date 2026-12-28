@@ -1,0 +1,8 @@
+define case1()
+  under "A 31 minute gap on the outward and return journeys" if not (פטור_סמוכים(@מכונית,@צפונה))
+define case2()
+  under "A 31 minute gap on the outward and return journeys (2)" if חייב(@נהג,@מכונית,@צפונה,@שלישי)
+define case3()
+  under "Another vehicle crosses qualifying gates exactly 30 minutes apart" if פטור_סמוכים(@רכבב,@מזרחה)
+define case4()
+  under "Appointment on day 31 and an unrelated appeal on day 30" if not (מועד_מינוי(@חברה))

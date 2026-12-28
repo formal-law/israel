@@ -16,6 +16,12 @@ The earlier record reported ten successful checks and a failed substitution of a
 
 [Storage and commencement](measurements.facts) uses one elapsed period per stored item at the observation in §40. A hold depends separately on continuing need. Each dated action has its own count of full years from the operative day for §12(b), or months before that day for §§57 and 58(1). Supply each known value once, using the shifted day when applicable. With [no measurement](unmeasured.facts), the relevant threshold stays open. Fifteen months of lead time necessarily exceeds six. These checks do not derive elapsed periods from calendar dates.
 
+For §3(b), give at most one elapsed time in minutes for each ordered pair of crossings, with the crossing under review first. The model uses the supplied gap independently of the HHMM congestion windows. [Two candidate return crossings](within.facts) can have different gaps from the same crossing. One qualifying pair at exactly 30 minutes suffices. [A different vehicle’s pair](intervals.facts) cannot shorten the first vehicle’s 31-minute gap or change its owner’s liability.
+
+For §58(2), record the days from commencement to the first §23 appointment against the company appointed. Supply this count once. The record covers the initial appointment only and does not model subsequent replacements. Day 30 is timely. The unrelated appeal in [the day 31 example](intervals.facts) supplies no evidence of the appointment date.
+
+For either interval, when only the threshold is known, supply the separate finding on whether the gap was within 30 minutes or the first appointment within 30 days. A recorded count takes precedence. [Missing counts and findings](intervals-missing.facts) leave the thresholds open even if all other numbers exceed 30.
+
 ## Questions for review
 
 - Under §§34–36 an official needs to inspect a notice to investigate a request before warning the recipient. Does the missing warning block permission or breach an independent duty? The draft separates the two duties and ends this route to viewing once examination finishes. Vary the warning time in viewing.facts. Guidance on consent or sequencing would distinguish the readings in other disclosure laws too.
