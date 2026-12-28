@@ -1,6 +1,6 @@
 {
   "book": "../../publications/2026-07-29-3578-1054/files/חוק-בתי-המשפט-נוסח-משולב/rules.law",
-  "rules": "c67060fd52309f03168e504472653d9ec53b2bf9fcbd664983e1b7792fe00bd3",
+  "rules": "12f4f28b075650d9ec3b863aaec6ecc706c6f0ef18cdadcad644b29fa46cd86f",
   "spec": "3862ee32b309e7d0d3e9460c0fcb36629415c82106e24270205ccf4155c1f00f",
   "files": {
     "base.cases.law": "ce18e937042ffd76b8804f677413e1d2eb018b742cf65999dd5a0c4034be46d1",
@@ -24,7 +24,7 @@
     "conduct-deps.law": "dfdf2172ca325e26b7a5b94981eda9a40bec11e2e894bf07ba0120b04326e89a",
     "conduct.cases.law": "cfc21f3d3faa2830b8f4854bc341dd8edd4b112b21ec7206c633c4ec4a568004",
     "conduct.contract": "3ae8fe608a4a1e1c09350d9764e002670c8c97ea7802c6b5735109fa49b39698",
-    "conduct.law": "184aef48a9ed911b297e4441423ff767900b27ae8600b8f4f1930c50f244a720",
+    "conduct.law": "e8c7e576a6ba6af9592a9618b38cef0b61bdb04a680ebae169022d07c043cb8b",
     "panels-deps.law": "f4263c8ecae65629456aa54592ea70e93c2069c3a961ef7bc9f94e9b96303895",
     "panels.cases.law": "0409a5ed6e21f6975ce06621a0118d6c9e63199e56f1f180457f1c6dd022b0f1",
     "panels.contract": "a784c71f7339148aabc21c2c65c5f3e154e4ee5952302bffb0fbe68c04b3ddd9",
