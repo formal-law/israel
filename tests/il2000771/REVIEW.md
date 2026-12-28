@@ -10,13 +10,15 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 
 Days are YYYYMMDD. Give each reporting year its first and last day. Acts, appointments, reports, demands, payments and weights are closed registers, so list all of them. Weights are whole tonnes, one value per person, stream, place and year. Mark one place as the national total and enter total marketing there. For noncommercial imports enter first use there. Enter marketing to one business separately. If a weight is missing, leave it out and use the open finding on the target. An unlisted appointment, permit or payment did not happen.
 
+For §7(b), give each permit its own identifier. Record whether it covers the batch and whether its terms cover the particular transfer by that owner from that business to that recipient by that method on that day. Supply a finding for each transfer even under a general permit. Missing scope evidence stays open. Two transfers with identical fields on one day cannot be distinguished.
+
 ## Reading by section
 
 * §2. A person may be both a manufacturer and a vehicle importer. Each stream has its own target. An individual importing for own use is exempt, a company doing so is a noncommercial importer.
 * §3. The year must lie within one statutory period. A year that crosses two periods is flagged and gets no rate. Vehicle importers owe 30% of each rate, so 25.5% from July 2012. In the third period disposal above 35% also fails the target. Whether material was recycled is a finding under the other law.
 * §4. The ban covers whole, cut and shredded tires from 1 July 2013. A permit needs the officer in office and one of the two listed subjects.
 * §6. The duty begins when the year ends, becomes overdue after sixty days and survives a report to someone who no longer holds the office or a report without the accountant's approval.
-* §7. Removal through a listed route or permit ends the owner's duty. A prohibited dump does not. Payment under §7(d) is a separate breach. Pickup under §7(c) is measured for each business. “Reasonable time” is an open finding on the batch.
+* §7. Removal through a listed route or a matching permit ends the owner's duty. The model reserves §7(b) for the unlisted method category. A listed method that fails a condition stays in its listed category. Classifying a novel variation requires judgment. Payment under §7(d) is a separate breach. Pickup under §7(c) is measured for each business. “Reasonable time” is an open finding on the batch.
 * §8. Lawful storage requires a listed method that also keeps water out. The offence in §15(a)(4) concerns the method alone.
 * §§9, 11. Inspection of records extends to delegates, the powers in §11 only to the officer.
 * §§12–14. The basic amount is NIS 2,000 per missing tonne before indexation. In the third period only missing recycling is priced. Notice and hearing precede the demand. A petition does not stay payment without consent or an order. An indictment cancels a payment only for the same offence, so it never cancels a payment for missing a target, which is not an offence. Payment or a fine leaves the substantive duties in place because no duty depends on it.
@@ -26,6 +28,8 @@ Days are YYYYMMDD. Give each reporting year its first and last day. Acts, appoin
 * §§1, 5, 10, 18–22 are short definitions or powers. §1 informs purpose findings on permits. The two amendments in §21 are stated as court jurisdiction.
 
 The measurement screen has no unresolved flag. The records also test the change of officer, both sides of 1 July 2013 and refunds.
+
+In [the permit regression](removal-permit.facts), the former batch test allowed a landfill transfer on 2 July 2013 and ended Dan's duty. The revised model flags the factual element of §15(a)(3) that day. The covered transfer to North on 3 July ends the duty. The test varies one field at a time, checks that the second permit cannot supply the first one's scope and leaves the outcome for a second batch open.
 
 ## Questions for review
 
