@@ -1,0 +1,4 @@
+define case1()
+  under "Eighteen months after receipt, only notice of the still pending action bars forfeiture" if across some record (המשטרה_רשאית_לחלט_או_להשמיד(@רובה,@20270610)) and across some record (not (המשטרה_רשאית_לחלט_או_להשמיד(@רובה,@20270610)))
+define case2()
+  under "Eighteen months after receipt, only notice of the still pending action bars forfeiture (2)" if המשטרה_רשאית_לחלט_או_להשמיד(@רובה,@20270610) or הודיע_לקצין_המשטרה(@רות,@רובה,@20270106)

@@ -1,0 +1,8 @@
+define case1()
+  under "Phase one blocks Dan's sole access to his field. A replacement route restores access." if חייבת_להתקין_דרך_גישה(@דן,@שדה,@20260306)
+define case2()
+  under "Phase one blocks Dan's sole access to his field. A replacement route restores access. (2)" if not (חייבת_להתקין_דרך_גישה(@דן,@שדה,@20260406))
+define case3()
+  under "Phase two of the same project blocks Dan's only route. A new route opens in June." if חייבת_להתקין_דרך_גישה(@דן,@שדה,@20260506)
+define case4()
+  under "Phase two of the same project blocks Dan's only route. A new route opens in June. (2)" if not (חייבת_להתקין_דרך_גישה(@דן,@שדה,@20260606))

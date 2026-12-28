@@ -1,0 +1,8 @@
+define case1()
+  under "One shop imports the same cream before expiry, during a gap and after replacement" if not (ייבוא_בלי_תעודה(@ראשון,@חנות,@20260520))
+define case2()
+  under "One shop imports the same cream before expiry, during a gap and after replacement (2)" if ייבוא_בלי_תעודה(@שני,@חנות,@20260605)
+define case3()
+  under "One shop imports the same cream before expiry, during a gap and after replacement (3)" if not (ייבוא_בלי_תעודה(@שלישי,@חנות,@20260620))
+define case4()
+  under "The next certificate starts before its predecessor expires" if not (ייבוא_בלי_תעודה(@רביעי,@חנות,@20260625))

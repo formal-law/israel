@@ -1,6 +1,6 @@
 {
   "book": "../../../lawbook-israel/חוק-המים/rules.law",
-  "rules": "b03e69e54da4ab2814285e6e4e6ec6869e7bfd7d7661bce90aaee107d0205744",
+  "rules": "e3813a535aa70a8952e4d83f88c09e9c657ea5c68a2671d2a7665db6f3a75f6b",
   "spec": "4865b5e5a8b09f6ca8b2d9016469eee1c7b3c97ae367656ca2ab0eb55fcc1d1c",
   "files": {
     "base-deps.law": "f9713e9929a5a49e86ff59e841af257c42ebf733431d62efe3854e6621877be3",
@@ -49,7 +49,7 @@
     "build-deps.law": "5679102b1886b902f59e1b72008fcc750c8af1f51bc69602bf2d28ce17b17841",
     "build.cases.law": "ba0060fbfce446e633962f31ed86060103aa3ddf262077e20c95497898e3d259",
     "build.contract": "33af5e72fc246f9fa95e3ad3c4c0c1c8df46d06f42a6307a44209eae544f7f55",
-    "build.law": "10a341e05540d41b3b32b1a1921515d337cd3d98119b3990793a5284fe1c7b0e",
+    "build.law": "e6e3a198f50890710cf13a0357a33144bcd10bc61d8b65a21934e0c56e95fa77",
     "compense-deps.law": "4845a31c949b71afe91fbcf86d32ec9b332cdc277ca48a3227122db7a5785d1f",
     "compense.cases.law": "69cdb59ee4e2e7299a179f3b45019038497ade5faccfb3e2b07c3d620f422c10",
     "compense.contract": "f3bced096f7ccd9bf291ee054341f5f675183815b16ff6cfbc77650df7ce9b0d",

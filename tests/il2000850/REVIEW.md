@@ -28,6 +28,7 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 - **88–100, 120–136.** Entry to a confined space is tested for each person. A timely action against an escape order suspends the offence, not the order.
 - **137–173.** One first-aid box serves up to 150 workers. The humidity table has all 41 printed rows, without interpolation.
 - **172א–173ט.** Authority follows the rank that gave the authorisation. An organisation's silence for 21 days completes consultation, but not a required consent.
+- **173ד(א).** Identify each alleged offence separately. Record the opening of a lawful investigation and the charging decision by person, offence and day. Assess relevance and whether seriousness justifies delay for each authorisation and offence. A charging decision ends that ground on its date. In [Dan’s applications](investigations.facts) a fresh investigation permits delay after a gap. A decision on the second matter leaves the third pending. Its significance for one authorisation remains open. The record does not resolve order within a day.
 - **175–218.** Notices, registers and inspectors' powers are tested by day. A demand ends only when it is met.
 - **219–246.** The occupier, the actual offender and a responsible manager are tested separately. Fines are compared with the printed maximum only.
 

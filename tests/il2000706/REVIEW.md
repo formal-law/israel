@@ -4,13 +4,15 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 
 ## Sources
 
-[Amendment 26, S.H. 3421, p. 656](https://fs.knesset.gov.il/25/law/25_lsr_7170545.pdf), adopted 4 June and published 5 June 2025. It has no commencement or transition clause. The text is matched to a [pinned mirror](https://he.wikisource.org/w/index.php?oldid=3104957), CC BY-SA 4.0. Both the ordinary and the temporary wording of §§7ט, 13, 14 and 16 are kept. The second schedule keeps the mirror's inconsistent Gregorian year in item 2(א). Earlier wording of the law is not reconstructed.
+[Amendment 26, S.H. 3421, p. 656](https://fs.knesset.gov.il/25/law/25_lsr_7170545.pdf), adopted 4 June and published 5 June 2025, has no commencement or transition clause. The [pinned mirror](https://he.wikisource.org/w/index.php?oldid=3104957), CC BY-SA 4.0, supplies ordinary and temporary wording for §§7ט, 13, 14 and 16. Schedule 2 retains its inconsistent Gregorian year in item 2(א). Earlier wording remains unreconstructed.
 
 ## How to supply records
 
-Every question names a day. Acts, documents, offices, messages and transfers are complete, dated registers: what is not listed did not happen. A document (`מסמך`) is one licence, special licence, authorization or approval. Give it every classification it has, so an ordinary private licence is both `החזקה` and `נשיאה`. Its last day may come from the regulations or be written in it, and the earlier one ends it. An authorization names the special licence behind it.
+Date every question. Registers of acts, documents, offices, messages and transfers are complete and dated. Each `מסמך` represents one licence, special licence, authorization or approval. Include every classification, both `החזקה` and `נשיאה` for ordinary private licences. The earlier regulatory or written expiry controls. Authorizations identify their special licence.
 
-Ages come from birth dates. Without a birth date a person has not reached any age, except that age 21 for licensing then depends on an open finding. Spray weight and concentration are numbers, with an open finding used only when nothing was measured. Hours in §15 run from one common starting point in each record. Professional opinions are recorded on the day they were formed. Judgments such as diligence, reasonable safekeeping and the need for an authorization stay open.
+Record each ownership filing and its end by owner, firearm and day. Dates cannot distinguish overlapping suits, same-day refiling or which of several acts a notice describes.
+
+Without a birth date, age thresholds fail except licensing at 21, which stays open. Supply measured spray weight and concentration. Use open findings only when unmeasured. Section 15 counts hours from one starting point per record. Date professional opinions when formed. Diligence, reasonable safekeeping and the need for authorization stay open.
 
 ## Reading by section
 
@@ -21,7 +23,8 @@ Ages come from birth dates. Without a birth date a person has not reached any ag
 * §11א: each duty has its own addressee. A report to the wrong director does not end it. Learning of a weapon after a first report calls for a further one. The welfare director examines, asks, waits for a positive reply and then reports.
 * §12(ג1): a decision after 45 days remains late.
 * §13ב: a stop order covers the three days after its date, or less if the authority decides.
-* §§14–14ג: permits that lapse include import and inheritance periods, not a visit to a range. The three and eighteen months include their last day.
+* §§14–14ג. Permits that lapse include import and inheritance periods. Range visits are excluded. Three and eighteen months include their last day.
+* §14א(א)(4), (ב). The pending suit must itself be timely. After a withdrawal, Ruth's February filing bars dealer delivery in March. Her alternative March filing comes too late (`refiling`). The eighteen-month route requires timely notice on or after the new filing (`refiling-notice`).
 * §§16–17: only the penalties printed here are given. Offences in the Penal Law are external.
 * §7ד and §20א are repealed. The labels of the neighbouring rules mention them so that they stay visible.
 * Left out: contents of regulations and standing orders, the forms of notices, fees, commission rates and the definitions borrowed from other laws. The records state their results.

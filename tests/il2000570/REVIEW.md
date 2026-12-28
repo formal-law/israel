@@ -12,12 +12,15 @@ Days are `YYYYMMDD`. A report is identified by its kind, addressee and the budge
 
 Appointments, terminations and their procedural steps, attendance, votes, reports and transactions are complete registers. Professional judgments (experience, unfitness because of an offence, possible conflict, personal information) stay open unless recorded.
 
+Give each indictment its own name. Record filing, final judgment, the minister's suspension proposal and the opportunity to respond by member, indictment and day. Where a step covers several indictments, list it for each. Assess unfitness separately for each member and indictment. The unfitness finding for a conviction and the proposal for removal over absences remain separate.
+
 ## Reading by section
 
 * **6–8.** The authority's functions are listed as topics. Whether it performed them well is external. Staged funding depends on the preceding stage only if that condition was imposed.
 * **9, 30–31.** Each addressee is tracked separately. The last days are 31 March, 31 July of the preceding year and 30 June. No day is fixed for the authority's own yearly report or for publication to the public, so neither can become late here.
 * **10.** Thirty days apply unless the demand set another reasonable date.
 * **12–14, 23.** A term is three years and one renewal is possible. A termination takes effect only with its required steps. A council member with a flawed appointment still counts under section 18.
+* **23(c)–(d).** The draft reads final judgment as ending the power to suspend on that indictment alone. In `suspension.facts` a final acquittal in May closes the March case. On 3 July the minister has proposed suspension in a second case, but the opportunity to respond concerns a third. The second case supports suspension on 20 July after its own opportunity. Once it ends, the third case turns on the unresolved finding of unfitness.
 * **16–17.** Eight members including the chair or permanent substitute open a meeting. After a half-hour postponement any number may meet, but a decision always needs six. The chair decides a tie.
 * **19–20.** The conflict rule uses the wide definition of a relative. The transaction ban uses the narrow one, together with an agent or partner. A share must exceed 5%.
 * **24–27.** The director serves four years, once renewable. Binding documents need the director and the accountant.
