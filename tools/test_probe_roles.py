@@ -1,0 +1,117 @@
+"""Run with python3 -B tools/test_probe_roles.py. Uses Hereby on a tiny draft."""
+from contextlib import redirect_stdout
+from io import StringIO
+import json
+import os
+from pathlib import Path
+from subprocess import CompletedProcess
+from tempfile import TemporaryDirectory
+import unittest
+from unittest.mock import patch
+
+import audit_roles
+import cases
+import probe_roles as probe
+
+
+RULES = """תפקיד Sender = אדם
+תפקיד Recipient = אדם
+נתון sent(by:Sender,parcel:Parcel,to:Recipient) סגור
+"""
+FACTS = """## Two directions
+כן sent(A, Box, B)
+? yes: sent(@A,@Box,@B)
+? no: sent(@B,@Box,@A)
+"""
+
+
+class Probe(unittest.TestCase):
+    def setUp(self):
+        temp = TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        root = Path(temp.name)
+        self.folder = root / "tests" / "sample"
+        book = root / "released"
+        self.rules = root / "publications" / "draft" / "files" / "mail" / "rules.law"
+        self.rules.parent.mkdir(parents=True)
+        self.rules.write_text(RULES)
+        published = book / "mail" / "rules.law"
+        published.parent.mkdir(parents=True)
+        published.write_text("# Only the draft defines the input under test.\n")
+        for module in (probe, audit_roles):
+            self.enterContext(patch.object(module, "ROOT", root))
+        self.enterContext(patch.object(probe, "BOOK", book))
+        self.enterContext(patch.object(audit_roles, "titles", return_value={"mail": "sample"}))
+        self.enterContext(patch.object(audit_roles, "latest", return_value={"mail": self.rules.parent}))
+        self.folder.mkdir(parents=True)
+        relative = lambda path: os.path.relpath(path, self.folder)
+        lexicon = relative(probe.LEXICON)
+        (self.folder / "one.parts").write_text(
+            f"book {relative(published)} lexicon {lexicon}\nrecord one.law lexicon {lexicon}\n")
+        self.generate(FACTS)
+
+    def generate(self, source):
+        (self.folder / "one.facts").write_text(source)
+        items = cases.parse(source, {})
+        record = cases.complete(self.rules.read_text(), items)
+        (self.folder / "one.law").write_text("# Written by tools/cases.py from one.facts. Change that file.\n" + record)
+        (self.folder / "one.contract").write_text(cases.contract(items[0][2]))
+
+    def run_probe(self):
+        with redirect_stdout(StringIO()) as output:
+            probe.probe("sample", "one.facts", 2)
+        return output.getvalue()
+
+    def test_shared_carrier_swapped_in_a_temporary_record(self):
+        originals = {p: p.read_bytes() for p in self.folder.iterdir()}
+        result = self.run_probe()
+        self.assertIn("positions 1 and 3", result)
+        self.assertIn("case1 (question line 3), case2 (question line 4)", result)
+        self.assertEqual(originals, {p: p.read_bytes() for p in self.folder.iterdir()})
+
+    def test_unchanged_and_invalid_are_distinct(self):
+        self.generate(FACTS.split("?")[0] + "? yes: sent(@A,@Box,@B) or sent(@B,@Box,@A)\n")
+        self.assertIn("No change", self.run_probe())
+        self.rules.write_text(RULES + "הנחה sent(@A,@Box,@B)\n")
+        with self.assertRaisesRegex(SystemExit, "Invalid swapped record"):
+            self.run_probe()
+
+    def test_bad_baseline_stale_sliced_and_other_manifests(self):
+        self.generate(FACTS.replace("? yes:", "? no:"))
+        with self.assertRaisesRegex(ValueError, "Original contract"):
+            self.run_probe()
+        (self.folder / "one.facts").write_text(FACTS)
+        with self.assertRaisesRegex(ValueError, "stale claim"):
+            self.run_probe()
+        (self.folder / "one.law").write_text("")
+        with self.assertRaisesRegex(ValueError, "is stale"):
+            self.run_probe()
+        (self.folder / "one.parts").write_text("include other.parts\n")
+        with self.assertRaisesRegex(ValueError, "manifest"):
+            self.run_probe()
+        (self.folder / "one.facts").write_text("# slice sample.slices.json unit\n" + FACTS)
+        with self.assertRaisesRegex(ValueError, "Sliced"):
+            self.run_probe()
+
+    def test_negative_duplicate_variable_and_identical(self):
+        groups = [dict(kind="input", name="sent", positions=[1, 3])]
+        negative = "לא sent(A, Box, B) # keep this comment"
+        swapped, _ = probe.swap(negative, negative + "\n", groups)
+        self.assertEqual(swapped, "לא sent(B, Box, A) # keep this comment\n")
+        for other in ["כן sent(B,Box,A)", "לא sent(B,Box,A)", "משתנה sent(B,Box,A) = shared"]:
+            with self.assertRaisesRegex(ValueError, "already recorded"):
+                probe.swap(negative, negative + "\n" + other, groups)
+        for invalid in ["משתנה sent(A,Box,B) = shared", "כן sent(A,Box,A)"]:
+            with self.assertRaises(ValueError):
+                probe.swap(invalid, invalid, groups)
+
+    def test_engine_errors_cannot_distinguish_direction(self):
+        for code, status in [(1, "error"), (-9, "counterexample"), (0, "counterexample"), (2, "verified")]:
+            data = dict(format="law.verify/1", status=status, failure={"reason": "limit"})
+            result = CompletedProcess([], code, json.dumps(data).encode(), b"failed at case1")
+            with patch.object(probe.subprocess, "run", return_value=result), self.assertRaises(ValueError):
+                probe.verify("manifest", "contract", 1)
+
+
+if __name__ == "__main__":
+    unittest.main()
