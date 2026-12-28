@@ -2,6 +2,7 @@
 סוג אגורות = 0
 סוג אדם = אבי, בני, רות
 סוג אחוז = 50, 24
+סוג בדיקה = חוזרת
 סוג טיפול = אין
 סוג ליקוי = אין
 סוג מוסד = אין
@@ -25,10 +26,10 @@
 כן הבדיקה_האחרונה(אבי,20250301)
 כן הבדיקה_האחרונה(בני,20250915)
 
-# A demand must be met unless a required deposit is missing
-כן דרש_בדיקה(אבי,20260301)
-כן דרש_בדיקה(בני,20260301)
-כן נדרש_פיקדון(בני,20260301)
+# An unpaid deposit holds up performance while the duty to issue the order remains
+כן דרש_בדיקה(אבי,חוזרת,20260301)
+כן דרש_בדיקה(בני,חוזרת,20260301)
+כן נדרש_פיקדון(בני,חוזרת,20260301)
 
 # The badge is a duty from 25 percent and discretionary below that
 
