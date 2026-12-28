@@ -19,6 +19,7 @@ For §65(c), supply the registration applicant and receipt day per mortgage, inq
 - **1–3, 25.** More than half the units must be Israeli. Exactly half fails. A permit needs the connection, and its withdrawal needs consultation and a ground.
 - **5, 11.** The duty to apply continues after 30 days. A late application stays late. Only a vessel that must be registered is barred from sailing without a certificate.
 - **10–20.** A temporary certificate ends on the earliest of its term and seven days after the first Israeli port.
+- **17.** In addition to issue and registration, record when the owner's temporary certificate and the completed registration arose from the same application. List the vessel, certificate day and registration day. The register is closed. Mark a disputed link as varying. At day precision one match suffices even if several applications share the dates. [Two applications](registration-link.facts) show how the June registration gives effect to the June certificate alone. This is a retrospective status check on the completed record. It leaves the separate certificate validity test unchanged.
 - **26A.** The notice covers a sale that gives foreigners more than half, so a sale of exactly half is outside it even though eligibility is lost.
 - **28.** The deed received first wins if it is in proper form.
 - **29–37.** A foreign heir's share vests in the court when it breaks the majority alone or with the other heirs. A co-owner may match the agreement. The money is paid at once, or on the agreement's dates after a waiver.

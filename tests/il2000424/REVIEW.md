@@ -20,7 +20,8 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 
 ## Reading by section
 
-* §§1–4: status is computed from starts and ends of service. Civil-security service applies until 31 August 2026, and afterwards to those who began before.
+* §§1–4. The draft includes 31 August 2026 in the temporary civil-security provision. From 1 September only a period that began before 31 August and has yet to end can continue. In [continuation.facts](continuation.facts), finishing one period in July gives no extension to a new period beginning on 31 August. A period starting on 30 August can continue.
+* Enter successive, nonoverlapping periods for each person and service status. Each start counts from that day and each end closes the current period on that day. An end and a new start on one day represent replacement. The test varies the two entries together when replacement is disputed. The register cannot distinguish multiple starts of the same status on one day. There is no change to input order or existing records.
 * §§5–8 and First Schedule: every item has a rule. An act is tested only under the item ascribed to it. Items 6, 7, 21 and 26 carry their own mental element. Negligence suffices for the others.
 * Item 19(b): the Attorney General decides until 14 February 2027, then the department's director. A valid delay order moves this day by up to four months, and any excess is cut off. Earlier valid decisions survive. The Attorney General's delegations lapse at the change.
 * §§10–16: only a disciplinary verdict bars a second disciplinary trial. A void acquittal (§34) does not.
