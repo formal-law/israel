@@ -16,6 +16,7 @@ Not traced here: the original publication of 31 December 1933 (page 476), the am
 * Notices, copies, council decisions, deposits and claims are closed records. Compensation is recorded for each head as deposited, not deposited, or decided as not due.
 * The true purpose of a notice, sufficient reasons, adequacy of land and direct loss are open.
 * Money has no currency. Only the setoff in §12 is calculated.
+* For §14(3) record the collector, the person whose obligation the payment settles, the farm and the day the payment covers. If a messenger delivers the rent or someone pays it for the tenant, enter the tenant in the second field. The record does not track who physically delivered the payment or when it arrived.
 
 ## Reading by section
 
@@ -26,6 +27,7 @@ Not traced here: the original publication of 31 December 1933 (page 476), the am
 * §6: an eviction order needs the notice and deposits. For a tenant who paid, it also needs subsistence land.
 * §§10–11: claims within three months. Part A improvements need earlier written consent. Part B improvements need two months' notice.
 * §13: an increase starts a full year after the 1 October following the decision.
+* Under §14(3) the first landlord must account to the former landlord for rent collected from a lawful tenant of that farm for a period before judgment. In [accounting.facts](accounting.facts) Rami delivers Salim’s rent on the north farm and pays his own separate obligation on the south farm. Only the north payment requires an account. On the east farm the rent covers the judgment day itself, outside the earlier period.
 * §15 applies the district definition in §2 to the farm requested back. In [territory.facts](territory.facts) two commissioners can each permit return of a different farm. The district test also applies when the minister designates commissioners after the transfer. The 1964 amendment assigns the power separately to an appointed ministry employee without specifying a district.
 * §18: five continuous years within the seven before the request.
 * Left outside: contents of council assessments, regulations and land registry procedure.

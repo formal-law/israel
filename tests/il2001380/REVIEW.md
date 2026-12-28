@@ -14,6 +14,10 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 
 Name the rater, the rated body, the rating and its committee separately. A breach joins one person and one act. Supply its day, the days it continued, the notice, the argument, the demand and the payment. Supply the next business day after an event becomes known. The start day of the Act depends on regulations, so it is also supplied. Amounts are in agorot and are the base amounts before indexation. Most inputs are closed registers, so mark a doubt explicitly.
 
+For section 10(b), record each vote in favour of a compliance officer's appointment with the director, candidate and company, in that order. Record the board's approval separately. Omitted votes count as no support. Mark uncertain votes explicitly. Use one appointment per candidate and company in a record.
+
+In [appointments](appointments.facts), two affiliated boards approve Tamar. Dan serves on both boards and votes for her only at Alef. Alef has two of two outside votes and Bet has one of two. Only Alef meets the majority requirement. The earlier vote record lacked the company and counted Dan at both. The example assumes the stated board memberships and a parent and subsidiary pair under section 19(a). It tests the vote count alone.
+
 ## Reading by section
 
 * 2–7: registration, refusal, notices about reliability and cancellation.

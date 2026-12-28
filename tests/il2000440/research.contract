@@ -1,0 +1,6 @@
+define case1()
+  under "Arava receives the report with ministerial permission and Dan works for Arava" if עבירת_חברת_מחקר(@ערבה,@20200103)
+define case2()
+  under "Arava receives the report with ministerial permission and Dan works for Arava (2)" if עבירת_חברת_מחקר(@דן,@20200103)
+define case3()
+  under "Ruth later permits disclosure of that report" if not (עבירת_חברת_מחקר(@דן,@20200105))

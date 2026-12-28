@@ -18,6 +18,8 @@ Omitted forms in schedules 1 and 4 were restored by OCR from the 1933 file, PDF 
 * Areas are in dunams, pit depth in centimetres, wall and post sizes in inches. An unrecorded area gives no entitlement. An unmeasured pit stays open.
 * A distance not recorded means no protected site nearby. Unrecorded acts and filings did not happen. Evaluations such as good faith or a suitable applicant stay open until supplied.
 * Demands, defects, debts, notices, orders and sanction proceedings are items, so performance counts only for the same item.
+* For §143 list every employee or agent with their employer or principal on the offense day. For each listed pair give a separate employment finding for that day. Use yes for an employee, including one who is also an agent, and no for an agent alone. An omitted finding leaves employment open. An unlisted pair has no link.
+* Give each recycling period one end date. The supervision defense now takes five fields in order. Give the person relying on the defense, the actor who committed the offense, the employer or corporation, the quarry and the period. For an employer's defense repeat the employer in the third field. For an officer's defense use the corporation there, even when the actor is its employee. Give yes if the person proved they did all they could, no if they failed to prove it, or leave the finding open.
 * The rules are split into 27 parts. Each record names the part it loads.
 
 ## Reading by section
@@ -28,6 +30,7 @@ Omitted forms in schedules 1 and 4 were restored by OCR from the 1933 file, PDF 
 * **68–107.** Safety defects, accidents, water, registry, offences, the supervisor's jurisdiction, dealers, old claims and arbitration. Pound fines keep their stated sums. Conversion is external.
 * **108–120א.** Quarry licences, own use, deliveries, corporate officers, vehicles, stop orders, restoration and the Fund. Fines are counted in halves of the Penal Law sums.
 * **121–146.** In force before 27 January 2028, or a later day in an approved order, at most one year on. A violation is judged on its own day.
+* **143.** The draft applies the rebuttable presumption to an employer for its employee's offense and to an officer for an offense by the corporation or its employee. In `recycling-supervision.facts`, Dan operates the quarry and fails to recycle. Gal employs him. The presumption reaches both Gal and its manager Rina even when Gal commits no offense itself. Dan acts only as an agent for Lior, so this route reaches neither Lior nor its manager. In the earlier period Gal proves supervision of Dan while Rina's defense for Dan remains open. The separate offense by Gal in that period still triggers the presumption for Rina.
 * **Schedules.** Numerical safety limits are computed. Qualitative regulations use two open findings: whether the rule applies and whether it was met. Fees and rents are April 1998 base sums. Indexing is external. Royalties are computed per unit from recorded prices and expenses.
 
 ## Manager certificates

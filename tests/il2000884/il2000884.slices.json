@@ -1,6 +1,6 @@
 {
   "book": "../../../lawbook-israel/פקודת-המכרות/rules.law",
-  "rules": "7a7e386c3eb3dc522363a743ec926aab35ee26b8d81699122d3f0563ce8b82b0",
+  "rules": "29dff5ff0fece13e7e279d0ab38d89279303f6f2afcda309aaf5b760bfb7f303",
   "spec": "0aa4747d18cefab2b2a28580c9ee04129cab767ae10b2dca7040f5d70dea854e",
   "files": {
     "calendar.cases.law": "4daca4d4a697da14a80c6f22ecbd148d4521fa43968e8ffe7135f42fbdf1ee68",
@@ -89,7 +89,7 @@
     "sanctions-deps.law": "c24f90770689bb5b37cae8f6454dfc7c7d75964759436f8407f71f3d7970246d",
     "sanctions.cases.law": "31c1f169b05931b1840ed61ece987ab40dc0503a40564c1fb16ab5f2de8eaad3",
     "sanctions.contract": "c6de145038d21158bb2b9d1b3366c223e8f721dd2d4668defa8499f483e2b3c6",
-    "sanctions.law": "293d771deb61d34f179debd7c2dcfce5461ae717ed92104d6cfffa8418abb55c",
+    "sanctions.law": "96c98cc78fb345893b34d5a032657813970e4bade61e4c471d72241eb180630a",
     "shafts-deps.law": "0ccbe9bbd60d86e26e0e219c61fcd3143044190243c40f73ae026e4eb32acb0a",
     "shafts.cases.law": "6a791c2eb46ac042d049aefcbe3c849733815155a8ba8ca2ad2837d01f521079",
     "shafts.contract": "2c0d6e497ff394aa6278d0275e77e853be155996c0db7bdc5fd7b4e62159ffde",
