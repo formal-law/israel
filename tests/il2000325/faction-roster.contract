@@ -1,0 +1,2 @@
+define case1()
+  under "A day in an unrelated election adds one to the original roster of numeric values" if חובת_אישור(@אחות,@יחד) and not חובת_אישור(@יריבה,@יחד)
