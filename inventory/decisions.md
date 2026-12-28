@@ -779,6 +779,11 @@ possible repeated events and unresolved measurements. Look at the unit in the te
 constraining it. In [purchase tax](../tests/il2001063/REVIEW.md), for example, a monetary total can
 depend on which years the record covers.
 
+The [follow-up on measurements](questions/measurements.md) examines all ten titles,
+including the repeated events. It also tries a single extra candidate value at a time
+in 31 other titles. See the [records and numbers](questions/rosters.tsv) and the
+[replay command](../tools/probe_roster.py).
+
 ## What the blind samples changed
 
 Readers received the supplied text, the draft rules, relevant amendment material and access to the engine.

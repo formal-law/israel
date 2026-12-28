@@ -183,3 +183,27 @@ agreement, or lets evidence about one act carry over to another.
 A disclosure by an authorized helper and an electricity supplier's
 payment were two examples where the argument order was sound. The
 missing information was which task or payment qualified.
+
+## When the same person fills both positions
+
+A scan of the latest drafts at `6a89ec30d` found 40 calls in 23 titles
+with an identical argument name in two person positions. We read all
+40 against the supplied texts and found no clear case of confusing two
+people. This was a reading of the relevant clauses. It cannot establish
+that the neighbouring rules are sound.
+
+* The choice of civil burial concerns one's own burial. An application
+  to correct a voter's own details also deliberately repeats the person.
+* In privacy §13(a), inspecting one's own information is one route.
+  Acting through an authorized representative is a different one.
+* Some assumptions in the books on contractors and keepers use a
+  repeated argument to **exclude** self-pairs.
+* A self-pair can still hide another question. In `il2000606`, if the
+  deceased received a survivor payment through another honoree, should it
+  affect the deceased's own survivor? The draft distinguishes the award
+  that paid it. In `il2000140` the judge's consent may still need to
+  distinguish disclosures concerning different family members.
+
+A useful control keeps every person and their position fixed, then adds
+one value for another case. [These comparisons](measurements.md) show
+how that can change the answer even when the people are joined correctly.
