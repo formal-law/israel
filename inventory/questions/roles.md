@@ -90,7 +90,8 @@ Specialised types with another carrier need their own scan. The JSON gives
 positions, argument names and origins. A reversal means the caller's head
 positions appear out of order. Omissions flag positions missing from a
 whole clause or a path through its positive alternatives, including inside
-an existential. Each other test, including negation, is taken as a unit.
+an existential. A second list reports positions used only under a
+negation on some route. Each other test is taken as a unit.
 This is a way to locate passages to read. It cannot identify an actor or
 infer the legal effect of an omission.
 
@@ -136,7 +137,7 @@ every use.
 | [Emergency employment](../../tests/il2000221/roles.facts) | Hold the child fixed and swap the worker with the possible co-parent. Workplace care pairs the worker and child even at the spouse's workplace. |
 | [Legal aid](../../tests/il2000456/appointment.facts) | The official decides, then the applicant appeals. On the separate exempt service route, the second person need not assess means. The bureau owes the duty. |
 | [Inquiry](../../tests/il2000630/evidence.facts) | The person concerned can receive notice, or a relative may receive it. Selection and delivery are distinct. Missing evidence of selection can leave the answer open. |
-| [Public housing](../../tests/il2000633/repairs.facts) | Reversing tenant and lessor changes the completion duty. Several separation tests have neutral pairs. The direction of the transfer or waiver still lacks a distinguishing record. |
+| [Public housing](../../tests/il2000633/repairs.facts) | Reversing tenant and lessor changes the completion duty. Several separation tests have neutral pairs. A [later record](../../tests/il2000633/residence.facts) checks the dwelling. The combined transfer or waiver question still cannot tell which spouse surrenders the right. |
 | [Shepherd licences](../../tests/il2000921/il2000921.facts) | The holder shows the licence to the person who demanded it. The candidate and proposed issuer can coincide on a different route. |
 | [Address updates](../../tests/il2001136/roles.facts) | A parent may also be the mail addressee. A role called applicant obscured that use. |
 | [Bee protection](../../tests/il2001264/roles.facts) | The order goes to the beekeeper. The report goes back. A report in the other direction leaves the duty in place. |
@@ -174,31 +175,11 @@ A [separate comparison of 34 inputs](directions.md) replays one reversed
 fact at a time. See the table for examples where the same relationship
 appears in different orders.
 
-## Scope questions to keep open
+## When a name cannot repair the rule
 
-The branch scan at `5707960f1` found at least one route omitting a
-position in 125 clauses across 98 definition heads in 60 titles.
-
-A missing position can be legitimate. In `il2000457` the terms of a
-repurchase can give just one side an option. The calling rule checks the
-transfer and the actual parties. In `il2000727` the power of entry concerns
-premises. Its personal target can be irrelevant even though adjacent powers
-have one. Follow the caller before assigning an office or changing a rule.
-
-Two other models merit tests that distinguish scope from direction.
-Isolated records showed the following behaviours. Neither record by itself
-establishes that the act fell outside the intended legal scope.
-
-* In [electricity supply](../../tests/il2001102/supplier.facts), study
-  rules 634–649. With a supplier paying a person with no further facts,
-  supervision can apply even without a tariff. Supplying different actual
-  and tariff amounts gives a mismatch. A state tender changes supervision.
-  The separate offence checks the supplier as payee. Compare a tariff
-  payment with an unrelated expense and decide what payments the input
-  admits before adding any restriction.
-* In [criminal information](../../tests/il2078360/bodies.facts), study
-  rules 695–709 and 754–755. A disclosure by a helper changed from
-  prohibited to permitted after guidance. The opposite direction also
-  passed. The permission route for that pair does not join the entry to
-  the delegated task. Test two entries for the same authorised pair, only
-  one needed for the task. Examine the separate use-purpose rule too.
+[Contrasting records and changes to outcomes](scope.md) show what
+happens when a test drops a person, checks only for the absence of an
+agreement, or lets evidence about one act carry over to another.
+A disclosure by an authorized helper and an electricity supplier's
+payment were two examples where the argument order was sound. The
+missing information was which task or payment qualified.
