@@ -19,13 +19,15 @@ Updated amounts under §§78(1) and 241 are entered with their first day. Withou
 
 ### Demands and summonses under §§18C and 59–60
 
-Give each requested item in each demand its own name (`דרישה`). Insert it after the proceeding in `דרש_מידע`, `מסר_מידע`, `יסוד_סביר_שבידו_מידע` and `ביקש_צו_זימון`. A single response can answer several items. Enter it against each one it covers, including on the demand day. Replace the former combined demand and compliance facts with these records for documents or with `נדרש_להתייצב_לפי_18ג` and `התייצב_לפי_הדרישה` for the debtor's examination. The latter pair assumes a duly made demand under §18C.
+Give each item in each demand its own `דרישה` after the proceeding in `דרש_מידע`, `מסר_מידע`, `יסוד_סביר_שבידו_מידע` and `ביקש_צו_זימון`. Enter even same-day responses against every item covered. These replace combined demand and compliance facts for documents. For examination use `נדרש_להתייצב_לפי_18ג` and `התייצב_לפי_הדרישה`, assuming a valid §18C demand.
 
 For §18C(b)(1) record reasonable grounds to believe the person holds the item or knows the information. The draft reads §59(a)(2) as requiring grounds for possession for a witness. Whether knowledge alone can suffice here needs review. Use the same finding for possession in both sections. Record a court direction to the receiver's representative during an examination for the specific demand it authorises.
 
-In `ניתן_צו_זימון` enter the demand supporting the application and a fresh order identifier (`צו_זימון`) before the day. Give each separately enforceable direction its own identifier. Use it for the deadline, summons, compliance and actual production of the person before the court.
+In `ניתן_צו_זימון` enter the supporting demand and a fresh `צו_זימון` before the day. Identify each enforceable direction separately. Use its identifier for the deadline, summons, compliance and actual production of the person before the court.
 
-Record exactly one direction per identifier. Replace the former `הוראה_אחרת_בצו` flag and implicit appearances with `הורה_להתייצב_בצו` (order, destination) or `הורה_למסור_בצו` (order, item, destination). Use `יעד_הכונס` for the receiver, `יעד_בית_המשפט` for the court and `יעד_אחר` for anyone else. Identify the item actually ordered by its demand key, using a fresh key for an unrequested item. Ancillary terms are outside this reading. The draft checks the application on the order day and counts compliance through the deadline. It does not resolve delays between application and issue or the sequence of acts within a day.
+Replace `הוראה_אחרת_בצו` and implicit appearances with exactly one `הורה_להתייצב_בצו` (order, destination) or `הורה_למסור_בצו` (order, item, destination) per identifier. Use `יעד_הכונס` for the receiver, `יעד_בית_המשפט` for the court and `יעד_אחר` for anyone else. Give the ordered item's demand key, or a fresh key for an unrequested item. The draft checks applications on the order day and compliance through the deadline. Ancillary terms, delays before issue and same-day sequencing remain outside this reading.
+
+For §60(b)–(c), replace `ביקש_תשלום_או_מסירה` with `ביקש_צו_לתשלום_חוב` for payment and `ביקש_צו_למסירת_נכס` per asset, inserting it before the date. Enter both for joint motions. The draft ties each order to the remedy sought. In [Gil's case](payment-delivery.facts) requesting the truck alone previously enabled payment and both deliveries. Now only the truck qualifies.
 
 ## Reading by section
 
@@ -39,6 +41,7 @@ Record exactly one direction per identifier. Replace the former `הוראה_אח
 - **§§71–90.** Provable debts, set-off, priority classes, a spouse's business loan that waits for creditors who gave value (§83), relation back, protected property and a second bankruptcy.
 - **§§91–102.** Knowledge of the petition and knowledge of an act of bankruptcy are separate facts. Section 99 reads only the second, §100 only the first, §91 both. Incomplete execution, gifts within two and ten years, unregistered assignments right by right, preferences within three months, and protected dealings.
 - **§§103–171.** Vesting follows the trustee in office. A committee's consent covers one act. Disclaimer ends 28 days after a written demand. Money held over ten days and above the limit has consequences.
+- **§147(b).** Count fourteen days from a qualifying request still awaiting action. [Gil's June 1 request](meeting-deadline.facts) stays timely through June 15. Previously an unsupported or fulfilled May request made it overdue. A resolution alone starts no such clock. Support and deposits still attach to the requester and proceeding. A summons covers all pending requests there.
 - **§§172–211.** Forum, leave to appeal, 45 days for appeals from the receiver, partners, small cases, deceased debtors and unclaimed money.
 - **§§212–229.** The offences have the printed maximum terms and the three-year limit. The physical elements of each paragraph are one finding per act, since they restate the text. Status, period, mental element and defence are separate. In §216(5), (10), (12) and (15) fraud is part of the offence and is read from the mental element.
 - **Repealed headings.** §§31, 110, 117, 121, 145, 146, 153, 161, 180, 203 and 233 have no operative text and are listed as repealed.

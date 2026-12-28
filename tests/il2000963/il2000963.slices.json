@@ -1,6 +1,6 @@
 {
   "book": "../../../lawbook-israel/פקודת-פשיטת-הרגל-נוסח-חדש/rules.law",
-  "rules": "996f66e637e76f07b7054e2a12fa9f65fb8d28bf3c9ff7b54768c87dbb6baf97",
+  "rules": "961fab57453d382f540773f11fac5c3574fa87e42f24055dea0bc14c863fa779",
   "spec": "477ea1afa152ae8259be810b8fe4a3c26b84b925ad965e829b4180ffeae59f74",
   "files": {
     "base-deps.law": "c9560821903fbdbb7165dd59e9a4f9b961d64d323ff057abcc4caa950e3ae2c5",
@@ -37,7 +37,7 @@
     "control-deps.law": "371aef0f97248ad6176166bed96adbcdab28d296b5e9feeb474be01fd5acc32c",
     "control.cases.law": "b83770a62890b3cbaa53705f49ffa03be0d90291cede1c57195def9a6d5aca1b",
     "control.contract": "45b6eed3eb47d3bca5aedee90f73ecf43cf794f25ee099a5467ff7d9464ccefd",
-    "control.law": "dfcd6d93ec45f4aaaefe96bf1fb3f295c3a4342edfb0ebd04d5106734fad9a10",
+    "control.law": "522587da2ecfb15996be2d51c457d02d2b5d554f2e2938b42708f8f361bd7faa",
     "discharge-deps.law": "5a44c047817b28b17bdb5f268feba41bb1f48238cd039a3de8c59bd985fbc5fe",
     "discharge.cases.law": "7b8aa75d37d45774da6488bd8b03f4b401f8cb9818cd5e15dd0daed3a0e22364",
     "discharge.contract": "44d9c9e89f98f294a581695fd74e8e34136e5d4358aaf95fbd1af4a2c85ce197",
@@ -73,7 +73,7 @@
     "trustee-deps.law": "08ec7402eb389b375203e54727fe867b0d3341e6494333981ca4d61a46754412",
     "trustee.cases.law": "4bb18346e2108a63034ba2b384c7359290809d09e1496bccb33dc6c25ebb2884",
     "trustee.contract": "5040949b2a3cc4f536be4fd41711115fbfac4bbebdc094e64982b3313e77f0ec",
-    "trustee.law": "d3f5c0c486b72daeb6d99428a6c8fbf72d6eceacb064b37c7512e4e464e68257",
+    "trustee.law": "b4100522479ed29a95d3edac20c32fa630983e067a689769213795a1b4228c5b",
     "offence-deps.law": "ee863a4bcb9f1af09e1cdbda875cb007a488430ca808bf67cb92987967b93248",
     "offence.cases.law": "cef2d9e1c0545314cebc253c7ddb84acdf4c0fae2a1ace7d2f3040b2ac53ab09",
     "offence.contract": "32097ec244cdb5cfadcecab23a0619c1c9de645ffe270837ad9858a673d65c6f",

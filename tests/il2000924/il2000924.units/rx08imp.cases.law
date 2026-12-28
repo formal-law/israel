@@ -1,5 +1,6 @@
 # Written by tools/cases.py from rx08imp-import.facts. Change that file.
 סוג אדם = דוד, חנות, רשת
+סוג דרישת_תעודה = אין
 סוג הודעה = אין
 סוג חודשי_ותק = 0
 סוג חיי_מדף_בחודשים = 30, 31
