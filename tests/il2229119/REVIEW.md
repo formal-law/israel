@@ -10,7 +10,7 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 
 * Days are YYYYMMDD. A place is a parcel or a placement point. Record every kind of land that applies to it.
 * A placement is one act by one person at one place. Record its day, its number of hives and the day of removal. Hives left in place count as placed.
-* A permit names one holder and a quota for each point. Record an approved transfer as an event.
+* A permit names one initial holder and a quota for each point. Record each completed transfer approved in writing, naming the current holder first and the recipient second. Use the same permit throughout. The draft assumes a complete chain and does not check its continuity. It cannot order a return and an outward transfer on the same day.
 * For pollination, record the crop, the dunams, the holder's written consent, the hours of notice and the four items of the report.
 * A feeding is one act. Record the added storey, the kind of hive, its height and the weight of that storey.
 * A body that is asked and answers without approving has answered. Record the answer and the approval separately.
@@ -26,6 +26,7 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 * **§10 and third schedule.** Water is always allowed. The schedule applies only while there are no feeding regulations.
 * **§§12–18.** Observers are not members and do not count towards the majority. A public representative stays after four years until replaced.
 * **§§21, 25.** Silence counts as approval only after sixty full days. A refusal in time is not approval. A silent landholder counts as heard under §21, but §25 has no such rule for the landholder.
+* **§§7, 24(c).** In [permit transfers](permit-return.facts), Dan transfers a permit to Ruth and later receives it back. Previously neither could enter on its return. The last approved transfer of that permit through the day in question determines the new holder. Dan and his representative regain entry together and lose it when Dan transfers to Tal. A different permit has its own history.
 * **§27.** A permit lasts at most three years.
 * **§28.** Notice comes at least thirty days before the decision, with a hearing.
 * **§39.** The interim levy is 30 shekels for each hive. The draft starts it with 2027, the first full year.

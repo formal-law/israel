@@ -1,6 +1,6 @@
 {
   "book": "../../../lawbook-israel/פקודת-פשיטת-הרגל-נוסח-חדש/rules.law",
-  "rules": "961fab57453d382f540773f11fac5c3574fa87e42f24055dea0bc14c863fa779",
+  "rules": "bb2b66ea2f927dc4f1ff4ba6107c12a98e379797a9774222b10c3d0b73880a8f",
   "spec": "477ea1afa152ae8259be810b8fe4a3c26b84b925ad965e829b4180ffeae59f74",
   "files": {
     "base-deps.law": "c9560821903fbdbb7165dd59e9a4f9b961d64d323ff057abcc4caa950e3ae2c5",
@@ -65,7 +65,7 @@
     "court-deps.law": "d28020dac0de545ada58913218fec536aa3a70b13724ae22a4e48c76d61d0906",
     "court.cases.law": "42d864bb43d0d55b8a8af358917d2fc1a8057db0c367361e3772e50158e06cc7",
     "court.contract": "86de2d6e53954f75f8f3d441ab9bc9a2e00ec17f13e9eb289f283d58e9c10bf6",
-    "court.law": "c297adc48b71471e7cb11a7677ecb22b398a84cbe430c71b0fa42708931ab729",
+    "court.law": "4d0f705239d41f65468097fc4d5aa7989842c3590a462773f39c73da45d563c3",
     "estate-deps.law": "0a5812bc41c3355e10c6b0336dd1858033c97b6d8deb21635ccbc55e89d28945",
     "estate.cases.law": "5dae1c06adf42dda1fa83692d966ab673a52896f6879c9349bad21afdb13ca3c",
     "estate.contract": "cd04c71503d6e01f6798eaed98c56eebdfe9dae835f16894830d9f854a728b96",

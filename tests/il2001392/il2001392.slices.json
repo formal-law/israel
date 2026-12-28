@@ -1,6 +1,6 @@
 {
   "book": "../../../lawbook-israel/חוק-שירות-המדינה-גמלאות-נוסח-משולב/rules.law",
-  "rules": "c040eb73049ea6594d665b6174342bb547e6236414d8ff73d4864702048a842a",
+  "rules": "b6be34824b8009b484da4d81a2ebc3180bc2ed74bba4e158e9af5744b34bacf7",
   "spec": "640edc1992cb554b9841808572d012712aeaba46a95d5e13efd357325180273d",
   "files": {
     "cs01.law": "53e407c54d21fbe08cef0754c7e70a1e6b995130ac3d44cc3f1b5acfdc282d8a",
@@ -51,12 +51,12 @@
     "cs04-deps.law": "4c9b98105d6d5fffe5e9b4cc0d3954e92dfcb89fc43d81892d2723eec55df37e",
     "cs04.cases.law": "2a5e18f3a25a087cbe44abbc5bf9732cb41eaf414361722a280f3a39db2ed3bf",
     "cs04.contract": "143df38cf9a9bd87b311896cb25e664bf939d24ea95dad7af028045b9e137618",
-    "cs04.law": "0e3e976796095354f397fd3c42636e6bb318ca58cad0a7a2fa595e382022ddeb",
-    "cs04b-deps.law": "c098611526a75c3d11e6d20738c358a857c325fa3c146033b08498cbc7966479",
+    "cs04.law": "81c430e8e79131ab30a0759cf0d702bef4c197597337c006f8befb5f2ef0caed",
+    "cs04b-deps.law": "034d4752f22623e6cf3cbb3ffa4147503549caceeb94653b8e774f45d51b6270",
     "cs04b.cases.law": "78733263db9e2057cc6cc97cbe01f0f043b02ee880223acf188dc4aecaae16d6",
     "cs04b.contract": "85b42468a58d991f0dcb92977b1738deb68208945f5a1ffea80b2a37f796d856",
     "cs04b.law": "867422bd195768c0c0453258b402e0b88c530821422f006674b4836eee7aa0fc",
-    "cs04c-deps.law": "4ff1c4def11d08dcd18e4799056477011a2d2d37585de0d6e01384ae55ea0fef",
+    "cs04c-deps.law": "4befb8f3b443269acfc266948c08012bc0c1ba218a2d6bd5bc2a78adf303ad6d",
     "cs04c.cases.law": "f038aa0c982cebf4e0f50d775f9aa380c7eb924f2cba8041fed926e7aa1605ed",
     "cs04c.contract": "1b3914c45e2730f5cecdf392164272a403be927d25dd15abbc07971073bc5d6c",
     "cs04c.law": "b01a20f355d1d8dc50947792e965f78f6766f5b948689d3d4adfbf4e0166efd7",

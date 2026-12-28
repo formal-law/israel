@@ -1,0 +1,25 @@
+# Written by tools/cases.py from mu04b-seniority.facts. Change that file.
+סוג אדם = דן, רות, גל, יעל
+סוג דונם = 0
+סוג כסף = 0
+סוג מסמך = אין
+סוג מספר_יום = 45292
+סוג נכס = אין
+סוג ספירה = 2, 55, 50, 60, 0
+סוג רשות = אין
+סוג שנה = 2024
+סוג תאריך = 20240101
+
+# לוח השנה
+כן מספרו_בלוח(20240101,45292)
+
+# For equal service the older member takes priority, including when the younger is listed first
+כן ותק_בוועדה(דן,2)
+כן ותק_בוועדה(רות,2)
+כן גיל_חבר(דן,55)
+משתנה גיל_חבר(רות,50) = younger
+משתנה גיל_חבר(רות,60) = אינו younger
+
+# Recorded zero service and missing service have different effects
+כן ותק_בוועדה(גל,0)
+כן גיל_חבר(יעל,55)

@@ -1,0 +1,15 @@
+# slice 2026-07-29-3577-1052.slices.json mu04b
+## For equal service the older member takes priority, including when the younger is listed first
+כן ותק_בוועדה(דן,2)
+כן ותק_בוועדה(רות,2)
+כן גיל_חבר(דן,55)
+משתנה גיל_חבר(רות,50) = younger
+משתנה גיל_חבר(רות,60) = אינו younger
+? open: קודם_בוותק(@דן,@רות)
+? yes: (גיל_חבר(@רות,@50) and קודם_בוותק(@דן,@רות) and not קודם_בוותק(@רות,@דן)) or (גיל_חבר(@רות,@60) and קודם_בוותק(@רות,@דן) and not קודם_בוותק(@דן,@רות))
+## Recorded zero service and missing service have different effects
+כן ותק_בוועדה(גל,0)
+כן גיל_חבר(יעל,55)
+? yes: קודם_בוותק(@דן,@גל)
+? open: קודם_בוותק(@דן,@יעל)
+? open: קודם_בוותק(@יעל,@דן)
