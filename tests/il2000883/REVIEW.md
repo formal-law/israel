@@ -13,6 +13,8 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 ## How to supply records
 
 - An act of the customs authority is a decision with one kind, one subject, a giver and a day (`נתן_החלטה`, `סוגה`, `לגבי`). It counts only if the giver held the power that day.
+- For §4, give each separately revocable grant its own name on the decision roster. Keep this name distinct from the decisions made under it. Record `אצל` for a signed writing with the grantor, customs officer, grant name and day. Record the decision kinds in `סמכות_בכתב`. Supply `בוטלה_אצילה` for a written revocation with the revoker, grant name and day. The older register used the decision kind in place of the grant and omitted the revoker. In [administration](administration.facts) the former cancellation is recorded as a successor Director's act and the original grant covers all manifest amendments.
+- Use `אצילה_לכל_הסוג` for a whole decision kind or list the specific subjects in `אצילה_לעניין`. For a narrower class, district or subdistrict mark `אצילה_לסוג_מצומצם_או_לאזור` and supply the open finding `העניין_בגדר_הסוג_או_האזור` for each grant, decision and day. A single grant can cover several subjects or kinds with the same scope. Record separately limited parts of one writing on its date. The model takes class and territorial membership from evidence.
 - Closed facts are treated as false when absent. Complete the record before relying on a "no". Judgments such as reasonable suspicion, intent and reasonable cause are open and leave the answer open when absent.
 - One consignment, package or vessel is one item. Keep each file small.
 - Hours before arrival are whole hours. Working days are not derived: record the last working day of each count (`יום_אחרון`, `יום_עסקים_שלישי`).
@@ -25,6 +27,7 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 ## Reading by section
 
 - 1–13: ownership, ports, delegated power, working hours.
+- **§4.** The original officer, kind and day question asks whether the officer holds some power of that kind. Use `מוסמך_להחלטה` for an individual decision, including its withdrawal. In [delegation](delegation.facts) the grant for A leaves B's document missing under §62(d). [Revocation](revocation.facts) checks two grants on one day. The Director in office can revoke one without ending the other or cancelling an earlier waiver. The officer must hold customs office at grant and exercise. The model uses day-level events, including a revocation from its recorded day. [Scope](delegation-scope.facts) distinguishes limited and general grants and preserves the Director's own authority and the collector's permission.
 - 14–39: control begins on import (section 144) and ends on delivery or export. Security, luggage and post.
 - 40–67: prohibitions and transit, ships and unloading, manifests, declarations and release. A late declaration does not cure a missed deadline.
 - 68–99: annual licences, stored goods, shortage, sale.
