@@ -37,6 +37,12 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 
 The content of regulations is not modelled.
 
+### Proof of agency
+
+[Agency](agency.facts) separates permission to act under §168 from an officer's discretion to refuse recognition under §169. Record each proposed or actual demand separately, even on the same day. Supply the agent's claim for that occasion and any demand by a serving customs officer for proof from the named principal. Omitted claims and demands count as absent. A failure to show written authority on that demand permits refusal. Missing evidence of the response leaves that power open. Filing authority under §168 does not settle what was shown on demand.
+
+The draft retains the §1 customs agent status check from the §168 context. A claim alone by someone without that status falls outside this test. Section 169 says “agent” and may also cover others, such as a passenger's nominee under §168(d). The reader leaves §§170 and 171 uncited because the supplied edition marks both as repealed.
+
 ## Questions for review
 
 1. **Section 200א(ג), (ז).** A licensed credit provider's guarantee is lodged on 29 September 2026 and the hold continues the next day. Does it become valid then, or must it be lodged again? The draft looks at the day of lodging. `rights_hold.facts` shows both days.
