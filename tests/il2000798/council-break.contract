@@ -1,0 +1,6 @@
+define case1()
+  under "Attendance before the first miss leaves three consecutive absences" if נתמלאו_תנאי_ההיעדרות(@כ1,@20240410)
+define case2()
+  under "Attendance after the first miss breaks the run on that same day" if not (נתמלאו_תנאי_ההיעדרות(@כ2,@20240410))
+define case3()
+  under "Prior leave for just the second meeting also breaks the run" if not (נתמלאו_תנאי_ההיעדרות(@כ3,@20240410))

@@ -14,6 +14,8 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 * Dates are `YYYYMMDD`. Tools fill in day numbers. Durations are whole months or years.
 * Closed inputs are registers and acts: entries, notices, votes, sentences, payments. One left out did not happen. Open inputs are judgments, such as moral turpitude, fitness, a personal interest or work done as an occupation.
 * Every term of office, meeting, decision, sentence, conviction, service, document and fee agreement has its own ID.
+* For §9ב list every National Council meeting with its date. For each pair on the same day give `קדמה_באותו_יום` with the earlier meeting first. Missing or inconsistent orders invalidate the record. Record each member's absence and advance leave by term and meeting. An unlisted absence means attendance.
+* Replace the two-field registered warning `נשלחה_התראה_ברשום` with `נשלחה_התראה_ברשום_אחרי` (term, meeting, dispatch day). Identify the meeting the warning followed. On the dispatch day this places the letter before any later meeting. Supply the order from evidence. The register assumes the sender, contents and registered delivery method required by §9ב(ב)(2). The later termination notice has its own entry.
 * Membership is never an input. It follows from registration and the events that end or suspend it.
 * The law is tested in 32 parts, one per subject.
 
@@ -21,6 +23,8 @@ First approximation. Author checks only. No lawyer has reviewed it. Informed by 
 
 * **1–6א, 14–19י.** Offices, terms, disqualification, suspension and resignation are computed per term of office. Qualifications left to rules stay external.
 * **8–13.** Two fifths elect the head, otherwise two candidates meet again. Vacancy, removal, a missing budget, absence and list succession are separate rules. Election finance is computed per candidate and household.
+* **9ב(א)–(ד).** A National Council member must miss at least three consecutive meetings without prior leave over at least three months. The test accepts any qualifying stretch through the assessment day even if an earlier miss preceded it. Attendance or advance leave interrupts the stretch. `council-break` catches two errors from counting dates. The previous draft ignored attendance and leave at the second of two meetings on the first day. Attending only the earlier meeting still allows a fresh start that day.
+* The warning must follow the second miss and have been sent by the assessment day. The draft approximates “immediately” by dispatch before the next meeting, with no fixed delay in days. `council` retains next-day dispatch. In `council-warning` the second and third misses share a date. The previous draft missed both the threshold and eventual cessation with a warning between them. Dispatch after the third misses the window. Assessment and the later termination notice still use whole days. Independently, `council` checks three separate dates on which the previous draft could also end the same person's district committee term. Section 9ב concerns the National Council seat alone.
 * **20–23, 96–98.** A service is unlawful only if it is reserved, done for pay or as an occupation, and covered by no exception. Trespass, practice during suspension and the fee bar all rest on that finding.
 * **24–41ב.** Education, trainers, twelve months of training, the last six months in court, examinations and the Commissioner's ban. Exam content is external.
 * **42–52ב, 99–101.** Admission, refusal, lapse, limited membership, judicial office and renewal. Seniority counts from the old roll.
