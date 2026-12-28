@@ -1,0 +1,8 @@
+define case1()
+  under "The only recorded year number is six and belongs to another entity" if across some record (תחולה_בחירה(@יעד,@קבוצה,@שנה)) and across some record (not (תחולה_בחירה(@יעד,@קבוצה,@שנה)))
+define case2()
+  under "The only recorded year number is six and belongs to another entity (2)" if not (תחולה_בחירה(@אחרת,@קבוצה,@שנה))
+define case3()
+  under "Independent evidence can settle the window without an exact year" if תחולה_בחירה(@נוספת,@קבוצה,@שנה)
+define case4()
+  under "Independent evidence can settle the window without an exact year (2)" if not (תחולה_בחירה(@מדווחת,@קבוצה,@שנה))
