@@ -1,6 +1,7 @@
 # Written by tools/cases.py from mortgage.facts. Change that file.
 סוג אדם = אין
 סוג בני_אדם = 0
+סוג בקשת_מידע = אין
 סוג חוב = אין
 סוג חלקים = 0
 סוג ימי_עבודה = 0

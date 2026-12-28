@@ -1,6 +1,7 @@
 # Written by tools/cases.py from late.facts. Change that file.
 סוג אדם = דן, רב
 סוג בני_אדם = 0
+סוג בקשת_מידע = אין
 סוג חוב = אין
 סוג חלקים = 100
 סוג ימי_עבודה = 0

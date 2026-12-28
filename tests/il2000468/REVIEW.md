@@ -10,7 +10,9 @@ Older versions are not reconstructed. Fines are in the pounds of the text. The f
 
 ## How to supply records
 
-Days are YYYYMMDD. Shares are counted in equal units, and each change in a person's units is recorded on the day it is registered. One מקרה is one transfer or devolution to one recipient. Give all heirs of one estate the same תסיבה. The majority is tested on the holdings before that day. One debt is one claim of one creditor, with its kind, and the tier and the start of expiry follow from the kind. Registers are closed. A deed left with a consul counts as received when the registrar hears of it (§61). Record offices, consultations, hearings and filings with their days. Findings such as good faith, safety of rights and a sufficient connection to Israel are open.
+Date offices, consultations, hearings and filings YYYYMMDD. Registers are closed. Record changes in equal share units on registration. Test majority on prior holdings. Use one מקרה per transfer or devolution to one recipient and one תסיבה per estate. Debt kind determines tier and expiry start for each creditor's claim. A consular deposit counts on notice to the registrar (§61). Good faith, safety of rights and sufficient connection to Israel remain open.
+
+For §65(c), record the applicant per mortgage and the registration application's receipt date. Supply inquiries as (requester, mortgage, inquiry ID, day) and the registrar's replies as (recipient, vessel, inquiry ID, day). Identify each inquiry covered by a combined reply. A person's name and vessel alone cannot identify the inquiry.
 
 ## Reading by section
 
@@ -22,6 +24,7 @@ Days are YYYYMMDD. Shares are counted in equal units, and each change in a perso
 - **29–37.** A foreign heir's share vests in the court when it breaks the majority alone or with the other heirs. A co-owner may match the agreement. The money is paid at once, or on the agreement's dates after a waiver.
 - **40–54.** Later voyages rank first, then tiers. Salvage and supplies rank in reverse order of creation. Expiry waits for an Israeli port, up to three years.
 - **55–75.** Mortgages rank by day and hour of receipt unless the injured holder agreed. They follow tiers 1–7 and precede tier 8.
+- **65(c).** Either party may apply (§60). The draft counts inquiries by the actual applicant from filing day. In [inquiries.facts](inquiries.facts), a reply to Dan's earlier inquiry leaves his later one pending. Sending his reply to Yael answers neither applicant. Same-day order and the accuracy of replies are external.
 - **76–79.** Deletion needs clear debts, security or consent. Vesting under §79 needs the director's application and a hearing.
 - **85–93.** Detention over 48 hours needs a court extension. Flying the flag unregistered is an offence under §116(ד) only when registration was due.
 - **105.** An exemption for the State's good removes the whole Law. The other exemption removes the registration duty.

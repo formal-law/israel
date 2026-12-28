@@ -1,6 +1,7 @@
 # Written by tools/cases.py from vested.facts. Change that file.
 סוג אדם = דן, אב, יורש
 סוג בני_אדם = 0
+סוג בקשת_מידע = אין
 סוג חוב = אין
 סוג חלקים = 60, 40
 סוג ימי_עבודה = 0

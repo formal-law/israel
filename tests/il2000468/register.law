@@ -1,6 +1,7 @@
 # Written by tools/cases.py from register.facts. Change that file.
 סוג אדם = שרה, רון, דן, זר1
 סוג בני_אדם = 0
+סוג בקשת_מידע = אין
 סוג חוב = אין
 סוג חלקים = 50, 51, 49, 100
 סוג ימי_עבודה = 0
