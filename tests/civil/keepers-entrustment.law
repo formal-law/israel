@@ -1,0 +1,33 @@
+# Written by tools/cases.py from keepers-entrustment.facts. Change that file.
+סוג אדם = dan, lea, store, avi
+סוג הוצאה = אין
+סוג חוב = אין
+סוג מלון = אין
+סוג נזק = stain, tear
+סוג נכס = rug
+סוג עניין = שמירה, אחריות, תביעה, השבה, פעולה, שיפוי, עכבון, קיזוז
+סוג פיצוי = אין
+סוג פעולה = אין
+סוג תאריך = 20240101, 20240102, 20240103
+
+# 1,2,7,13 Dan and his assistant took the rug to a store together
+כן מחזיק_כדין(dan,rug)
+כן מחזיק_בשביל(dan,rug,lea)
+כן תחילת_השמירה(dan,rug,20240101)
+כן מסר(dan,rug,store,20240101)
+כן מסר(avi,rug,store,20240101)
+כן תחילת_השמירה(store,rug,20240101)
+כן מחזיק_בשביל(store,rug,dan)
+כן מחזיק_בשביל(store,rug,avi)
+כן תחילת_החזקה_בשביל(store,rug,avi,20240102)
+כן מחזיק_כדין(avi,rug)
+כן מחזיק_בשביל(avi,rug,lea)
+כן תחילת_השמירה(avi,rug,20240102)
+כן אבדן_או_נזק(stain,rug)
+כן אירע(stain,20240103)
+כן ברשלנות(stain,store)
+
+# 2,7 Responsibility for a second loss depends on the store's disputed negligence
+כן אבדן_או_נזק(tear,rug)
+כן אירע(tear,20240103)
+משתנה ברשלנות(tear,store) = fault

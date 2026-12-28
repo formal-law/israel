@@ -1,0 +1,51 @@
+# Written by tools/cases.py from keepers-custody.facts. Change that file.
+סוג אדם = ron, dana, gil, host, guest
+סוג הוצאה = אין
+סוג חוב = אין
+סוג מלון = inn
+סוג נזק = stain, fade, mould, rust
+סוג נכס = coat
+סוג עניין = שמירה, אחריות, תביעה, השבה, פעולה, שיפוי, עכבון, קיזוז
+סוג פיצוי = אין
+סוג פעולה = אין
+סוג תאריך = 20240102, 20240103, 20240101
+
+# 5,7,12,13,14 The guest lent the coat to Dana, who entrusted it to Ron
+כן מחזיק_כדין(ron,coat)
+כן מחזיק_בשביל(ron,coat,dana)
+כן תחילת_השמירה(ron,coat,20240102)
+כן מסר(ron,coat,gil,20240102)
+כן מחזיק_בשביל(gil,coat,ron)
+כן תחילת_השמירה(gil,coat,20240102)
+כן מסר(gil,coat,host,20240102)
+כן מחזיק_בשביל(host,coat,gil)
+כן תחילת_השמירה(host,coat,20240102)
+כן בעלים_של_מלון(host,inn)
+כן ניתן_מקום_לינה(guest,inn,20240102)
+כן נכס_של(coat,guest)
+כן נמצא_במלון(coat,inn)
+כן כוונה_אחרת(host,coat,אחריות)
+כן מסר(host,coat,gil,20240103)
+כן נשאר_במלון_אחרי_החזרה(coat,inn,20240103)
+כן אבדן_או_נזק(stain,coat)
+כן אירע(stain,20240101)
+כן התממש(stain,20240103)
+כן התממש_אחרי_ההחזרה(host,stain)
+
+# 7,14 Damage before the same return still reaches Dana through Ron and Gil
+כן אבדן_או_נזק(fade,coat)
+כן אירע(fade,20240101)
+כן התממש(fade,20240103)
+לא התממש_אחרי_ההחזרה(host,fade)
+
+# 7,14 The order of return and damage is unresolved
+כן אבדן_או_נזק(mould,coat)
+כן אירע(mould,20240101)
+כן התממש(mould,20240103)
+משתנה התממש_אחרי_ההחזרה(host,mould) = returned
+
+# 7,12,14 The coat was in the hotel before its operator took physical delivery
+כן אבדן_או_נזק(rust,coat)
+כן אירע(rust,20240101)
+כן התממש(rust,20240102)
+כן התממש_לפני_המסירה_אל(host,rust)
