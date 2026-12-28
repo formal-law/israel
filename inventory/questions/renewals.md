@@ -103,6 +103,80 @@ record the link.
   one challenge or one notice with a matching report. Overlapping
   challenges require separate study.
 
+## What else changes when a period ends?
+
+Let one appointment begin the day another ends. Let two suppliers
+start on one day. Let a committee member return while her old seat is
+still vacant. In these tests even a correct answer about who serves
+today could hide a mistake about what someone owes tomorrow. Language
+models wrote and tested these provisional readings. No lawyer has
+reviewed them.
+
+### Which departure starts the fourteen days?
+
+Pierre [reappoints Ruth](../../tests/il2001068/vacancy.facts) on
+10 April, the day her first appointment ends. She serves until
+17 April. The earlier VAT draft recognized her return yet counted
+Pierre late on 25 April, just eight days after she left again.
+Substituting Dan for Ruth in the second appointment made the error
+disappear.
+
+The draft now treats Ruth herself as a new representative on
+10 April. That reading needs review. Pierre has through 1 May to
+replace her. On 2 May he is late and the Director can first cancel
+his registration on this ground.
+
+What if the new appointment lasts just one day? Leo loses his
+representative on 10 April. Ruth returns on 17 April and leaves that
+day. Leo has no representative at day's end, yet the appointment
+filled the earlier vacancy. His first late day is also 2 May.
+
+### Who takes over?
+
+* Tal [acts for Ruth](../../tests/il2000040/minister-substitute.facts)
+  on 1 May. A judgment finding moral turpitude ends Tal's office on
+  2 May. Ruth remains incapacitated. The earlier draft ruled out both
+  Tal and Dan on 3 May. Now Dan, the Prime Minister, acts for her.
+  Whether Tal needs a fresh designation if he rejoins the government
+  during that absence remains unsettled.
+* Gila [leaves a public seat](../../tests/il2229119/committee-role-change.facts)
+  in June and returns to the committee as a ministry employee in July.
+  Maya fills the public seat in August. That replacement used to
+  prevent Gila's September resignation from taking effect. The draft
+  now records which seat Maya filled. The ministry seat falls vacant
+  on 1 September.
+  The committee still has a majority and can act.
+* Or gives Tal the gas installation records on 1 July. If Tal and
+  Gal both start that day, [who came first](../../tests/il2151346/successors.facts)?
+  With Tal first, the earlier draft made Or responsible for a second
+  delivery. Now only Tal owes Gal the records. Reverse the order and
+  Or still owes Gal. Numbering consecutive periods at each
+  installation also distinguishes [two handovers from Or to
+  Tal](../../tests/il2151346/repeated.facts) on one day. The record
+  must supply their order.
+
+### What did the notice or delivery cover?
+
+Ruth's December 2025 notice to the police about her first ownership
+suit used to bar forfeiture of her rifle after a [February 2027
+judgment](../../tests/il2000706/judgment-notice.facts) in the second.
+Now notice on the judgment day or the next day bars forfeiture.
+The notice on 1 June falls outside the eighteen months. Without
+either February notice, the draft permits forfeiture on 10 June.
+Dates alone still cannot identify which of several earlier acts a
+notice concerns.
+
+For [imported cosmetics](../../tests/il2000924/rx08imp-delivery.facts),
+each delivery identifies the demand and the certificate. Delivery on
+7 June counts after expiry on 8 June. Sending the expired original
+on 9 June misses the second deadline even with a valid replacement
+in hand. The replacement arrives on 10 June. The draft assumes late
+delivery leaves the Director free to stop marketing. No order has
+been made. In a [separate case](../../tests/il2000924/rx08imp-deadline.facts),
+issuing a replacement used to lift an existing stop. The draft now
+keeps that order in force until its recorded end, an assumption the
+text leaves open.
+
 ## How the examples were found
 
 Starting at `efd0324cb`, we searched the latest drafts for a common

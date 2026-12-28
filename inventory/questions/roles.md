@@ -12,6 +12,13 @@ level of any title.
 
 ## Where a different answer matters
 
+* [Who acts for whom?](acting.md) Two people receive a registration.
+  One gives notice. Does that cover both? The same question arises when
+  an agent or an heir supplies a document.
+* [Which company?](firm.md) A vote can count at one board and an
+  employment relationship can matter on one day. A fine can depend on
+  which company was responsible for inspections.
+
 * [Two positions in one condition](role-checks.md). Can a reader tell
   which person is the inspector? Forty comparisons and eight controls
   also revealed an ambiguity in the answer key.
