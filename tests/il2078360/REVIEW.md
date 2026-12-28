@@ -42,6 +42,14 @@ Keep each actual printout delivery for disclosure history. Separately link the r
 
 In [mandates](mandates.facts), January's printout could not contain the March entry. After revocation the April mandate at the same court requires its own delivery. A subsequent ordinary grant carries no special permission. In [trainees](trainees.facts), a different lawyer's grant cannot supply the trainee's authority. A copy for another purpose still establishes receipt of its contents.
 
+## Publication of delegations (First Schedule, item 6)
+
+Give each grant under the First Schedule its own identifier. In `הסמיך_מכוח_התוספת`, enter that identifier, the listed official, the delegate and the grant date. A fresh grant gets a new identifier even between the same people. Continuing authority or a duplicate copy of the grant keeps the original identifier and grant date.
+
+In `פורסמה_ברשומות`, enter the grant identifier and the Gazette publication date. If one notice covers several grants, enter a row for each one it covers. A repeat notice keeps the identifier of the grant it announces. The record supplies which grants a notice validly covers. Item 6 gives no interval for publication. Whether an advance notice suffices needs review. Use `משתנה` if coverage is uncertain.
+
+The rule checks the official's listing on the grant date and asks whether any grant between the two people still needs publication on the day in question. Both grant and publication count only from their respective dates. In [Delegations](delegations.facts), April's notice covers Yael's February grant to Gadi. July's repeat notice leaves the June grant outstanding until the August notice covers it.
+
 ## Disclosure through a helper (§§4, 35, 39 and 42)
 
 Section 39 requires police approval and guidance before appointment. In `bodies.facts` the former March answer counted guidance given after the February grant. March now fails. A fresh April grant qualifies. The principal must have authority at grant and on the day asked about. A cancellation ends grants through that day. In `grants.facts` a later grant can qualify afresh. If approval or guidance first occurs on the grant date, supply its order relative to that grant or leave it open.

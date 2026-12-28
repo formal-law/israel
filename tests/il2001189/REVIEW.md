@@ -44,6 +44,14 @@ Under §27A(a)(1) ask `רשאי_לעצור_לזיהוי` for the actor, peddler 
 
 [Authority](peddler_authority.facts) follows §5. Supply the written authorization effective for that encounter, naming the authority and agent. One grant can cover several encounters. If asked, the agent must already have shown that instrument before acting (§27A(c)). The draft lets either the authority or its authorized agent act on reasonable grounds held by either in this encounter concerning §14 or a §11C bylaw. Requiring personal grounds would change the third mobile-business check.
 
+## Notice of seizure under §27A(a)(2)
+
+Give each seizure its own event ID. Record `תפיסת_חפצי_רוכל` with the ID, the person who seized the goods, the peddler, the business and the day. Add `חפץ_בתפיסה` for each item, keeping the same item ID across seizures. These facts now supply `תפס_חפצי_רוכל`. Each seizure has one seizing person, peddler, business and day in this draft.
+
+Enter `נמסרה_הודעת_תפיסה` with the seizure ID, giver, recipient and delivery day. The record supplies the finding that the giver signed a written notice describing the alleged offence and listing the goods as far as practicable. The duty ends on delivery by the person who seized the goods to the peddler, on or after the seizure. Ask `חובת_הודעה_על_תפיסה` for the seizure, seizing person, peddler and day. The existing item question asks whether any seizure of that item from this peddler still needs notice.
+
+In [peddler_notice.facts](peddler_notice.facts) Tal seizes Ran's cart twice. The March notice may arrive after the May seizure. Either way Tal still owes Ran the May notice until May 3. Different events on one day can be identified separately. The record cannot order acts within that day. The return and charge rules in §§27B–D still use item records and need separate review for repeated seizures.
+
 ## Questions for review
 
 1. **§14(ג).** A friend manages a cafe for a week, unpaid. §14(ב)(3) covers a manager "with or without pay", but §14(ג) exempts whoever worked "without taking a share in the profits". The draft reads (ג) as speaking of partners, so the manager is liable. `offences.facts`, first situation, shows the manager and the partner.

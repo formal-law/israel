@@ -17,11 +17,20 @@ Evaluations stay open: reasonableness, good faith, intent, need, prospects. Amou
 
 Updated amounts under §§78(1) and 241 are entered with their first day. Without an entry the printed amount applies: 87,564 (§7), 17,514 (§17), 35,128 (§19A) and 25,630 (§78).
 
+### Demands and summonses under §§18C and 59–60
+
+Give each requested item in each demand its own name (`דרישה`). Insert it after the proceeding in `דרש_מידע`, `מסר_מידע`, `יסוד_סביר_שבידו_מידע` and `ביקש_צו_זימון`. A single response can answer several items. Enter it against each one it covers, including on the demand day. Replace the former combined demand and compliance facts with these records for documents or with `נדרש_להתייצב_לפי_18ג` and `התייצב_לפי_הדרישה` for the debtor's examination. The latter pair assumes a duly made demand under §18C.
+
+For §18C(b)(1) record reasonable grounds to believe the person holds the item or knows the information. The draft reads §59(a)(2) as requiring grounds for possession for a witness. Whether knowledge alone can suffice here needs review. Use the same finding for possession in both sections. Record a court direction to the receiver's representative during an examination for the specific demand it authorises.
+
+In `ניתן_צו_זימון` insert the demand and a fresh order identifier (`צו_זימון`) before the day. Give each separately enforceable direction its own identifier. Use it for the deadline, summons, compliance and actual production of the person before the court. Enter `הוראה_אחרת_בצו` for a direction other than appearance. The draft still checks the application on the order day and counts compliance through the deadline. It does not resolve delays between application and issue or the sequence of acts within a day.
+
 ## Reading by section
 
 - **Saving.** The filing day decides whether the Ordinance applies. A case that ended before the repeal does not resume, but its discharge remains effective. Only §97 also reaches new cases, through the opening order.
 - **§§2–19A.** Acts of bankruptcy, petition and order are separate. Seven days for a notice count from the day after service. A secured petitioner counts only the excess over the estimate, unless ready to waive. The receiver's certificate or the special case route opens a debtor's order.
 - **§§20–32, 56–60A.** Stay, temporary order (45 days, one extension of 30), reports, examinations, arrest grounds and information orders. Duties last until performed to the holder of the office.
+- **§§59–60.** In [Gil's case](summons.facts), delivering ledger one used to block a summons for ledger two. The court may now order production of ledger two even though Gil supplied ledger three on the day both were requested. A purported order on ledger three cannot support arrest. An appearance order requires a summons before nonappearance can justify arrest. Examination under oath requires that Gil was actually brought before the court under a valid order.
 - **§§33–41, 52–55.** Votes are weighed by value and number among those present and voting. Exactly three quarters suffices. Later payments and sales survive cancellation.
 - **§§61–70.** Late notice blocks the hearing. Each fact in §63(b) is separate, and time limits in (9) and (11) are computed. A discharge does not release guarantors or excepted debts.
 - **§§71–90.** Provable debts, set-off, priority classes, a spouse's business loan that waits for creditors who gave value (§83), relation back, protected property and a second bankruptcy.

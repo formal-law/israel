@@ -16,6 +16,7 @@ Both items numbered 13 in the second schedule are kept. Table columns were flatt
 * Amounts are whole shekels. When a question asks for a tax amount, ask for the number of started units as well, so that both numbers belong to the record.
 * Late charges take the missing tax as a recorded amount. The minimum charges are in Israeli pounds and apply only if the tax is stated in pounds.
 * Deeds, copies, replacements and purchasers are linked to their own document.
+* Give each written delegation in §19 a distinct act identifier, including grants on the same day to the same person. Use the identifier for each finding about document coverage and for each Gazette publication. For a joint notice record every grant it covers.
 
 ## Reading by section
 
@@ -27,6 +28,7 @@ Both items numbered 13 in the second schedule are kept. Table columns were flatt
 * **§§12–14.** Assessment needs the director or a person authorized for the subject. Late stamping cures the document from that day and leaves criminal liability in place.
 * **§§15–16.** The payer depends on the kind of document. Seized items may be held through the last day of the third month.
 * **§§17–18.** The money penalties remain in pounds as printed.
+* **§19.** The director can authorize another person. A notice on or after the grant date settles publication for that grant. In `notices`, publishing February’s grant in March leaves both March grants outstanding. A delegate’s authority depends on the scope of the written grant and can arise before publication.
 
 Not covered as amounts: a value that becomes certain later under item 1(ג), an increase only in the value of security, and a replacement document with a higher consideration.
 

@@ -1,6 +1,6 @@
 {
   "book": "../../../lawbook-israel/חוק-הרשות-הארצית-לכבאות-והצלה/rules.law",
-  "rules": "99d6e50552f3241a8a63e68e7d52d5cd30e95ce75a4a3eabd603df8caec6c323",
+  "rules": "3aeb3f2a0dc8323fb857ca5d66d7a0d6eb20eb818c2c8b8f57d3e6a89b4a5934",
   "spec": "206bb227282d4a52eb86f8f780b59d91e5835fb61718498346fb66a2b7c0c531",
   "files": {
     "admin-deps.law": "a3dc83c1877ebf37c76248b3ffd2fac605fe61b21bf554356452838142ae1a6e",
@@ -27,9 +27,9 @@
     "debrief.contract": "d8ab86fe3a736820d032d37d232edbce947915b17c70c59294ddfe757b92b060",
     "debrief.law": "e371db53b0a213d955099eb771a663ec4064623b8c2bc794bf2fa95c04801312",
     "equipment-deps.law": "a5c6e879f90c946b48d84316b91d3d01f6ea54d9d5bff9e5f756aeef0a21bb4b",
-    "equipment.cases.law": "a92b7523a1e16e30a6cdb1f72b2d20126de5328c0af9eb5200969daf866b2f7f",
+    "equipment.cases.law": "774ab095fa3941f932377adeda551d9260ab2480920ec569871a62b2933e5d27",
     "equipment.contract": "58f42551ba73720ce711bf9cf16d2017f5c59a8b952958a3105a5caa9f5bda02",
-    "equipment.law": "532c99ca214e298a62174e71895c86009bd7c6b052f2672bc472bd362c90299f",
+    "equipment.law": "4df25da78d3b1ab4c391ec6f7222e01171246afbd9879816a35dfa364e9428e2",
     "general.cases.law": "364fedf97307ac6818a1bbc26d0cf4ae81b5dea7090842caf0552d75fdf87d26",
     "general.contract": "e86926eab0cbc4cd2cc2c90baad56449ed19297bbf1ea32d2e04bfcf14e85d85",
     "general.law": "842d29e359feeb7010ca02f72f38ac04b4b4840840a0b9398871ef3d133c3461",

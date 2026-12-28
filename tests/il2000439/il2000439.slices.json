@@ -15,7 +15,7 @@
     "status-deps.law": "b5d96c1b9d57cf67adc45e998f167c73bcc36094b1b6866c1456d9cc9dc394e2",
     "status.cases.law": "f22aac109ce5fc7ff8701d5bbdd3028def3b688275036ce6e468bc0ef66d9c60",
     "status.contract": "7333d47242571782e2d2796f6bdf9db584f531052073eef17b54b5e82ee27fe6",
-    "status.law": "b72d8c75b413745c72fde737e515c95012a3a016e6ebeb94eda8187f29a1acaa",
+    "status.law": "7df14dfbcaf831d661e3763d7bc05ba9f34325c178936eeae08417ab8ee6b676",
     "boards-deps.law": "e4d135564aed6f5f23c864e0bd49e52a5656dcfc1a336e8aa126a537e6369a45",
     "boards.cases.law": "2fc18090ff045d21bb29b238dce0388eeea61e1828456f8a3a71c22a295ab4e8",
     "boards.contract": "d9bb52ead3790387af6330d5f7cc48b756f105ff2141de68301aac8d4e787978",
@@ -24,10 +24,10 @@
     "general.cases.law": "f2a7eb724514acb132f2ab64bc50752475852926ec277499980bc386bf6d342d",
     "general.contract": "7d9527200566edb3810ef19f506e83f0064a0f42b1d4f3e3b4b364010f58b9c8",
     "general.law": "d1199c8945a2f2e58ca9b30ef6af1a27446495a4a14ca7063df481a37edf314a",
-    "housing-deps.law": "314373a5d7cd7631917c0ad0ea672aeed8dfa6c2bf15aa5c0600f8237c87a228",
+    "housing-deps.law": "fe994b1530e9d8944449d236a1cb08ba74aced579f8c4c35ee7e5db391cd1717",
     "housing.cases.law": "a0849ebfed55d809a84025749ab1d136b83aacc692daa0fdae670421c7df05c0",
     "housing.contract": "61df2b6ada6a38b9f20c70650b54ac180183f189f5b01671f25af87200da48c7",
-    "housing.law": "3d812670076b0d565db427a7523b5a411ed874ac390d82c0d7bc584d252f960e",
+    "housing.law": "a1a328fc15c12dddfd00544530ec0524ab7cefcc11146564180d5118c8016df4",
     "housing2-deps.law": "409430d30722e8a89b62a734dcddfac235b65ce2f7d47e9523e195edb8508702",
     "housing2.cases.law": "59b69cd04d594109e56bde0e75bb6b4acdf10f04f0a3270e7ec036e5ac979af0",
     "housing2.contract": "e5ba94a7a5628c3612e169eda37b2b779485680832aecfddbd2e7fa3628b85b3",
@@ -61,6 +61,6 @@
     "vehicle2.contract": "a97a264b86c1a102e038a1920ffc0b894952f722c004bbea0fe63b4dfb9bb8c4",
     "vehicle2.law": "38f82f2d5c3dc483bbd994ef5553870d8f97542ff7f56cb9408efbd46b54c1ec"
   },
-  "rules": "8177c66b0575606d7ff1bea34057e22bc035810cda341db9dd78df3243f5e889",
+  "rules": "ce029d4ab4db1396a788f7a7885a3ddc3e73b6e59cba2ed3b64d3a1a0551360b",
   "spec": "ad9b0f8f33a451c838efc8f62e04fd4481a926513dc988d5942598c37b6ae2a1"
 }
